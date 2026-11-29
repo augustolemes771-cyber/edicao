@@ -375,6 +375,7 @@ import {v2211Ad07b} from './v2211-ad07b/edit';
 import {v2211Ad05} from './v2211-ad05/edit';
 import {v2211Ad06} from './v2211-ad06/edit';
 import {v2211Ad07} from './v2211-ad07/edit';
+import {edicaoSimples29110110} from './edicao-simples-2911-0110/edit';
 
 // Cada projeto novo entra aqui. O nome vira o id da composição no Studio e no render.
 export const projetos: Record<string, Edit> = {
@@ -754,4 +755,5 @@ export const projetos: Record<string, Edit> = {
 	'v2211-ad05': v2211Ad05,
 	'v2211-ad06': v2211Ad06,
 	'v2211-ad07': v2211Ad07,
+	'edicao-simples-2911-0110': edicaoSimples29110110,
 };
