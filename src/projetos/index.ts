@@ -376,6 +376,39 @@ import {v2211Ad05} from './v2211-ad05/edit';
 import {v2211Ad06} from './v2211-ad06/edit';
 import {v2211Ad07} from './v2211-ad07/edit';
 import {edicaoSimples29110110} from './edicao-simples-2911-0110/edit';
+import {fe2311Ad01} from './fe-2311-ad01/edit';
+import {fe2311Ad02} from './fe-2311-ad02/edit';
+import {fe2311Ad03} from './fe-2311-ad03/edit';
+import {le2311Ad06} from './le-2311-ad06/edit';
+import {le2311Ad07} from './le-2311-ad07/edit';
+import {le2711Ad01} from './le-2711-ad01/edit';
+import {le2711Ad02} from './le-2711-ad02/edit';
+import {le2711Ad03} from './le-2711-ad03/edit';
+import {le2711Ad05} from './le-2711-ad05/edit';
+import {le2811Ad02} from './le-2811-ad02/edit';
+import {le2811Ad03} from './le-2811-ad03/edit';
+import {le2811Ad04} from './le-2811-ad04/edit';
+import {le2811Ad06} from './le-2811-ad06/edit';
+import {le2811Ad07} from './le-2811-ad07/edit';
+import {li271104} from './li-2711-04/edit';
+import {li271105} from './li-2711-05/edit';
+import {li271106} from './li-2711-06/edit';
+import {lo27111} from './lo-2711-1/edit';
+import {lo27112} from './lo-2711-2/edit';
+import {lo27113} from './lo-2711-3/edit';
+import {lo28111} from './lo-2811-1/edit';
+import {lo28112} from './lo-2811-2/edit';
+import {lo28115} from './lo-2811-5/edit';
+import {v2411Ad01} from './v2411-ad01/edit';
+import {v2411Ad021} from './v2411-ad02-1/edit';
+import {v2411Ad022} from './v2411-ad02-2/edit';
+import {v2411Ad03} from './v2411-ad03/edit';
+import {v2411Ad04} from './v2411-ad04/edit';
+import {v2411Ad05} from './v2411-ad05/edit';
+import {v2611Ad01} from './v2611-ad01/edit';
+import {v2611Ad02} from './v2611-ad02/edit';
+import {v2611Ad03} from './v2611-ad03/edit';
+import {v2611Ad05} from './v2611-ad05/edit';
 
 // Cada projeto novo entra aqui. O nome vira o id da composição no Studio e no render.
 export const projetos: Record<string, Edit> = {
@@ -756,4 +789,37 @@ export const projetos: Record<string, Edit> = {
 	'v2211-ad06': v2211Ad06,
 	'v2211-ad07': v2211Ad07,
 	'edicao-simples-2911-0110': edicaoSimples29110110,
+	'fe-2311-ad01': fe2311Ad01,
+	'fe-2311-ad02': fe2311Ad02,
+	'fe-2311-ad03': fe2311Ad03,
+	'le-2311-ad06': le2311Ad06,
+	'le-2311-ad07': le2311Ad07,
+	'le-2711-ad01': le2711Ad01,
+	'le-2711-ad02': le2711Ad02,
+	'le-2711-ad03': le2711Ad03,
+	'le-2711-ad05': le2711Ad05,
+	'le-2811-ad02': le2811Ad02,
+	'le-2811-ad03': le2811Ad03,
+	'le-2811-ad04': le2811Ad04,
+	'le-2811-ad06': le2811Ad06,
+	'le-2811-ad07': le2811Ad07,
+	'li-2711-04': li271104,
+	'li-2711-05': li271105,
+	'li-2711-06': li271106,
+	'lo-2711-1': lo27111,
+	'lo-2711-2': lo27112,
+	'lo-2711-3': lo27113,
+	'lo-2811-1': lo28111,
+	'lo-2811-2': lo28112,
+	'lo-2811-5': lo28115,
+	'v2411-ad01': v2411Ad01,
+	'v2411-ad02-1': v2411Ad021,
+	'v2411-ad02-2': v2411Ad022,
+	'v2411-ad03': v2411Ad03,
+	'v2411-ad04': v2411Ad04,
+	'v2411-ad05': v2411Ad05,
+	'v2611-ad01': v2611Ad01,
+	'v2611-ad02': v2611Ad02,
+	'v2611-ad03': v2611Ad03,
+	'v2611-ad05': v2611Ad05,
 };
