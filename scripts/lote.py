@@ -110,7 +110,12 @@ def converter(p):
     hdr = tr in ('arib-std-b67', 'smpte2084')
     if not ok or hdr:
         if not os.path.exists(f'{d}/bruto-original.mov'): os.replace(f, f'{d}/bruto-original.mov')
-        vf = ('fps=30,zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p'
+        # Celular de taxa variável (47 fps no r_frame_rate, ~30 de verdade) grava os tempos dos quadros tremidos numa grade de
+        # 1/48 s. O fps=30 direto escolhia pelo tempo e jogava fora ~25% dos quadros (repetindo outros): imagem travando nos
+        # finais da Letícia e da Lívia (lotes 29/11). Aqui cada quadro ganha tempo igual (duração / nº de quadros) e nenhum se perde.
+        n, dur = probe(f'{d}/bruto-original.mov', 'nb_frames,duration')[:2]
+        passo = f'setpts=N*{float(dur) / int(n):.9f}/TB,' if n.isdigit() and int(n) > 0 and not ok else ''
+        vf = passo + ('fps=30,zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p'
               if hdr else 'fps=30,format=yuv420p')
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{d}/bruto-original.mov', '-vf', vf, '-c:v', 'h264_nvenc', '-preset', 'p4', '-cq', '19',
                         '-g', '15', '-bf', '0', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', f'{d}/bruto.tmp.mp4'], check=True)
