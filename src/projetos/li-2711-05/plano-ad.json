@@ -1,5 +1,5 @@
 {
- "_roteiro": "Livia: 27/11 AD 05 - Rejuvex (ela mostra o produto no fim: sem B-roll); sem headline; foto do medico (Captura de tela) no topo na 1a frase; sem tomada errada",
+ "_roteiro": "Livia: 27/11 AD 05 - Rejuvex (ela mostra o produto no fim: sem B-roll); sem headline; foto do medico (Captura de tela) pequena no canto (01/12) na 1a frase; sem tomada errada",
  "_copy": "Copy: Quase dei um beijo nesse médico aqui, amor, porque se não fosse por ele, eu não tinha descoberto o que estava faltando pra minha pele. Esses pés de galinha aqui, ó, e esse bigode chinês que tava começando a aparecer e eu já não conseguia mais esconder. Fala sério, amiga, essas marquinhas têm um poder de envelhecer a gente uns 10 anos. Pele mole, com aspecto de mexerica velha, e até o olho parecendo que tá caindo. E eu já tinha tentado de tudo: creme caro, rosa mosqueta, óleo de não sei o quê que me indicaram, e pra mim isso aí foi só perda de tempo. Depois que eu vi esse médico falando que isso não é falta de cuidado, é falta de nutrição ultra concentrada, porque esses sinais não começam na superfície, começam de dentro das células, e que com o tempo a produção de colágeno cai e o ácido hialurônico vai sumindo. Ele falou de colágeno hidrolisado, ácido hialurônico, resveratrol e outros ativos pro rosto, pro pescoço, pro colo. É, amiga, mas quando eu fui atrás de comprar os ativos que ele tinha falado de forma separada, eu ia gastar era uma fortuna, sem dizer que eu ia ter que passar o dia todinho tomando cápsula disso, cápsula daquilo. Aí também não dava, né? Mas foi depois de muito pesquisar, amiga, que eu encontrei esse meu grande amigo e aliado, esse aqui, ó: o Rejuvex Ultra, da Life In. Não é que ele reúne colágeno hidrolisado, ácido hialurônico, resveratrol, biotina e retinol tudo numa cápsula só? São só 2 cápsulas depois do café da manhã. E ainda tem a biotina, que cuida do cabelo e das unhas também. Pra te falar a verdade, eu fiquei desconfiada sim, porque quando eu vi até o precinho dele. Mas quando eu vi vários relatos de várias pessoas que usam, com resultados até melhores do que os meus, foi que eu tive coragem de pegar o meu pra testar. Mas eu já sabia que coisa boa assim, amiga, não ia durar muito tempo, né? O estoque não tá dando conta, já peguei o meu, peguei mais 3 unidades numa promoção. Se tiver um link aqui abaixo aparecendo, amiga, clica, corre pegando o teu antes que o estoque acabe e tu fique sem.",
  "split": [],
  "fotos": [
@@ -7,7 +7,13 @@
    "de": 0,
    "ate": 3.24,
    "img": "public/projetos/li-2711-05/foto-medico.png",
-   "modo": "topo"
+   "modo": "canto",
+   "box": [
+    40,
+    300,
+    330,
+    440
+   ]
   }
  ],
  "produto": [],
