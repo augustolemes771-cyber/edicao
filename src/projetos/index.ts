@@ -196,4 +196,5 @@ import {v2811Ad06} from './v2811-ad06/edit';
 import {v2811Ad07} from './v2811-ad07/edit';
 import {v3011Ad01} from './v3011-ad01/edit';
 import {v3011Ad02} from './v3011-ad02/edit';
+import {edicaoSimples01121614} from './edicao-simples-0112-1614/edit';
 import {v1611Ad02} from './v1611-ad02/edi
