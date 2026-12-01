@@ -4,12 +4,24 @@
  "split": [],
  "fotos": [],
  "produto": [
-  {"de": 7.3, "ate": 16.3, "img": "projetos/fe-2611-ad03/creatina-soldiers.jpg", "modo": "topo"},
-  {"de": 41.8, "ate": 60, "img": "projetos/fe-2611-ad03/creatina-soldiers.jpg", "modo": "topo"}
+  {
+   "de": 7.3,
+   "ate": 16.3,
+   "img": "public/projetos/fe-2611-ad03/creatina-soldiers.jpg",
+   "modo": "topo"
+  },
+  {
+   "de": 41.8,
+   "ate": 60,
+   "img": "public/projetos/fe-2611-ad03/creatina-soldiers.jpg",
+   "modo": "topo"
+  }
  ],
  "headline": null,
  "semLegenda": true,
  "legenda": "meio",
  "estiloLegenda": "vermelho",
- "cortar": []
+ "cortar": [],
+ "rostoY": 870,
+ "olhosY": 798
 }
