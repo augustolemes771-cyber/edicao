@@ -185,4 +185,15 @@ import {li281105} from './li-2811-05/edit';
 import {li281106} from './li-2811-06/edit';
 import {li291107} from './li-2911-07/edit';
 import {v2611Ad04} from './v2611-ad04/edit';
+import {v2611Ad06} from './v2611-ad06/edit';
+import {v2611Ad07} from './v2611-ad07/edit';
+import {v2811Ad01} from './v2811-ad01/edit';
+import {v2811Ad02} from './v2811-ad02/edit';
+import {v2811Ad03} from './v2811-ad03/edit';
+import {v2811Ad04} from './v2811-ad04/edit';
+import {v2811Ad05} from './v2811-ad05/edit';
+import {v2811Ad06} from './v2811-ad06/edit';
+import {v2811Ad07} from './v2811-ad07/edit';
+import {v3011Ad01} from './v3011-ad01/edit';
+import {v3011Ad02} from './v3011-ad02/edit';
 import {v1611Ad02} from './v1611-ad02/edi
