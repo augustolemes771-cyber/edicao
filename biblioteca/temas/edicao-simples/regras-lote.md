@@ -16,8 +16,11 @@ Cada agente edita os SEUS vídeos do começo ao fim e só escreve nos arquivos d
    qualquer parte = sem B-roll. Confira por quadros do bruto na fala do produto e no fim. O frasco conta-gotas rosa é o Composto Meno.
    Fotos: `.painel/mcf/ref/` ou o Drive `G:/.shortcut-targets-by-id/1wd5aD4PLLcLaBC4yBvvauHS2cM1YVbW0/CONTAS(FELIPE EDITAR)/PRODUTOS`
    (copie para `public/projetos/<p>/`). Sem foto em lugar nenhum: link de produto do roteiro (TikTok Shop) ou loja oficial; avise.
-5. Palavras proibidas que o roteiro mandar mutar (ex.: "retenção", "pochete") → `mutar`, medindo no bruto (`mudosBruto`).
-6. Whisper erra nomes: Regivex/Reguex = Rejuvex, Monjarin/Monjair = Mounjarin, piscílio = psyllium, Alasfit/AOSFIT = Always Fit,
+5. **Tela dividida só quando o roteiro diz "tela dividida" ou a ref mostra** (correção de 01/12). "Coloca essa foto aqui" sem dizer
+   tela dividida = foto PEQUENA flutuando no canto, como na ref (ref ssstik.io_1795698022902 "Ainda bem que ELE falou isso": foto do
+   médico pequena no canto de cima à esquerda) → `fotos` com `"modo": "canto", "box": [40, 300, 330, 440]`. Na dúvida, veja a ref.
+6. Palavras proibidas que o roteiro mandar mutar (ex.: "retenção", "pochete") → `mutar`, medindo no bruto (`mudosBruto`).
+7. Whisper erra nomes: Regivex/Reguex = Rejuvex, Monjarin/Monjair = Mounjarin, piscílio = psyllium, Alasfit/AOSFIT = Always Fit,
    Sofit/Solfit = Soufit, Soudier = Soldiers, "composto menu/menor" = Composto Meno, Covita = Covitta, Alivio Life = Alivo Life.
    O Whisper também inventa "Legenda por Sônia Ruberti" no fim (cortar) e espalha palavras em silêncio longo (retemporizar pela energia).
 
@@ -50,9 +53,16 @@ Cada agente edita os SEUS vídeos do começo ao fim e só escreve nos arquivos d
 9. Relatório final (curto): projeto, AD casado, o que o roteiro pedia e o que foi feito, cortes de tomada errada, pendências/avisos.
 
 ## Formatos especiais já resolvidos (copie a solução, não reinvente)
-- **Duplas / 2 personagens** (pergunta e resposta, ref ssstik.io_1795281074632): `entrada/lote2711/duplas27.py` (config
-  `duplas-<p>.json`), máscara RVM (`scripts/mascara_rvm.py`, venv `~/.cache/edicao/venv-recorte`). Recortada do tamanho real,
-  congelada enquanto a outra responde, espelhada se precisar. Respostas marcadas pela energia, não pelo Whisper.
+- **Duplas / 2 personagens** (ref ssstik.io_1795437802040 ou 1795281074632; regras do usuário de 01/12, valem sobre o duplas27):
+  `python scripts/duplas-lado.py <config>` (modelo: `entrada/correcao0112/lo-2311-1.json` e `v2211-ad07.json`; leia o cabeçalho do
+  script). É uma CONVERSA: as duas LADO A LADO, o mais perto possível SEM uma cobrir a outra (nem a mão); recorte no lugar em que foi
+  gravado (sem espelhar), ou empurrado para fora da tela até sobrar a cabeça ao lado (`recorte.x`, ou `x` por par); se as duas foram
+  gravadas no centro, ampliar o fundo (`fundo` 1,2x + crop). NINGUÉM CONGELA: quem responde roda o trecho CONTÍNUO logo antes da
+  própria fala (`idleR` [[a, ra]], terminando onde a resposta começa), quem perguntou continua rodando depois da pergunta (`idleQ`
+  [[qb, b]], calada e no lugar). Nada de vai-e-volta nem pedaço de outro momento (parece looping); se faltar, fica até 1,7x lento.
+  Uma fala depois da outra, sem sobrepor. Perguntas e respostas medidas pela ENERGIA (silencedetect), conferidas com whisper-cli na
+  janela. Máscara RVM só do trecho de quem pergunta (`public/projetos/mk-<p>/bruto.mov` = trecho do original; `mascaraDe` = início).
+  Confira com `--still T` em vários momentos. Depois: transcrever o bruto novo, gancho = `duplas-gancho.json`, `manter` [0, gancho].
 - **Ronco/som na pausa** ("ronca assim?"): `entrada/lote2711/ronco.py <p>` mede a pausa; som com `sons` + `manter`. Sem pausa gravada:
   abrir 2,8 s de imagem congelada (guardar `bruto-sem-pausa.mov`, empurrar a transcrição).
 - **Vídeo de fundo com a criadora no canto**: `fundo` + `scripts/mascara.py`; fundo roda até acabar com o áudio dele; legenda sobe
