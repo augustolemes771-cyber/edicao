@@ -340,6 +340,11 @@
   "endMs": 20320
  },
  {
+  "text": " Tem",
+  "startMs": 20510,
+  "endMs": 20680
+ },
+ {
   "text": " gente",
   "startMs": 20680,
   "endMs": 20760,
@@ -599,13 +604,6 @@
   "confidence": 0.992314
  },
  {
-  "text": " Então",
-  "startMs": 31920,
-  "endMs": 32130,
-  "timestampMs": null,
-  "confidence": 0.999969
- },
- {
   "text": " Então,",
   "startMs": 31960,
   "endMs": 32254
@@ -729,6 +727,16 @@
   "text": " só.",
   "startMs": 38904,
   "endMs": 39160
+ },
+ {
+  "text": " E",
+  "startMs": 39320,
+  "endMs": 39330
+ },
+ {
+  "text": " na",
+  "startMs": 39325,
+  "endMs": 39330
  },
  {
   "text": " verdade",
@@ -1513,47 +1521,5 @@
   "endMs": 77900,
   "timestampMs": null,
   "confidence": 0.988174
- },
- {
-  "text": " E",
-  "startMs": 79840,
-  "endMs": 79850,
-  "timestampMs": null,
-  "confidence": 0.603531
- },
- {
-  "text": " aí",
-  "startMs": 79850,
-  "endMs": 79880,
-  "timestampMs": null,
-  "confidence": 1
- },
- {
-  "text": " Legenda",
-  "startMs": 79880,
-  "endMs": 81900,
-  "timestampMs": null,
-  "confidence": 0.237051
- },
- {
-  "text": " por",
-  "startMs": 81900,
-  "endMs": 81900,
-  "timestampMs": null,
-  "confidence": 0.583834
- },
- {
-  "text": " Sônia",
-  "startMs": 81900,
-  "endMs": 81900,
-  "timestampMs": null,
-  "confidence": 0.956027
- },
- {
-  "text": " Ruberti",
-  "startMs": 81900,
-  "endMs": 109860,
-  "timestampMs": null,
-  "confidence": 0.998377
  }
 ]
