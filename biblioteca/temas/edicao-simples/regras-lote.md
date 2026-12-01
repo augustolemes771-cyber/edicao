@@ -53,6 +53,10 @@ Cada agente edita os SEUS vídeos do começo ao fim e só escreve nos arquivos d
 9. Relatório final (curto): projeto, AD casado, o que o roteiro pedia e o que foi feito, cortes de tomada errada, pendências/avisos.
 
 ## Formatos especiais já resolvidos (copie a solução, não reinvente)
+- **2 personagens em TELA CHEIA, takes alternados** (CORREÇÃO DO USUÁRIO 01/12, Fernanda 23/11 AD 04, ref ssstik.io_1795524574041):
+  quando o EDITOR diz "pode ocupar toda a tela", "2 personagens em tela cheia mas takes diferentes" ou a ref corta de uma para a
+  outra, NÃO use duplas-lado: monte o bruto com trims do original na ordem da conversa (pergunta → resposta → ...), cada fala em
+  tela cheia, sem recorte e sem espera (lado a lado com falas gravadas emendadas congela a imagem). Leia o EDITOR e veja a ref antes.
 - **Duplas / 2 personagens** (ref ssstik.io_1795437802040 ou 1795281074632; regras do usuário de 01/12, valem sobre o duplas27):
   `python scripts/duplas-lado.py <config>` (modelo: `entrada/correcao0112/lo-2311-1.json` e `v2211-ad07.json`; leia o cabeçalho do
   script). É uma CONVERSA: as duas LADO A LADO, o mais perto possível SEM uma cobrir a outra (nem a mão); recorte no lugar em que foi
