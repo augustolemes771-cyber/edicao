@@ -4,12 +4,36 @@
  "split": [],
  "fotos": [],
  "produto": [
-  {"de": 65.4, "ate": 74.5, "img": ".painel/mcf/ref/mounjarin-psyllium.webp", "modo": "topo"},
-  {"de": 101.7, "ate": 110.5, "img": ".painel/mcf/ref/mounjarin-psyllium.webp", "modo": "topo"}
+  {
+   "de": 65.4,
+   "ate": 74.5,
+   "img": ".painel/mcf/ref/mounjarin-psyllium.webp",
+   "modo": "topo"
+  },
+  {
+   "de": 101.7,
+   "ate": 110.5,
+   "img": ".painel/mcf/ref/mounjarin-psyllium.webp",
+   "modo": "topo"
+  }
  ],
  "headline": null,
  "legenda": "meio",
  "estiloLegenda": "vermelho",
- "mudosBruto": [[1.03, 1.31]],
- "sons": [{"de": 1.03, "arquivo": "public/projetos/li-2811-05/piii.wav", "dur": 0.25, "volume": 1.0}]
+ "mudosBruto": [
+  [
+   1.03,
+   1.31
+  ]
+ ],
+ "sons": [
+  {
+   "de": 1.03,
+   "arquivo": "public/projetos/li-2811-05/piii.wav",
+   "dur": 0.25,
+   "volume": 1.0
+  }
+ ],
+ "rostoY": 953,
+ "olhosY": 887
 }
