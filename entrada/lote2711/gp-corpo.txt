@@ -1,0 +1,17 @@
+# ---------------- Lote 27/11 (CONTAS(FELIPE EDITAR)): Fernanda 21/11 AD 04-07 e 22/11 AD 01-07, Lorena 24.11 1-4, Vanessa 22/11 AD 04-07
+def RONCO(p):
+    """manter + som do ronco medidos por entrada/lote2711/ronco.py (pausa real depois de "ronca assim?")."""
+    r = json.load(open(f'src/projetos/{p}/ronco.json'))
+    return dict(manter=r['manter'], sons=[{'de': r['som'], 'arquivo': RON, 'dur': min(2.6, r['pausa']), 'volume': 1.0}])
+KW[ALV] = 'aliv|life'
+FE = 'Fernanda - Roteiros: '
+ad('fe-2111-ad04', FE + '21/11 AD 04 - Mounjar Natural' + SEM + '; som do ronco da ref na pausa depois de "ronca assim?" (pausa medida pela energia, palavras retemporizadas)', MJN, **RONCO('fe-2111-ad04'))
+ad('fe-2111-ad05', FE + '21/11 AD 05 - Complexo B Revita' + SEM, REV)
+ad('fe-2111-ad06', FE + '21/11 AD 06 - Super Fibras Soufit' + SEM + '; foto do começo da ref no topo na 1ª frase (roteiro)', SFB)
+if 'fe-2111-ad06' in P: P['fe-2111-ad06']['fotos'] = [{'de': 0, 'ate': round(ini('fe-2111-ad06', 'Se você tem esse volume') - 0.05, 2), 'img': BARRIGA, 'modo': 'topo'}]
+ad('fe-2111-ad07', FE + '21/11 AD 07 - Creatina Soldiers: tela dividida com o vídeo da ref ssstik.io_1795126299776 em cima, sem o áudio dele (roteiro); sem B-roll (roteiro não pede)', None,
+   split=[{'de': 0, 'ate': 9999, 'video': TOPO7, 'inicio': 0, 'loop': True}])
+ad('fe-2211-ad01', FE + '22/11 AD 01 - Rejuvex' + SEM, REJ)
+ad('fe-2211-ad02', FE + '22/11 AD 02 - Rejuvex' + SEM, REJ)
+ad('fe-2211-ad03', FE + '22/11 AD 03 - Rejuvex' + SEM, REJ)
+ad('fe-2211-ad04', FE + '22/11 AD 04 - Alivo Life' + SEM, ALV)

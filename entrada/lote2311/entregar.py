@@ -1,10 +1,12 @@
-# Entrega do lote 23/11 (regra de 19/11): augusto/<lote>/<Criadora>/<nome do final>/ com o final + o ORIGINAL da criadora;
-# NÃO cria nem usa <Criadora>/EDITADOS (regra de 24/11): a pasta de origem fica onde está. Tudo pelo atalho de CONTAS(FELIPE EDITAR) no Drive do PC.
+# Entrega (regra de 29/11, vale mais que augusto/): CONTAS A POSTAR(ttk)/<Criadora>/videos prontos/<nome do final>/
+# com o final + o ORIGINAL da criadora (movido da origem), sem pasta de lote (scripts/entrega.py acha a pasta da criadora).
+# NÃO cria nem usa <Criadora>/EDITADOS (regra de 24/11). Denner não é criador: não entra.
+# Modelo para os próximos lotes: copiar, trocar a tabela E e o L.
 # Uso (na raiz do projeto): python entrada/lote2311/entregar.py [--seco] [projeto ...]
 import os, shutil, sys
-RAIZ = 'G:/.shortcut-targets-by-id/1wd5aD4PLLcLaBC4yBvvauHS2cM1YVbW0/CONTAS(FELIPE EDITAR)'
+sys.path.insert(0, 'scripts')
+from entrega import ORIGEM as RAIZ, pasta_final
 L = 'entrada/lote2311'
-lote = open(f'{L}/pasta-drive.txt', encoding='utf8').read().strip()
 seco = '--seco' in sys.argv
 so = [a for a in sys.argv[1:] if not a.startswith('--')]
 LA = RAIZ + '/LARISSA/comprasdalari'
@@ -44,7 +46,7 @@ for p, arq in [('le-1711-ad01', '17 11 ad 01 video-20261123-0942.mp4'), ('le-171
 for p, (cri, nome, origs, _) in E.items():
     if so and p not in so: continue
     final = f'out/{p}-final.mp4'
-    dest = os.path.join(RAIZ, 'augusto', lote, cri, nome)
+    dest = pasta_final(cri, nome, criar=False)
     print(p, '->', dest)
     if not os.path.exists(final): print('   FALTA o final'); continue
     falta = [o for o in origs if not os.path.exists(o)]

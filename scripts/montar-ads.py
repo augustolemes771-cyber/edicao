@@ -236,6 +236,8 @@ def POS(a, b):
     else:
         y = Y_MEIO if altura(a, b) == Y_MEIO else _y_atual[0]
     return '{\\pos(540,%d)}' % y
+# "semLegenda": roteiro pede "sem legendas" (Lorena 24.11, lote 27/11): não desenha a legenda; seta e o resto seguem.
+if plano.get('semLegenda'): grupos = []
 for gi, g in enumerate(grupos):
     _y_atual[0] = _ys[gi]
     fim_g = editado(grupos[gi + 1][0]['a']) if gi + 1 < len(grupos) else editado(g[-1]['b']) + 0.3
@@ -273,7 +275,14 @@ while t < total:
     t += 0.4; up = not up
 # Plano do roteiro (src/projetos/<p>/plano-ad.json): tela dividida, fotos, produto, caixinha de pergunta. Tempos no vídeo bruto.
 hl = plano.get('headline')
-if hl and hl.get('texto'):
+if hl and hl.get('linhas'):
+    # Headline "tiktok" (ref ssstik.io_1795633314842, lote 27/11): linhas brancas em tarja preta; a última em tarja amarela, texto preto.
+    a, b = editado(hl.get('de', 0)), editado(hl.get('ate', 5))
+    yh = hl.get('y', 380)
+    for k_, lin in enumerate(hl['linhas']):
+        st = 'HlAmarela' if k_ == len(hl['linhas']) - 1 else 'HlPreta'
+        ev.append(f'Dialogue: 2,{ts(a)},{ts(b)},{st},,0,0,0,,{{\\pos(540,{yh + k_ * 92})}}{lin}')
+elif hl and hl.get('texto'):
     a, b = editado(hl.get('de', 0)), editado(hl.get('ate', 5))
     # Caixinha de pergunta (sticker do TikTok/Instagram): faixa de cima colorida e caixa branca com a pergunta em preto.
     yh = hl.get('y', 330)
@@ -293,6 +302,8 @@ Style: Verm,Anton,66,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100
 Style: VermCaixa,Anton,66,&H003A20E8,&H003A20E8,&H003A20E8,&H00000000,0,0,0,0,100,100,1,0,1,13,0,5,110,110,0,1
 Style: Seta,Arial,10,&H00168CFF,&H00168CFF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,5,0,7,0,0,0,1
 Style: Caixa,Arial,58,&H00111111,&H00111111,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,3,34,0,5,90,90,0,1
+Style: HlPreta,Arial,62,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,3,16,0,5,60,60,0,1
+Style: HlAmarela,Arial,62,&H00000000,&H00000000,&H0000D8F5,&H00000000,0,0,0,0,100,100,0,0,3,16,0,5,60,60,0,1
 Style: CaixaTopo,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00573DF0,&H00000000,-1,0,0,0,100,100,0,0,3,26,0,5,90,90,0,1
 
 [Events]
