@@ -8,13 +8,14 @@
  "split": [
   {
    "de": 0,
-   "ate": 30.8,
+   "ate": 22.33,
    "video": "public/projetos/v2811-ad07/ref-cartoon.mp4"
   },
   {
-   "de": 30.8,
+   "de": 30.9,
    "ate": 41.0,
-   "video": "public/projetos/v2811-ad07/ref-cariani.mp4"
+   "video": "public/projetos/v2811-ad07/ref-cariani.mp4",
+   "inicio": 0.233
   }
  ],
  "produto": [],
@@ -30,5 +31,22 @@
  ],
  "cortar": [],
  "rostoY": 683,
- "olhosY": 637
+ "olhosY": 637,
+ "sons": [
+  {
+   "de": 5.12,
+   "arquivo": "public/projetos/v2811-ad07/ref-ad07.mp4",
+   "inicio": 4.585,
+   "dur": 9.98,
+   "volume": 1.0
+  },
+  {
+   "de": 30.9,
+   "arquivo": "public/projetos/v2811-ad07/ref-ad07.mp4",
+   "inicio": 38.233,
+   "dur": 10.0,
+   "volume": 1.0
+  }
+ ],
+ "_reedicao0212": "02/12: desenho sai em 22.33 (inicio da fala, RMS 22.40); som do desenho e do Cariani vem da ref-ad07.mp4 (os recortes nao tem audio); Cariani entra em 0.233 (frame 7, tela cheia); palavras 'Eu sei que pode parecer loucura' reposicionadas em 22.38-24.0."
 }
