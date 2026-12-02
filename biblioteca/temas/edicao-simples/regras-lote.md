@@ -27,6 +27,10 @@ Cada agente edita os SEUS vídeos do começo ao fim e só escreve nos arquivos d
    Depois de rodar, leia `src/projetos/<p>/nomes-suspeitas.txt`: JUNTOU (2 palavras viraram 1 pela copy) e SUSPEITA (palavra fora
    da copy parecida com uma dela, ex.: plantar/plantago, retinal/retinol): confira só essas na legenda; corrija na transcrição.
    O Whisper também inventa "Legenda por Sônia Ruberti" no fim (cortar) e espalha palavras em silêncio longo (retemporizar pela energia).
+   O transcrever.mjs avisa `palavra suspeita de alucinação` (confiança < 0,2, < 0,2 s, dentro de pausa): confira e corte. VAD Silero
+   (`COM_VAD=1 node scripts/transcrever.mjs ...`, 02/12) melhora o tempo das palavras (al-1611-ad04: 27% → 7% com erro > 0,4 s) mas NÃO é
+   padrão: engoliu tomadas repetidas (al-1611-ad03, al-1311-ad03) e não elimina palavra adiantada (al-1511-ad02 ficou com 27%). Ligue só
+   para retemporizar a legenda de um bruto SEM tomada errada; a conferência da tomada continua no ads-literal (sem VAD) e na janela.
 8. **Marca = a que a criadora FALA** (02/12): a pasta do Drive pode ter a marca errada (Aline 16/11 AD 04 "Soldiers", ela diz Soufit).
    A ficha traz `MARCA (copy) ... | PASTA/TÍTULO ...` e `<-- DIVERGE` quando não batem: o B-roll segue a fala. Foto oficial e notas de
    cada marca (white-label AME SSE = Nação Verde, frasco rosa = Composto Meno): `biblioteca/temas/edicao-simples/marcas.json`.
@@ -53,8 +57,12 @@ Cada agente edita os SEUS vídeos do começo ao fim e só escreve nos arquivos d
 2. O `lote.py adiantar` (depois do casar) já gerou `literal.json`, `silencios.json` e `rosto.json` (menos nos projetos de 2 personagens/partes).
    Rode `python scripts/ads-literal.py <p>` normalmente (agora é instantâneo, lê o literal.json) e LEIA as suspeitas; refaça o literal com
    `--refazer` só se trocar o bruto. `python scripts/ads-literal.py <p>` → repetições/palavras cortadas com tempo NO BRUTO (transcrição ao pé da letra). Confira cada
-   suspeita (ouvindo pela energia ou recortando a janela) e ponha a tomada errada em `cortar` [[a, b], ...] (do início da frase errada
-   ao início da frase do recomeço). Acentos aparecem quebrados nesse arquivo: normal.
+   suspeita (ouvindo pela energia ou com `python scripts/whisper-janela.py <p> A B`) e ponha a tomada errada em `cortar` [[a, b], ...]
+   (do início da frase errada ao início da frase do recomeço). Acentos aparecem quebrados nesse arquivo: normal.
+   **Conferir fala numa janela do bruto = `python scripts/whisper-janela.py <p> A B`** (02/12): tempos JÁ ABSOLUTOS no bruto (não somar
+   offset à mão), ~1 s por janela (servidor persistente, sobe sozinho), cache; prefira janelas ≤ 30 s. Nunca mais `ffmpeg -ss` +
+   `whisper-cli` improvisado. Se precisar mesmo de um whisper-cli à mão: `python scripts/vaga.py whisper -- <whisper-cli ...>` (fila de
+   3 vagas entre todos os agentes; "esperando vaga do whisper" é normal, não mate o processo).
 3. Folha de quadros para ver se ela mostra o produto:
    `ffmpeg -v error -y -i public/projetos/<p>/bruto.mov -vf "fps=1/3,scale=160:-1,tile=8x4" -frames:v 1 out/<p>-folha.jpg` e leia a imagem.
 4. Escreva `src/projetos/<p>/plano-ad.json` (mantenha `rostoY`/`olhosY` se já existirem). Campos (tempos no BRUTO, em segundos):
@@ -102,8 +110,8 @@ Cada agente edita os SEUS vídeos do começo ao fim e só escreve nos arquivos d
   gravadas no centro, ampliar o fundo (`fundo` 1,2x + crop). NINGUÉM CONGELA: quem responde roda o trecho CONTÍNUO logo antes da
   própria fala (`idleR` [[a, ra]], terminando onde a resposta começa), quem perguntou continua rodando depois da pergunta (`idleQ`
   [[qb, b]], calada e no lugar). Nada de vai-e-volta nem pedaço de outro momento (parece looping); se faltar, fica até 1,7x lento.
-  Uma fala depois da outra, sem sobrepor. Perguntas e respostas medidas pela ENERGIA (silencedetect), conferidas com whisper-cli na
-  janela. Máscara RVM só do trecho de quem pergunta (`public/projetos/mk-<p>/bruto.mov` = trecho do original; `mascaraDe` = início).
+  Uma fala depois da outra, sem sobrepor. Perguntas e respostas medidas pela ENERGIA (silencedetect), conferidas com
+  `python scripts/whisper-janela.py <p> A B` (tempo já absoluto). Máscara RVM só do trecho de quem pergunta (`public/projetos/mk-<p>/bruto.mov` = trecho do original; `mascaraDe` = início).
   Confira com `--still T` em vários momentos. Depois: transcrever o bruto novo, gancho = `duplas-gancho.json`, `manter` [0, gancho].
   Recorte do TAMANHO REAL da outra (escala 1.0, medir o rosto nas duas cenas; 0,8 ficou "muito pequena", correção de 24/11). Se a mão
   de quem pergunta passa por cima de quem responde, quem responde fica NA FRENTE (oclusão da Lívia 05/06); antes, confira de quem é a mão.
