@@ -1,0 +1,53 @@
+copiado fe-2311-ad05
+copiado fe-2311-ad04
+copiado fe-2611-ad01
+copiado fe-2611-ad02
+copiado fe-2611-ad03
+copiado li-2811-03
+copiado li-2811-02
+copiado li-2811-01
+copiado li-2811-04
+copiado v2611-ad04
+copiado li-2911-07
+copiado li-2811-06
+copiado v2811-ad03
+copiado v2811-ad02
+copiado v2611-ad07
+copiado v2811-ad01
+copiado v2611-ad06
+copiado v2811-ad05
+copiado v2811-ad07
+copiado li-2811-05
+copiado v2811-ad06
+copiado v2811-ad04
+copiado v3011-ad02
+copiado v3011-ad01
+roteiro Vanessa Aranha 0
+roteiro LIVIA 0
+roteiro LIVIA 1
+roteiro Fernanda 0
+Traceback (most recent call last):
+  File "C:\Users\vanus\edicao-painel\scripts\lote.py", line 248, in <module>
+    {'listar': listar, 'copiar': copiar, 'preparar': preparar, 'roteiros': roteiros, 'casar': casar, 'tudo': tudo, 'entregar': entregar}.get(
+  File "C:\Users\vanus\edicao-painel\scripts\lote.py", line 130, in preparar
+    with ThreadPoolExecutor(4) as ex: list(ex.map(converter, ps))
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vanus\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vanus\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vanus\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vanus\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\vanus\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vanus\edicao-painel\scripts\lote.py", line 109, in converter
+    ok = abs(eval(r) - eval(a)) < 0.05 and abs(eval(r) - 30) < 0.05
+             ^^^^^^^
+  File "<string>", line 1, in <module>
+NameError: name 'bt709' is not defined

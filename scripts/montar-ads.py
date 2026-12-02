@@ -343,9 +343,11 @@ def caixa(v, s):
     c = CAIXAS.get(os.path.splitext(os.path.basename(v))[0])
     if not c: return None
     return c[min(c, key=lambda k: abs(k - float(s)))]
-def quadro(spec, crop=None, tam=(1080, 960)):
+def quadro(spec, crop=None, tam=(1080, 960), encher=False):
     png = f'out/ass/img/{proj}-{len(camadas)}.png'
     esc = f'scale={tam[0]}:{tam[1]}:force_original_aspect_ratio=decrease,pad={tam[0]}:{tam[1]}:(ow-iw)/2:(oh-ih)/2:white'
+    if encher:  # "canto": a foto enche a caixinha (corta as sobras), sem faixa branca
+        esc = f'scale={tam[0]}:{tam[1]}:force_original_aspect_ratio=increase,crop={tam[0]}:{tam[1]}'
     if '@' in spec:
         v, s = spec.rsplit('@', 1)
         cx = caixa(v, s)
@@ -369,6 +371,8 @@ for p_ in plano.get('produto', []):
     itens.append(('img', p_.get('img', prod_png), p_['de'], p_['ate'], p_.get('modo', 'topo'), 0, False, p_.get('crop'), None, p_.get('box')))
 # Ordem: split por baixo, fotos e produto por cima.
 # "caixa": foto numa posição exata do quadro final (box = [x, y, largura, altura] em 1080x1920), sem dividir a tela.
+# "canto" (correção do usuário 01/12, ref "Ainda bem que ELE falou isso"): igual à caixa, foto PEQUENA flutuando (ex.: box
+# [40, 300, 330, 440] no canto de cima à esquerda), mas a legenda não muda de altura. Use quando o roteiro só diz "coloca essa foto".
 auds = []
 for tipo, arq, de, ate, modo, ini, loop, crop, ln, box in itens:
     a, b = editado(max(0, de)), editado(min(dur, ate))
@@ -377,16 +381,16 @@ for tipo, arq, de, ate, modo, ini, loop, crop, ln, box in itens:
     if b - a < 0.1: continue
     n = len(camadas) + 1
     if box == 'audio': auds.append((n, a, b, 'troca', 1.0)); box = None
-    W_, H_ = (1080, 960) if modo == 'topo' else (box[2], box[3]) if modo == 'caixa' else (1080, 1920)
+    W_, H_ = (1080, 960) if modo == 'topo' else (box[2], box[3]) if modo in ('caixa', 'canto') else (1080, 1920)
     if tipo == 'img':
-        entradas += ['-loop', '1', '-t', f'{b - a + 0.1:.2f}', '-i', quadro(arq, crop, (W_, H_))]
+        entradas += ['-loop', '1', '-t', f'{b - a + 0.1:.2f}', '-i', quadro(arq, crop, (W_, H_), encher=(modo == 'canto'))]
     else:
         entradas += (['-stream_loop', '-1'] if loop else []) + ['-ss', str(ini), '-t', f'{(ln if ln else b - a) + 0.1:.2f}', '-i', arq]
     tr = TOPO_REF.get(os.path.splitext(os.path.basename(arq))[0]) if tipo == 'video' else None
     cr = f'crop={crop},' if (crop and tipo == 'video') else (f'crop={tr[0]}:{tr[1]}:{tr[2]}:{tr[3]},' if tr else '')
     # Trecho curto da referência (len) repetido até cobrir o intervalo.
     if tipo == 'video' and ln: cr = f'fps=30,loop=loop=-1:size={int(ln * 30)}:start=0,' + cr
-    camadas.append((n, a, b, W_, H_, cr, (box[0], box[1]) if modo == 'caixa' else (0, 0)))
+    camadas.append((n, a, b, W_, H_, cr, (box[0], box[1]) if modo in ('caixa', 'canto') else (0, 0)))
     if modo == 'topo': topo.append((a, b))
 # "fundo" (roteiro: "nossa criadora na frente e esse vídeo aqui de fundo", 17/11): o vídeo de referência ocupa a tela toda e a
 # criadora, recortada pela máscara (scripts/mascara.py -> public/projetos/<p>/mascara.mp4, mesmos cortes do bruto), fica na

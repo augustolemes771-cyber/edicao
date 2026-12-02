@@ -1,0 +1,134 @@
+{
+ "projeto": "v2211-ad07",
+ "fonteQ": "public/projetos/v2211-ad07/orig-a.mov",
+ "fonteR": "public/projetos/v2211-ad07/orig-b.mov",
+ "mascara": "public/projetos/mk-v2211-ad07/mascara.mp4",
+ "mascaraDe": 0,
+ "recorte": {
+  "espelhar": false,
+  "x": 590,
+  "y": 0
+ },
+ "fundo": {
+  "escala": 1.2,
+  "x": 216,
+  "y": 0
+ },
+ "pares": [
+  {
+   "q": [
+    0.85,
+    5.1
+   ],
+   "falaQ": [
+    0.99,
+    4.91
+   ],
+   "pergunta": "Eu acordo toda madrugada suando e não consigo mais dormir.",
+   "r": [
+    5.4,
+    7.0
+   ],
+   "falaR": [
+    5.56,
+    6.78
+   ],
+   "resposta": "Composto Meno.",
+   "x": 420,
+   "idleR": [
+    0.0,
+    5.4
+   ],
+   "idleQ": [
+    5.1,
+    7.8
+   ]
+  },
+  {
+   "q": [
+    7.8,
+    13.75
+   ],
+   "falaQ": [
+    7.97,
+    13.57
+   ],
+   "pergunta": "Sinto um calor no rosto que vem do nada e destrói minha maquiagem e meu cabelo.",
+   "r": [
+    16.7,
+    18.45
+   ],
+   "falaR": [
+    16.85,
+    18.26
+   ],
+   "resposta": "Composto Meno.",
+   "x": 510,
+   "idleR": [
+    7.0,
+    16.7
+   ],
+   "idleQ": [
+    13.75,
+    17.1
+   ]
+  },
+  {
+   "q": [
+    17.1,
+    22.15
+   ],
+   "falaQ": [
+    17.24,
+    21.96
+   ],
+   "pergunta": "O meu corpo vive cansado e dolorido, e eu nem tenho vontade de namorar.",
+   "r": [
+    24.2,
+    25.85
+   ],
+   "falaR": [
+    24.36,
+    25.66
+   ],
+   "resposta": "Composto Meno.",
+   "idleR": [
+    18.45,
+    24.2
+   ],
+   "idleQ": [
+    22.15,
+    25.9
+   ]
+  },
+  {
+   "q": [
+    25.9,
+    31.95
+   ],
+   "falaQ": [
+    26.08,
+    31.77
+   ],
+   "pergunta": "Minha pele e meu corpo estão ressecados, e meu cabelo parece que está perdendo a saúde.",
+   "r": [
+    32.8,
+    34.45
+   ],
+   "falaR": [
+    32.94,
+    34.23
+   ],
+   "resposta": "Composto Meno.",
+   "idleR": [
+    25.85,
+    32.8
+   ],
+   "idleQ": [
+    31.95,
+    33.7
+   ]
+  }
+ ],
+ "resto": 50.55
+}

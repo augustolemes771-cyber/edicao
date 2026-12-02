@@ -1,0 +1,47 @@
+{
+ "projeto": "fe-2311-ad04",
+ "fonteQ": "public/projetos/fe-2311-ad04/orig.mov",
+ "fonteR": "public/projetos/fe-2311-ad04/orig.mov",
+ "mascara": "public/projetos/mk-fe-2311-ad04/mascara.mp4",
+ "mascaraDe": 0,
+ "lentoMax": 1.85,
+ "recorte": {
+  "x": -380
+ },
+ "pares": [
+  {
+   "q": [
+    16.0,
+    20.75
+   ],
+   "falaQ": [
+    16.0,
+    20.71
+   ],
+   "pergunta": "Então, deixa eu adivinhar. Você toma um frasco de cada pra tentar cobrir todas as formas?",
+   "r": [
+    44.0,
+    46.6
+   ],
+   "falaR": [
+    44.15,
+    46.45
+   ],
+   "resposta": "Não é um frasco de cada. É um só.",
+   "idleR": [
+    [
+     42.45,
+     44.0
+    ]
+   ],
+   "idleQ": [
+    [
+     20.75,
+     21.15
+    ]
+   ],
+   "x": -420
+  }
+ ],
+ "resto": 46.6
+}

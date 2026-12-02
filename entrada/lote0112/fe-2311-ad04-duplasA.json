@@ -1,0 +1,113 @@
+{
+ "projeto": "fe-2311-ad04",
+ "fonteQ": "public/projetos/fe-2311-ad04/orig.mov",
+ "fonteR": "public/projetos/fe-2311-ad04/orig.mov",
+ "mascara": "public/projetos/mk-fe-2311-ad04/mascara.mp4",
+ "mascaraDe": 0,
+ "lentoMax": 1.85,
+ "recorte": {
+  "x": -380
+ },
+ "pares": [
+  {
+   "q": [
+    0.25,
+    1.78
+   ],
+   "falaQ": [
+    0.41,
+    1.63
+   ],
+   "pergunta": "O seu magnésio te deixa mal?",
+   "r": [
+    21.85,
+    22.5
+   ],
+   "falaR": [
+    21.99,
+    22.33
+   ],
+   "resposta": "Não.",
+   "idleR": [
+    [
+     21.2,
+     21.85
+    ]
+   ],
+   "idleQ": [
+    [
+     1.78,
+     2.25
+    ]
+   ],
+   "x": -380
+  },
+  {
+   "q": [
+    2.35,
+    9.1
+   ],
+   "falaQ": [
+    2.5,
+    8.98
+   ],
+   "pergunta": "Ah, bom. Não é porque eu ouvi dizer que o magnésio deixa as pessoas mal, sabe? Assim, com o estômago meio ruim, solta o intestino e tudo.",
+   "r": [
+    24.25,
+    28.72
+   ],
+   "falaR": [
+    24.4,
+    28.66
+   ],
+   "resposta": "Parece que eu tô assim? Magnésio quelato, dimalato e treonato.",
+   "idleR": [
+    [
+     22.5,
+     24.25
+    ]
+   ],
+   "idleQ": [
+    [
+     9.1,
+     9.7
+    ]
+   ],
+   "x": -420
+  },
+  {
+   "q": [
+    9.8,
+    14.98
+   ],
+   "falaQ": [
+    9.94,
+    14.94
+   ],
+   "pergunta": "Tá bom. Mas com certeza faz diferença, né? Você toma, toma, toma e não acontece nada, certo?",
+   "r": [
+    29.02,
+    30.95
+   ],
+   "falaR": [
+    29.12,
+    30.76
+   ],
+   "resposta": "Não, porque eu tomo uma forma só.",
+   "idleR": [
+    [
+     28.72,
+     29.02
+    ]
+   ],
+   "idleQ": [
+    [
+     14.98,
+     15.93
+    ]
+   ],
+   "x": -400
+  }
+ ],
+ "resto": 30.95
+}

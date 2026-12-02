@@ -1,0 +1,78 @@
+{
+ "projeto": "lo-2311-2",
+ "fonteQ": "public/projetos/lo-2311-2/orig.mp4",
+ "fonteR": "public/projetos/lo-2311-2/orig.mp4",
+ "mascara": "public/projetos/mk-lo-2311-2/mascara.mp4",
+ "mascaraDe": 0,
+ "pares": [
+  {
+   "q": [
+    0.0,
+    3.45
+   ],
+   "falaQ": [
+    0.05,
+    3.28
+   ],
+   "pergunta": "Eu tomo Rejuvex normal. E você?",
+   "r": [
+    14.7,
+    18.7
+   ],
+   "falaR": [
+    14.89,
+    18.52
+   ],
+   "resposta": "Eu tomo Rejuvex Ultra com 5 ativos numa cápsula só.",
+   "idleR": [
+    [
+     12.8,
+     14.7
+    ]
+   ],
+   "idleQ": [
+    [
+     3.45,
+     5.6
+    ]
+   ]
+  },
+  {
+   "q": [
+    5.6,
+    7.25
+   ],
+   "falaQ": [
+    5.78,
+    7.05
+   ],
+   "pergunta": "E qual a diferença?",
+   "r": [
+    19.25,
+    20.6
+   ],
+   "falaR": [
+    19.42,
+    20.44
+   ],
+   "resposta": "Vou te explicar.",
+   "idleR": [
+    [
+     18.5,
+     19.25
+    ]
+   ],
+   "idleQ": [
+    [
+     7.25,
+     7.9
+    ]
+   ]
+  }
+ ],
+ "resto": 23.95,
+ "recorte": {
+  "x": -210
+ },
+ "lentoMax": 1.85
+}

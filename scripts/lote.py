@@ -24,7 +24,7 @@ CRIADORAS = {
     'Fernanda': ('fe-', 'Fernanda', ['1ZaEzlo1pGu7pARzhRQPrr5ItaZmU_wZQdRq3GaWCZZY']),
     'Lorena': ('lo-', 'Lorena', ['1BnvzdswfCtrBvnRllhHefNhsp18YoTjlG2HMSImMQ-Q']),
     'LARISSA': ('la-', 'Larissa', ['1LvhDdRpuOL-xSoO8ov_G3qbCfRd6Ig9slx4KKXPpu8s', '1QDZHswOjD1t4fRemPrH3alwRgBz_0SeMy5hNAk7u2aA']),
-    'Maria Clara': ('mc-', 'Maria Clara', []),
+    'Maria Clara': ('mc-', 'Maria Clara', ['1EJNJhM6ZBKwkdNUXj6cAXXZrzolPXw5v9-ZPvKMZaVs']),
     'Aline': ('al-', 'Aline', ['1cSGW78Vs8kh6kld1X6IMQCoRGni-GbVCZSbDn8ZaYW8']),
     'Karol Palhares': ('ka-', 'Karol', []),
     'MARIANA': ('ma-', 'Mariana', ['1jehEdC8qJz3R7hEN-ZjKijEBNVLrS6c6kDgYbPifsEQ']),
@@ -33,6 +33,15 @@ CRIADORAS = {
 }
 PULAR = re.compile(r'(^|/)(augusto|PRODUTOS|PRODUTOS - CRIADORAS|COPIES|DENNER)(/|$)|EDITADOS|imagens', re.I)
 VIDEO = re.compile(r'\.(mp4|mov|m4v)$', re.I)
+
+
+def eh_video(full, f):
+    """Vídeo pela extensão ou, sem extensão (Mariana 22/11 AD 03, Maria Clara 22/11 AD 01-07 subiram só "AD 01"), pelo cabeçalho MP4/MOV."""
+    if VIDEO.search(f): return True
+    if '.' in f: return False
+    try:
+        with open(full, 'rb') as h: return h.read(12)[4:8] in (b'ftyp', b'moov', b'mdat', b'wide')
+    except OSError: return False
 
 args = sys.argv[1:]
 opc = lambda n, p=None: args[args.index(n) + 1] if n in args else p
@@ -51,7 +60,7 @@ def norm(s):
 def nome_projeto(cr, rel):
     """Nome tolerante: prefixo + DDMM (da pasta ou do arquivo) + AD NN (+ -parte). Ex.: '24 11 AD 02-1.mp4' -> v2411-ad02-1."""
     pre = CRIADORAS[cr][0]; arq = rel.split('/')[-1]; base = VIDEO.sub('', arq)
-    val = lambda t: [(a, b) for a, b in re.findall(r'(?<!\d)(\d\d)[ ./_-](\d\d)(?!\d)', t) if 1 <= int(a) <= 31 and 1 <= int(b) <= 12]
+    val = lambda t: [(a, b) for a, b in re.findall(r'(?<!\d)(?=(\d\d)[ ./_-](\d\d)(?!\d))', t) if 1 <= int(a) <= 31 and 1 <= int(b) <= 12]
     d, m = (val(base) or val(rel)[-1:] or [('00', '00')])[0]  # 1ª data do arquivo ("27 11 04" = 27/11, nº 04); senão a da pasta
     ad = re.search(r'ad\s*0?(\d+)(?:\s*-\s*(\d))?', base, re.I)
     if ad: n, parte = f'ad{int(ad.group(1)):02d}', ad.group(2)
@@ -67,8 +76,8 @@ def listar():
         for dp, _, fs in os.walk(base):
             for f in fs:
                 rel = os.path.relpath(os.path.join(dp, f), ORIGEM).replace(os.sep, '/')
-                if not VIDEO.search(f) or PULAR.search(rel): continue
                 full = os.path.join(dp, f)
+                if not eh_video(full, f) or PULAR.search(rel): continue
                 if time.time() - os.path.getmtime(full) < 120: continue  # ainda subindo
                 p = nome_projeto(cr, rel)
                 while p in vistos: p += 'b'
@@ -98,8 +107,10 @@ def copiar():
 
 
 def probe(f, campos):
-    r = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', f'stream={campos}', '-of', 'csv=p=0', f], capture_output=True, text=True)
-    return r.stdout.strip().split('\n')[0].split(',')
+    # Lê pelo NOME: o csv do ffprobe sai na ordem dele, não na pedida (color_transfer vinha antes do r_frame_rate e quebrava, 01/12)
+    r = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', f'stream={campos}', '-of', 'default=nw=1', f], capture_output=True, text=True)
+    kv = dict(l.split('=', 1) for l in r.stdout.strip().splitlines() if '=' in l)
+    return [kv.get(c, '') for c in campos.split(',')]
 
 
 def converter(p):

@@ -1,7 +1,7 @@
 # Fila da placa entre agentes: roda o comando quando houver vaga (N vagas, padrão 4 na RTX 5070; na 3050 eram 2).
 # Uso: python scripts/gpu-vez.py [--vagas N] -- <comando ...>     ex.: python scripts/gpu-vez.py -- python scripts/montar-ads.py fe-2311-ad01
 import os, subprocess, sys, time
-a = sys.argv[1:]; n = int(a[a.index('--vagas') + 1]) if '--vagas' in a else int(os.environ.get('GPU_VAGAS', 4))
+a = sys.argv[1:]; n = int(a[a.index('--vagas') + 1]) if '--vagas' in a else int(os.environ.get('GPU_VAGAS', 3))
 cmd = a[a.index('--') + 1:]
 d = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'out', '.gpu'); os.makedirs(d, exist_ok=True)
 while True:
