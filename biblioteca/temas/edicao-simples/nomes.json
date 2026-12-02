@@ -23,6 +23,7 @@
  {"re": "\\b[Mm]onjar\\b", "por": "Mounjar", "exemplos": [["monjar", "Mounjar"], ["Mounjar", "Mounjar"]]},
  {"re": "\\b[Mm]onjaro\\b", "por": "Mounjar", "seguinte": "(?i)^natural", "exemplos": [["Monjaro natural", "Mounjar natural"], ["monjaro", "monjaro"]]},
  {"re": "\\bReg[ie]vex\\b", "por": "Rejuvex", "exemplos": [["Regivex", "Rejuvex"], ["Regevex.", "Rejuvex."]], "nota": "27/11"},
+ {"re": "\\bReg[bv]ex\\b", "por": "Rejuvex", "exemplos": [["Regbex", "Rejuvex"], ["Regvex,", "Rejuvex,"]], "nota": "fe-2611-ad04 (02/12; antes só dentro do montar-ads)"},
  {"re": "\\bReguex\\b", "por": "Rejuvex", "exemplos": [["Reguex", "Rejuvex"]]},
  {"re": "\\bRejivex\\b", "por": "Rejuvex", "exemplos": [["Rejivex", "Rejuvex"]]},
  {"par": "^(Regio|Rejo|Reju|Regi) [VB]ex(?=[.,!?]?$)", "por": "Rejuvex", "exemplos": [["Regio Vex,", "Rejuvex,"], ["Rejo Bex", "Rejuvex"], ["Regio Vexame", "Regio Vexame"]]},
@@ -55,6 +56,7 @@
  {"re": "\\b([Ee])statose\\b", "por": "\\1steatose", "seguinte": "(?i)^hep[aá]tica", "exemplos": [["estatose hepática", "esteatose hepática"], ["estatose", "estatose"]]},
  {"re": "\\bgarcinifeno\\b", "por": "garcínia, feno", "exemplos": [["garcinifeno grego", "garcínia, feno grego"]], "nota": "fe-2111-ad04"},
  {"re": "\\bagacinina\\b", "por": "a garcínia", "exemplos": [["agacinina", "a garcínia"]]},
+ {"re": "\\bgacinina\\b", "por": "garcínia", "exemplos": [["gacinina", "garcínia"]], "nota": "lo-2811-5"},
  {"re": "\\b([Gg])arcina\\b", "por": "\\1arcínia", "exemplos": [["garcina", "garcínia"], ["Garcina.", "Garcínia."]]}
 ]
 }
