@@ -37,7 +37,9 @@ Cada agente edita os SEUS vídeos do começo ao fim e só escreve nos arquivos d
    A ficha traz `MARCA (copy) ... | PASTA/TÍTULO ...` e `<-- DIVERGE` quando não batem: o B-roll segue a fala. Foto oficial e notas de
    cada marca (white-label AME SSE = Nação Verde, frasco rosa = Composto Meno): `biblioteca/temas/edicao-simples/marcas.json`.
 9. **Foto da criadora** ("foto dela envelhecida, no drive"): procure na pasta INTEIRA da criadora no Drive, raiz incluída e .HEIC
-   (`ffmpeg -i x.HEIC -frames:v 1 x.jpg`); a ficha lista as imagens em DIAGNÓSTICO. Envelheça LOCALMENTE (`scripts/envelhecer.py`, venv-ia;
+   (`ffmpeg -i x.HEIC -frames:v 1 x.jpg`); a ficha lista as imagens em DIAGNÓSTICO e o `lote.py fotos` já deixou
+   `public/projetos/<p>/fotos/{indice.json,folha.jpg}` + sugestão `foto-criadora.jpg` (confira na folha: pode ser foto de terceiro;
+   `python scripts/fotos-criadora.py <p> [--envelhecer]` refaz/gera a grade suave sem sobrescrever `<slug>-envelhecida.jpg`). Envelheça LOCALMENTE (`scripts/envelhecer.py`, venv-ia;
    nunca serviço externo) e nunca entregue a selfie crua quando o roteiro pede envelhecida. Foto pequena no canto não pode tampar o
    rosto: confira 0,3/1,5/2,5/3,8 s e, se tampar, passe para o canto de cima à direita ([710, 120, 330, 440]).
    **Vanessa: foto de "antes" = aparência CANSADA, nunca envelhecida** (REGRA DO USUÁRIO 02/12). "Cansada" = só olhos + tom, em cima da
@@ -60,7 +62,8 @@ Cada agente edita os SEUS vídeos do começo ao fim e só escreve nos arquivos d
 1. Leia a seção do roteiro que o principal indicou (copy + coluna EDITOR) e a transcrição `src/projetos/<p>/transcricao.json`
    (palavras com startMs/endMs, tempo do bruto `public/projetos/<p>/bruto.mov`).
    A ficha (`entrada/<lote>/ficha-<p>.txt`) traz também: `CHECKLIST` (a coluna EDITOR item a item), `HEADLINE em N linhas`, `MARCA`,
-   `2 PERSONAGENS`/`OUTRA PARTE DO MESMO AD` e `DIAGNÓSTICO` (áudio mais curto que o vídeo, imagens da criadora no Drive, refs já baixadas).
+   `2 PERSONAGENS`/`OUTRA PARTE DO MESMO AD`, `DIAGNÓSTICO` (áudio mais curto que o vídeo, imagens da criadora no Drive, refs já baixadas)
+   e `FORMATO`; `entrada/<lote>/brief-<p>.md` = estas regras + só os blocos do formato detectado (`scripts/formato-ad.py`).
 2. O `lote.py adiantar` (depois do casar) já gerou `literal.json`, `silencios.json` e `rosto.json` (menos nos projetos de 2 personagens/partes).
    Rode `python scripts/ads-literal.py <p>` normalmente (agora é instantâneo, lê o literal.json) e LEIA as suspeitas; refaça o literal com
    `--refazer` só se trocar o bruto. `python scripts/ads-literal.py <p>` → repetições/palavras cortadas com tempo NO BRUTO (transcrição ao pé da letra). Confira cada
@@ -93,6 +96,8 @@ Cada agente edita os SEUS vídeos do começo ao fim e só escreve nos arquivos d
    - REPROVA = corrigir e rodar de novo (cada reprova imprime "como corrigir"). No máximo 2 remontagens por causa de reprova;
      depois disso termine como REPROVADO-JUSTIFICADO com cada reprova e o motivo no relatório (o principal decide).
    - AVISO = citar no relatório. `copy-nao-gravada` é sempre aviso para o usuário, nunca motivo para remontar.
+   - `ass-velho`: o montar-ads rodou (--checar, --so-cortes com plano mudado, render de teste) depois do render do final; legenda e
+     seta deixam de ser conferidas. Remonte o final para ele bater com o plano atual e rode o portão de novo.
    - LEIA a folha `out/conferir/<p>-folha.jpg` (quadros nos instantes dos achados, com fala, legenda e caixa do rosto) e anote:
      legenda, rosto, B-roll/foto/split, headline (nº de linhas da ficha), seta e, nas duplas, ninguém congelado. O portão não
      mede formato das duplas, roteiro cumprido nem conteúdo da headline: isso continua com você.
