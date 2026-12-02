@@ -1,17 +1,17 @@
 {
- "_roteiro": "Aline: 13/11 AD 03 - NAC Nação Verde (não mostra o produto: segura o transmissor preto do microfone, não o pote; B-roll nac-nacaoverde.png em tela dividida nas duas marcações: \"é esse aqui, o NAC\" e \"o NAC que eu tô indicando é esse aqui\" + CTA até o fim); legenda vermelho no meio; som do começo da ref ssstik.io_1794572141161 (efeito 0,08-1,60 s da ref, antes da voz dela, sem mistura) depois de \"Tá soltando pum podre?\": ela não deixou pausa, aberto 1,5 s de imagem congelada em 2,15 s (bruto-sem-pausa.mov guardado, transcrição +1,5 s); seta até o fim; sem headline | correção 02/12 (auditoria): som do começo em 2,06 s (cobre o silêncio digital do congelado 2,05-3,56 s; com 2,02 ainda sobrava um vão de 30 ms no fim do rabo do efeito, sem buraco antes do ruído de sala); manter [194,25-194,85] para sobrar folga depois de \"caro\" (o -shortest come ~0,3 s de áudio no fim); últimas palavras (bem/mais/caro) retemporizadas pela energia: a voz acaba em 194,24 s | correção 02/12 (2ª rodada, verificador): bruto.mov refeito a partir do bruto-sem-pausa.mov honrando o start_time do áudio (0,1017 s): áudio deslocado +0,1017 s e silêncio de 1,500 s (= os 45 quadros congelados) inserido em 2,1667 s, onde começa o congelado (antes o áudio tinha +1,398 s); transcrição, literal, cortar/manter/produto +0,10 s; silencios.json refeito pelo pausas-fala; som do começo em 2,16 s (silêncio digital do bruto agora em 2,17-3,67 s); \"podre?\" acaba em ~1,99 s; a voz acaba em ~194,34 s | correção 02/12 (3ª rodada, reclamação do usuário: \"o vídeo ficou travado durante o efeito sonoro\"; regra nova: imagem parada durante efeito é defeito): bruto.mov refeito por entrada/reeditar0212/camera-lenta-al-1311-ad03.py: os 45 quadros congelados viraram câmera lenta por interpolação de movimento (mci) dos quadros 72-78,9 do bruto-sem-pausa (ela calada, mão firme no peito, inclinando-se para a câmera) esticados em 52 quadros (8,5x com rampa até 1x no fim), zoom 1,00→1,06 e volta nos 15 quadros seguintes; os quadros 65-71 (mão balançando, borrada) ficaram em velocidade normal no começo do efeito. Áudio copiado do bruto congelado (bruto-congelado-0212.mov guardado): silêncio 2,17-3,67 s, start_time, transcrição, silencios e sons[0].de 2,16 iguais; a fala \"Tá com CC\" volta em 4,12 s = quadro 124, onde a velocidade normal retoma. Não usei os 0,75 s anteriores ao corte porque \"podre?\" só acaba 0,2 s antes dele (lábios falando sem som) e os quadros 61-71 têm a mão borrada.",
+ "_roteiro": "Aline: 13/11 AD 03 - NAC Nação Verde (não mostra o produto: segura o transmissor preto do microfone, não o pote; B-roll nac-nacaoverde.png em tela dividida nas duas marcações: \"é esse aqui, o NAC\" e \"o NAC que eu tô indicando é esse aqui\" + CTA até o fim); legenda vermelho no meio; som do começo da ref ssstik.io_1794572141161 (efeito 0,08-1,60 s da ref, antes da voz dela, sem mistura) depois de \"Tá soltando pum podre?\": ela não deixou pausa, aberto 1,5 s de imagem congelada em 2,15 s (bruto-sem-pausa.mov guardado, transcrição +1,5 s); seta até o fim; sem headline | correção 02/12 (auditoria): som do começo em 2,06 s (cobre o silêncio digital do congelado 2,05-3,56 s; com 2,02 ainda sobrava um vão de 30 ms no fim do rabo do efeito, sem buraco antes do ruído de sala); manter [194,25-194,85] para sobrar folga depois de \"caro\" (o -shortest come ~0,3 s de áudio no fim); últimas palavras (bem/mais/caro) retemporizadas pela energia: a voz acaba em 194,24 s | correção 02/12 (2ª rodada, verificador): bruto.mov refeito a partir do bruto-sem-pausa.mov honrando o start_time do áudio (0,1017 s): áudio deslocado +0,1017 s e silêncio de 1,500 s (= os 45 quadros congelados) inserido em 2,1667 s, onde começa o congelado (antes o áudio tinha +1,398 s); transcrição, literal, cortar/manter/produto +0,10 s; silencios.json refeito pelo pausas-fala; som do começo em 2,16 s (silêncio digital do bruto agora em 2,17-3,67 s); \"podre?\" acaba em ~1,99 s; a voz acaba em ~194,34 s | correção 02/12 (3ª rodada, reclamação do usuário: \"o vídeo ficou travado durante o efeito sonoro\"; regra nova: imagem parada durante efeito é defeito): bruto.mov refeito por entrada/reeditar0212/camera-lenta-al-1311-ad03.py: os 45 quadros congelados viraram câmera lenta por interpolação de movimento (mci) dos quadros 72-78,9 do bruto-sem-pausa (ela calada, mão firme no peito, inclinando-se para a câmera) esticados em 52 quadros (8,5x com rampa até 1x no fim), zoom 1,00→1,06 e volta nos 15 quadros seguintes; os quadros 65-71 (mão balançando, borrada) ficaram em velocidade normal no começo do efeito. Áudio copiado do bruto congelado (bruto-congelado-0212.mov guardado): silêncio 2,17-3,67 s, start_time, transcrição, silencios e sons[0].de 2,16 iguais; a fala \"Tá com CC\" volta em 4,12 s = quadro 124, onde a velocidade normal retoma. Não usei os 0,75 s anteriores ao corte porque \"podre?\" só acaba 0,2 s antes dele (lábios falando sem som) e os quadros 61-71 têm a mão borrada. | 02/12 16:20 (pedido do usuário): sem pausa e sem câmera lenta: bruto.mov = bruto-sem-pausa.mov (áudio atrasado 0,102 s = start_time original), som do pum em 1,99 s misturado a 0,3 por baixo da fala; transcrição/silêncios/cortes/produto -1,5 s; bruto com câmera lenta guardado em bruto-camlenta-0212.mov e jsons *-camlenta-0212.json",
  "split": [],
  "fotos": [],
  "produto": [
   {
-   "de": 103.86,
-   "ate": 112.5,
+   "de": 102.36,
+   "ate": 111.0,
    "img": "public/projetos/al-1311-ad03/nac-nacaoverde.png",
    "modo": "topo"
   },
   {
-   "de": 155.54,
-   "ate": 195.6,
+   "de": 154.04,
+   "ate": 194.1,
    "img": "public/projetos/al-1311-ad03/nac-nacaoverde.png",
    "modo": "topo"
   }
@@ -21,34 +21,31 @@
  "estiloLegenda": "vermelho",
  "cortar": [
   [
-   48.95,
-   70.6
+   47.45,
+   69.1
   ],
   [
-   94.0,
-   98.15
+   92.5,
+   96.65
   ],
   [
-   163.6,
-   184.9
+   162.1,
+   183.4
   ]
  ],
  "manter": [
   [
-   1.95,
-   4.1
-  ],
-  [
-   194.35,
-   194.95
+   192.85,
+   193.45
   ]
  ],
  "sons": [
   {
-   "de": 2.16,
+   "de": 1.99,
    "arquivo": "public/projetos/al-1311-ad03/som-inicio.wav",
    "dur": 1.52,
-   "volume": 1.0
+   "volume": 0.3,
+   "modo": "mistura"
   }
  ],
  "_copy": "Copy: Tá soltando pum podre, tá com cc que ninguém aguenta chegar perto, acorda toda noite para urinar, mau hálito, fadiga, dores no corpo, vive arrotando, má digestão constante?\u000b Bom, tem um órgão em você que pode não estar bem e você não tá percebendo isso. E isso aqui pode te ajudar a solucionar esses problemas. Não é estômago, não é intestino. É o seu fígado que pode estar arruinado.\u000b Quando o fígado não funciona bem e o corpo não consegue funcionar direito, a digestão fica lenta, pesada, sem energia, e você vai acumulando toxinas e aquele inchaço chato.\u000b Tem um suplemento aqui que vai ajudar exatamente nisso: melhorar a digestão e ajudar ele a se limpar de dentro pra fora.\u000b Antes de falar que suplemento é esse, você precisa entender uma coisa.\u000b Fígado sobrecarregado é igual a corpo intoxicado. Quase ninguém associa.\u000b E acabam vivendo com esses sinais todos os dias achando que é normal. E o suplemento que eu tô falando é esse aqui, o NAC, a N-Acetilcisteína da Nação Verde.\u000b Com apenas 2 cápsulas ao dia, ele faz o seu corpo produzir glutationa, que é o melhor antioxidante que o nosso corpo poderia produzir, mas que às vezes você não consegue produzir em grande escala, ajudando na limpeza hepática e no funcionamento correto desse órgão. E ainda é um suplemento natural, sem açúcar, sem glúten e sem lactose.\u000b Por isso, muita gente que começa a usar o NAC relata menos gases, melhora na digestão, mais disposição e sensação de corpo mais leve.\u000b Se você se identificou com esses sinais, o problema pode não ser o que você come, mas como o seu fígado tá funcionando. E o NAC que eu tô indicando é esse aqui da Nação Verde. Clica no link aqui embaixo, porque por esse valor o estoque vai muito rápido e já já acaba ou sobe o preço.\u000b Adquira antes que seu corpo cobre bem mais caro.",
