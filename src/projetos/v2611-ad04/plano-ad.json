@@ -1,5 +1,5 @@
 {
- "_roteiro": "Vanessa: 26/11 AD 04 - Rejuvex (ela mostra o produto: sem B-roll; headline estilo ref em 3 linhas; foto dela ENVELHECIDA pequena no canto durante 'olha o estado da minha pele'; seta ate o fim). Reedicao 02/12: foto envelhecida localmente (SD img2img, IDADE=55 forca 0.28 seed 7, .painel/vanessa/ref/vanessa-envelhecida.jpg) no lugar da selfie original, box [40,1270,330,440] (em y=1000 a legenda passava por cima da foto e a foto tampava a mao dela aos 3,3 s); headline y=90 (em 380 tampava os olhos: ela se inclina para a pia e o rosto sobe); tempos de Depois/de/seis/meses/usando/o/suplemento/da/beleza/gente/olha/o/estado/da/minha/pele acertados pela energia (a fala comeca em 1,24 s do bruto, o Whisper tinha comprimido tudo em 1,00-1,04) Reedicao 02/12 (2): 'Eu nao to usando filtro' (9,86-11,35) era tratado como regravacao de 'nao to usando maquiagem' e saia cortado; manter forca o trecho.",
+ "_roteiro": "Vanessa: 26/11 AD 04 - Rejuvex (ela mostra o produto: sem B-roll; headline estilo ref em 3 linhas; foto dela ENVELHECIDA pequena no canto durante 'olha o estado da minha pele'; seta ate o fim). Reedicao 02/12: foto envelhecida localmente (SD img2img, IDADE=55 forca 0.28 seed 7, .painel/vanessa/ref/vanessa-envelhecida.jpg) no lugar da selfie original, box [40,1270,330,440] (em y=1000 a legenda passava por cima da foto e a foto tampava a mao dela aos 3,3 s); headline y=90 (em 380 tampava os olhos: ela se inclina para a pia e o rosto sobe); tempos de Depois/de/seis/meses/usando/o/suplemento/da/beleza/gente/olha/o/estado/da/minha/pele acertados pela energia (a fala comeca em 1,24 s do bruto, o Whisper tinha comprimido tudo em 1,00-1,04) Reedicao 02/12 (2): 'Eu nao to usando filtro' (9,86-11,35) era tratado como regravacao de 'nao to usando maquiagem' e saia cortado; manter forca o trecho. Reedicao 02/12 (3): usuario pediu a foto cansada em vez da envelhecida tambem aqui (foto-cansada.jpg = .painel/vanessa/ref/vanessa-cansada.jpg).",
  "_copy": "Depois de seis meses usando o suplemento da beleza, gente, olha o estado da minha pele pra ver como a minha pele tá agora. E antes que fale, ó, eu não tô usando filtro ou maquiagem? Ó, a pele tá totalmente natural, sem nada aqui, ó. Só pra vocês verem, gente, o que que o Rejuvex Ultra fez em seis meses na minha pele, ó, não estou de filtro, só pra vocês verem isso aqui, gente. E eu nunca vi minha pele com o viço que ela tá hoje, só usando duas cápsulas, ó, por dia, desse Rejuvex Ultra. Que, inclusive, foi o médico que falou que precisava fazer essa suplementação aqui. Esse aqui, pra quem não sabe, ele combina 5 ativos: colágeno hidrolisado, ácido hialurônico, resveratrol, biotina e retinol. Ou seja, ele vai te ajudar a nutrir a pele de dentro das células e a manter a firmeza, pra você não virar uma mexerica velha. Gente, a melhor coisa que eu fiz foi ter começado e continuar usando esse Rejuvex Ultra. Ó, e eu nunca tive minha pele com um aspecto tão saudável como agora. E para pegar o seu basta apertar no link aqui abaixo e fazer o seu pedido é rápido e chega rapidinho na sua casa.",
  "split": [],
  "produto": [],
@@ -7,7 +7,7 @@
   {
    "de": 4.4,
    "ate": 8.4,
-   "img": "public/projetos/v2611-ad04/foto-envelhecida.jpg",
+   "img": "public/projetos/v2611-ad04/foto-cansada.jpg",
    "modo": "canto",
    "box": [
     40,
@@ -35,5 +35,8 @@
    9.86,
    11.35
   ]
+ ],
+ "_avisos": [
+  "F1: pedido do usuario em 02/12 (reeditar): nao envelhecer, apenas aparencia de cansada -> foto-cansada.jpg (mesma do AD 06)"
  ]
 }
