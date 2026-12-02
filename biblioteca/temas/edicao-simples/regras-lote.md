@@ -131,18 +131,31 @@ Cada agente edita os SEUS vídeos do começo ao fim e só escreve nos arquivos d
   quando o EDITOR diz "pode ocupar toda a tela", "2 personagens em tela cheia mas takes diferentes" ou a ref corta de uma para a
   outra, NÃO use duplas-lado: monte o bruto com trims do original na ordem da conversa (pergunta → resposta → ...), cada fala em
   tela cheia, sem recorte e sem espera (lado a lado com falas gravadas emendadas congela a imagem). Leia o EDITOR e veja a ref antes.
-- **Duplas / 2 personagens** (ref ssstik.io_1795437802040 ou 1795281074632; regras do usuário de 01/12, valem sobre o duplas27):
-  `python scripts/duplas-lado.py <config>` (modelo: `entrada/correcao0112/lo-2311-1.json` e `v2211-ad07.json`; leia o cabeçalho do
-  script). É uma CONVERSA: as duas LADO A LADO, o mais perto possível SEM uma cobrir a outra (nem a mão); recorte no lugar em que foi
-  gravado (sem espelhar), ou empurrado para fora da tela até sobrar a cabeça ao lado (`recorte.x`, ou `x` por par); se as duas foram
-  gravadas no centro, ampliar o fundo (`fundo` 1,2x + crop). NINGUÉM CONGELA: quem responde roda o trecho CONTÍNUO logo antes da
-  própria fala (`idleR` [[a, ra]], terminando onde a resposta começa), quem perguntou continua rodando depois da pergunta (`idleQ`
-  [[qb, b]], calada e no lugar). Nada de vai-e-volta nem pedaço de outro momento (parece looping); se faltar, fica até 1,7x lento.
-  Uma fala depois da outra, sem sobrepor. Perguntas e respostas medidas pela ENERGIA (silencedetect), conferidas com
-  `python scripts/whisper-janela.py <p> A B` (tempo já absoluto). Máscara RVM só do trecho de quem pergunta (`public/projetos/mk-<p>/bruto.mov` = trecho do original; `mascaraDe` = início).
-  Confira com `--still T` em vários momentos. Depois: transcrever o bruto novo, gancho = `duplas-gancho.json`, `manter` [0, gancho].
-  Recorte do TAMANHO REAL da outra (escala 1.0, medir o rosto nas duas cenas; 0,8 ficou "muito pequena", correção de 24/11). Se a mão
-  de quem pergunta passa por cima de quem responde, quem responde fica NA FRENTE (oclusão da Lívia 05/06); antes, confira de quem é a mão.
+- **Duplas / 2 personagens** (ref ssstik.io_1795437802040 ou 1795281074632; regras do usuário de 01/12 e 02/12, valem sobre o duplas27):
+  `python scripts/duplas-lado.py <config>` (leia o cabeçalho do script; modelo de campos: `entrada/correcao0112/lo-2311-1.json`,
+  `v2211-ad07.json`). É uma CONVERSA: as duas LADO A LADO, o mais perto possível SEM uma cobrir a outra (nem a mão); recorte no lugar em
+  que foi gravado (sem espelhar), ou empurrado para fora da tela até sobrar a cabeça ao lado (`recorte.x`, ou `x` por par); se as duas
+  foram gravadas no centro, ampliar o fundo (`fundo` 1,2x + crop, até 1,25x). NINGUÉM CONGELA: quem responde roda o trecho CONTÍNUO
+  logo antes da própria fala (`idleR` [[a, ra]]), quem perguntou continua rodando depois da pergunta (`idleQ` [[qb, b]], calada e no
+  lugar). Nada de vai-e-volta nem pedaço de outro momento (parece looping). Se a espera gravada é curta, o script estica o trecho com
+  câmera lenta INTERPOLADA (minterpolate, padrão desde 02/12, até 6x; aprendizado l.105) e grava "AVISAR O USUÁRIO" em
+  `src/projetos/<p>/duplas.json` quando passa de 1,85x (exceção avisada da regra de 01/12): copie no relatório. Uma fala depois da
+  outra, sem sobrepor (≥ 0,15 s entre elas). Perguntas e respostas medidas pela ENERGIA, conferidas com
+  `python scripts/whisper-janela.py <p> A B`.
+  **Checador (02/12):** `--checar` (segundos, sem ffmpeg) e todo render passam pelo `scripts/duplas-conferir.py`: REPROVA (código 2,
+  nada renderizado) quem fica parado > 0,5 s, espelho, escala ≠ 1.0, máscara que não cobre o trecho usado; AVISA lenta > 1,85x, pausa
+  < 0,15 s, emenda com salto de pose. `--permitir-congelamento|espelho|escala "motivo"` só com o motivo no relatório.
+  **Máscaras:** config SEM `mascaraDe`, `"mascara": "public/projetos/mk-<p>/mascara.mp4"`; `--mascaras` gera o RVM só dos trechos
+  usados direto do original (mascara_rvm.py `--fonte --trechos`, DirectML na placa) e refaz se idle mudar. Se a mão de quem pergunta
+  passa por cima de quem responde, quem responde fica NA FRENTE: `"mascaraR": "public/projetos/mk-<p>r/mascara.mp4"` (oclusão no
+  grafo; o `entrada/lote0212d/oclusao.py` ficou só para o `--stats`, decidir se há contato); antes, confira de quem é a mão (l.102).
+  Copo de vidro na frente de quem pergunta: a máscara RVM não vê vidro e o cenário de quem responde aparece pelo copo — conferir
+  na folha (`scripts/mascara_vidro.py`, opt-in).
+  **Conferir:** o render gera a FOLHA do gancho + 3 stills por par (`out/still-<p>-duplas-*`): LEIA (lado, cobertura, mão, saída de
+  quadro). Antes do render: `--stills a,b,c` / `--folha` (um passe); teste: `--saida out/teste/<p>.mp4` (não toca bruto.mov).
+  Corpo: `restoFonte` "Q", `restoTrechos` [[a, b|null], ...]; par com resposta só em close: `"soPergunta": true`.
+  Depois: transcrever o bruto novo, gancho = `duplas-gancho.json`, `manter` [0, gancho].
+  Recorte do TAMANHO REAL da outra (escala 1.0, medir o rosto nas duas cenas; 0,8 ficou "muito pequena", correção de 24/11 e 02/12).
   Bruto trocado pelo duplas-lado: refaça literal/pausas/rosto (`ads-literal.py <p> --refazer`, `pausas-fala.py`, `rosto-legenda.py`).
 - **Ronco/som na pausa** ("ronca assim?"): `entrada/lote2711/ronco.py <p>` mede a pausa; som com `sons` + `manter`. Sem pausa gravada:
   NÃO abrir pausa congelada (regra 10, REGRA DO USUÁRIO 02/12): o som entra misturado por baixo da fala.
