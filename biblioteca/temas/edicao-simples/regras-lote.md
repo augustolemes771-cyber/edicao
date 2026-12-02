@@ -67,7 +67,7 @@ Cada agente edita os SEUS vídeos do começo ao fim e só escreve nos arquivos d
    suspeita (ouvindo pela energia ou com `python scripts/whisper-janela.py <p> A B`) e ponha a tomada errada em `cortar` [[a, b], ...]
    (do início da frase errada ao início da frase do recomeço). Acentos aparecem quebrados nesse arquivo: normal.
    **Conferir fala numa janela do bruto = `python scripts/whisper-janela.py <p> A B`** (02/12): tempos JÁ ABSOLUTOS no bruto (não somar
-   offset à mão), ~1 s por janela (servidor persistente, sobe sozinho), cache; prefira janelas ≤ 30 s. Nunca mais `ffmpeg -ss` +
+   offset à mão), whisper-cli da placa dentro da fila, ~2-4 s por janela, cache; prefira janelas ≤ 30 s. Nunca mais `ffmpeg -ss` +
    `whisper-cli` improvisado. Se precisar mesmo de um whisper-cli à mão: `python scripts/vaga.py whisper -- <whisper-cli ...>` (fila de
    3 vagas entre todos os agentes; "esperando vaga do whisper" é normal, não mate o processo).
 3. Folha de quadros para ver se ela mostra o produto:
