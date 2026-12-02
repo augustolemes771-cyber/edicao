@@ -2,7 +2,7 @@
  "_uso": "Marcas dos ADs (02/12, proposta L8): marca, detecta (regex sobre o texto normalizado: minúsculas, sem acento, só letras/números/espaço), foto oficial em .painel/mcf/ref (use esta, não as duplicatas) e notas. Usado por lote.py casar (linha MARCA da ficha). As grafias erradas do Whisper NÃO ficam aqui: lista única em biblioteca/temas/edicao-simples/nomes.json (scripts/lote_nomes.py). Produto novo: acrescente aqui.",
  "marcas": [
   {"marca": "Always Fit", "detecta": "\\balways ?fit\\b|\\balasfit\\b|\\baosfit\\b", "foto": ".painel/mcf/ref/complexo-b-alwaysfit.jpg", "notas": "kit Always Fit não é o NAC da Nação Verde."},
-  {"marca": "Mounjarin Psyllium", "detecta": "\\bm(o|ou)nj(a|ai|au)r[iy][mn]\\b|\\bmojarin\\b|\\bpsyl+i?um\\b", "foto": ".painel/mcf/ref/mounjarin-psyllium.webp"},
+  {"marca": "Mounjarin Psyllium", "detecta": "\\bm(o|ou)nj(a|ai|au)r[iy][mn]\\b|\\bmojarin\\b", "foto": ".painel/mcf/ref/mounjarin-psyllium.webp"},
   {"marca": "Mounjar Natural", "detecta": "\\bm(o|ou)njar(o)?\\b", "foto": ".painel/mcf/ref/mounjar-natural.png", "notas": "a copy escreve MONJAR / Monjaro Natural: é este produto (não confundir com Mounjarin Psyllium)."},
   {"marca": "Melatonina Neo Química", "detecta": "\\bneo ?quimica\\b|\\bmelatonina\\b", "foto": ".painel/mcf/ref/melatonina.webp"},
   {"marca": "Creatina Soufit", "detecta": "\\bsoufit\\b|\\bsolfit\\b|\\bsoulfit\\b|\\bsofit\\b", "foto": ".painel/mcf/ref/creatina-soufit.png", "notas": "a pasta do Drive pode dizer Soldiers e a copy/fala Soufit (Aline 16/11 AD 04): o B-roll segue a marca que a criadora FALA."},
