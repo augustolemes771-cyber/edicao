@@ -1,5 +1,5 @@
 {
- "_roteiro": "Aline: 13/11 AD 02 - NAC Nação Verde (ela não mostra o produto: B-roll em tela dividida na 1ª menção e no CTA); legenda vermelho meio; seta até o fim; sem headline",
+ "_roteiro": "Aline: 13/11 AD 02 - NAC Nação Verde (ela NÃO mostra o produto, conferido em quadros: B-roll tela dividida na 1ª menção e no CTA); legenda vermelho no meio igual à ref ssstik 1789378895428 (padrão); seta até o fim; sem headline",
  "_copy": "Existe uma bactéria que quase 80% da população brasileira tem, e é a H. pylori.\u000b E ela causa esses sintomas: refluxo, gases acumulados, muco, aquele catarro chato que fica aqui enchendo o saco.\u000b Quando ela se multiplica rapidamente, ela atrapalha até mesmo na digestão, a boca fica com cheiro ruim, sensação de amargo, e leva também a gripes e dores de garganta. E se você percebeu que tem alguns desses sintomas que eu acabei de citar, é esse daqui que você tá precisando: O NAC da Nação Verde. E ele não é medicamento, é um suplemento natural. E como você vai identificar se esse é o original?\u000b Ele é registrado na ANVISA, o rótulo vem completo, só com N-acetilcisteína, sem açúcar, sem glúten e sem lactose. Depois que eu passei a tomar esse daqui, melhorou muito a minha disposição, o meu sono, até mesmo a minha respiração. Isso porque o NAC faz o seu corpo produzir glutationa, que é o melhor antioxidante que o nosso corpo poderia produzir. Aquele catarro, aquela sinusite, aquela respiração pesada? Tudo que termina com “ite” ele ajuda. Vai embora. E nesse link aqui embaixo, o preço tá excelente: Duas cápsulas ao dia, depois das principais refeições, já vão dar esse efeito mais duradouro, você vai se sentir bem melhor mesmo.\u000b É só clicar no link aqui abaixo.",
  "split": [],
  "fotos": [],
@@ -11,7 +11,13 @@
    "modo": "topo"
   },
   {
-   "de": 119.4,
+   "de": 104.1,
+   "ate": 107.8,
+   "img": "public/projetos/al-1311-ad02/nac-nacaoverde.png",
+   "modo": "topo"
+  },
+  {
+   "de": 119.3,
    "ate": 124,
    "img": "public/projetos/al-1311-ad02/nac-nacaoverde.png",
    "modo": "topo"
@@ -22,10 +28,18 @@
  "estiloLegenda": "vermelho",
  "cortar": [
   [
-   43.0,
-   46.35
+   44.6,
+   47.3
+  ],
+  [
+   52.4,
+   68.9
+  ],
+  [
+   107.85,
+   111.3
   ]
  ],
- "rostoY": 859,
- "olhosY": 809
+ "rostoY": 855,
+ "olhosY": 806
 }
