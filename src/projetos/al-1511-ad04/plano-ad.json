@@ -1,48 +1,55 @@
 {
- "_roteiro": "Aline: 15/11 AD 04 - Magnesio 3 em 1 Covitta (nao mostra o frasco, so um comprimido: B-roll em tela dividida); headline Corpo pedindo pra dormir, ; legenda vermelho; seta ate o fim",
+ "_roteiro": "Aline: 15/11 AD 04 - Magnesio 3 em 1 Covitta (nao mostra o frasco, so um comprimido no comeco: B-roll em tela dividida topo na 1a mencao e no CTA); headline 2 linhas em caixa branca (ref 1789378895428) ate o fim do gancho; legenda vermelho; seta ate o fim",
  "_copy": "Se deita exausto na cama e não consegue desligar, para o que você tá fazendo e presta atenção aqui. Eu já tô indo dormir, mas eu resolvi compartilhar com você isso aqui. Eu tava numa fase que eu deitava destruído de cansaço, mas a minha cabeça não parava, sabe? Eu ficava rolando na cama, acordava várias vezes na noite e de manhã parecia que eu não tinha dormido de verdade. Aí me indicaram esse magnésio aqui ó, o Magnésio 3 em 1 da Covitta. Ele junta três formas de magnésio num frasco só: treonato, dimalato e quelato. É em cápsula, fácil de tomar, e o frasco vem com 60. Eu comecei a tomar do jeito que manda a embalagem, à noite, antes de deitar, e juro que parece que alguém deu um desligar na minha cabeça. Você relaxa de verdade e dorme sem acordar no meio da madrugada. Se você também tá passando por isso igual eu tava, clica nesse link aqui abaixo na tela, experimenta e depois volta aqui pra me contar como foi.",
  "produto": [
   {
-   "de": 29.1,
-   "ate": 36.5,
+   "de": 30.5,
+   "ate": 41.5,
    "img": "public/projetos/al-1511-ad04/covitta-magnesio.jpg",
    "modo": "topo"
   },
   {
-   "de": 90.1,
+   "de": 89.9,
    "ate": 96.3,
    "img": "public/projetos/al-1511-ad04/covitta-magnesio.jpg",
    "modo": "topo"
   }
  ],
- "headline": {
-  "linhas": [
-   "Corpo pedindo pra dormir,"
-  ],
-  "de": 0,
-  "ate": 5,
-  "y": 330
- },
+ "headline": null,
  "legenda": "meio",
  "estiloLegenda": "vermelho",
  "cortar": [
   [
-   10.0,
-   14.3
+   10.7,
+   15.5
   ],
   [
-   45.1,
-   49.4
+   44.45,
+   52.25
   ],
   [
-   56.7,
-   59.8
+   57.65,
+   61.0
   ],
   [
-   75.7,
-   85.4
+   76.1,
+   86.85
   ]
  ],
- "rostoY": 990,
- "olhosY": 932
+ "rostoY": 998,
+ "olhosY": 941,
+ "fotos": [
+  {
+   "de": 0,
+   "ate": 10.0,
+   "img": "public/projetos/al-1511-ad04/headline.png",
+   "modo": "canto",
+   "box": [
+    46,
+    186,
+    988,
+    178
+   ]
+  }
+ ]
 }
