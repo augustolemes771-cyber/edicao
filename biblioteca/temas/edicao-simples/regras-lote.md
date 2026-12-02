@@ -65,7 +65,9 @@ Cada agente edita os SEUS vídeos do começo ao fim e só escreve nos arquivos d
    `2 PERSONAGENS`/`OUTRA PARTE DO MESMO AD`, `DIAGNÓSTICO` (áudio mais curto que o vídeo, imagens da criadora no Drive, refs já baixadas)
    e `FORMATO`; `entrada/<lote>/brief-<p>.md` = estas regras + só os blocos do formato detectado (`scripts/formato-ad.py`).
 2. O `lote.py adiantar` (depois do casar) já gerou `literal.json`, `silencios.json` e `rosto.json` (menos nos projetos de 2 personagens/partes).
-   Rode `python scripts/ads-literal.py <p>` normalmente (agora é instantâneo, lê o literal.json) e LEIA as suspeitas; refaça o literal com
+   Rode `python scripts/ads-literal.py <p>` normalmente (agora é instantâneo, lê o literal.json) e LEIA as suspeitas; a saída agora é uma linha `REPETIÇÃO SUSPEITA a-b s` por faixa (`--pares` mostra os pares) e, se aparecer
+   `TOMADA ENGOLIDA a-b s` (literal com >= 5 palavras a mais que a transcrição), a janela sai no `cortar` ou a transcrição é corrigida
+   nela ANTES do 1º montar — nunca montar com janela engolida mantida; refaça o literal com
    `--refazer` só se trocar o bruto. `python scripts/ads-literal.py <p>` → repetições/palavras cortadas com tempo NO BRUTO (transcrição ao pé da letra). Confira cada
    suspeita (ouvindo pela energia ou com `python scripts/whisper-janela.py <p> A B`) e ponha a tomada errada em `cortar` [[a, b], ...]
    (do início da frase errada ao início da frase do recomeço). Acentos aparecem quebrados nesse arquivo: normal.
@@ -89,6 +91,20 @@ Cada agente edita os SEUS vídeos do começo ao fim e só escreve nos arquivos d
 5. Preparar: `python scripts/rosto-topo.py <p>` (pausas-fala e rosto-legenda já rodaram no `adiantar`: só rode de novo para mudar
    parâmetros ou se o bruto foi trocado — duplas: rode `pausas-fala.py` e `rosto-legenda.py` depois do duplas-lado).
 6. Conferir cortes sem montar: `python scripts/montar-ads.py <p> --so-cortes` (veja se nada da copy saiu e se a tomada errada saiu).
+   **Toda linha `AVISO` do montar-ads (e do `--so-cortes`) é resolvida ou justificada no relatório antes do render** (02/12). O
+   `--so-cortes` agora também imprime: a costura de cada `cortar` em texto (`no meu | sono. ... | E o`), a seta (`seta em X s ...;
+   frase/gatilho/plano/fallback`), o rabo, `emendas:` (folga pela energia e fragmentos órfãos da tomada errada tirados), a lista de
+   regravações, `palavras mantidas sem áudio` (transcrição deslocada ali: retemporize) e grava `out/ass/<p>-info.json`.
+   O montar-ads faz sozinho desde 02/12 (não repita à mão): rabo de 0,35 s depois da última voz pela energia (sem `manter` no rabo;
+   se o bruto acaba antes, congela o último quadro), emenda com 0,14 s depois da voz / 0,07 s antes, corte na grade de 1/30 s (sem
+   deriva de lábio), duplicata da emenda fora da legenda (ELE ELE), placeholder ` x` fora da legenda (com AVISO da lacuna: é tomada
+   não transcrita → `cortar`), "Legenda por Sônia Ruberti" no fim, nomes do `nomes.json` + junção pela copy ("de malato" → dimalato).
+   Campos novos opcionais no plano: `"seta": <s do bruto>` (obrigatório quando aparecer `AVISO: CTA não achado`); em split/fundo
+   `"ateFala": true` (sem `ate`/`dur`: o clipe sai no fim da 1ª pausa >= 1 s depois de `de`, isto é, quando ela volta a falar; use
+   junto com `manter` na pausa) e `"mudoOk": true` (clipe mudo de propósito); em `sons`, `"ate"` (fim no bruto) no lugar de `dur`.
+   ERRO que bloqueia: clipe da ref MUDO sobre pausa mantida sem `audio`/`sons`/`mudoOk`; `audio` apontando para arquivo sem faixa
+   de áudio (recorte da ref SEMPRE com `-c:a aac`); `checar-plano` com FALHA (pedido legítimo do usuário que contraria a regra:
+   explique em `_avisos`/`_roteiro` e a FALHA vira aviso). Comparar com o comportamento antigo: `--desligar rabo,grade,emendas,...`.
 7. Montar SEMPRE pela fila da placa: `python scripts/gpu-vez.py -- python scripts/montar-ads.py <p>` → `out/<p>-final.mp4`.
 8. Conferir o final com o PORTÃO (02/12): `python scripts/conferir-ad.py <p> --transcrever` (retranscreve o final pela fila do
    Whisper se preciso e mede tudo em ~20 s: ffprobe, áudio/rabo/buracos, legenda × fala, nome errado na tela, frase repetida,
