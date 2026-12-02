@@ -1,5 +1,5 @@
 # Regras do lote de ADs das criadoras (resumo para agentes — vale hoje; histórico completo em aprendizado.md)
-<!-- regras sincronizadas até 2026-12-01 -->
+<!-- regras sincronizadas até 2026-12-02 -->
 <!-- Lição nova: python scripts/aprendizado.py add "<texto>" --regras <seção|nenhuma> (escreve no aprendizado.md e aqui). -->
 
 Cada agente edita os SEUS vídeos do começo ao fim e só escreve nos arquivos deles (`src/projetos/<p>/*`, `public/projetos/<p>/*`,
@@ -14,6 +14,8 @@ Cada agente edita os SEUS vídeos do começo ao fim e só escreve nos arquivos d
    queixo), seta laranja do CTA até o fim, áudio normalizado.
 3. **Tomada errada sai, fica a última** ("fala a mesma frase 2 vezes" = erro). Anáfora proposital da copy fica. Gaguejada e palavra
    cortada ("estretar--") saem. Só se corta ENTRE frases, nunca no meio da palavra; folga 0,14 s depois da fala.
+   Frases PARALELAS da copy ("não tô usando maquiagem / não tô usando filtro") não são regravação: confira a lista de regravação do
+   `--so-cortes` e proteja com `manter` (Vanessa 26/11 AD 04, devolvido em 02/12).
 4. **B-roll do produto** (foto em tela dividida "topo"): só quando a criadora NÃO mostra o produto. Se ela segura/mostra o produto em
    qualquer parte = sem B-roll. Confira por quadros do bruto na fala do produto e no fim. O frasco conta-gotas rosa é o Composto Meno.
    Fotos: `.painel/mcf/ref/` ou o Drive `G:/.shortcut-targets-by-id/1wd5aD4PLLcLaBC4yBvvauHS2cM1YVbW0/CONTAS(FELIPE EDITAR)/PRODUTOS`
@@ -38,8 +40,13 @@ Cada agente edita os SEUS vídeos do começo ao fim e só escreve nos arquivos d
    (`ffmpeg -i x.HEIC -frames:v 1 x.jpg`); a ficha lista as imagens em DIAGNÓSTICO. Envelheça LOCALMENTE (`scripts/envelhecer.py`, venv-ia;
    nunca serviço externo) e nunca entregue a selfie crua quando o roteiro pede envelhecida. Foto pequena no canto não pode tampar o
    rosto: confira 0,3/1,5/2,5/3,8 s e, se tampar, passe para o canto de cima à direita ([710, 120, 330, 440]).
+   **Vanessa: foto de "antes" = aparência CANSADA, nunca envelhecida** (REGRA DO USUÁRIO 02/12). "Cansada" = só olhos + tom, em cima da
+   foto original do Drive (SD CANSADA misturado só na região dos olhos + saturação 0,84/brilho 0,96; nunca o rosto inteiro; receita em
+   aprendizado 02/12). Pedido do usuário que contraria o checar-plano ("envelhecid" no nome): `_avisos` no plano + montar com `--forcar`.
 10. **Som da ref sem pausa gravada** (REGRA DO USUÁRIO 02/12): o som roda JUNTO com a fala, misturado por baixo (`sons` modo mistura,
-   volume ~0,3), começando no fim da frase do gancho; NÃO abrir pausa com quadro parado nem câmera lenta.
+   volume ~0,3), começando no fim da frase do gancho; NÃO abrir pausa com quadro parado nem câmera lenta. O recorte do som não pode
+   trazer a VOZ do criador da ref (o demucs não separa pum/ronco de boca; whisper-cli ouvindo palavras no recorte = tem voz): use o som
+   limpo de `public/projetos/v3011-ad02/ref-1.mp4` (0-0,5 s) ou o CC0 Freesound 183551.
 11. **"2 personagens" no roteiro ≠ duplas-lado automaticamente** (02/12): (1) 2 lados gravados → duplas-lado; (2) "tela cheia/takes
    diferentes" → trims em tela cheia; (3) um lado só gravado (Maria Clara 22/11) → como gravado, sem duplas-lado, e pendência. A ficha
    já diz qual parece ser (`2 PERSONAGENS ...`) e se o AD veio em 2 arquivos (`OUTRA PARTE DO MESMO AD` = um agente só para as duas).
@@ -117,7 +124,7 @@ Cada agente edita os SEUS vídeos do começo ao fim e só escreve nos arquivos d
   de quem pergunta passa por cima de quem responde, quem responde fica NA FRENTE (oclusão da Lívia 05/06); antes, confira de quem é a mão.
   Bruto trocado pelo duplas-lado: refaça literal/pausas/rosto (`ads-literal.py <p> --refazer`, `pausas-fala.py`, `rosto-legenda.py`).
 - **Ronco/som na pausa** ("ronca assim?"): `entrada/lote2711/ronco.py <p>` mede a pausa; som com `sons` + `manter`. Sem pausa gravada:
-  abrir 2,8 s de imagem congelada (guardar `bruto-sem-pausa.mov`, empurrar a transcrição).
+  NÃO abrir pausa congelada (regra 10, REGRA DO USUÁRIO 02/12): o som entra misturado por baixo da fala.
 - **Vídeo de fundo com a criadora no canto**: `fundo` + `scripts/mascara.py`; fundo roda até acabar com o áudio dele; legenda sobe
   para y 760 durante o fundo; B-roll só depois do fundo.
 - Refs do TikTok: baixe por tikwm/ssstik (yt-dlp costuma ser bloqueado); guarde em `public/projetos/<p>/ref-*.mp4`.
