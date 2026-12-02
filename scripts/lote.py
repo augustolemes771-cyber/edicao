@@ -14,7 +14,7 @@
 import json, os, re, shutil, subprocess, sys, time, unicodedata, datetime, difflib
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(RAIZ)
 sys.path.insert(0, os.path.join(RAIZ, 'scripts'))
-from entrega import ORIGEM, pasta_final
+from entrega import ORIGEM, pasta_final, apagar_origem_vazia
 
 # Pasta no Drive -> (prefixo do projeto, nome no final, roteiros [Google Docs]). Pasta nova de criadora: acrescente aqui.
 CRIADORAS = {
@@ -209,8 +209,10 @@ def casar():
 def nome_final(cr, rel):
     base = VIDEO.sub('', rel.split('/')[-1])
     base = re.sub(r'\s*video-\d{8}-\d{4}', '', base).strip()   # Letícia: "23 11 ad 06 video-20261127-1645"
+    base = re.sub(r'\s*\(\d+\)$', '', base).strip()               # Larissa 26/11 "AD05 (1)": o "(1)" é cópia do Drive, não faz parte do nome
     if not re.search(r'\d\d[ ./-]\d\d', base):                   # data só na pasta (Fernanda "23 11/AD01.mov")
-        dt = re.findall(r'(\d\d[ ./-]\d\d)', rel)
+        # Procurar a data DENTRO de cada pasta do caminho, nunca atravessando a barra: "CONTA 01/22 11" dava "01/22" (02/12).
+        dt = [m for parte in rel.split('/')[:-1] for m in re.findall(r'(?<!\d)(\d\d[ .-]\d\d)(?!\d)', parte)]
         if dt: base = f'{dt[-1]} {base}'
     return f'{CRIADORAS[cr][1]} {base}'
 
@@ -242,6 +244,9 @@ def entregar():
         os.makedirs(dest, exist_ok=True)
         shutil.copy2(final, os.path.join(dest, nome + '.mp4'))
         for o in origs: shutil.move(o, os.path.join(dest, os.path.basename(o)))
+        # Regra de 02/12: a pasta de origem que ficou vazia também sai (vai para a lixeira do Drive).
+        for o in origs:
+            for pv in apagar_origem_vazia(o): print('   pasta de origem apagada:', os.path.relpath(pv, ORIGEM))
         print('   ok')
 
 

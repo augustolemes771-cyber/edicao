@@ -200,7 +200,10 @@ if (process.env.ELEVENLABS_API_KEY) {
 			if (!toCaptions({whisperCppOutput: r}).captions.length) throw new Error('transcrição vazia');
 			resultado = r;
 		} catch (e) {
-			writeFileSync(path.join(pastaCuda, 'falhou.txt'), String(e?.message ?? e).slice(0, 2000));
+			// Processo morto de fora (código 143/SIGTERM, ex.: fila interrompida) não é defeito da placa: não marca "falhou"
+			// (02/12: a marca de ontem jogou 6 vídeos para a CPU, 25 min cada em vez de 10 s).
+			const morto = /code 143|SIGTERM|SIGKILL/.test(String(e?.message ?? e));
+			if (!morto) writeFileSync(path.join(pastaCuda, 'falhou.txt'), String(e?.message ?? e).slice(0, 2000));
 			console.log(JSON.stringify({aviso: `A transcrição na placa NVIDIA falhou (${String(e?.message ?? e).slice(0, 160)}). Usando a CPU; atualize o driver da NVIDIA e apague ${path.join(pastaCuda, 'falhou.txt')} para tentar de novo.`}));
 		}
 	}

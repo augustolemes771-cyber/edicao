@@ -40,6 +40,34 @@ def pasta_final(criadora, nome, criar=True):
     return dest
 
 
+IGNORAR = {'desktop.ini', '.ds_store', 'thumbs.db'}
+
+
+def apagar_origem_vazia(arq_original, seco=False):
+    """Regra do usuário de 02/12: depois de mover o original para "videos prontos", apaga a pasta de onde ele veio
+    (e as pastas de cima que ficarem vazias), mas nunca a pasta da criadora nem uma pasta que ainda tenha outro arquivo.
+    No Google Drive a pasta apagada vai para a lixeira (dá para recuperar por 30 dias). Devolve as pastas apagadas."""
+    raiz = os.path.normcase(os.path.abspath(ORIGEM))
+    pasta = os.path.dirname(os.path.abspath(arq_original))
+    apagadas = []
+    while True:
+        rel = os.path.relpath(os.path.normcase(pasta), raiz)
+        if rel.startswith('..') or os.sep not in rel:  # fora da origem, a própria origem ou a pasta da criadora: para
+            break
+        if not os.path.isdir(pasta):
+            break
+        resto = [n for n in os.listdir(pasta) if n.lower() not in IGNORAR]
+        if resto:
+            break
+        if not seco:
+            for n in os.listdir(pasta):
+                os.remove(os.path.join(pasta, n))
+            os.rmdir(pasta)
+        apagadas.append(pasta)
+        pasta = os.path.dirname(pasta)
+    return apagadas
+
+
 if __name__ == '__main__':
     # python scripts/entrega.py  -> mostra para onde vai cada criadora (sem criar nada)
     for c in ['Fernanda', 'Lorena', 'Vanessa Aranha', 'Karol Palhares', 'Aline', 'LARISSA', 'LIVIA', 'MARIANA',

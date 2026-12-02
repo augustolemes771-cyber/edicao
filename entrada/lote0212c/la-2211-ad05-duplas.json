@@ -1,0 +1,24 @@
+{
+ "projeto": "la-2211-ad05b",
+ "fonteQ": "public/projetos/la-2211-ad05/bruto.mov",
+ "fonteR": "public/projetos/la-2211-ad05b/orig.mov",
+ "mascara": "public/projetos/mk-la-2211-ad05b/mascara.mp4",
+ "mascaraDe": 0,
+ "recorte": {"espelhar": false, "x": -180, "y": 0},
+ "fundo": {"escala": 1.2, "x": 0, "y": 0},
+ "pares": [
+  {"q": [1.05, 4.7], "falaQ": [1.25, 4.53], "pergunta": "Eu como e daqui a pouco já tô com fome de novo.",
+   "r": [4.3, 6.0], "falaR": [4.45, 5.85], "resposta": "Mounjarin Psyllium.",
+   "idleR": [[0.0, 4.3]], "idleQ": [[4.7, 8.0]]},
+  {"q": [12.2, 17.15], "falaQ": [12.38, 16.98], "pergunta": "Meu intestino tá preso, tem dia que eu nem consigo ir ao banheiro.",
+   "r": [10.9, 12.85], "falaR": [11.05, 12.68], "resposta": "Mounjarin Psyllium.",
+   "idleR": [[5.95, 10.9]], "idleQ": [[17.15, 20.5]]},
+  {"q": [21.6, 25.3], "falaQ": [21.78, 25.15], "pergunta": "Eu me sinto pesada e estufada depois de comer.",
+   "r": [21.1, 23.0], "falaR": [21.25, 22.83], "resposta": "Mounjarin Psyllium.",
+   "idleR": [[12.85, 21.1]], "idleQ": [[25.3, 29.5]]},
+  {"q": [30.3, 34.4], "falaQ": [30.45, 34.25], "pergunta": "Eu tô sempre beliscando alguma coisa entre as refeições.",
+   "r": [10.9, 12.85], "falaR": [11.05, 12.68], "resposta": "Mounjarin Psyllium.",
+   "idleR": [[26.2, 30.4]], "idleQ": [[34.4, 36.3]]}
+ ],
+ "resto": 30.6
+}

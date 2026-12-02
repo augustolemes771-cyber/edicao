@@ -20,4 +20,5 @@ Motor de edição de vídeo em Remotion (canal Mateus Dias). Para editar um víd
   (o painel também envia ajustes e transcrições para a mesma branch).
 - Lotes de ADs das criadoras (regra de 29/11/2026): os vídeos prontos vão para o Drive "CONTAS A POSTAR(ttk)",
   em `<Criadora>/videos prontos/<nome do final>/` com o final editado e o original. Use `scripts/entrega.py` (`pasta_final`).
-  Nada novo vai para `augusto/`. Denner não é criador: não edite os vídeos dele.
+  Nada novo vai para `augusto/`. Denner não é criador: não edite os vídeos dele. A pasta de origem que fica vazia depois de
+  mover o original é apagada (`apagar_origem_vazia`, regra de 02/12).
