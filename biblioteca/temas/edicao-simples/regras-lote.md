@@ -27,6 +27,23 @@ Cada agente edita os SEUS vídeos do começo ao fim e só escreve nos arquivos d
    Depois de rodar, leia `src/projetos/<p>/nomes-suspeitas.txt`: JUNTOU (2 palavras viraram 1 pela copy) e SUSPEITA (palavra fora
    da copy parecida com uma dela, ex.: plantar/plantago, retinal/retinol): confira só essas na legenda; corrija na transcrição.
    O Whisper também inventa "Legenda por Sônia Ruberti" no fim (cortar) e espalha palavras em silêncio longo (retemporizar pela energia).
+8. **Marca = a que a criadora FALA** (02/12): a pasta do Drive pode ter a marca errada (Aline 16/11 AD 04 "Soldiers", ela diz Soufit).
+   A ficha traz `MARCA (copy) ... | PASTA/TÍTULO ...` e `<-- DIVERGE` quando não batem: o B-roll segue a fala. Foto oficial e notas de
+   cada marca (white-label AME SSE = Nação Verde, frasco rosa = Composto Meno): `biblioteca/temas/edicao-simples/marcas.json`.
+9. **Foto da criadora** ("foto dela envelhecida, no drive"): procure na pasta INTEIRA da criadora no Drive, raiz incluída e .HEIC
+   (`ffmpeg -i x.HEIC -frames:v 1 x.jpg`); a ficha lista as imagens em DIAGNÓSTICO. Envelheça LOCALMENTE (`scripts/envelhecer.py`, venv-ia;
+   nunca serviço externo) e nunca entregue a selfie crua quando o roteiro pede envelhecida. Foto pequena no canto não pode tampar o
+   rosto: confira 0,3/1,5/2,5/3,8 s e, se tampar, passe para o canto de cima à direita ([710, 120, 330, 440]).
+10. **Som da ref sem pausa gravada** (REGRA DO USUÁRIO 02/12): o som roda JUNTO com a fala, misturado por baixo (`sons` modo mistura,
+   volume ~0,3), começando no fim da frase do gancho; NÃO abrir pausa com quadro parado nem câmera lenta.
+11. **"2 personagens" no roteiro ≠ duplas-lado automaticamente** (02/12): (1) 2 lados gravados → duplas-lado; (2) "tela cheia/takes
+   diferentes" → trims em tela cheia; (3) um lado só gravado (Maria Clara 22/11) → como gravado, sem duplas-lado, e pendência. A ficha
+   já diz qual parece ser (`2 PERSONAGENS ...`) e se o AD veio em 2 arquivos (`OUTRA PARTE DO MESMO AD` = um agente só para as duas).
+12. **Pendências para o usuário** (02/12): não pergunte; quando o material NÃO permite cumprir o roteiro (foto inexistente depois de
+   procurar na pasta inteira, segundo lado não gravado, pausa não gravada, áudio do bruto truncado — a ficha avisa —, frase da copy não
+   gravada), registre no plano-ad.json `"_pendenciasUsuario": [{"tipo": "foto-criadora|foto-produto|segundo-lado|pausa-som|audio-bruto|copy-nao-gravada|desvio-ref",
+   "pediu": "...", "temos": "...", "fez": "...", "pergunta": "... [opção A] [opção B]", "bloqueia": false}]`. Trocar canto/tamanho NÃO é
+   pendência. O principal junta tudo com `python scripts/lote.py perguntas` e manda ao usuário uma vez, no fim.
 
 ## Passo a passo por vídeo (na raiz `C:/Users/vanus/edicao-painel`, Git Bash, `export PYTHONIOENCODING=utf8`)
 1. Leia a seção do roteiro que o principal indicou (copy + coluna EDITOR) e a transcrição `src/projetos/<p>/transcricao.json`
