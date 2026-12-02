@@ -1,16 +1,16 @@
 {
- "_roteiro": "Aline: 13/11 AD 03 - NAC Nação Verde (não mostra o produto: segura o transmissor preto do microfone, não o pote; B-roll nac-nacaoverde.png em tela dividida nas duas marcações: \"é esse aqui, o NAC\" e \"o NAC que eu tô indicando é esse aqui\" + CTA até o fim); legenda vermelho no meio; som do começo da ref ssstik.io_1794572141161 (efeito 0,08-1,60 s da ref, antes da voz dela, sem mistura) depois de \"Tá soltando pum podre?\": ela não deixou pausa, aberto 1,5 s de imagem congelada em 2,15 s (bruto-sem-pausa.mov guardado, transcrição +1,5 s); seta até o fim; sem headline | correção 02/12 (auditoria): som do começo em 2,06 s (cobre o silêncio digital do congelado 2,05-3,56 s; com 2,02 ainda sobrava um vão de 30 ms no fim do rabo do efeito, sem buraco antes do ruído de sala); manter [194,25-194,85] para sobrar folga depois de \"caro\" (o -shortest come ~0,3 s de áudio no fim); últimas palavras (bem/mais/caro) retemporizadas pela energia: a voz acaba em 194,24 s",
+ "_roteiro": "Aline: 13/11 AD 03 - NAC Nação Verde (não mostra o produto: segura o transmissor preto do microfone, não o pote; B-roll nac-nacaoverde.png em tela dividida nas duas marcações: \"é esse aqui, o NAC\" e \"o NAC que eu tô indicando é esse aqui\" + CTA até o fim); legenda vermelho no meio; som do começo da ref ssstik.io_1794572141161 (efeito 0,08-1,60 s da ref, antes da voz dela, sem mistura) depois de \"Tá soltando pum podre?\": ela não deixou pausa, aberto 1,5 s de imagem congelada em 2,15 s (bruto-sem-pausa.mov guardado, transcrição +1,5 s); seta até o fim; sem headline | correção 02/12 (auditoria): som do começo em 2,06 s (cobre o silêncio digital do congelado 2,05-3,56 s; com 2,02 ainda sobrava um vão de 30 ms no fim do rabo do efeito, sem buraco antes do ruído de sala); manter [194,25-194,85] para sobrar folga depois de \"caro\" (o -shortest come ~0,3 s de áudio no fim); últimas palavras (bem/mais/caro) retemporizadas pela energia: a voz acaba em 194,24 s | correção 02/12 (2ª rodada, verificador): bruto.mov refeito a partir do bruto-sem-pausa.mov honrando o start_time do áudio (0,1017 s): áudio deslocado +0,1017 s e silêncio de 1,500 s (= os 45 quadros congelados) inserido em 2,1667 s, onde começa o congelado (antes o áudio tinha +1,398 s); transcrição, literal, cortar/manter/produto +0,10 s; silencios.json refeito pelo pausas-fala; som do começo em 2,16 s (silêncio digital do bruto agora em 2,17-3,67 s); \"podre?\" acaba em ~1,99 s; a voz acaba em ~194,34 s",
  "split": [],
  "fotos": [],
  "produto": [
   {
-   "de": 103.76,
-   "ate": 112.4,
+   "de": 103.86,
+   "ate": 112.5,
    "img": "public/projetos/al-1311-ad03/nac-nacaoverde.png",
    "modo": "topo"
   },
   {
-   "de": 155.44,
+   "de": 155.54,
    "ate": 195.6,
    "img": "public/projetos/al-1311-ad03/nac-nacaoverde.png",
    "modo": "topo"
@@ -21,31 +21,31 @@
  "estiloLegenda": "vermelho",
  "cortar": [
   [
-   48.85,
-   70.5
+   48.95,
+   70.6
   ],
   [
-   93.9,
-   98.05
+   94.0,
+   98.15
   ],
   [
-   163.5,
-   184.8
+   163.6,
+   184.9
   ]
  ],
  "manter": [
   [
-   1.85,
-   4.0
+   1.95,
+   4.1
   ],
   [
-   194.25,
-   194.85
+   194.35,
+   194.95
   ]
  ],
  "sons": [
   {
-   "de": 2.06,
+   "de": 2.16,
    "arquivo": "public/projetos/al-1311-ad03/som-inicio.wav",
    "dur": 1.52,
    "volume": 1.0
