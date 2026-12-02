@@ -7,28 +7,28 @@
    "ate": 5.3,
    "video": "public/projetos/v3011-ad01/ref-a.mp4",
    "inicio": 0.0,
-   "crop": "576:512:0:512"
+   "crop": "576:414:0:610"
   },
   {
    "de": 22.3,
-   "ate": 26.2,
+   "ate": 26.1,
    "video": "public/projetos/v3011-ad01/ref-a.mp4",
-   "inicio": 6.95,
-   "crop": "576:512:0:512"
+   "inicio": 6.93,
+   "crop": "576:414:0:610"
   },
   {
-   "de": 48.2,
-   "ate": 51.8,
+   "de": 31.75,
+   "ate": 36.2,
    "video": "public/projetos/v3011-ad01/ref-a.mp4",
-   "inicio": 34.6,
-   "crop": "576:512:0:512"
+   "inicio": 34.5,
+   "crop": "576:414:0:610"
   },
   {
    "de": 60.3,
-   "ate": 64.3,
+   "ate": 64.2,
    "video": "public/projetos/v3011-ad01/ref-a.mp4",
    "inicio": 73.6,
-   "crop": "576:512:0:512"
+   "crop": "576:431:0:593"
   }
  ],
  "fotos": [],
@@ -52,5 +52,6 @@
  "estiloLegenda": "vermelho",
  "cortar": [],
  "rostoY": 606,
- "olhosY": 534
+ "olhosY": 534,
+ "_split_nota": "Crops a partir da borda do clipe na ref (y=610 nos 3 primeiros, y=593 no intestino): o 576:512:0:512 antigo pegava a tarja da headline da ref e a camiseta/mão do apresentador (devolvido 02/12). Clipe da cozinha (ref 34,5-38,97) vai na fala da creatina, como na ref ('força física, capacidade cerebral e resistência')."
 }
