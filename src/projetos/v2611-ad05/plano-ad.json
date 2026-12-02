@@ -5,13 +5,13 @@
  "fotos": [
   {
    "de": 0,
-   "ate": 4.11,
+   "ate": 2.05,
    "img": "public/projetos/v2611-ad05/foto-medico.png",
    "crop": "415:380:0:60",
    "modo": "canto",
    "box": [
-    40,
-    300,
+    710,
+    120,
     330,
     440
    ]
@@ -23,5 +23,11 @@
  "estiloLegenda": "vermelho",
  "cortar": [],
  "rostoY": 719,
- "olhosY": 643
+ "olhosY": 643,
+ "manter": [
+  [
+   113.2,
+   114.1
+  ]
+ ]
 }

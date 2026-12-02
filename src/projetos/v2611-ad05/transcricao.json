@@ -1477,18 +1477,25 @@
   "confidence": 0.992805
  },
  {
-  "text": " cápsula,",
+  "text": " cápsula",
   "startMs": 62000,
+  "endMs": 62330,
+  "timestampMs": null,
+  "confidence": 0.990999
+ },
+ {
+  "text": " disso,",
+  "startMs": 62330,
   "endMs": 62660,
   "timestampMs": null,
   "confidence": 0.990999
  },
  {
-  "text": " descápsula",
+  "text": " cápsula",
   "startMs": 62660,
   "endMs": 63230,
   "timestampMs": null,
-  "confidence": 0.163235
+  "confidence": 0.9
  },
  {
   "text": " daquilo,",
