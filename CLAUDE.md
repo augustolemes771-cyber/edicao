@@ -22,3 +22,9 @@ Motor de edição de vídeo em Remotion (canal Mateus Dias). Para editar um víd
   em `<Criadora>/videos prontos/<nome do final>/` com o final editado e o original. Use `scripts/entrega.py` (`pasta_final`).
   Nada novo vai para `augusto/`. Denner não é criador: não edite os vídeos dele. A pasta de origem que fica vazia depois de
   mover o original é apagada (`apagar_origem_vazia`, regra de 02/12).
+- Modelos e créditos (regra do usuário, 02/12/2026): economizar o máximo sem perder qualidade. Sessão principal, auditoria,
+  verificação, diagnóstico e qualquer decisão sobre roteiro/ref/imagem: Fable (o modelo da sessão). Edição de um vídeo
+  inteiro por agente (ler ficha, plano, montar): Opus. Tarefas mecânicas com receita pronta (remontar, retranscrever, medir
+  energia/quadros, copiar para o Drive, renomear, máscara RVM): Sonnet. Use os agentes de `.claude/agents/` (`editor-ad`,
+  `executor-mecanico`, `verificador`) ou passe `model` no Agent/Workflow; nunca suba o modelo de uma tarefa mecânica
+  "por garantia": a qualidade vem do verificador em Fable, não do executor.
