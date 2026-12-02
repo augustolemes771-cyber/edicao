@@ -20,8 +20,10 @@ Cada agente edita os SEUS vídeos do começo ao fim e só escreve nos arquivos d
    tela dividida = foto PEQUENA flutuando no canto, como na ref (ref ssstik.io_1795698022902 "Ainda bem que ELE falou isso": foto do
    médico pequena no canto de cima à esquerda) → `fotos` com `"modo": "canto", "box": [40, 300, 330, 440]`. Na dúvida, veja a ref.
 6. Palavras proibidas que o roteiro mandar mutar (ex.: "retenção", "pochete") → `mutar`, medindo no bruto (`mudosBruto`).
-7. Whisper erra nomes: Regivex/Reguex = Rejuvex, Monjarin/Monjair = Mounjarin, piscílio = psyllium, Alasfit/AOSFIT = Always Fit,
-   Sofit/Solfit = Soufit, Soudier = Soldiers, "composto menu/menor" = Composto Meno, Covita = Covitta, Alivio Life = Alivo Life.
+7. Whisper erra nomes: a lista única fica em `biblioteca/temas/edicao-simples/nomes.json` (aplicada por `scripts/lote_nomes.py`;
+   veja com `python scripts/lote_nomes.py --tabela`). Nome novo errado: acrescente lá, com exemplo, e rode `--testar`.
+   Depois de rodar, leia `src/projetos/<p>/nomes-suspeitas.txt`: JUNTOU (2 palavras viraram 1 pela copy) e SUSPEITA (palavra fora
+   da copy parecida com uma dela, ex.: plantar/plantago, retinal/retinol): confira só essas na legenda; corrija na transcrição.
    O Whisper também inventa "Legenda por Sônia Ruberti" no fim (cortar) e espalha palavras em silêncio longo (retemporizar pela energia).
 
 ## Passo a passo por vídeo (na raiz `C:/Users/vanus/edicao-painel`, Git Bash, `export PYTHONIOENCODING=utf8`)
