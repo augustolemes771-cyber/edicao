@@ -72,15 +72,22 @@ Cada agente edita os SEUS vídeos do começo ao fim e só escreve nos arquivos d
    parâmetros ou se o bruto foi trocado — duplas: rode `pausas-fala.py` e `rosto-legenda.py` depois do duplas-lado).
 6. Conferir cortes sem montar: `python scripts/montar-ads.py <p> --so-cortes` (veja se nada da copy saiu e se a tomada errada saiu).
 7. Montar SEMPRE pela fila da placa: `python scripts/gpu-vez.py -- python scripts/montar-ads.py <p>` → `out/<p>-final.mp4`.
-8. Conferir o final:
-   - duração do vídeo = do áudio (`ffprobe -show_entries stream=codec_type,duration`), diferença < 0,1 s;
-   - 1 folha de quadros do final (legenda legível, sem tampar o rosto, B-roll/split/headline nos lugares certos, seta no fim);
-   - retranscreva o final: `node scripts/transcrever.mjs rev-<p> out/<p>-final.mp4` (com `ELEVENLABS_API_KEY=` vazio e a pasta
-     `src/projetos/rev-<p>` criada) e procure frase repetida e palavra cortada que sobrou; se achar, corte e remonte;
-   - compare a copy com o final palavra por palavra (a detecção de regravação pode cortar a anáfora sem avisar: `semRegravacao: true`);
+8. Conferir o final com o PORTÃO (02/12): `python scripts/conferir-ad.py <p> --transcrever` (retranscreve o final pela fila do
+   Whisper se preciso e mede tudo em ~20 s: ffprobe, áudio/rabo/buracos, legenda × fala, nome errado na tela, frase repetida,
+   copy cortada × não gravada, seta, congelado, rosto tampado). Grava `out/conferir/<p>.json` e `out/conferir/<p>-folha.jpg`.
+   - REPROVA = corrigir e rodar de novo (cada reprova imprime "como corrigir"). No máximo 2 remontagens por causa de reprova;
+     depois disso termine como REPROVADO-JUSTIFICADO com cada reprova e o motivo no relatório (o principal decide).
+   - AVISO = citar no relatório. `copy-nao-gravada` é sempre aviso para o usuário, nunca motivo para remontar.
+   - LEIA a folha `out/conferir/<p>-folha.jpg` (quadros nos instantes dos achados, com fala, legenda e caixa do rosto) e anote:
+     legenda, rosto, B-roll/foto/split, headline (nº de linhas da ficha), seta e, nas duplas, ninguém congelado. O portão não
+     mede formato das duplas, roteiro cumprido nem conteúdo da headline: isso continua com você.
+   - Não apague palavras do `transcricao.json` para passar no portão: ele compara com `transcricao-orig.json` (reprova
+     `transcricao-editada`). Troca de grafia (regra 7) é livre.
    - RABO: a última palavra da copy tem de estar no final (o corte de pausas come "de novo"/"acabe" perto do fim do bruto):
      `manter [[fim_da_fala-0.3, fim_da_fala+0.7]]`.
-9. Relatório final (curto): projeto, AD casado, cortes de tomada errada, e o **CHECKLIST da ficha copiado com, ao lado de cada item,
+   - A entrega (`lote.py entregar`) só sai com `out/conferir/<p>.json` aprovado e do MESMO arquivo final (remontou = confira de novo).
+9. Relatório final (curto): comece por `python scripts/conferir-ad.py <p> --relatorio` (projeto, duração, status do portão,
+   copy não gravada já em texto para o usuário, seta × CTA, cortes de tomada errada com o texto, headline); acrescente: projeto, AD casado, e o **CHECKLIST da ficha copiado com, ao lado de cada item,
    o que foi feito ou por que não**; pendências (`_pendenciasUsuario`) e avisos com destaque.
 
 ## Formatos especiais já resolvidos (copie a solução, não reinvente)
