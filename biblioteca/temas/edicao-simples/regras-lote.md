@@ -140,7 +140,7 @@ Cada agente edita os SEUS vídeos do começo ao fim e só escreve nos arquivos d
   lugar). Nada de vai-e-volta nem pedaço de outro momento (parece looping). Se a espera gravada é curta, o script estica o trecho com
   câmera lenta INTERPOLADA (minterpolate, padrão desde 02/12, até 6x; aprendizado l.105) e grava "AVISAR O USUÁRIO" em
   `src/projetos/<p>/duplas.json` quando passa de 1,85x (exceção avisada da regra de 01/12): copie no relatório. Uma fala depois da
-  outra, sem sobrepor (≥ 0,15 s entre elas). Perguntas e respostas medidas pela ENERGIA, conferidas com
+  outra, sem sobrepor (≥ 0,15 s entre elas). Perguntas e respostas medidas pela ENERGIA (rascunho: `scripts/duplas-medir.py`), conferidas com
   `python scripts/whisper-janela.py <p> A B`.
   **Checador (02/12):** `--checar` (segundos, sem ffmpeg) e todo render passam pelo `scripts/duplas-conferir.py`: REPROVA (código 2,
   nada renderizado) quem fica parado > 0,5 s, espelho, escala ≠ 1.0, máscara que não cobre o trecho usado; AVISA lenta > 1,85x, pausa
