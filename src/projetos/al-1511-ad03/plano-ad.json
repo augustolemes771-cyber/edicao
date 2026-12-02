@@ -1,0 +1,34 @@
+{
+ "_roteiro": "Aline: 15/11 AD 03 - Melatonina Neo Quimica (nao mostra o produto, so segura um comprimido: B-roll em tela dividida); headline Corpo pedindo pra dormir, ; legenda vermelho; seta ate o fim",
+ "_copy": "Se você deita exausto e não consegue desligar, para o que você tá fazendo e presta atenção aqui. Eu já tô indo dormir, mas eu resolvi compartilhar com você isso aqui. Eu tava numa fase que eu deitava destruído de cansaço, mas a minha cabeça não parava,sabe? Eu ficava rolando na cama, acordava várias vezes na noite e de manhã parecia que eu não tinha dormido de verdade. Aí me indicaram essa melatonina aqui ó, ela é orodispersível, sabor maracujá, você coloca na boca e deixa derreter, sem nem precisar de água, e ainda não tem açúcar nem caloria. Eu comecei a tomar 1 comprimido uns 20 minutos antes de deitar e juro que parece que alguém deu um desligar na minha cabeça. Você relaxa de verdade e dorme sem acordar no meio da madrugada. Se você também tá passando por isso igual eu tava, clica nesse link aqui abaixo na tela, experimenta e depois volta aqui pra me contar como foi.",
+ "produto": [
+  {
+   "de": 29.4,
+   "ate": 36.0,
+   "img": "public/projetos/al-1511-ad03/melatonina.png",
+   "modo": "topo"
+  },
+  {
+   "de": 61.3,
+   "ate": 67.3,
+   "img": "public/projetos/al-1511-ad03/melatonina.png",
+   "modo": "topo"
+  }
+ ],
+ "headline": {
+  "texto": "Corpo pedindo pra dormir,",
+  "de": 0,
+  "ate": 5,
+  "y": 1250
+ },
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "cortar": [
+  [
+   5.3,
+   8.6
+  ]
+ ],
+ "rostoY": 969,
+ "olhosY": 902
+}
