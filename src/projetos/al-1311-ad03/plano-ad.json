@@ -1,5 +1,5 @@
 {
- "_roteiro": "Aline: 13/11 AD 03 - NAC Nação Verde (não mostra o produto: segura o transmissor preto do microfone, não o pote; B-roll nac-nacaoverde.png em tela dividida nas duas marcações: \"é esse aqui, o NAC\" e \"o NAC que eu tô indicando é esse aqui\" + CTA até o fim); legenda vermelho no meio; som do começo da ref ssstik.io_1794572141161 (efeito 0,08-1,60 s da ref, antes da voz dela, sem mistura) depois de \"Tá soltando pum podre?\": ela não deixou pausa, aberto 1,5 s de imagem congelada em 2,15 s (bruto-sem-pausa.mov guardado, transcrição +1,5 s); seta até o fim; sem headline | correção 02/12 (auditoria): som do começo em 2,02 s (cobre o silêncio digital do congelado 2,04-3,54 s, sem buraco antes do ruído de sala); manter [194,25-194,85] para sobrar folga depois de \"caro\" (o -shortest come ~0,3 s de áudio no fim); últimas palavras (bem/mais/caro) retemporizadas pela energia: a voz acaba em 194,24 s",
+ "_roteiro": "Aline: 13/11 AD 03 - NAC Nação Verde (não mostra o produto: segura o transmissor preto do microfone, não o pote; B-roll nac-nacaoverde.png em tela dividida nas duas marcações: \"é esse aqui, o NAC\" e \"o NAC que eu tô indicando é esse aqui\" + CTA até o fim); legenda vermelho no meio; som do começo da ref ssstik.io_1794572141161 (efeito 0,08-1,60 s da ref, antes da voz dela, sem mistura) depois de \"Tá soltando pum podre?\": ela não deixou pausa, aberto 1,5 s de imagem congelada em 2,15 s (bruto-sem-pausa.mov guardado, transcrição +1,5 s); seta até o fim; sem headline | correção 02/12 (auditoria): som do começo em 2,06 s (cobre o silêncio digital do congelado 2,05-3,56 s; com 2,02 ainda sobrava um vão de 30 ms no fim do rabo do efeito, sem buraco antes do ruído de sala); manter [194,25-194,85] para sobrar folga depois de \"caro\" (o -shortest come ~0,3 s de áudio no fim); últimas palavras (bem/mais/caro) retemporizadas pela energia: a voz acaba em 194,24 s",
  "split": [],
  "fotos": [],
  "produto": [
@@ -45,7 +45,7 @@
  ],
  "sons": [
   {
-   "de": 2.02,
+   "de": 2.06,
    "arquivo": "public/projetos/al-1311-ad03/som-inicio.wav",
    "dur": 1.52,
    "volume": 1.0
