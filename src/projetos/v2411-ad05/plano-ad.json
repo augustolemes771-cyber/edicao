@@ -23,23 +23,25 @@
  "cortar": [
   [
    0,
-   23.2
+   23.3
   ]
  ],
  "manter": [
   [
-   17.4,
-   23.3
+   11.25,
+   17.3
   ]
  ],
  "fundo": [
   {
    "de": 0.0,
-   "ate": 5.0,
+   "ate": 6.09,
    "video": "public/projetos/v2411-ad05/ref-fundo.mp4",
    "inicio": 0,
-   "dur": 5.0,
+   "dur": 6.09,
    "audio": "troca"
   }
- ]
+ ],
+ "olhosY": 420,
+ "_reedicao0212": "Gancho refeito: manter 11.25-17.3 (ela olha pra cima e aponta pro alto, 6,05 s) com o ref de fundo ate 6,09 s = instante em que ela comeca 'Magrinha' (23,335 s do bruto, por energia); ref sai no fim da frase 'da menopausa e da andropausa'. olhosY 420 -> cy 120: sobe o recorte da metade de baixo (oculos na testa cortados). Tempos das 8 primeiras palavras corrigidos em transcricao.json/literal.json (Whisper tinha esticado sobre o silencio 0-23 s)."
 }
