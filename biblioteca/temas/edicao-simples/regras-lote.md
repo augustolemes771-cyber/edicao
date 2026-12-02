@@ -1,4 +1,6 @@
 # Regras do lote de ADs das criadoras (resumo para agentes — vale hoje; histórico completo em aprendizado.md)
+<!-- regras sincronizadas até 2026-12-01 -->
+<!-- Lição nova: python scripts/aprendizado.py add "<texto>" --regras <seção|nenhuma> (escreve no aprendizado.md e aqui). -->
 
 Cada agente edita os SEUS vídeos do começo ao fim e só escreve nos arquivos deles (`src/projetos/<p>/*`, `public/projetos/<p>/*`,
 `out/<p>-*`, `entrada/<lote>/<p>-*`). Não mexa em `scripts/`, `index.ts`, `registro.ts` nem em projetos de outros. Não entregue no Drive
@@ -29,7 +31,11 @@ Cada agente edita os SEUS vídeos do começo ao fim e só escreve nos arquivos d
 ## Passo a passo por vídeo (na raiz `C:/Users/vanus/edicao-painel`, Git Bash, `export PYTHONIOENCODING=utf8`)
 1. Leia a seção do roteiro que o principal indicou (copy + coluna EDITOR) e a transcrição `src/projetos/<p>/transcricao.json`
    (palavras com startMs/endMs, tempo do bruto `public/projetos/<p>/bruto.mov`).
-2. `python scripts/ads-literal.py <p>` → repetições/palavras cortadas com tempo NO BRUTO (transcrição ao pé da letra). Confira cada
+   A ficha (`entrada/<lote>/ficha-<p>.txt`) traz também: `CHECKLIST` (a coluna EDITOR item a item), `HEADLINE em N linhas`, `MARCA`,
+   `2 PERSONAGENS`/`OUTRA PARTE DO MESMO AD` e `DIAGNÓSTICO` (áudio mais curto que o vídeo, imagens da criadora no Drive, refs já baixadas).
+2. O `lote.py adiantar` (depois do casar) já gerou `literal.json`, `silencios.json` e `rosto.json` (menos nos projetos de 2 personagens/partes).
+   Rode `python scripts/ads-literal.py <p>` normalmente (agora é instantâneo, lê o literal.json) e LEIA as suspeitas; refaça o literal com
+   `--refazer` só se trocar o bruto. `python scripts/ads-literal.py <p>` → repetições/palavras cortadas com tempo NO BRUTO (transcrição ao pé da letra). Confira cada
    suspeita (ouvindo pela energia ou recortando a janela) e ponha a tomada errada em `cortar` [[a, b], ...] (do início da frase errada
    ao início da frase do recomeço). Acentos aparecem quebrados nesse arquivo: normal.
 3. Folha de quadros para ver se ela mostra o produto:
@@ -41,18 +47,24 @@ Cada agente edita os SEUS vídeos do começo ao fim e só escreve nos arquivos d
    - `split`: [{de, ate, video, inicio, loop, audio?}] vídeo da ref em cima (tela dividida); `fotos`: [{de, ate, img, modo:"topo"}].
    - `fundo`: [{de, ate, video, inicio, dur, audio:"troca"|"mistura"}] criadora recortada no canto (precisa de `python scripts/mascara.py <p>`).
    - `headline`: null, ou {"texto", "de", "ate"}, ou estilo TikTok {"linhas": [...], "de", "ate", "y"} (tarjas pretas, última amarela).
+     Headline com o MESMO nº de linhas da ficha (`HEADLINE em N linhas`), sem quebrar nem juntar (al-1511-ad04 saiu em 3 com 2 na ficha).
    - `semLegenda`: true quando o roteiro diz "sem legenda". `legenda`: "meio". `estiloLegenda`: "vermelho" (ou o que o roteiro pedir).
    - `cortar`, `manter` (pausa que tem que ficar, ex.: para um som), `sons`: [{de, arquivo, dur, volume}], `semRegravacao`: true só
      se a anáfora da copy for cortada por engano (aí corte as tomadas erradas à mão), `mutar`, `mudosBruto`, `legendaY`, `velocidade`.
-5. Preparar: `python scripts/rosto-topo.py <p>`; `python scripts/pausas-fala.py <p>`; `python scripts/rosto-legenda.py <p>`.
+5. Preparar: `python scripts/rosto-topo.py <p>` (pausas-fala e rosto-legenda já rodaram no `adiantar`: só rode de novo para mudar
+   parâmetros ou se o bruto foi trocado — duplas: rode `pausas-fala.py` e `rosto-legenda.py` depois do duplas-lado).
 6. Conferir cortes sem montar: `python scripts/montar-ads.py <p> --so-cortes` (veja se nada da copy saiu e se a tomada errada saiu).
 7. Montar SEMPRE pela fila da placa: `python scripts/gpu-vez.py -- python scripts/montar-ads.py <p>` → `out/<p>-final.mp4`.
 8. Conferir o final:
    - duração do vídeo = do áudio (`ffprobe -show_entries stream=codec_type,duration`), diferença < 0,1 s;
    - 1 folha de quadros do final (legenda legível, sem tampar o rosto, B-roll/split/headline nos lugares certos, seta no fim);
    - retranscreva o final: `node scripts/transcrever.mjs rev-<p> out/<p>-final.mp4` (com `ELEVENLABS_API_KEY=` vazio e a pasta
-     `src/projetos/rev-<p>` criada) e procure frase repetida e palavra cortada que sobrou; se achar, corte e remonte.
-9. Relatório final (curto): projeto, AD casado, o que o roteiro pedia e o que foi feito, cortes de tomada errada, pendências/avisos.
+     `src/projetos/rev-<p>` criada) e procure frase repetida e palavra cortada que sobrou; se achar, corte e remonte;
+   - compare a copy com o final palavra por palavra (a detecção de regravação pode cortar a anáfora sem avisar: `semRegravacao: true`);
+   - RABO: a última palavra da copy tem de estar no final (o corte de pausas come "de novo"/"acabe" perto do fim do bruto):
+     `manter [[fim_da_fala-0.3, fim_da_fala+0.7]]`.
+9. Relatório final (curto): projeto, AD casado, cortes de tomada errada, e o **CHECKLIST da ficha copiado com, ao lado de cada item,
+   o que foi feito ou por que não**; pendências (`_pendenciasUsuario`) e avisos com destaque.
 
 ## Formatos especiais já resolvidos (copie a solução, não reinvente)
 - **2 personagens em TELA CHEIA, takes alternados** (CORREÇÃO DO USUÁRIO 01/12, Fernanda 23/11 AD 04, ref ssstik.io_1795524574041):
@@ -69,6 +81,9 @@ Cada agente edita os SEUS vídeos do começo ao fim e só escreve nos arquivos d
   Uma fala depois da outra, sem sobrepor. Perguntas e respostas medidas pela ENERGIA (silencedetect), conferidas com whisper-cli na
   janela. Máscara RVM só do trecho de quem pergunta (`public/projetos/mk-<p>/bruto.mov` = trecho do original; `mascaraDe` = início).
   Confira com `--still T` em vários momentos. Depois: transcrever o bruto novo, gancho = `duplas-gancho.json`, `manter` [0, gancho].
+  Recorte do TAMANHO REAL da outra (escala 1.0, medir o rosto nas duas cenas; 0,8 ficou "muito pequena", correção de 24/11). Se a mão
+  de quem pergunta passa por cima de quem responde, quem responde fica NA FRENTE (oclusão da Lívia 05/06); antes, confira de quem é a mão.
+  Bruto trocado pelo duplas-lado: refaça literal/pausas/rosto (`ads-literal.py <p> --refazer`, `pausas-fala.py`, `rosto-legenda.py`).
 - **Ronco/som na pausa** ("ronca assim?"): `entrada/lote2711/ronco.py <p>` mede a pausa; som com `sons` + `manter`. Sem pausa gravada:
   abrir 2,8 s de imagem congelada (guardar `bruto-sem-pausa.mov`, empurrar a transcrição).
 - **Vídeo de fundo com a criadora no canto**: `fundo` + `scripts/mascara.py`; fundo roda até acabar com o áudio dele; legenda sobe
