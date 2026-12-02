@@ -5,8 +5,14 @@
  "fotos": [],
  "produto": [
   {
-   "de": 17.9,
-   "ate": 33.4,
+   "de": 12.6,
+   "ate": 30.2,
+   "img": "public/projetos/ma-2411-ad05/creatina-soufit.png",
+   "modo": "topo"
+  },
+  {
+   "de": 66.3,
+   "ate": 82.0,
    "img": "public/projetos/ma-2411-ad05/creatina-soufit.png",
    "modo": "topo"
   }
@@ -30,5 +36,7 @@
    5.05
   ]
  ],
- "cortar": []
+ "cortar": [],
+ "rostoY": 1047,
+ "olhosY": 984
 }
