@@ -567,8 +567,15 @@
   "confidence": 0.968998
  },
  {
-  "text": " monohidratada",
+  "text": " mono",
   "startMs": 39820,
+  "endMs": 40170,
+  "timestampMs": null,
+  "confidence": 0.713164
+ },
+ {
+  "text": " hidratada",
+  "startMs": 40170,
   "endMs": 40950,
   "timestampMs": null,
   "confidence": 0.705831
@@ -973,11 +980,18 @@
   "confidence": 0.999784
  },
  {
-  "text": " monohidratada",
+  "text": " mono",
   "startMs": 64100,
-  "endMs": 65100,
+  "endMs": 64410,
   "timestampMs": null,
   "confidence": 0.982032
+ },
+ {
+  "text": " hidratada",
+  "startMs": 64410,
+  "endMs": 65100,
+  "timestampMs": null,
+  "confidence": 0.997801
  },
  {
   "text": " da",
@@ -1071,11 +1085,18 @@
   "confidence": 0.981145
  },
  {
-  "text": " monohidratada",
+  "text": " mono",
   "startMs": 70770,
-  "endMs": 71680,
+  "endMs": 71050,
   "timestampMs": null,
   "confidence": 0.998072
+ },
+ {
+  "text": " hidratada",
+  "startMs": 71050,
+  "endMs": 71680,
+  "timestampMs": null,
+  "confidence": 0.99987
  },
  {
   "text": " de",
