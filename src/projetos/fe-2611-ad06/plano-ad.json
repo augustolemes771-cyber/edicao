@@ -3,14 +3,43 @@
  "_copy": "Essa aqui era eu há 3 meses atrás, mas eu estava muito insatisfeita com meu rosto, tá? Eu fui até uma clínica estética para ver o que eu poderia fazer para melhorar minha aparência. A médica me ofereceu botox, preenchimento, fios de sustentação para melhorar a aparência da minha pele. Tudo isso ficou em torno de R$20 mil em procedimento estético, tá? Essa daqui sou eu hoje, sem toxinas, sem preenchimento, sem fios de sustentação. Mas agora me corrija se eu tiver errada, não parece que eu tenho uns 10 anos a menos atualmente? E não eu não gastei 20 mil reais, o que eu comecei a fazer foi ouvir mulheres reais, não influenciadoras, tá? Comecei a ouvir mulheres de 30, 40, 50 e até 60 anos. Todas elas estavam tomando isso daqui todos os dias. E o que elas estão tomando é o Rejuvex Ultra. Esse daqui é o Rejuvex, gente. Aqui tem colágeno hidrolisado, ácido hialurônico, resveratrol, biotina e retinol na composição, os 5 ativos numa cápsula só. Você vai tomar todos os dias 2 cápsulas após o almoço. E não se assuste, tá? Depois de algumas semanas você pode se olhar no espelho e começar a notar algumas coisas mudando pra melhor. Com essa dica, vai prestar atenção nas suas mãos, você vai começar a notar que elas tão com mais elasticidade e firmeza. Se você não sabe, as mãos também denunciam demais a nossa idade. O Rejuvex combina colágeno e ácido hialurônico, que apoiam a firmeza e a hidratação da pele, com resveratrol e retinol, antioxidantes que ajudam a combater o estresse oxidativo das suas células e contribuem pra uma aparência menos cansada. A biotina ainda cuida do cabelo e das unhas de bônus. Vou te falar, hein, aproveita, corre, porque entrou na promoção. Você vai comprar com desconto maravilhoso. Clica aqui nesse link abaixo e aproveite a promoção. Corre, porque ainda tem estoque!",
  "split": [],
  "fotos": [
-  {"de": 0.9, "ate": 7.5, "img": "public/projetos/fe-2611-ad06/fernanda-envelhecida.jpg", "crop": "640:952:64:72", "modo": "canto", "box": [30, 210, 420, 625]}
+  {
+   "de": 0.9,
+   "ate": 7.5,
+   "img": "public/projetos/fe-2611-ad06/fernanda-envelhecida.jpg",
+   "crop": "640:952:64:72",
+   "modo": "canto",
+   "box": [
+    30,
+    210,
+    420,
+    625
+   ]
+  }
  ],
  "produto": [
-  {"de": 70.64, "ate": 79.45, "img": "public/projetos/fe-2611-ad06/rejuvex-ultra.png", "modo": "topo"},
-  {"de": 145.75, "ate": 999, "img": "public/projetos/fe-2611-ad06/rejuvex-ultra.png", "modo": "topo"}
+  {
+   "de": 70.64,
+   "ate": 79.45,
+   "img": "public/projetos/fe-2611-ad06/rejuvex-ultra.png",
+   "modo": "topo"
+  },
+  {
+   "de": 145.75,
+   "ate": 999,
+   "img": "public/projetos/fe-2611-ad06/rejuvex-ultra.png",
+   "modo": "topo"
+  }
  ],
  "headline": null,
  "legenda": "meio",
  "estiloLegenda": "vermelho",
- "cortar": [[46.5, 48.97]]
+ "cortar": [
+  [
+   46.5,
+   48.97
+  ]
+ ],
+ "rostoY": 963,
+ "olhosY": 876
 }
