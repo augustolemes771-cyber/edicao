@@ -1,5 +1,5 @@
 {
- "_roteiro": "Lorena: 28/11 AD 06 - Mounjarin Psyllium (nao mostra o produto: B-roll em tela dividida; sem legenda, sem headline)",
+ "_roteiro": "Lorena: 28/11 AD 06 - Mounjarin Psyllium (nao mostra o frasco: B-roll em tela dividida da 1a mencao ate o fim; sem legenda, sem headline; 'cortando algo' = instrucao da criadora, mamao); seta ate o fim",
  "_copy": "Para intestino preso, não é o Yakult, não é a farinha de aveia também, e muito menos o mamão, embora todos ajudem. Existe um ingrediente natural que quase ninguém usa, e ele pode ajudar a melhorar o intestino como você nunca viu. Imagine só, você acorda de manhã e seu intestino funciona sozinho, no horário certo, sem esforço, sem dor, sem aquele desconforto o dia inteiro, sem aquela sensação ruim que não passa nunca. Esse ingrediente é consumido há gerações em comunidades da Índia e do Mediterrâneo, justamente por pessoas que cuidam do intestino com fibra todos os dias. Ele estimula o movimento intestinal, alimenta as bactérias boas do intestino e amolece as fezes naturalmente, de forma suave. E serve tanto para quem sofre com intestino preguiçoso no dia a dia, quanto para quem passa dias sem conseguir ir ao banheiro. Por que funciona tão bem? Porque o Mounjarin Psyllium é feito com Psyllium, uma fibra solúvel que absorve água e forma um gel que empurra tudo pelo intestino. E ainda tem um bônus: ele dá aquela sensação de saciedade. E agora vem o melhor: você não precisa de nada caro nem complicado, é só tomar a cápsula todos os dias, com bastante água. Caso queira experimentar, aperte no link aqui abaixo e pegue o seu.",
  "semLegenda": true,
  "headline": null,
@@ -7,12 +7,18 @@
  "legenda": "meio",
  "produto": [
   {
-   "de": 59.2,
-   "ate": 99,
+   "de": 57.8,
+   "ate": 75,
    "img": "public/projetos/lo-2811-6/mounjarin-psyllium.png",
    "modo": "topo"
   }
  ],
- "rostoY": 864,
- "olhosY": 800
+ "rostoY": 848,
+ "olhosY": 774,
+ "cortar": [
+  [
+   32.92,
+   34.85
+  ]
+ ]
 }
