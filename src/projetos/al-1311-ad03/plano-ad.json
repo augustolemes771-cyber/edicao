@@ -1,17 +1,17 @@
 {
- "_roteiro": "Aline: 13/11 AD 03 - NAC Nação Verde (ela segura um objeto preto, não o pote: B-roll em tela dividida na 1ª menção e no CTA); legenda vermelho; som do começo da ref ssstik.io_1794572141161 (trecho limpo 1,50-1,92 s da ref) na pausa depois de \"Tá soltando pum podre?\"; seta até o fim",
+ "_roteiro": "Aline: 13/11 AD 03 - NAC Nação Verde (não mostra o produto: segura o transmissor preto do microfone, não o pote; B-roll nac-nacaoverde.png em tela dividida nas duas marcações: \"é esse aqui, o NAC\" e \"o NAC que eu tô indicando é esse aqui\" + CTA até o fim); legenda vermelho no meio; som do começo da ref ssstik.io_1794572141161 (efeito 0,08-1,60 s da ref, antes da voz dela, sem mistura) depois de \"Tá soltando pum podre?\": ela não deixou pausa, aberto 1,5 s de imagem congelada em 2,15 s (bruto-sem-pausa.mov guardado, transcrição +1,5 s); seta até o fim; sem headline",
  "split": [],
  "fotos": [],
  "produto": [
   {
-   "de": 102.3,
-   "ate": 111.3,
+   "de": 103.76,
+   "ate": 112.4,
    "img": "public/projetos/al-1311-ad03/nac-nacaoverde.png",
    "modo": "topo"
   },
   {
-   "de": 181.2,
-   "ate": 194.1,
+   "de": 155.44,
+   "ate": 195.6,
    "img": "public/projetos/al-1311-ad03/nac-nacaoverde.png",
    "modo": "topo"
   }
@@ -21,30 +21,33 @@
  "estiloLegenda": "vermelho",
  "cortar": [
   [
-   47.1,
-   65.4
+   48.7,
+   70.5
   ],
   [
-   162.2,
-   181.2
+   93.9,
+   98.05
+  ],
+  [
+   163.5,
+   184.8
   ]
  ],
  "manter": [
   [
    1.85,
-   2.5
+   4.0
   ]
  ],
  "sons": [
   {
-   "de": 1.95,
+   "de": 1.92,
    "arquivo": "public/projetos/al-1311-ad03/som-inicio.wav",
-   "dur": 0.42,
+   "dur": 1.52,
    "volume": 1.0
   }
  ],
  "_copy": "Copy: Tá soltando pum podre, tá com cc que ninguém aguenta chegar perto, acorda toda noite para urinar, mau hálito, fadiga, dores no corpo, vive arrotando, má digestão constante?\u000b Bom, tem um órgão em você que pode não estar bem e você não tá percebendo isso. E isso aqui pode te ajudar a solucionar esses problemas. Não é estômago, não é intestino. É o seu fígado que pode estar arruinado.\u000b Quando o fígado não funciona bem e o corpo não consegue funcionar direito, a digestão fica lenta, pesada, sem energia, e você vai acumulando toxinas e aquele inchaço chato.\u000b Tem um suplemento aqui que vai ajudar exatamente nisso: melhorar a digestão e ajudar ele a se limpar de dentro pra fora.\u000b Antes de falar que suplemento é esse, você precisa entender uma coisa.\u000b Fígado sobrecarregado é igual a corpo intoxicado. Quase ninguém associa.\u000b E acabam vivendo com esses sinais todos os dias achando que é normal. E o suplemento que eu tô falando é esse aqui, o NAC, a N-Acetilcisteína da Nação Verde.\u000b Com apenas 2 cápsulas ao dia, ele faz o seu corpo produzir glutationa, que é o melhor antioxidante que o nosso corpo poderia produzir, mas que às vezes você não consegue produzir em grande escala, ajudando na limpeza hepática e no funcionamento correto desse órgão. E ainda é um suplemento natural, sem açúcar, sem glúten e sem lactose.\u000b Por isso, muita gente que começa a usar o NAC relata menos gases, melhora na digestão, mais disposição e sensação de corpo mais leve.\u000b Se você se identificou com esses sinais, o problema pode não ser o que você come, mas como o seu fígado tá funcionando. E o NAC que eu tô indicando é esse aqui da Nação Verde. Clica no link aqui embaixo, porque por esse valor o estoque vai muito rápido e já já acaba ou sobe o preço.\u000b Adquira antes que seu corpo cobre bem mais caro.",
  "rostoY": 860,
- "olhosY": 790,
- "semRegravacao": true
+ "olhosY": 790
 }
