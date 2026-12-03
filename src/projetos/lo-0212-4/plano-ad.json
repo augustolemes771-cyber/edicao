@@ -31,14 +31,20 @@
  "legenda": "meio",
  "estiloLegenda": "vermelho",
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   84.7,
+   85.0
+  ]
+ ],
  "_avisos": [
   "Clipe do cabelo crescendo: o roteiro pede gerar na IA; sem serviço de vídeo por IA neste PC, usei o próprio clipe da ref (ssstik.io_1796220332569), o mesmo recorte do cartão preparado hoje no le-0212-ad03 (sem a tarja e sem o rapaz, sem os 4 primeiros quadros errados), em tela dividida durante a lista de nutrientes (biotina..ferro, 0-27,2 s do bruto), como a ref mostra. Painéis realinhados à fala da Lorena (rótulo B7/Zn/Cu/Se/Si/Fe entra a menos de 0,1 s do início de cada frase; velocidade de cada painel 0,81-1,22x); faixa aac muda (o clipe não tem som; a voz dela continua).",
   "Composição: a ref põe o cartão no canto de cima à esquerda com o rapaz embaixo à direita; a Lorena gravou no centro (não no canto) e o motor só põe vídeo em tela dividida (topo): cartão em cima, ela embaixo.",
   "Produto: ela não mostra o produto em nenhuma parte (quadros 38-50 s e fim conferidos); B-roll fit-hair.jpg em topo na 1ª menção ('É justamente por isso... o Fit Hair... mencionei', 41,35-49,65 s) e do CTA ao fim (89,4 s).",
   "Seta em 89,35 s do bruto (início de 'Então, se o link...', a frase do CTA) até o fim; o gatilho automático já caía no mesmo ponto, fixei no plano.",
   "Transcrição: o Whisper punha 'A biotina ajuda' em 0-1,9 s (silêncio); retemporizei as 11 primeiras palavras pela energia (voz começa em 2,45 s). Nenhuma palavra apagada (backup transcricao-antes-retempo.json).",
-  "ads-literal: REPETIÇÃO SUSPEITA 6,06-23,52 s = frases paralelas da copy ('O X ajuda os cabelos...'), não regravação; nenhuma tomada errada no bruto."
+  "ads-literal: REPETIÇÃO SUSPEITA 6,06-23,52 s = frases paralelas da copy ('O X ajuda os cabelos...'), não regravação; nenhuma tomada errada no bruto.",
+  "manter 84,70-85,00 s: o corte de pausa comia o 'o' fraco de 'paguei o preço cheio' (energia 84,81-84,90 s); a 1ª montagem saiu 'paguei preço cheio'."
  ],
  "_pendenciasUsuario": [
   {
