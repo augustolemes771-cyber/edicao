@@ -8,5 +8,115 @@
    65.05,
    73.88
   ]
+ ],
+ "fotos": [
+  {
+   "de": 0,
+   "ate": 6.35,
+   "img": "public/projetos/lo-0212-3/foto1.png",
+   "modo": "canto",
+   "box": [
+    793,
+    40,
+    247,
+    260
+   ]
+  },
+  {
+   "de": 6.35,
+   "ate": 8.85,
+   "img": "public/projetos/lo-0212-3/foto2.png",
+   "modo": "canto",
+   "box": [
+    680,
+    40,
+    360,
+    169
+   ]
+  },
+  {
+   "de": 8.85,
+   "ate": 11.05,
+   "img": "public/projetos/lo-0212-3/foto3.png",
+   "modo": "canto",
+   "box": [
+    680,
+    40,
+    360,
+    225
+   ]
+  },
+  {
+   "de": 11.05,
+   "ate": 18.42,
+   "img": "public/projetos/lo-0212-3/foto4.png",
+   "modo": "canto",
+   "box": [
+    700,
+    40,
+    340,
+    261
+   ]
+  }
+ ],
+ "produto": [
+  {
+   "de": 57.78,
+   "ate": 62.25,
+   "img": "public/projetos/lo-0212-3/creatina-soufit-1.png",
+   "modo": "canto",
+   "box": [
+    740,
+    40,
+    320,
+    360
+   ]
+  },
+  {
+   "de": 73.88,
+   "ate": 78.38,
+   "img": "public/projetos/lo-0212-3/creatina-soufit-2.png",
+   "modo": "canto",
+   "box": [
+    740,
+    40,
+    320,
+    360
+   ]
+  },
+  {
+   "de": 78.68,
+   "ate": 82.5,
+   "img": "public/projetos/lo-0212-3/creatina-soufit-3.png",
+   "modo": "canto",
+   "box": [
+    740,
+    40,
+    320,
+    360
+   ]
+  },
+  {
+   "de": 82.5,
+   "ate": 86.08,
+   "img": "public/projetos/lo-0212-3/creatina-soufit-4.png",
+   "modo": "canto",
+   "box": [
+    740,
+    40,
+    320,
+    360
+   ]
+  }
+ ],
+ "_avisos": [
+  "Casamento 0,70 e numero do arquivo (3) x AD 04: confirmado pela fala, ela fala a copy do AD 04 Creatina inteira e diz 'direto da Soufit' (whisper-janela ouviu 'Solfit/Sofit'; o Whisper do bruto 'Soufit'): marca = Soufit (regra 8), B-roll da Creatina Soufit.",
+  "Tomada errada: 64,92-73,88 s do bruto ('Eu' engolido em ~64,9 s + 'Eu vou deixar o link desse aqui direto da Soufit, ó. Dá uma...' 67,5-72,2 s) cortada; fica a ultima ('Eu vou deixar o link... que tá uma mega oferta relâmpago', 73,9 s). Tempos medidos pela energia e whisper-janela; palavras das duas tomadas retemporizadas no transcricao.json antes do 1o montar (Whisper tinha a 2a tomada comecando em 72,2 s, dentro do corte).",
+  "Repeticao 'sistema nervoso depois do treino. E o sistema nervoso' (25,7-29,8 s) e da copy (anafora), fica.",
+  "Retemporizados no transcricao.json (sem apagar nada; original em transcricao-orig.json): 'O pochete marcando' (Whisper em 0-2,5 s, fala comeca em 3,95 s pela energia) e 'Tudo isso nesse copo com agua vai te dar uma boa equilibrada' (Whisper em 11-19 s, mas 11,1-16,45 s e silencio: ela fica calada sorrindo e levanta o copo; fala em 16,45-21,4 s).",
+  "silencios.json: as pausas 11,075-12,0 / 12,1-14,375 / 14,4-16,475 juntadas em 11,075-16,475 (o estalo de 25 ms em 14,35 s deixava um fragmento de 0,23 s mudo no meio; cortar sem palavra nao corta). Original em silencios-adiantar.json.",
+  "Fotos: 4 capturas do roteiro (barriga/pochete, olheira, estresse, ansiedade) por 2 s cada, em seguida, a partir do inicio (0-8 s do final), no canto de cima a direita como na ref ssstik.io_1796257122363 (la as fotos tambem ficam pequenas no canto superior direito), acima da cabeca (topo da cabeca ~y 340): nao tampam o rosto. Por seguir os '2 segundos' do roteiro, cada foto nao cai exatamente na palavra dela (as 4 palavras sao ditas em ~2,5 s).",
+  "Produto 'sem fundo': a criadora nao mostra o produto (segura um copo termico branco); B-roll da Creatina Soufit recortado do fundo branco e composto sobre a mediana do proprio bruto na regiao (teto do carro), no canto de cima a direita, sem tela dividida, na frase 'E tomar essa creatina melhorou ate o meu treino, olha so' (onde o roteiro pede) e do CTA ate o fim (padrao regra 4). Script: out/lo-0212-3-produto.py.",
+  "Palavra 'pochete' fica: a copy deste AD comeca com 'Pochete marcando' e o roteiro nao manda mutar (regra 6 so quando o roteiro pede)."
  ]
 }
