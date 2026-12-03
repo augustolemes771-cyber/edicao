@@ -6,7 +6,7 @@
   "Fotos: as 4 imagens foram recortadas dos quadros da ref (0,8 s calcinha; 1,9 s olheira; 3,2 s ombro; 4,6 s barriga), caixas medidas por gradiente no quadro 576x1024 e escaladas x1,875 para 1080x1920.",
   "Fotos 3 e 4 com o MESMO tamanho da ref, mas deslocadas um pouco porque o rosto da Letícia é maior/mais baixo que o da criadora da ref e as caixas exatas tampavam o queixo/boca (regra: foto no canto não tampa o rosto): foto 3 (ombro) de [561,1238] para [624,1260] (+63 px à direita, +22 px abaixo); foto 4 (barriga) de [128,1095] para [40,1095] (-88 px à esquerda). Fotos 1 e 2 na posição exata da ref.",
   "Produto 'sem fundo': o montar-ads não aceita PNG transparente (achata em yuv420p); o frasco recortado (GrabCut, borda direita refeita onde o selo '3 EM 1' a cobria) foi composto sobre a mediana dos quadros do próprio bruto naquela região (teto, câmera parada). O 2º trecho (CTA) foi dividido em 6 janelas com fundo próprio porque a exposição do celular varia 141-158 no fim. Script: out/le-0212-ad01-produto.py.",
-  "Verificador: 'S' de 'Sua boca' (sopro 10,62-10,79 s) estava cortado -> manter [10.58,10.82]; estalo de boca 10,19-10,20 s fora -> cortar [10.16,10.58] (silêncio, nenhuma palavra)."
+  "Verificador: 'S' de 'Sua boca' (sopro 10,62-10,79 s) estava cortado -> manter [10.58,10.82] e 'Sua/boca/tá/podre' retemporizados na transcrição pelo whisper-janela (Whisper tinha 'Sua' em 10,24 s, dentro da pausa). Estalo de boca 10,19-10,23 s: cortar [10.18,10.58] no plano, mas a emenda do montar-ads impõe 0,14 s depois do fim da voz (10,07 s) e o trecho termina em 10,217 s, então o estalo (~-33 dB, 30 ms) continua; só sairia desligando as emendas do vídeo inteiro."
  ],
  "_pendenciasUsuario": [],
  "semLegenda": true,
@@ -15,7 +15,7 @@
  "estiloLegenda": "vermelho",
  "cortar": [
   [
-   10.16,
+   10.18,
    10.58
   ]
  ],
