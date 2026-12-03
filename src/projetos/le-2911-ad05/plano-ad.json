@@ -8,21 +8,22 @@
   "manter [46.45, 47.0] e [98.85, 99.3]: 'antes' de 'Mas antes de comprar' e o 'e' de 'e produzido' são baixos e o corte de pausa comia",
   "transcrição retemporizada pela energia (sem apagar palavras): 'O problema' 21,15 s, 'Eu ia ter que' da tomada boa 33,7 s, 'O Plantago ovata' da tomada boa 57,8 s, 'Só não cometa' 105,7 s (o Whisper do bruto novo deixou essas palavras no silêncio)",
   "manter [128.8, 129.8]: folga depois do 'aproveita' final (o verificador mediu 0,18 s; pedido >= 0,3 s)",
-  "manter [66.0,66.4] 'é', [77.4,77.7] 'O', [113.3,113.7] 'é', [125.75,126.1] 'elas': palavras baixas que o corte de pausa comia depois do bruto refeito"
+  "manter [66.0,66.4] 'é', [77.4,77.7] 'O', [113.3,113.7] 'é', [125.75,126.1] 'elas': palavras baixas que o corte de pausa comia depois do bruto refeito",
+  "03/12 reedição (pedido do usuário: recorte sai da tela depois da pergunta e entra antes da próxima): duplas refeitas com \"saiEntra\"; gancho 17.26 -> 18.05 s, todo manter/cortar/produto do corpo deslocado +0.79 s (tempos citados acima são do bruto anterior)"
  ],
  "_pendenciasUsuario": [],
  "split": [],
  "fotos": [],
  "produto": [
   {
-   "de": 73.6,
-   "ate": 82.6,
+   "de": 74.39,
+   "ate": 83.39,
    "img": "public/projetos/le-2911-ad05/mounjarin-psyllium.webp",
    "modo": "topo"
   },
   {
-   "de": 117.45,
-   "ate": 130.83,
+   "de": 118.24,
+   "ate": 131.62,
    "img": "public/projetos/le-2911-ad05/mounjarin-psyllium.webp",
    "modo": "topo"
   }
@@ -34,50 +35,50 @@
  "manter": [
   [
    0,
-   17.26
+   18.05
   ],
   [
-   46.45,
-   47.0
+   47.24,
+   47.79
   ],
   [
-   98.85,
-   99.3
+   99.64,
+   100.09
   ],
   [
-   57.75,
-   58.1
+   58.54,
+   58.89
   ],
   [
-   128.8,
-   129.8
+   129.59,
+   130.59
   ],
   [
-   66.0,
-   66.4
+   66.79,
+   67.19
   ],
   [
-   77.4,
-   77.7
+   78.19,
+   78.49
   ],
   [
-   113.3,
-   113.7
+   114.09,
+   114.49
   ],
   [
-   125.75,
-   126.1
+   126.54,
+   126.89
   ]
  ],
  "semRegravacao": true,
  "cortar": [
   [
-   25.45,
-   33.65
+   26.24,
+   34.44
   ],
   [
-   53.55,
-   57.75
+   54.34,
+   58.54
   ]
  ],
  "rostoY": 971,
