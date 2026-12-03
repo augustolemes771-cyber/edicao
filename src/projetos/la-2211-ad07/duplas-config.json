@@ -3,25 +3,154 @@
  "fonteQ": "public/projetos/la-2211-ad07/orig-a.mov",
  "fonteR": "public/projetos/la-2211-ad07/orig-b.mov",
  "mascara": "public/projetos/mk-la-2211-ad07/mascara.mp4",
- "mascaraR": "public/projetos/mk-la-2211-ad07r/mascara.mp4",
- "recorte": {"espelhar": false, "x": 0, "y": 0, "escala": 1.0},
- "fundo": {"escala": 1.15, "x": 0, "y": 0},
+ "recorte": {
+  "espelhar": false,
+  "x": -200,
+  "y": -100,
+  "escala": 1.3
+ },
+ "fundo": {
+  "escala": 1.15,
+  "x": 0,
+  "y": 0
+ },
  "pares": [
-  {"q": [0.98, 5.70], "falaQ": [1.08, 5.58], "pergunta": "Eu acordo toda noite suando e não consigo mais dormir.",
-   "r": [7.66, 8.90], "falaR": [7.76, 8.78], "resposta": "Composto Meno.",
-   "idleR": [[2.94, 7.66]], "idleQ": [[5.70, 6.42]]},
-  {"q": [11.13, 18.58], "falaQ": [11.38, 18.46], "pergunta": "Sinto um calor no rosto, do nada, e destrói minha maquiagem e o meu cabelo todos os dias.",
-   "r": [19.32, 20.68], "falaR": [19.42, 20.56], "resposta": "Composto Meno.",
-   "idleR": [[11.87, 19.32]], "idleQ": [[18.58, 19.35]]},
-  {"q": [25.36, 30.28], "falaQ": [25.46, 30.16], "pergunta": "Meu corpo vive cansado e dolorido e eu não tenho vontade de namorar.",
-   "r": [31.40, 32.76], "falaR": [31.50, 32.64], "resposta": "Composto Meno.",
-   "idleR": [[26.48, 31.40]], "idleQ": [[30.28, 31.05]]},
-  {"q": [36.10, 42.48], "falaQ": [36.20, 42.36], "pergunta": "Minha pele e o meu corpo estão ressecados, sinto que o meu cabelo está perdendo a saúde.",
-   "r": [43.22, 44.85], "falaR": [43.32, 44.44], "resposta": "Composto Meno.",
-   "idleR": [[36.84, 43.22]], "idleQ": [[42.48, 43.40]]}
+  {
+   "q": [
+    0.98,
+    5.7
+   ],
+   "falaQ": [
+    1.08,
+    5.58
+   ],
+   "pergunta": "Eu acordo toda noite suando e não consigo mais dormir.",
+   "r": [
+    7.66,
+    8.9
+   ],
+   "falaR": [
+    7.76,
+    8.78
+   ],
+   "resposta": "Composto Meno.",
+   "idleR": [
+    [
+     2.94,
+     7.66
+    ]
+   ],
+   "idleQ": [
+    [
+     5.7,
+     6.42
+    ]
+   ]
+  },
+  {
+   "q": [
+    11.13,
+    18.58
+   ],
+   "falaQ": [
+    11.38,
+    18.46
+   ],
+   "pergunta": "Sinto um calor no rosto, do nada, e destrói minha maquiagem e o meu cabelo todos os dias.",
+   "r": [
+    19.32,
+    20.68
+   ],
+   "falaR": [
+    19.42,
+    20.56
+   ],
+   "resposta": "Composto Meno.",
+   "idleR": [
+    [
+     11.87,
+     19.32
+    ]
+   ],
+   "idleQ": [
+    [
+     18.58,
+     19.35
+    ]
+   ]
+  },
+  {
+   "q": [
+    25.36,
+    30.28
+   ],
+   "falaQ": [
+    25.46,
+    30.16
+   ],
+   "pergunta": "Meu corpo vive cansado e dolorido e eu não tenho vontade de namorar.",
+   "r": [
+    31.4,
+    32.76
+   ],
+   "falaR": [
+    31.5,
+    32.64
+   ],
+   "resposta": "Composto Meno.",
+   "idleR": [
+    [
+     26.48,
+     31.4
+    ]
+   ],
+   "idleQ": [
+    [
+     30.28,
+     31.05
+    ]
+   ]
+  },
+  {
+   "q": [
+    36.1,
+    42.48
+   ],
+   "falaQ": [
+    36.2,
+    42.36
+   ],
+   "pergunta": "Minha pele e o meu corpo estão ressecados, sinto que o meu cabelo está perdendo a saúde.",
+   "r": [
+    43.22,
+    44.85
+   ],
+   "falaR": [
+    43.32,
+    44.44
+   ],
+   "resposta": "Composto Meno.",
+   "idleR": [
+    [
+     36.84,
+     43.22
+    ]
+   ],
+   "idleQ": [
+    [
+     42.48,
+     43.4
+    ]
+   ]
+  }
  ],
  "restoFonte": "R",
- "restoTrechos": [[44.85, 45.4]],
+ "restoTrechos": [
+  [
+   44.85,
+   45.4
+  ]
+ ],
  "resto": 44.85,
  "_nota": "03/12: 2 arquivos. Q = la-2211-ad07 'AD 07 - Parte I' (Larissa de preto, inclinada entrando pela esquerda, voz do lado); R = la-2211-ad06 'AD 06 - Parte II' (Larissa de óculos e camisa branca, sentada no centro com a taça e o conta-gotas), como a ref ssstik.io_1795281074632. O corpo do AD (O problema é que... até o CTA) NÃO foi gravado em nenhum dos dois arquivos: o final é só o gancho (4 pares). Resto = 0,55 s de R depois da última resposta (o montar-ads corta no rabo). idleQ curto porque ela sai do quadro ~0,7 s depois de cada pergunta: câmera lenta interpolada <= 1,85x para o rosto ficar mais tempo."
 }
