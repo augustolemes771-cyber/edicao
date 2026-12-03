@@ -1,0 +1,38 @@
+{
+ "_roteiro": "Lorena: 02/12 AD 02 - Rejuvex (não mostra o produto: B-roll em tela dividida na 1ª menção e no CTA); sem headline, sem legenda; tela dividida no começo com o clipe da ref ssstik.io_1796218476113 (mulher passando creme/maquiagem/clínica) no lugar do vídeo gerado por IA, mesmo recorte usado em le-0212-ad02; seta até o fim",
+ "_copy": "O erro que algumas pessoas cometem depois dos 40 é achar que vai ficar bonita passando maquiagem, fazendo skincare ou gastando muito dinheiro com clínicas de procedimento. Isso não é falta de cuidado, é falta de nutrição ultra concentrada na pele, de dentro pra fora. Vou te contar os 5 segredos que toda mulher deveria saber antes de começar a brigar com a idade Primeiro é: você precisa de retinol pra quando a sua pele ficar enrugada e nenhum creme resolver mais. Depois temos o ácido hialurônico pra quando o bigode chinês ficar evidente demais. Em seguida, colágeno hidrolisado pra quando o seu olho tá caindo e te deixando mais velha do que realmente é. Depois, biotina pro seu cabelo, pra quando tá quebrado e caindo. E finalmente, o resveratrol, pra quando o tempo te cobrar mais rápido do que deveria. O problema é que se você for pegar todos esses ativos de forma separada, você vai gastar muito dinheiro e vai ter que tomar cápsula o dia inteiro. É por isso que eu gosto do Rejuvex Ultra. Ele reúne colágeno hidrolisado, ácido hialurônico, resveratrol, biotina e retinol, os 5 ativos numa cápsula só. É suplemento, não é medicamento. Eles estão com oferta relâmpago, por isso o estoque vive esgotado. Eu vou deixar o link dele nesse botão aqui embaixo, caso você queira aproveitar pra se cuidar.",
+ "_avisos": [
+  "Tela dividida do começo: o roteiro pede um vídeo GERADO POR IA parecido com o começo da ref; este PC não tem serviço de geração de vídeo (decisão do principal no brief do lote): usado o próprio clipe da ref, o mesmo recorte pronto de le-0212-ad02 (ref 0-9,70 s, antes do corte para o apresentador; crop só da região do clipe, sem a tarja de texto; desacelerado 1,165x no arquivo), copiado para public/projetos/lo-0212-2/ref-clipe-creme.mp4; cobre a frase do gancho ('Sabe o erro ... clínicas de procedimento'); sem som (na ref o trecho é coberto pela narração), mudoOk.",
+  "ads-literal: REPETIÇÃO SUSPEITA 15.26-17.83 ('é falta de cuidado / é falta de nutrição') e 31.72-56.88 ('pra quando ...' x5) são frases paralelas da copy: nada cortado. 'gastando muito e muito dinheiro' é ênfase dita uma vez, não regravação.",
+  "Produto: a criadora não mostra o Rejuvex em nenhum quadro (folha do bruto a cada 3 s e a cada 1 s de 71-101 s; só segura um batom no gancho): B-roll .painel/mcf/ref/rejuvex-ultra.png em topo na 1ª menção (73,45-85,1 s) e no CTA (93,2 s até o fim)."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "tela dividida com um vídeo gerado por IA parecido com o começo da ref ssstik.io_1796218476113 (mulher passando creme no rosto), único para cada criadora",
+   "temos": "o clipe da própria ref (0-9,7 s: mulher no espelho, maquiagem, creme, clínica, dinheiro); nenhum serviço/chave de geração de vídeo por IA neste PC",
+   "fez": "tela dividida com o clipe da ref recortado só na região do clipe (sem a tarja de texto), durante a frase do gancho; é o MESMO clipe usado na Letícia (le-0212-ad02), então não é único por criadora",
+   "pergunta": "Quer que eu gere um vídeo na IA para essa tela dividida (um por criadora)? [qual serviço/chave usar] [deixar com o clipe da ref]",
+   "bloqueia": false
+  }
+ ],
+ "split": [
+  {
+   "de": 0.0,
+   "ate": 14.06,
+   "video": "public/projetos/lo-0212-2/ref-clipe-creme.mp4",
+   "inicio": 0,
+   "mudoOk": true
+  }
+ ],
+ "fotos": [],
+ "produto": [
+  {"de": 73.45, "ate": 85.1, "img": ".painel/mcf/ref/rejuvex-ultra.png", "modo": "topo"},
+  {"de": 93.2, "ate": 100.7, "img": ".painel/mcf/ref/rejuvex-ultra.png", "modo": "topo"}
+ ],
+ "headline": null,
+ "semLegenda": true,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "cortar": []
+}
