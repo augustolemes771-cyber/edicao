@@ -5,9 +5,20 @@
   "duplas.json: câmera lenta interpolada acima de 1,85x em todos os pares (quem responde 1,91x/3,45x/3,13x/4,14x; quem pergunta 4,13x/2,95x/3,29x/4,64x): a criadora gravou só ~1,6-2,3 s sentada antes de cada 'Composto Meno' e vira o rosto para a câmera 0,05-0,3 s depois de cada pergunta",
   "duplas idleQ: a espera de quem pergunta usa o perfil calado logo ANTES da pergunta da mesma tomada (depois da pergunta ela já vira para a câmera); emenda não contígua conferida na folha",
   "cortar [32.8, 39.45]: tomada errada 'O problema é que esses ativos não são tão fáceis... Errei' (fica a última, 'O problema é que esses ativos não são fáceis de conseguir')",
-  "transcrição do corpo retemporizada pela energia (sem apagar palavras): tomada errada 32,93-36,22 s, 'Errei' 36,68 s, tomada boa 'O problema...conseguir' 39,5-43,27 s (o Whisper do bruto novo esticou essas palavras sobre o silêncio de 27,75-32,92 s)"
+  "transcrição do corpo retemporizada pela energia (sem apagar palavras): tomada errada 32,93-36,22 s, 'Errei' 36,68 s, tomada boa 'O problema...conseguir' 39,5-43,27 s (o Whisper do bruto novo esticou essas palavras sobre o silêncio de 27,75-32,92 s)",
+  "portão: congelado topo-esq 18,67-19,07 s do final = parede/estante parada atrás de quem responde (câmera fixa) durante a câmera lenta 4,14x do par 4; diferença entre quadros medida no rosto de quem responde 0,18-1,14 e no de quem pergunta 0,8-14,6 (nenhum quadro repetido): REPROVADO-JUSTIFICADO (brief do lote, item 7)",
+  "pingo no copo: a criadora pinga do conta-gotas rosa na taça como a ref, mas o líquido não deixa cor visível na água (material gravado)"
  ],
- "_pendenciasUsuario": [],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "copy-nao-gravada",
+   "pediu": "'Sinto um calor no rosto que vem do nada' (copy, 2ª queixa)",
+   "temos": "a criadora gravou 'Eu sinto um calor que vem do nada' (sem 'no rosto')",
+   "fez": "ficou como gravado",
+   "pergunta": "Aceita sem 'no rosto'? [aceitar como está] [regravar a frase]",
+   "bloqueia": false
+  }
+ ],
  "split": [],
  "fotos": [],
  "produto": [],
