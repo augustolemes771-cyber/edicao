@@ -5,9 +5,9 @@
  "mascara": "public/projetos/mk-la-2211-ad07/mascara.mp4",
  "recorte": {
   "espelhar": false,
-  "x": -300,
-  "y": 60,
-  "escala": 1.3
+  "x": -355,
+  "y": -30,
+  "escala": 1.4
  },
  "fundo": {
   "escala": 1.15,
@@ -152,5 +152,5 @@
   ]
  ],
  "resto": 44.85,
- "_nota": "03/12: 2 arquivos. Q = la-2211-ad07 'AD 07 - Parte I' (Larissa de preto, inclinada entrando pela esquerda, voz do lado); R = la-2211-ad06 'AD 06 - Parte II' (Larissa de óculos e camisa branca, sentada no centro com a taça e o conta-gotas), como a ref ssstik.io_1795281074632. O corpo do AD (O problema é que... até o CTA) NÃO foi gravado em nenhum dos dois arquivos: o final é só o gancho (4 pares). Resto = 0,55 s de R depois da última resposta (o montar-ads corta no rabo). idleQ curto porque ela sai do quadro ~0,7 s depois de cada pergunta: câmera lenta interpolada <= 1,85x para o rosto ficar mais tempo."
+ "_nota": "03/12: 2 arquivos. Q = la-2211-ad07 'AD 07 - Parte I' (Larissa de preto, inclinada entrando pela esquerda, voz do lado); R = la-2211-ad06 'AD 06 - Parte II' (Larissa de óculos e camisa branca, sentada no centro com a taça e o conta-gotas), como a ref ssstik.io_1795281074632. O corpo do AD (O problema é que... até o CTA) NÃO foi gravado em nenhum dos dois arquivos: o final é só o gancho (4 pares). Resto = 0,55 s de R depois da última resposta (o montar-ads corta no rabo). idleQ curto porque ela sai do quadro ~0,7 s depois de cada pergunta: câmera lenta interpolada <= 1,85x para o rosto ficar mais tempo. 03/12 reedição (pedido: 'atrás de uma porta, só do peito pra cima, mais pra fora e proporcional'): rostos medidos (YuNet) recortada 375 px x quem responde ~490 px -> recorte escala 1.4, x -355 (corpo sai pela borda esquerda, só cabeça/pescoço/ombro), y -30; mascaraR retirada (exige escala 1.0/y 0; sem sobreposição com quem responde)."
 }
