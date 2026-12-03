@@ -86,7 +86,11 @@
   }
  ],
  "suave": true,
- "avisos": [],
+ "avisos": [
+  "recorte em escala 1.4: tamanho real 1.0 (regra 24/11 e 02/12); diferente de 1.0 só se os rostos medidos nas duas cenas diferem (--permitir-escala \"motivo\"); 0,8 para não sobrepor é proibido (PERMITIDO: rostos medidos (YuNet): recortada 375 px x quem responde ~490 px; pedido do usuário 03/12 (maior, proporcional, efeito atrás da porta))"
+ ],
  "congelado": [],
- "permitido": {}
+ "permitido": {
+  "escala": "rostos medidos (YuNet): recortada 375 px x quem responde ~490 px; pedido do usuário 03/12 (maior, proporcional, efeito atrás da porta)"
+ }
 }
