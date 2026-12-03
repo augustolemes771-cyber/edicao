@@ -5,7 +5,8 @@
   "duplas.json: câmera lenta interpolada acima de 1,85x nos 4 pares (quem responde 3,8-6,0x; quem pergunta 3,4-4,7x): a criadora gravou ~1 s sentada antes de cada 'Vitamina' e ~0,5 s inclinada depois de cada pergunta (logo depois estende a mão para a câmera e sai andando)",
   "cortar [91.2, 98.65]: tomada errada 'É em cápsula e você toma só uma por dia depois da refeição... Errei.' (fica a última, 'É em cápsula ... refeição principal, o que deixa tudo bem mais prático ... bancada')",
   "cortar [112.1, 120.0]: tomada errada 'Eu comprei e paguei o preço cheio e ele acabou de entrar em promoção. Errei.' (fica a última)",
-  "transcrição retemporizada pela energia (sem apagar palavras): tomada boa 'É em cápsula ... bancada' 97,02-108,80 -> 98,70-108,85 e 'Eu comprei ... promoção' 119,10-124,98 -> 120,05-125,00 (Whisper adiantado até 1,7 s)"
+  "transcrição retemporizada pela energia (sem apagar palavras): tomada boa 'É em cápsula ... bancada' 97,02-108,80 -> 98,70-108,85 e 'Eu comprei ... promoção' 119,10-124,98 -> 120,05-125,00 ; corpo 25,8-45 s pela whisper-janela + energia ('O problema' 28,10, 'Eu ia ter que' 33,85, 'E eu ia virar' 39,40) e 'E tudo isso' 79,60, 'E foi' 45,55 (Whisper adiantado até 2,3 s)",
+  "manter [39.3,39.7] 'E' de 'E eu ia virar', [79.5,79.95] 'E' de 'E tudo isso', [132.85,133.35] 'é uma' de 'Mas é uma oferta': palavras baixas que o corte de pausa comia"
  ],
  "_pendenciasUsuario": [],
  "split": [],
@@ -32,6 +33,18 @@
   [
    0,
    25.62
+  ],
+  [
+   39.3,
+   39.7
+  ],
+  [
+   79.5,
+   79.95
+  ],
+  [
+   132.85,
+   133.35
   ]
  ],
  "semRegravacao": true,
