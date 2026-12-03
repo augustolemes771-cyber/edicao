@@ -5,7 +5,7 @@
   "cortar [120.6, 132.25]: tomada errada 'Exatamente esse daqui, é só você clicar, colocar seus dados, forma de pagamento, vai chegar direitinho aí na sua casa. Ops, errei.' (fica a última, 'Exatamente esse daqui, gente. Só clicar...')",
   "transcrição: tomada engolida 120-139 s refeita com os tempos do whisper-janela + energia (palavras da tomada errada e 'Ops, errei' acrescentadas); gancho retemporizado pela energia (Whisper adiantado até 3 s: 'Bom' 10,5 s, 'Gente' 15,05 s); original em transcricao-orig.json",
   "repetições 15.79-18.64 ('uma coisa ... uma coisa') e 65.48-71.91 ('ácido hialurônico' 2x) estão na copy: mantidas",
-  "manter [42.5,43.0] 'Com o', [105.0,105.55] 'É o', [113.55,113.95] 'Se o', [1.1,1.4] início do 'B' de 'Bigode' (o 1º render começava 0,08 s depois do onset), [2.65,3.0] fim de 'chinês', [19.85,20.6] 'Eu' de 'Eu sinto': trechos baixos que o corte de pausa comia"
+  "manter [42.5,43.0] 'Com o', [105.0,105.55] 'É o', [113.55,113.95] 'Se o', [1.1,1.4] início do 'B' de 'Bigode' (o 1º render começava 0,08 s depois do onset), [2.65,3.0] fim de 'chinês', [19.85,20.6] 'Eu' de 'Eu sinto': trechos baixos que o corte de pausa comia; [27.95,28.4] o 'es' de 'espelho' (o corte de pausa comia metade do S e o Whisper do final ouvia 'olho na pele')"
  ],
  "_pendenciasUsuario": [],
  "produto": [
@@ -52,6 +52,10 @@
   [
    1.1,
    1.4
+  ],
+  [
+   27.95,
+   28.4
   ]
  ],
  "cortar": [
