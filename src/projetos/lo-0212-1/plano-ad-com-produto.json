@@ -1,0 +1,142 @@
+{
+ "_roteiro": "Lorena: 02/12 AD 01 - Magnésio 3 em 1 Covitta (não mostra o produto: só gesticula -> B-roll do produto SEM FUNDO no canto de cima à direita, sem tela dividida); sem headline, sem legenda; 4 fotos da ref ssstik.io_1796216930302 nos 4 'isso é cortisol alto', com o mesmo tamanho da ref (caixas da ref 576x1024 escaladas x1,875, as mesmas do le-0212-ad01); seta do CTA até o fim.",
+ "_copy": "Isso é cortisol alto, isso é cortisol alto, isso é cortisol alto, e isso também é cortisol alto. Sua boca tá podre, acordando às 3 com aquela vontade de fazer xixi, cabelo caindo, zumbido no ouvido, dor no ombro, acordar às 3, sente cansaço mesmo dormindo muito, aquela vontade de comer açúcar à noite e aquela sensação de estar sempre estufada. Olha, eu tive tudo isso por muito tempo sem perceber, quando uma nutricionista me indicou isso aqui, ó, o Magnésio 3 em 1 da Covitta, que eu comecei a prestar mais atenção na minha rotina, viu? Ele reúne 3 formas de magnésio, Treonato, Dimalato e Quelato, em uma única fórmula, num frasco com 60 cápsulas. O magnésio auxilia no metabolismo energético e no funcionamento normal do sistema nervoso. O problema é comprar cada tipo de magnésio separado. Eu gastava um dinheirão todo mês, sem falar, né, que tinha que ficar com vários potes e tomando um monte de cápsula de marcas diferentes. Foi aí que essa nutricionista me explicou que eu poderia encontrar essas 3 formas reunidas em uma única fórmula, com ingredientes selecionados e cápsulas de fácil consumo. Gente, ele é um suplemento, tá? Não é medicamento não. E ele tá com uma oferta super especial somente hoje. Se o link aparecer aqui embaixo, ó, aproveita e confere o preço disponível.",
+ "_avisos": [
+  "Repetições 0.00-17.28 s ('isso é cortisol alto' x4) e 20.52-34.34 s ('acordando às três' x2) são da copy (anáfora), conferidas com whisper-janela e pela energia: nenhuma tomada errada no bruto. O montar-ads marcava 'regravação 0.00-5.47' (as duas primeiras frases): protegidas com manter [0.45,2.6] e [3.3,5.15].",
+  "Whisper adiantado até ~1,5 s nos primeiros 24 s (palavras em silêncio): 'Isso...xixi' retemporizadas pela energia do bruto (fala 0.60-2.50, 3.40-5.05, 9.50-11.56, 14.66-17.86, 19.44-...) e acrescentado o 'E' de 'E isso também' (14.66 s), que o Whisper engoliu. Do 24 s em diante o desvio é de 0,2-0,5 s: o vídeo é sem legenda e os cortes são pela energia, então não retemporizei; as 12 'palavras mantidas sem áudio' que sobram são palavras curtas deslocadas (a fala real está nos trechos mantidos).",
+  "manter [9.45,11.7] e [14.55,17.95]: o corte de pausa abria 0,07 s dentro de 'cortisol' (10,15-10,22 s) e entre 'E isso' e 'também'. manter [19.25,20.0]: sopro do S de 'Se a sua boca' (regra do S/F/X).",
+  "Fotos: as 4 imagens da ref (as mesmas recortadas no le-0212-ad01, que são as 3 capturas do Drive em resolução maior + a da barriga). O roteiro repete o link da captura 170054 (ombro) na 4ª foto; segui a ref, que mostra a BARRIGA no 4º 'isso também é cortisol alto' (mesma decisão do le-0212-ad01).",
+  "Tamanho das fotos = o da ref (caixas 576x1024 escaladas x1,875). Fotos 1-3 na posição exata da ref (conferidas contra o rosto da Lorena em 4 quadros cada). Foto 4 (barriga) desceu de y 1095 para y 1200 (mesmo x e tamanho): na posição da ref tampava o queixo da Lorena (queixo até y ~1140).",
+  "'Ficar por 3 segundos': cada foto fica do início da sua frase até a próxima frase; com as pausas cortadas (padrão 16/11) cada uma dura ~2,0-3,3 s no final.",
+  "Produto 'sem fundo': a Lorena não mostra o produto (folha do bruto: só gesticula). Frasco recortado (o mesmo do le-0212-ad01) no canto de cima à direita [790,40,270,480], menor que o da Letícia para não encostar na cabeça da Lorena (conferido em 10 quadros); o montar-ads achata PNG transparente, então o frasco (92% da caixa) foi composto sobre a mediana dos quadros do bruto daquela região, 2 janelas por trecho (script out/lo-0212-1-produto.py). Trechos: 'isso aqui, ó, o Magnésio 3 em 1...viu?' (44.9-51.75 s) e do CTA 'Então, se o link...' até o fim (102.6-110.1 s)."
+ ],
+ "_pendenciasUsuario": [],
+ "semLegenda": true,
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "cortar": [],
+ "manter": [
+  [
+   0.45,
+   2.6
+  ],
+  [
+   3.3,
+   5.15
+  ],
+  [
+   9.45,
+   11.7
+  ],
+  [
+   14.55,
+   17.95
+  ],
+  [
+   19.25,
+   20.0
+  ]
+ ],
+ "split": [],
+ "fotos": [
+  {
+   "de": 0,
+   "ate": 3.4,
+   "img": "public/projetos/lo-0212-1/foto1-calcinha.png",
+   "modo": "canto",
+   "box": [
+    474,
+    83,
+    583,
+    364
+   ]
+  },
+  {
+   "de": 3.4,
+   "ate": 9.5,
+   "img": "public/projetos/lo-0212-1/foto2-olheira.png",
+   "modo": "canto",
+   "box": [
+    71,
+    285,
+    426,
+    309
+   ]
+  },
+  {
+   "de": 9.5,
+   "ate": 14.65,
+   "img": "public/projetos/lo-0212-1/foto3-ombro.png",
+   "modo": "canto",
+   "box": [
+    561,
+    1238,
+    446,
+    351
+   ]
+  },
+  {
+   "de": 14.65,
+   "ate": 19.4,
+   "img": "public/projetos/lo-0212-1/foto4-barriga.png",
+   "modo": "canto",
+   "box": [
+    128,
+    1200,
+    381,
+    377
+   ]
+  }
+ ],
+ "produto": [
+  {
+   "de": 44.9,
+   "ate": 47.0,
+   "img": "public/projetos/lo-0212-1/covitta-magnesio-1.png",
+   "modo": "canto",
+   "box": [
+    790,
+    40,
+    270,
+    480
+   ]
+  },
+  {
+   "de": 47.0,
+   "ate": 51.75,
+   "img": "public/projetos/lo-0212-1/covitta-magnesio-2.png",
+   "modo": "canto",
+   "box": [
+    790,
+    40,
+    270,
+    480
+   ]
+  },
+  {
+   "de": 102.6,
+   "ate": 108.3,
+   "img": "public/projetos/lo-0212-1/covitta-magnesio-3.png",
+   "modo": "canto",
+   "box": [
+    790,
+    40,
+    270,
+    480
+   ]
+  },
+  {
+   "de": 108.3,
+   "ate": 110.1,
+   "img": "public/projetos/lo-0212-1/covitta-magnesio-4.png",
+   "modo": "canto",
+   "box": [
+    790,
+    40,
+    270,
+    480
+   ]
+  }
+ ]
+}
