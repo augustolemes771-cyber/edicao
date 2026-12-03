@@ -6,7 +6,8 @@
   "cortar [25.45, 33.65]: tomada errada 'eu ia ter que comer uma montanha de verdura, fruta e grão, todos... errei' (fica a última, 'Eu ia ter que comer ... todo santo dia')",
   "cortar [53.55, 57.75]: tomada errada 'o Plantago ovata... errei' (fica a última 'o Plantago ovata')",
   "manter [46.45, 47.0] e [98.85, 99.3]: 'antes' de 'Mas antes de comprar' e o 'e' de 'e produzido' são baixos e o corte de pausa comia",
-  "transcrição retemporizada pela energia (sem apagar palavras): 'O problema' 21,15 s, 'Eu ia ter que' da tomada boa 33,7 s, 'O Plantago ovata' da tomada boa 57,8 s, 'Só não cometa' 105,7 s (o Whisper do bruto novo deixou essas palavras no silêncio)"
+  "transcrição retemporizada pela energia (sem apagar palavras): 'O problema' 21,15 s, 'Eu ia ter que' da tomada boa 33,7 s, 'O Plantago ovata' da tomada boa 57,8 s, 'Só não cometa' 105,7 s (o Whisper do bruto novo deixou essas palavras no silêncio)",
+  "manter [128.8, 129.8]: folga depois do 'aproveita' final (o verificador mediu 0,18 s; pedido >= 0,3 s)"
  ],
  "_pendenciasUsuario": [],
  "split": [],
@@ -45,6 +46,10 @@
   [
    57.75,
    58.1
+  ],
+  [
+   128.8,
+   129.8
   ]
  ],
  "semRegravacao": true,
