@@ -4,7 +4,8 @@
  "_avisos": [
   "Repetições 0.26-10.24 s ('isso é cortisol alto' x4) e 13.35-24.99 s ('acordando às 3' / 'acorda às 3') são da copy (anáfora), conferidas com whisper-janela: nenhuma tomada errada, nada cortado à mão.",
   "Fotos: as 4 imagens foram recortadas dos quadros da ref (0,8 s calcinha; 1,9 s olheira; 3,2 s ombro; 4,6 s barriga), caixas medidas por gradiente no quadro 576x1024 e escaladas x1,875 para 1080x1920.",
-  "Produto 'sem fundo': o montar-ads não aceita PNG transparente (achata em yuv420p), então o frasco recortado (GrabCut) foi composto sobre a mediana dos quadros do próprio bruto naquela região (teto, câmera parada): na tela fica como produto flutuando sem fundo. Script: out/le-0212-ad01-produto.py."
+  "Produto 'sem fundo': o montar-ads não aceita PNG transparente (achata em yuv420p), então o frasco recortado (GrabCut) foi composto sobre a mediana dos quadros do próprio bruto naquela região (teto, câmera parada): na tela fica como produto flutuando sem fundo. Script: out/le-0212-ad01-produto.py.",
+  "Fotos 3 e 4 com o MESMO tamanho da ref, mas deslocadas um pouco porque o rosto da Letícia é maior/mais baixo que o da criadora da ref e as caixas exatas tampavam o queixo/boca (regra: foto no canto não tampa o rosto): foto 3 (ombro) de [561,1238] para [624,1260] (+63 px à direita, +22 px abaixo); foto 4 (barriga) de [128,1095] para [40,1095] (-88 px à esquerda). Fotos 1 e 2 na posição exata da ref."
  ],
  "_pendenciasUsuario": [],
  "semLegenda": true,
@@ -14,13 +15,79 @@
  "cortar": [],
  "split": [],
  "fotos": [
-  {"de": 0, "ate": 2.84, "img": "public/projetos/le-0212-ad01/foto1-calcinha.png", "modo": "canto", "box": [474, 83, 583, 364]},
-  {"de": 2.84, "ate": 5.21, "img": "public/projetos/le-0212-ad01/foto2-olheira.png", "modo": "canto", "box": [71, 285, 426, 309]},
-  {"de": 5.21, "ate": 7.68, "img": "public/projetos/le-0212-ad01/foto3-ombro.png", "modo": "canto", "box": [561, 1238, 446, 351]},
-  {"de": 7.68, "ate": 10.24, "img": "public/projetos/le-0212-ad01/foto4-barriga.png", "modo": "canto", "box": [128, 1095, 381, 377]}
+  {
+   "de": 0,
+   "ate": 2.84,
+   "img": "public/projetos/le-0212-ad01/foto1-calcinha.png",
+   "modo": "canto",
+   "box": [
+    474,
+    83,
+    583,
+    364
+   ]
+  },
+  {
+   "de": 2.84,
+   "ate": 5.21,
+   "img": "public/projetos/le-0212-ad01/foto2-olheira.png",
+   "modo": "canto",
+   "box": [
+    71,
+    285,
+    426,
+    309
+   ]
+  },
+  {
+   "de": 5.21,
+   "ate": 7.68,
+   "img": "public/projetos/le-0212-ad01/foto3-ombro.png",
+   "modo": "canto",
+   "box": [
+    624,
+    1260,
+    446,
+    351
+   ]
+  },
+  {
+   "de": 7.68,
+   "ate": 10.24,
+   "img": "public/projetos/le-0212-ad01/foto4-barriga.png",
+   "modo": "canto",
+   "box": [
+    40,
+    1095,
+    381,
+    377
+   ]
+  }
  ],
  "produto": [
-  {"de": 35.9, "ate": 43.18, "img": "public/projetos/le-0212-ad01/covitta-magnesio-1.png", "modo": "canto", "box": [690, 40, 360, 638]},
-  {"de": 96.96, "ate": 105.07, "img": "public/projetos/le-0212-ad01/covitta-magnesio-2.png", "modo": "canto", "box": [690, 40, 360, 638]}
+  {
+   "de": 35.9,
+   "ate": 43.18,
+   "img": "public/projetos/le-0212-ad01/covitta-magnesio-1.png",
+   "modo": "canto",
+   "box": [
+    690,
+    40,
+    360,
+    638
+   ]
+  },
+  {
+   "de": 96.96,
+   "ate": 105.07,
+   "img": "public/projetos/le-0212-ad01/covitta-magnesio-2.png",
+   "modo": "canto",
+   "box": [
+    690,
+    40,
+    360,
+    638
+   ]
+  }
  ]
 }
