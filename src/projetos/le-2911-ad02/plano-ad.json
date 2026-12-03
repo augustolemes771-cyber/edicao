@@ -8,7 +8,8 @@
   "manter nas pausas em que ela joga o comprimido no copo (5.0-5.75, 14.85-15.65, 23.8-24.9, 33.7-34.55; a 5ª queda, ~41.4-41.8, é durante a fala): o roteiro pede o gesto ('veja a ref'); sem isso o corte de pausas tiraria a queda do comprimido.",
   "Ref ssstik.io_1795278181423 tem figurinhas ilustrativas no canto (celulite, braço, cabelo, olhos, unha), nome do ativo escrito no copo, headline 'P1lul@ da belez@...' no meio e setas coloridas no fim; o roteiro deste AD não pede nada disso ao editor (copy diferente da ref; 'veja a ref' é instrução para a criadora jogar o comprimido): não colocado (regra 1, nada a mais).",
   "Criadora levanta o indicador (aponta para cima) em várias frases 'toma', contra 'NÃO é para apontar para cima' do roteiro: gesto gravado, não dá para tirar na edição.",
-  "Transcrição do bruto deslocada (Whisper pôs 'Se o seu...', 'Por isso que eu' etc. em silêncios medidos de -69 dB; 27 palavras sem áudio no 1º --so-cortes): original guardado em transcricao-orig.json; transcricao.json retemporizada pelos trechos de voz medidos na energia (limiar -42 dB, pausas >= 0,25 s), mesmas palavras, só tempos."
+  "Transcrição do bruto deslocada (Whisper pôs 'Se o seu...', 'Por isso que eu' etc. em silêncios medidos de -69 dB; 27 palavras sem áudio no 1º --so-cortes): original guardado em transcricao-orig.json; transcricao.json retemporizada pelos trechos de voz medidos na energia (limiar -42 dB, pausas >= 0,25 s), mesmas palavras, só tempos.",
+  "manter [0.62, 0.95]: o 'S' de 'Se o seu olho' começa em 0,72 s (-44 dB, fricativa) e o corte de pausas começava em 0,88 s, comendo o início (aviso 'inicio' do 1º portão)."
  ],
  "_pendenciasUsuario": [],
  "produto": [
@@ -40,6 +41,10 @@
   ]
  ],
  "manter": [
+  [
+   0.62,
+   0.95
+  ],
   [
    5.0,
    5.75
