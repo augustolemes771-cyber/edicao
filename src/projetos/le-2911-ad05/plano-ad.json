@@ -4,7 +4,9 @@
  "_avisos": [
   "duplas.json: quem responde em câmera lenta interpolada 2,44x/3,05x/2,51x/2,45x nos 4 pares (a criadora gravou só ~1,1-1,3 s sentada antes de cada 'Mounjarin Psyllium'; comecei a espera depois que ela termina de sentar para o corpo grande dela não ficar debaixo de quem pergunta)",
   "cortar [25.45, 33.65]: tomada errada 'eu ia ter que comer uma montanha de verdura, fruta e grão, todos... errei' (fica a última, 'Eu ia ter que comer ... todo santo dia')",
-  "cortar [53.55, 57.75]: tomada errada 'o Plantago ovata... errei' (fica a última 'o Plantago ovata')"
+  "cortar [53.55, 57.75]: tomada errada 'o Plantago ovata... errei' (fica a última 'o Plantago ovata')",
+  "manter [46.45, 47.0] e [98.85, 99.3]: 'antes' de 'Mas antes de comprar' e o 'e' de 'e produzido' são baixos e o corte de pausa comia",
+  "transcrição retemporizada pela energia (sem apagar palavras): 'O problema' 21,15 s, 'Eu ia ter que' da tomada boa 33,7 s, 'O Plantago ovata' da tomada boa 57,8 s, 'Só não cometa' 105,7 s (o Whisper do bruto novo deixou essas palavras no silêncio)"
  ],
  "_pendenciasUsuario": [],
  "split": [],
@@ -31,6 +33,18 @@
   [
    0,
    17.26
+  ],
+  [
+   46.45,
+   47.0
+  ],
+  [
+   98.85,
+   99.3
+  ],
+  [
+   57.75,
+   58.1
   ]
  ],
  "semRegravacao": true,
