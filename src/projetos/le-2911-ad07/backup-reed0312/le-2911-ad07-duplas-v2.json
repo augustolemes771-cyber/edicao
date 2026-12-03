@@ -1,0 +1,150 @@
+{
+ "projeto": "le-2911-ad07",
+ "fonteQ": "public/projetos/le-2911-ad07/fonte-dupla.mov",
+ "fonteR": "public/projetos/le-2911-ad07/fonte-dupla.mov",
+ "mascara": "public/projetos/mk-le-2911-ad07/mascara.mp4",
+ "mascaraR": "public/projetos/mk-le-2911-ad07r/mascara.mp4",
+ "recorte": {
+  "espelhar": false,
+  "x": 0,
+  "y": 0,
+  "escala": 1.0
+ },
+ "fundo": {
+  "escala": 1.15,
+  "x": 0,
+  "y": 0
+ },
+ "pares": [
+  {
+   "q": [
+    0.0,
+    4.133333333333334
+   ],
+   "falaQ": [
+    0.1,
+    4.1
+   ],
+   "pergunta": "Eu acordo toda madrugada suando e não consigo mais dormir.",
+   "r": [
+    8.1,
+    9.3
+   ],
+   "falaR": [
+    8.313,
+    9.133
+   ],
+   "resposta": "Composto Meno.",
+   "idleR": [
+    [
+     5.8333,
+     8.1
+    ]
+   ],
+   "idleQ": [
+    [
+     4.1333,
+     5.8333
+    ]
+   ]
+  },
+  {
+   "q": [
+    9.3,
+    14.966666666666667
+   ],
+   "falaQ": [
+    9.397,
+    14.917
+   ],
+   "pergunta": "Eu sinto um calor que vem do nada, que destrói a minha maquiagem e o meu cabelo.",
+   "r": [
+    22.933333333333334,
+    24.233333333333334
+   ],
+   "falaR": [
+    23.13,
+    24.08
+   ],
+   "resposta": "Composto Meno.",
+   "idleR": [
+    [
+     16.7667,
+     22.9333
+    ]
+   ],
+   "idleQ": [
+    [
+     14.9667,
+     16.7667
+    ]
+   ]
+  },
+  {
+   "q": [
+    24.233333333333334,
+    30.1
+   ],
+   "falaQ": [
+    24.283,
+    29.983
+   ],
+   "pergunta": "Meu corpo vive cansado e dolorido e eu nem tenho mais vontade de namorar.",
+   "r": [
+    38.333333333333336,
+    39.7
+   ],
+   "falaR": [
+    38.517,
+    39.547
+   ],
+   "resposta": "Composto Meno.",
+   "idleR": [
+    [
+     31.9667,
+     38.3333
+    ]
+   ],
+   "idleQ": [
+    [
+     30.1,
+     31.9667
+    ]
+   ]
+  },
+  {
+   "q": [
+    39.7,
+    46.266666666666666
+   ],
+   "falaQ": [
+    39.813,
+    46.233
+   ],
+   "pergunta": "Minha pele e o meu corpo estão ressecados e o meu cabelo parece que está perdendo a saúde.",
+   "r": [
+    55.43333333333333,
+    57.03333333333333
+   ],
+   "falaR": [
+    55.637,
+    56.887
+   ],
+   "resposta": "Composto Meno.",
+   "idleR": [
+    [
+     48.3667,
+     55.4333
+    ]
+   ],
+   "idleQ": [
+    [
+     46.2667,
+     48.3667
+    ]
+   ]
+  }
+ ],
+ "resto": 57.03333333333333,
+ "_nota": "03/12 v2 (correção do verificador): fonte-dupla.mov montado por scratchpad/fonte_dupla.py a partir do orig.mov. Bloco Q = pergunta + espera em vai-e-volta 1x do perfil calado (P1 contíguo 5,15-5,40; P2-P4 perfil calado antes da pergunta terminando 0,15 s antes do ataque da voz, com dissolvência de 8 quadros a partir do fim da pergunta). Bloco R = espera (P1: 9,6-11,88 contínuo, lenta do duplas-lado; P2-P4: vai-e-volta 1x do trecho calmo sem conta-gotas 32,02-32,45 / 48,75-49,30 / 65,35-65,80 + subida do conta-gotas em 1x até a resposta) + resposta. Corpo = orig 68,58 s até o fim."
+}

@@ -1,0 +1,246 @@
+{
+ "projeto": "le-2911-ad07",
+ "arquivo": "out/le-2911-ad07-final.mp4",
+ "reprova": [
+  {
+   "tipo": "frase-repetida",
+   "msg": "\"e o meu cabelo\" dita 2x em ~9 s e 21 s e não repete na copy (tomada errada?) [whisper-cli confirma]",
+   "t": [
+    8.97,
+    20.8
+   ]
+  }
+ ],
+ "aviso": [
+  {
+   "tipo": "audio-buraco",
+   "msg": "8 buraco(s) curtos de silêncio digital em emendas/pausas: [(3.74, 0.12), (4.82, 0.06), (9.98, 0.14), (23.72, 0.16), (50.19, 0.07)]",
+   "t": 3.74
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 53.6-55.4 s (até 0.6 s): \"PRECISA VERIFICAR SE A COMPOSIÇÃO\"",
+   "t": [
+    53.6,
+    55.4
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 87.6-90.1 s (até 0.6 s): \"E LIGNANAS E A VITAMINA\"",
+   "t": [
+    87.6,
+    90.1
+   ]
+  },
+  {
+   "tipo": "copy-faltando",
+   "msg": "2 palavras da copy não ouvidas: \"no rosto\"",
+   "t": 5.9
+  }
+ ],
+ "medidas": {
+  "janelas_ouvidas": 1,
+  "janelas_falhas": [],
+  "seta_origem": "gatilho (frase > 4 s)",
+  "info": "out/ass/le-2911-ad07-info.json",
+  "vel": 1.1,
+  "render_json_deste_final": true,
+  "dur_video": 130.7,
+  "dur_audio": 130.7,
+  "res": "1080x1920",
+  "fps": "30/1",
+  "dur_audio_decodificado": 130.681,
+  "fim_voz": 130.36,
+  "folga_fim": 0.321,
+  "nivel_fala_dB": -11.4,
+  "piso_dB": -38.6,
+  "buracos": [
+   [
+    3.74,
+    0.12
+   ],
+   [
+    4.82,
+    0.06
+   ],
+   [
+    9.98,
+    0.14
+   ],
+   [
+    23.72,
+    0.16
+   ],
+   [
+    50.19,
+    0.07
+   ],
+   [
+    57.05,
+    0.03
+   ],
+   [
+    83.71,
+    0.03
+   ],
+   [
+    109.71,
+    0.07
+   ]
+  ],
+  "buracos_fortes": [],
+  "legenda_relampago": [],
+  "palavras_legenda": 381,
+  "legenda_casadas": 380,
+  "legenda_desvio_mediano": 0.15,
+  "whisper_vez": true,
+  "copy_palavras": 370,
+  "final_palavras": 382,
+  "seta_inicio": 120.94,
+  "seta_fim": 130.66,
+  "cta_rev": 120.67,
+  "cta_palavra": "link",
+  "seta_pixels": [
+   15620,
+   15620
+  ],
+  "congelado_baixo": [],
+  "congelado_outros": [],
+  "quadros_rosto": 523,
+  "quadros_total": 523,
+  "legenda_tampa_rosto": [],
+  "foto_tampa_rosto": {},
+  "cabeca_cortada": [],
+  "cortes_tomada": [
+   {
+    "de": 27.85,
+    "ate": 39.48,
+    "texto": "O problema é que esses ativos não são tão fáceis Errei"
+   }
+  ]
+ },
+ "tempos": {
+  "transcrever": 14.7,
+  "ffprobe": 14.8,
+  "audio": 15.1,
+  "legenda": 15.1,
+  "nomes": 15.1,
+  "copy": 18.3,
+  "seta": 18.9,
+  "congelado": 39.6,
+  "rosto": 52.9,
+  "folha": 55.2
+ },
+ "severidade_rebaixada": [],
+ "final": {
+  "mtime": 1796325046.2199042,
+  "size": 258361333
+ },
+ "desvios": [],
+ "plano_resumo": {
+  "headline": false,
+  "fotos": 0,
+  "produto": 0,
+  "split": 0,
+  "fundo": 0,
+  "sons": 0,
+  "semLegenda": false,
+  "duplas": true
+ },
+ "quadros": [
+  {
+   "t": 0.3,
+   "motivo": "início",
+   "luma": 96.8,
+   "arquivo": "out/conferir/le-2911-ad07-folha.jpg"
+  },
+  {
+   "t": 3.74,
+   "motivo": "aviso audio-buraco",
+   "luma": 102.4,
+   "arquivo": "out/conferir/le-2911-ad07-folha.jpg"
+  },
+  {
+   "t": 5.9,
+   "motivo": "aviso copy-faltando",
+   "luma": 97.4,
+   "arquivo": "out/conferir/le-2911-ad07-folha.jpg"
+  },
+  {
+   "t": 14.89,
+   "motivo": "REPROVA frase-repetida",
+   "luma": 98.2,
+   "arquivo": "out/conferir/le-2911-ad07-folha.jpg"
+  },
+  {
+   "t": 54.5,
+   "motivo": "aviso legenda-sincronia",
+   "luma": 93.7,
+   "arquivo": "out/conferir/le-2911-ad07-folha.jpg"
+  },
+  {
+   "t": 88.85,
+   "motivo": "aviso legenda-sincronia",
+   "luma": 95.1,
+   "arquivo": "out/conferir/le-2911-ad07-folha.jpg"
+  },
+  {
+   "t": 121.24,
+   "motivo": "seta",
+   "luma": 93.5,
+   "arquivo": "out/conferir/le-2911-ad07-folha.jpg"
+  },
+  {
+   "t": 130.6,
+   "motivo": "último quadro",
+   "luma": 97.2,
+   "arquivo": "out/conferir/le-2911-ad07-folha.jpg"
+  }
+ ],
+ "quadros_omitidos": [],
+ "folha": "out/conferir/le-2911-ad07-folha.jpg",
+ "aprovado": false,
+ "ok": false,
+ "status": "REPROVADO",
+ "falhas": [
+  {
+   "tipo": "frase-repetida",
+   "msg": "\"e o meu cabelo\" dita 2x em ~9 s e 21 s e não repete na copy (tomada errada?) [whisper-cli confirma]",
+   "t": [
+    8.97,
+    20.8
+   ]
+  }
+ ],
+ "avisos": [
+  {
+   "tipo": "audio-buraco",
+   "msg": "8 buraco(s) curtos de silêncio digital em emendas/pausas: [(3.74, 0.12), (4.82, 0.06), (9.98, 0.14), (23.72, 0.16), (50.19, 0.07)]",
+   "t": 3.74
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 53.6-55.4 s (até 0.6 s): \"PRECISA VERIFICAR SE A COMPOSIÇÃO\"",
+   "t": [
+    53.6,
+    55.4
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 87.6-90.1 s (até 0.6 s): \"E LIGNANAS E A VITAMINA\"",
+   "t": [
+    87.6,
+    90.1
+   ]
+  },
+  {
+   "tipo": "copy-faltando",
+   "msg": "2 palavras da copy não ouvidas: \"no rosto\"",
+   "t": 5.9
+  }
+ ],
+ "tempo_total_s": 55.2,
+ "aceito_por_principal": "03/12 principal: frase-repetida falso positivo — 'e o meu cabelo' está nas queixas 2 ('destrói a minha maquiagem e o meu cabelo') e 4 ('o meu cabelo parece que está perdendo a saúde') da copy"
+}
