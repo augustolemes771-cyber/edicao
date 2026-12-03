@@ -27,12 +27,24 @@
  ],
  "fotos": [],
  "produto": [
-  {"de": 73.45, "ate": 85.1, "img": ".painel/mcf/ref/rejuvex-ultra.png", "modo": "topo"},
-  {"de": 93.2, "ate": 100.7, "img": ".painel/mcf/ref/rejuvex-ultra.png", "modo": "topo"}
+  {
+   "de": 73.45,
+   "ate": 85.1,
+   "img": ".painel/mcf/ref/rejuvex-ultra.png",
+   "modo": "topo"
+  },
+  {
+   "de": 93.2,
+   "ate": 100.7,
+   "img": ".painel/mcf/ref/rejuvex-ultra.png",
+   "modo": "topo"
+  }
  ],
  "headline": null,
  "semLegenda": true,
  "legenda": "meio",
  "estiloLegenda": "vermelho",
- "cortar": []
+ "cortar": [],
+ "rostoY": 887,
+ "olhosY": 808
 }
