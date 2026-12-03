@@ -1,0 +1,51 @@
+{
+ "_roteiro": "Letícia: 29/11 AD 01 - Rejuvex (não mostra o produto: B-roll rejuvex-ultra.png em tela dividida em 'É o Rejuvex Ultra, da Life In...' e no CTA 'Exatamente esse daqui' até o fim); criadora risca o rosto no gancho (feito na gravação); mostra uma cápsula em 'essa cápsula aqui'; seta até o fim; sem headline (o roteiro não pede)",
+ "_copy": "Copy: Bigode chinês, código de barras, pé de galinha... Bom, eu acho que sua pele tá precisando de uma nutrição por dentro, amiga. Gente, eu descobri uma coisa aqui há um tempo, e eu vou dizer uma coisa pra vocês. Eu sinto que minha pele tá com outra cara, vocês estão entendendo? Quando eu olho no espelho, vejo a pele com mais viço, mais hidratada, com aquele aspecto de pele nutrida. Isso porque não começa na superfície, começa de dentro das células. Com o passar do tempo, a produção de colágeno cai, o ácido hialurônico some e a pele perde sustentação. Não adianta só passar creme, a pele precisa ser nutrida de dentro pra fora. E o segredo é essa cápsula aqui. Ela tem 5 ativos numa só: colágeno hidrolisado, ácido hialurônico, resveratrol, biotina e retinol. O colágeno e o ácido hialurônico auxiliam na firmeza, na elasticidade e na retenção de água da pele. O resveratrol e o retinol são antioxidantes que ajudam a combater os radicais livres. E a biotina ainda contribui pro cabelo e pras unhas. Você toma 2 cápsulas depois do café da manhã e pronto, sem ficar tomando um monte de coisa separada. Muita gente indica e o valor é tão em conta que dá até medo de comprar. Mas olha aqui os comentários, aí você fica segura, compra e não se arrepende. É o Rejuvex Ultra, da Life In. É um suplemento alimentar que está com um super desconto. Se o link já estiver aparecendo aqui, é porque ele ainda tá disponível. Exatamente esse daqui, só clicar, colocar seus dados, forma de pagamento, vai chegar direitinho aí na sua casa. Depois vocês voltam aqui pra me agradecer.",
+ "_avisos": [
+  "cortar [120.6, 132.25]: tomada errada 'Exatamente esse daqui, é só você clicar, colocar seus dados, forma de pagamento, vai chegar direitinho aí na sua casa. Ops, errei.' (fica a última, 'Exatamente esse daqui, gente. Só clicar...')",
+  "transcrição: tomada engolida 120-139 s refeita com os tempos do whisper-janela + energia (palavras da tomada errada e 'Ops, errei' acrescentadas); gancho retemporizado pela energia (Whisper adiantado até 3 s: 'Bom' 10,5 s, 'Gente' 15,05 s); original em transcricao-orig.json",
+  "repetições 15.79-18.64 ('uma coisa ... uma coisa') e 65.48-71.91 ('ácido hialurônico' 2x) estão na copy: mantidas",
+  "manter [42.5,43.0] 'Com o', [105.0,105.55] 'É o', [113.55,113.95] 'Se o': palavras baixas que o corte de pausa comia"
+ ],
+ "_pendenciasUsuario": [],
+ "produto": [
+  {
+   "de": 105.1,
+   "ate": 113.66,
+   "img": "public/projetos/le-2911-ad01/rejuvex-ultra.png",
+   "modo": "topo"
+  },
+  {
+   "de": 132.3,
+   "ate": 143.4,
+   "img": "public/projetos/le-2911-ad01/rejuvex-ultra.png",
+   "modo": "topo"
+  }
+ ],
+ "split": [],
+ "fotos": [],
+ "fundo": [],
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "manter": [
+  [
+   42.5,
+   43.0
+  ],
+  [
+   105.0,
+   105.55
+  ],
+  [
+   113.55,
+   113.95
+  ]
+ ],
+ "cortar": [
+  [
+   120.6,
+   132.25
+  ]
+ ]
+}
