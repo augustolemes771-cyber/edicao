@@ -1,0 +1,42 @@
+{
+ "projeto": "la-2211-ad07",
+ "fonteQ": "public/projetos/la-2211-ad07/orig-a.mov",
+ "fonteR": "public/projetos/la-2211-ad07/orig-b.mov",
+ "mascara": "public/projetos/mk-la-2211-ad07/mascara.mp4",
+ "pares": [
+  {
+   "q": [
+    0.97,
+    5.83
+   ],
+   "falaQ": [
+    1.07,
+    5.58
+   ],
+   "pergunta": "",
+   "r": [
+    0.05,
+    49.55
+   ],
+   "falaR": [
+    0.0,
+    49.4
+   ],
+   "resposta": "",
+   "idleQ": [
+    [
+     5.83,
+     11.22
+    ]
+   ]
+  }
+ ],
+ "resto": 49.55,
+ "_nota": "RASCUNHO do duplas-medir.py: confira cada fala com a copy (pergunta/resposta = TEXTO DA COPY), o lado (x por par), se ela fica no lugar e calada nas esperas (folha/--stills), \"resto\"/\"restoFonte\"/\"restoTrechos\" e, se a mão passa por cima de quem responde, \"mascaraR\". Depois: duplas-lado.py <config> --checar e --mascaras.",
+ "_avisos": [
+  "a ficha pede 4 pares e a energia achou 1",
+  "par 1: só 0.20 s entre pergunta e resposta (não há silêncio gravado para mais)",
+  "par 1: quem pergunta (idleQ) só tem 5.39 s calada para 49.50 s: CONGELA mesmo a 6x; procure outra espera contínua (ela saindo e voltando ao quadro serve, la-2211-ad05) ou mude o formato (tela cheia alternada)",
+  "par 1: quem responde (idleR) só tem 0.00 s calada para 4.85 s: CONGELA mesmo a 6x; procure outra espera contínua (ela saindo e voltando ao quadro serve, la-2211-ad05) ou mude o formato (tela cheia alternada)"
+ ]
+}
