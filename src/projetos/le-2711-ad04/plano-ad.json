@@ -6,7 +6,8 @@
   "Transcrição do Whisper adiantada até ~3 s (palavras em silêncio): retemporizada pela energia (silencios.json) e conferida com whisper-janela em 9,5-18,4 e 71-79,5 s; original em transcricao-whisper-inicial.json.",
   "Tomada errada 33,3-71,05 s (avatar 2 respondeu, emendou a fala do avatar 1 'Então deixa eu adivinhar... cobrir', 'Ah, não. Errei', 'Não porque eu não tomo uma forma comum. Errei'): sai; fica a última tomada a partir de 71,1 s.",
   "'Obrigado.' em 159,7-161,1 s é alucinação do Whisper (confiança 0,29; whisper-janela 155,5-161,13 não ouve nada): cortado o rabo depois de 'conferir'.",
-  "'toma, toma, toma' (30-31 s) é ênfase da fala, como na copy ('toma, toma'): fica."
+  "'toma, toma, toma' (30-31 s) é ênfase da fala, como na copy ('toma, toma'): fica.",
+  "manter nos sopros de S/F/X medidos pela energia acima de 3 kHz (início de 'Seu', 'certo', 'frasco', 'suplemento', 'sensacional', 'fórmula', 'selecionados', 'São'; fim de 'formas', 'só', 'simples', 'frasco', 'vocês'): o detector de pausa por nível tratava o sopro como silêncio."
  ],
  "_pendenciasUsuario": [],
  "produto": [
@@ -37,5 +38,59 @@
   ]
  ],
  "rostoY": 849,
- "olhosY": 789
+ "olhosY": 789,
+ "manter": [
+  [
+   0.95,
+   1.23
+  ],
+  [
+   32.83,
+   33.0
+  ],
+  [
+   99.97,
+   100.2
+  ],
+  [
+   104.32,
+   104.6
+  ],
+  [
+   116.05,
+   116.35
+  ],
+  [
+   117.44,
+   117.8
+  ],
+  [
+   123.73,
+   123.92
+  ],
+  [
+   125.65,
+   125.95
+  ],
+  [
+   133.6,
+   133.85
+  ],
+  [
+   144.34,
+   144.5
+  ],
+  [
+   149.2,
+   149.45
+  ],
+  [
+   152.95,
+   153.12
+  ],
+  [
+   156.2,
+   156.45
+  ]
+ ]
 }
