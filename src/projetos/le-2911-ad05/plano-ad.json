@@ -7,7 +7,8 @@
   "cortar [53.55, 57.75]: tomada errada 'o Plantago ovata... errei' (fica a última 'o Plantago ovata')",
   "manter [46.45, 47.0] e [98.85, 99.3]: 'antes' de 'Mas antes de comprar' e o 'e' de 'e produzido' são baixos e o corte de pausa comia",
   "transcrição retemporizada pela energia (sem apagar palavras): 'O problema' 21,15 s, 'Eu ia ter que' da tomada boa 33,7 s, 'O Plantago ovata' da tomada boa 57,8 s, 'Só não cometa' 105,7 s (o Whisper do bruto novo deixou essas palavras no silêncio)",
-  "manter [128.8, 129.8]: folga depois do 'aproveita' final (o verificador mediu 0,18 s; pedido >= 0,3 s)"
+  "manter [128.8, 129.8]: folga depois do 'aproveita' final (o verificador mediu 0,18 s; pedido >= 0,3 s)",
+  "manter [66.0,66.4] 'é', [77.4,77.7] 'O', [113.3,113.7] 'é', [125.75,126.1] 'elas': palavras baixas que o corte de pausa comia depois do bruto refeito"
  ],
  "_pendenciasUsuario": [],
  "split": [],
@@ -50,6 +51,22 @@
   [
    128.8,
    129.8
+  ],
+  [
+   66.0,
+   66.4
+  ],
+  [
+   77.4,
+   77.7
+  ],
+  [
+   113.3,
+   113.7
+  ],
+  [
+   125.75,
+   126.1
   ]
  ],
  "semRegravacao": true,
