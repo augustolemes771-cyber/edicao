@@ -1,7 +1,14 @@
 {
  "_roteiro": "Letícia: 02/12 AD 03 - Fit Hair (não mostra o pote, só cápsulas na mão: B-roll do Fit Hair em tela dividida na 1ª menção e no CTA ao fim); sem headline, sem legenda; clipe do cabelo crescendo da ref (ssstik.io_1796220332569, região do clipe) em tela dividida durante a lista de nutrientes, como a ref mostra (0-17,5 s da ref); seta até o fim",
  "_copy": "A biotina ajuda a combater a queda de cabelos. O zinco ajuda os cabelos que não nascem. O cobre ajuda os cabelos que estão perdendo a cor natural. O selênio ajuda os cabelos opacos e sem volume. O silício ajuda os cabelos finos e fracos. O ferro ajuda os cabelos que não crescem ou quebram no meio do caminho. O problema é que comprar cada uma dessas vitaminas e minerais de forma separada vai ficar muito caro, e olha só o tanto de cápsulas que você vai ter que ficar tomando. É justamente por isso que eu tomo esse suplemento aqui, o Fit Hair. Olha só, ele possui todos os nutrientes que eu mencionei e além disso tem L-cisteína, vitamina E, vitamina C e o complexo B na composição. E sim, todos eles atendem ao valor diário recomendado. Ele é da Always Fit, é uma marca muito segura e confiável, tem os selos CTP e Silício Max que vão garantir pureza e qualidade, tem o número de regularização de acordo com as normas da Anvisa e vários depoimentos positivos de quem já comprou. Só não cometa o erro que eu cometi, eu comprei ele, paguei o preço cheio e ele acabou de entrar em oferta. Então se o link ainda tiver aparecendo em algum lugar aqui embaixo para você, significa que ainda tem estoque.",
- "split": [],
+ "split": [
+  {
+   "de": 0,
+   "ate": 26.49,
+   "video": "public/projetos/le-0212-ad03/clipe-cabelo.mp4",
+   "inicio": 0
+  }
+ ],
  "fotos": [],
  "produto": [
   {
@@ -29,8 +36,22 @@
    73.55
   ]
  ],
- "_avisos": [],
- "_pendenciasUsuario": [],
+ "_avisos": [
+  "Clipe do cabelo crescendo: o roteiro pede gerar na IA; sem serviço de vídeo por IA neste PC, usei o próprio clipe da ref (ssstik.io_1796220332569, 0-17,4 s, só a região do cartão, sem a tarja 'Cabelo fino, fraco ou caindo' e sem o rapaz) em tela dividida durante a lista de nutrientes (biotina..ferro), como a ref mostra. Cada painel do clipe (B7, Zn, Cu, Se, Si, Fe) foi alinhado à frase do nutriente que ela fala (desaceleração <= 1,35x; no ferro o último quadro segura 1,8 s) e o arquivo tem faixa aac muda (o clipe não tem som próprio; a voz dela continua).",
+  "Composição: a ref põe o cartão sobreposto no canto de cima à esquerda com o rapaz embaixo à direita; a Letícia gravou no centro (não no canto) e o motor só põe vídeo em tela dividida (topo), então o cartão fica em cima e ela embaixo.",
+  "Produto: ela não mostra o pote do Fit Hair (só cápsulas na mão em 38-39 s); B-roll fit-hair.jpg em topo na 1ª menção (42,75-50,3 s) e do CTA ao fim (97,7 s).",
+  "Transcrição retemporizada 62-90 s pelo whisper-janela (o Whisper geral deslocava a 2ª tomada 'Ele é da Always Fit' ~2 s para dentro do 'Errei', TOMADA ENGOLIDA do ads-literal) e 'Amiga' movida para o início da voz (0,55 s); nenhuma palavra apagada (backup transcricao-antes-retempo.json)."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "gerar na IA o mesmo vídeo do cabelo crescendo da ref e pôr ao lado da criadora",
+   "temos": "o clipe da própria ref (cartão animado do cabelo crescendo, 17 s); nenhum serviço/chave de geração de vídeo por IA neste PC",
+   "fez": "usei o clipe da ref recortado só no cartão, em tela dividida (cartão em cima, Letícia embaixo) durante a lista de nutrientes, com cada painel alinhado à fala dela",
+   "pergunta": "Quer que eu gere o clipe na IA? [sim, com o serviço X / chave Y] [não, o clipe da ref serve]",
+   "bloqueia": false
+  }
+ ],
  "manter": [
   [
    73.54,
