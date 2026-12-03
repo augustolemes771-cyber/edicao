@@ -1,0 +1,49 @@
+{
+ "_roteiro": "Letícia: 03/12 AD 02 - Mounjar Natural (não mostra o produto: B-roll em tela dividida na 1ª menção e no CTA); som do ronco do começo da ref ssstik.io_1795116183284 (1,55-4,15 s, voz do rapaz tirada com demucs) na pausa gravada depois de \"ronca assim?\" (ela tocou no ouvido; pausa de 7,3 s encurtada para ~3,5 s); seta no CTA até o fim",
+ "_copy": "Copy: O seu intestino ronca assim? E as suas camisetas, marcam? Você tem mau hálito e seus gases cheiram ovo podre? Olha, eu não posso te culpar por isso porque eu também já fui assim. Eu vivi estufada, cheio de gases, constipada. E não é só desconforto. Junto vem a memória fraca, dificuldade de concentração, falta de energia. Isso sem contar que ficar com todo esse cocô preso aí dentro pode desencadear problemas mais sérios.\u000b Mas foi aí que eu vi um vídeo de um médico explicando a importância que as fibras têm o poder de melhorar o intestino.\u000b E estudos mostram que 7 em cada 10 brasileiros não consomem a quantidade ideal de fibras diariamente. E os alimentos ultraprocessados, altos níveis de estresse e maus hábitos pioram ainda mais essa situação. E o que finalmente me ajudou de verdade foi essa cápsula aqui, o MONJAR Natural. Ela me ajudou a tirar tudo que estava preso aqui dentro.\u000b Esse suplemento aqui é feito com Psyllium, uma fibra de origem vegetal que absorve água e forma um gel no intestino. Então ela ajuda o ácido gástrico e a melhorar o trânsito intestinal. E ele ainda leva berberina, garcínia e feno-grego, uma mistura de ingredientes naturais, em um pote com 120 cápsulas.\u000b \u000bO único problema é que um suplemento de fibras desse nível aqui geralmente custam muito caro, mas a MONJAR está fazendo uma oferta somente hoje. Então se o link abaixo ainda estiver aparecendo em algum lugar aqui embaixo pra você, significa que ainda restam algumas unidades em estoque.",
+ "_avisos": [
+  "Pausa gravada de 3,5-10,8 s (7,3 s, toque no ouvido): mantida só 3,4-6,9 s (~3,2 s no final a 1,1x) com o ronco por cima; o roteiro pede 'uns 3 segundos'.",
+  "Ronco por cima da pausa (pausa gravada), não misturado por baixo da fala: regra 10 vale para quando NÃO há pausa gravada.",
+  "Whisper adiantado ~1 s em 'E as suas camisetas, marcam? Você tem' e na tomada boa de 'Mas foi aí que eu vi um vídeo...': retemporizado pela energia e por whisper-janela (backup em transcricao-antes-retempo.json)."
+ ],
+ "_pendenciasUsuario": [],
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "cortar": [
+  [
+   43.72,
+   49.42
+  ]
+ ],
+ "manter": [
+  [
+   3.4,
+   6.9
+  ]
+ ],
+ "sons": [
+  {
+   "de": 3.6,
+   "arquivo": "public/projetos/le-0312-ad02/ronco.wav",
+   "dur": 2.6,
+   "volume": 0.5
+  }
+ ],
+ "produto": [
+  {
+   "de": 76.2,
+   "ate": 83.75,
+   "img": ".painel/mcf/ref/mounjar-natural.png",
+   "modo": "topo"
+  },
+  {
+   "de": 117.0,
+   "ate": 128.6,
+   "img": ".painel/mcf/ref/mounjar-natural.png",
+   "modo": "topo"
+  }
+ ],
+ "headline": null,
+ "rostoY": 1010,
+ "olhosY": 932
+}
