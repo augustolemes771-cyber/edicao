@@ -1,35 +1,35 @@
 [
  {
   "text": "O",
-  "startMs": 60,
-  "endMs": 150,
+  "startMs": 700,
+  "endMs": 800,
   "timestampMs": null,
   "confidence": 0.96949
  },
  {
   "text": " seu",
-  "startMs": 150,
-  "endMs": 730,
+  "startMs": 800,
+  "endMs": 1050,
   "timestampMs": null,
   "confidence": 0.999155
  },
  {
   "text": " intestino",
-  "startMs": 730,
-  "endMs": 2010,
+  "startMs": 1050,
+  "endMs": 1900,
   "timestampMs": null,
   "confidence": 0.999316
  },
  {
   "text": " ronca",
-  "startMs": 2010,
-  "endMs": 2740,
+  "startMs": 2320,
+  "endMs": 2850,
   "timestampMs": null,
   "confidence": 0.977789
  },
  {
   "text": " assim?",
-  "startMs": 2740,
+  "startMs": 2850,
   "endMs": 3480,
   "timestampMs": null,
   "confidence": 0.995118
@@ -85,14 +85,14 @@
  },
  {
   "text": " mau",
-  "startMs": 15150,
-  "endMs": 15560,
+  "startMs": 15560,
+  "endMs": 15850,
   "timestampMs": null,
   "confidence": 0.944056
  },
  {
   "text": " hálito",
-  "startMs": 15560,
+  "startMs": 15850,
   "endMs": 16520,
   "timestampMs": null,
   "confidence": 0.99332
@@ -526,8 +526,8 @@
  },
  {
   "text": " gente.",
-  "startMs": 42950,
-  "endMs": 43650,
+  "startMs": 43050,
+  "endMs": 43600,
   "timestampMs": null,
   "confidence": 0.996732
  },

@@ -8,13 +8,78 @@
  "legenda": "meio",
  "estiloLegenda": "vermelho",
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   0.45,
+   2.6
+  ],
+  [
+   3.3,
+   5.15
+  ],
+  [
+   9.45,
+   11.7
+  ],
+  [
+   14.55,
+   17.95
+  ],
+  [
+   19.25,
+   20.0
+  ]
+ ],
  "split": [],
  "fotos": [
-  {"de": 0, "ate": 3.4, "img": "public/projetos/lo-0212-1/foto1-calcinha.png", "modo": "canto", "box": [474, 83, 583, 364]},
-  {"de": 3.4, "ate": 9.5, "img": "public/projetos/lo-0212-1/foto2-olheira.png", "modo": "canto", "box": [71, 285, 426, 309]},
-  {"de": 9.5, "ate": 14.65, "img": "public/projetos/lo-0212-1/foto3-ombro.png", "modo": "canto", "box": [561, 1238, 446, 351]},
-  {"de": 14.65, "ate": 19.4, "img": "public/projetos/lo-0212-1/foto4-barriga.png", "modo": "canto", "box": [128, 1200, 381, 377]}
+  {
+   "de": 0,
+   "ate": 3.4,
+   "img": "public/projetos/lo-0212-1/foto1-calcinha.png",
+   "modo": "canto",
+   "box": [
+    474,
+    83,
+    583,
+    364
+   ]
+  },
+  {
+   "de": 3.4,
+   "ate": 9.5,
+   "img": "public/projetos/lo-0212-1/foto2-olheira.png",
+   "modo": "canto",
+   "box": [
+    71,
+    285,
+    426,
+    309
+   ]
+  },
+  {
+   "de": 9.5,
+   "ate": 14.65,
+   "img": "public/projetos/lo-0212-1/foto3-ombro.png",
+   "modo": "canto",
+   "box": [
+    561,
+    1238,
+    446,
+    351
+   ]
+  },
+  {
+   "de": 14.65,
+   "ate": 19.4,
+   "img": "public/projetos/lo-0212-1/foto4-barriga.png",
+   "modo": "canto",
+   "box": [
+    128,
+    1200,
+    381,
+    377
+   ]
+  }
  ],
  "produto": []
 }
