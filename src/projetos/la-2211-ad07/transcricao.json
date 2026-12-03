@@ -1,408 +1,464 @@
 [
  {
   "text": "Eu",
-  "startMs": 0,
-  "endMs": 240,
+  "startMs": 100,
+  "endMs": 220,
   "timestampMs": null,
-  "confidence": 0.946288
+  "confidence": 0.822004
  },
  {
   "text": " acordo",
-  "startMs": 240,
+  "startMs": 220,
   "endMs": 1070,
   "timestampMs": null,
-  "confidence": 0.999054
+  "confidence": 0.998799
  },
  {
   "text": " toda",
   "startMs": 1070,
-  "endMs": 1470,
+  "endMs": 1330,
   "timestampMs": null,
-  "confidence": 0.998856
+  "confidence": 0.99545
  },
  {
   "text": " noite",
-  "startMs": 1470,
-  "endMs": 2050,
+  "startMs": 1330,
+  "endMs": 1890,
   "timestampMs": null,
-  "confidence": 0.912292
+  "confidence": 0.845862
  },
  {
   "text": " suando",
-  "startMs": 2050,
-  "endMs": 2770,
+  "startMs": 1890,
+  "endMs": 2560,
   "timestampMs": null,
-  "confidence": 0.980236
+  "confidence": 0.950707
  },
  {
   "text": " e",
-  "startMs": 2770,
-  "endMs": 2920,
+  "startMs": 2560,
+  "endMs": 2720,
   "timestampMs": null,
-  "confidence": 0.990652
+  "confidence": 0.931717
  },
  {
   "text": " não",
-  "startMs": 2920,
-  "endMs": 3370,
+  "startMs": 2720,
+  "endMs": 2990,
   "timestampMs": null,
-  "confidence": 0.999668
+  "confidence": 0.997491
  },
  {
   "text": " consigo",
-  "startMs": 3370,
-  "endMs": 4220,
+  "startMs": 2990,
+  "endMs": 3600,
   "timestampMs": null,
-  "confidence": 0.999874
+  "confidence": 0.998896
  },
  {
   "text": " mais",
-  "startMs": 4220,
-  "endMs": 4700,
+  "startMs": 3600,
+  "endMs": 3960,
   "timestampMs": null,
-  "confidence": 0.999731
+  "confidence": 0.997523
  },
  {
   "text": " dormir.",
-  "startMs": 4700,
-  "endMs": 5480,
+  "startMs": 3960,
+  "endMs": 4520,
   "timestampMs": null,
-  "confidence": 0.999723
+  "confidence": 0.998133
+ },
+ {
+  "text": " Composto",
+  "startMs": 4520,
+  "endMs": 5120,
+  "timestampMs": null,
+  "confidence": 0.987825
+ },
+ {
+  "text": " menos.",
+  "startMs": 5120,
+  "endMs": 5740,
+  "timestampMs": null,
+  "confidence": 0.404093
  },
  {
   "text": " Sinto",
-  "startMs": 5480,
-  "endMs": 7190,
+  "startMs": 5740,
+  "endMs": 6370,
   "timestampMs": null,
-  "confidence": 0.998961
+  "confidence": 0.999701
  },
  {
   "text": " um",
-  "startMs": 7190,
-  "endMs": 7880,
+  "startMs": 6370,
+  "endMs": 6810,
   "timestampMs": null,
-  "confidence": 0.999422
+  "confidence": 0.999436
  },
  {
   "text": " calor",
-  "startMs": 7880,
-  "endMs": 9600,
+  "startMs": 6810,
+  "endMs": 7260,
   "timestampMs": null,
-  "confidence": 0.999844
+  "confidence": 0.999876
  },
  {
   "text": " no",
-  "startMs": 9600,
-  "endMs": 10290,
+  "startMs": 7260,
+  "endMs": 7510,
   "timestampMs": null,
-  "confidence": 0.999197
+  "confidence": 0.999548
  },
  {
   "text": " rosto",
-  "startMs": 10290,
-  "endMs": 11990,
+  "startMs": 7510,
+  "endMs": 8140,
   "timestampMs": null,
-  "confidence": 0.995437
+  "confidence": 0.999594
  },
  {
   "text": " do",
-  "startMs": 11990,
-  "endMs": 12690,
+  "startMs": 8140,
+  "endMs": 8460,
   "timestampMs": null,
-  "confidence": 0.772082
+  "confidence": 0.856366
  },
  {
   "text": " nada",
-  "startMs": 12690,
-  "endMs": 14120,
+  "startMs": 8460,
+  "endMs": 8970,
   "timestampMs": null,
-  "confidence": 0.999687
+  "confidence": 0.999861
  },
  {
   "text": " e",
-  "startMs": 14120,
-  "endMs": 14210,
+  "startMs": 8970,
+  "endMs": 9050,
   "timestampMs": null,
-  "confidence": 0.964428
+  "confidence": 0.819629
  },
  {
   "text": " destrói",
-  "startMs": 14210,
-  "endMs": 14960,
+  "startMs": 9050,
+  "endMs": 9800,
   "timestampMs": null,
-  "confidence": 0.994262
+  "confidence": 0.996276
  },
  {
   "text": " minha",
-  "startMs": 14960,
-  "endMs": 15430,
+  "startMs": 9800,
+  "endMs": 10270,
   "timestampMs": null,
-  "confidence": 0.945204
+  "confidence": 0.932905
  },
  {
   "text": " maquiagem",
-  "startMs": 15430,
-  "endMs": 16320,
+  "startMs": 10270,
+  "endMs": 11160,
   "timestampMs": null,
-  "confidence": 0.999005
+  "confidence": 0.998934
  },
  {
   "text": " e",
-  "startMs": 16320,
-  "endMs": 16400,
+  "startMs": 11160,
+  "endMs": 11240,
   "timestampMs": null,
-  "confidence": 0.989272
+  "confidence": 0.973123
  },
  {
   "text": " o",
-  "startMs": 16400,
-  "endMs": 16480,
+  "startMs": 11240,
+  "endMs": 11320,
   "timestampMs": null,
-  "confidence": 0.976984
+  "confidence": 0.993227
  },
  {
   "text": " meu",
-  "startMs": 16480,
-  "endMs": 16860,
+  "startMs": 11320,
+  "endMs": 11560,
   "timestampMs": null,
-  "confidence": 0.999693
+  "confidence": 0.999895
  },
  {
   "text": " cabelo",
-  "startMs": 16860,
-  "endMs": 17280,
+  "startMs": 11560,
+  "endMs": 12070,
   "timestampMs": null,
-  "confidence": 0.999626
+  "confidence": 0.999807
  },
  {
   "text": " todos",
-  "startMs": 17280,
-  "endMs": 17690,
+  "startMs": 12070,
+  "endMs": 12490,
   "timestampMs": null,
-  "confidence": 0.993491
+  "confidence": 0.992032
  },
  {
   "text": " os",
-  "startMs": 17690,
-  "endMs": 17850,
-  "timestampMs": null,
-  "confidence": 0.999918
- },
- {
-  "text": " dias.",
-  "startMs": 17850,
-  "endMs": 18500,
-  "timestampMs": null,
-  "confidence": 0.999762
- },
- {
-  "text": " Meu",
-  "startMs": 24880,
-  "endMs": 25140,
-  "timestampMs": null,
-  "confidence": 0.9894
- },
- {
-  "text": " corpo",
-  "startMs": 25140,
-  "endMs": 25580,
-  "timestampMs": null,
-  "confidence": 0.999645
- },
- {
-  "text": " vive",
-  "startMs": 25580,
-  "endMs": 25950,
-  "timestampMs": null,
-  "confidence": 0.997957
- },
- {
-  "text": " cansado",
-  "startMs": 25950,
-  "endMs": 26540,
-  "timestampMs": null,
-  "confidence": 0.996155
- },
- {
-  "text": " e",
-  "startMs": 26540,
-  "endMs": 26620,
-  "timestampMs": null,
-  "confidence": 0.999855
- },
- {
-  "text": " dolorido",
-  "startMs": 26620,
-  "endMs": 27320,
-  "timestampMs": null,
-  "confidence": 0.999655
- },
- {
-  "text": " e",
-  "startMs": 27320,
-  "endMs": 27400,
-  "timestampMs": null,
-  "confidence": 0.996711
- },
- {
-  "text": " eu",
-  "startMs": 27400,
-  "endMs": 27570,
-  "timestampMs": null,
-  "confidence": 0.999418
- },
- {
-  "text": " não",
-  "startMs": 27570,
-  "endMs": 27940,
+  "startMs": 12490,
+  "endMs": 12660,
   "timestampMs": null,
   "confidence": 0.999954
  },
  {
-  "text": " tenho",
-  "startMs": 27940,
-  "endMs": 28360,
+  "text": " dias.",
+  "startMs": 12660,
+  "endMs": 13300,
   "timestampMs": null,
-  "confidence": 0.999863
+  "confidence": 0.999905
  },
  {
-  "text": " vontade",
-  "startMs": 28360,
-  "endMs": 28980,
+  "text": " Composto",
+  "startMs": 13300,
+  "endMs": 13920,
   "timestampMs": null,
-  "confidence": 0.999832
+  "confidence": 0.999415
  },
  {
-  "text": " de",
-  "startMs": 28980,
-  "endMs": 29150,
+  "text": " menos.",
+  "startMs": 13920,
+  "endMs": 14560,
   "timestampMs": null,
-  "confidence": 0.999878
+  "confidence": 0.996244
  },
  {
-  "text": " namorar.",
-  "startMs": 29150,
-  "endMs": 30120,
+  "text": " Meu",
+  "startMs": 14560,
+  "endMs": 14800,
   "timestampMs": null,
-  "confidence": 0.992339
- },
- {
-  "text": " Minha",
-  "startMs": 30120,
-  "endMs": 31190,
-  "timestampMs": null,
-  "confidence": 0.999554
- },
- {
-  "text": " pele",
-  "startMs": 31190,
-  "endMs": 31600,
-  "timestampMs": null,
-  "confidence": 0.999937
- },
- {
-  "text": " e",
-  "startMs": 31600,
-  "endMs": 31650,
-  "timestampMs": null,
-  "confidence": 0.999335
- },
- {
-  "text": " o",
-  "startMs": 31650,
-  "endMs": 31800,
-  "timestampMs": null,
-  "confidence": 0.960288
- },
- {
-  "text": " meu",
-  "startMs": 31800,
-  "endMs": 32260,
-  "timestampMs": null,
-  "confidence": 0.999937
+  "confidence": 0.99859
  },
  {
   "text": " corpo",
-  "startMs": 32260,
-  "endMs": 33240,
+  "startMs": 14800,
+  "endMs": 15210,
   "timestampMs": null,
-  "confidence": 0.999939
+  "confidence": 0.999943
+ },
+ {
+  "text": " vive",
+  "startMs": 15210,
+  "endMs": 15630,
+  "timestampMs": null,
+  "confidence": 0.996495
+ },
+ {
+  "text": " cansado",
+  "startMs": 15630,
+  "endMs": 16110,
+  "timestampMs": null,
+  "confidence": 0.997301
+ },
+ {
+  "text": " e",
+  "startMs": 16110,
+  "endMs": 16190,
+  "timestampMs": null,
+  "confidence": 0.999968
+ },
+ {
+  "text": " dolorido",
+  "startMs": 16190,
+  "endMs": 16840,
+  "timestampMs": null,
+  "confidence": 0.9998
+ },
+ {
+  "text": " e",
+  "startMs": 16840,
+  "endMs": 16920,
+  "timestampMs": null,
+  "confidence": 0.982
+ },
+ {
+  "text": " eu",
+  "startMs": 16920,
+  "endMs": 17080,
+  "timestampMs": null,
+  "confidence": 0.999868
+ },
+ {
+  "text": " não",
+  "startMs": 17080,
+  "endMs": 17410,
+  "timestampMs": null,
+  "confidence": 0.999979
+ },
+ {
+  "text": " tenho",
+  "startMs": 17410,
+  "endMs": 17820,
+  "timestampMs": null,
+  "confidence": 0.999918
+ },
+ {
+  "text": " vontade",
+  "startMs": 17820,
+  "endMs": 18400,
+  "timestampMs": null,
+  "confidence": 0.999977
+ },
+ {
+  "text": " de",
+  "startMs": 18400,
+  "endMs": 18560,
+  "timestampMs": null,
+  "confidence": 0.999987
+ },
+ {
+  "text": " namorar.",
+  "startMs": 18560,
+  "endMs": 19460,
+  "timestampMs": null,
+  "confidence": 0.993735
+ },
+ {
+  "text": " Composto",
+  "startMs": 19460,
+  "endMs": 20160,
+  "timestampMs": null,
+  "confidence": 0.999638
+ },
+ {
+  "text": " menos.",
+  "startMs": 20160,
+  "endMs": 20880,
+  "timestampMs": null,
+  "confidence": 0.997876
+ },
+ {
+  "text": " Minha",
+  "startMs": 20880,
+  "endMs": 21380,
+  "timestampMs": null,
+  "confidence": 0.999683
+ },
+ {
+  "text": " pele",
+  "startMs": 21380,
+  "endMs": 21590,
+  "timestampMs": null,
+  "confidence": 0.999945
+ },
+ {
+  "text": " e",
+  "startMs": 21590,
+  "endMs": 21670,
+  "timestampMs": null,
+  "confidence": 0.999786
+ },
+ {
+  "text": " o",
+  "startMs": 21670,
+  "endMs": 21950,
+  "timestampMs": null,
+  "confidence": 0.94882
+ },
+ {
+  "text": " meu",
+  "startMs": 21950,
+  "endMs": 21990,
+  "timestampMs": null,
+  "confidence": 0.999874
+ },
+ {
+  "text": " corpo",
+  "startMs": 21990,
+  "endMs": 22380,
+  "timestampMs": null,
+  "confidence": 0.999861
  },
  {
   "text": " estão",
-  "startMs": 33240,
-  "endMs": 33960,
+  "startMs": 22380,
+  "endMs": 22860,
   "timestampMs": null,
-  "confidence": 0.999733
+  "confidence": 0.99968
  },
  {
-  "text": " ressecados,",
-  "startMs": 33960,
-  "endMs": 35790,
+  "text": " ressecados.",
+  "startMs": 22860,
+  "endMs": 23920,
   "timestampMs": null,
-  "confidence": 0.999682
+  "confidence": 0.999237
  },
  {
-  "text": " sinto",
-  "startMs": 35790,
-  "endMs": 36550,
+  "text": " Sinto",
+  "startMs": 23920,
+  "endMs": 24420,
   "timestampMs": null,
-  "confidence": 0.995571
+  "confidence": 0.999039
  },
  {
   "text": " que",
-  "startMs": 36550,
-  "endMs": 37010,
+  "startMs": 24420,
+  "endMs": 24560,
   "timestampMs": null,
   "confidence": 0.999971
  },
  {
   "text": " o",
-  "startMs": 37010,
-  "endMs": 37160,
+  "startMs": 24560,
+  "endMs": 24630,
   "timestampMs": null,
-  "confidence": 0.999569
+  "confidence": 0.996854
  },
  {
   "text": " meu",
-  "startMs": 37160,
-  "endMs": 37620,
+  "startMs": 24630,
+  "endMs": 24990,
   "timestampMs": null,
-  "confidence": 0.999958
+  "confidence": 0.999928
  },
  {
   "text": " cabelo",
-  "startMs": 37620,
-  "endMs": 38540,
+  "startMs": 24990,
+  "endMs": 25360,
   "timestampMs": null,
-  "confidence": 0.999952
+  "confidence": 0.99996
  },
  {
   "text": " está",
-  "startMs": 38540,
-  "endMs": 39310,
+  "startMs": 25360,
+  "endMs": 25780,
   "timestampMs": null,
-  "confidence": 0.999668
+  "confidence": 0.999794
  },
  {
   "text": " perdendo",
-  "startMs": 39310,
-  "endMs": 40540,
+  "startMs": 25780,
+  "endMs": 26400,
   "timestampMs": null,
-  "confidence": 0.999859
+  "confidence": 0.999886
  },
  {
   "text": " a",
-  "startMs": 40540,
-  "endMs": 40750,
+  "startMs": 26400,
+  "endMs": 26480,
   "timestampMs": null,
-  "confidence": 0.999598
+  "confidence": 0.999634
  },
  {
   "text": " saúde.",
-  "startMs": 40750,
-  "endMs": 42220,
+  "startMs": 26480,
+  "endMs": 27240,
   "timestampMs": null,
-  "confidence": 0.99866
+  "confidence": 0.99987
+ },
+ {
+  "text": " Composto",
+  "startMs": 27240,
+  "endMs": 27930,
+  "timestampMs": null,
+  "confidence": 0.999142
+ },
+ {
+  "text": " menos.",
+  "startMs": 27930,
+  "endMs": 28640,
+  "timestampMs": null,
+  "confidence": 0.998163
  }
 ]
