@@ -35,6 +35,10 @@
   [
    84.7,
    85.0
+  ],
+  [
+   99.0,
+   100.1
   ]
  ],
  "_avisos": [
@@ -44,7 +48,8 @@
   "Seta em 89,35 s do bruto (início de 'Então, se o link...', a frase do CTA) até o fim; o gatilho automático já caía no mesmo ponto, fixei no plano.",
   "Transcrição: o Whisper punha 'A biotina ajuda' em 0-1,9 s (silêncio); retemporizei as 11 primeiras palavras pela energia (voz começa em 2,45 s). Nenhuma palavra apagada (backup transcricao-antes-retempo.json).",
   "ads-literal: REPETIÇÃO SUSPEITA 6,06-23,52 s = frases paralelas da copy ('O X ajuda os cabelos...'), não regravação; nenhuma tomada errada no bruto.",
-  "manter 84,70-85,00 s: o corte de pausa comia o 'o' fraco de 'paguei o preço cheio' (energia 84,81-84,90 s); a 1ª montagem saiu 'paguei preço cheio'."
+  "manter 84,70-85,00 s: o corte de pausa comia o 'o' fraco de 'paguei o preço cheio' (energia 84,81-84,90 s); a 1ª montagem saiu 'paguei preço cheio'.",
+  "manter 99,00-100,10 s: a voz de 'aproveita' decai até ~99,7 s e o final cortava ainda com som (portão: folga 0,03 s depois da última fala); rabo estendido."
  ],
  "_pendenciasUsuario": [
   {
