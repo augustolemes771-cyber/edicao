@@ -5,7 +5,9 @@
   "Tomada errada 62,04-64,08 s ('ainda precisa reverter,') cortada; fica 'ainda precisa converter' (a 2a, igual à copy).",
   "Repetições do ads-literal mantidas por serem paralelas/anáfora da copy: 'o problema... o problema' (25-31 s), 'ela ajuda... ela ajuda' (36-38 s), 'na forma... na forma' (51-58 s), 'tomam, tomam, tomam' (87-88 s), 'Complexo B... Complexo B' (102-109 s), 'na forma de... na forma' (111-115 s).",
   "Piii: a criadora fala 'perigosa' (copy: 'perigoso'); palavra medida pela energia + whisper-janela em 7,08-7,54 s do bruto, mutada (mudosBruto) e coberta por um bipe de 1 kHz.",
-  "Criadora grava com blusa vermelha o vídeo todo (sem jaleco/blusa branca na parte de especialista, sem a troca de roupa da ref): instrução de gravação, não dá para corrigir na edição."
+  "Criadora grava com blusa vermelha o vídeo todo (sem jaleco/blusa branca na parte de especialista, sem a troca de roupa da ref): instrução de gravação, não dá para corrigir na edição.",
+  "Retemporizei pela energia (Whisper adiantado até 1,8 s): 'Bom, hoje é o meu quarto dia tomando a vitamina B12' (1,0-5,2 s), 'A B6 e a B9, para funcionar de verdade no nosso corpo. E é exatamente' (78,8-84,3 s) e 'Ela não tem glúten, diferente de muito produto' (137,1-139,9 s).",
+  "'Ela ajuda na memória, ela ajuda na disposição' é frase paralela da copy, não regravação: protegida com manter 36,10-37,70 s."
  ],
  "_pendenciasUsuario": [],
  "cortar": [
@@ -45,5 +47,11 @@
   }
  ],
  "rostoY": 934,
- "olhosY": 877
+ "olhosY": 877,
+ "manter": [
+  [
+   36.1,
+   37.7
+  ]
+ ]
 }
