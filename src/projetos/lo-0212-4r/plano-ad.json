@@ -57,49 +57,61 @@
  "produto": [
   {
    "de": 61.58,
-   "ate": 64.85,
+   "ate": 63.2,
    "img": "public/projetos/lo-0212-4r/creatina-soufit-1.png",
    "modo": "canto",
    "box": [
-    790,
+    800,
     40,
-    270,
+    248,
+    330
+   ]
+  },
+  {
+   "de": 63.2,
+   "ate": 64.85,
+   "img": "public/projetos/lo-0212-4r/creatina-soufit-2.png",
+   "modo": "canto",
+   "box": [
+    800,
+    40,
+    248,
     330
    ]
   },
   {
    "de": 68.98,
    "ate": 74.72,
-   "img": "public/projetos/lo-0212-4r/creatina-soufit-2.png",
+   "img": "public/projetos/lo-0212-4r/creatina-soufit-3.png",
    "modo": "canto",
    "box": [
-    790,
+    800,
     40,
-    270,
+    248,
     330
    ]
   },
   {
    "de": 75.15,
    "ate": 79.32,
-   "img": "public/projetos/lo-0212-4r/creatina-soufit-3.png",
+   "img": "public/projetos/lo-0212-4r/creatina-soufit-4.png",
    "modo": "canto",
    "box": [
-    790,
+    800,
     40,
-    270,
+    248,
     330
    ]
   },
   {
    "de": 79.62,
    "ate": 82.25,
-   "img": "public/projetos/lo-0212-4r/creatina-soufit-4.png",
+   "img": "public/projetos/lo-0212-4r/creatina-soufit-5.png",
    "modo": "canto",
    "box": [
-    790,
+    800,
     40,
-    270,
+    248,
     330
    ]
   }

@@ -13,6 +13,7 @@
  {"re": "\\b[ÓO]lis ?[Ff]it\\b", "por": "Always Fit", "exemplos": [["Ólisfit", "Always Fit"], ["Olis fit", "Olis fit"]], "nota": "\"Olis fit\" em 2 palavras não casa (palavra por item)"},
  {"re": "\\bAlasfit\\b", "por": "Always Fit", "exemplos": [["Alasfit,", "Always Fit,"]]},
  {"re": "\\bAlwaysfit\\b", "por": "Always Fit", "exemplos": [["Alwaysfit", "Always Fit"]]},
+ {"re": "\\bAllsfit\\b", "por": "Always Fit", "exemplos": [["Allsfit", "Always Fit"]], "nota": "Lívia 23/11 AD 03 (04/12)"},
  {"re": "\\b[Mm]onjar[ií][mn]\\b", "por": "Mounjarin", "exemplos": [["monjarim", "Mounjarin"], ["Monjarín.", "Mounjarin."]]},
  {"re": "\\bMounjarim\\b", "por": "Mounjarin", "exemplos": [["Mounjarim", "Mounjarin"]]},
  {"re": "\\b[Mm]onjairin\\b", "por": "Mounjarin", "exemplos": [["monjairin", "Mounjarin"]]},
