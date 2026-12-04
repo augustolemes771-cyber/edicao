@@ -6,7 +6,8 @@
   "tomadas erradas 27,0-45,7 s do bruto cortadas (3 tentativas de 'Eu uso há um tempo...' + conversa 'Não, agora sou eu / era você mesmo / Desculpa, amor. Vai.'); fica a última tomada 45,8-52,4 s. A transcrição dessa tomada estava adiantada até 3 s (Whisper esticou sobre o silêncio 42,6-45,7): retemporizada pela energia (cópia em transcricao-pre-retempo.json)",
   "TOMADA ENGOLIDA 65-75 s do ads-literal = falso positivo: é uma pausa de 3,3 s (63,4-66,7 s, a câmera muda para a Lívia sozinha) e o Whisper esticou 'eu tomaria até mais pois esse suplemento é sensacional' sobre ela; retemporizado pela energia para 66,85-70,96 s; não há tomada repetida",
   "REPETIÇÃO SUSPEITA 55,3-61,0 / 69,1-79,9 / 82,5-86,3 s = falsos positivos: 'um frasco de cada', 'esse suplemento' e 'pra quem' aparecem 2 vezes na copy",
-  "transcrição retemporizada pela energia também em 'Seu magnésio' (0,62 s), 'Parece que eu tô assim' (10,15 s) e 'Ok, mas com certeza' (15,05 s): o Whisper as punha no silêncio antes da fala; manter [0,55-1,0] protege o sopro do 'S' de 'Seu'"
+  "transcrição retemporizada pela energia também em 'Seu magnésio' (0,62 s), 'Parece que eu tô assim' (10,15 s) e 'Ok, mas com certeza' (15,05 s): o Whisper as punha no silêncio antes da fala; manter [0,55-1,0] protege o sopro do 'S' de 'Seu'",
+  "manter [62,45-63,45]: 'E, na verdade' é falado baixo (~-30 dBFS, abaixo do limiar do corte de pausas) e saía parcialmente; segunda passada de retemporização pela transcrição do final (rev) nas tomadas 46,9-49,9 s e 67,5-70,9 s"
  ],
  "_pendenciasUsuario": [
   {
@@ -48,6 +49,10 @@
   [
    0.55,
    1.0
+  ],
+  [
+   62.45,
+   63.45
   ]
  ],
  "rostoY": 795,
