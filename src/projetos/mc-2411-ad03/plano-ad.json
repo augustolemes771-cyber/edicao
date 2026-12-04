@@ -9,7 +9,8 @@
   "A ref não pede headline nesta seção: sem headline (regra 1).",
   "Falas fora da copy mantidas (improviso da criadora, sem tomada errada): 'amiga', 'Exatamente.', 'Tipo assim, ele é perfeito', 'Então, não compensa', 'que a gente sabe o que mais tem', 'Inclusive, eu compro todos os produtos só dessa marca', 'Agora, presta atenção', 'ó'.",
   "manter 0-12,35 s (gancho): a criadora fala mais baixo no gancho (-22 a -33 dB, ruído de fundo ~-33 dB) e o corte de pausas pelo nível comia 'tomo Fit', 'E qual que é a' e 'Eu vou te' (palavras sem áudio no --so-cortes; whisper-janela 0-6 e 7-12 s confirma fala contínua nesses trechos).",
-  "Retemporizei pela energia (Whisper adiantado 0,4-0,5 s depois de silêncio): 'O ferro' 42,38 s, 'Mas o problema' 78,78 s, 'E é justamente' 90,80 s, 'Mas, se o link' 124,55 s."
+  "Retemporizei pela energia (Whisper adiantado 0,4-0,5 s depois de silêncio): 'O ferro' 42,38 s, 'Mas o problema' 78,78 s, 'E é justamente' 90,80 s, 'Mas, se o link' 124,55 s.",
+  "manter 131,5-132,5 s: 'unidades' termina ~131,6 s com o 's' até ~131,9 s (energia); garante a palavra inteira e rabo."
  ],
  "_pendenciasUsuario": [
   {
@@ -45,6 +46,10 @@
   [
    0,
    12.35
+  ],
+  [
+   131.5,
+   132.5
   ]
  ],
  "rostoY": 1002,

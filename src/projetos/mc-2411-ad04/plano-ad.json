@@ -5,7 +5,10 @@
  "_avisos": [
   "ads-literal: 2 REPETIÇÕES SUSPEITAS (46,70-53,03 'um frasco de cada... Não, é um frasco de cada'; 76,32-80,93 'pra quem... pra quem') são frases da copy, não regravação: nada cortado. Transcrição sem tomada errada.",
   "'Então adivinha, deixa eu adivinhar' (44,15-45,9 s) é fala corrida, sem pausa entre 'adivinha' e 'deixa' (0,05 s pela energia): não é tomada errada e não há onde cortar sem cortar palavra; mantido.",
-  "F5/duplas: o EDITOR pede 2 personagens em takes diferentes com roupas diferentes, mas o bruto é um take só (mesma roupa); editado como gravado em tela cheia, desvio registrado em _pendenciasUsuario."
+  "F5/duplas: o EDITOR pede 2 personagens em takes diferentes com roupas diferentes, mas o bruto é um take só (mesma roupa); editado como gravado em tela cheia, desvio registrado em _pendenciasUsuario.",
+  "Transcrição do Whisper adiantada até ~1,5 s (palavras em silêncio): retranscrita com COM_VAD=1 (bruto sem tomada errada) e começos/fins puxados para fora das pausas do silencios.json; 'Não? / Ah, bom, é porque' (3,0-4,85 s) e 'É um suplemento' (61,55-62,4 s) recolocados pela energia e whisper-janela começando depois da pausa; cópias em transcricao-whisper-inicial.json e transcricao-vad.json.",
+  "manter nos sopros medidos pela energia acima de 3,5 kHz: 'Seu' (0,45 s) e 'fica' (29,78 s).",
+  "39,18-39,52 s: 'Então' sussurrado (só energia aguda, ~-30 dB, fora da copy) entre 'mesma' e 'cansaço' sai inteiro no corte de pausas."
  ],
  "_pendenciasUsuario": [
   {
@@ -38,7 +41,16 @@
  "legenda": "meio",
  "estiloLegenda": "vermelho",
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   0.42,
+   0.7
+  ],
+  [
+   29.7,
+   30.05
+  ]
+ ],
  "rostoY": 1044,
  "olhosY": 948
 }
