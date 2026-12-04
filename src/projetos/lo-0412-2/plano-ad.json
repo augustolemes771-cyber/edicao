@@ -7,7 +7,8 @@
   "Piii: a criadora fala 'perigosa' (copy: 'perigoso'); palavra medida pela energia + whisper-janela em 7,08-7,54 s do bruto, mutada (mudosBruto) e coberta por um bipe de 1 kHz.",
   "Criadora grava com blusa vermelha o vídeo todo (sem jaleco/blusa branca na parte de especialista, sem a troca de roupa da ref): instrução de gravação, não dá para corrigir na edição.",
   "Retemporizei pela energia (Whisper adiantado até 1,8 s): 'Bom, hoje é o meu quarto dia tomando a vitamina B12' (1,0-5,2 s), 'A B6 e a B9, para funcionar de verdade no nosso corpo. E é exatamente' (78,8-84,3 s) e 'Ela não tem glúten, diferente de muito produto' (137,1-139,9 s).",
-  "'Ela ajuda na memória, ela ajuda na disposição' é frase paralela da copy: a detecção automática cortava 'Ela ajuda na memória,' (começo falso). semRegravacao: true; a única tomada errada (reverter) sai pelo cortar manual. manter 36,10-37,70 s."
+  "'Ela ajuda na memória, ela ajuda na disposição' é frase paralela da copy: a detecção automática cortava 'Ela ajuda na memória,' (começo falso). semRegravacao: true; a única tomada errada (reverter) sai pelo cortar manual. manter 36,10-37,70 s.",
+  "Retemporizei 'E você vai virar' (96,97-98,03 s) pela energia: o Whisper punha 'você vai' dentro da pausa cortada e a legenda 'E VOCÊ VAI' piscava 0,25 s. manter 0,88-1,10 s dá ~0,1 s antes do 'Bom' (o portão avisou fala em 0,02 s)."
  ],
  "_pendenciasUsuario": [],
  "cortar": [
@@ -49,6 +50,10 @@
  "rostoY": 934,
  "olhosY": 877,
  "manter": [
+  [
+   0.88,
+   1.1
+  ],
   [
    36.1,
    37.7
