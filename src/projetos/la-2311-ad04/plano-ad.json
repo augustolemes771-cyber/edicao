@@ -1,0 +1,27 @@
+{
+ "_formato": "tela-cheia-alternada (conversa já gravada: 0-47 s as duas personagens no mesmo quadro, sofá; 47 s em diante corte da própria criadora para a personagem de blazer preto sozinha em tela cheia; sem duplas-lado)",
+ "_roteiro": "Larissa: 23/11 AD 04 - Magnésio 3 em 1 Covitta (não mostra o produto: B-roll do produto em tela dividida no topo na apresentação do suplemento e no CTA); 2 personagens como gravado (duas pessoas diferentes no sofá, não a criadora com roupas trocadas); sem headline; seta do CTA até o fim (padrão).",
+ "_copy": "Seu magnésio te deixa mal? Não. Ah, bom, eu ouvi dizer que o magnésio deixa muita gente com o estômago ruim, solta o intestino e tal. Parece que eu tô assim? Magnésio quelato, dimalato e treonato. Ok, mas com certeza não faz diferença, né? Você toma, toma e não sente nada, certo? Não, porque eu não tomo uma forma só. Tem gente que toma só aquele magnésio comum e fica anos sem perceber nada. Eu uso há um tempo e, como tomo treonato e dimalato, nunca fiquei na mesma. Cansaço, sono ruim desapareceram. Então deixa eu adivinhar, você toma um frasco de cada pra tentar cobrir todas as formas? Não é um frasco de cada. É um só. E na verdade eu tomaria até mais pois esse suplemento sensacional. É um suplemento 3 em 1 da Covitta. Fórmula premium, ingredientes selecionados e produzido com rigor de qualidade. Esse suplemento tem três formas de magnésio num frasco só, pra quem tem a rotina puxada. Então é ainda mais útil pra quem vive cansado e dorme mal, mas sinceramente qualquer adulto pode tomar. São três formas de magnésio em doses pensadas pra caber numa rotina simples, e você não precisa ficar comprando um monte de frasco. Então eu vou deixar o link aqui abaixo pra você, porque sei que você quer conferir.",
+ "_avisos": [
+  "ads-literal: 3 REPETIÇÕES SUSPEITAS (40,08-44,43 'um frasco de cada... Não é um frasco'; 49,13-60,33 'esse suplemento... Esse suplemento'; 63,18-67,10 'para quem... para quem') são frases da copy, não regravação: nada cortado. Transcrição limpa, sem tomada errada.",
+  "Whisper escreveu 'que é lato' (13,62-14,22 s): juntado em 'quelato,' (grafia da copy); original em transcricao-whisper-inicial.json.",
+  "'como tomo treonato' foi falado 'como treonato' (whisper-janela 29,8-34,2): a palavra 'tomo' não foi gravada."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "Avatar 2 coloca 3 comprimidos em um pote pequeno de vidro (como na ref); personagens = a criadora com roupas diferentes em takes separados",
+   "temos": "Gravação com duas pessoas diferentes no mesmo quadro (0-47 s), sem o pote com comprimidos em nenhum quadro; depois a criadora sozinha",
+   "fez": "Editado como gravado, em tela cheia, sem duplas-lado; B-roll do produto em tela dividida na apresentação do suplemento e no CTA",
+   "pergunta": "Pode postar assim ou a criadora regrava a cena do pote? [postar assim] [pedir regravação]",
+   "bloqueia": false
+  }
+ ],
+ "produto": [
+  {"de": 51.7, "ate": 58.7, "img": ".painel/mcf/ref/covitta-magnesio.jpg", "modo": "topo"},
+  {"de": 79.5, "ate": 86.2, "img": ".painel/mcf/ref/covitta-magnesio.jpg", "modo": "topo"}
+ ],
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho"
+}
