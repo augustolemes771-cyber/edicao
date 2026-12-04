@@ -40,7 +40,6 @@
  {"re": "\\bAl[ií]v(i?o|e)\\b", "por": "Alivo", "seguinte": "(?i)^life", "exemplos": [["Alívio Life", "Alivo Life"], ["Alive life", "Alivo life"], ["alívio", "alívio"]]},
  {"re": "^(\\s*)men(or|u)(?=[.,]?$)", "por": "\\1Meno", "anterior": "(?i)composto", "exemplos": [["composto menor.", "composto Meno."], ["Composto menu", "Composto Meno"], ["é menor", "é menor"]]},
  {"re": "^(\\s*)menos(?=[.,]?$)", "por": "\\1meno", "anterior": "(?i)composto", "exemplos": [["composto menos", "composto meno"]]},
- {"re": "\\bRevitability\\b", "por": "Revita Beauty", "exemplos": [["Revitability", "Revita Beauty"]], "nota": "lo-0412-1 (04/12)"},
  {"re": "\\bReptability\\b", "por": "Revita Beauty", "exemplos": [["Reptability", "Revita Beauty"], ["Reptability,", "Revita Beauty,"]], "nota": "lo-0412-4 (04/12)"},
  {"par": "^Active [Ss]et(?=[.,!?]?$)", "por": "Active 7", "exemplos": [["Active Set", "Active 7"], ["Active set,", "Active 7,"]], "nota": "Magnésio Active 7 da Revita Beauty, lo-0412-4 (04/12)"},
  {"re": "\\bSou?diers?\\b", "por": "Soldiers", "exemplos": [["Soudier", "Soldiers"], ["Sodiers", "Soldiers"], ["Soldiers", "Soldiers"]], "nota": "Sodiers: v2811-ad03 (02/12)"},
