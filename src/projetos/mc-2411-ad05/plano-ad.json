@@ -1,0 +1,54 @@
+{
+ "_roteiro": "Maria Clara: 24/11 AD 05 - Creatina Soufit (não mostra o produto: B-roll em tela dividida); primeiros 5 s do ref ssstik 1795528670242 de fundo com a criadora no canto (áudio do ref, 'A creatina talvez seja o suplemento mais importante da menopausa e da andropausa', até 5,05 s = fim da frase); seta até o fim; ela começa falando direto, sem as caras e bocas/apontar: abertura de 5 s com a 1ª imagem dela congelada no canto e o áudio do fundo (bruto-sem-abertura.mov e transcricao-sem-abertura.json guardados; transcrição +5 s), como ma-2411-ad05/le-2711-ad05",
+ "_copy": "Copy: Magrinha reta com pancinha marcando e sem bunda, eu vou te indicar algo incrível, escuta só. Ela tem 5g de creatina monohidratada, que é a dose-padrão validada pela ciência. Ela ajuda no ganho de força e deixa glúteo, ombro e braço com aspecto mais cheio e firme. É diferente de uma creatina comum, ela já vem com L-teanina e GABA na mesma fórmula. A L-teanina dá foco no treino sem aquela aceleração do café. O GABA ajuda no relaxamento depois do esforço, pra você encerrar o dia mais tranquila. Ela não tem cafeína, não tem aquele gosto arenoso da creatina pura, e vem no sabor Pink Lemonade. É só misturar 2 scoops em 200ml de água gelada todo dia, até nos dias de descanso. É um suplemento muito usado lá nos Estados Unidos, e agora tá na promoção aqui no TikTok. Eu to falando da creatina 3 em 1 da soufit, essa aqui. Se o link ainda estiver aparecendo aqui para você, é porque essa promoção ainda tá de pé. Eu no seu lugar não perderia essa oportunidade.",
+ "_avisos": [
+  "Abertura congelada de 5 s: a criadora não gravou o trecho de caras e bocas/apontar pra cima; mesma solução aprovada desde 19/11 (mc-1811-ad02) e usada em ma-2411-ad05 e le-2711-ad05. A imagem dela fica parada no canto, a 0,5, por baixo do vídeo de fundo que roda com o áudio dele.",
+  "Ad-libs fora da copy mantidos (fala natural, não são regravação): 'Então, para que', 'tá?', 'Perfeita.', 'Muito bom.', 'sabe?', 'É isso mesmo, é uma delícia', 'só que tem que ser', 'e já clicava agora'."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "Criadora: caras e bocas e apontar pra cima no começo, igual à ref, por baixo dos 5 s do vídeo de fundo",
+   "temos": "ela começa falando direto, sem o trecho de caras e bocas",
+   "fez": "5 s com a 1ª imagem dela congelada no canto enquanto roda o vídeo de fundo com o áudio dele (padrão desde 19/11)",
+   "pergunta": "Serve assim ou ela regrava a abertura com as caras e bocas? [serve assim] [regravar a abertura]",
+   "bloqueia": false
+  }
+ ],
+ "split": [],
+ "fotos": [],
+ "produto": [
+  {
+   "de": 13.1,
+   "ate": 27.65,
+   "img": "public/projetos/mc-2411-ad05/creatina-soufit.png",
+   "modo": "topo"
+  },
+  {
+   "de": 72.45,
+   "ate": 91.0,
+   "img": "public/projetos/mc-2411-ad05/creatina-soufit.png",
+   "modo": "topo"
+  }
+ ],
+ "fundo": [
+  {
+   "de": 0.0,
+   "ate": 5.05,
+   "video": "public/projetos/mc-2411-ad05/ref-fundo.mp4",
+   "inicio": 0,
+   "dur": 5.05,
+   "audio": "troca"
+  }
+ ],
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "manter": [
+  [
+   0,
+   5.1
+  ]
+ ],
+ "cortar": []
+}
