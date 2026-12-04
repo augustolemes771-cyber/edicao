@@ -6,7 +6,16 @@
   "REPETIÇÃO SUSPEITA 13,82-21,27 s do ads-literal = falso positivo: 'biotina' aparece 2 vezes na copy; whisper-janela 0-24 s mostra fala única sem recomeço",
   "a ref tem headline ('Creatina pra quem não treina...'), mas a seção do AD 03 não pede headline: não foi posta (regra 1, nada a mais)"
  ],
- "_pendenciasUsuario": [],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "Avatar 1 (quem pergunta) à direita e avatar 2 à esquerda, como na ref",
+   "temos": "Take único com as duas juntas: a amiga de branco pergunta à ESQUERDA e a Lívia responde à DIREITA",
+   "fez": "Mantido como gravado (sem espelhar)",
+   "pergunta": "Os lados invertidos em relação à ref estão ok? [fica assim] [pedir regravação]",
+   "bloqueia": false
+  }
+ ],
  "split": [],
  "fotos": [],
  "produto": [],
