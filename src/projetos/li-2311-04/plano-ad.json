@@ -1,0 +1,49 @@
+{
+ "_roteiro": "Lívia: 23/11 AD 04 - Magnésio 3 em 1 Covitta (não mostra o produto em nenhuma parte: B-roll em tela dividida topo na 1a menção 'É um suplemento 3 em 1 da Covitta...' e no CTA até o fim); 2 personagens: as duas foram gravadas JUNTAS no mesmo quadro (amiga de branco/calça azul à esquerda + Lívia de blazer preto à direita) até ~63 s, depois a câmera fica só na Lívia -> sem duplas-lado e sem trims alternados, como gravado; seta até o fim; sem headline (o roteiro não pede)",
+ "_copy": "Seu magnésio te deixa mal? Não. Ah, bom, eu ouvi dizer que o magnésio deixa muita gente com o estômago ruim, solta o intestino e tal. Parece que eu tô assim? Magnésio quelato, dimalato e treonato. Ok, mas com certeza não faz diferença, né? Você toma, toma e não sente nada, certo? Não, porque eu não tomo uma forma só. Tem gente que toma só aquele magnésio comum e fica anos sem perceber nada. Eu uso há um tempo e, como tomo treonato e dimalato, nunca fiquei na mesma. Cansaço, sono ruim desapareceram. Então deixa eu adivinhar, você toma um frasco de cada pra tentar cobrir todas as formas? Não é um frasco de cada. É um só. E na verdade eu tomaria até mais pois esse suplemento sensacional. É um suplemento 3 em 1 da Covitta. Fórmula premium, ingredientes selecionados e produzido com rigor de qualidade. Esse suplemento tem três formas de magnésio num frasco só, pra quem tem a rotina puxada. Então é ainda mais útil pra quem vive cansado e dorme mal, mas sinceramente qualquer adulto pode tomar. São três formas de magnésio em doses pensadas pra caber numa rotina simples, e você não precisa ficar comprando um monte de frasco. Então eu vou deixar o link aqui abaixo pra você, porque sei que você quer conferir.",
+ "_avisos": [
+  "2 personagens: o EDITOR pede tela cheia em takes diferentes, mas a criadora gravou as duas pessoas JUNTAS num take só (lado a lado) e depois só a Lívia; não há takes separados para alternar -> montado como gravado, em tela cheia",
+  "tomadas erradas 27,0-45,7 s do bruto cortadas (3 tentativas de 'Eu uso há um tempo...' + conversa 'Não, agora sou eu / era você mesmo / Desculpa, amor. Vai.'); fica a última tomada 45,8-52,4 s. A transcrição dessa tomada estava adiantada até 3 s (Whisper esticou sobre o silêncio 42,6-45,7): retemporizada pela energia (cópia em transcricao-pre-retempo.json)",
+  "TOMADA ENGOLIDA 65-75 s do ads-literal = falso positivo: é uma pausa de 3,3 s (63,4-66,7 s, a câmera muda para a Lívia sozinha) e o Whisper esticou 'eu tomaria até mais pois esse suplemento é sensacional' sobre ela; retemporizado pela energia para 66,85-70,96 s; não há tomada repetida",
+  "REPETIÇÃO SUSPEITA 55,3-61,0 / 69,1-79,9 / 82,5-86,3 s = falsos positivos: 'um frasco de cada', 'esse suplemento' e 'pra quem' aparecem 2 vezes na copy"
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "Avatar 2 coloca 3 comprimidos em um pote pequeno de vidro (como na ref); personagens em takes separados com roupas diferentes",
+   "temos": "as duas personagens gravadas juntas no mesmo quadro, sem a cena dos comprimidos no pote e sem o produto",
+   "fez": "montado como gravado (tela cheia), B-roll do produto na tela dividida na 1a menção e no CTA",
+   "pergunta": "Fica assim ou a criadora regrava com takes separados e a cena dos comprimidos? [fica assim] [pedir regravação]",
+   "bloqueia": false
+  }
+ ],
+ "split": [],
+ "fotos": [],
+ "produto": [
+  {
+   "de": 70.9,
+   "ate": 78.3,
+   "img": "public/projetos/li-2311-04/covitta-magnesio.jpg",
+   "modo": "topo"
+  },
+  {
+   "de": 99.15,
+   "ate": 106.9,
+   "img": "public/projetos/li-2311-04/covitta-magnesio.jpg",
+   "modo": "topo"
+  }
+ ],
+ "fundo": [],
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "cortar": [
+  [
+   27.05,
+   45.72
+  ]
+ ],
+ "manter": [],
+ "rostoY": 795,
+ "olhosY": 760
+}
