@@ -4,6 +4,120 @@
  "semLegenda": true,
  "headline": null,
  "cortar": [],
- "fotos": [],
- "produto": []
+ "fotos": [
+  {
+   "de": 0,
+   "ate": 7.38,
+   "img": "public/projetos/lo-0212-4r/foto1.png",
+   "modo": "canto",
+   "box": [
+    793,
+    40,
+    247,
+    260
+   ]
+  },
+  {
+   "de": 7.38,
+   "ate": 9.78,
+   "img": "public/projetos/lo-0212-4r/foto2.png",
+   "modo": "canto",
+   "box": [
+    680,
+    40,
+    360,
+    169
+   ]
+  },
+  {
+   "de": 9.78,
+   "ate": 12.58,
+   "img": "public/projetos/lo-0212-4r/foto3.png",
+   "modo": "canto",
+   "box": [
+    680,
+    40,
+    360,
+    225
+   ]
+  },
+  {
+   "de": 12.58,
+   "ate": 19.78,
+   "img": "public/projetos/lo-0212-4r/foto4.png",
+   "modo": "canto",
+   "box": [
+    700,
+    40,
+    340,
+    261
+   ]
+  }
+ ],
+ "produto": [
+  {
+   "de": 61.58,
+   "ate": 64.85,
+   "img": "public/projetos/lo-0212-4r/creatina-soufit-1.png",
+   "modo": "canto",
+   "box": [
+    790,
+    40,
+    270,
+    330
+   ]
+  },
+  {
+   "de": 68.98,
+   "ate": 74.72,
+   "img": "public/projetos/lo-0212-4r/creatina-soufit-2.png",
+   "modo": "canto",
+   "box": [
+    790,
+    40,
+    270,
+    330
+   ]
+  },
+  {
+   "de": 75.15,
+   "ate": 79.32,
+   "img": "public/projetos/lo-0212-4r/creatina-soufit-3.png",
+   "modo": "canto",
+   "box": [
+    790,
+    40,
+    270,
+    330
+   ]
+  },
+  {
+   "de": 79.62,
+   "ate": 82.25,
+   "img": "public/projetos/lo-0212-4r/creatina-soufit-4.png",
+   "modo": "canto",
+   "box": [
+    790,
+    40,
+    270,
+    330
+   ]
+  }
+ ],
+ "manter": [
+  [
+   5.05,
+   5.25
+  ]
+ ],
+ "_avisos": [
+  "Regravação: arquivo novo '02.12 4.mp4' (83 s) = AD 04 Creatina Soufit (copy inteira falada; ela diz 'direto da Soufit'), editado do zero em lo-0212-4r; o lo-0212-4 antigo (Fit Hair) não foi tocado. Mesmo AD do lo-0212-3: fotos do roteiro (mesmos 4 links do Drive) e recorte do produto copiados de public/projetos/lo-0212-3 (só leitura).",
+  "Sem tomada errada: ads-literal só achou 'sistema nervoso depois do treino. E o sistema nervoso' (28,2-31,4 s, anáfora da copy) e 'bem mais cheios, tá? E a última série, bem mais' (52,9-57,1 s, frases paralelas dela) = mantidas.",
+  "Retemporizados pela energia + whisper-janela no transcricao.json (nada apagado; original em transcricao-orig.json): 'Pochete marcando...ansiedade' (Whisper 0-9,97 s; voz começa em 5,10 s), 'fora aquela falta de' (10,6 s), 'Tudo isso nesse copo... equilibrada' (Whisper 13,4-24,1 s; 13,45-18,65 s é silêncio enquanto ela pega o copo; voz 18,66-24,2 s), 'Fora que quando você' (36,45 s), 'nada no seu corpo parece funcionar' (40,72 s), 'Com a L-teanina... café, sabe? E a creatina' (43,33-48,9 s), 'Olha só o benefício, tá?' (66,55 s), 'E eu vou deixar o link... relâmpago' (69,0-74,55 s; 67,45-69,0 s é silêncio) e 'Clica no link aqui embaixo, ó, e já' (75,1 s).",
+  "manter 5,05-5,25 s: o corte de pausa começava em 5,18 s e comia o 'Po' de 'Pochete' (voz em 5,10 s).",
+  "Fotos: as 4 capturas do roteiro (pochete, olheira, estresse, ansiedade) por 2 s cada no final, em seguida, desde o início (0-8 s do final), pequenas no canto de cima à direita como na ref ssstik.io_1796257122363 e no lo-0212-3, acima da cabeça (topo da cabeça >= y 500 nesse trecho): não tampam o rosto. Por seguir os '2 segundos' do roteiro, cada foto não cai exatamente na palavra dela (as 4 palavras são ditas em ~4,7 s do bruto = ~3,9 s do final).",
+  "Produto 'sem fundo': ela não mostra o produto (copo de vidro laranja e colher preta; nenhuma embalagem nos quadros); B-roll da Creatina Soufit recortado do fundo branco e composto sobre a mediana do próprio bruto (teto), no canto de cima à direita, sem tela dividida, na frase 'Tomar essa creatina aqui melhorou até o meu treino, olha só' (onde o roteiro pede) e do CTA ('E eu vou deixar o link...') até o fim. Script: out/lo-0212-4r-produto.py (o montar-ads achata PNG transparente).",
+  "Palavra 'pochete' fica: a copy começa com 'Pochete marcando' e o roteiro não manda mutar."
+ ],
+ "_pendenciasUsuario": []
 }

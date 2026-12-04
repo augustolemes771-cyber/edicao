@@ -5,7 +5,9 @@
  "_avisos": [
   "ads-literal: 3 REPETIÇÕES SUSPEITAS (40,08-44,43 'um frasco de cada... Não é um frasco'; 49,13-60,33 'esse suplemento... Esse suplemento'; 63,18-67,10 'para quem... para quem') são frases da copy, não regravação: nada cortado. Transcrição limpa, sem tomada errada.",
   "Whisper escreveu 'que é lato' (13,62-14,22 s): juntado em 'quelato,' (grafia da copy); original em transcricao-whisper-inicial.json.",
-  "'como tomo treonato' foi falado 'como treonato' (whisper-janela 29,8-34,2): a palavra 'tomo' não foi gravada."
+  "'como tomo treonato' foi falado 'como treonato' (whisper-janela 29,8-34,2): a palavra 'tomo' não foi gravada.",
+  "Transcrição do Whisper adiantada 0,4-1 s em vários trechos (palavras em silêncio): retranscrita com COM_VAD=1 (bruto sem tomada errada) e começos/fins puxados para fora das pausas do silencios.json, conferido com whisper-janela e energia; 'Ah,' recolocado em 4,10 s; cópias em transcricao-whisper-inicial.json e transcricao-vad.json.",
+  "manter nos sopros medidos pela energia acima de 3 kHz: 'Seu' (0,6 s), 'Fórmula' (54,58 s), 'São' (71,8 s)."
  ],
  "_pendenciasUsuario": [
   {
@@ -19,13 +21,13 @@
  ],
  "produto": [
   {
-   "de": 51.7,
-   "ate": 58.7,
+   "de": 51.9,
+   "ate": 58.95,
    "img": ".painel/mcf/ref/covitta-magnesio.jpg",
    "modo": "topo"
   },
   {
-   "de": 79.5,
+   "de": 80.3,
    "ate": 86.2,
    "img": ".painel/mcf/ref/covitta-magnesio.jpg",
    "modo": "topo"
@@ -35,5 +37,19 @@
  "legenda": "meio",
  "estiloLegenda": "vermelho",
  "rostoY": 615,
- "olhosY": 568
+ "olhosY": 568,
+ "manter": [
+  [
+   0.6,
+   0.85
+  ],
+  [
+   54.58,
+   54.75
+  ],
+  [
+   71.8,
+   72.05
+  ]
+ ]
 }
