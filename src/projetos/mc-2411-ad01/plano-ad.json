@@ -1,0 +1,44 @@
+{
+ "_roteiro": "Maria Clara: 24/11 AD 01 - Creatina Soldiers (não mostra o produto: só copo de água e o pote aberto, sem rótulo, cortado na borda de baixo nos primeiros 10 s -> B-roll do produto em tela dividida na 1ª menção à Soldiers e no CTA até o fim); duplas: queixa e resposta gravadas emendadas numa tomada só, no centro, sem mudar de lado (como aprendizado 92) -> sem duplas-lado, como gravado; seta até o fim",
+ "_copy": "Copy: Eu tomo creatina normal e você? Eu tomo a creatina 100% pura, sem sabor, sem corante e sem adoçante. E qual a diferença? Vou explicar. Ela contém só creatina monohidratada, que é a forma mais estudada cientificamente e reconhecida pela Anvisa pra auxiliar no desempenho em exercícios de alta intensidade e curta duração. Ela não tem lactose, não tem glúten e não tem açúcar adicionado. E ainda é fabricada em planta GMP. A creatina não é só pra quem treina perna e bunda. E essa aqui é a mais pura e mais estudada, porque a dose de 5g por dia já entrega o que a ciência comprova. Mas o problema é que, se você for comprar creatina cheia de mistura vai ficar muito caro. E é difícil encontrar uma com boa qualidade. E é justamente por isso que eu tomo essa creatina dá soldiers aqui. Só creatina, sem enrolação e sem fórmula complicada. E ainda por cima, ela dissolve rápido: você mistura na água, no suco ou no shake pós-treino. Ela tem vários tamanhos. Lembrando que é só 1 dose de 5g por dia. O horário é flexível, o importante é tomar todo dia. Ela é da Soldiers Nutrition, uma marca muito segura e confiável. Tem vários depoimentos positivos de quem já comprou. O único problema é que ela está tão viralizada que o estoque não está dando conta. Mas, se o link ainda estiver aparecendo aqui embaixo pra você, significa que ainda restam algumas unidades.",
+ "_avisos": [
+  "F5/duplas: a criadora gravou o gancho ('Eu tomo creatina normal e você?' / 'Eu tomo a pura...') sozinha, no centro, numa tomada só (0-9 s), olhando para o lado na 1ª fala e para a câmera na 2ª, com scoop e copo. Não existe segundo lado gravado: sem duplas-lado, mantido como gravado (sem espelhar). Registrado em _pendenciasUsuario (desvio-ref).",
+  "Repetição suspeita 0,00-4,15 s do ads-literal = as duas falas do diálogo ('Eu tomo a creatina normal / Eu tomo a ...'), confirmada no whisper-janela: mantida.",
+  "Repetição suspeita 111,83-114,39 s ('tiver aparecendo o link, tiver aparecendo aqui pra você embaixo'): fala corrida sem pausa (energia contínua 112,45-115,5 s, sem silêncio entre 'link' e o 2º 'tiver'), é reforço do CTA e não tomada errada; cortar exigiria corte no meio da frase e perderia 'link' ou 'aqui embaixo': mantida.",
+  "Copy não gravada: 'creatina 100%' (ela disse 'Eu tomo a pura, sem sabor...'; whisper-janela confirma)."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "Duplas como na ref (avatar 1 à direita, avatar 2 à esquerda, as duas pondo o scoop no copo)",
+   "temos": "Uma tomada só, no centro, com as duas falas do gancho emendadas pela mesma criadora (scoop no copo só na 2ª fala), sem segundo lado",
+   "fez": "Mantido como gravado em tela cheia, sem duplas-lado nem espelho",
+   "pergunta": "O gancho sem a dupla lado a lado está ok? [manter como gravado] [regravar os dois lados]",
+   "bloqueia": false
+  },
+  {
+   "tipo": "copy-nao-gravada",
+   "pediu": "'Eu tomo a creatina 100% pura'",
+   "temos": "'Eu tomo a pura'",
+   "fez": "Mantido como gravado",
+   "pergunta": "Pode ficar sem 'creatina 100%'? [manter] [regravar a frase]",
+   "bloqueia": false
+  }
+ ],
+ "produto": [
+  {
+   "de": 58.7,
+   "ate": 65.6,
+   "img": "public/projetos/mc-2411-ad01/creatina-soldiers.jpg",
+   "modo": "topo"
+  },
+  {
+   "de": 110.1,
+   "ate": 122.5,
+   "img": "public/projetos/mc-2411-ad01/creatina-soldiers.jpg",
+   "modo": "topo"
+  }
+ ],
+ "headline": null,
+ "estiloLegenda": "vermelho"
+}
