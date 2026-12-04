@@ -1,28 +1,28 @@
 [
  {
   "text": "Se",
-  "startMs": 60,
-  "endMs": 300,
+  "startMs": 520,
+  "endMs": 640,
   "timestampMs": null,
   "confidence": 0.97209
  },
  {
   "text": " o",
-  "startMs": 300,
-  "endMs": 560,
+  "startMs": 640,
+  "endMs": 700,
   "timestampMs": null,
   "confidence": 0.983232
  },
  {
   "text": " seu",
-  "startMs": 560,
-  "endMs": 600,
+  "startMs": 700,
+  "endMs": 850,
   "timestampMs": null,
   "confidence": 0.998736
  },
  {
   "text": " olho",
-  "startMs": 600,
+  "startMs": 850,
   "endMs": 1010,
   "timestampMs": null,
   "confidence": 0.999171
@@ -127,28 +127,28 @@
  },
  {
   "text": " Se",
-  "startMs": 5740,
-  "endMs": 5860,
+  "startMs": 6000,
+  "endMs": 6120,
   "timestampMs": null,
   "confidence": 0.999954
  },
  {
   "text": " o",
-  "startMs": 5860,
-  "endMs": 6080,
+  "startMs": 6120,
+  "endMs": 6200,
   "timestampMs": null,
   "confidence": 0.996229
  },
  {
   "text": " seu",
-  "startMs": 6080,
-  "endMs": 6300,
+  "startMs": 6200,
+  "endMs": 6320,
   "timestampMs": null,
   "confidence": 0.99995
  },
  {
   "text": " bigode",
-  "startMs": 6300,
+  "startMs": 6320,
   "endMs": 6490,
   "timestampMs": null,
   "confidence": 0.999262
@@ -239,21 +239,21 @@
  },
  {
   "text": " Se",
-  "startMs": 11500,
-  "endMs": 11640,
+  "startMs": 11860,
+  "endMs": 11950,
   "timestampMs": null,
   "confidence": 0.999969
  },
  {
   "text": " a",
-  "startMs": 11640,
-  "endMs": 11840,
+  "startMs": 11950,
+  "endMs": 12000,
   "timestampMs": null,
   "confidence": 0.999874
  },
  {
   "text": " sua",
-  "startMs": 11840,
+  "startMs": 12000,
   "endMs": 12060,
   "timestampMs": null,
   "confidence": 0.999973
@@ -344,28 +344,28 @@
  },
  {
   "text": " Se",
-  "startMs": 16900,
-  "endMs": 17040,
+  "startMs": 17360,
+  "endMs": 17450,
   "timestampMs": null,
   "confidence": 0.999977
  },
  {
   "text": " o",
-  "startMs": 17040,
-  "endMs": 17240,
+  "startMs": 17450,
+  "endMs": 17500,
   "timestampMs": null,
   "confidence": 0.999973
  },
  {
   "text": " seu",
-  "startMs": 17240,
-  "endMs": 17460,
+  "startMs": 17500,
+  "endMs": 17600,
   "timestampMs": null,
   "confidence": 0.999971
  },
  {
   "text": " cabelo",
-  "startMs": 17460,
+  "startMs": 17600,
   "endMs": 17740,
   "timestampMs": null,
   "confidence": 0.999964
@@ -855,42 +855,42 @@
  },
  {
   "text": " e",
-  "startMs": 47900,
-  "endMs": 48050,
+  "startMs": 48080,
+  "endMs": 48150,
   "timestampMs": null,
   "confidence": 0.999992
  },
  {
   "text": " retinol.",
-  "startMs": 48050,
-  "endMs": 48840,
+  "startMs": 48150,
+  "endMs": 48780,
   "timestampMs": null,
   "confidence": 0.999865
  },
  {
   "text": " Ele",
-  "startMs": 48840,
-  "endMs": 49210,
+  "startMs": 49640,
+  "endMs": 49800,
   "timestampMs": null,
   "confidence": 0.99996
  },
  {
   "text": " é",
-  "startMs": 49210,
-  "endMs": 49400,
+  "startMs": 49800,
+  "endMs": 49970,
   "timestampMs": null,
   "confidence": 0.999998
  },
  {
   "text": " um",
-  "startMs": 49400,
-  "endMs": 49530,
+  "startMs": 49970,
+  "endMs": 50200,
   "timestampMs": null,
   "confidence": 0.999983
  },
  {
   "text": " suplemento",
-  "startMs": 49530,
+  "startMs": 50220,
   "endMs": 50480,
   "timestampMs": null,
   "confidence": 0.999994
@@ -1009,43 +1009,43 @@
  },
  {
   "text": " Ele",
-  "startMs": 58570,
-  "endMs": 58840,
+  "startMs": 59040,
+  "endMs": 59170,
   "timestampMs": null,
   "confidence": 0.824181
  },
  {
   "text": " é",
-  "startMs": 58840,
-  "endMs": 59060,
+  "startMs": 59170,
+  "endMs": 59350,
   "timestampMs": null,
   "confidence": 0.999051
  },
  {
   "text": " da",
-  "startMs": 59060,
-  "endMs": 59070,
+  "startMs": 59350,
+  "endMs": 59530,
   "timestampMs": null,
   "confidence": 0.999317
  },
  {
   "text": " marca",
-  "startMs": 59070,
-  "endMs": 59490,
+  "startMs": 59530,
+  "endMs": 59900,
   "timestampMs": null,
   "confidence": 0.999752
  },
  {
   "text": " Life",
-  "startMs": 59490,
-  "endMs": 59820,
+  "startMs": 59900,
+  "endMs": 60300,
   "timestampMs": null,
   "confidence": 0.990247
  },
  {
   "text": " In,",
-  "startMs": 59820,
-  "endMs": 60140,
+  "startMs": 60300,
+  "endMs": 60540,
   "timestampMs": null,
   "confidence": 0.734058
  },
