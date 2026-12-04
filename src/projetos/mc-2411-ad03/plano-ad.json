@@ -8,9 +8,9 @@
   "B-roll: só na parte que o roteiro marca ('Se tiver o produto, mostra ele nessa parte' = 'E é justamente por isso que eu tomo esse aqui... Ele é da Always Fit', 90,4-104,2 s) e no CTA ('Mas, se o link...' até o fim, padrão). Não pus na 1ª menção (2-9 s) porque o roteiro pede ali a criadora com o comprimido na mão.",
   "A ref não pede headline nesta seção: sem headline (regra 1).",
   "Falas fora da copy mantidas (improviso da criadora, sem tomada errada): 'amiga', 'Exatamente.', 'Tipo assim, ele é perfeito', 'Então, não compensa', 'que a gente sabe o que mais tem', 'Inclusive, eu compro todos os produtos só dessa marca', 'Agora, presta atenção', 'ó'.",
-  "manter 0-12,35 s (gancho): a criadora fala mais baixo no gancho (-22 a -33 dB, ruído de fundo ~-33 dB) e o corte de pausas pelo nível comia 'tomo Fit', 'E qual que é a' e 'Eu vou te' (palavras sem áudio no --so-cortes; whisper-janela 0-6 e 7-12 s confirma fala contínua nesses trechos).",
   "Retemporizei pela energia (Whisper adiantado 0,4-0,5 s depois de silêncio): 'O ferro' 42,38 s, 'Mas o problema' 78,78 s, 'E é justamente' 90,80 s, 'Mas, se o link' 124,55 s.",
-  "manter 131,5-132,5 s: 'unidades' termina ~131,6 s com o 's' até ~131,9 s (energia); garante a palavra inteira e rabo."
+  "manter 131,5-132,5 s: 'unidades' termina ~131,6 s com o 's' até ~131,9 s (energia); garante a palavra inteira e rabo.",
+  "Gancho 0-12,35 s: a criadora fala mais baixo e o Whisper pôs 'Eu tomo Fit', 'E qual que é a' e 'Eu vou te' dentro de silêncios. Medi pela energia/espectro e por whisper-janela em áudio de teste com os silêncios removidos (texto inteiro preservado): silêncios reais 2,4-3,85 s (troca do comprimido entre pergunta e resposta), 8,78-9,52 s e 10,62-11,08 s vão em 'cortar'; o resto do gancho em 'manter' (o corte por nível comia fala baixa). Palavras do gancho retemporizadas no transcricao.json (nenhuma apagada)."
  ],
  "_pendenciasUsuario": [
   {
@@ -41,10 +41,35 @@
  "headline": null,
  "legenda": "meio",
  "estiloLegenda": "vermelho",
- "cortar": [],
+ "cortar": [
+  [
+   2.4,
+   3.85
+  ],
+  [
+   8.78,
+   9.52
+  ],
+  [
+   10.62,
+   11.08
+  ]
+ ],
  "manter": [
   [
    0,
+   2.4
+  ],
+  [
+   3.85,
+   8.78
+  ],
+  [
+   9.52,
+   10.62
+  ],
+  [
+   11.08,
    12.35
   ],
   [
