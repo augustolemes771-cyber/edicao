@@ -10,7 +10,7 @@
   "Falas fora da copy mantidas (improviso da criadora, sem tomada errada): 'amiga', 'Exatamente.', 'Tipo assim, ele é perfeito', 'Então, não compensa', 'que a gente sabe o que mais tem', 'Inclusive, eu compro todos os produtos só dessa marca', 'Agora, presta atenção', 'ó'.",
   "Retemporizei pela energia (Whisper adiantado 0,4-0,5 s depois de silêncio): 'O ferro' 42,38 s, 'Mas o problema' 78,78 s, 'E é justamente' 90,80 s, 'Mas, se o link' 124,55 s.",
   "manter 131,5-132,5 s: 'unidades' termina ~131,6 s com o 's' até ~131,9 s (energia); garante a palavra inteira e rabo.",
-  "Gancho 0-12,35 s: a criadora fala mais baixo e o Whisper pôs 'Eu tomo Fit', 'E qual que é a' e 'Eu vou te' dentro de silêncios. Medi pela energia/espectro e por whisper-janela em áudio de teste com os silêncios removidos (texto inteiro preservado): silêncios reais 2,4-3,85 s (troca do comprimido entre pergunta e resposta), 8,78-9,52 s e 10,62-11,08 s vão em 'cortar'; o resto do gancho em 'manter' (o corte por nível comia fala baixa). Palavras do gancho retemporizadas no transcricao.json (nenhuma apagada)."
+  "Gancho 0-12,35 s: a criadora fala mais baixo e o Whisper pôs 'Eu tomo Fit', 'E qual que é a' e 'Eu vou te' dentro de silêncios. Medi pela energia/espectro e por whisper-janela em áudio de teste com os silêncios removidos (texto inteiro preservado): silêncios reais 2,4-3,85 s (troca do comprimido entre pergunta e resposta), 8,8-9,2 s (curto de propósito: o 'E' de 'E qual' é fraquinho antes de 9,62 s e o Whisper o põe entre 9,15 e 9,6) e 10,62-11,08 s vão em 'cortar'; o resto do gancho em 'manter' (o corte por nível comia fala baixa). Palavras do gancho retemporizadas no transcricao.json (nenhuma apagada)."
  ],
  "_pendenciasUsuario": [
   {
@@ -47,8 +47,8 @@
    3.85
   ],
   [
-   8.78,
-   9.52
+   8.8,
+   9.2
   ],
   [
    10.62,
@@ -62,10 +62,10 @@
   ],
   [
    3.85,
-   8.78
+   8.8
   ],
   [
-   9.52,
+   9.2,
    10.62
   ],
   [
