@@ -5,7 +5,10 @@
   "F5/duplas: a criadora gravou o gancho ('Eu tomo creatina normal e você?' / 'Eu tomo a pura...') sozinha, no centro, numa tomada só (0-9 s), olhando para o lado na 1ª fala e para a câmera na 2ª, com scoop e copo. Não existe segundo lado gravado: sem duplas-lado, mantido como gravado (sem espelhar). Registrado em _pendenciasUsuario (desvio-ref).",
   "Repetição suspeita 0,00-4,15 s do ads-literal = as duas falas do diálogo ('Eu tomo a creatina normal / Eu tomo a ...'), confirmada no whisper-janela: mantida.",
   "Repetição suspeita 111,83-114,39 s ('tiver aparecendo o link, tiver aparecendo aqui pra você embaixo'): fala corrida sem pausa (energia contínua 112,45-115,5 s, sem silêncio entre 'link' e o 2º 'tiver'), é reforço do CTA e não tomada errada; cortar exigiria corte no meio da frase e perderia 'link' ou 'aqui embaixo': mantida.",
-  "Copy não gravada: 'creatina 100%' (ela disse 'Eu tomo a pura, sem sabor...'; whisper-janela confirma)."
+  "Copy não gravada: 'creatina 100%' (ela disse 'Eu tomo a pura, sem sabor...'; whisper-janela confirma).",
+  "Áudio do gancho (0,6-8,7 s, plano aberto, criadora longe do celular) estava 9,7 LU abaixo do resto (-30,7 x -21,0 LUFS) e o corte de pausas comia as duas falas: bruto.mov refeito com +9 dB só em 0,5-8,85 s (vídeo copiado, -copyts, defasagem medida 3 ms); original em public/projetos/mc-2411-ad01/bruto-orig.mov. Palavras do gancho retemporizadas pela energia (Whisper adiantado ~1,2 s na 2ª fala).",
+  "Cortado o 'Tá,' solto entre 'adoçante.' e 'e qual a diferença?' (8,70-9,40 s; só um estalo de 0,1 s, fora da copy).",
+  "manter em consoantes/caudas que o limiar de pausa comia (S de 'Só' 47,9 e 110,4 s, V de 'você' 49,95 s, 'com boa' 58,1 s, 'Só creatina' 66,1 s, 'significa' 116,0 s, finais de 'adoçante', 'monohidratada', 'comprova', 'viralizada') e a pausa curta com o 'se' fraco em 49,05-50,1 s."
  ],
  "_pendenciasUsuario": [
   {
@@ -40,5 +43,61 @@
   }
  ],
  "headline": null,
- "estiloLegenda": "vermelho"
+ "estiloLegenda": "vermelho",
+ "cortar": [
+  [
+   8.7,
+   9.4
+  ]
+ ],
+ "manter": [
+  [
+   0.5,
+   0.65
+  ],
+  [
+   8.15,
+   8.7
+  ],
+  [
+   15.74,
+   15.93
+  ],
+  [
+   47.34,
+   47.53
+  ],
+  [
+   47.86,
+   48.06
+  ],
+  [
+   49.05,
+   50.1
+  ],
+  [
+   57.32,
+   57.46
+  ],
+  [
+   58.06,
+   58.2
+  ],
+  [
+   66.09,
+   66.23
+  ],
+  [
+   107.91,
+   108.08
+  ],
+  [
+   110.37,
+   110.56
+  ],
+  [
+   116.0,
+   116.11
+  ]
+ ]
 }
