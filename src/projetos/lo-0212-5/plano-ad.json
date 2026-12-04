@@ -7,9 +7,22 @@
  "headline": null,
  "legenda": "meio",
  "estiloLegenda": "vermelho",
- "cortar": [],
+ "cortar": [
+  [
+   0.0,
+   0.4
+  ]
+ ],
  "manter": [],
- "split": [],
+ "split": [
+  {
+   "de": 0,
+   "ate": 7.2,
+   "video": "public/projetos/lo-0212-5/ref-clipe-dores.mp4",
+   "inicio": 0,
+   "mudoOk": true
+  }
+ ],
  "fotos": [],
  "produto": [],
  "mudosBruto": [
@@ -25,5 +38,7 @@
    "dur": 0.58,
    "volume": 1.0
   }
- ]
+ ],
+ "rostoY": 1028,
+ "olhosY": 921
 }

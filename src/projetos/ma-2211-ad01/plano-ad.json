@@ -10,11 +10,23 @@
  "split": [],
  "fotos": [],
  "produto": [
-  {"de": 46.85, "ate": 52.5, "img": "public/projetos/ma-2211-ad01/rejuvex-ultra.png", "modo": "topo"},
-  {"de": 98.4, "ate": 126.1, "img": "public/projetos/ma-2211-ad01/rejuvex-ultra.png", "modo": "topo"}
+  {
+   "de": 46.85,
+   "ate": 52.5,
+   "img": "public/projetos/ma-2211-ad01/rejuvex-ultra.png",
+   "modo": "topo"
+  },
+  {
+   "de": 98.4,
+   "ate": 126.1,
+   "img": "public/projetos/ma-2211-ad01/rejuvex-ultra.png",
+   "modo": "topo"
+  }
  ],
  "headline": null,
  "legenda": "meio",
  "estiloLegenda": "vermelho",
- "cortar": []
+ "cortar": [],
+ "rostoY": 877,
+ "olhosY": 811
 }
