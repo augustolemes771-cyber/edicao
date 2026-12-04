@@ -4,19 +4,47 @@
  "_avisos": [
   "Repetições do ads-literal são da copy ou da demonstração, uma tomada só: 'eu não conseguia fazer isso / nada disso' (14-18 s), 'duas crianças... Eu tenho que' (48-53 s), 'agachar, levantar, agachar, levantar' (53-57 s), 'não consigo ficar com meus filhos, não consigo fazer nada' (60-62 s), 'Agacha, levanta. Agacha, levanta.' (85-89 s, falado enquanto agacha na frente da câmera), 'se você não consegue sentar / agachar' (107-116 s), 'Isso é o que você quer / precisa' (123-130 s), 'semanas e semanas e semanas' (130-136 s). Nada cortado.",
   "Grafia corrigida no transcricao.json (nada apagado; original em transcricao-orig.json): 'É a Live Life' -> 'É o Alivo Life' (33,0 s) e 'começa com o tempo' -> 'começa com o T' (37,5 s).",
-  "B-roll: imagem do frasco .painel/mcf/ref/alivo-life.png (marcas.json), copiada para public/projetos/ma-2211-ad04/alivo-life.png."
+  "B-roll: imagem do frasco .painel/mcf/ref/alivo-life.png (marcas.json), copiada para public/projetos/ma-2211-ad04/alivo-life.png.",
+  "'por semanas. E semanas, e semanas, e semanas' (133,2-136,2 s): a detecção marcava 'E semanas,' como regravação; é a repetição enfática da copy ('semanas e semanas e semanas'), uma tomada só e contínua: protegida com manter [133.9, 134.75].",
+  "Transcrição retemporizada (texto igual, só tempos): o Whisper original estava até ~2 s fora (52 palavras começando em silêncio; 45 'palavras mantidas sem áudio' no --so-cortes). Tempos tirados de uma transcrição COM_VAD=1 (transcricao-vad.json; bruto sem tomada errada) alinhada palavra a palavra, palavras ainda em silêncio puxadas para o início da voz pela energia e trechos 18-31 s e 153-157 s acertados à mão pela energia. Antes em transcricao-antes-retempo.json; original do Whisper em transcricao-orig.json."
  ],
  "_pendenciasUsuario": [],
  "cortar": [],
  "split": [],
  "fotos": [],
  "produto": [
-  {"de": 29.6, "ate": 34.22, "img": "public/projetos/ma-2211-ad04/alivo-life.png", "modo": "topo"},
-  {"de": 70.3, "ate": 82.32, "img": "public/projetos/ma-2211-ad04/alivo-life.png", "modo": "topo"},
-  {"de": 157.1, "ate": 160.48, "img": "public/projetos/ma-2211-ad04/alivo-life.png", "modo": "topo"},
-  {"de": 169.1, "ate": 175.0, "img": "public/projetos/ma-2211-ad04/alivo-life.png", "modo": "topo"}
+  {
+   "de": 29.6,
+   "ate": 34.22,
+   "img": "public/projetos/ma-2211-ad04/alivo-life.png",
+   "modo": "topo"
+  },
+  {
+   "de": 70.3,
+   "ate": 82.32,
+   "img": "public/projetos/ma-2211-ad04/alivo-life.png",
+   "modo": "topo"
+  },
+  {
+   "de": 157.1,
+   "ate": 160.48,
+   "img": "public/projetos/ma-2211-ad04/alivo-life.png",
+   "modo": "topo"
+  },
+  {
+   "de": 169.1,
+   "ate": 175.0,
+   "img": "public/projetos/ma-2211-ad04/alivo-life.png",
+   "modo": "topo"
+  }
  ],
  "headline": null,
  "legenda": "meio",
- "estiloLegenda": "vermelho"
+ "estiloLegenda": "vermelho",
+ "manter": [
+  [
+   133.9,
+   134.75
+  ]
+ ]
 }
