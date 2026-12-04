@@ -3,7 +3,56 @@
  "_copy": "Compro vitamina B12 na farmácia, pago 15 reais, bem baratinho, será que é a mesma coisa? Bom, muita gente toma B12 e fala que depois não vê efeito nenhum, e eu vou te explicar o porquê de uma forma bem direta. Como especialista, eu vejo que o problema não é tomar. A pessoa até vai na boa intenção, mas o problema é a absorção. A B12, a gente sabe, é essencial pra proteger os nossos nervos. Ela ajuda na memória, ajuda na disposição, na saúde do nosso cérebro. Por isso ela é tão procurada por quem sente aquele formigamento, aquele choquezinho nas mãos, aquela neuropatia. Só que o erro começa na forma da vitamina. Essas versões mais baratas normalmente estão na forma de cianocobalamina. Isso significa que o nosso corpo ainda precisa converter essa vitamina pra forma ativa. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. A B12 não trabalha sozinha. Ela depende de duas amigas, a B6 e a B9, pra funcionar de verdade no nosso corpo. E é exatamente por isso que muita gente toma, toma, toma e não sente diferença nenhuma. Mas agora vem a parte prática. Em vez de sair comprando tudo separado, que sai caríssimo, e virar um porta-comprimidos ambulante tomando várias cápsulas ao dia, esse produto aqui, o Complexo B Revita Beauty, me chamou muito a atenção. Esse aqui é um complexo B já completo. Ele tem a B12 na forma de metilcobalamina, a B9 na forma de metilfolato e a B6 junto. E ainda vem com as 8 vitaminas do complexo B numa cápsula só. Ou seja, você não precisa montar a fórmula sozinha. Já vem tudo junto, e as duas principais, a B12 e a B9, já vêm na forma ativa. Outra coisa que eu gosto na Revita Beauty é que a fórmula é bem estruturada e não contém glúten, diferente de muito produto genérico que a gente encontra por aí. É produto original, bem embalado e com pronta entrega. Já deixei o link aqui abaixo. É só apertar e pegar a sua.",
  "split": [],
  "fotos": [],
- "produto": [],
+ "produto": [
+  {
+   "de": 94.8,
+   "ate": 98.92,
+   "img": "public/projetos/lo-0412-1/revita-complexo-b-1.png",
+   "modo": "canto",
+   "box": [
+    800,
+    40,
+    248,
+    330
+   ]
+  },
+  {
+   "de": 98.92,
+   "ate": 104.1,
+   "img": "public/projetos/lo-0412-1/revita-complexo-b-2.png",
+   "modo": "canto",
+   "box": [
+    800,
+    40,
+    248,
+    330
+   ]
+  },
+  {
+   "de": 139.18,
+   "ate": 142.48,
+   "img": "public/projetos/lo-0412-1/revita-complexo-b-3.png",
+   "modo": "canto",
+   "box": [
+    800,
+    40,
+    248,
+    330
+   ]
+  },
+  {
+   "de": 142.48,
+   "ate": 146.72,
+   "img": "public/projetos/lo-0412-1/revita-complexo-b-4.png",
+   "modo": "canto",
+   "box": [
+    800,
+    40,
+    248,
+    330
+   ]
+  }
+ ],
  "headline": null,
  "legenda": "meio",
  "estiloLegenda": "vermelho",
@@ -32,7 +81,9 @@
   "REPETIÇÃO SUSPEITA 19,6-24,5 ('o problema'), 30,4-31,6 ('ajuda na'), 81,8-83,0 ('toma, toma, toma'), 96,6-102,7 ('complexo B') e 105,3-108,8 ('na forma de') = anáforas/frases paralelas da própria copy, mantidas.",
   "'Revitability' (Whisper) corrigido para 'Revita Beauty' no transcricao.json (2 ocorrências; original em transcricao-orig.json).",
   "Retemporizados pela energia + whisper-janela (transcricao.json; original em transcricao-orig.json): 'Será que é a mesma coisa?' (6,00 s), 'Bom, muita gente toma B12... bem direta' (Whisper 7,06-17,8 s; voz 9,94-18,03 s; 9,46-9,8 s é respiração), 'Como' 18,23, 'Só que' 42,83, 'B já completo' 102,72-104,10, 'não' 116,15, 'só' 142,18 s.",
-  "manter 5,92-6,15 (sopro do S de 'Será'), 79,30-79,70 ('E é' falado baixo) e 123,55-123,95 (sopro do F de 'forma' em 'já vem na forma ativa'; o corte de pausas tirava). Os outros trechos de 40-50 dB que o corte tirou (ex.: 9,46-9,8, 116,2-116,45 e 142,1-142,5 s) foram medidos por periodicidade/ZCR: são inspirações sem voz, não palavras."
+  "manter 5,92-6,15 (sopro do S de 'Será'), 79,30-79,70 ('E é' falado baixo) e 123,55-123,95 (sopro do F de 'forma' em 'já vem na forma ativa'; o corte de pausas tirava). Os outros trechos de 40-50 dB que o corte tirou (ex.: 9,46-9,8, 116,2-116,45 e 142,1-142,5 s) foram medidos por periodicidade/ZCR: são inspirações sem voz, não palavras.",
+  "Produto 'sem fundo': ela não mostra o produto em nenhuma parte (folha de quadros 0-147 s, 94-104 s e 138-147 s: só mãos, blazer vermelho). B-roll do Complexo B Revita Beauty (.painel/mcf/ref/revita-complexo-b.webp) recortado do fundo branco e composto sobre a mediana do próprio bruto (canto de cima à direita, box [800,40,248,330], sem tela dividida, como no precedente lo-0212-4r), na 1ª menção 'esse produto aqui, o Complexo B Revita Beauty... já completo' (94,8-104,1 s) e do CTA 'Olha, eu já deixei o link...' até o fim (139,18-146,72 s). Script: out/lo-0412-1-produto.py (o montar-ads achata PNG transparente). A ref mostra o frasco na mão de 'esse produto aqui' até o fim; segui a regra do lote (1ª menção + CTA).",
+  "Roupa: abre com blusa preta (dúvida, 0-4 s) e passa ao blazer vermelho na parte de especialista (sem jaleco nem blusa branca/clara, como o roteiro pedia à criadora): material gravado, não é coisa de edição."
  ],
  "_pendenciasUsuario": []
 }

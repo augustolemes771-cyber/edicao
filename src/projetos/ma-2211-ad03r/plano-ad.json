@@ -4,7 +4,8 @@
  "_avisos": [
   "Repetições suspeitas do ads-literal ('essa papada' 1.1-5.1 s e 'auxilia na' 20.9-29.6 s) são da própria copy (anáfora), não tomada errada: nada cortado.",
   "Bruto em tomada única, sem 'errei'.",
-  "manter 0.45-1.2 s: o 'Não' inicial começa ~0.7 s pela energia (Whisper pôs 0.42-0.48); manter 30.8-31.5 s protege 'e da papada' (vale curto entre 'rugas' e 'papada')."
+  "manter 0.45-1.2 s: o 'Não' inicial começa ~0.7 s pela energia (Whisper pôs 0.42-0.48); manter 30.8-31.5 s protege 'e da papada' (vale curto entre 'rugas' e 'papada').",
+  "'Tchau.' no fim da transcrição (58.52 s, confiança 0.25) é alucinação: a voz acaba em 'viu?' (~58.55 s, energia -66 dB depois) e o whisper-janela 56-62 e a transcrição do final não ouvem 'tchau'. Marcado como '[sem áudio]' para não aparecer na legenda."
  ],
  "headline": null,
  "legenda": "meio",
