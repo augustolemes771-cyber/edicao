@@ -1,0 +1,49 @@
+{
+ "_roteiro": "Lorena: 04/12 AD 02 - Complexo B Revita Beauty (não mostra o produto: só segura uma escova rosa; B-roll do produto sem fundo em 'esse produto aqui, o Complexo B Revita Beauty' e do 'já deixei o link' ao fim); legenda estilo 'vermelho' (branca, borda preta, palavra falada em caixa vermelha, como o print do roteiro e a ref ssstik 1796395335915); piii na palavra 'perigosa'; seta até o fim; sem headline",
+ "_copy": "Bom, hoje é meu quarto dia vitamina B12 e tome cuidado, ele é perigoso. Fica comigo que eu vou te explicar o que você precisa saber antes de começar a usar. Bom, muita gente toma B12 e fala que depois não vê efeito nenhum, e eu vou te explicar o porquê de uma forma bem direta. Como especialista, eu vejo que o problema não é tomar. A pessoa até vai na boa intenção, mas o problema é a absorção. A B12, a gente sabe, é essencial pra proteger os nossos nervos. Ela ajuda na memória, ajuda na disposição, na saúde do nosso cérebro. Por isso ela é tão procurada por quem sente aquele formigamento, aquele choquezinho nas mãos, aquela neuropatia. Só que o erro começa na forma da vitamina. Essas versões mais baratas normalmente estão na forma de cianocobalamina. Isso significa que o nosso corpo ainda precisa converter essa vitamina pra forma ativa. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. A B12 não trabalha sozinha. Ela depende de duas amigas, a B6 e a B9, pra funcionar de verdade no nosso corpo. E é exatamente por isso que muita gente toma, toma, toma e não sente diferença nenhuma. Mas agora vem a parte prática. Em vez de sair comprando tudo separado, que sai caríssimo, e virar um porta-comprimidos ambulante tomando várias cápsulas ao dia, esse produto aqui, o Complexo B Revita Beauty, me chamou muito a atenção. Esse aqui é um complexo B já completo. Ele tem a B12 na forma de metilcobalamina, a B9 na forma de metilfolato e a B6 junto. E ainda vem com as 8 vitaminas do complexo B numa cápsula só. Ou seja, você não precisa montar a fórmula sozinha. Já vem tudo junto, e as duas principais, a B12 e a B9, já vêm na forma ativa. Outra coisa que eu gosto na Revita Beauty é que a fórmula é bem estruturada e não contém glúten, diferente de muito produto genérico que a gente encontra por aí. É produto original, bem embalado e com pronta entrega. Já deixei o link aqui abaixo. É só apertar e pegar a sua.",
+ "_avisos": [
+  "Tomada errada 62,04-64,08 s ('ainda precisa reverter,') cortada; fica 'ainda precisa converter' (a 2a, igual à copy).",
+  "Repetições do ads-literal mantidas por serem paralelas/anáfora da copy: 'o problema... o problema' (25-31 s), 'ela ajuda... ela ajuda' (36-38 s), 'na forma... na forma' (51-58 s), 'tomam, tomam, tomam' (87-88 s), 'Complexo B... Complexo B' (102-109 s), 'na forma de... na forma' (111-115 s).",
+  "Piii: a criadora fala 'perigosa' (copy: 'perigoso'); palavra medida pela energia + whisper-janela em 7,08-7,54 s do bruto, mutada (mudosBruto) e coberta por um bipe de 1 kHz.",
+  "Criadora grava com blusa vermelha o vídeo todo (sem jaleco/blusa branca na parte de especialista, sem a troca de roupa da ref): instrução de gravação, não dá para corrigir na edição."
+ ],
+ "_pendenciasUsuario": [],
+ "cortar": [
+  [
+   62.04,
+   64.08
+  ]
+ ],
+ "produto": [
+  {
+   "de": 101.44,
+   "ate": 110.9,
+   "img": ".painel/mcf/ref/revita-complexo-b.webp",
+   "modo": "topo"
+  },
+  {
+   "de": 145.7,
+   "ate": 153.7,
+   "img": ".painel/mcf/ref/revita-complexo-b.webp",
+   "modo": "topo"
+  }
+ ],
+ "headline": null,
+ "estiloLegenda": "vermelho",
+ "mudosBruto": [
+  [
+   7.08,
+   7.54
+  ]
+ ],
+ "sons": [
+  {
+   "de": 7.08,
+   "arquivo": "public/projetos/lo-0412-2/piii.wav",
+   "dur": 0.42,
+   "volume": 1.0
+  }
+ ],
+ "rostoY": 934,
+ "olhosY": 877
+}
