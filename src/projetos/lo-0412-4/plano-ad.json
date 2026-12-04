@@ -5,7 +5,9 @@
   "A REPETIÇÃO SUSPEITA 20.65-25.58 s ('o problema não é tomar ... mas o problema é o tipo') é a frase paralela da copy, não regravação: mantida.",
   "'Começa!' solto depois de 'Começa a cuidar de você.' (149.38-150.9 s no bruto) não está na copy: cortado.",
   "Sem B-roll do produto: a criadora não mostra o produto em nenhum quadro, mas não existe foto do Magnésio Active 7 da Revita Beauty (Drive PRODUTOS, .painel/mcf/ref, outros projetos, busca na web: nada). A ficha sugeria revita-complexo-b.webp (outro produto): não usada.",
-  "Transcrição: Whisper corrigido em 'Active Set da Reptability' -> 'Active 7 da Revita Beauty', 'Revital' -> 'Revita', 'gin' -> 'dia', 'chama' -> 'chamou'."
+  "Transcrição: Whisper corrigido em 'Active Set da Reptability' -> 'Active 7 da Revita Beauty', 'Revital' -> 'Revita', 'gin' -> 'dia', 'chama' -> 'chamou'.",
+  "semGrafia: a grafia automática trocava 'Começa a cuidar' por 'e começar a cuidar' (palavra não falada) na legenda; nomes corrigidos à mão na transcrição.",
+  "Transcrição retemporizada pelo whisper-janela/energia em 8-25, 37-62, 75-85, 128-145 s (Whisper adiantado até 2 s em 'Bom, muita gente toma', que cai na pausa 8,75-11,1 s)."
  ],
  "_pendenciasUsuario": [
   {
@@ -19,10 +21,16 @@
  ],
  "headline": null,
  "estiloLegenda": "vermelho",
- "cortar": [[149.38, 151.67]],
+ "cortar": [
+  [
+   149.38,
+   151.67
+  ]
+ ],
  "manter": [],
  "split": [],
  "fotos": [],
  "produto": [],
- "sons": []
+ "sons": [],
+ "semGrafia": true
 }

@@ -4,12 +4,18 @@
  "semLegenda": true,
  "headline": null,
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   0.38,
+   0.9
+  ]
+ ],
  "fotos": [],
  "produto": [],
  "_avisos": [
   "F2 (EDITOR diz 'Sem headline'): o 'Sem headline e sem legendas' é o texto do AD 06 copiado no AD 07; a mesma coluna EDITOR do AD 07 manda 'Coloque a headline bem no centro da tela até o final do vídeo, igual como está na ref' e a seção tem HEADLINE: 💫 PAGUEI MINHA LÍNGUA 💫. Feito: sem legenda + headline do início ao fim.",
   "Repetições do ads-literal (3,1-10,9 s 'toda hora... toda hora', 25,6-28,0 s 'todo dia... todo dia', 46,7-53,1 s 'promoção... promoção') são da copy; conferidas com whisper-janela no bruto inteiro (0-59 s): uma tomada só, sem 'errei' nem frase repetida.",
+  "Retemporizados no transcricao.json pela energia + whisper-janela (nada apagado; original em transcricao-orig.json): 'Sabe essas' (Whisper 0,00 s; voz em 0,45 s: o montar deixava um fragmento mudo de 0,13 s no começo) e 'seu, aproveita' (Whisper esticava 'aproveita' até 58,86 s; voz acaba em 57,55 s: o montar deixava um pulo de 0,11 s no fim). manter [0.38,0.9]: sopro do S de 'Sabe'.",
   "Headline e produto sem fundo entram por sobreposição com alfa DEPOIS do render do montar-ads (o montar-ads achata PNG transparente e não desenha emoji colorido; precedente lo-0212-1). Script: out/lo-0212-7-sobrepor.py; base em out/lo-0212-7-final-base.mp4."
  ],
  "_pendenciasUsuario": []

@@ -3,16 +3,37 @@
  "_copy": "Não deixe essa papada sua cheia de rugas, essa papada flácida entregar a sua idade. Eu descobri algo maravilhoso que tá me ajudando bastante, quem me conhece há muito tempo sabe. Ó, tô usando há mais de dois meses e tô vendo excelentes resultados . Esse aqui é um suplemento que atua de dentro pra fora, ele auxilia na firmeza da pele, tem colágeno hidrolisado, ácido hialurônico, resveratrol, retinol, auxilia na aparência das rugas e da papada, gente, bom demais. Sem falar que vem com biotina, que ainda ajuda cabelo e unhas, tudo isso aí é maravilhoso pra pele, né. Então, se você quiser garantir o seu, não perca tempo. É só tomar 2 cápsulas depois do café da manhã, todos os dias, tá. É o Rejuvex Ultra, da Life Suplementos. É só clicar no link aqui abaixo para pegar enquanto tá barato.",
  "_avisos": [
   "Repetições suspeitas do ads-literal ('essa papada' 1.1-5.1 s e 'auxilia na' 20.9-29.6 s) são da própria copy (anáfora), não tomada errada: nada cortado.",
-  "Bruto em tomada única, sem 'errei'."
+  "Bruto em tomada única, sem 'errei'.",
+  "manter 0.45-1.2 s: o 'Não' inicial começa ~0.7 s pela energia (Whisper pôs 0.42-0.48); manter 30.8-31.5 s protege 'e da papada' (vale curto entre 'rugas' e 'papada')."
  ],
  "headline": null,
  "legenda": "meio",
  "estiloLegenda": "vermelho",
  "produto": [
-  {"de": 17.0, "ate": 26.0, "img": "public/projetos/ma-2211-ad03r/rejuvex-ultra.png", "modo": "topo"},
-  {"de": 50.3, "ate": 63.0, "img": "public/projetos/ma-2211-ad03r/rejuvex-ultra.png", "modo": "topo"}
+  {
+   "de": 17.0,
+   "ate": 26.0,
+   "img": "public/projetos/ma-2211-ad03r/rejuvex-ultra.png",
+   "modo": "topo"
+  },
+  {
+   "de": 50.3,
+   "ate": 63.0,
+   "img": "public/projetos/ma-2211-ad03r/rejuvex-ultra.png",
+   "modo": "topo"
+  }
  ],
  "cortar": [],
  "rostoY": 1034,
- "olhosY": 978
+ "olhosY": 978,
+ "manter": [
+  [
+   0.45,
+   1.2
+  ],
+  [
+   30.8,
+   31.5
+  ]
+ ]
 }
