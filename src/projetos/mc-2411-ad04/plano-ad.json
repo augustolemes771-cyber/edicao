@@ -9,7 +9,8 @@
   "Transcrição do Whisper adiantada até ~1,5 s (palavras em silêncio): retranscrita com COM_VAD=1 (bruto sem tomada errada) e começos/fins puxados para fora das pausas do silencios.json; 'Não? / Ah, bom, é porque' (3,0-4,85 s) e 'É um suplemento' (61,55-62,4 s) recolocados pela energia e whisper-janela começando depois da pausa; cópias em transcricao-whisper-inicial.json e transcricao-vad.json.",
   "manter nos sopros medidos pela energia acima de 3,5 kHz: 'Seu' (sopro desde 0,45 s; manter desde 0,25 s para o início não sair seco) e 'fica' (29,78 s); manter [103,5-104,74] = rabo até o fim do bruto depois de 'conferir' (voz até ~104,15 s), para a última palavra terminar inteira com folga.",
   "'Então' antes de 'cansaço' (39,0-39,5 s, falado baixo, fora da copy) continua audível no final: é fala da criadora, não tomada errada; mantido.",
-  "produto[0] entra em 61,28 s (grupo 'É UM SUPLEMENTO'): em 61,0 s a legenda 'ELE É SENSACIONAL' caía sobre a boca na entrada da tela dividida (verificador)."
+  "produto[0] entra em 61,28 s (grupo 'É UM SUPLEMENTO'): em 61,0 s a legenda 'ELE É SENSACIONAL' caía sobre a boca na entrada da tela dividida (verificador).",
+  "silencios.json: pausas [42,975-43,85] e [43,875-44,175] juntadas em [42,975-44,175]; o pico de 20 ms em 43,86 s é estalo (não fala) e deixava um trecho de 0,23 s quase mudo com clique antes de 'Então, deixa eu adivinhar'."
  ],
  "_pendenciasUsuario": [
   {
