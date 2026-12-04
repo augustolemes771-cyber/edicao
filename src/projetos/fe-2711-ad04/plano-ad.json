@@ -27,7 +27,9 @@
   ]
  ],
  "_avisos": [
-  "'vilão' mutado por mudosBruto [0.55, 1.00] medido pela energia (banda 300-3500 Hz) e conferido no whisper com o trecho mudo: ouve 'gente maior para quem tem intestino', sem 'vilão'. O transcricao.json põe vilão em 0.77-1.21 (atrasado)."
+  "'vilão' mutado por mudosBruto [0.55, 1.00] medido pela energia (banda 300-3500 Hz) e conferido no whisper com o trecho mudo: ouve 'gente maior para quem tem intestino', sem 'vilão'. O transcricao.json põe vilão em 0.77-1.21 (atrasado).",
+  "Transcrição: o transcricao.json do preparar estava atrasado 0,5-1,3 s em vários trechos (18 palavras caíam em pausas cortadas). Retranscrito com COM_VAD=1 (bruto sem tomada errada; transcricao-orig.json e transcricao-semvad.json guardados) e corrigidas à mão pela energia (banda 300-3500 Hz) as palavras esticadas/amontoadas em 7,1; 44,5-45,1; 58,0-59,3; 61,8-62,6; 65,1-66,9; 79,8; 87,5; 119,6-120,4; 133,8-134,3 s; 'explicou que' (52,5 s) e 'adicionar isso' (100,3 s) acrescentados porque o VAD não ouviu.",
+  "Portão 'frase-repetida' \"e olha que eu\" (~22 s e ~31 s do final = 25,7 s e 35,8 s do bruto) é falso positivo: são duas frases diferentes da copy ('e olha que eu fazia tudo certo...' e 'e olha que eu já tinha tentado até laxante...'), conferido no whisper-janela 28-46 s; não há tomada errada para cortar."
  ],
  "rostoY": 754,
  "olhosY": 627

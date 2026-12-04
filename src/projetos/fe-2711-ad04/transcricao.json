@@ -1283,55 +1283,55 @@
  {
   "text": " nem",
   "startMs": 57820,
-  "endMs": 58100,
+  "endMs": 57950,
   "timestampMs": null,
   "confidence": 0.991505
  },
  {
   "text": " sabem",
-  "startMs": 58100,
-  "endMs": 58580,
+  "startMs": 57950,
+  "endMs": 58120,
   "timestampMs": null,
   "confidence": 0.852012
  },
  {
   "text": " disso",
-  "startMs": 58580,
-  "endMs": 59160,
+  "startMs": 58120,
+  "endMs": 58270,
   "timestampMs": null,
   "confidence": 0.98201
  },
  {
   "text": " e",
-  "startMs": 59160,
-  "endMs": 59260,
+  "startMs": 58760,
+  "endMs": 58840,
   "timestampMs": null,
   "confidence": 0.779722
  },
  {
   "text": " assim",
-  "startMs": 59160,
-  "endMs": 59260,
+  "startMs": 58840,
+  "endMs": 58960,
   "timestampMs": null,
   "confidence": 0.754313
  },
  {
   "text": " tem",
-  "startMs": 59160,
-  "endMs": 59260,
+  "startMs": 59000,
+  "endMs": 59080,
   "timestampMs": null,
   "confidence": 0.88815
  },
  {
   "text": " também",
-  "startMs": 59160,
-  "endMs": 59260,
+  "startMs": 59100,
+  "endMs": 59240,
   "timestampMs": null,
   "confidence": 0.664363
  },
  {
   "text": " os",
-  "startMs": 59160,
+  "startMs": 59260,
   "endMs": 59320,
   "timestampMs": null,
   "confidence": 0.16154
@@ -2149,8 +2149,15 @@
   "confidence": 0.98426
  },
  {
-  "text": " adicionais",
+  "text": " adicionar",
   "startMs": 100320,
+  "endMs": 100700,
+  "timestampMs": null,
+  "confidence": 0.96346
+ },
+ {
+  "text": " isso",
+  "startMs": 100700,
   "endMs": 101000,
   "timestampMs": null,
   "confidence": 0.96346
