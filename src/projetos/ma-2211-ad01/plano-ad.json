@@ -4,7 +4,9 @@
  "_avisos": [
   "Repetição suspeita 53.86-59.72 s do ads-literal = 'ácido hialurônico' dito 2 vezes porque a copy repete (lista dos ativos + frase seguinte): não é tomada errada, mantido.",
   "A criadora não mostrou o comprimido branco (item 5 da ficha) nem o frasco: o B-roll do frasco Rejuvex Ultra cobre 'essa cápsula aqui' e o nome/CTA.",
-  "'retenção de água' fica: o roteiro deste AD não manda mutar."
+  "'retenção de água' fica: o roteiro deste AD não manda mutar.",
+  "manter [0.72, 1.3]: protege o onset do 'B' de 'Bigode' (voz começa em 0.80 s no bruto; o 1º render abria já em 0.9 s, portão avisou 'fala começa em 0.00 s').",
+  "Transcrição retemporizada pela energia + whisper-janela (backup transcricao-antes-retempo.json = transcricao-orig.json): 14.3-15.7 (E eu vou dizer pra vocês), 46.2-50.4 (pra fora / E o segredo é essa cápsula aqui, ó: whisper adiantado ~1 s, pausa real 47.05-47.9), 65.4-67.1 (Já o resveratrol...), 101.2-102.2 (In. Ele é um). Nenhuma palavra apagada."
  ],
  "_pendenciasUsuario": [],
  "split": [],
@@ -28,5 +30,11 @@
  "estiloLegenda": "vermelho",
  "cortar": [],
  "rostoY": 877,
- "olhosY": 811
+ "olhosY": 811,
+ "manter": [
+  [
+   0.72,
+   1.3
+  ]
+ ]
 }
