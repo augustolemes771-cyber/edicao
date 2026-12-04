@@ -3,7 +3,9 @@
  "_copy": "Quem tem gordura no fígado bate as botas cedo, e eu, como especialista, vou te dizer o que você pode fazer para mudar isso. Bom, você pode se perguntar “Mas eu não sei se eu tenho gordura no fígado”. Vamos ver? Você tem aquela pancinha que não sai com nada? Provavelmente você tem. Se quando você peida ninguém aguenta ficar perto de você, isso é um sinal. Se você tem aquelas manchas escuras aqui no pescoço, virilhas e axilas, tem que ficar atento, porque isso é sinal de resistência insulínica. “Ai, mas eu fui no médico, deu lá a gordura no fígado, a esteatose hepática, e ele falou que era para mudar somente a alimentação e fazer exercício físico.” Tá corretíssimo. Mas tem uma coisa que você pode fazer além disso, que é usar uma suplementação. Vou te mostrar algo que pode te ajudar. E eu tô falando do NAC, a N-Acetil Cisteína. Ela é a precursora da glutationa, um dos maiores e mais importantes antioxidantes do nosso organismo, e quando o fígado melhora de verdade, aquela pancinha persistente vai embora junto. Por isso ele está sendo tão estudado ultimamente para a gordura no fígado. Se no caso seu médico não te passou, ele pode estar desatualizado. Porque é um suplemento super fácil de achar, super acessível, que você pode tomar por no mínimo uns 3 meses. Uma cápsula por dia já faz uma grande diferença. E sabe o que eu achei? O NAC original aqui no link abaixo. Sim, gente, a Always Fit, a marca oficial, disponível com procedência verificada, a preço de fábrica. Então corre e aproveita, que eu não sei até quando vai estar disponível.",
  "_avisos": [
   "EDITOR pede 'sem tela dividida' e, na linha do produto, 'B-roll do produto aqui, tela dividida': B-roll feito no padrão (produto modo topo), que é o padrão do AD sem produto (regra 4); nenhum split de clipe/ref.",
-  "mudosBruto medidos por energia + whisper-janela em janelinhas: gordura 1.16-1.52, 12.25-12.52, 39.17-39.62, 75.58-75.96."
+  "mudosBruto medidos por energia + whisper-janela em janelinhas: gordura 1.16-1.52, 12.25-12.52, 39.17-39.62, 75.58-75.96.",
+  "manter 75.24-75.58: 'pra' fraco (~50 dB) antes de 'gordura' muta; o corte de pausas tirava e ficava 'ultimamente, [mudo] no fígado'.",
+  "Portão reprova audio-buraco nos 4 mudos de 'gordura' (silêncio digital pedido pelo roteiro 'Muta a palavra gordura'): não é emenda."
  ],
  "split": [],
  "fotos": [],
@@ -47,5 +49,11 @@
    75.96
   ]
  ],
- "_pendenciasUsuario": []
+ "_pendenciasUsuario": [],
+ "manter": [
+  [
+   75.24,
+   75.58
+  ]
+ ]
 }
