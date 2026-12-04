@@ -4,8 +4,18 @@
  "split": [],
  "fotos": [],
  "produto": [
-  {"de": 75.88, "ate": 83.5, "img": ".painel/mcf/ref/rejuvex-ultra-drive.jpg", "modo": "topo"},
-  {"de": 119.96, "ate": 130.0, "img": ".painel/mcf/ref/rejuvex-ultra-drive.jpg", "modo": "topo"}
+  {
+   "de": 75.88,
+   "ate": 83.5,
+   "img": ".painel/mcf/ref/rejuvex-ultra-drive.jpg",
+   "modo": "topo"
+  },
+  {
+   "de": 119.96,
+   "ate": 130.0,
+   "img": ".painel/mcf/ref/rejuvex-ultra-drive.jpg",
+   "modo": "topo"
+  }
  ],
  "headline": null,
  "legenda": "meio",
@@ -34,5 +44,7 @@
    "pergunta": "Aceita sem 'Vou explicar'? [aceito] [pedir regravação]",
    "bloqueia": false
   }
- ]
+ ],
+ "rostoY": 978,
+ "olhosY": 897
 }
