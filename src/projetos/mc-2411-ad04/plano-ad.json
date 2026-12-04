@@ -1,0 +1,44 @@
+{
+ "_formato": "tela-cheia-alternada como gravado: a criadora gravou a conversa inteira num take só, andando no parque, mesma roupa (top preto); a troca de personagem é só virar o rosto/olhar para o lado. Sem takes separados para alternar: tela cheia, sem duplas-lado, sem espelhar.",
+ "_roteiro": "Maria Clara: 24/11 AD 04 - Magnésio 3 em 1 Covitta (não mostra o produto em nenhuma parte: B-roll do produto em tela dividida no topo na apresentação do suplemento e no CTA até o fim); 2 personagens como gravado (um take só); sem headline (o roteiro não pede); seta do CTA até o fim (padrão).",
+ "_copy": "Seu magnésio te deixa mal? Não. Ah, bom, eu ouvi dizer que o magnésio deixa muita gente com o estômago ruim, solta o intestino e tal. Parece que eu tô assim? Magnésio quelato, dimalato e treonato. Ok, mas com certeza não faz diferença, né? Você toma, toma e não sente nada, certo? Não, porque eu não tomo uma forma só. Tem gente que toma só aquele magnésio comum e fica anos sem perceber nada. Eu uso há um tempo e, como tomo treonato e dimalato, nunca fiquei na mesma. Cansaço, sono ruim desapareceram. Então deixa eu adivinhar, você toma um frasco de cada pra tentar cobrir todas as formas? Não é um frasco de cada. É um só. E na verdade eu tomaria até mais pois esse suplemento sensacional. É um suplemento 3 em 1 da Covitta. Fórmula premium, ingredientes selecionados e produzido com rigor de qualidade. Esse suplemento tem três formas de magnésio num frasco só, pra quem tem a rotina puxada. Então é ainda mais útil pra quem vive cansado e dorme mal, mas sinceramente qualquer adulto pode tomar. São três formas de magnésio em doses pensadas pra caber numa rotina simples, e você não precisa ficar comprando um monte de frasco. Então eu vou deixar o link aqui abaixo pra você, porque sei que você quer conferir.",
+ "_avisos": [
+  "ads-literal: 2 REPETIÇÕES SUSPEITAS (46,70-53,03 'um frasco de cada... Não, é um frasco de cada'; 76,32-80,93 'pra quem... pra quem') são frases da copy, não regravação: nada cortado. Transcrição sem tomada errada.",
+  "'Então adivinha, deixa eu adivinhar' (44,15-45,9 s) é fala corrida, sem pausa entre 'adivinha' e 'deixa' (0,05 s pela energia): não é tomada errada e não há onde cortar sem cortar palavra; mantido.",
+  "F5/duplas: o EDITOR pede 2 personagens em takes diferentes com roupas diferentes, mas o bruto é um take só (mesma roupa); editado como gravado em tela cheia, desvio registrado em _pendenciasUsuario."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "2 personagens em takes diferentes com roupas diferentes (conversa consigo mesma, como a ref) e Avatar 2 colocando 3 comprimidos num pote pequeno de vidro",
+   "temos": "um take só, andando no parque, com a mesma roupa; a troca de personagem é só virar o rosto; sem a cena dos comprimidos no pote e sem o produto",
+   "fez": "editado como gravado em tela cheia (sem espelhar nem dividir), B-roll do produto em tela dividida na apresentação do suplemento e no CTA",
+   "pergunta": "Pode postar assim ou a criadora regrava com takes/roupas separados e a cena do pote? [postar assim] [pedir regravação]",
+   "bloqueia": false
+  }
+ ],
+ "split": [],
+ "fotos": [],
+ "produto": [
+  {
+   "de": 61.0,
+   "ate": 70.6,
+   "img": ".painel/mcf/ref/covitta-magnesio.jpg",
+   "modo": "topo"
+  },
+  {
+   "de": 97.7,
+   "ate": 104.7,
+   "img": ".painel/mcf/ref/covitta-magnesio.jpg",
+   "modo": "topo"
+  }
+ ],
+ "fundo": [],
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "cortar": [],
+ "manter": [],
+ "rostoY": 1044,
+ "olhosY": 948
+}
