@@ -1,0 +1,45 @@
+{
+ "_roteiro": "Maria Clara: 24/11 AD 03 - Fit Hair (Always Fit) (não mostra o produto: B-roll fit-hair.jpg em tela dividida na parte 'E é justamente por isso que eu tomo esse aqui... Always Fit' e no CTA até o fim); '2 personagens' da ref ssstik.io_1795437802040, mas a criadora gravou tudo numa tomada só, sozinha, no centro, sem mudar de lado (0-2,1 s pergunta segurando algo pequeno nos dedos; 2,1 s em diante resposta com cápsula BRANCA) -> sem duplas-lado, como gravado; sem headline (a seção não pede); seta do CTA até o fim",
+ "_copy": "Copy: Eu tomo biotina e você? Eu tomo o Fit Hair, com 6 ativos essenciais numa cápsula só. E qual a diferença? Vou explicar. Ele reúne ferro, zinco, cobre, cisteína, biotina e B12 metilada, os nutrientes que o seu cabelo precisa de dentro pra fora.\u000b Isso não é só pra quem toma biotina e não vê resultado. Se você passa ampola, máscara e shampoo e o cabelo continua indo pro ralo do mesmo jeito, é falta de nutrição completa.\u000b Cabelo não depende só de biotina, depende de várias peças trabalhando juntas. O ferro participa do transporte de oxigênio até a raiz. O zinco apoia a firmeza do fio. A cisteína é o aminoácido que forma a fibra do cabelo, ou seja, a matéria-prima. E a B12 metilada é a forma ativa, que o corpo aproveita melhor.\u000b O Fit Hair auxilia a nutrição do fio, apoia cabelo, pele e unhas, e ainda traz vitamina C, vitamina E e o complexo B completo.\u000b Mas o problema é que, se você for comprar cada ativo separado, vai ficar muito caro e vai ter que tomar pote por pote, cápsula o dia inteiro. E é justamente por isso que eu tomo esse aqui. Tudo junto, sem enrolação e sem fórmula complicada.\u000b E ainda por cima é prático: Ele é da Always Fit, uma marca bem avaliada, com vários depoimentos de quem já comprou, e o produto segue as normas da Anvisa.\u000b O único problema é que ele está tão viralizado que o estoque não está dando conta. Mas, se o link ainda estiver aparecendo aqui embaixo pra você, significa que ainda restam algumas unidades.",
+ "_avisos": [
+  "F5/duplas: formato detectado 'duplas', mas há um lado só: a Maria Clara fez pergunta ('Eu tomo biotina. E você?') e resposta emendadas, no centro, sem trocar de lado (como no aprendizado 92, 02/12). Sem 2 lados gravados não há duplas-lado; editado em tela cheia como gravado, sem espelhar nem inventar segundo lado.",
+  "REPETIÇÃO SUSPEITA 76,30-84,62 s do ads-literal = falso positivo: 'tipo assim' dito 2 vezes em frases diferentes; whisper-janela 75-86 s mostra fala contínua sem recomeço.",
+  "REPETIÇÃO SUSPEITA 111,56-114,14 s = falso positivo: 'eu compro todos os produtos só dessa marca. E os produtos seguem as normas da Anvisa' (whisper-janela 108-116 s), sem recomeço.",
+  "B-roll: só na parte que o roteiro marca ('Se tiver o produto, mostra ele nessa parte' = 'E é justamente por isso que eu tomo esse aqui... Ele é da Always Fit', 90,4-104,2 s) e no CTA ('Mas, se o link...' até o fim, padrão). Não pus na 1ª menção (2-9 s) porque o roteiro pede ali a criadora com o comprimido na mão.",
+  "A ref não pede headline nesta seção: sem headline (regra 1).",
+  "Falas fora da copy mantidas (improviso da criadora, sem tomada errada): 'amiga', 'Exatamente.', 'Tipo assim, ele é perfeito', 'Então, não compensa', 'que a gente sabe o que mais tem', 'Inclusive, eu compro todos os produtos só dessa marca', 'Agora, presta atenção', 'ó'."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "Duplas como a ref: avatar 1 à direita com comprimido BRANCO pergunta, avatar 2 à esquerda com comprimido NÃO branco responde, lado a lado",
+   "temos": "Uma tomada só, Maria Clara sozinha no centro: pergunta segurando algo pequeno (não se vê comprimido branco) e responde mostrando uma cápsula BRANCA (cores invertidas em relação ao roteiro); não há segundo lado gravado",
+   "fez": "Tela cheia como gravado (sem duplas-lado, sem espelhar)",
+   "pergunta": "Fica assim em tela cheia ou pede para a criadora regravar o gancho em dois lados? [fica assim] [pedir regravação do gancho]",
+   "bloqueia": false
+  }
+ ],
+ "split": [],
+ "fotos": [],
+ "produto": [
+  {
+   "de": 90.38,
+   "ate": 104.2,
+   "img": ".painel/mcf/ref/fit-hair.jpg",
+   "modo": "topo"
+  },
+  {
+   "de": 124.08,
+   "ate": 132.9,
+   "img": ".painel/mcf/ref/fit-hair.jpg",
+   "modo": "topo"
+  }
+ ],
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "cortar": [],
+ "manter": [],
+ "rostoY": 1002,
+ "olhosY": 925
+}
