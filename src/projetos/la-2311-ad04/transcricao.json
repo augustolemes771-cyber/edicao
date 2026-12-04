@@ -42,22 +42,29 @@
   "confidence": 0.999689
  },
  {
-  "text": " Bom,",
-  "startMs": 2930,
-  "endMs": 3240,
+  "text": " Ah,",
+  "startMs": 4100,
+  "endMs": 4220,
+  "timestampMs": null,
+  "confidence": 0.9
+ },
+ {
+  "text": " bom,",
+  "startMs": 4220,
+  "endMs": 4400,
   "timestampMs": null,
   "confidence": 0.970665
  },
  {
   "text": " eu",
-  "startMs": 3240,
-  "endMs": 4400,
+  "startMs": 4420,
+  "endMs": 4600,
   "timestampMs": null,
   "confidence": 0.998993
  },
  {
   "text": " ouvi",
-  "startMs": 4400,
+  "startMs": 4600,
   "endMs": 4680,
   "timestampMs": null,
   "confidence": 0.997961
@@ -100,7 +107,7 @@
  {
   "text": " gente",
   "startMs": 6710,
-  "endMs": 7420,
+  "endMs": 7375,
   "timestampMs": null,
   "confidence": 0.999125
  },
@@ -113,7 +120,7 @@
  },
  {
   "text": " estômago",
-  "startMs": 7560,
+  "startMs": 7625,
   "endMs": 8070,
   "timestampMs": null,
   "confidence": 0.902025
@@ -128,7 +135,7 @@
  {
   "text": " Solta",
   "startMs": 8440,
-  "endMs": 8910,
+  "endMs": 8600,
   "timestampMs": null,
   "confidence": 0.992477
  },
@@ -141,14 +148,14 @@
  },
  {
   "text": " intestino",
-  "startMs": 9010,
-  "endMs": 9830,
+  "startMs": 9000,
+  "endMs": 9625,
   "timestampMs": null,
   "confidence": 0.999222
  },
  {
   "text": " e",
-  "startMs": 9830,
+  "startMs": 9825,
   "endMs": 9930,
   "timestampMs": null,
   "confidence": 0.9998
@@ -163,13 +170,13 @@
  {
   "text": " Parece",
   "startMs": 10500,
-  "endMs": 11460,
+  "endMs": 10675,
   "timestampMs": null,
   "confidence": 0.999838
  },
  {
   "text": " que",
-  "startMs": 11460,
+  "startMs": 11475,
   "endMs": 11690,
   "timestampMs": null,
   "confidence": 0.999954
@@ -203,25 +210,11 @@
   "confidence": 0.982375
  },
  {
-  "text": " que",
+  "text": " quelato,",
   "startMs": 13400,
-  "endMs": 13590,
-  "timestampMs": null,
-  "confidence": 0.417045
- },
- {
-  "text": " é",
-  "startMs": 13590,
-  "endMs": 13740,
-  "timestampMs": null,
-  "confidence": 0.98445
- },
- {
-  "text": " lato,",
-  "startMs": 13740,
   "endMs": 14150,
   "timestampMs": null,
-  "confidence": 0.797215
+  "confidence": 0.417045
  },
  {
   "text": " dimalato",
@@ -253,7 +246,7 @@
  },
  {
   "text": " mas",
-  "startMs": 15900,
+  "startMs": 16650,
   "endMs": 16730,
   "timestampMs": null,
   "confidence": 0.99996
@@ -366,7 +359,7 @@
  {
   "text": " porque",
   "startMs": 23110,
-  "endMs": 23570,
+  "endMs": 23450,
   "timestampMs": null,
   "confidence": 0.999802
  },
@@ -415,13 +408,13 @@
  {
   "text": " Tem",
   "startMs": 25460,
-  "endMs": 25640,
+  "endMs": 25575,
   "timestampMs": null,
   "confidence": 0.998883
  },
  {
   "text": " gente",
-  "startMs": 25640,
+  "startMs": 25750,
   "endMs": 25950,
   "timestampMs": null,
   "confidence": 0.999941
@@ -576,13 +569,13 @@
  {
   "text": " nunca",
   "startMs": 32920,
-  "endMs": 33040,
+  "endMs": 33000,
   "timestampMs": null,
   "confidence": 0.999811
  },
  {
   "text": " fiquei",
-  "startMs": 33040,
+  "startMs": 33150,
   "endMs": 33430,
   "timestampMs": null,
   "confidence": 0.999703
@@ -611,13 +604,13 @@
  {
   "text": " sono",
   "startMs": 34920,
-  "endMs": 35210,
+  "endMs": 35199,
   "timestampMs": null,
   "confidence": 0.997746
  },
  {
   "text": " ruim,",
-  "startMs": 35210,
+  "startMs": 35375,
   "endMs": 35660,
   "timestampMs": null,
   "confidence": 0.999699
@@ -660,13 +653,13 @@
  {
   "text": " Você",
   "startMs": 39170,
-  "endMs": 39680,
+  "endMs": 39300,
   "timestampMs": null,
   "confidence": 0.999876
  },
  {
   "text": " toma",
-  "startMs": 39680,
+  "startMs": 39675,
   "endMs": 39970,
   "timestampMs": null,
   "confidence": 0.998567
@@ -744,7 +737,7 @@
  {
   "text": " Não",
   "startMs": 43190,
-  "endMs": 43540,
+  "endMs": 43400,
   "timestampMs": null,
   "confidence": 0.999968
  },
@@ -814,13 +807,13 @@
  {
   "text": " na",
   "startMs": 46070,
-  "endMs": 46230,
+  "endMs": 46199,
   "timestampMs": null,
   "confidence": 0.990227
  },
  {
   "text": " verdade",
-  "startMs": 46230,
+  "startMs": 47200,
   "endMs": 47580,
   "timestampMs": null,
   "confidence": 0.99999
@@ -856,7 +849,7 @@
  {
   "text": " pois",
   "startMs": 49100,
-  "endMs": 49530,
+  "endMs": 49500,
   "timestampMs": null,
   "confidence": 0.992138
  },
@@ -869,7 +862,7 @@
  },
  {
   "text": " suplemento",
-  "startMs": 49740,
+  "startMs": 49775,
   "endMs": 50520,
   "timestampMs": null,
   "confidence": 0.999981
@@ -891,7 +884,7 @@
  {
   "text": " É",
   "startMs": 51830,
-  "endMs": 51980,
+  "endMs": 51925,
   "timestampMs": null,
   "confidence": 0.999811
  },
@@ -904,7 +897,7 @@
  },
  {
   "text": " suplemento",
-  "startMs": 52130,
+  "startMs": 52175,
   "endMs": 52880,
   "timestampMs": null,
   "confidence": 0.999983
@@ -975,13 +968,13 @@
  {
   "text": " e",
   "startMs": 56810,
-  "endMs": 57080,
+  "endMs": 56900,
   "timestampMs": null,
   "confidence": 0.999897
  },
  {
   "text": " produzido",
-  "startMs": 57080,
+  "startMs": 57125,
   "endMs": 57430,
   "timestampMs": null,
   "confidence": 0.999966
@@ -1080,7 +1073,7 @@
  {
   "text": " só,",
   "startMs": 62700,
-  "endMs": 63170,
+  "endMs": 63099,
   "timestampMs": null,
   "confidence": 0.99979
  },
@@ -1115,13 +1108,13 @@
  {
   "text": " puxada.",
   "startMs": 64190,
-  "endMs": 64810,
+  "endMs": 64825,
   "timestampMs": null,
   "confidence": 0.998671
  },
  {
   "text": " Então",
-  "startMs": 64810,
+  "startMs": 65125,
   "endMs": 65240,
   "timestampMs": null,
   "confidence": 0.999941
@@ -1206,13 +1199,13 @@
  {
   "text": " Mas",
   "startMs": 68660,
-  "endMs": 68860,
+  "endMs": 68800,
   "timestampMs": null,
   "confidence": 0.999872
  },
  {
   "text": " sinceramente,",
-  "startMs": 68860,
+  "startMs": 68975,
   "endMs": 69800,
   "timestampMs": null,
   "confidence": 0.978437
@@ -1248,7 +1241,7 @@
  {
   "text": " São",
   "startMs": 71590,
-  "endMs": 71860,
+  "endMs": 71700,
   "timestampMs": null,
   "confidence": 0.999931
  },
@@ -1332,7 +1325,7 @@
  {
   "text": " simples.",
   "startMs": 75450,
-  "endMs": 75980,
+  "endMs": 75950,
   "timestampMs": null,
   "confidence": 0.999962
  },
@@ -1345,7 +1338,7 @@
  },
  {
   "text": " você",
-  "startMs": 76050,
+  "startMs": 76325,
   "endMs": 76410,
   "timestampMs": null,
   "confidence": 0.999987
@@ -1402,7 +1395,7 @@
  {
   "text": " frasco.",
   "startMs": 78840,
-  "endMs": 79530,
+  "endMs": 79500,
   "timestampMs": null,
   "confidence": 0.999533
  },
@@ -1415,7 +1408,7 @@
  },
  {
   "text": " eu",
-  "startMs": 80350,
+  "startMs": 80325,
   "endMs": 80480,
   "timestampMs": null,
   "confidence": 0.987603
@@ -1514,7 +1507,7 @@
  {
   "text": " conferir.",
   "startMs": 84320,
-  "endMs": 85030,
+  "endMs": 85024,
   "timestampMs": null,
   "confidence": 0.999619
  }
