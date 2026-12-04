@@ -7,7 +7,8 @@
   "B-roll: imagem do frasco .painel/mcf/ref/alivo-life.png (marcas.json), copiada para public/projetos/ma-2211-ad04/alivo-life.png.",
   "Transcrição retemporizada (texto igual, só tempos): o Whisper original estava até ~2 s fora (52 palavras começando em silêncio; 45 'palavras mantidas sem áudio' no --so-cortes). Tempos tirados de uma transcrição COM_VAD=1 (transcricao-vad.json; bruto sem tomada errada) alinhada palavra a palavra, palavras ainda em silêncio puxadas para o início da voz pela energia e trechos 18-31 s e 153-157 s acertados à mão pela energia. Antes em transcricao-antes-retempo.json; original do Whisper em transcricao-orig.json.",
   "manter em trechos curtos de fala BAIXA (-40 a -33 dB) que o silencios.json (limiar fala - 13 dB) marcava como pausa: a criadora fala longe da câmera/abaixada na demonstração e solta palavras fracas ('Olha aqui' 20,3 s, 'o' 37,4 s, 'como' 130,6 s, 'você' 110,9 s, 'E eu' 88,6-89,3 s, sopro do S de 'Seus' 112,8 s etc.). Sem isso o corte de pausas comia essas palavras (11 'palavras mantidas sem áudio' no --so-cortes).",
-  "'por semanas. E semanas, e semanas, e semanas' (133,2-136,2 s): a criadora diz 'semanas' 4 vezes numa tomada só, sem pausa; a copy tem 3 ('semanas e semanas e semanas') e o portão reprovou frase-repetida. cortar [135.33, 135.91] (um 'e semanas' do meio, emendado nos vales de energia -36/-35 dB; testado com whisper-janela na emenda: 'por semanas e semanas e semanas pra mim'). semRegravacao: true porque a detecção automática cortava 'E semanas,' em 133,98-134,68 sem vale de energia, e o bruto não tem outra tomada errada."
+  "'por semanas. E semanas, e semanas, e semanas' (133,2-136,2 s): a criadora diz 'semanas' 4 vezes numa tomada só, sem pausa; a copy tem 3 ('semanas e semanas e semanas') e o portão reprovou frase-repetida. cortar [135.33, 135.91] (um 'e semanas' do meio, emendado nos vales de energia -36/-35 dB; testado com whisper-janela na emenda: 'por semanas e semanas e semanas pra mim'). semRegravacao: true porque a detecção automática cortava 'E semanas,' em 133,98-134,68 sem vale de energia, e o bruto não tem outra tomada errada.",
+  "Tela dividida: rosto-topo.py mediu olhosY 721 (média), mas os olhos variam muito entre os 4 B-rolls (bruto: ~580 px em 31 s, 420-620 px em 70-82 s, ~830 px sentada em 157-175 s). Com 721 a legenda da emenda tampava o rosto em 70-75 s (portão: legenda-tampa-rosto); olhosY 530 (recorte em y=230) deixa o rosto abaixo da legenda em 70-82 s e o queixo dentro do quadro no fim."
  ],
  "_pendenciasUsuario": [],
  "cortar": [
@@ -171,5 +172,5 @@
   ]
  ],
  "rostoY": 760,
- "olhosY": 721
+ "olhosY": 530
 }
