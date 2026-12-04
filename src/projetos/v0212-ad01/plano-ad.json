@@ -5,7 +5,8 @@
   "Fotos: tamanho igual ao da ref (medido no quadro da ref 576x1024 x 1,875), mas POSIÇÃO trocada para a metade de baixo: nas posições da ref (topo) as fotos 1 e 2 tampavam o rosto/óculos da Vanessa, que fica no alto do quadro nos primeiros 7 s (queixo ~720-900 px). Cada foto fica 3 s (pedido do roteiro), então até 3 ficam juntas na tela; caixas escolhidas para não se sobreporem.",
   "Foto 4: o roteiro repete o link da Captura 170054 (ombro) para a 4a foto; a ref mostra na 4a frase ('e isso também é cortisol alto') outra imagem (barriga estufada). Usei a barriga recortada da ref (5,0 s). Ver _pendenciasUsuario.",
   "Repetição 'isso aqui, olha só. Isso aqui é o magnésio' (28,3-30,5 s) é a apresentação do produto na mão (copy: 'isso aqui, ó, o Magnésio'), não regravação: mantida.",
-  "Anáfora 'isso é cortisol alto' x4 é da copy: mantida."
+  "Anáfora 'isso é cortisol alto' x4 é da copy: mantida.",
+  "manter nas emendas onde o sopro da consoante inicial (S/F/J, energia > 4 kHz) ou um 'e' curto começava antes do trecho mantido: 7,05 'Sua', 11,6 'Seu', 15,63 'sente', 29,33 'só', 32,73, 48,26 'e no', 56,87 'sem', 62,02 'Foi', 72,65 'Gente', 79,77 'Se'."
  ],
  "_pendenciasUsuario": [
   {
@@ -19,15 +20,100 @@
  ],
  "split": [],
  "fotos": [
-  {"de": 0.45, "ate": 3.75, "img": "public/projetos/v0212-ad01/foto1.png", "modo": "canto", "box": [440, 1000, 580, 360]},
-  {"de": 1.6, "ate": 4.9, "img": "public/projetos/v0212-ad01/foto2.png", "modo": "canto", "box": [40, 1000, 426, 306]},
-  {"de": 3.2, "ate": 6.5, "img": "public/projetos/v0212-ad01/foto3.png", "modo": "canto", "box": [540, 1400, 446, 349]},
-  {"de": 4.64, "ate": 8.25, "img": "public/projetos/v0212-ad01/foto4.png", "modo": "canto", "box": [40, 1350, 379, 375]}
+  {
+   "de": 0.45,
+   "ate": 3.75,
+   "img": "public/projetos/v0212-ad01/foto1.png",
+   "modo": "canto",
+   "box": [
+    440,
+    1000,
+    580,
+    360
+   ]
+  },
+  {
+   "de": 1.6,
+   "ate": 4.9,
+   "img": "public/projetos/v0212-ad01/foto2.png",
+   "modo": "canto",
+   "box": [
+    40,
+    1000,
+    426,
+    306
+   ]
+  },
+  {
+   "de": 3.2,
+   "ate": 6.5,
+   "img": "public/projetos/v0212-ad01/foto3.png",
+   "modo": "canto",
+   "box": [
+    540,
+    1400,
+    446,
+    349
+   ]
+  },
+  {
+   "de": 4.64,
+   "ate": 8.25,
+   "img": "public/projetos/v0212-ad01/foto4.png",
+   "modo": "canto",
+   "box": [
+    40,
+    1350,
+    379,
+    375
+   ]
+  }
  ],
  "produto": [],
  "headline": null,
  "semLegenda": true,
  "estiloLegenda": "vermelho",
  "cortar": [],
- "manter": []
+ "manter": [
+  [
+   7.05,
+   7.16
+  ],
+  [
+   11.6,
+   11.7
+  ],
+  [
+   15.63,
+   15.7
+  ],
+  [
+   29.33,
+   29.4
+  ],
+  [
+   32.73,
+   32.8
+  ],
+  [
+   48.26,
+   48.37
+  ],
+  [
+   56.87,
+   57.0
+  ],
+  [
+   62.02,
+   62.13
+  ],
+  [
+   72.65,
+   72.73
+  ],
+  [
+   79.77,
+   79.86
+  ]
+ ]
 }
