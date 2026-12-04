@@ -1,0 +1,33 @@
+{
+ "_roteiro": "Vanessa: 02/12 AD 01 - Magnésio 3 em 1 Covitta (mostra o produto: sem B-roll); sem headline e sem legenda; 4 fotos (uma por 'isso é cortisol alto'), tamanho da ref, 3 s cada; seta até o fim",
+ "_copy": "Isso é cortisol alto, isso é cortisol alto, isso é cortisol alto, e isso também é cortisol alto. Sua boca tá podre, acordando às 3 com aquela vontade de fazer xixi, cabelo caindo, zumbido no ouvido, dor no ombro, acordar às 3, sente cansaço mesmo dormindo muito, aquela vontade de comer açúcar à noite e aquela sensação de estar sempre estufada. Olha, eu tive tudo isso por muito tempo sem perceber, quando uma nutricionista me indicou isso aqui, ó, o Magnésio 3 em 1 da Covitta, que eu comecei a prestar mais atenção na minha rotina, viu? Ele reúne 3 formas de magnésio, Treonato, Dimalato e Quelato, em uma única fórmula, num frasco com 60 cápsulas. O magnésio auxilia no metabolismo energético e no funcionamento normal do sistema nervoso. O problema é comprar cada tipo de magnésio separado. Eu gastava um dinheirão todo mês, sem falar, né, que tinha que ficar com vários potes e tomando um monte de cápsula de marcas diferentes. Foi aí que essa nutricionista me explicou que eu poderia encontrar essas 3 formas reunidas em uma única fórmula, com ingredientes selecionados e cápsulas de fácil consumo. Gente, ele é um suplemento, tá? Não é medicamento não. E ele tá com uma oferta super especial somente hoje. Se o link aparecer aqui embaixo, ó, aproveita e confere o preço disponível.",
+ "_avisos": [
+  "Fotos: tamanho igual ao da ref (medido no quadro da ref 576x1024 x 1,875), mas POSIÇÃO trocada para a metade de baixo: nas posições da ref (topo) as fotos 1 e 2 tampavam o rosto/óculos da Vanessa, que fica no alto do quadro nos primeiros 7 s (queixo ~720-900 px). Cada foto fica 3 s (pedido do roteiro), então até 3 ficam juntas na tela; caixas escolhidas para não se sobreporem.",
+  "Foto 4: o roteiro repete o link da Captura 170054 (ombro) para a 4a foto; a ref mostra na 4a frase ('e isso também é cortisol alto') outra imagem (barriga estufada). Usei a barriga recortada da ref (5,0 s). Ver _pendenciasUsuario.",
+  "Repetição 'isso aqui, olha só. Isso aqui é o magnésio' (28,3-30,5 s) é a apresentação do produto na mão (copy: 'isso aqui, ó, o Magnésio'), não regravação: mantida.",
+  "Anáfora 'isso é cortisol alto' x4 é da copy: mantida."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "4a foto = link da 'Captura de tela 2026-12-02 170054.png' (mesmo link da 3a foto, ombro)",
+   "temos": "a ref mostra na 4a frase uma foto de barriga estufada",
+   "fez": "usei a barriga recortada da ref na 4a foto",
+   "pergunta": "A 4a foto deve ser a barriga da ref ou repetir a do ombro? [manter barriga da ref] [repetir ombro]",
+   "bloqueia": false
+  }
+ ],
+ "split": [],
+ "fotos": [
+  {"de": 0.45, "ate": 3.75, "img": "public/projetos/v0212-ad01/foto1.png", "modo": "canto", "box": [440, 1000, 580, 360]},
+  {"de": 1.6, "ate": 4.9, "img": "public/projetos/v0212-ad01/foto2.png", "modo": "canto", "box": [40, 1000, 426, 306]},
+  {"de": 3.2, "ate": 6.5, "img": "public/projetos/v0212-ad01/foto3.png", "modo": "canto", "box": [540, 1400, 446, 349]},
+  {"de": 4.64, "ate": 8.25, "img": "public/projetos/v0212-ad01/foto4.png", "modo": "canto", "box": [40, 1350, 379, 375]}
+ ],
+ "produto": [],
+ "headline": null,
+ "semLegenda": true,
+ "estiloLegenda": "vermelho",
+ "cortar": [],
+ "manter": []
+}
