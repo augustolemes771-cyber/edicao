@@ -11,6 +11,17 @@
  "_avisos": [
   "Repetições suspeitas do ads-literal (0.48-3.89 'Eu tomo... / Eu tomo...', 30.99-32.94 'falta de cuidado. É falta de', 39.58-45.22 'a pele perde... a pele fica mole') são frases paralelas da copy: mantidas.",
   "Duplas: as duas pessoas foram gravadas lado a lado no mesmo plano (0-~9 s); formato 'duplas' detectado por palavra-chave não precisa de duplas-lado.",
-  "'Adquira o seu.' no fim (97.4 s) foi falado pela criadora e não está na copy: mantido como CTA dela."
+  "'Adquira o seu.' no fim (97.4 s) foi falado pela criadora e não está na copy: mantido como CTA dela.",
+  "Retemporizei pela energia as palavras 0-6.3 s (Whisper adiantado até 0,4 s, 'Eu tomo o' com duração zero) e 'assim ou a pele' 26.1-27.45 s; transcricao-orig.json guardado."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "Avatar 1 (direita) com comprimido NÃO branco; avatar 2 (esquerda) com comprimido branco",
+   "temos": "as duas seguram cápsula branca/clara no gancho (0-9 s)",
+   "fez": "usado como gravado (cor do comprimido não se corrige na edição)",
+   "pergunta": "Aceita assim? [aceito] [pedir regravação do gancho à criadora]",
+   "bloqueia": false
+  }
  ]
 }
