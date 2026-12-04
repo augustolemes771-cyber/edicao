@@ -23,6 +23,7 @@ no relatório. Texto em português. Datas entre parênteses = quando o usuário 
 10. **Efeito sonoro da ref sem pausa gravada**: o som roda JUNTO com a fala, misturado por baixo (volume ~0,3), a partir do fim da frase do gancho; nunca abrir pausa com quadro parado ou câmera lenta; o recorte do som não pode trazer a voz do criador da ref (02/12).
 11. **"2 personagens" no roteiro ≠ duplas-lado automático**: 2 lados gravados → duplas-lado; "tela cheia/takes diferentes" → trims em tela cheia; um lado só gravado → como gravado + pendência (01/12, 02/12).
 12. **Pendências para o usuário**: material que não permite cumprir o roteiro (foto inexistente, segundo lado, pausa, áudio truncado, frase não gravada) vai em `"_pendenciasUsuario": [{"tipo": "foto-criadora|foto-produto|segundo-lado|pausa-som|audio-bruto|copy-nao-gravada|desvio-ref", "pediu", "temos", "fez", "pergunta": "... [opção A] [opção B]", "bloqueia": false}]` no plano-ad.json; trocar canto/tamanho não é pendência; o principal junta com `lote.py perguntas` (02/12).
+- (04/12) (lote 0412) Palavra mutada com piii: o mudo do Whisper cai na palavra VIZINHA (fe-2711-ad05: o bipe ficou em 'maior' e 'vilão' audível; o editor e o portão aprovaram, só o verificador pegou). Medir a palavra pela energia (pausa antes, vale depois) e conferir o final em janelas curtas dos dois lados do bipe; o Whisper 'completa' a palavra censurada pelo contexto, então janela que começa logo depois do bipe é a prova. O portão reprova audio-buraco nos mudos pedidos (fe-2711-ad01, 'gordura' 4x): justificado, --forcar.
 
 ## Passo a passo — AD simples (todo AD passa por aqui; Git Bash na raiz, `export PYTHONIOENCODING=utf8`)
 Checklist curto: brief + ficha → ads-literal → whisper-janela nas suspeitas → folha do bruto → plano → `--so-cortes` (AVISOs) → render pela fila → `conferir-ad.py --transcrever` + folha → relatório com o CHECKLIST.
@@ -49,6 +50,7 @@ Checklist curto: brief + ficha → ads-literal → whisper-janela nas suspeitas 
 - Última palavra comida pelo corte de pausas perto do fim do bruto: `manter [[fim_da_fala-0.3, fim_da_fala+0.7]]` (02/12).
 - VAD Silero (`COM_VAD=1 node scripts/transcrever.mjs ...` / `ads-literal.py --refazer --vad`) é experimental: melhora o tempo (al-1611-ad04 27% → 7% de palavras com erro > 0,4 s) mas engole tomadas repetidas; use só para retemporizar bruto SEM tomada errada (02/12).
 - `transcrever.mjs` lista `palavra suspeita de alucinação` (confiança < 0,2, < 0,2 s, dentro de pausa): confira e corte (02/12).
+- (04/12) (lote 0412) Fim do vídeo: palavra solta depois da última frase ('Começa!' em lo-0412-4) com o Whisper esticando a anterior fez o 'você' final sair cortado na vogal (portão só deu aviso rabo 0,00 s). Medir a última palavra pela energia, cortar só a sobra e manter o silêncio depois dela como rabo.
 
 ## Formatos especiais (cada bullet entra no brief-<p>.md só quando o formato é detectado; copie a solução, não reinvente)
 - **2 personagens em TELA CHEIA, takes alternados** (CORREÇÃO DO USUÁRIO 01/12, Fernanda 23/11 AD 04, ref ssstik.io_1795524574041)
@@ -76,6 +78,7 @@ Checklist curto: brief + ficha → ads-literal → whisper-janela nas suspeitas 
 - **Ronco/som na pausa** ("ronca assim?", "barulho do começo")
   - Pausa gravada: `entrada/lote2711/ronco.py <p>` mede a pausa; som com `sons` + `manter` (27/11).
   - Sem pausa gravada: regra 10 e seção "Com efeito sonoro" (som misturado por baixo da fala; nada de pausa congelada) (02/12).
+- (04/12) (lote 0412, entrada/lote0412) Dupla/2 personagens gravada JUNTA no mesmo quadro (Larissa 23/11 AD 01-04, Lívia 23/11 AD 01/03/04): não há duplas-lado; editar como gravado com F5 justificado em _avisos; lados ou takes diferentes da ref viram _pendenciasUsuario desvio-ref (nunca espelhar). O portão reprova frase-repetida falsa quando as duas falam a mesma frase ('Eu tomo a creatina...') ou a criadora repete uma muleta em frases diferentes ('e olha que eu'): conferir pelos quadros/whisper-janela e entregar com --forcar.
 
 ## Com clipe da ref (tela dividida / "coloca esse vídeo")
 - Tela dividida com clipe: `split` [{de, ate, video, inicio, loop, audio?}], só quando o roteiro pede ou a ref mostra (01/12).
@@ -107,6 +110,7 @@ Checklist curto: brief + ficha → ads-literal → whisper-janela nas suspeitas 
 - Headline "formato da ref ssstik.io_1789378895428" = caixa BRANCA no topo, texto PRETO caixa alta, Arial Bold ~62 px, box [24,170,1032,276]: gere `headline.png` com PIL e use `fotos` modo `canto` (02/12).
 - Com clipe da ref em cima, a headline não pode sumir antes do pedido (lo-2711-2) (02/12).
 - "Sem legenda" = `"semLegenda": true` (seta e B-roll continuam) (27/11).
+- (04/12) (lote 0412) PNG transparente (produto sem fundo, headline com emoji) não passa pelo montar-ads: render em -final-base.mp4 e sobrepor depois (out/<p>-sobrepor.py, lo-0212-7/lo-0212-5); remontar exige refazer a sobreposição. Fotos novas em .painel/mcf/ref: zencial-ghk*, nac-alwaysfit* (a antiga tinha sumido). Sem foto do Magnésio Active 7 da Revita Beauty.
 
 ## Entrega (só o principal)
 - Preparar o lote: `python scripts/lote.py tudo --lote <lote>` (listar, copiar, roteiros, preparar, casar, fotos, adiantar); o casar gera fichas, `brief-<p>.md`, `duplas.tsv` e avisa lição sem etiqueta no aprendizado.
