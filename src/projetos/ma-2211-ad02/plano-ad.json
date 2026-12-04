@@ -4,7 +4,8 @@
  "_avisos": [
   "REPETIÇÃO SUSPEITA 0.06-6.30 s do ads-literal = anáfora da copy ('Se o seu ... toma'), confirmada no whisper-janela 0-13 s: uma tomada só, nada cortado.",
   "manter [5.95-6.05] e [17.30-17.42]: sopro do S de 'Se o seu bigode'/'Se o seu cabelo' (medido por espectro, >95% de energia acima de 4 kHz em 6.00 e 17.36 s) ficava 0,02 s fora do trecho.",
-  "transcricao.json retemporizado (sem apagar palavra) pela energia/espectro + whisper-janela: 'Se o seu olho' 0.52, 'Se o seu bigode' 6.00, 'Se a sua' 11.86, 'Se o seu cabelo' 17.36, 'e retinol' 48.08, 'Ele é um suplemento' 49.64, 'Ele é da marca Life In' 59.04; o Whisper punha esses inícios em silêncio (legenda-relâmpago no 1º render)."
+  "transcricao.json retemporizado (sem apagar palavra) pela energia/espectro + whisper-janela: 'Se o seu olho' 0.52, 'Se o seu bigode' 6.00, 'Se a sua' 11.86, 'Se o seu cabelo' 17.36, 'e retinol' 48.08, 'Ele é um suplemento' 49.64, 'Ele é da marca Life In' 59.04; o Whisper punha esses inícios em silêncio (legenda-relâmpago no 1º render).",
+  "manter [83.30-84.10]: rabo do fim; a voz de 'acabe' vai até ~83,70 s pela energia (-48 dB em 83,68, -62 em 83,72) e o rabo automático parava em 83,71 (fim seco, apontado pelo verificador)."
  ],
  "produto": [
   {
@@ -32,6 +33,10 @@
   [
    17.3,
    17.42
+  ],
+  [
+   83.3,
+   84.1
   ]
  ],
  "rostoY": 845,
