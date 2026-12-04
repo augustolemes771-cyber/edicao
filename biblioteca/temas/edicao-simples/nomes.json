@@ -40,6 +40,7 @@
  {"re": "^(\\s*)men(or|u)(?=[.,]?$)", "por": "\\1Meno", "anterior": "(?i)composto", "exemplos": [["composto menor.", "composto Meno."], ["Composto menu", "Composto Meno"], ["é menor", "é menor"]]},
  {"re": "^(\\s*)menos(?=[.,]?$)", "por": "\\1meno", "anterior": "(?i)composto", "exemplos": [["composto menos", "composto meno"]]},
  {"re": "\\bSou?diers?\\b", "por": "Soldiers", "exemplos": [["Soudier", "Soldiers"], ["Sodiers", "Soldiers"], ["Soldiers", "Soldiers"]], "nota": "Sodiers: v2811-ad03 (02/12)"},
+ {"par": "^Soul [Gg]ears?(?=[.,!?]?$)", "por": "Soldiers", "exemplos": [["Soul Gears", "Soldiers"], ["Soul Gears.", "Soldiers."], ["Soul gente", "Soul gente"]], "nota": "li-2301-01 (04/12)"},
  {"par": "^([Oo])u?ro dispers", "por": "\\1rodispers", "exemplos": [["ouro dispersível,", "orodispersível,"], ["Oro dispersível", "Orodispersível"], ["ouro puro", "ouro puro"]], "nota": "antes era lookahead que nunca disparava: ficou \"ouro dispersível\" em 10 projetos (02/12)"},
  {"par": "^[Dd]e malato", "por": "dimalato", "exemplos": [["magnésio de malato,", "magnésio dimalato,"], ["de malato", "dimalato"]], "nota": "al-1611-ad03 (02/12): \"DE MALATO\" na legenda"},
  {"re": "\\bal[uú]r[oô]nico", "por": "hialurônico", "exemplos": [["ácido alurônico", "ácido hialurônico"], ["hialurônico", "hialurônico"]]},
