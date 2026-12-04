@@ -4,11 +4,12 @@
  "_copy": "Seu magnésio te deixa mal? Não. Ah, bom, eu ouvi dizer que o magnésio deixa muita gente com o estômago ruim, solta o intestino e tal. Parece que eu tô assim? Magnésio quelato, dimalato e treonato. Ok, mas com certeza não faz diferença, né? Você toma, toma e não sente nada, certo? Não, porque eu não tomo uma forma só. Tem gente que toma só aquele magnésio comum e fica anos sem perceber nada. Eu uso há um tempo e, como tomo treonato e dimalato, nunca fiquei na mesma. Cansaço, sono ruim desapareceram. Então deixa eu adivinhar, você toma um frasco de cada pra tentar cobrir todas as formas? Não é um frasco de cada. É um só. E na verdade eu tomaria até mais pois esse suplemento sensacional. É um suplemento 3 em 1 da Covitta. Fórmula premium, ingredientes selecionados e produzido com rigor de qualidade. Esse suplemento tem três formas de magnésio num frasco só, pra quem tem a rotina puxada. Então é ainda mais útil pra quem vive cansado e dorme mal, mas sinceramente qualquer adulto pode tomar. São três formas de magnésio em doses pensadas pra caber numa rotina simples, e você não precisa ficar comprando um monte de frasco. Então eu vou deixar o link aqui abaixo pra você, porque sei que você quer conferir.",
  "_avisos": [
   "ads-literal: 2 REPETIÇÕES SUSPEITAS (46,70-53,03 'um frasco de cada... Não, é um frasco de cada'; 76,32-80,93 'pra quem... pra quem') são frases da copy, não regravação: nada cortado. Transcrição sem tomada errada.",
-  "'Então adivinha, deixa eu adivinhar' (44,15-45,9 s) é fala corrida, sem pausa entre 'adivinha' e 'deixa' (0,05 s pela energia): não é tomada errada e não há onde cortar sem cortar palavra; mantido.",
+  "Tomada corrigida 'Então, adivinha. Deixa eu adivinhar': 'adivinha' (44,54-45,03 s pela energia, pausa 45,04-45,11) é recomeço da frase -> cortar [44,53-45,11], fica 'Então, deixa eu adivinhar' (apontado pelo verificador; transcrição retemporizada pela energia nesse trecho).",
   "F5/duplas: o EDITOR pede 2 personagens em takes diferentes com roupas diferentes, mas o bruto é um take só (mesma roupa); editado como gravado em tela cheia, desvio registrado em _pendenciasUsuario.",
   "Transcrição do Whisper adiantada até ~1,5 s (palavras em silêncio): retranscrita com COM_VAD=1 (bruto sem tomada errada) e começos/fins puxados para fora das pausas do silencios.json; 'Não? / Ah, bom, é porque' (3,0-4,85 s) e 'É um suplemento' (61,55-62,4 s) recolocados pela energia e whisper-janela começando depois da pausa; cópias em transcricao-whisper-inicial.json e transcricao-vad.json.",
   "manter nos sopros medidos pela energia acima de 3,5 kHz: 'Seu' (sopro desde 0,45 s; manter desde 0,25 s para o início não sair seco) e 'fica' (29,78 s); manter [103,5-104,74] = rabo até o fim do bruto depois de 'conferir' (voz até ~104,15 s), para a última palavra terminar inteira com folga.",
-  "39,18-39,52 s: 'Então' sussurrado (só energia aguda, ~-30 dB, fora da copy) entre 'mesma' e 'cansaço' sai inteiro no corte de pausas."
+  "'Então' antes de 'cansaço' (39,0-39,5 s, falado baixo, fora da copy) continua audível no final: é fala da criadora, não tomada errada; mantido.",
+  "produto[0] entra em 61,28 s (grupo 'É UM SUPLEMENTO'): em 61,0 s a legenda 'ELE É SENSACIONAL' caía sobre a boca na entrada da tela dividida (verificador)."
  ],
  "_pendenciasUsuario": [
   {
@@ -24,7 +25,7 @@
  "fotos": [],
  "produto": [
   {
-   "de": 61.0,
+   "de": 61.28,
    "ate": 70.6,
    "img": ".painel/mcf/ref/covitta-magnesio.jpg",
    "modo": "topo"
@@ -40,7 +41,12 @@
  "headline": null,
  "legenda": "meio",
  "estiloLegenda": "vermelho",
- "cortar": [],
+ "cortar": [
+  [
+   44.53,
+   45.11
+  ]
+ ],
  "manter": [
   [
    0.25,

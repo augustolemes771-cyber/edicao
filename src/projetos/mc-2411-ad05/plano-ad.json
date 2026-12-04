@@ -6,7 +6,8 @@
   "Ad-libs fora da copy mantidos (fala natural, não são regravação): 'Então, para que', 'tá?', 'Perfeita.', 'Muito bom.', 'sabe?', 'É isso mesmo, é uma delícia', 'só que tem que ser', 'e já clicava agora'.",
   "Retemporizado pela energia + whisper-janela: 'E ainda' 53,95-54,2 (falado baixo, protegido com manter 53,85-54,25), 'porque' 66,0-66,35 (manter 65,95-66,45), 'Eu, no seu lugar, não' 84,48-85,81 (Whisper adiantado ~1 s); 'Magrinha reta com pancinha' pela energia (Whisper colapsou em 1,0 s).",
   "Portão: legenda-falta em 0 s = fala do vídeo de fundo (ref, audio troca), que já traz a legenda queimada dele; regra de 17/11: sem a nossa legenda por cima. Rodado com --aviso legenda-falta.",
-  "manter 0-5,25: 0,15 s de respiro entre o fim do 'andropausa' do fundo (corte em 5,05 s do ref, antes do 'Porque') e o 'Magrinha'."
+  "manter 0-5,25: 0,15 s de respiro entre o fim do 'andropausa' do fundo (corte em 5,05 s do ref, antes do 'Porque') e o 'Magrinha'.",
+  "Verificador: 'Escuta só' tinha o '-cu-' comido pelo corte de pausa em 12,62-12,78 → manter 12,36-13,12; manter 5,72-5,85 = folga no ataque do 'Magrinha'."
  ],
  "_pendenciasUsuario": [
   {
@@ -51,6 +52,14 @@
   [
    0,
    5.25
+  ],
+  [
+   5.72,
+   5.85
+  ],
+  [
+   12.36,
+   13.12
   ],
   [
    53.85,
