@@ -21,6 +21,10 @@
   [
    79.3,
    79.7
+  ],
+  [
+   123.55,
+   123.95
   ]
  ],
  "_avisos": [
@@ -28,7 +32,7 @@
   "REPETIÇÃO SUSPEITA 19,6-24,5 ('o problema'), 30,4-31,6 ('ajuda na'), 81,8-83,0 ('toma, toma, toma'), 96,6-102,7 ('complexo B') e 105,3-108,8 ('na forma de') = anáforas/frases paralelas da própria copy, mantidas.",
   "'Revitability' (Whisper) corrigido para 'Revita Beauty' no transcricao.json (2 ocorrências; original em transcricao-orig.json).",
   "Retemporizados pela energia + whisper-janela (transcricao.json; original em transcricao-orig.json): 'Será que é a mesma coisa?' (6,00 s), 'Bom, muita gente toma B12... bem direta' (Whisper 7,06-17,8 s; voz 9,94-18,03 s; 9,46-9,8 s é respiração), 'Como' 18,23, 'Só que' 42,83, 'B já completo' 102,72-104,10, 'não' 116,15, 'só' 142,18 s.",
-  "manter 5,92-6,15 (sopro do S de 'Será') e 79,30-79,70 ('E é' falado baixo). Os trechos de 40-50 dB que o corte de pausas tirou (ex.: 116,2-116,45 e 142,1-142,5 s) foram medidos por periodicidade/ZCR: são inspirações sem voz, não palavras."
+  "manter 5,92-6,15 (sopro do S de 'Será'), 79,30-79,70 ('E é' falado baixo) e 123,55-123,95 (sopro do F de 'forma' em 'já vem na forma ativa'; o corte de pausas tirava). Os outros trechos de 40-50 dB que o corte tirou (ex.: 9,46-9,8, 116,2-116,45 e 142,1-142,5 s) foram medidos por periodicidade/ZCR: são inspirações sem voz, não palavras."
  ],
  "_pendenciasUsuario": []
 }
