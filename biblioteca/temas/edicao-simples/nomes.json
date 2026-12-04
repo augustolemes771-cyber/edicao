@@ -9,6 +9,7 @@
   "Não ponha correção genérica (difflib/flexões): só nomes conferidos no roteiro. Teste: python scripts/lote_nomes.py --testar"
  ],
 "trocas": [
+ {"re": "\\bRevitab[ei]lity\\b", "por": "Revita Beauty", "exemplos": [["Revitability,", "Revita Beauty,"], ["Revitability", "Revita Beauty"]], "nota": "Lorena 04/12 AD 02 Complexo B Revita Beauty"},
  {"re": "\\bAOSFIT\\b", "por": "Always Fit", "exemplos": [["AOSFIT", "Always Fit"]]},
  {"re": "\\b[ÓO]lis ?[Ff]it\\b", "por": "Always Fit", "exemplos": [["Ólisfit", "Always Fit"], ["Olis fit", "Olis fit"]], "nota": "\"Olis fit\" em 2 palavras não casa (palavra por item)"},
  {"re": "\\bAlasfit\\b", "por": "Always Fit", "exemplos": [["Alasfit,", "Always Fit,"]]},
