@@ -1,0 +1,154 @@
+{
+ "projeto": "le-2911-ad07",
+ "fonteQ": "public/projetos/le-2911-ad07/fonte-dupla.mov",
+ "fonteR": "public/projetos/le-2911-ad07/fonte-dupla.mov",
+ "mascara": "public/projetos/mk-le-2911-ad07/mascara.mp4",
+ "mascaraR": "public/projetos/mk-le-2911-ad07r/mascara.mp4",
+ "recorte": {
+  "espelhar": false,
+  "x": 0,
+  "y": 0,
+  "escala": 1.0
+ },
+ "fundo": {
+  "escala": 1.15,
+  "x": 162,
+  "y": 0
+ },
+ "saiEntra": {
+  "dur": 0.35,
+  "lado": "direita"
+ },
+ "pares": [
+  {
+   "q": [
+    0.0,
+    4.1333
+   ],
+   "falaQ": [
+    0.1,
+    4.1
+   ],
+   "pergunta": "Eu acordo toda madrugada suando e não consigo mais dormir.",
+   "r": [
+    12.3667,
+    13.9667
+   ],
+   "falaR": [
+    12.57,
+    13.82
+   ],
+   "resposta": "Composto Meno.",
+   "idleR": [
+    [
+     6.2333,
+     12.3667
+    ]
+   ],
+   "idleQ": [
+    [
+     4.1333,
+     6.2333
+    ]
+   ]
+  },
+  {
+   "q": [
+    15.9667,
+    21.9
+   ],
+   "falaQ": [
+    16.33,
+    21.85
+   ],
+   "pergunta": "Eu sinto um calor que vem do nada, que destrói a minha maquiagem e o meu cabelo.",
+   "r": [
+    31.6333,
+    32.9333
+   ],
+   "falaR": [
+    31.83,
+    32.78
+   ],
+   "resposta": "Composto Meno.",
+   "idleR": [
+    [
+     23.7,
+     31.6333
+    ]
+   ],
+   "idleQ": [
+    [
+     21.9,
+     23.7
+    ]
+   ]
+  },
+  {
+   "q": [
+    34.6667,
+    40.8333
+   ],
+   "falaQ": [
+    35.017,
+    40.717
+   ],
+   "pergunta": "Meu corpo vive cansado e dolorido e eu nem tenho mais vontade de namorar.",
+   "r": [
+    50.8667,
+    52.2333
+   ],
+   "falaR": [
+    51.05,
+    52.08
+   ],
+   "resposta": "Composto Meno.",
+   "idleR": [
+    [
+     42.7,
+     50.8667
+    ]
+   ],
+   "idleQ": [
+    [
+     40.8333,
+     42.7
+    ]
+   ]
+  },
+  {
+   "q": [
+    54.1,
+    60.9
+   ],
+   "falaQ": [
+    54.447,
+    60.867
+   ],
+   "pergunta": "Minha pele e o meu corpo estão ressecados e o meu cabelo parece que está perdendo a saúde.",
+   "r": [
+    71.8,
+    73.4
+   ],
+   "falaR": [
+    72.003,
+    73.253
+   ],
+   "resposta": "Composto Meno.",
+   "idleR": [
+    [
+     63.0,
+     71.8
+    ]
+   ],
+   "idleQ": [
+    [
+     60.9,
+     63.0
+    ]
+   ]
+  }
+ ],
+ "resto": 73.4,
+ "_nota": "03/12 v3 (reedição, pedido do usuário: \"sai apenas a palavra composto\", \"recorte muito atrás da pessoa principal\", \"o recorte após terminar a fala pode sair do vídeo e aparece entrando novamente na próxima pergunta\"). fonte-dupla.mov refeito por scratchpad/011113699133/ad07/fonte_dupla3.py a partir do orig.mov: (1) par 1, quem responde = tomada do par 4 inteira (espera calma 65,35-65,80 em vai-e-volta + subida do conta-gotas + \"Composto Meno\" 66,97-68,58), porque na tomada 1 o \"Meno\" saiu engolido (~0,2 s); (2) blocos das perguntas 2-4 começam 0,45 s antes da voz para a entrada do saiEntra. Mantido o fonte-dupla (e não o orig.mov direto) porque a espera de quem RESPONDE gravada tem só 1,6-2,3 s: direto do orig.mov viraria câmera lenta 2-4x. Arranjo: fundo 1.15x com crop x 162 (quem responde vai para a esquerda e libera o lado direito, onde quem pergunta foi gravada), recorte no lugar gravado (x 0, escala 1.0, sem espelho), mascaraR (quem responde na frente); saiEntra 0,35 s pela direita (idleQ ignorado). Fonte com quadros de aquecimento do RVM não usados no vídeo (antes de cada pergunta 2-4 e +1,5 s no começo da espera de quem responde): o RVM atravessa os cortes do fonte e deixava ~0,4 s de fantasma da cena anterior (a cadeira aparecia dentro da taça na entrada do recorte)."
+}

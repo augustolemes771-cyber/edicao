@@ -1,0 +1,719 @@
+{
+ "projeto": "al-1311-ad01",
+ "arquivo": "out/al-1311-ad01-final.mp4",
+ "reprova": [
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 22.7-26.8 s (até 1.1 s): \"EU FALANDO ISSO COM PROPRIEDADE\"",
+   "t": [
+    22.7,
+    26.8
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 28.1-32.1 s (até 1.2 s): \"ERRADO ELE MEPRAZOL MUDOU A\"",
+   "t": [
+    28.1,
+    32.1
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 45.9-49.2 s (até 1.3 s): \"SOBREVIVER E TRAVAVA E CADA\"",
+   "t": [
+    45.9,
+    49.2
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 54.3-57.5 s (até 1.1 s): \"ALI E QUE ERA UMA\"",
+   "t": [
+    54.3,
+    57.5
+   ]
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 13.4 s: \"é a H. pylori, uma\"",
+   "t": 13.4
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 37.1 s: \"Até que ele descobriu que\"",
+   "t": 37.06
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 47.0 s: \"aí a digestão dele\" [whisper-cli ouve]",
+   "t": 46.96
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 54.7 s: \"nem se fala dos gases\"",
+   "t": 54.74
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 76.2 s: \"ele deixa o aço\" [whisper-cli ouve]",
+   "t": 76.2
+  }
+ ],
+ "aviso": [
+  {
+   "tipo": "meta",
+   "msg": "sem out/ass/al-1311-ad01-info.json: velocidade 1.1 tirada do plano (se montou com --vel, a conferência de tempo erra)"
+  },
+  {
+   "tipo": "audio-video",
+   "msg": "áudio decodificado acaba 0.07 s antes do vídeo",
+   "t": 116.63
+  },
+  {
+   "tipo": "rabo",
+   "msg": "folga depois da última fala 0.09 s (regra ≈ 0,13 s a 1,1x)",
+   "t": 116.58
+  },
+  {
+   "tipo": "legenda-relampago",
+   "msg": "16 grupo(s) de legenda < 0,25 s na tela (ilegíveis): [(4.8, 0.05, 'ENTÃO EU PRECISO'), (7.4, 0.06, 'VOCÊ ACHA QUE'), (12.4, 0.24, 'NÃO É NADA'), (13.2, 0.11, 'ISSO É A')]",
+   "t": 4.8
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 4.4-8.5 s (até 0.8 s): \"TODO ENTÃO FALAR UMA COISA\"",
+   "t": [
+    4.4,
+    8.5
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 12.6-14.7 s (até 0.8 s): \"DISSO ISSO BACTÉRIA FOLGADA QUE\"",
+   "t": [
+    12.6,
+    14.7
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 36.5-38.2 s (até 0.9 s): \"DE NOVO O PROBLEMA NUNCA\"",
+   "t": [
+    36.5,
+    38.2
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 97.3-99.5 s (até 0.9 s): \"FARMÁCIA NÃO É O NAC\"",
+   "t": [
+    97.3,
+    99.5
+   ]
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 5.1 s: \"eu preciso\"",
+   "t": 5.13
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 7.6 s: \"acha que tá\"",
+   "t": 7.64
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 22.8 s: \"tô te\"",
+   "t": 22.83
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 29.1 s: \"já tomava o\"",
+   "t": 29.15
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 44.1 s: \"a H.\"",
+   "t": 44.08
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 86.9 s: \"E desde\"",
+   "t": 86.86
+  },
+  {
+   "tipo": "seta-atraso",
+   "msg": "seta 0.5 s depois de \"Clica\"",
+   "t": [
+    113.38,
+    113.88
+   ]
+  }
+ ],
+ "medidas": {
+  "janelas_ouvidas": 2,
+  "janelas_falhas": [],
+  "vel": 1.1,
+  "render_json_deste_final": false,
+  "dur_video": 116.7,
+  "dur_audio": 116.7,
+  "res": "1080x1920",
+  "fps": "30/1",
+  "dur_audio_decodificado": 116.628,
+  "fim_voz": 116.54,
+  "folga_fim": 0.088,
+  "nivel_fala_dB": -10.6,
+  "piso_dB": -27.4,
+  "buracos": [],
+  "buracos_fortes": [],
+  "legenda_relampago": [
+   [
+    4.8,
+    0.05,
+    "ENTÃO EU PRECISO"
+   ],
+   [
+    7.4,
+    0.06,
+    "VOCÊ ACHA QUE"
+   ],
+   [
+    12.4,
+    0.24,
+    "NÃO É NADA"
+   ],
+   [
+    13.2,
+    0.11,
+    "ISSO É A"
+   ],
+   [
+    22.6,
+    0.11,
+    "E EU TÔ"
+   ],
+   [
+    29.0,
+    0.04,
+    "ELE JÁ TOMAVA"
+   ],
+   [
+    29.0,
+    0.05,
+    "O MEPRAZOL"
+   ],
+   [
+    37.1,
+    0.08,
+    "DESCOBRIU QUE O"
+   ],
+   [
+    46.9,
+    0.09,
+    "E AÍ A"
+   ],
+   [
+    47.0,
+    0.08,
+    "DIGESTÃO DELE TRAVAVA"
+   ],
+   [
+    54.7,
+    0.08,
+    "E NEM SE"
+   ],
+   [
+    75.9,
+    0.14,
+    "E AÍ ELE"
+   ],
+   [
+    76.0,
+    0.1,
+    "DEIXA O ÁCIDO"
+   ],
+   [
+    86.9,
+    0.24,
+    "E DESDE QUANDO"
+   ],
+   [
+    102.9,
+    0.25,
+    "E O POTE"
+   ],
+   [
+    107.8,
+    0.12,
+    "E DÁ UM"
+   ]
+  ],
+  "palavras_legenda": 371,
+  "legenda_casadas": 368,
+  "legenda_desvio_mediano": 0.19,
+  "whisper_vez": true,
+  "copy_palavras": 409,
+  "final_palavras": 415,
+  "seta_inicio": 113.88,
+  "seta_fim": 116.71,
+  "cta_rev": 113.38,
+  "cta_palavra": "Clica",
+  "seta_pixels": [
+   15633,
+   15632
+  ],
+  "congelado_baixo": [],
+  "congelado_outros": [],
+  "quadros_rosto": 467,
+  "quadros_total": 467,
+  "legenda_tampa_rosto": [
+   67.0
+  ],
+  "foto_tampa_rosto": {},
+  "cabeca_cortada": [],
+  "cortes_tomada": [
+   {
+    "de": 5.64,
+    "ate": 6.73,
+    "texto": "Então eu preciso"
+   },
+   {
+    "de": 9.59,
+    "ate": 12.05,
+    "texto": "Você acha que tá assim"
+   },
+   {
+    "de": 17.54,
+    "ate": 18.08,
+    "texto": "Não é"
+   },
+   {
+    "de": 19.04,
+    "ate": 21.88,
+    "texto": "Isso é a H. pylori, uma bactéria"
+   },
+   {
+    "de": 25.24,
+    "ate": 25.53,
+    "texto": "Faz a"
+   },
+   {
+    "de": 32.64,
+    "ate": 33.95,
+    "texto": "eu tô te falando"
+   },
+   {
+    "de": 42.02,
+    "ate": 43.88,
+    "texto": "Ele já tomava o meprazol,"
+   },
+   {
+    "de": 53.14,
+    "ate": 55.88,
+    "texto": "Até que ele descobriu que o"
+   },
+   {
+    "de": 63.69,
+    "ate": 64.68,
+    "texto": "Veja, a H. pylori"
+   },
+   {
+    "de": 68.11,
+    "ate": 70.41,
+    "texto": "aí a digestão dele travava"
+   },
+   {
+    "de": 75.42,
+    "ate": 75.93,
+    "texto": "O que"
+   },
+   {
+    "de": 79.74,
+    "ate": 81.73,
+    "texto": "nem se fala dos gases que"
+   },
+   {
+    "de": 85.81,
+    "ate": 94.54,
+    "texto": "Foi quando eu vi uma matéria de alguns pesquisadores..."
+   },
+   {
+    "de": 99.94,
+    "ate": 107.11,
+    "texto": "E é isso aqui, ó. O NAC da Nação Verde. A N-acetilcisteína."
+   },
+   {
+    "de": 122.27,
+    "ate": 123.76,
+    "texto": "aí ele deixa o ácido"
+   },
+   {
+    "de": 133.34,
+    "ate": 133.88,
+    "texto": "Como se"
+   },
+   {
+    "de": 137.06,
+    "ate": 137.88,
+    "texto": "E desde"
+   },
+   {
+    "de": 142.39,
+    "ate": 145.23,
+    "texto": "E eu"
+   },
+   {
+    "de": 148.96,
+    "ate": 162.28,
+    "texto": "Só que eu já te garanto. Eu não tô falando desses NACs de farmácia, não. Só que eu já... Só que eu já te garanto. Não..."
+   },
+   {
+    "de": 166.65,
+    "ate": 182.02,
+    "texto": "É o NAC da Nação Verde. Produto com registro... É o NAC da Nação Verde. Produto com registro da Anvisa. E o pote que vem com 60 cápsulas. São só duas cápsulas depois das principais..."
+   },
+   {
+    "de": 183.51,
+    "ate": 184.96,
+    "texto": "da Nação"
+   },
+   {
+    "de": 195.36,
+    "ate": 195.73,
+    "texto": "dá um"
+   },
+   {
+    "de": 197.46,
+    "ate": 212.92,
+    "texto": "Agora, só não cometa o mesmo erro que eu. Que comprei pagando o preço cheio. Clica no link aqui abaixo antes que acabe ou você..."
+   }
+  ]
+ },
+ "tempos": {
+  "ffprobe": 0.1,
+  "audio": 0.6,
+  "legenda": 8.4,
+  "nomes": 8.4,
+  "copy": 8.4,
+  "seta": 8.9,
+  "congelado": 20.4,
+  "rosto": 31.9,
+  "folha": 33.8
+ },
+ "severidade_rebaixada": [],
+ "final": {
+  "mtime": 1796233350.2248046,
+  "size": 212370217
+ },
+ "desvios": [],
+ "plano_resumo": {
+  "headline": false,
+  "fotos": 0,
+  "produto": 2,
+  "split": 0,
+  "fundo": 0,
+  "sons": 0,
+  "semLegenda": false,
+  "duplas": false
+ },
+ "quadros": [
+  {
+   "t": 0.3,
+   "motivo": "início",
+   "luma": 101.9,
+   "arquivo": "out/conferir/al-1311-ad01-folha.jpg"
+  },
+  {
+   "t": 13.4,
+   "motivo": "REPROVA legenda-falta",
+   "luma": 104.1,
+   "arquivo": "out/conferir/al-1311-ad01-folha.jpg"
+  },
+  {
+   "t": 24.75,
+   "motivo": "REPROVA legenda-sincronia",
+   "luma": 102.9,
+   "arquivo": "out/conferir/al-1311-ad01-folha.jpg"
+  },
+  {
+   "t": 30.1,
+   "motivo": "REPROVA legenda-sincronia",
+   "luma": 101.7,
+   "arquivo": "out/conferir/al-1311-ad01-folha.jpg"
+  },
+  {
+   "t": 37.06,
+   "motivo": "REPROVA legenda-falta",
+   "luma": 101.9,
+   "arquivo": "out/conferir/al-1311-ad01-folha.jpg"
+  },
+  {
+   "t": 46.96,
+   "motivo": "REPROVA legenda-falta",
+   "luma": 101.8,
+   "arquivo": "out/conferir/al-1311-ad01-folha.jpg"
+  },
+  {
+   "t": 47.55,
+   "motivo": "REPROVA legenda-sincronia",
+   "luma": 97.7,
+   "arquivo": "out/conferir/al-1311-ad01-folha.jpg"
+  },
+  {
+   "t": 54.74,
+   "motivo": "REPROVA legenda-falta",
+   "luma": 104.2,
+   "arquivo": "out/conferir/al-1311-ad01-folha.jpg"
+  },
+  {
+   "t": 55.9,
+   "motivo": "REPROVA legenda-sincronia",
+   "luma": 102.2,
+   "arquivo": "out/conferir/al-1311-ad01-folha.jpg"
+  },
+  {
+   "t": 63.69,
+   "motivo": "produto nac-nacaoverde.png",
+   "luma": 170.0,
+   "arquivo": "out/conferir/al-1311-ad01-folha.jpg"
+  },
+  {
+   "t": 76.2,
+   "motivo": "REPROVA legenda-falta",
+   "luma": 102.7,
+   "arquivo": "out/conferir/al-1311-ad01-folha.jpg"
+  },
+  {
+   "t": 113.65,
+   "motivo": "produto nac-nacaoverde.png",
+   "luma": 169.9,
+   "arquivo": "out/conferir/al-1311-ad01-folha.jpg"
+  },
+  {
+   "t": 114.18,
+   "motivo": "seta",
+   "luma": 169.2,
+   "arquivo": "out/conferir/al-1311-ad01-folha.jpg"
+  },
+  {
+   "t": 116.58,
+   "motivo": "aviso rabo",
+   "luma": 171.4,
+   "arquivo": "out/conferir/al-1311-ad01-folha.jpg"
+  },
+  {
+   "t": 116.6,
+   "motivo": "aviso audio-video",
+   "luma": 171.4,
+   "arquivo": "out/conferir/al-1311-ad01-folha.jpg"
+  },
+  {
+   "t": 116.6,
+   "motivo": "último quadro",
+   "luma": 171.4,
+   "arquivo": "out/conferir/al-1311-ad01-folha.jpg"
+  }
+ ],
+ "quadros_omitidos": [
+  {
+   "t": 4.8,
+   "motivo": "aviso legenda-relampago"
+  },
+  {
+   "t": 6.45,
+   "motivo": "aviso legenda-sincronia"
+  },
+  {
+   "t": 13.65,
+   "motivo": "aviso legenda-sincronia"
+  },
+  {
+   "t": 37.35,
+   "motivo": "aviso legenda-sincronia"
+  },
+  {
+   "t": 98.4,
+   "motivo": "aviso legenda-sincronia"
+  },
+  {
+   "t": 5.13,
+   "motivo": "aviso legenda-falta"
+  },
+  {
+   "t": 7.64,
+   "motivo": "aviso legenda-falta"
+  },
+  {
+   "t": 22.83,
+   "motivo": "aviso legenda-falta"
+  },
+  {
+   "t": 29.15,
+   "motivo": "aviso legenda-falta"
+  },
+  {
+   "t": 86.86,
+   "motivo": "aviso legenda-falta"
+  },
+  {
+   "t": 113.63,
+   "motivo": "aviso seta-atraso"
+  }
+ ],
+ "folha": "out/conferir/al-1311-ad01-folha.jpg",
+ "aprovado": false,
+ "ok": false,
+ "status": "REPROVADO",
+ "falhas": [
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 22.7-26.8 s (até 1.1 s): \"EU FALANDO ISSO COM PROPRIEDADE\"",
+   "t": [
+    22.7,
+    26.8
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 28.1-32.1 s (até 1.2 s): \"ERRADO ELE MEPRAZOL MUDOU A\"",
+   "t": [
+    28.1,
+    32.1
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 45.9-49.2 s (até 1.3 s): \"SOBREVIVER E TRAVAVA E CADA\"",
+   "t": [
+    45.9,
+    49.2
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 54.3-57.5 s (até 1.1 s): \"ALI E QUE ERA UMA\"",
+   "t": [
+    54.3,
+    57.5
+   ]
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 13.4 s: \"é a H. pylori, uma\"",
+   "t": 13.4
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 37.1 s: \"Até que ele descobriu que\"",
+   "t": 37.06
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 47.0 s: \"aí a digestão dele\" [whisper-cli ouve]",
+   "t": 46.96
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 54.7 s: \"nem se fala dos gases\"",
+   "t": 54.74
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 76.2 s: \"ele deixa o aço\" [whisper-cli ouve]",
+   "t": 76.2
+  }
+ ],
+ "avisos": [
+  {
+   "tipo": "meta",
+   "msg": "sem out/ass/al-1311-ad01-info.json: velocidade 1.1 tirada do plano (se montou com --vel, a conferência de tempo erra)"
+  },
+  {
+   "tipo": "audio-video",
+   "msg": "áudio decodificado acaba 0.07 s antes do vídeo",
+   "t": 116.63
+  },
+  {
+   "tipo": "rabo",
+   "msg": "folga depois da última fala 0.09 s (regra ≈ 0,13 s a 1,1x)",
+   "t": 116.58
+  },
+  {
+   "tipo": "legenda-relampago",
+   "msg": "16 grupo(s) de legenda < 0,25 s na tela (ilegíveis): [(4.8, 0.05, 'ENTÃO EU PRECISO'), (7.4, 0.06, 'VOCÊ ACHA QUE'), (12.4, 0.24, 'NÃO É NADA'), (13.2, 0.11, 'ISSO É A')]",
+   "t": 4.8
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 4.4-8.5 s (até 0.8 s): \"TODO ENTÃO FALAR UMA COISA\"",
+   "t": [
+    4.4,
+    8.5
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 12.6-14.7 s (até 0.8 s): \"DISSO ISSO BACTÉRIA FOLGADA QUE\"",
+   "t": [
+    12.6,
+    14.7
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 36.5-38.2 s (até 0.9 s): \"DE NOVO O PROBLEMA NUNCA\"",
+   "t": [
+    36.5,
+    38.2
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 97.3-99.5 s (até 0.9 s): \"FARMÁCIA NÃO É O NAC\"",
+   "t": [
+    97.3,
+    99.5
+   ]
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 5.1 s: \"eu preciso\"",
+   "t": 5.13
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 7.6 s: \"acha que tá\"",
+   "t": 7.64
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 22.8 s: \"tô te\"",
+   "t": 22.83
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 29.1 s: \"já tomava o\"",
+   "t": 29.15
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 44.1 s: \"a H.\"",
+   "t": 44.08
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 86.9 s: \"E desde\"",
+   "t": 86.86
+  },
+  {
+   "tipo": "seta-atraso",
+   "msg": "seta 0.5 s depois de \"Clica\"",
+   "t": [
+    113.38,
+    113.88
+   ]
+  }
+ ],
+ "tempo_total_s": 33.8
+}

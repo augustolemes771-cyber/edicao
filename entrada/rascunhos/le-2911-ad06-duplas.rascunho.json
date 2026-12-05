@@ -1,0 +1,146 @@
+{
+ "projeto": "le-2911-ad06",
+ "fonteQ": "public/projetos/le-2911-ad06/orig.mov",
+ "fonteR": "public/projetos/le-2911-ad06/orig.mov",
+ "mascara": "public/projetos/mk-le-2911-ad06/mascara.mp4",
+ "pares": [
+  {
+   "q": [
+    0.97,
+    3.93
+   ],
+   "falaQ": [
+    1.07,
+    3.78
+   ],
+   "pergunta": "Eu acordo cansada mesmo dormindo oito horas.",
+   "r": [
+    6.95,
+    8.78
+   ],
+   "falaR": [
+    7.15,
+    8.62
+   ],
+   "resposta": "Vitamina B12.",
+   "idleR": [
+    [
+     6.03,
+     6.95
+    ]
+   ],
+   "idleQ": [
+    [
+     3.93,
+     6.03
+    ]
+   ]
+  },
+  {
+   "q": [
+    12.3,
+    15.75
+   ],
+   "falaQ": [
+    12.4,
+    15.6
+   ],
+   "pergunta": "Eu tô sem energia e sem ânimo pra nada",
+   "r": [
+    18.33,
+    20.27
+   ],
+   "falaR": [
+    18.53,
+    20.12
+   ],
+   "resposta": "Vitamina B3.",
+   "idleR": [
+    [
+     17.37,
+     18.33
+    ]
+   ],
+   "idleQ": [
+    [
+     15.75,
+     17.37
+    ]
+   ]
+  },
+  {
+   "q": [
+    23.15,
+    25.0
+   ],
+   "falaQ": [
+    23.25,
+    24.85
+   ],
+   "pergunta": "Meu cabelo e minhas ondas.",
+   "r": [
+    32.2,
+    34.42
+   ],
+   "falaR": [
+    32.4,
+    34.27
+   ],
+   "resposta": "Vitamina B7.",
+   "idleR": [
+    [
+     31.13,
+     32.2
+    ]
+   ],
+   "idleQ": [
+    [
+     25.0,
+     25.48
+    ]
+   ]
+  },
+  {
+   "q": [
+    37.15,
+    42.33
+   ],
+   "falaQ": [
+    37.25,
+    42.18
+   ],
+   "pergunta": "Minha imunidade tá lá embaixo, qualquer ventinho eu já fico mal.",
+   "r": [
+    44.98,
+    47.27
+   ],
+   "falaR": [
+    45.18,
+    47.12
+   ],
+   "resposta": "B6",
+   "idleR": [
+    [
+     43.93,
+     44.98
+    ]
+   ],
+   "idleQ": [
+    [
+     42.33,
+     43.93
+    ]
+   ]
+  }
+ ],
+ "resto": 47.27,
+ "_nota": "RASCUNHO do duplas-medir.py: confira cada fala com a copy (pergunta/resposta = TEXTO DA COPY), o lado (x por par), se ela fica no lugar e calada nas esperas (folha/--stills), \"resto\"/\"restoFonte\"/\"restoTrechos\" e, se a mão passa por cima de quem responde, \"mascaraR\". Depois: duplas-lado.py <config> --checar e --mascaras.",
+ "_avisos": [
+  "tomada com 2 falas (usei a 1ª, 23.25-24.85; outras: 25.62-28.75): confira",
+  "tomada com 5 falas (usei a 1ª, 45.18-47.12; outras: 49.70-53.45, 55.43-59.08): confira",
+  "AVISAR O USUÁRIO: par 1, quem responde (idleR) em câmera lenta 3.21x: a criadora não gravou a espera (0.92 s de 2.95 s)",
+  "AVISAR O USUÁRIO: par 2, quem responde (idleR) em câmera lenta 3.59x: a criadora não gravou a espera (0.96 s de 3.45 s)",
+  "AVISAR O USUÁRIO: par 3, quem pergunta (idleQ) em câmera lenta 4.64x: a criadora não gravou a espera (0.48 s de 2.23 s)",
+  "AVISAR O USUÁRIO: par 4, quem responde (idleR) em câmera lenta 4.93x: a criadora não gravou a espera (1.05 s de 5.18 s)"
+ ]
+}

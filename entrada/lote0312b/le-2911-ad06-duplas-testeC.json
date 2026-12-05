@@ -1,0 +1,153 @@
+{
+ "projeto": "le-2911-ad06",
+ "fonteQ": "public/projetos/le-2911-ad06/orig.mov",
+ "fonteR": "public/projetos/le-2911-ad06/orig.mov",
+ "mascara": "public/projetos/mk-le-2911-ad06/mascara.mp4",
+ "mascaraR": "public/projetos/mk-le-2911-ad06r/mascara.mp4",
+ "recorte": {
+  "espelhar": true,
+  "x": -60,
+  "y": 0,
+  "escala": 1.0
+ },
+ "fundo": {
+  "escala": 1.15,
+  "x": 0,
+  "y": 0
+ },
+ "pares": [
+  {
+   "q": [
+    0.97,
+    3.93
+   ],
+   "falaQ": [
+    1.07,
+    3.78
+   ],
+   "pergunta": "Eu acordo cansada mesmo dormindo oito horas.",
+   "r": [
+    6.95,
+    8.78
+   ],
+   "falaR": [
+    7.15,
+    8.62
+   ],
+   "resposta": "Vitamina B12.",
+   "idleR": [
+    [
+     6.13,
+     6.95
+    ]
+   ],
+   "idleQ": [
+    [
+     3.93,
+     4.5
+    ]
+   ]
+  },
+  {
+   "q": [
+    12.3,
+    15.75
+   ],
+   "falaQ": [
+    12.4,
+    15.6
+   ],
+   "pergunta": "Eu tô sem energia e sem ânimo pra nada.",
+   "r": [
+    18.33,
+    20.27
+   ],
+   "falaR": [
+    18.53,
+    20.12
+   ],
+   "resposta": "Vitamina B3.",
+   "idleR": [
+    [
+     17.47,
+     18.33
+    ]
+   ],
+   "idleQ": [
+    [
+     15.75,
+     16.2
+    ]
+   ]
+  },
+  {
+   "q": [
+    23.15,
+    28.9
+   ],
+   "falaQ": [
+    23.25,
+    28.75
+   ],
+   "pergunta": "Meu cabelo e minhas unhas são tão fracos que tão quebrando por qualquer coisinha.",
+   "r": [
+    31.68,
+    34.42
+   ],
+   "falaR": [
+    32.4,
+    34.27
+   ],
+   "resposta": "Vitamina B7.",
+   "idleR": [
+    [
+     34.5,
+     35.5
+    ]
+   ],
+   "idleQ": [
+    [
+     28.9,
+     29.45
+    ]
+   ]
+  },
+  {
+   "q": [
+    37.15,
+    42.33
+   ],
+   "falaQ": [
+    37.25,
+    42.18
+   ],
+   "pergunta": "Minha imunidade tá lá embaixo, qualquer ventinho eu já fico mal.",
+   "r": [
+    44.45,
+    47.27
+   ],
+   "falaR": [
+    45.18,
+    47.12
+   ],
+   "resposta": "Vitamina B6.",
+   "idleR": [
+    [
+     47.35,
+     48.5
+    ]
+   ],
+   "idleQ": [
+    [
+     42.33,
+     42.85
+    ]
+   ]
+  }
+ ],
+ "resto": 47.27,
+ "_nota": "03/12 lote0312b: 1 arquivo (bruto 30 fps copiado para orig.mov); quem pergunta = Letícia inclinada entrando pela DIREITA (voz do lado), quem responde = sentada no centro com a taça (joga o comprimido), ref ssstik.io_1795281074632; modelo le-2911-ad05 espelhado: fundo 1,15x com crop x 162 (empurra quem responde para a ESQUERDA, longe de quem pergunta), recorte x 0, mascaraR; idleQ curto porque logo depois ela estende a mão para a câmera e sai andando (quadro inutilizável); idleR começa 0,1 s depois do corte de tomada (a interpolação do 1º quadro misturava a mão de quem pergunta no rosto de quem responde); 03/12 correção do verificador (fantasma da mão esticada 4-6x): o gesto de levantar a cápsula entra em velocidade normal no começo de 'r' e a espera de quem responde = trecho parado DEPOIS da resposta (mesma tomada) + trecho parado antes do gesto, autorizado pelo coordenador (só pares 3 e 4: com os 4 pares em 2 pedaços o ffmpeg falhou 2x com 'Cannot allocate memory' no minterpolate; pares 1 e 2 ficaram como antes, aceitos pelo verificador); 2º ajuste: com 2 pedaços no idleR o ffmpeg falhou 3x com 'Cannot allocate memory' (memória virtual do PC compartilhado, 12 GB livres); pares 3 e 4 usam só o trecho parado depois da resposta e 'r' começa no gesto da cápsula",
+ "saiEntra": {
+  "dur": 0.35
+ }
+}

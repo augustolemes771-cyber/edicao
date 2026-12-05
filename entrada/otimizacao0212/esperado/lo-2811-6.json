@@ -1,0 +1,205 @@
+{
+ "projeto": "lo-2811-6",
+ "arquivo": "out/lo-2811-6-final.mp4",
+ "reprova": [],
+ "aviso": [
+  {
+   "tipo": "meta",
+   "msg": "sem out/ass/lo-2811-6-info.json: velocidade 1.1 tirada do plano (se montou com --vel, a conferência de tempo erra)"
+  },
+  {
+   "tipo": "audio-video",
+   "msg": "áudio decodificado acaba 0.06 s antes do vídeo",
+   "t": 62.81
+  },
+  {
+   "tipo": "copy-nao-gravada",
+   "msg": "copy que a criadora não gravou (não está no bruto nem no final): \"E ainda tem um bônus: ele dá aquela sensação de saciedade. E agora vem o melhor: você não precisa de nada caro nem complicado, é só tomar a cápsula todos os dia\" -> avisar o usuário",
+   "t": [
+    54.76,
+    59.02
+   ]
+  },
+  {
+   "tipo": "transcricao-suspeita",
+   "msg": "1 palavra(s) suspeita(s) no transcricao.json (x ou confiança < 0,3 fora da copy): [(75.2, '[sem áudio]')]"
+  },
+  {
+   "tipo": "seta-atraso",
+   "msg": "seta 0.5 s depois de \"Aperta\"",
+   "t": [
+    58.49,
+    59.03
+   ]
+  }
+ ],
+ "medidas": {
+  "janelas_ouvidas": 1,
+  "janelas_falhas": [],
+  "vel": 1.1,
+  "render_json_deste_final": false,
+  "dur_video": 62.866667,
+  "dur_audio": 62.856833,
+  "res": "1080x1920",
+  "fps": "30/1",
+  "dur_audio_decodificado": 62.805,
+  "fim_voz": 61.95,
+  "folga_fim": 0.855,
+  "nivel_fala_dB": -13.9,
+  "piso_dB": -31.5,
+  "buracos": [],
+  "buracos_fortes": [],
+  "legenda_relampago": [],
+  "palavras_legenda": 0,
+  "whisper_vez": true,
+  "copy_palavras": 216,
+  "final_palavras": 192,
+  "seta_inicio": 59.03,
+  "seta_fim": 62.83,
+  "cta_rev": 58.49,
+  "cta_palavra": "Aperta",
+  "seta_pixels": [
+   15634,
+   15634
+  ],
+  "congelado_baixo": [],
+  "congelado_outros": [],
+  "quadros_rosto": 251,
+  "quadros_total": 251,
+  "legenda_tampa_rosto": [],
+  "foto_tampa_rosto": {},
+  "cabeca_cortada": [],
+  "cortes_tomada": [
+   {
+    "de": 40.69,
+    "ate": 41.33,
+    "texto": "Ele estimula"
+   },
+   {
+    "de": 49.94,
+    "ate": 50.3,
+    "texto": "Ele serve"
+   },
+   {
+    "de": 57.44,
+    "ate": 57.73,
+    "texto": "que ele"
+   }
+  ]
+ },
+ "tempos": {
+  "ffprobe": 0.0,
+  "audio": 0.1,
+  "legenda": 0.1,
+  "nomes": 0.1,
+  "copy": 3.2,
+  "seta": 3.5,
+  "congelado": 9.1,
+  "rosto": 15.3,
+  "folha": 16.0
+ },
+ "severidade_rebaixada": [],
+ "final": {
+  "mtime": 1796233370.7396207,
+  "size": 107497257
+ },
+ "desvios": [],
+ "plano_resumo": {
+  "headline": false,
+  "fotos": 0,
+  "produto": 1,
+  "split": 0,
+  "fundo": 0,
+  "sons": 1,
+  "semLegenda": true,
+  "duplas": false
+ },
+ "quadros": [
+  {
+   "t": 0.3,
+   "motivo": "início",
+   "luma": 120.6,
+   "arquivo": "out/conferir/lo-2811-6-folha.jpg"
+  },
+  {
+   "t": 31.43,
+   "motivo": "grade",
+   "luma": 126.5,
+   "arquivo": "out/conferir/lo-2811-6-folha.jpg"
+  },
+  {
+   "t": 48.54,
+   "motivo": "produto mounjarin-psyllium",
+   "luma": 175.3,
+   "arquivo": "out/conferir/lo-2811-6-folha.jpg"
+  },
+  {
+   "t": 56.89,
+   "motivo": "aviso copy-nao-gravada",
+   "luma": 176.1,
+   "arquivo": "out/conferir/lo-2811-6-folha.jpg"
+  },
+  {
+   "t": 58.76,
+   "motivo": "aviso seta-atraso",
+   "luma": 179.0,
+   "arquivo": "out/conferir/lo-2811-6-folha.jpg"
+  },
+  {
+   "t": 59.33,
+   "motivo": "seta",
+   "luma": 177.2,
+   "arquivo": "out/conferir/lo-2811-6-folha.jpg"
+  },
+  {
+   "t": 62.77,
+   "motivo": "aviso audio-video",
+   "luma": 177.7,
+   "arquivo": "out/conferir/lo-2811-6-folha.jpg"
+  },
+  {
+   "t": 62.77,
+   "motivo": "último quadro",
+   "luma": 177.7,
+   "arquivo": "out/conferir/lo-2811-6-folha.jpg"
+  }
+ ],
+ "quadros_omitidos": [],
+ "folha": "out/conferir/lo-2811-6-folha.jpg",
+ "aprovado": true,
+ "ok": true,
+ "status": "APROVADO",
+ "falhas": [],
+ "avisos": [
+  {
+   "tipo": "meta",
+   "msg": "sem out/ass/lo-2811-6-info.json: velocidade 1.1 tirada do plano (se montou com --vel, a conferência de tempo erra)"
+  },
+  {
+   "tipo": "audio-video",
+   "msg": "áudio decodificado acaba 0.06 s antes do vídeo",
+   "t": 62.81
+  },
+  {
+   "tipo": "copy-nao-gravada",
+   "msg": "copy que a criadora não gravou (não está no bruto nem no final): \"E ainda tem um bônus: ele dá aquela sensação de saciedade. E agora vem o melhor: você não precisa de nada caro nem complicado, é só tomar a cápsula todos os dia\" -> avisar o usuário",
+   "t": [
+    54.76,
+    59.02
+   ]
+  },
+  {
+   "tipo": "transcricao-suspeita",
+   "msg": "1 palavra(s) suspeita(s) no transcricao.json (x ou confiança < 0,3 fora da copy): [(75.2, '[sem áudio]')]"
+  },
+  {
+   "tipo": "seta-atraso",
+   "msg": "seta 0.5 s depois de \"Aperta\"",
+   "t": [
+    58.49,
+    59.03
+   ]
+  }
+ ],
+ "tempo_total_s": 16.0
+}

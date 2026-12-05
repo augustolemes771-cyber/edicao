@@ -1,0 +1,142 @@
+{
+ "projeto": "le-2911-ad05",
+ "fonteQ": "public/projetos/le-2911-ad05/orig.mov",
+ "fonteR": "public/projetos/le-2911-ad05/orig.mov",
+ "mascara": "public/projetos/mk-le-2911-ad05/mascara.mp4",
+ "pares": [
+  {
+   "q": [
+    0.88,
+    3.73
+   ],
+   "falaQ": [
+    0.98,
+    3.58
+   ],
+   "pergunta": "Eu como e daqui um pouco eu já tô com fome de novo.",
+   "r": [
+    7.45,
+    8.78
+   ],
+   "falaR": [
+    7.65,
+    8.62
+   ],
+   "resposta": "como já em PC.",
+   "idleR": [
+    [
+     5.5,
+     7.45
+    ]
+   ],
+   "idleQ": [
+    [
+     3.73,
+     5.5
+    ]
+   ]
+  },
+  {
+   "q": [
+    11.68,
+    12.75
+   ],
+   "falaQ": [
+    11.78,
+    12.6
+   ],
+   "pergunta": "Eu não tenho que te ensinar, tá?",
+   "r": [
+    18.1,
+    19.35
+   ],
+   "falaR": [
+    18.3,
+    19.2
+   ],
+   "resposta": "monjearem, pensei",
+   "idleR": [
+    [
+     16.27,
+     18.1
+    ]
+   ],
+   "idleQ": [
+    [
+     12.75,
+     13.18
+    ]
+   ]
+  },
+  {
+   "q": [
+    23.07,
+    26.12
+   ],
+   "falaQ": [
+    23.18,
+    25.98
+   ],
+   "pergunta": "Eu me sinto pesada e estufada depois de comer.",
+   "r": [
+    29.45,
+    30.68
+   ],
+   "falaR": [
+    29.65,
+    30.53
+   ],
+   "resposta": "hoje era em piscina",
+   "idleR": [
+    [
+     27.43,
+     29.45
+    ]
+   ],
+   "idleQ": [
+    [
+     26.12,
+     27.43
+    ]
+   ]
+  },
+  {
+   "q": [
+    35.83,
+    38.93
+   ],
+   "falaQ": [
+    35.93,
+    38.78
+   ],
+   "pergunta": "Eu estou sempre beliscando alguma coisa entre as refeições.",
+   "r": [
+    42.25,
+    43.5
+   ],
+   "falaR": [
+    42.45,
+    43.35
+   ],
+   "resposta": "Moja área de bicicleta.",
+   "idleR": [
+    [
+     40.2,
+     42.25
+    ]
+   ],
+   "idleQ": [
+    [
+     38.93,
+     40.2
+    ]
+   ]
+  }
+ ],
+ "resto": 43.5,
+ "_nota": "RASCUNHO do duplas-medir.py: confira cada fala com a copy (pergunta/resposta = TEXTO DA COPY), o lado (x por par), se ela fica no lugar e calada nas esperas (folha/--stills), \"resto\"/\"restoFonte\"/\"restoTrechos\" e, se a mão passa por cima de quem responde, \"mascaraR\". Depois: duplas-lado.py <config> --checar e --mascaras.",
+ "_avisos": [
+  "tomada com 2 falas (usei a 1ª, 11.78-12.60; outras: 13.33-14.73): confira",
+  "AVISAR O USUÁRIO: par 2, quem pergunta (idleQ) em câmera lenta 2.91x: a criadora não gravou a espera (0.43 s de 1.25 s)"
+ ]
+}

@@ -1,0 +1,412 @@
+{
+ "projeto": "al-1311-ad02",
+ "arquivo": "out/al-1311-ad02-final.mp4",
+ "reprova": [
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 25.5 s: \"NAC da Nação\" [whisper-cli ouve]",
+   "t": 25.46
+  }
+ ],
+ "aviso": [
+  {
+   "tipo": "meta",
+   "msg": "sem out/ass/al-1311-ad02-info.json: velocidade 1.1 tirada do plano (se montou com --vel, a conferência de tempo erra)"
+  },
+  {
+   "tipo": "audio-video",
+   "msg": "áudio decodificado acaba 0.08 s antes do vídeo",
+   "t": 70.02
+  },
+  {
+   "tipo": "legenda-relampago",
+   "msg": "7 grupo(s) de legenda < 0,25 s na tela (ilegíveis): [(3.9, 0.07, 'E ELA CAUSA'), (10.9, 0.09, 'QUANDO ELA SE'), (19.5, 0.05, 'E SE VOCÊ'), (25.4, 0.06, 'O NAC DA')]",
+   "t": 3.9
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 51.3-54.0 s (até 0.9 s): \"PRODUZIR AQUELE AQUELA SINUSITE AQUELA\"",
+   "t": [
+    51.3,
+    54.0
+   ]
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 4.0 s: \"ela causa\"",
+   "t": 4.05
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 11.2 s: \"ela se\"",
+   "t": 11.19
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 19.4 s: \"E se\"",
+   "t": 19.42
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 26.6 s: \"e ele\"",
+   "t": 26.6
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 29.7 s: \"como você\"",
+   "t": 29.73
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 61.7 s: \"Duas cápsulas\"",
+   "t": 61.68
+  },
+  {
+   "tipo": "legenda-sobra",
+   "msg": "legenda mostra palavras não ouvidas (pelo rev) em 58.8 s: \"E NESSE\"",
+   "t": 58.79
+  },
+  {
+   "tipo": "transcricao-suspeita",
+   "msg": "2 palavra(s) suspeita(s) no transcricao.json (x ou confiança < 0,3 fora da copy): [(100.4, 'It,'), (121.3, 'Tchau.')]"
+  }
+ ],
+ "medidas": {
+  "janelas_ouvidas": 1,
+  "janelas_falhas": [],
+  "vel": 1.1,
+  "render_json_deste_final": false,
+  "dur_video": 70.1,
+  "dur_audio": 70.1,
+  "res": "1080x1920",
+  "fps": "30/1",
+  "dur_audio_decodificado": 70.018,
+  "fim_voz": 69.72,
+  "folga_fim": 0.298,
+  "nivel_fala_dB": -10.5,
+  "piso_dB": -27.3,
+  "buracos": [],
+  "buracos_fortes": [],
+  "legenda_relampago": [
+   [
+    3.9,
+    0.07,
+    "E ELA CAUSA"
+   ],
+   [
+    10.9,
+    0.09,
+    "QUANDO ELA SE"
+   ],
+   [
+    19.5,
+    0.05,
+    "E SE VOCÊ"
+   ],
+   [
+    25.4,
+    0.06,
+    "O NAC DA"
+   ],
+   [
+    26.9,
+    0.15,
+    "E ELE NÃO"
+   ],
+   [
+    29.7,
+    0.15,
+    "E É COMO"
+   ],
+   [
+    52.1,
+    0.05,
+    "AQUELE CATARRO"
+   ]
+  ],
+  "palavras_legenda": 207,
+  "legenda_casadas": 199,
+  "legenda_desvio_mediano": 0.16,
+  "whisper_vez": true,
+  "copy_palavras": 222,
+  "final_palavras": 219,
+  "seta_inicio": 59.2,
+  "seta_fim": 70.11,
+  "cta_rev": 59.43,
+  "cta_palavra": "link",
+  "seta_pixels": [
+   15636,
+   15635
+  ],
+  "congelado_baixo": [],
+  "congelado_outros": [],
+  "quadros_rosto": 280,
+  "quadros_total": 280,
+  "legenda_tampa_rosto": [],
+  "foto_tampa_rosto": {},
+  "cabeca_cortada": [],
+  "cortes_tomada": [
+   {
+    "de": 4.54,
+    "ate": 5.9,
+    "texto": "ela causa esses"
+   },
+   {
+    "de": 14.09,
+    "ate": 16.43,
+    "texto": "Quando ela se multiplica"
+   },
+   {
+    "de": 26.29,
+    "ate": 27.41,
+    "texto": "E se você"
+   },
+   {
+    "de": 34.29,
+    "ate": 38.01,
+    "texto": "O NAC da Nação"
+   },
+   {
+    "de": 39.59,
+    "ate": 39.98,
+    "texto": "E ele"
+   },
+   {
+    "de": 43.19,
+    "ate": 44.58,
+    "texto": "é como você vai"
+   },
+   {
+    "de": 44.78,
+    "ate": 47.26,
+    "texto": "identificar. E como você"
+   },
+   {
+    "de": 50.41,
+    "ate": 69.0,
+    "texto": "Ele é registrado, ele é registrado, não visa, o rótulo vem completo, só com a AN... Ele é registrado, não visa, o rótulo vem completo, só com a AN... Ele é registrado, não visa, o rótulo"
+   },
+   {
+    "de": 89.92,
+    "ate": 90.18,
+    "texto": "é o"
+   },
+   {
+    "de": 93.72,
+    "ate": 95.21,
+    "texto": "Aquele catarro, aquela"
+   },
+   {
+    "de": 98.92,
+    "ate": 99.56,
+    "texto": "Tudo que"
+   },
+   {
+    "de": 107.31,
+    "ate": 111.33,
+    "texto": "Duas cápsulas ao dia, depois das... Duas cápsulas"
+   }
+  ]
+ },
+ "tempos": {
+  "ffprobe": 0.1,
+  "audio": 0.4,
+  "legenda": 4.2,
+  "nomes": 4.2,
+  "copy": 4.2,
+  "seta": 4.6,
+  "congelado": 11.9,
+  "rosto": 20.1,
+  "folha": 21.7
+ },
+ "severidade_rebaixada": [],
+ "final": {
+  "mtime": 1796233033.0295038,
+  "size": 140363913
+ },
+ "desvios": [],
+ "plano_resumo": {
+  "headline": false,
+  "fotos": 0,
+  "produto": 3,
+  "split": 0,
+  "fundo": 0,
+  "sons": 0,
+  "semLegenda": false,
+  "duplas": false
+ },
+ "quadros": [
+  {
+   "t": 0.3,
+   "motivo": "início",
+   "luma": 101.0,
+   "arquivo": "out/conferir/al-1311-ad02-folha.jpg"
+  },
+  {
+   "t": 3.9,
+   "motivo": "aviso legenda-relampago",
+   "luma": 90.6,
+   "arquivo": "out/conferir/al-1311-ad02-folha.jpg"
+  },
+  {
+   "t": 4.05,
+   "motivo": "aviso legenda-falta",
+   "luma": 92.1,
+   "arquivo": "out/conferir/al-1311-ad02-folha.jpg"
+  },
+  {
+   "t": 11.19,
+   "motivo": "aviso legenda-falta",
+   "luma": 94.7,
+   "arquivo": "out/conferir/al-1311-ad02-folha.jpg"
+  },
+  {
+   "t": 19.42,
+   "motivo": "aviso legenda-falta",
+   "luma": 92.4,
+   "arquivo": "out/conferir/al-1311-ad02-folha.jpg"
+  },
+  {
+   "t": 25.46,
+   "motivo": "REPROVA legenda-falta",
+   "luma": 158.7,
+   "arquivo": "out/conferir/al-1311-ad02-folha.jpg"
+  },
+  {
+   "t": 25.69,
+   "motivo": "produto nac-nacaoverde.png",
+   "luma": 159.4,
+   "arquivo": "out/conferir/al-1311-ad02-folha.jpg"
+  },
+  {
+   "t": 29.73,
+   "motivo": "aviso legenda-falta",
+   "luma": 90.9,
+   "arquivo": "out/conferir/al-1311-ad02-folha.jpg"
+  },
+  {
+   "t": 52.65,
+   "motivo": "aviso legenda-sincronia",
+   "luma": 91.2,
+   "arquivo": "out/conferir/al-1311-ad02-folha.jpg"
+  },
+  {
+   "t": 58.79,
+   "motivo": "aviso legenda-sobra",
+   "luma": 90.2,
+   "arquivo": "out/conferir/al-1311-ad02-folha.jpg"
+  },
+  {
+   "t": 59.13,
+   "motivo": "produto nac-nacaoverde.png",
+   "luma": 158.6,
+   "arquivo": "out/conferir/al-1311-ad02-folha.jpg"
+  },
+  {
+   "t": 59.5,
+   "motivo": "seta",
+   "luma": 162.8,
+   "arquivo": "out/conferir/al-1311-ad02-folha.jpg"
+  },
+  {
+   "t": 61.68,
+   "motivo": "aviso legenda-falta",
+   "luma": 159.5,
+   "arquivo": "out/conferir/al-1311-ad02-folha.jpg"
+  },
+  {
+   "t": 68.9,
+   "motivo": "produto nac-nacaoverde.png",
+   "luma": 165.1,
+   "arquivo": "out/conferir/al-1311-ad02-folha.jpg"
+  },
+  {
+   "t": 70.0,
+   "motivo": "aviso audio-video",
+   "luma": 160.7,
+   "arquivo": "out/conferir/al-1311-ad02-folha.jpg"
+  },
+  {
+   "t": 70.0,
+   "motivo": "último quadro",
+   "luma": 160.7,
+   "arquivo": "out/conferir/al-1311-ad02-folha.jpg"
+  }
+ ],
+ "quadros_omitidos": [],
+ "folha": "out/conferir/al-1311-ad02-folha.jpg",
+ "aprovado": false,
+ "ok": false,
+ "status": "REPROVADO",
+ "falhas": [
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 25.5 s: \"NAC da Nação\" [whisper-cli ouve]",
+   "t": 25.46
+  }
+ ],
+ "avisos": [
+  {
+   "tipo": "meta",
+   "msg": "sem out/ass/al-1311-ad02-info.json: velocidade 1.1 tirada do plano (se montou com --vel, a conferência de tempo erra)"
+  },
+  {
+   "tipo": "audio-video",
+   "msg": "áudio decodificado acaba 0.08 s antes do vídeo",
+   "t": 70.02
+  },
+  {
+   "tipo": "legenda-relampago",
+   "msg": "7 grupo(s) de legenda < 0,25 s na tela (ilegíveis): [(3.9, 0.07, 'E ELA CAUSA'), (10.9, 0.09, 'QUANDO ELA SE'), (19.5, 0.05, 'E SE VOCÊ'), (25.4, 0.06, 'O NAC DA')]",
+   "t": 3.9
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 51.3-54.0 s (até 0.9 s): \"PRODUZIR AQUELE AQUELA SINUSITE AQUELA\"",
+   "t": [
+    51.3,
+    54.0
+   ]
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 4.0 s: \"ela causa\"",
+   "t": 4.05
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 11.2 s: \"ela se\"",
+   "t": 11.19
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 19.4 s: \"E se\"",
+   "t": 19.42
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 26.6 s: \"e ele\"",
+   "t": 26.6
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 29.7 s: \"como você\"",
+   "t": 29.73
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 61.7 s: \"Duas cápsulas\"",
+   "t": 61.68
+  },
+  {
+   "tipo": "legenda-sobra",
+   "msg": "legenda mostra palavras não ouvidas (pelo rev) em 58.8 s: \"E NESSE\"",
+   "t": 58.79
+  },
+  {
+   "tipo": "transcricao-suspeita",
+   "msg": "2 palavra(s) suspeita(s) no transcricao.json (x ou confiança < 0,3 fora da copy): [(100.4, 'It,'), (121.3, 'Tchau.')]"
+  }
+ ],
+ "tempo_total_s": 21.7
+}

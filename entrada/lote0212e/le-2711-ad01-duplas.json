@@ -1,0 +1,17 @@
+{
+ "projeto": "le-2711-ad01",
+ "fonteQ": "public/projetos/le-2711-ad01/orig30.mp4",
+ "fonteR": "public/projetos/le-2711-ad01/orig30.mp4",
+ "mascara": "public/projetos/mk-le-2711-ad01/mascara-oclusao.mp4",
+ "mascaraDe": 0,
+ "recorte": {"espelhar": false, "x": 150, "y": 0, "escala": 1.0},
+ "pares": [
+  {"q": [0.95, 3.95], "falaQ": [1.1, 3.9], "pergunta": "Eu tomo creatina normal, e você?",
+   "r": [7.35, 13.25], "falaR": [7.5, 13.1], "resposta": "Eu tomo a creatina 100% pura, sem corante e sem adoçante.",
+   "idleR": [[5.8, 7.35]], "idleQ": [[3.95, 5.73], [18.6, 19.47], [0.0, 0.6]]},
+  {"q": [16.3, 18.0], "falaQ": [16.5, 17.9], "pergunta": "E qual a diferença?",
+   "r": [20.75, 22.15], "falaR": [20.9, 22.05], "resposta": "Eu vou explicar.",
+   "idleR": [[19.53, 20.75]], "idleQ": [[18.0, 19.47]]}
+ ],
+ "resto": 24.95
+}

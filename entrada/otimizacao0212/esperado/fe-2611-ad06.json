@@ -1,0 +1,380 @@
+{
+ "projeto": "fe-2611-ad06",
+ "arquivo": "out/fe-2611-ad06-final.mp4",
+ "reprova": [
+  {
+   "tipo": "frase-repetida",
+   "msg": "\"voce vai comecar a\" dita 2x em ~72 s e 74 s e não repete na copy (tomada errada?) [whisper-cli confirma]",
+   "t": [
+    72.44,
+    74.2
+   ]
+  }
+ ],
+ "aviso": [
+  {
+   "tipo": "meta",
+   "msg": "sem out/ass/fe-2611-ad06-info.json: velocidade 1.1 tirada do plano (se montou com --vel, a conferência de tempo erra)"
+  },
+  {
+   "tipo": "audio-video",
+   "msg": "áudio decodificado acaba 0.09 s antes do vídeo",
+   "t": 123.48
+  },
+  {
+   "tipo": "legenda-relampago",
+   "msg": "3 grupo(s) de legenda < 0,25 s na tela (ilegíveis): [(8.5, 0.11, 'E AÍ EU'), (26.5, 0.19, 'E ESSA DAQUI'), (104.1, 0.12, 'E ELES TAMBÉM')]",
+   "t": 8.5
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 107.4 s: \"E a\"",
+   "t": 107.44
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 111.9 s: \"E, ó,\"",
+   "t": 111.86
+  },
+  {
+   "tipo": "copy-faltando",
+   "msg": "2 palavras da copy não ouvidas: \"50 e\"",
+   "t": 50.5
+  },
+  {
+   "tipo": "copy-nao-gravada",
+   "msg": "copy que a criadora não gravou (não está no bruto nem no final): \"começar a notar algumas coisas mudando pra melhor. Com essa dica, vai prestar atenção nas suas mãos,\" -> avisar o usuário",
+   "t": [
+    72.64,
+    75.7
+   ]
+  },
+  {
+   "tipo": "copy-faltando",
+   "msg": "2 palavras da copy não ouvidas: \"e firmeza.\"",
+   "t": 86.06
+  },
+  {
+   "tipo": "seta-atraso",
+   "msg": "seta entra em 118.2 s, 1.1 s depois de \"Clica\" (117.1 s): transcrição do bruto deslocada no CTA",
+   "t": [
+    117.1,
+    118.15
+   ]
+  }
+ ],
+ "medidas": {
+  "janelas_ouvidas": 2,
+  "janelas_falhas": [],
+  "vel": 1.1,
+  "render_json_deste_final": false,
+  "dur_video": 123.566667,
+  "dur_audio": 123.554021,
+  "res": "1080x1920",
+  "fps": "30/1",
+  "dur_audio_decodificado": 123.477,
+  "fim_voz": 123.33,
+  "folga_fim": 0.147,
+  "nivel_fala_dB": -12.7,
+  "piso_dB": -31.0,
+  "buracos": [],
+  "buracos_fortes": [],
+  "legenda_relampago": [
+   [
+    8.5,
+    0.11,
+    "E AÍ EU"
+   ],
+   [
+    26.5,
+    0.19,
+    "E ESSA DAQUI"
+   ],
+   [
+    104.1,
+    0.12,
+    "E ELES TAMBÉM"
+   ]
+  ],
+  "palavras_legenda": 385,
+  "legenda_casadas": 385,
+  "legenda_desvio_mediano": 0.14,
+  "whisper_vez": true,
+  "copy_palavras": 318,
+  "final_palavras": 403,
+  "seta_inicio": 118.15,
+  "seta_fim": 123.59,
+  "cta_rev": 117.1,
+  "cta_palavra": "Clica",
+  "seta_pixels": [
+   15719,
+   15646
+  ],
+  "congelado_baixo": [],
+  "congelado_outros": [],
+  "quadros_rosto": 494,
+  "quadros_total": 494,
+  "legenda_tampa_rosto": [],
+  "foto_tampa_rosto": {},
+  "cabeca_cortada": [],
+  "cortes_tomada": [
+   {
+    "de": 3.94,
+    "ate": 4.67,
+    "texto": "eu tava"
+   },
+   {
+    "de": 10.92,
+    "ate": 11.3,
+    "texto": "aí eu fui"
+   },
+   {
+    "de": 16.94,
+    "ate": 17.3,
+    "texto": "a médica"
+   },
+   {
+    "de": 32.65,
+    "ate": 33.37,
+    "texto": "essa daqui"
+   },
+   {
+    "de": 42.41,
+    "ate": 43.03,
+    "texto": "Não parece"
+   },
+   {
+    "de": 46.26,
+    "ate": 49.0,
+    "texto": "Gente, eu não gastei 20 mil reais."
+   },
+   {
+    "de": 57.62,
+    "ate": 58.15,
+    "texto": "não ficar"
+   },
+   {
+    "de": 70.52,
+    "ate": 71.27,
+    "texto": "Hoje, gente,"
+   },
+   {
+    "de": 75.06,
+    "ate": 75.46,
+    "texto": "gente, ele"
+   },
+   {
+    "de": 81.78,
+    "ate": 82.11,
+    "texto": "São 5"
+   },
+   {
+    "de": 99.36,
+    "ate": 99.96,
+    "texto": "Ó, uma"
+   },
+   {
+    "de": 129.29,
+    "ate": 130.06,
+    "texto": "eles também"
+   },
+   {
+    "de": 133.76,
+    "ate": 134.08,
+    "texto": "E a"
+   },
+   {
+    "de": 138.79,
+    "ate": 139.21,
+    "texto": "E, ó,"
+   }
+  ]
+ },
+ "tempos": {
+  "ffprobe": 0.1,
+  "audio": 0.7,
+  "legenda": 0.7,
+  "nomes": 0.7,
+  "copy": 5.6,
+  "seta": 5.9,
+  "congelado": 17.4,
+  "rosto": 31.2,
+  "folha": 32.4
+ },
+ "severidade_rebaixada": [],
+ "final": {
+  "mtime": 1796229254.5455697,
+  "size": 227616575
+ },
+ "desvios": [],
+ "plano_resumo": {
+  "headline": false,
+  "fotos": 1,
+  "produto": 2,
+  "split": 0,
+  "fundo": 0,
+  "sons": 0,
+  "semLegenda": false,
+  "duplas": false
+ },
+ "quadros": [
+  {
+   "t": 0.3,
+   "motivo": "início",
+   "luma": 136.5,
+   "arquivo": "out/conferir/fe-2611-ad06-folha.jpg"
+  },
+  {
+   "t": 0.74,
+   "motivo": "fotos fernanda-envelheci",
+   "luma": 139.8,
+   "arquivo": "out/conferir/fe-2611-ad06-folha.jpg"
+  },
+  {
+   "t": 8.5,
+   "motivo": "aviso legenda-relampago",
+   "luma": 136.6,
+   "arquivo": "out/conferir/fe-2611-ad06-folha.jpg"
+  },
+  {
+   "t": 50.5,
+   "motivo": "aviso copy-faltando",
+   "luma": 144.9,
+   "arquivo": "out/conferir/fe-2611-ad06-folha.jpg"
+  },
+  {
+   "t": 55.25,
+   "motivo": "produto rejuvex-ultra.png",
+   "luma": 177.1,
+   "arquivo": "out/conferir/fe-2611-ad06-folha.jpg"
+  },
+  {
+   "t": 73.32,
+   "motivo": "REPROVA frase-repetida",
+   "luma": 145.1,
+   "arquivo": "out/conferir/fe-2611-ad06-folha.jpg"
+  },
+  {
+   "t": 74.17,
+   "motivo": "aviso copy-nao-gravada",
+   "luma": 143.1,
+   "arquivo": "out/conferir/fe-2611-ad06-folha.jpg"
+  },
+  {
+   "t": 86.06,
+   "motivo": "aviso copy-faltando",
+   "luma": 135.6,
+   "arquivo": "out/conferir/fe-2611-ad06-folha.jpg"
+  },
+  {
+   "t": 107.44,
+   "motivo": "aviso legenda-falta",
+   "luma": 143.6,
+   "arquivo": "out/conferir/fe-2611-ad06-folha.jpg"
+  },
+  {
+   "t": 111.86,
+   "motivo": "aviso legenda-falta",
+   "luma": 147.1,
+   "arquivo": "out/conferir/fe-2611-ad06-folha.jpg"
+  },
+  {
+   "t": 117.62,
+   "motivo": "aviso seta-atraso",
+   "luma": 138.9,
+   "arquivo": "out/conferir/fe-2611-ad06-folha.jpg"
+  },
+  {
+   "t": 117.88,
+   "motivo": "produto rejuvex-ultra.png",
+   "luma": 172.2,
+   "arquivo": "out/conferir/fe-2611-ad06-folha.jpg"
+  },
+  {
+   "t": 118.45,
+   "motivo": "seta",
+   "luma": 175.5,
+   "arquivo": "out/conferir/fe-2611-ad06-folha.jpg"
+  },
+  {
+   "t": 123.47,
+   "motivo": "aviso audio-video",
+   "luma": 168.6,
+   "arquivo": "out/conferir/fe-2611-ad06-folha.jpg"
+  },
+  {
+   "t": 123.47,
+   "motivo": "último quadro",
+   "luma": 168.6,
+   "arquivo": "out/conferir/fe-2611-ad06-folha.jpg"
+  }
+ ],
+ "quadros_omitidos": [],
+ "folha": "out/conferir/fe-2611-ad06-folha.jpg",
+ "aprovado": false,
+ "ok": false,
+ "status": "REPROVADO",
+ "falhas": [
+  {
+   "tipo": "frase-repetida",
+   "msg": "\"voce vai comecar a\" dita 2x em ~72 s e 74 s e não repete na copy (tomada errada?) [whisper-cli confirma]",
+   "t": [
+    72.44,
+    74.2
+   ]
+  }
+ ],
+ "avisos": [
+  {
+   "tipo": "meta",
+   "msg": "sem out/ass/fe-2611-ad06-info.json: velocidade 1.1 tirada do plano (se montou com --vel, a conferência de tempo erra)"
+  },
+  {
+   "tipo": "audio-video",
+   "msg": "áudio decodificado acaba 0.09 s antes do vídeo",
+   "t": 123.48
+  },
+  {
+   "tipo": "legenda-relampago",
+   "msg": "3 grupo(s) de legenda < 0,25 s na tela (ilegíveis): [(8.5, 0.11, 'E AÍ EU'), (26.5, 0.19, 'E ESSA DAQUI'), (104.1, 0.12, 'E ELES TAMBÉM')]",
+   "t": 8.5
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 107.4 s: \"E a\"",
+   "t": 107.44
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 111.9 s: \"E, ó,\"",
+   "t": 111.86
+  },
+  {
+   "tipo": "copy-faltando",
+   "msg": "2 palavras da copy não ouvidas: \"50 e\"",
+   "t": 50.5
+  },
+  {
+   "tipo": "copy-nao-gravada",
+   "msg": "copy que a criadora não gravou (não está no bruto nem no final): \"começar a notar algumas coisas mudando pra melhor. Com essa dica, vai prestar atenção nas suas mãos,\" -> avisar o usuário",
+   "t": [
+    72.64,
+    75.7
+   ]
+  },
+  {
+   "tipo": "copy-faltando",
+   "msg": "2 palavras da copy não ouvidas: \"e firmeza.\"",
+   "t": 86.06
+  },
+  {
+   "tipo": "seta-atraso",
+   "msg": "seta entra em 118.2 s, 1.1 s depois de \"Clica\" (117.1 s): transcrição do bruto deslocada no CTA",
+   "t": [
+    117.1,
+    118.15
+   ]
+  }
+ ],
+ "tempo_total_s": 32.4
+}

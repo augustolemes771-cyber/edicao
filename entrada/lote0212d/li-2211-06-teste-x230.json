@@ -1,0 +1,133 @@
+{
+ "projeto": "li-2211-06",
+ "fonteQ": "public/projetos/li-2211-06/orig-a.mov",
+ "fonteR": "public/projetos/li-2211-06/orig-b.mov",
+ "mascara": "public/projetos/mk-li-2211-06/mascara-orig.mp4",
+ "mascaraDe": 0,
+ "restoFonte": "Q",
+ "recorte": {
+  "espelhar": false,
+  "x": -230,
+  "y": 0
+ },
+ "pares": [
+  {
+   "q": [
+    0.3,
+    3.45
+   ],
+   "falaQ": [
+    0.43,
+    3.31
+   ],
+   "pergunta": "Eu acordo cansada mesmo dormindo 8 horas.",
+   "r": [
+    0.45,
+    2.5
+   ],
+   "falaR": [
+    0.57,
+    2.33
+   ],
+   "resposta": "Vitamina B12.",
+   "idleR": [
+    0.0,
+    0.45
+   ],
+   "idleQ": [
+    3.45,
+    4.95
+   ]
+  },
+  {
+   "q": [
+    4.95,
+    8.35
+   ],
+   "falaQ": [
+    5.11,
+    8.22
+   ],
+   "pergunta": "Eu tô sem energia e sem ânimo pra nada.",
+   "r": [
+    6.65,
+    8.6
+   ],
+   "falaR": [
+    6.77,
+    8.45
+   ],
+   "resposta": "Vitamina B3.",
+   "idleR": [
+    2.5,
+    6.65
+   ],
+   "idleQ": [
+    8.35,
+    12.0
+   ]
+  },
+  {
+   "q": [
+    12.0,
+    17.45
+   ],
+   "falaQ": [
+    12.15,
+    17.3
+   ],
+   "pergunta": "Meu cabelo e minhas unhas estão fracas, quebrando por qualquer coisa.",
+   "r": [
+    14.4,
+    16.65
+   ],
+   "falaR": [
+    14.79,
+    16.5
+   ],
+   "resposta": "Vitamina B7.",
+   "idleR": [
+    8.6,
+    14.4
+   ],
+   "idleQ": [
+    17.45,
+    21.1
+   ]
+  },
+  {
+   "q": [
+    21.1,
+    25.85
+   ],
+   "falaQ": [
+    21.24,
+    25.73
+   ],
+   "pergunta": "Minha imunidade tá baixíssima. Qualquer ventinho eu já fico assim, ó, mal.",
+   "r": [
+    21.6,
+    23.6
+   ],
+   "falaR": [
+    21.73,
+    23.46
+   ],
+   "resposta": "Vitamina B6.",
+   "idleR": [
+    16.65,
+    21.6
+   ],
+   "idleQ": [
+    25.85,
+    27.6
+   ]
+  }
+ ],
+ "resto": 27.6,
+ "fundo": {
+  "escala": 1.2,
+  "x": 0,
+  "y": 0
+ }
+}

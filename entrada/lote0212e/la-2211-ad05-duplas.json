@@ -1,0 +1,25 @@
+{
+ "projeto": "la-2211-ad05",
+ "fonteQ": "public/projetos/la-2211-ad05/orig-a.mov",
+ "fonteR": "public/projetos/la-2211-ad05/orig-b.mov",
+ "mascara": "public/projetos/mk-la-2211-ad05/mascara.mp4",
+ "mascaraDe": 0,
+ "recorte": {"espelhar": false, "x": -180, "y": 0, "escala": 1.0},
+ "fundo": {"escala": 1.2, "x": 0, "y": 0},
+ "pares": [
+  {"q": [1.1, 4.4], "falaQ": [1.2, 4.3], "pergunta": "Eu como e daqui a pouco já tô com fome de novo.",
+   "r": [4.3, 5.95], "falaR": [4.4, 5.8], "resposta": "Mounjarin Psyllium.",
+   "idleR": [[0.0, 4.3]], "idleQ": [[4.4, 5.6], [11.75, 12.2]]},
+  {"q": [12.2, 17.0], "falaQ": [12.3, 16.9], "pergunta": "Meu intestino tá preso, tem dia que eu nem consigo ir ao banheiro.",
+   "r": [10.95, 12.8], "falaR": [11.05, 12.65], "resposta": "Mounjarin Psyllium.",
+   "idleR": [[5.95, 10.95]], "idleQ": [[17.0, 18.0], [20.8, 21.65]]},
+  {"q": [21.65, 25.2], "falaQ": [21.75, 25.15], "pergunta": "Eu me sinto pesada e estufada depois de comer.",
+   "r": [21.1, 22.95], "falaR": [21.2, 22.8], "resposta": "Mounjarin Psyllium.",
+   "idleR": [[12.8, 21.1]], "idleQ": [[25.2, 26.2], [29.45, 30.3]]},
+  {"q": [30.3, 34.35], "falaQ": [30.35, 34.3], "pergunta": "Eu tô sempre beliscando alguma coisa entre as refeições.",
+   "r": [30.7, 33.05], "falaR": [30.8, 32.9], "resposta": "Mounjarin Psyllium.",
+   "idleR": [[22.95, 30.7]], "idleQ": [[34.35, 36.36]]}
+ ],
+ "resto": 34.7,
+ "_nota": "02/12 (correção da auditoria): idleQ = saída e volta dela AO VIVO depois de cada queixa (trecho contínuo, 1,0x; no par 4 1,17x), sem congelar: ela sai de quadro pela esquerda e volta antes da queixa seguinte; a máscara com oclusão precisa ser refeita (oclusao.py) quando o idleQ muda. Antes: [[4.4,5.0],[12.0,12.2]] / [[17.0,17.3],[21.45,21.65]] / [[25.2,25.45],[30.05,30.3]] / [[34.35,34.55]], que congelavam 0,3-2,0 s; 4 respostas medidas pela energia/quadros em orig-b (a 4ª em 30.8-32.9, que o Whisper chamou de 'O problema')"
+}

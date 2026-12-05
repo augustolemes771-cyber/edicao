@@ -1,0 +1,22 @@
+{
+ "projeto": "la-2211-ad06r",
+ "fonteQ": "public/projetos/la-2211-ad06r/orig-a.mov",
+ "fonteR": "public/projetos/la-2211-ad06r/orig-b.mov",
+ "mascara": "public/projetos/mk-la-2211-ad06r/mascara.mp4",
+ "recorte": {"espelhar": false, "x": -130, "y": 0, "escala": 1.0},
+ "fundo": {"escala": 1.1, "x": 0, "y": 0},
+ "saiEntra": {"dur": 0.35, "lado": "esquerda"},
+ "pares": [
+  {"q": [5.63, 10.33], "falaQ": [5.73, 10.18], "pergunta": "Eu acordo cansada, mesmo dormindo oito horas de sono.",
+   "r": [10.2, 12.03], "falaR": [10.4, 11.88], "resposta": "Vitamina B12.", "idleR": [[0.0, 10.2]], "idleQ": [[10.33, 10.7]]},
+  {"q": [16.07, 20.02], "falaQ": [16.18, 19.88], "pergunta": "Eu tô sem energia, sem ânimo pra nada.",
+   "r": [30.62, 32.35], "falaR": [30.83, 32.2], "resposta": "Vitamina B3.", "idleR": [[12.03, 30.62]], "idleQ": [[20.02, 20.3]]},
+  {"q": [25.45, 31.48], "falaQ": [25.55, 31.33], "pergunta": "Meu cabelo e minha unha são tão fracos que estão quebrando do nada o tempo todo.",
+   "r": [41.38, 43.33], "falaR": [41.58, 43.18], "resposta": "Vitamina B7.", "idleR": [[32.35, 41.38]], "idleQ": [[31.48, 31.8]]},
+  {"q": [36.9, 42.15], "falaQ": [37.0, 42.0], "pergunta": "Minha imunidade tá tão baixa que qualquer ventinho eu sinto mal.",
+   "r": [51.85, 53.68], "falaR": [52.05, 53.53], "resposta": "Vitamina B6.", "idleR": [[43.33, 51.85]], "idleQ": [[42.15, 42.4]]}
+ ],
+ "restoFonte": "R",
+ "resto": 55.9,
+ "_nota": "04/12: 2 arquivos. Q = 'AD 06 parte I' (la-2211-ad06b/bruto.mov copiado para orig-a.mov: Larissa de camiseta branca, de perfil à esquerda, mãos na boca, voz do lado); R = 'AD 06 parte II' regravado (orig-b.mov: Larissa de óculos e camisa branca com a taça, 'Vitamina B12/B3/B7/B6' + corpo inteiro). Quem pergunta SAI do quadro andando ~0,4 s depois de cada pergunta no bruto (espera gravada 0,3-0,4 s): em vez de câmera lenta 4-6x, saiEntra pela esquerda (borda por onde ela sai e entra no bruto). Corpo = R de 55,9 s até o fim (cortes de tomada no plano-ad)."
+}

@@ -1,0 +1,235 @@
+{
+ "projeto": "al-1511-ad03",
+ "arquivo": "out/al-1511-ad03-final.mp4",
+ "reprova": [
+  {
+   "tipo": "retranscricao",
+   "msg": "src/projetos/rev-al-1511-ad03/transcricao.json é mais velho que o final: rode com --transcrever"
+  }
+ ],
+ "aviso": [
+  {
+   "tipo": "meta",
+   "msg": "sem out/ass/al-1511-ad03-info.json: velocidade 1.1 tirada do plano (se montou com --vel, a conferência de tempo erra)"
+  },
+  {
+   "tipo": "audio-video",
+   "msg": "áudio decodificado acaba 0.08 s antes do vídeo",
+   "t": 43.99
+  },
+  {
+   "tipo": "rabo",
+   "msg": "folga depois da última fala 0.05 s (regra ≈ 0,13 s a 1,1x)",
+   "t": 43.94
+  },
+  {
+   "tipo": "legenda-relampago",
+   "msg": "5 grupo(s) de legenda < 0,25 s na tela (ilegíveis): [(4.2, 0.23, 'JÁ ESTOU INDO'), (6.9, 0.03, 'EU ESTAVA NUMA'), (27.5, 0.25, 'EU COMECEI A'), (34.0, 0.16, 'VERDADE E DORME')]",
+   "t": 4.2
+  },
+  {
+   "tipo": "transcricao-suspeita",
+   "msg": "1 palavra(s) suspeita(s) no transcricao.json (x ou confiança < 0,3 fora da copy): [(65.7, 'Obrigado.')]"
+  }
+ ],
+ "medidas": {
+  "janelas_ouvidas": 0,
+  "janelas_falhas": [],
+  "vel": 1.1,
+  "render_json_deste_final": false,
+  "dur_video": 44.066667,
+  "dur_audio": 44.051,
+  "res": "1080x1920",
+  "fps": "30/1",
+  "dur_audio_decodificado": 43.989,
+  "fim_voz": 43.94,
+  "folga_fim": 0.049,
+  "nivel_fala_dB": -10.6,
+  "piso_dB": -31.9,
+  "buracos": [],
+  "buracos_fortes": [],
+  "legenda_relampago": [
+   [
+    4.2,
+    0.23,
+    "JÁ ESTOU INDO"
+   ],
+   [
+    6.9,
+    0.03,
+    "EU ESTAVA NUMA"
+   ],
+   [
+    27.5,
+    0.25,
+    "EU COMECEI A"
+   ],
+   [
+    34.0,
+    0.16,
+    "VERDADE E DORME"
+   ],
+   [
+    37.9,
+    0.12,
+    "SE VOCÊ TAMBÉM"
+   ]
+  ],
+  "palavras_legenda": 151,
+  "seta_inicio": 40.49,
+  "seta_fim": 43.99,
+  "seta_pixels": [
+   15636,
+   15633
+  ],
+  "congelado_baixo": [],
+  "congelado_outros": [],
+  "quadros_rosto": 176,
+  "quadros_total": 176,
+  "legenda_tampa_rosto": [],
+  "foto_tampa_rosto": {},
+  "cabeca_cortada": [],
+  "cortes_tomada": [
+   {
+    "de": 5.39,
+    "ate": 9.38,
+    "texto": "Eu já estou indo dormir, mas... Eu já estou"
+   },
+   {
+    "de": 12.39,
+    "ate": 14.53,
+    "texto": "Eu estava numa fase"
+   },
+   {
+    "de": 48.91,
+    "ate": 52.13,
+    "texto": "Você relaxa de verdade e dorme"
+   },
+   {
+    "de": 56.34,
+    "ate": 58.88,
+    "texto": "Se você"
+   }
+  ]
+ },
+ "tempos": {
+  "ffprobe": 0.1,
+  "audio": 0.3,
+  "legenda": 0.3,
+  "nomes": 0.3,
+  "copy": 0.3,
+  "seta": 0.8,
+  "congelado": 4.4,
+  "rosto": 8.1,
+  "folha": 8.8
+ },
+ "severidade_rebaixada": [],
+ "final": {
+  "mtime": 1796230589.4234054,
+  "size": 85785415
+ },
+ "desvios": [],
+ "plano_resumo": {
+  "headline": false,
+  "fotos": 1,
+  "produto": 2,
+  "split": 0,
+  "fundo": 0,
+  "sons": 0,
+  "semLegenda": false,
+  "duplas": false
+ },
+ "quadros": [
+  {
+   "t": 0.3,
+   "motivo": "fotos headline.png",
+   "luma": 115.7,
+   "arquivo": "out/conferir/al-1511-ad03-folha.jpg"
+  },
+  {
+   "t": 0.3,
+   "motivo": "início",
+   "luma": 115.7,
+   "arquivo": "out/conferir/al-1511-ad03-folha.jpg"
+  },
+  {
+   "t": 4.2,
+   "motivo": "aviso legenda-relampago",
+   "luma": 99.2,
+   "arquivo": "out/conferir/al-1511-ad03-folha.jpg"
+  },
+  {
+   "t": 18.12,
+   "motivo": "produto melatonina.png",
+   "luma": 150.4,
+   "arquivo": "out/conferir/al-1511-ad03-folha.jpg"
+  },
+  {
+   "t": 40.37,
+   "motivo": "produto melatonina.png",
+   "luma": 152.0,
+   "arquivo": "out/conferir/al-1511-ad03-folha.jpg"
+  },
+  {
+   "t": 40.79,
+   "motivo": "seta",
+   "luma": 152.2,
+   "arquivo": "out/conferir/al-1511-ad03-folha.jpg"
+  },
+  {
+   "t": 43.94,
+   "motivo": "aviso rabo",
+   "luma": 155.1,
+   "arquivo": "out/conferir/al-1511-ad03-folha.jpg"
+  },
+  {
+   "t": 43.97,
+   "motivo": "aviso audio-video",
+   "luma": 154.4,
+   "arquivo": "out/conferir/al-1511-ad03-folha.jpg"
+  },
+  {
+   "t": 43.97,
+   "motivo": "último quadro",
+   "luma": 154.4,
+   "arquivo": "out/conferir/al-1511-ad03-folha.jpg"
+  }
+ ],
+ "quadros_omitidos": [],
+ "folha": "out/conferir/al-1511-ad03-folha.jpg",
+ "aprovado": false,
+ "ok": false,
+ "status": "REPROVADO",
+ "falhas": [
+  {
+   "tipo": "retranscricao",
+   "msg": "src/projetos/rev-al-1511-ad03/transcricao.json é mais velho que o final: rode com --transcrever"
+  }
+ ],
+ "avisos": [
+  {
+   "tipo": "meta",
+   "msg": "sem out/ass/al-1511-ad03-info.json: velocidade 1.1 tirada do plano (se montou com --vel, a conferência de tempo erra)"
+  },
+  {
+   "tipo": "audio-video",
+   "msg": "áudio decodificado acaba 0.08 s antes do vídeo",
+   "t": 43.99
+  },
+  {
+   "tipo": "rabo",
+   "msg": "folga depois da última fala 0.05 s (regra ≈ 0,13 s a 1,1x)",
+   "t": 43.94
+  },
+  {
+   "tipo": "legenda-relampago",
+   "msg": "5 grupo(s) de legenda < 0,25 s na tela (ilegíveis): [(4.2, 0.23, 'JÁ ESTOU INDO'), (6.9, 0.03, 'EU ESTAVA NUMA'), (27.5, 0.25, 'EU COMECEI A'), (34.0, 0.16, 'VERDADE E DORME')]",
+   "t": 4.2
+  },
+  {
+   "tipo": "transcricao-suspeita",
+   "msg": "1 palavra(s) suspeita(s) no transcricao.json (x ou confiança < 0,3 fora da copy): [(65.7, 'Obrigado.')]"
+  }
+ ],
+ "tempo_total_s": 8.8
+}

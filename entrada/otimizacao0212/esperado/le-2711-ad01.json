@@ -1,0 +1,313 @@
+{
+ "projeto": "le-2711-ad01",
+ "arquivo": "out/le-2711-ad01-final.mp4",
+ "reprova": [
+  {
+   "tipo": "retranscricao",
+   "msg": "src/projetos/rev-le-2711-ad01/transcricao.json é mais velho que o final: rode com --transcrever"
+  }
+ ],
+ "aviso": [
+  {
+   "tipo": "meta",
+   "msg": "sem out/ass/le-2711-ad01-info.json: velocidade 1.1 tirada do plano (se montou com --vel, a conferência de tempo erra)"
+  },
+  {
+   "tipo": "audio-video",
+   "msg": "áudio decodificado acaba 0.10 s antes do vídeo",
+   "t": 86.46
+  },
+  {
+   "tipo": "rabo",
+   "msg": "folga depois da última fala 0.04 s (regra ≈ 0,13 s a 1,1x)",
+   "t": 86.41
+  },
+  {
+   "tipo": "audio-buraco",
+   "msg": "21 buraco(s) curtos de silêncio digital em emendas/pausas: [(7.99, 0.12), (19.53, 0.09), (21.39, 0.05), (22.53, 0.05), (24.63, 0.08)]",
+   "t": 7.99
+  },
+  {
+   "tipo": "legenda-relampago",
+   "msg": "1 grupo(s) de legenda < 0,25 s na tela (ilegíveis): [(81.0, 0.15, 'MAS SE O')]",
+   "t": 81.0
+  },
+  {
+   "tipo": "congelado",
+   "msg": "topo-esq: imagem parada 0.0-0.43 s (0.4 s)",
+   "t": [
+    0.0,
+    0.43
+   ]
+  }
+ ],
+ "medidas": {
+  "janelas_ouvidas": 0,
+  "janelas_falhas": [],
+  "vel": 1.1,
+  "render_json_deste_final": false,
+  "dur_video": 86.566667,
+  "dur_audio": 86.561458,
+  "res": "1080x1920",
+  "fps": "30/1",
+  "dur_audio_decodificado": 86.464,
+  "fim_voz": 86.42,
+  "folga_fim": 0.044,
+  "nivel_fala_dB": -11.9,
+  "piso_dB": -42.2,
+  "buracos": [
+   [
+    7.99,
+    0.12
+   ],
+   [
+    19.53,
+    0.09
+   ],
+   [
+    21.39,
+    0.05
+   ],
+   [
+    22.53,
+    0.05
+   ],
+   [
+    24.63,
+    0.08
+   ],
+   [
+    26.66,
+    0.05
+   ],
+   [
+    29.17,
+    0.03
+   ],
+   [
+    33.61,
+    0.04
+   ],
+   [
+    36.21,
+    0.03
+   ],
+   [
+    36.78,
+    0.05
+   ],
+   [
+    41.26,
+    0.03
+   ],
+   [
+    44.72,
+    0.03
+   ],
+   [
+    48.92,
+    0.04
+   ],
+   [
+    61.48,
+    0.04
+   ],
+   [
+    66.15,
+    0.03
+   ],
+   [
+    69.5,
+    0.08
+   ],
+   [
+    70.47,
+    0.07
+   ],
+   [
+    73.91,
+    0.04
+   ],
+   [
+    76.73,
+    0.07
+   ],
+   [
+    79.59,
+    0.04
+   ]
+  ],
+  "buracos_fortes": [],
+  "legenda_relampago": [
+   [
+    81.0,
+    0.15,
+    "MAS SE O"
+   ]
+  ],
+  "palavras_legenda": 238,
+  "seta_inicio": 81.16,
+  "seta_fim": 86.47,
+  "seta_pixels": [
+   15623,
+   15620
+  ],
+  "congelado_baixo": [],
+  "congelado_outros": [
+   [
+    "topo-esq",
+    0.0,
+    0.43
+   ]
+  ],
+  "quadros_rosto": 346,
+  "quadros_total": 346,
+  "legenda_tampa_rosto": [
+   56.0
+  ],
+  "foto_tampa_rosto": {},
+  "cabeca_cortada": [],
+  "cortes_tomada": [
+   {
+    "de": 97.89,
+    "ate": 98.28,
+    "texto": "segura e"
+   }
+  ]
+ },
+ "tempos": {
+  "ffprobe": 0.0,
+  "audio": 0.2,
+  "legenda": 0.2,
+  "nomes": 0.2,
+  "copy": 0.2,
+  "seta": 0.6,
+  "congelado": 12.5,
+  "rosto": 20.4,
+  "folha": 21.2
+ },
+ "severidade_rebaixada": [],
+ "final": {
+  "mtime": 1796231080.7653587,
+  "size": 160930835
+ },
+ "desvios": [],
+ "plano_resumo": {
+  "headline": false,
+  "fotos": 0,
+  "produto": 2,
+  "split": 0,
+  "fundo": 0,
+  "sons": 0,
+  "semLegenda": false,
+  "duplas": true
+ },
+ "quadros": [
+  {
+   "t": 0.21,
+   "motivo": "aviso congelado",
+   "luma": 94.9,
+   "arquivo": "out/conferir/le-2711-ad01-folha.jpg"
+  },
+  {
+   "t": 0.3,
+   "motivo": "início",
+   "luma": 95.1,
+   "arquivo": "out/conferir/le-2711-ad01-folha.jpg"
+  },
+  {
+   "t": 7.99,
+   "motivo": "aviso audio-buraco",
+   "luma": 109.9,
+   "arquivo": "out/conferir/le-2711-ad01-folha.jpg"
+  },
+  {
+   "t": 48.88,
+   "motivo": "produto produto.jpg",
+   "luma": 135.7,
+   "arquivo": "out/conferir/le-2711-ad01-folha.jpg"
+  },
+  {
+   "t": 81.0,
+   "motivo": "aviso legenda-relampago",
+   "luma": 133.8,
+   "arquivo": "out/conferir/le-2711-ad01-folha.jpg"
+  },
+  {
+   "t": 81.2,
+   "motivo": "produto produto.jpg",
+   "luma": 133.5,
+   "arquivo": "out/conferir/le-2711-ad01-folha.jpg"
+  },
+  {
+   "t": 81.46,
+   "motivo": "seta",
+   "luma": 134.3,
+   "arquivo": "out/conferir/le-2711-ad01-folha.jpg"
+  },
+  {
+   "t": 86.41,
+   "motivo": "aviso rabo",
+   "luma": 136.3,
+   "arquivo": "out/conferir/le-2711-ad01-folha.jpg"
+  },
+  {
+   "t": 86.46,
+   "motivo": "aviso audio-video",
+   "luma": 136.3,
+   "arquivo": "out/conferir/le-2711-ad01-folha.jpg"
+  },
+  {
+   "t": 86.47,
+   "motivo": "último quadro",
+   "luma": 136.3,
+   "arquivo": "out/conferir/le-2711-ad01-folha.jpg"
+  }
+ ],
+ "quadros_omitidos": [],
+ "folha": "out/conferir/le-2711-ad01-folha.jpg",
+ "aprovado": false,
+ "ok": false,
+ "status": "REPROVADO",
+ "falhas": [
+  {
+   "tipo": "retranscricao",
+   "msg": "src/projetos/rev-le-2711-ad01/transcricao.json é mais velho que o final: rode com --transcrever"
+  }
+ ],
+ "avisos": [
+  {
+   "tipo": "meta",
+   "msg": "sem out/ass/le-2711-ad01-info.json: velocidade 1.1 tirada do plano (se montou com --vel, a conferência de tempo erra)"
+  },
+  {
+   "tipo": "audio-video",
+   "msg": "áudio decodificado acaba 0.10 s antes do vídeo",
+   "t": 86.46
+  },
+  {
+   "tipo": "rabo",
+   "msg": "folga depois da última fala 0.04 s (regra ≈ 0,13 s a 1,1x)",
+   "t": 86.41
+  },
+  {
+   "tipo": "audio-buraco",
+   "msg": "21 buraco(s) curtos de silêncio digital em emendas/pausas: [(7.99, 0.12), (19.53, 0.09), (21.39, 0.05), (22.53, 0.05), (24.63, 0.08)]",
+   "t": 7.99
+  },
+  {
+   "tipo": "legenda-relampago",
+   "msg": "1 grupo(s) de legenda < 0,25 s na tela (ilegíveis): [(81.0, 0.15, 'MAS SE O')]",
+   "t": 81.0
+  },
+  {
+   "tipo": "congelado",
+   "msg": "topo-esq: imagem parada 0.0-0.43 s (0.4 s)",
+   "t": [
+    0.0,
+    0.43
+   ]
+  }
+ ],
+ "tempo_total_s": 21.2
+}

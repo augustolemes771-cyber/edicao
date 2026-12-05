@@ -1,0 +1,245 @@
+{
+ "projeto": "al-1311-ad03",
+ "arquivo": "out/al-1311-ad03-final.mp4",
+ "reprova": [
+  {
+   "tipo": "retranscricao",
+   "msg": "src/projetos/rev-al-1311-ad03/transcricao.json é mais velho que o final: rode com --transcrever"
+  }
+ ],
+ "aviso": [
+  {
+   "tipo": "legenda-relampago",
+   "msg": "7 grupo(s) de legenda < 0,25 s na tela (ilegíveis): [(14.0, 0.05, 'ISSO AQUI PODE'), (16.6, 0.05, 'NÃO É O'), (21.0, 0.03, 'QUANDO O FÍGADO'), (21.1, 0.04, 'E O SEU')]",
+   "t": 14.0
+  }
+ ],
+ "medidas": {
+  "janelas_ouvidas": 0,
+  "janelas_falhas": [],
+  "seta_origem": "frase",
+  "info": "out/ass/al-1311-ad03-info.json",
+  "vel": 1.1,
+  "render_json_deste_final": true,
+  "dur_video": 104.5,
+  "dur_audio": 104.4795,
+  "res": "1080x1920",
+  "fps": "30/1",
+  "dur_audio_decodificado": 104.448,
+  "fim_voz": 104.09,
+  "folga_fim": 0.358,
+  "nivel_fala_dB": -13.3,
+  "piso_dB": -36.1,
+  "buracos": [],
+  "buracos_fortes": [],
+  "legenda_relampago": [
+   [
+    14.0,
+    0.05,
+    "ISSO AQUI PODE"
+   ],
+   [
+    16.6,
+    0.05,
+    "NÃO É O"
+   ],
+   [
+    21.0,
+    0.03,
+    "QUANDO O FÍGADO"
+   ],
+   [
+    21.1,
+    0.04,
+    "E O SEU"
+   ],
+   [
+    40.6,
+    0.06,
+    "FÍGADO SOBRECARREGADO É"
+   ],
+   [
+    60.7,
+    0.18,
+    "QUE É O"
+   ],
+   [
+    84.2,
+    0.05,
+    "SE VOCÊ SE"
+   ]
+  ],
+  "palavras_legenda": 303,
+  "seta_inicio": 95.95,
+  "seta_fim": 104.45,
+  "seta_pixels": [
+   15635,
+   15634
+  ],
+  "congelado_baixo": [],
+  "congelado_outros": [],
+  "quadros_rosto": 418,
+  "quadros_total": 418,
+  "legenda_tampa_rosto": [],
+  "foto_tampa_rosto": {},
+  "cabeca_cortada": [],
+  "cortes_tomada": [
+   {
+    "de": 12.32,
+    "ate": 15.72,
+    "texto": "Bom, tem um órgão em você"
+   },
+   {
+    "de": 20.18,
+    "ate": 21.35,
+    "texto": "Isso aqui pode te"
+   },
+   {
+    "de": 24.25,
+    "ate": 25.78,
+    "texto": "Não é o estômago,"
+   },
+   {
+    "de": 31.15,
+    "ate": 35.75,
+    "texto": "Quando o fígado não funciona bem e o seu"
+   },
+   {
+    "de": 47.22,
+    "ate": 69.15,
+    "texto": "Tem um suplemento que vai ajudar exatamente nisso. Melhorar a digestão e ajudar ele a limpar. Tem um suplemento aqui que vai ajudar exatamente nisso. Melhorar a digestão e ajudar ele a se limpar do jeito..."
+   },
+   {
+    "de": 82.92,
+    "ate": 87.05,
+    "texto": "Fígado sobrecarregado é"
+   },
+   {
+    "de": 114.68,
+    "ate": 114.95,
+    "texto": "é o"
+   },
+   {
+    "de": 126.42,
+    "ate": 127.88,
+    "texto": "E ainda é um"
+   },
+   {
+    "de": 135.42,
+    "ate": 136.68,
+    "texto": "gente que"
+   },
+   {
+    "de": 145.08,
+    "ate": 146.52,
+    "texto": "Se você se"
+   },
+   {
+    "de": 154.02,
+    "ate": 155.32,
+    "texto": "E o NAC que"
+   },
+   {
+    "de": 161.95,
+    "ate": 183.45,
+    "texto": "Clica no... Clica no link abaixo. Clica no link aqui abaixo. Clica no link aqui embaixo, porque esse valor, o estoque, vai muito rápido. Clica no link aqui abaixo, porque..."
+   }
+  ]
+ },
+ "tempos": {
+  "ffprobe": 0.1,
+  "audio": 0.6,
+  "legenda": 0.6,
+  "nomes": 0.6,
+  "copy": 0.6,
+  "seta": 1.0,
+  "congelado": 11.0,
+  "rosto": 21.8,
+  "folha": 22.7
+ },
+ "severidade_rebaixada": [],
+ "final": {
+  "mtime": 1796244168.491975,
+  "size": 203821770
+ },
+ "desvios": [],
+ "plano_resumo": {
+  "headline": false,
+  "fotos": 0,
+  "produto": 2,
+  "split": 0,
+  "fundo": 0,
+  "sons": 1,
+  "semLegenda": false,
+  "duplas": false
+ },
+ "quadros": [
+  {
+   "t": 0.3,
+   "motivo": "início",
+   "luma": 96.4,
+   "arquivo": "out/conferir/al-1311-ad03-folha.jpg"
+  },
+  {
+   "t": 14.0,
+   "motivo": "aviso legenda-relampago",
+   "luma": 93.6,
+   "arquivo": "out/conferir/al-1311-ad03-folha.jpg"
+  },
+  {
+   "t": 26.12,
+   "motivo": "grade",
+   "luma": 99.0,
+   "arquivo": "out/conferir/al-1311-ad03-folha.jpg"
+  },
+  {
+   "t": 51.3,
+   "motivo": "produto nac-nacaoverde.png",
+   "luma": 160.3,
+   "arquivo": "out/conferir/al-1311-ad03-folha.jpg"
+  },
+  {
+   "t": 78.38,
+   "motivo": "grade",
+   "luma": 95.6,
+   "arquivo": "out/conferir/al-1311-ad03-folha.jpg"
+  },
+  {
+   "t": 91.21,
+   "motivo": "produto nac-nacaoverde.png",
+   "luma": 160.0,
+   "arquivo": "out/conferir/al-1311-ad03-folha.jpg"
+  },
+  {
+   "t": 96.25,
+   "motivo": "seta",
+   "luma": 162.8,
+   "arquivo": "out/conferir/al-1311-ad03-folha.jpg"
+  },
+  {
+   "t": 104.4,
+   "motivo": "último quadro",
+   "luma": 162.6,
+   "arquivo": "out/conferir/al-1311-ad03-folha.jpg"
+  }
+ ],
+ "quadros_omitidos": [],
+ "folha": "out/conferir/al-1311-ad03-folha.jpg",
+ "aprovado": false,
+ "ok": false,
+ "status": "REPROVADO",
+ "falhas": [
+  {
+   "tipo": "retranscricao",
+   "msg": "src/projetos/rev-al-1311-ad03/transcricao.json é mais velho que o final: rode com --transcrever"
+  }
+ ],
+ "avisos": [
+  {
+   "tipo": "legenda-relampago",
+   "msg": "7 grupo(s) de legenda < 0,25 s na tela (ilegíveis): [(14.0, 0.05, 'ISSO AQUI PODE'), (16.6, 0.05, 'NÃO É O'), (21.0, 0.03, 'QUANDO O FÍGADO'), (21.1, 0.04, 'E O SEU')]",
+   "t": 14.0
+  }
+ ],
+ "tempo_total_s": 22.7
+}

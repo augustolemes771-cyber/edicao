@@ -1,0 +1,282 @@
+[
+ {
+  "workflow": "correcao-auditoria",
+  "agente": "ver:v3011-ad06",
+  "descricao": "Folga depois da última palavra continua abaixo dos 0,14 s da regra 3 (já declarado pelo agente como limite do montar-ads: o \"Tchau\" fora da copy começa 0,12 s depois do \"seu\" no bruto; para mais folga seria preciso mudar o script ou congelar quadro). O arquivo termina em silêncio, sem estalo, então é só registro.",
+  "evidencia": "Áudio decodificado do final (16 kHz mono, RMS 20 ms, sem edit list): \"seu\" em -13/-16 dB até 71,62 s; depois 71,64 -25,8 | 71,66 -30,1 | 71,68 -28,9 | 71,70 -33,3 dB e fim em 71,70 s. Folga medida ~0,07-0,08 s (o agente disse ~0,09 s).",
+  "gravidade": "baixa"
+ },
+ {
+  "workflow": "correcao-auditoria",
+  "agente": "ver:al-1511-ad02",
+  "descricao": "Legenda da segunda frase do CTA (173,5–176,6 s) adiantada em ~1,3–1,6 s e sem as palavras \"SE VOCÊ DER A SORTE DE VER O LINK\": enquanto ela fala \"Se você der a sorte de ver o link aparecendo aqui embaixo\" a tela já mostra \"APARECENDO AQUI EMBAIXO\", \"JÁ CLICA AÍ\" e \"PARA VER ANTES\". NÃO é regressão da correção: o trecho do bruto [298,03–305,2 s] e a transcrição do bruto nessa região não mudaram (o diff contra o backup só toca 273,63–281,30 s), então o render anterior já tinha isso e a auditoria não apontou. Causa igual à do defeito corrigido: a transcrição do bruto colapsou as 3 tomadas de \"Se você der a sorte...\" (294,84–304,54 s) e coloca \"aparecendo\" em 298,01 s quando o áudio real ali é \"Se\" (onset RMS em 298,13 s no bruto). Correção do mesmo tipo: substituir em src/projetos/al-1511-ad02/transcricao.json as palavras de 294,84–304,54 s pelas 21 palavras reais com tempos no bruto = 298,03 + (t_final − 173,47) × 1,1 (somando 0,09 s depois de 301,365 e 0,065 s depois de 302,515 pelas duas micro-lacunas dos trechos), ex.: Se ≈298,09; link ≈299,56–299,82; aparecendo ≈299,82–300,49; já ≈301,5; novo ≈304,1–304,6; conferir com whisper-cli na janela 297,9–305,3 s do bruto e remontar. Não bloqueia a aprovação pela regra (não é regressão), mas é no CTA e o usuário notaria.",
+  "evidencia": "Quadros lidos: C:/Users/vanus/AppData/Local/Temp/claude/0e6e4d08cb1cd57c/db0784c8-e827-4a34-955c-d9beef2606ee/scratchpad/ver-al-1511-ad02-q173.6.jpg = \"APARECENDO AQUI EMBAIXO\" (APARECENDO destacado) enquanto a fala é \"Se\" (rev 173,52–173,70; onset RMS 173,62 s); ver-al-1511-ad02-q174.5.jpg = \"APARECENDO AQUI EMBAIXO\" (EMBAIXO destacado) na fala \"sorte\" (174,19–174,50); ver-al-1511-ad02-q175.5.jpg = \"JÁ CLICA AÍ\" na fala \"aparecendo\" (175,10–175,71); ver-al-1511-ad02-q176.5.jpg = \"PARA VER ANTES\" na fala \"embaixo\" (175,95–176,56); a partir de 177,5 s volta a bater (\"PARA VER ANTES\" com PARA na fala \"para\" 177,29). ASS out/ass/al-1511-ad02.ass: \"APARECENDO AQUI EMBAIXO\" 190,81–192,79 (final 173,46–175,26), \"JÁ CLICA AÍ\" 192,79–193,96 (175,26–176,33), nenhum evento com \"SE VOCÊ DER\"/\"SORTE\"/\"LINK\" depois de 184,93. Fala confirmada por whisper-cli (large-v3-turbo) só na janela 173,3–179,76 s do final: \"muito rápido se você der a sorte de ver o link aparecendo aqui embaixo já clica aí para ver antes que ele suma de novo\". Transcrição do bruto em 298,01–305,2 s tem só \"aparecendo aqui embaixo, já clica aí para ver antes que ele suma de novo.\" (12 palavras) para 7 s de áudio que contêm 21 palavras; RMS do bruto: silêncio até 298,11 s e fala a partir de 298,13 s (o \"Se\"), ou seja a transcrição está ~3,2 s adiantada nesse ponto (\"Se\" da tomada em 294,84).",
+  "gravidade": "media"
+ },
+ {
+  "workflow": "correcao-auditoria",
+  "agente": "ver:fe-2611-ad04",
+  "descricao": "Emenda 'pele.' → 'Não, gente' ficou apertada: entre o fim do som de 'pele' e o começo de 'Não' há só ~0,08 s (sem a pausa natural que havia no bruto). Não há palavra engolida (whisper-cli ouve 'pele. Não, gente' inteiros), mas a respiração soa colada.",
+  "evidencia": "Energia do final (20 ms): 'pele' -11 a -21 dB até 5,12 s, cauda -21 a -30 dB de 5,24 a 5,46 s, vale -45 dB em 5,48 s (emenda), 'Não' a -21 dB a partir de 5,52 s. whisper-cli (janela 4,6-9,6 s do final): pele 5,22-5,42, Não 5,42-5,58, gente 5,66-5,87. No bruto o trecho mantido vai até 7,45 s (out/ass/fe-2611-ad04-trechos.json) e whisper-cli na janela 6,5-7,45 s do bruto ouve só '...da minha pele.' (nenhum 'E').",
+  "gravidade": "baixa"
+ },
+ {
+  "workflow": "correcao-auditoria",
+  "agente": "ver:fe-2611-ad04",
+  "descricao": "Folga curta depois da última palavra: 'casa.' cai abaixo de -35 dB em ~56,38 s e o arquivo fecha em 56,50 s (≈0,12 s). Já estava assim antes da correção (o agente relatou), não é regressão.",
+  "evidencia": "Energia do final (20 ms): 56,32 s -21 dB, 56,34 -28, 56,36 -31, 56,38 -36, 56,40-56,48 entre -36 e -39 dB; ffprobe duração vídeo 56,500 s / áudio 56,500 s. Retranscrição rev-fe-2611-ad04: 'casa.' 55,98-56,36 s.",
+  "gravidade": "baixa"
+ },
+ {
+  "workflow": "correcao-auditoria",
+  "agente": "ver:al-1311-ad02",
+  "descricao": "Legenda mostra 'ELE ELE É' (palavra duplicada) de ~32,8 a ~33,1 s, enquanto o áudio diz só 'Ele é' uma vez. O primeiro ELE é a palavra ' Ele' 52,06–52,32 s da tomada errada do bruto: o meio dela (52,19) fica antes do início do corte [52.4, 68.9] do plano, então montar-ads não a apaga e ela entra na legenda sem áudio correspondente. Já existia antes da correção (a auditoria viu 'ELE VEM COMPLETO' nesse instante, com o mesmo ELE perdido), mas com o texto novo passou a parecer gagueira. Correção opcional: começar o corte em 52.0 (cortar [[44.6, 47.3], [52.0, 68.9], [107.85, 111.3]]) ou apagar a entrada ' Ele' 52060 do transcricao.json e remontar; os trechos de áudio não mudam (o trecho mantido já termina em 50,415 s).",
+  "evidencia": "Tira de legendas 32,3–33,2 s a cada 0,1 s: C:/Users/vanus/AppData/Local/Temp/claude/0e6e4d08cb1cd57c/db0784c8-e827-4a34-955c-d9beef2606ee/scratchpad/ver-al-1311-ad02-ele.jpg (32,3–32,7 'É ORIGINAL'; 32,8–32,9 'ELE ELE É' com o 2º ELE em vermelho; 33,0–33,1 'ELE ELE É' com o É em vermelho; 33,2 'REGISTRADO NA ANVISA'). whisper-cli no final 32,30–33,20 s: 'Ele é registrado.' (um só Ele); rev-al-1311-ad02: 'original?' 31,80–32,54, 'Ele' 32,54–32,73. Energia do final: fim de 'original?' em 32,60, silêncio 32,62–32,70, 'Ele' em 32,72. transcricao.json do bruto: ' original?' 49,17–50,12, ' Ele' 52,06–52,32, ' é' 52,32–52,49 (meio 52,405, apagado pelo corte); trechos pulam de 50,415 para 69,0 s.",
+  "gravidade": "baixa"
+ },
+ {
+  "workflow": "correcao-auditoria",
+  "agente": "ver:la-2211-ad05",
+  "descricao": "Legenda 'O PROBLEMA É' entra ~0,24 s antes da voz: aparece em ~21,10 s (ainda sobre o quadro das duplas, com a boca da moça da direita fechada), o corte visual para o resto é em 21,27 s e a voz 'O problema' só começa em 21,34 s (envelope 10 ms: pausa de -20 a -38 dB entre 21,13 e 21,33 s, ataque -11 dB em 21,34 s). PRÉ-EXISTENTE, não é regressão: o final antigo (fix-la-2211-ad05-final-old.mp4) tem a mesma legenda no mesmo instante e o áudio é idêntico; vem da transcrição do bruto (Whisper marcou 'O' em 21,06 s).",
+  "evidencia": "C:/Users/vanus/AppData/Local/Temp/claude/0e6e4d08cb1cd57c/db0784c8-e827-4a34-955c-d9beef2606ee/scratchpad/ver-la-2211-ad05-cut.jpg (linha 1 = novo, linha 2 = antigo, 30 fps de 21,00 a 21,47 s: legenda muda no 4º quadro, corte no 9º/7º) e ver-la-2211-ad05-gcorte.jpg / ver-la-2211-ad05-gcorte-old.jpg",
+  "gravidade": "baixa"
+ },
+ {
+  "workflow": "correcao-auditoria",
+  "agente": "ver:al-1311-ad03",
+  "descricao": "Resta um vão de ~15 ms quase mudo (-54 a -80 dB) entre o fim do ruído de sala e o ataque do efeito sonoro, porque o silêncio digital do bruto começa em 2,05 s e o efeito só em 2,06 s. Inaudível na prática (mascarado pelo ataque a -11 dB logo em seguida), mas sons[0].de=2.05 fecharia tudo.",
+  "evidencia": "RMS por 5 ms do out/al-1311-ad03-final.mp4: 1,650:-34,4 1,655:-37,5 1,660:-80,4 1,665:-70,0 1,670:-53,8 1,675:-27,2 1,680:-13,0 (ataque do efeito). Maior sequência de amostras exatamente zero em 1,4-3,6 s: 0,7 ms.",
+  "gravidade": "baixa"
+ },
+ {
+  "workflow": "correcao-auditoria",
+  "agente": "ver:al-1511-ad04",
+  "descricao": "Fora do escopo da auditoria e NÃO regressão (o agente avisou e o trecho não foi tocado; a transcrição original já tinha os mesmos tempos): entre 12,1 e 14,7 s do final a legenda continua 0,3-0,6 s adiantada, com o bloco inteiro trocado por ~2 s. É o mesmo mecanismo do defeito #2 (Whisper do bruto cedo depois da pausa 20,6-21,2) e passa do limite de 0,2 s que a própria auditoria usou.",
+  "evidencia": "Energia RMS 10 ms do final (C:/Users/vanus/AppData/Local/Temp/claude/0e6e4d08cb1cd57c/db0784c8-e827-4a34-955c-d9beef2606ee/scratchpad/ver-al-1511-ad04-final16k.wav): pausa 11,93-12,11; 'ficava' 12,12-12,52; 'rolando' 12,62-13,09; pausa 13,10-13,25; 'na cama' 13,26-13,69; 'acordava' 13,79-14,07; 'várias' ~14,13-14,45; 'vezes' 14,45-14,71 (retranscrição rev-al-1511-ad04 bate: ficava 12,05-12,52, rolando 12,52-13,08, cama 13,24-13,68, acordava 13,68-14,09). .ass/1,1: ROLANDO destacado 12,09-12,58 (enquanto diz 'ficava'), NA CAMA na tela 12,58-13,11 (enquanto diz 'rolando'), ACORDAVA 13,11-13,65 (enquanto diz 'na cama'), VÁRIAS 13,65-14,13 (enquanto diz 'acordava'), VEZES 14,13-14,46, NA NOITE 14,46-15,14. Quadros lidos: 12,30 s mostra 'EU FICAVA ROLANDO' com ROLANDO destacado (fala: 'ficava'); 13,50 s mostra 'ACORDAVA VÁRIAS VEZES' com ACORDAVA destacado (fala: 'cama'). Folha C:/Users/vanus/AppData/Local/Temp/claude/0e6e4d08cb1cd57c/db0784c8-e827-4a34-955c-d9beef2606ee/scratchpad/ver-al-1511-ad04-folha1.jpg (quadros 5 e 6).",
+  "gravidade": "media"
+ },
+ {
+  "workflow": "correcao-auditoria",
+  "agente": "ver:al-1511-ad04",
+  "descricao": "Legenda 'QUE MANDA EMBALAGEM' omite o 'A' de 'que manda a embalagem' (a criadora fala o artigo). Pré-existente: a transcrição original (fix-al-1511-ad04-transcricao-orig.json) também não tinha o token; não é regressão da correção.",
+  "evidencia": "Quadro 32,90 s: 'QUE MANDA EMBALAGEM' com EMBALAGEM destacado (folha ver-al-1511-ad04-folha2.jpg, quadro 2). Retranscrição do final: manda 32,52-32,78 | a 32,78-32,83 | embalagem 32,83-33,34. src/projetos/al-1511-ad04/transcricao.json: manda 62,30-62,42 → embalagem 62,54-63,22, sem 'a'.",
+  "gravidade": "baixa"
+ },
+ {
+  "workflow": "correcao-auditoria",
+  "agente": "ver:al-1311-ad01",
+  "descricao": "Fora das 4 frases corrigidas, a legenda karaokê está adiantada 0,5-1,4 s em vários trechos (defeito pré-existente da transcrição de 01/12, não criado pela correção; a auditoria não o apontou). Trechos com maior desvio no final: 7,4-8,8 s (PORQUE/COMEU ~1 s antes), 13,3-14,7 s (BACTÉRIA/FOLGADA ~1,1 s), 22,7-26,3 s (PROPRIEDADE/PORQUE/O MEU PAI/PASSOU 1,0-1,35 s), 29,0-31,2 s (MUDOU/ALIMENTAÇÃO/CORTOU ~1,2 s), 37,1-38,3 s (~0,9 s), 47,0-49,5 s (E CADA VEZ MAIS BACTÉRIAS 1,1-1,45 s), 54,8-57,4 s (QUE ERA UMA PODRIDÃO ~1,1-1,2 s), 76,1-79,0 s (~0,6-0,85 s) e 98,1-99,8 s (É O NAC DA NAÇÃO VERDE do CTA 0,5-1,3 s). Além disso faltam na legenda algumas palavras faladas (ex.: \"tô te\" em 22,7 s, \"já tomava o\" em 29,0 s, \"Até que ele descobriu que\" em 37,1 s, \"aí a digestão dele\" em 47,0 s, \"nem se fala dos gases\" em 54,8 s).",
+  "evidencia": "Comparação palavra a palavra das 371 linhas karaokê de out/ass/al-1311-ad01.ass (tempos ÷1,1001) com src/projetos/rev-al-1311-ad01/transcricao.json (14:42, mais nova que o mp4). Confirmado por whisper-cli large-v3-turbo em janelas curtas do áudio do final: janela 22,5-28,5 s ouve \"porque\" em 25,49 s e \"passou\" em 26,38 s (rev: 25,04/25,83), mas a legenda grifa PORQUE em 23,69 s e PASSOU em 24,84-25,38 s (quadros 24,90 e 25,30 s: PASSOU em vermelho; 26,70 s: TRATANDO em vermelho enquanto se ouve \"mais de\"). Janela 47,3-51 s: \"bactérias\" em 49,64 s (rev 49,23), legenda grifa BACTÉRIAS em 48,16-49,07 s (quadros 48,40 e 48,80 s). CTA: envelope RMS do final tem pausa em 99,40-99,78 s e a fala \"da Nação Verde\" começa em 99,80 s, mas a legenda mostra DA (99,32) e NAÇÃO (99,48) em vermelho dentro da pausa (quadro 99,70 s) e VERDE já grifado em 99,77-100,6 s (quadros 100,10 e 100,60 s).",
+  "gravidade": "media"
+ },
+ {
+  "workflow": "correcao-auditoria",
+  "agente": "ver:al-1311-ad01",
+  "descricao": "Dentro da frase corrigida (a), as palavras FAZ/O/SEU/CORPO/PRODUZIR/GLUTATIONA ficaram ~0,35-0,45 s atrasadas em relação à fala (o agente distribuiu os tempos por mapa linear), e em (d) QUE/COMPREI ~0,45 s atrasadas. O grupo certo está na tela e o nome do produto aparece; é só o grifo da palavra que corre um pouco atrás.",
+  "evidencia": "Legenda (ASS ÷1,1001): FAZ 67,52 s, SEU 67,83, CORPO 68,05, GLUTATIONA 68,88, QUE 111,94, COMPREI 112,10; retranscrição do final: faz 67,15, seu 67,43, corpo 67,64, glutationa 68,55, que 111,48, comprei 111,65. ELE está certo (grifo em 67,08 s; onset RMS de \"Ele\" em 67,16 s após piso em 67,00-67,14).",
+  "gravidade": "baixa"
+ },
+ {
+  "workflow": "correcao-auditoria",
+  "agente": "ver:lo-2811-6",
+  "descricao": "Em 'Quer experimentar?' (57,45-57,95 s do final) a boca fica num sorriso aberto com dentes quase estático, sem fechamento labial visível para o p e o m de 'ex-p-eri-m-entar' (áudio: p ~57,60, m ~57,70-57,78). Pode ser fala sorrindo com lábios retraídos, mas o quadro não confirma a articulação dessa palavra; todas as âncoras seguintes (pausa, p de 'Aperta', fechamento antes de 'pega', mão apontando em 'aqui embaixo', fim da fala) batem, então fica como observação e não como dessincronia.",
+  "evidencia": "C:/Users/vanus/AppData/Local/Temp/claude/0e6e4d08cb1cd57c/db0784c8-e827-4a34-955c-d9beef2606ee/scratchpad/ver-lo-2811-6-exp30.jpg (9 quadros nativos a 30 fps, 57,53-57,80 s: lábios sempre separados, dentes à mostra) e ver-lo-2811-6-exp-hr.jpg (20 fps, 57,40-57,95). RMS 20 ms do final: 'Quer ex' 57,48-57,58 (-15..-20 dB), queda em 57,60 (-27), 'peri' 57,62-57,68, nasal 57,70-57,78 (-23..-25), 'tar' 57,80-57,92.",
+  "gravidade": "baixa"
+ },
+ {
+  "workflow": "correcao-auditoria",
+  "agente": "ver:lo-2811-6",
+  "descricao": "O loudnorm foi recalculado com o novo trecho: o áudio ficou uniformemente ~2,6 dB mais baixo do que no final anterior (0-57 s). Não é regressão de corte nem de conteúdo; o integrado está em -14,3 LUFS, LRA 3,5 LU, dentro do esperado.",
+  "evidencia": "Envelope RMS 100 ms comparado entre C:/Users/vanus/AppData/Local/Temp/claude/0e6e4d08cb1cd57c/db0784c8-e827-4a34-955c-d9beef2606ee/scratchpad/fix-lo-2811-6-final-antes.mp4 e out/lo-2811-6-final.mp4 em 0-57 s: média antes-novo = +2,63 dB, sem deslocamento temporal; ebur128 do final: I -14,3 LUFS.",
+  "gravidade": "baixa"
+ },
+ {
+  "workflow": "correcao-auditoria",
+  "agente": "ver:al-1611-ad03",
+  "descricao": "Pré-existente (não é regressão desta correção): três palavras faladas no áudio do final não aparecem na legenda porque o Whisper do bruto as colocou dentro de silêncios removidos/cortes e o montar-ads apaga pelo ponto médio: 'Bom,' (bruto 24,10-24,30 dentro do cortar [18.5,24.3]; no final ela diz 'isso. Bom, o magnésio' em ~14,6-14,9 s, legenda pula de ISSO para O MAGNÉSIO), 'que' de 'magnésios que eu resolvi' (~38,5 s do final, legenda MAGNÉSIOS -> EU RESOLVI) e 'Nós' de 'Nós brasileiros' (~39,9 s, legenda PROBLEMAS -> BRASILEIROS). Mesma família do 'link' que o agente corrigiu no CTA; nenhuma delas foi tocada pelo agente nem citada na auditoria.",
+  "evidencia": "whisper-cli na janela 14,2-15,6 s do final: 'isso. Bom, o magnésio'; .ass (tempos /1.1): ISSO 14,60-14,74, O 14,74-14,83, MAGNÉSIO 14,83-15,27 (sem BOM). Retranscrição rev: 'Que' 38,44-38,62 e 'Nós' 39,82-40,11; .ass: MAGNÉSIOS 38,12-38,54 -> EU 38,55; PROBLEMAS 39,61-39,95 -> BRASILEIROS 39,95. Bruto transcricao.json: 'Bom,' 24,10-24,30; 'que' 59,27-59,49 (silêncio 58,975-59,575); 'Nós' 64,30-64,61 (silêncio 60,925-64,65).",
+  "gravidade": "baixa"
+ },
+ {
+  "workflow": "correcao-auditoria",
+  "agente": "ver:al-1611-ad03",
+  "descricao": "Pré-existente, grafia: a legenda escreve CHAMADA nas quatro ocorrências ('é chamada de câimbra/confusão/fraqueza/insônia'), enquanto a copy pede 'chamada' nas duas primeiras e 'chamado' nas duas últimas e a retranscrição do final ouve 'chamado' nas quatro. Foneticamente quase igual; o copyvsfinal já listava 'REPLACE chamada|chamado (x2)'. Não mexido pelo agente.",
+  "evidencia": ".ass destaques: CHAMADA em 1,71 / 4,45 / 7,98 / 11,26 s; rev: 'chamado' 1,74 / 4,67 / 8,21 / 11,76 s.",
+  "gravidade": "baixa"
+ },
+ {
+  "workflow": "correcao-auditoria",
+  "agente": "rever:al-1311-ad03",
+  "descricao": "Legenda ~1 s atrasada em 33,4-37,8 s (trecho \"suplemento aqui que vai ajudar exatamente nisso. Melhorar a digestão e ajudar ele\"). Pré-existente (vem de src/projetos/al-1311-ad03/transcricao.json, cujos tempos em 71,9-77 s do bruto estão errados: \"ajudar\" 73,065 e \"exatamente\" 73,245 a só 0,18 s um do outro; a cópia anterior do agente, fix-al-1311-ad03-transcricao-antes.json, tem os mesmos tempos menos 0,10 s), não foi criado pela correção, mas é visível.",
+  "evidencia": "Quadros a 5 fps do final (C:/Users/vanus/AppData/Local/Temp/claude/0e6e4d08cb1cd57c/db0784c8-e827-4a34-955c-d9beef2606ee/scratchpad/ver-al-1311-ad03-g4a.jpg): \"SUPLEMENTO\" em vermelho em 33,4-34,0 s (fala 33,15-33,60 pela retranscrição); \"VAI\" em 34,8-35,0 (fala 33,99-34,06); \"AJUDAR\" em 35,2 (fala 34,06-34,53); \"EXATAMENTE\" em 35,4-35,8 (fala 34,53-34,92; em 35,41 s a boca fecha para o 'm' de \"melhorar\", quadros 1061-1062, e o áudio ataca em 35,41); \"NISSO\" em 36,0-36,6 (fala 34,92-35,36); \"E AJUDAR ELE\" em 37,4-37,6 (fala 36,44-37,15).",
+  "gravidade": "media"
+ },
+ {
+  "workflow": "correcao-auditoria",
+  "agente": "rever:al-1311-ad03",
+  "descricao": "Legenda ~0,6-1,0 s adiantada e sem as palavras \"E O NAC\" bem na hora do produto (93,0-95,8 s): na transcrição do bruto \"E o NAC que\" está em 155,54-156,33 s, dentro da pausa 155,49-156,805 que o montar-ads cortou (a fala real está depois de 156,8). Pré-existente (mesmos tempos na cópia 'antes').",
+  "evidencia": "ver-al-1311-ad03-g5e2.jpg: \"QUE EU TÔ\" na tela de 93,0 a 93,6 s enquanto ela diz \"E o NAC\" (retranscrição: E 92,98, o 93,13, NAC 93,24, que 93,62, eu 94,05, estou 94,25); \"INDICANDO É ESSE\" de 93,8 a 95,0 s com \"indicando\" falado só em 94,89; split do produto começa em 93,0 s, junto com \"E o NAC\" (plano produto de=155,54), confirmando que a fala é essa.",
+  "gravidade": "media"
+ },
+ {
+  "workflow": "correcao-auditoria",
+  "agente": "rever:al-1311-ad03",
+  "descricao": "Legenda 0,3-0,6 s adiantada em 16,4-20,2 s e 64,4-68,2 s, e 0,3-0,45 s atrasada em 100,3-103,5 s (tempos do Whisper no bruto; pré-existente).",
+  "evidencia": "ver-al-1311-ad03-g5c.jpg: \"SOLUCIONAR\" em vermelho 16,4-17,0 (fala 17,05-17,68), \"NÃO É O\" 19,0-19,6 (fala 19,54-20,0). ver-al-1311-ad03-g5d.jpg: \"PODERIA\" 64,6-64,8 (fala 64,98), \"CONSEGUE\" 66,8-67,2 (fala 67,23), \"VOCÊ\" 66,2-66,4 (fala 66,75). ver-al-1311-ad03-g4b.jpg: \"ESTOQUE\" 100,7-101,1 (fala 100,38-100,84), \"MUITO\" 101,5-101,7 (fala 101,04-101,37), \"RÁPIDO\" 101,9-102,3 (fala 101,37-101,86).",
+  "gravidade": "baixa"
+ },
+ {
+  "workflow": "correcao-auditoria",
+  "agente": "rever:al-1311-ad03",
+  "descricao": "Legenda \"TEM TEM UM\" em 33,0-33,2 s: só um \"tem\" é falado. O \"Tem\" 48,74-49,12 s do bruto (falso começo da tomada anterior, fora do trecho [45,23-48,69]) entra na frase da legenda. Pré-existente.",
+  "evidencia": "ver-al-1311-ad03-g4a.jpg quadros 33,00 e 33,20 (\"TEM TEM UM\", primeiro e depois segundo TEM em vermelho); RMS do final: \"chato\" acaba em 32,85, silêncio 32,86-32,96 (emenda), \"Tem\" 32,97-33,09, \"um\" 33,1-33,2; retranscrição tem um só \"Tem\" (32,92-33,07).",
+  "gravidade": "baixa"
+ },
+ {
+  "workflow": "correcao-auditoria",
+  "agente": "rever:al-1311-ad03",
+  "descricao": "Estalo de boca depois da última palavra: -20/-23 dB em 106,16-106,18 s (voz de \"caro\" já em -31 dB desde 106,10), 0,12 s antes do fim do áudio. Vem do bruto (194,44-194,49 s, -22/-28 dB); o final anterior acabava em 106,155 e não o tinha.",
+  "evidencia": "RMS 10 ms do áudio do final: 106,15:-31 106,16:-21 106,17:-23 106,18:-20 106,19:-27 106,20:-24 ... 106,30:-30 (fim 106,304). No bruto novo (-ss 193,5): 194,44:-22 194,45:-24 194,46:-22 194,47:-28 194,48:-25, depois ruído de sala -33.",
+  "gravidade": "baixa"
+ },
+ {
+  "workflow": "correcao-auditoria",
+  "agente": "rever:al-1311-ad03",
+  "descricao": "Vídeo 106,400 s mas áudio decodificado 106,304 s: os últimos 3 quadros ficam sem amostras (ruído de sala a -31 dB cai para mudo). Pelo ffprobe (106,400 x 106,382) passa no ±0,05, decodificado não.",
+  "evidencia": "ffprobe: vídeo duration=106,400000 nb_frames=3192; áudio duration=106,381542. ffmpeg -> wav mono 48 kHz: 106,304 s.",
+  "gravidade": "baixa"
+ },
+ {
+  "workflow": "reeditar",
+  "agente": "ver:v2611-ad06",
+  "descricao": "Folga curtíssima depois da última palavra: \"estoque\" termina em ~100,85 s e o arquivo acaba em 100,93 s (≈80 ms de silêncio). A palavra sai inteira (whisper-cli nos últimos 4 s: \"...corre porque ainda tem no estoque.\"), mas o corte final fica em cima do fim da fala. Não é regressão: os cortes não mudaram nesta correção.",
+  "evidencia": "RMS por janela de 64 ms a partir de 99,5 s: -22,9 dB em 100,84 s e -44,8 dB em 100,91 s; ffprobe vídeo 100,933 s / áudio 100,914 s. Transcrição do trecho em C:/Users/vanus/AppData/Local/Temp/claude/0e6e4d08cb1cd57c/db0784c8-e827-4a34-955c-d9beef2606ee/scratchpad/ver-v2611-ad06-fim4.wav.",
+  "gravidade": "baixa"
+ },
+ {
+  "workflow": "reeditar",
+  "agente": "ver:lo-2711-2",
+  "descricao": "O clipe da animação recomeça uma vez no meio do gancho: corte seco de 'mãos nas costas com brilho vermelho' para 'figura escura inteira' aos ~7,65 s do final (clipe de 8,4 s em loop para cobrir 10,9 s). Não é congelamento nem erro de conteúdo, e o roteiro admite variar a edição; só fica um pouco visível. Se incomodar, 'ate': 8.84 no split e na headline (sai sem repetir, como na ref que corta no meio da fala) e novo render.",
+  "evidencia": "Quadros 7,63 / 7,66 / 7,70 s do topo (C:/Users/vanus/AppData/Local/Temp/claude/0e6e4d08cb1cd57c/db0784c8-e827-4a34-955c-d9beef2606ee/scratchpad/ver-lo-2711-2-loop.jpg): vista aproximada vermelha nos dois primeiros, figura inteira no terceiro. Filtro: loop=-1:size=252 (8,4 s a 30 fps) com overlay até 11,964 s pré-1,1x.",
+  "gravidade": "baixa"
+ },
+ {
+  "workflow": "reeditar",
+  "agente": "ver:lo-2711-2",
+  "descricao": "Folga curta depois da última palavra (pré-existente, não é regressão: a duração não mudou). 'Aproveita.' termina em ~90,96 s e o arquivo acaba em 91,10 s (~0,14 s).",
+  "evidencia": "RMS por 0,1 s a partir de 89 s: voz entre −16 e −23 dB até a janela 90,9–91,0 s (−22,7 dB); última janela 91,0–91,1 s −29 dB. src/projetos/rev-lo-2711-2/transcricao.json: 'Aproveita.' 90040–90960 ms. ffprobe: vídeo = áudio = 91,100 s.",
+  "gravidade": "baixa"
+ },
+ {
+  "workflow": "reeditar",
+  "agente": "ver:v2411-ad05",
+  "descricao": "Folga depois da última palavra é de só ~0,1 s: \"oportunidade\" termina em ~66,05 s e o vídeo acaba em 66,17 s. A palavra sai inteira (whisper-cli no rabo ouve \"eu no seu lugar não perderia essa oportunidade.\"), mas o vídeo corta seco logo depois. Não é regressão: a versão anterior tinha a mesma folga (voz até ~65,85 s, fim em 65,97 s); o bruto tem 94,5 s e o último trecho mantido acaba em 93,665 s, ou seja, há 0,8 s de bruto sobrando para dar a folga (regra de 02/12 do aprendizado.md linha 100: manter [[fim_da_fala-0.3, fim_da_fala+0.7]]).",
+  "evidencia": "RMS do final por 0,05 s (C:/Users/vanus/AppData/Local/Temp/claude/0e6e4d08cb1cd57c/db0784c8-e827-4a34-955c-d9beef2606ee/scratchpad/ver-v2411-ad05-afim.wav): 65,97 s -15,4 dB, 66,02 -21,9, 66,07 -28,7, 66,12 -36,5; duração total 66,166 s. transcricao.json: \"oportunidade.\" 92,58-93,64 s do bruto; trechos: último [90.805, 93.665]; bruto.mov = 94,50 s.",
+  "gravidade": "baixa"
+ },
+ {
+  "workflow": "reeditar",
+  "agente": "ver:v2411-ad05",
+  "descricao": "O recorte da criadora no canto inferior direito continua cobrindo a metade direita da legenda queimada do próprio ref durante 0-5,5 s (já apontado como baixo no diagnóstico original; o corretor decidiu não mexer e o roteiro pede a criadora no canto).",
+  "evidencia": "Quadros do final em 1,0/2,5/4,0/5,4 s (ver-v2411-ad05-gancho9.png): texto \"Você pode ganhar ma... / muscular mesmo env...do / Mas tem um detalhe... / creatina que muda...\" por baixo do recorte.",
+  "gravidade": "baixa"
+ },
+ {
+  "workflow": "reeditar",
+  "agente": "ver:v2611-ad04",
+  "descricao": "PRÉ-EXISTENTE (não é regressão: a versão anterior tem o mesmo defeito). Emenda engolindo palavras em ~6,6-7,8 s do final: a 'detecção de regravação' do montar-ads cortou o bruto em 9,86-11,35 s com base na transcrição do Whisper, que nesse trecho está ~0,8 s adiantada (ela coloca 'E antes que eu fale' dentro do silêncio 8,45-9,11 s do bruto). Na fala real a criadora diz 'E antes que eu fale, tá? Eu não tô usando filtro, eu não tô usando maquiagem, ó' (anáfora, não tomada repetida). O corte real removeu 'eu fale, tá? Eu não tô usando fil-' e deixou o fragmento '-tro': o final fica 'E antes que ...tro, eu não tô usando maquiagem', enquanto a legenda mostra 'EU FALE' e 'TÁ' (palavras que não estão no áudio) e nunca mostra FILTRO nesse ponto. O corretor classificou isso como 'variação de fala da própria criadora', o que está errado.",
+  "evidencia": "whisper-cli (janela 5,3-9,8 s do final, C:/Users/vanus/AppData/Local/Temp/claude/0e6e4d08cb1cd57c/db0784c8-e827-4a34-955c-d9beef2606ee/scratchpad/ver-v2611-ad04-w2.wav): 'agora. E antes que eu filtro, eu não tô usando maquiagem'; mesma janela do arquivo antigo (antes-v2611-ad04-final.mp4): texto idêntico. whisper-cli no BRUTO 7,8-13,8 s (ver-v2611-ad04-wb.wav): 'E antes que eu fale, tá? Eu não tô usando filtro, eu não tô usando maquiagem, ó' com E em 8,80, fale 9,97-10,27, tá 10,27-10,36, filtro 11,14-11,83, eu 11,83. Energia do bruto (RMS 100 ms): silêncio -35 a -54 dB em 8,45-9,11 s (onde src/projetos/v2611-ad04/transcricao.json põe E/antes/que/eu/fale 8,38-9,62) e pausa real -31/-35 dB em 11,72-11,94 (entre 'filtro,' e 'eu não tô usando maquiagem'). Energia do final: fala 6,64-6,92, dip 6,96-7,10, fala 7,15-7,52, silêncio 7,56-7,70, fala 7,75+. out/ass/v2611-ad04.ass linhas 74-90: 'E ANTES QUE' 7,06-7,25, 'EU FALE' 7,25-7,71 (ass antes do 1,1x), 'USANDO MAQUIAGEM' 8,45-9,52; quadros ver-v2611-ad04-q6.9.png ('EU FALE') e ver-v2611-ad04-q7.3.png ('TÁ'). Correção sugerida: acertar os tempos de 'E antes que eu fale, tá? Eu não tô usando filtro,' na transcricao.json pela energia (E 8,80, fale 9,97-10,27, tá 10,27-10,36, Eu 10,36, filtro 11,14-11,70) e semRegravacao/manter a anáfora (caso Maria Clara 22/11 AD 04), ou cortar só 'eu não tô usando' da 2ª (11,94-12,96) se quiser encurtar.",
+  "gravidade": "media"
+ },
+ {
+  "workflow": "reeditar",
+  "agente": "ver:v2611-ad04",
+  "descricao": "A foto envelhecida no canto de baixo à esquerda (box [40,1270,330,440]) fica na frente do antebraço/pulseira dela em ~4,5-5,0 s do final (o braço esquerdo desce atrás da foto). Não cobre rosto, mão aberta nem legenda; a regra de 02/12 (Larissa AD 05) fala em não cobrir o rosto, então é só ressalva.",
+  "evidencia": "Recortes 0-600x1020-1920 em 4,5/5,0/5,3/5,6/5,9/6,2 s: C:/Users/vanus/AppData/Local/Temp/claude/0e6e4d08cb1cd57c/db0784c8-e827-4a34-955c-d9beef2606ee/scratchpad/ver-v2611-ad04-canto.png (1º e 2º quadros: antebraço parcialmente atrás da foto; nos demais só o pulso encosta na borda).",
+  "gravidade": "baixa"
+ },
+ {
+  "workflow": "reeditar",
+  "agente": "ver:v2611-ad04",
+  "descricao": "Folga depois da última palavra é curta (~0,1-0,3 s), mas é tudo o que o bruto tem: 'casa.' termina em ~71,8 s de um bruto de 72,07 s. A palavra está íntegra.",
+  "evidencia": "whisper-cli 56,5 s-fim do final (ver-v2611-ad04-w3.wav): '...chega rapidinho na sua casa.' com casa 3,60-3,90 (= 60,10-60,40 s de 60,50). RMS do final: -18 dB em 60,04, -29 em 60,13, -27 em 60,41. Bruto: ffprobe 72,067 s; RMS cai para -43 dB em 71,87.",
+  "gravidade": "baixa"
+ },
+ {
+  "workflow": "reeditar",
+  "agente": "ver:v2811-ad07",
+  "descricao": "O som do desenho continua por ~0,49 s depois de o desenho sair da tela, por baixo do começo de \"Eu sei que\" (final 13,24-13,73 s). O item \"sons\" tem dur 9.98 (termina em 15,1 s editado) enquanto o overlay acaba em 14,565 s editado.",
+  "evidencia": "out/ass/v2811-ad07-filtro.txt: overlay enable between(t,0,14.565) mas atrim=0:9.980 + adelay=4584 (som até 14,565+0,535). Na ref, 13,9-15,7 s é diálogo do Family Guy (whisper-cli: \"curá-la. Por que curar alguém de\"), e ref 14,6-15,1 s está a -27/-38 dB; a voz dela no final está a -13/-19 dB, então o resto fica abafado, mas a frase \"Por que curar...\" começa por baixo do \"Eu sei\". Correção simples: dur 9.98 -> 9.45 em sons[0] (ou qualquer valor <= 14.565-4.585 = 9.98-0.535).",
+  "gravidade": "baixa"
+ },
+ {
+  "workflow": "reeditar",
+  "agente": "ver:li-2911-07",
+  "descricao": "Entre 14,13 e 14,33 s (6 quadros) aparece no topo a CABEÇA DO CRIADOR DA REF (homem careca apontando para cima) com o Cariani pequeno em PiP, antes do Cariani ocupar o topo. ref-cariani.mp4 começa ~0,25 s antes do corte real da ref (38,2 s em vez de ~38,45 s). Pré-existente (mesmo arquivo de 01/12; na versão anterior o flash ficava em ~17,9 s), mas o corretor não viu ao reposicionar o split.",
+  "evidencia": "Cortes de cena na metade de cima: 14,133 s (score 0,75) e 14,333 s (0,73), dois cortes em 0,2 s. Quadro final em 14,2 s: C:/Users/vanus/AppData/Local/Temp/claude/0e6e4d08cb1cd57c/db0784c8-e827-4a34-955c-d9beef2606ee/scratchpad/ver-li-2911-07-B.jpg (4º quadro: careca + Cariani pequeno). Primeiros quadros de ref-cariani.mp4 (0; 0,1; 0,2; 0,3 s): ver-li-2911-07-D.jpg — os 3 primeiros mostram o careca, o 4º já é o Cariani grande. Correção: no plano split[2] pôr \"inicio\": 0.3 (ou regerar ref-cariani de 38,5 s) e remontar.",
+  "gravidade": "media"
+ },
+ {
+  "workflow": "reeditar",
+  "agente": "ver:li-2911-07",
+  "descricao": "Aviso do corretor errado: diz que a versão anterior continua em public/projetos/li-2911-07/li-2911-07-final.mp4, mas esse arquivo NÃO existe — não há backup local do final de 01/12 (só o que está no Drive 'reeditar').",
+  "evidencia": "ls public/projetos/li-2911-07/: só bruto-original.mov, bruto.mov, ref-ad07.mp4, ref-cariani.mp4, ref-cartoon.mp4, ref-cartoon-som.mp4; find . -name 'li-2911-07-final*.mp4' acha apenas out/li-2911-07-final.mp4 (02/12 15:01).",
+  "gravidade": "baixa"
+ },
+ {
+  "workflow": "reeditar",
+  "agente": "ver:li-2911-07",
+  "descricao": "Emenda de áudio seca entre o 'assiste' dela e o som do desenho: 60 ms de silêncio digital (-55 a -79 dB) em 4,48-4,54 s, sem fade. Inaudível na prática (cai no fim da palavra), registro apenas.",
+  "evidencia": "RMS por 10 ms do final: 4,44 -37, 4,48 -45, 4,50 -55, 4,52 -65, 4,53 -72, 4,54 -79, 4,55 -41, 4,56 -31 (som do clipe). Whisper 3,5-8,0 s: 'Assiste. Corder, você descobriu o santo grau da medicina moderna...' — palavra inteira.",
+  "gravidade": "baixa"
+ },
+ {
+  "workflow": "reeditar",
+  "agente": "ver:fe-2311-ad02",
+  "descricao": "Avatar 1 fica com quase metade do rosto fora da tela no par 1 (0-1,8 s do final): recorte em x -130 quando no original ela já foi gravada encostada na borda esquerda com o rosto inteiro. A regra de 01/12 (3ª correção) manda empurrar para fora 'só o necessário, por par', e a oclusão (que já está ligada) resolveria a mão; o corretor justifica que em x -60 a cápsula verde dela sumiria atrás da mão da avatar 2. Fica como escolha de enquadramento, não como defeito das reclamações.",
+  "evidencia": "C:/Users/vanus/AppData/Local/Temp/claude/0e6e4d08cb1cd57c/db0784c8-e827-4a34-955c-d9beef2606ee/scratchpad/ver-fe-2311-ad02-final-mesmos.jpg (final 0,6 s: só olho direito, nariz e boca da avatar 1; no par 2, 5,5 s e 7,0 s, ela aparece inteira) x ver-fe-2311-ad02-orig.jpg (original 1,0 s: rosto inteiro em x≈0-320 na escala 1080).",
+  "gravidade": "baixa"
+ },
+ {
+  "workflow": "reeditar",
+  "agente": "ver:fe-2311-ad02",
+  "descricao": "Pausa muito curta entre a resposta 1 ('numa cápsula só', termina ~5,18 s) e a pergunta 2 ('E qual é', começa ~5,36 s): ~0,18 s no final (1,1x). Não há sobreposição, mas a conversa fica apressada nesse ponto; as outras pausas têm 0,56 / 0,68 s.",
+  "evidencia": "Envelope RMS (50 ms) de C:/Users/vanus/AppData/Local/Temp/claude/0e6e4d08cb1cd57c/db0784c8-e827-4a34-955c-d9beef2606ee/scratchpad/ver-fe-2311-ad02-a12.wav: fala até 5,15 s (-21 dB), vale em 5,20-5,25 s (-27/-23 dB), fala de novo em 5,30 s (-19 dB) e 5,40 s (-10 dB). Config: r1 termina 8,75 s com falaR até 8,65 e q2 começa 10,95 com falaQ em 11,05 (0,2 s no bruto).",
+  "gravidade": "baixa"
+ },
+ {
+  "workflow": "reeditar",
+  "agente": "ver:fe-2311-ad02",
+  "descricao": "Folga depois da última palavra é curta: 'seu.' termina em 81,32 s e o vídeo acaba em 81,50 s (0,18 s). A palavra está inteira (Whisper conf. 0,9999), mas está no limite da regra de 02/12 sobre o rabo do vídeo.",
+  "evidencia": "rev-fe-2311-ad02/transcricao.json: ' seu.' 81.06-81.32 s; ffprobe duração 81,50 s; envelope de áudio do fim (ver-fe-2311-ad02-fim.wav): -19 dB em 81,2 s, -33 dB em 81,3 s.",
+  "gravidade": "baixa"
+ },
+ {
+  "workflow": "reeditar",
+  "agente": "ver:v2411-ad03",
+  "descricao": "Vídeo termina colado na última palavra: 'unidades' acaba em ~90,65 s e o arquivo acaba em 90,73 s de áudio / 90,80 s de vídeo (folga de 0,05-0,1 s), embora o original tenha 1,7 s de silêncio disponível depois da palavra. Pré-existente (o bruto anterior de 29/11 também acabava na palavra), não é regressão.",
+  "evidencia": "RMS do final por 50 ms de 90,3 s ao fim: -10/-11/-14/-10/-14/-16/-16/-19 dB (voz até o último bloco). Original bruto-original.mov: palavra cai para -43 dB em 295,35 s e fica em -54/-59 dB até 297,07 s; o config entrada/reeditar0212/v2411-ad03-duplas.json corta o último trecho exatamente em 295,35 (restoTrechos [253.4, 295.35]) e o bruto.mov tem 107,07 s com 'unidades.' terminando em 107,00 s.",
+  "gravidade": "baixa"
+ },
+ {
+  "workflow": "reeditar",
+  "agente": "ver:v2411-ad03",
+  "descricao": "Corte seco dentro do recorte da verde em 7,10 s: ela passa da espera (idleQ, 25,65 s do original, olhando calma para a amarela) direto para a pose da pergunta 2 (31,9 s: mão levantada, testa franzida) enquanto a amarela segue contínua. Inerente ao método (tomadas diferentes), mas perceptível.",
+  "evidencia": "Diferença entre quadros na caixa da verde: 25,5 em 7,10 s (29,1 na caixa da cabeça); quadros 7,03 / 7,10 / 7,17 s em C:/Users/vanus/AppData/Local/Temp/claude/0e6e4d08cb1cd57c/db0784c8-e827-4a34-955c-d9beef2606ee/scratchpad/ver-v2411-ad03-cortes.jpg.",
+  "gravidade": "baixa"
+ },
+ {
+  "workflow": "reeditar",
+  "agente": "ver:fe-2311-ad01",
+  "descricao": "Salto de pose no recorte da avatar 1 em 2,97 s do final (emenda entre os trechos idleQ [2,15–2,95] e [0,0–0,45] do original) e, de 2,97 a 3,7 s, ela aparece mexendo a boca (preparando o \"Eu\" da pergunta gravada) enquanto a avatar 2 diz \"sem sabor, sem adoçante\" — parece corte seco + ela 'falando' junto. Não existia na versão antiga (que era congelada, mas sem salto).",
+  "evidencia": "Diferença entre quadros consecutivos na cabeça do recorte (x 600–1080, y 350–950): 26,8 em 2,967 s (vizinhos 0,05–7,6). Quadros 2,933/2,967 s lidos: a cabeça desce/desloca ~80 px, cabelo muda de lado e a boca abre (C:/Users/vanus/AppData/Local/Temp/claude/0e6e4d08cb1cd57c/db0784c8-e827-4a34-955c-d9beef2606ee/scratchpad/ver-fe-2311-ad01-salto.png). Quadros 2,95–3,75 s a 10 q/s (ver-fe-2311-ad01-apos-salto.png): lábios em 'o' e se mexendo. No original, 0,0–0,5 s (ver-fe-2311-ad01-orig-inicio.png) ela já está com a boca aberta preparando a fala — não é trecho 'calado e parado' como a regra de 01/12 (4ª correção) exige.",
+  "gravidade": "media"
+ },
+ {
+  "workflow": "reeditar",
+  "agente": "ver:fe-2311-ad01",
+  "descricao": "A câmera lenta de 1,85x do recorte é feita por duplicação de quadros (cada 2º quadro idêntico), o que dá leve tremor a 15 q/s efetivos em 1,38–3,7 s do final.",
+  "evidencia": "Sequência de diferenças por quadro em 2,5–3,5 s: 2,16 / 2,57 / 0,05 / 2,89 / 0,05 / 3,54 / 0,06 / 4,31 … (alternância entre movimento e quadro repetido).",
+  "gravidade": "baixa"
+ }
+]

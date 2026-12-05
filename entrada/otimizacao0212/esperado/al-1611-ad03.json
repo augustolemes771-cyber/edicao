@@ -1,0 +1,222 @@
+{
+ "projeto": "al-1611-ad03",
+ "arquivo": "out/al-1611-ad03-final.mp4",
+ "reprova": [],
+ "aviso": [
+  {
+   "tipo": "audio-video",
+   "msg": "áudio decodificado acaba 0.08 s antes do vídeo",
+   "t": 92.02
+  },
+  {
+   "tipo": "legenda-relampago",
+   "msg": "1 grupo(s) de legenda < 0,25 s na tela (ilegíveis): [(22.9, 0.1, 'E EU NÃO')]",
+   "t": 22.9
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 23.1 s: \"não te\"",
+   "t": 23.08
+  },
+  {
+   "tipo": "transcricao-suspeita",
+   "msg": "3 palavra(s) suspeita(s) no transcricao.json (x ou confiança < 0,3 fora da copy): [(21.5, 'x'), (75.0, 'x'), (163.0, 'x')]"
+  }
+ ],
+ "medidas": {
+  "janelas_ouvidas": 0,
+  "janelas_falhas": [],
+  "seta_origem": "frase",
+  "info": "out/ass/al-1611-ad03-info.json",
+  "vel": 1.1,
+  "render_json_deste_final": false,
+  "dur_video": 92.1,
+  "dur_audio": 92.1,
+  "res": "1080x1920",
+  "fps": "30/1",
+  "dur_audio_decodificado": 92.019,
+  "fim_voz": 91.33,
+  "folga_fim": 0.689,
+  "nivel_fala_dB": -10.5,
+  "piso_dB": -33.4,
+  "buracos": [],
+  "buracos_fortes": [],
+  "legenda_relampago": [
+   [
+    22.9,
+    0.1,
+    "E EU NÃO"
+   ]
+  ],
+  "palavras_legenda": 292,
+  "legenda_casadas": 290,
+  "legenda_desvio_mediano": 0.14,
+  "copy_palavras": 306,
+  "final_palavras": 305,
+  "seta_inicio": 80.95,
+  "seta_fim": 92.06,
+  "cta_rev": 81.1,
+  "cta_palavra": "link",
+  "seta_pixels": [
+   15636,
+   15635
+  ],
+  "congelado_baixo": [],
+  "congelado_outros": [],
+  "quadros_rosto": 368,
+  "quadros_total": 368,
+  "legenda_tampa_rosto": [
+   80.0
+  ],
+  "foto_tampa_rosto": {},
+  "cabeca_cortada": [],
+  "cortes_tomada": [
+   {
+    "de": 0.15,
+    "ate": 0.42,
+    "texto": "Falta de"
+   },
+   {
+    "de": 3.42,
+    "ate": 3.82,
+    "texto": "Falta de"
+   },
+   {
+    "de": 7.78,
+    "ate": 8.18,
+    "texto": "Falta de"
+   },
+   {
+    "de": 11.72,
+    "ate": 12.22,
+    "texto": "Falta de"
+   },
+   {
+    "de": 34.62,
+    "ate": 35.25,
+    "texto": "eu não te"
+   },
+   {
+    "de": 88.42,
+    "ate": 92.38,
+    "texto": "O primeiro é o magnésio"
+   },
+   {
+    "de": 103.62,
+    "ate": 110.65,
+    "texto": "E o terceiro é o magnésio treonato,"
+   }
+  ]
+ },
+ "tempos": {
+  "ffprobe": 0.1,
+  "audio": 0.5,
+  "legenda": 0.5,
+  "nomes": 0.5,
+  "copy": 0.6,
+  "seta": 0.9,
+  "congelado": 11.3,
+  "rosto": 19.9,
+  "folha": 20.6
+ },
+ "severidade_rebaixada": [],
+ "final": {
+  "mtime": 1796233729.636988,
+  "size": 169061622
+ },
+ "desvios": [],
+ "plano_resumo": {
+  "headline": false,
+  "fotos": 1,
+  "produto": 2,
+  "split": 0,
+  "fundo": 0,
+  "sons": 0,
+  "semLegenda": false,
+  "duplas": false
+ },
+ "quadros": [
+  {
+   "t": 0.3,
+   "motivo": "fotos headline.png",
+   "luma": 105.6,
+   "arquivo": "out/conferir/al-1611-ad03-folha.jpg"
+  },
+  {
+   "t": 0.3,
+   "motivo": "início",
+   "luma": 105.6,
+   "arquivo": "out/conferir/al-1611-ad03-folha.jpg"
+  },
+  {
+   "t": 22.9,
+   "motivo": "aviso legenda-relampago",
+   "luma": 93.7,
+   "arquivo": "out/conferir/al-1611-ad03-folha.jpg"
+  },
+  {
+   "t": 23.08,
+   "motivo": "aviso legenda-falta",
+   "luma": 94.9,
+   "arquivo": "out/conferir/al-1611-ad03-folha.jpg"
+  },
+  {
+   "t": 70.8,
+   "motivo": "produto covitta-magnesio.j",
+   "luma": 158.3,
+   "arquivo": "out/conferir/al-1611-ad03-folha.jpg"
+  },
+  {
+   "t": 80.21,
+   "motivo": "produto covitta-magnesio.j",
+   "luma": 154.8,
+   "arquivo": "out/conferir/al-1611-ad03-folha.jpg"
+  },
+  {
+   "t": 81.25,
+   "motivo": "seta",
+   "luma": 155.4,
+   "arquivo": "out/conferir/al-1611-ad03-folha.jpg"
+  },
+  {
+   "t": 92.0,
+   "motivo": "aviso audio-video",
+   "luma": 157.6,
+   "arquivo": "out/conferir/al-1611-ad03-folha.jpg"
+  },
+  {
+   "t": 92.0,
+   "motivo": "último quadro",
+   "luma": 157.6,
+   "arquivo": "out/conferir/al-1611-ad03-folha.jpg"
+  }
+ ],
+ "quadros_omitidos": [],
+ "folha": "out/conferir/al-1611-ad03-folha.jpg",
+ "aprovado": true,
+ "ok": true,
+ "status": "APROVADO",
+ "falhas": [],
+ "avisos": [
+  {
+   "tipo": "audio-video",
+   "msg": "áudio decodificado acaba 0.08 s antes do vídeo",
+   "t": 92.02
+  },
+  {
+   "tipo": "legenda-relampago",
+   "msg": "1 grupo(s) de legenda < 0,25 s na tela (ilegíveis): [(22.9, 0.1, 'E EU NÃO')]",
+   "t": 22.9
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 23.1 s: \"não te\"",
+   "t": 23.08
+  },
+  {
+   "tipo": "transcricao-suspeita",
+   "msg": "3 palavra(s) suspeita(s) no transcricao.json (x ou confiança < 0,3 fora da copy): [(21.5, 'x'), (75.0, 'x'), (163.0, 'x')]"
+  }
+ ],
+ "tempo_total_s": 20.6
+}

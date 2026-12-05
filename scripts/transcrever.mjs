@@ -3,6 +3,18 @@
 //
 // Com ELEVENLABS_API_KEY no ambiente usa o ElevenLabs Scribe (o mesmo da skill original).
 // Sem a chave, usa o whisper.cpp local: grátis, roda no seu computador, baixa o modelo uma vez.
+//
+// 02/12, caminho da placa NVIDIA (whisper-cli 1.7.6):
+//  - COM_VAD=1 liga o VAD Silero (EXPERIMENTAL, desligado por padrão; modelo ggml-silero-v5.1.2.bin, 885 KB, baixado uma vez
+//    para ~/.cache/edicao/whisper.cpp/). Melhora o tempo das palavras (erro > 0,4 s: al-1611-ad04 27% -> 7%, al-1611-ad03
+//    40% -> 22%), MAS no teste de 02/12 engoliu tomadas repetidas (al-1611-ad03: "Bom, o magnésio está diretamente ligado
+//    ao..." e 3 tomadas de "Então, eu vou deixar o link aqui"; al-1311-ad03: "Clica no link aqui abaixo"), esticando as palavras
+//    que sobram por cima das tomadas. Por isso não é padrão. SEM_VAD=1 força desligado. Se o download falhar, segue sem VAD.
+//    A fase do log diz qual caminho rodou: "transcrevendo na placa de vídeo (NVIDIA, VAD)".
+//  - Fila: só WHISPER_VAGAS (padrão 3) whisper-cli carregados ao mesmo tempo entre todos os agentes (scripts/vaga.mjs, mesmo
+//    protocolo do scripts/vaga.py). A vaga é pega em cada tentativa e solta antes da espera de 30 s. -t 4 na placa.
+//  - Ao gravar, avisa palavras suspeitas de alucinação (confiança < 0,2, < 0,2 s, no meio de pausa >= 0,6 s do silencios.json):
+//    só lista para o agente cortar, não apaga nada.
 import {execFileSync, spawnSync} from 'node:child_process';
 import {createWriteStream, existsSync, mkdirSync, readFileSync, renameSync, rmSync, writeFileSync} from 'node:fs';
 import os from 'node:os';
@@ -70,6 +82,43 @@ const whisperCuda = async () => {
 		rmSync(pasta, {recursive: true, force: true});
 		return null;
 	}
+};
+// Modelo do VAD (Silero) para o whisper-cli 1.7.6. Download com .parte + rename: 12 agentes podem chamar ao mesmo tempo.
+const URL_VAD = 'https://huggingface.co/ggml-org/whisper-vad/resolve/main/ggml-silero-v5.1.2.bin';
+const modeloVad = async () => {
+	if (!process.env.COM_VAD || process.env.SEM_VAD) return null;
+	const destino = path.join(cache, 'whisper.cpp', 'ggml-silero-v5.1.2.bin');
+	if (existsSync(destino)) return destino;
+	const parte = `${destino}.${process.pid}.parte`;
+	try {
+		mkdirSync(path.dirname(destino), {recursive: true});
+		const r = await fetch(URL_VAD);
+		if (!r.ok) throw new Error(`download ${r.status}`);
+		const buf = Buffer.from(await r.arrayBuffer());
+		if (buf.length < 500e3) throw new Error(`arquivo pequeno demais (${buf.length} bytes)`);
+		writeFileSync(parte, buf);
+		if (!existsSync(destino)) renameSync(parte, destino); else rmSync(parte, {force: true});
+		return destino;
+	} catch (e) {
+		rmSync(parte, {force: true});
+		if (existsSync(destino)) return destino; // outro agente terminou o download no meio tempo
+		console.log(JSON.stringify({aviso: `Não baixei o modelo do VAD (${String(e?.message ?? e).slice(0, 160)}): transcrevendo sem VAD.`}));
+		return null;
+	}
+};
+// Palavras curtas de baixa confiança dentro de pausa longa (ex.: "Obrigado." 0,14 s, p 0,05 no fim): só aviso.
+const avisarSuspeitas = (captions) => {
+	let pausas = [];
+	try {
+		const s = JSON.parse(readFileSync(path.join(pastaProjeto, 'silencios.json'), 'utf8'));
+		pausas = (Array.isArray(s) ? s : s.silencios ?? s.pausas ?? []).map((x) => (Array.isArray(x) ? x : [x.inicio ?? x.a ?? x.start, x.fim ?? x.b ?? x.end])).filter(([a, b]) => b - a >= 0.6);
+	} catch {}
+	if (!pausas.length) return;
+	const sus = captions.filter((c) => {
+		const a = c.startMs / 1000, b = c.endMs / 1000, m = (a + b) / 2;
+		return c.text.trim() && (c.confidence ?? 1) < 0.2 && b - a < 0.2 && pausas.some(([pa, pb]) => pa <= m && m <= pb);
+	});
+	for (const c of sus) console.log(JSON.stringify({aviso: `palavra suspeita de alucinação "${c.text.trim()}" em ${(c.startMs / 1000).toFixed(2)}-${(c.endMs / 1000).toFixed(2)} s (confiança ${(c.confidence ?? 0).toFixed(2)}, dentro de pausa): confira e corte se não for fala.`}));
 };
 mkdirSync(cache, {recursive: true});
 const saida = path.join(pastaProjeto, 'transcricao.json');
@@ -193,18 +242,35 @@ if (process.env.ELEVENLABS_API_KEY) {
 	// Windows com placa NVIDIA: whisper.cpp com CUDA (a RTX transcreve em segundos). Se der erro, volta para a CPU.
 	const pastaCuda = await whisperCuda();
 	if (pastaCuda) {
-		try {
-			console.log(JSON.stringify({fase: 'transcrevendo na placa de vídeo (NVIDIA)', pct: 0}));
-			const r = await transcribe({...opcoes, whisperPath: pastaCuda, whisperCppVersion: VERSAO_CUDA, onProgress: (p) => console.log(JSON.stringify({fase: 'transcrevendo na placa de vídeo (NVIDIA)', pct: Math.round(p * 100)}))});
-			// Confere a saída aqui dentro: se o formato não servir, também volta para a CPU.
-			if (!toCaptions({whisperCppOutput: r}).captions.length) throw new Error('transcrição vazia');
-			resultado = r;
-		} catch (e) {
-			// Processo morto de fora (código 143/SIGTERM, ex.: fila interrompida) não é defeito da placa: não marca "falhou"
-			// (02/12: a marca de ontem jogou 6 vídeos para a CPU, 25 min cada em vez de 10 s).
-			const morto = /code 143|SIGTERM|SIGKILL/.test(String(e?.message ?? e));
-			if (!morto) writeFileSync(path.join(pastaCuda, 'falhou.txt'), String(e?.message ?? e).slice(0, 2000));
-			console.log(JSON.stringify({aviso: `A transcrição na placa NVIDIA falhou (${String(e?.message ?? e).slice(0, 160)}). Usando a CPU; atualize o driver da NVIDIA e apague ${path.join(pastaCuda, 'falhou.txt')} para tentar de novo.`}));
+		const {pegarVaga} = await import('./vaga.mjs');
+		const vad = await modeloVad();
+		// Flags do VAD medidos em 02/12 (vsd 400 / vp 150 foi pior). -t 4: a placa faz o trabalho, CPU livre para os outros.
+		// WHISPER_VAD_ARGS="-vt 0.5 -vsd 250 -vp 60 ..." troca os parâmetros do VAD (só para experimentos).
+		const parVad = (process.env.WHISPER_VAD_ARGS ?? '-vt 0.5 -vsd 250 -vp 60').trim().split(/\s+/).filter(Boolean);
+		const argsPlaca = ['-t', '4', ...(vad ? ['--vad', '-vm', vad, ...parVad] : [])];
+		const fase = `transcrevendo na placa de vídeo (NVIDIA${vad ? ', VAD' : ''})`;
+		// 02/12: com 12 agentes transcrevendo ao mesmo tempo a placa fica sem memória; antes isso caía na CPU (25 min cada, 41 GB de
+		// RAM, PC travado). Agora ESPERA a placa (até 30 tentativas de 30 s) em vez de ir para a CPU; só desiste depois disso.
+		// Nunca mais grava falhou.txt sozinho: uma falha momentânea de memória não é defeito da placa.
+		for (let tentativa = 1; tentativa <= 30 && !resultado; tentativa++) {
+			const soltar = await pegarVaga('whisper', {aviso: (m) => console.log(JSON.stringify({fase: m, pct: null}))});
+			try {
+				console.log(JSON.stringify({fase, pct: 0}));
+				const r = await transcribe({...opcoes, additionalArgs: argsPlaca, whisperPath: pastaCuda, whisperCppVersion: VERSAO_CUDA, onProgress: (p) => console.log(JSON.stringify({fase, pct: Math.round(p * 100)}))});
+				// Confere a saída aqui dentro: se o formato não servir, tenta de novo.
+				if (!toCaptions({whisperCppOutput: r}).captions.length) throw new Error('transcrição vazia');
+				resultado = r;
+				soltar();
+			} catch (e) {
+				soltar();
+				const msg = String(e?.message ?? e).slice(0, 160);
+				if (tentativa < 30) {
+					console.log(JSON.stringify({aviso: `A placa NVIDIA não respondeu (${msg}); tentativa ${tentativa}/30, esperando 30 s a vez da placa.`}));
+					await new Promise((ok) => setTimeout(ok, 30000));
+				} else {
+					console.log(JSON.stringify({aviso: `A transcrição na placa NVIDIA falhou 30 vezes (${msg}). Usando a CPU (lento).`}));
+				}
+			}
 		}
 	}
 	if (!resultado) {
@@ -212,6 +278,7 @@ if (process.env.ELEVENLABS_API_KEY) {
 	}
 	const {captions} = toCaptions({whisperCppOutput: resultado});
 	writeFileSync(saida, JSON.stringify(captions, null, 1));
+	avisarSuspeitas(captions);
 	}
 }
 console.log(`Transcrição salva em ${path.relative(raiz, saida)}. Próximo passo: npm run roteiro -- ${projeto}`);

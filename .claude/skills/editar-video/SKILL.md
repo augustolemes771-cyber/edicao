@@ -40,6 +40,13 @@ estão em `docs/referencias/desmontagem.md`.
 8. **Prévia:** `npm run preview -- <nome>` e enviar `out/<nome>-preview.mp4` para aprovação.
 9. **Final:** `npm run render -- <nome>` só depois da aprovação. Sai em 4K, 50 Mbps, -14 LUFS e -1,5 dBTP.
 
+## ADs das criadoras (Python/ffmpeg, não Remotion)
+
+- Regras: `biblioteca/temas/edicao-simples/regras-lote.md`. Antes de entregar um AD: `python scripts/conferir-ad.py <p> --transcrever`;
+  REPROVA = corrigir e rodar de novo; AVISO = citar no relatório. `lote.py entregar` só entrega final com o portão aprovado.
+- Brief dos agentes: copiar `biblioteca/temas/edicao-simples/brief-modelo.md` para `entrada/<lote>/brief.md`. Conferir fala numa janela
+  do bruto: `python scripts/whisper-janela.py <p> A B`; whisper-cli à mão só por `python scripts/vaga.py whisper -- <cmd>`.
+
 ## Vertical (Reels, Shorts, TikTok)
 
 - `formato: 'vertical'`, `verificarCurva: false`, `regraCamera: false`.
@@ -64,7 +71,8 @@ Em `docs/referencias/regras-extras.md`: **horizontal/YouTube** (identidade, curv
 
 Todo vídeo pertence a um tema (`biblioteca/temas/<tema>/`: `tema.json` com a lista de projetos e `aprendizado.md`). Antes de editar,
 ler o `prompt-base.md` do tema (objetivo e densidade do estilo, se existir) e o `aprendizado.md`, e seguir. Ao terminar, ou quando o usuário aprovar, reprovar ou corrigir algo, acrescentar uma linha
-`- AAAA-MM-DD (projeto): lição` nele. Regra que vale para todos os temas fica nesta skill. Projeto novo entra em `projetos` do `tema.json`.
+`- AAAA-MM-DD (projeto): lição` nele. No tema edicao-simples (lotes de ADs) registre com
+`python scripts/aprendizado.py add "<lição>" --regras <seção|nenhuma>` (escreve no aprendizado.md e na regras-lote.md). Regra que vale para todos os temas fica nesta skill. Projeto novo entra em `projetos` do `tema.json`.
 
 ## Qualidade de entrevistas e depoimentos (28/10/2026, oficial-1 refeito)
 

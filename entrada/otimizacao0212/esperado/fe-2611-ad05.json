@@ -1,0 +1,428 @@
+{
+ "projeto": "fe-2611-ad05",
+ "arquivo": "out/fe-2611-ad05-final.mp4",
+ "reprova": [
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 10.3-14.9 s (até 1.3 s): \"ESSE PÉ GALINHA AQUI Ó\"",
+   "t": [
+    10.3,
+    14.9
+   ]
+  }
+ ],
+ "aviso": [
+  {
+   "tipo": "meta",
+   "msg": "sem out/ass/fe-2611-ad05-info.json: velocidade 1.1 tirada do plano (se montou com --vel, a conferência de tempo erra)"
+  },
+  {
+   "tipo": "rabo",
+   "msg": "folga depois da última fala 0.05 s (regra ≈ 0,13 s a 1,1x)",
+   "t": 130.89
+  },
+  {
+   "tipo": "legenda-relampago",
+   "msg": "9 grupo(s) de legenda < 0,25 s na tela (ilegíveis): [(18.1, 0.25, 'PORQUE ASSIM'), (47.2, 0.13, 'E COM O'), (63.7, 0.15, 'EU ENTREI EM'), (64.5, 0.24, 'PORQUE EU FALEI')]",
+   "t": 18.1
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 102.2 s: \"aí, eu fui\"",
+   "t": 102.24
+  },
+  {
+   "tipo": "copy-faltando",
+   "msg": "2 palavras da copy não ouvidas: \"e até\"",
+   "t": 25.88
+  },
+  {
+   "tipo": "copy-nao-gravada",
+   "msg": "copy que a criadora não gravou (não está no bruto nem no final): \"indicaram, e pra mim isso aí foi só\" -> avisar o usuário",
+   "t": [
+    32.2,
+    36.46
+   ]
+  },
+  {
+   "tipo": "copy-faltando",
+   "msg": "2 palavras da copy não ouvidas: \"ter que\"",
+   "t": 68.11
+  },
+  {
+   "tipo": "copy-faltando",
+   "msg": "rev não ouviu \"esse aqui, ó: o Rejuvex\", mas o whisper-cli na janela 78-82 s ouve: ok",
+   "t": [
+    77.67,
+    82.48
+   ]
+  },
+  {
+   "tipo": "copy-nao-gravada",
+   "msg": "copy que a criadora não gravou (não está no bruto nem no final): \"meu pra testar. Mas eu já sabia\" -> avisar o usuário",
+   "t": [
+    112.0,
+    116.16
+   ]
+  },
+  {
+   "tipo": "copy-nao-gravada",
+   "msg": "copy que a criadora não gravou (não está no bruto nem no final): \"peguei o meu, peguei mais 3 unidades numa promoção.\" -> avisar o usuário",
+   "t": [
+    120.04,
+    125.21
+   ]
+  }
+ ],
+ "medidas": {
+  "janelas_ouvidas": 4,
+  "janelas_falhas": [],
+  "vel": 1.1,
+  "render_json_deste_final": false,
+  "dur_video": 130.966667,
+  "dur_audio": 130.951188,
+  "res": "1080x1920",
+  "fps": "30/1",
+  "dur_audio_decodificado": 130.944,
+  "fim_voz": 130.89,
+  "folga_fim": 0.054,
+  "nivel_fala_dB": -13.5,
+  "piso_dB": -34.1,
+  "buracos": [],
+  "buracos_fortes": [],
+  "legenda_relampago": [
+   [
+    18.1,
+    0.25,
+    "PORQUE ASSIM"
+   ],
+   [
+    47.2,
+    0.13,
+    "E COM O"
+   ],
+   [
+    63.7,
+    0.15,
+    "EU ENTREI EM"
+   ],
+   [
+    64.5,
+    0.24,
+    "PORQUE EU FALEI"
+   ],
+   [
+    72.6,
+    0.12,
+    "E AÍ"
+   ],
+   [
+    74.7,
+    0.2,
+    "MAS AÍ"
+   ],
+   [
+    92.9,
+    0.24,
+    "E ELE AINDA"
+   ],
+   [
+    102.1,
+    0.08,
+    "MAS AÍ"
+   ],
+   [
+    102.2,
+    0.16,
+    "EU FUI LER"
+   ]
+  ],
+  "palavras_legenda": 473,
+  "legenda_casadas": 471,
+  "legenda_desvio_mediano": 0.13,
+  "whisper_vez": true,
+  "copy_palavras": 381,
+  "final_palavras": 484,
+  "seta_inicio": 124.31,
+  "seta_fim": 131.03,
+  "cta_rev": 124.12,
+  "cta_palavra": "link",
+  "seta_pixels": [
+   15714,
+   15651
+  ],
+  "congelado_baixo": [],
+  "congelado_outros": [],
+  "quadros_rosto": 524,
+  "quadros_total": 524,
+  "legenda_tampa_rosto": [],
+  "foto_tampa_rosto": {},
+  "cabeca_cortada": [],
+  "cortes_tomada": [
+   {
+    "de": 12.69,
+    "ate": 13.08,
+    "texto": "pé de"
+   },
+   {
+    "de": 21.41,
+    "ate": 21.88,
+    "texto": "Porque assim,"
+   },
+   {
+    "de": 33.16,
+    "ate": 33.83,
+    "texto": "que assim,"
+   },
+   {
+    "de": 36.13,
+    "ate": 40.16,
+    "texto": "que vocês podem imaginar, eu já tinha tentado, ó,"
+   },
+   {
+    "de": 49.64,
+    "ate": 49.93,
+    "texto": "não é"
+   },
+   {
+    "de": 60.24,
+    "ate": 60.69,
+    "texto": "com o"
+   },
+   {
+    "de": 79.52,
+    "ate": 79.96,
+    "texto": "eu entrei"
+   },
+   {
+    "de": 83.9,
+    "ate": 84.28,
+    "texto": "dizer que"
+   },
+   {
+    "de": 90.22,
+    "ate": 90.56,
+    "texto": "aí, sem"
+   },
+   {
+    "de": 114.89,
+    "ate": 115.18,
+    "texto": "ele ainda"
+   },
+   {
+    "de": 125.77,
+    "ate": 126.46,
+    "texto": "Mas aí, eu fui"
+   },
+   {
+    "de": 137.16,
+    "ate": 137.5,
+    "texto": "Gente, foi"
+   }
+  ]
+ },
+ "tempos": {
+  "ffprobe": 0.0,
+  "audio": 0.7,
+  "legenda": 0.7,
+  "nomes": 0.7,
+  "copy": 13.0,
+  "seta": 13.5,
+  "congelado": 24.4,
+  "rosto": 37.3,
+  "folha": 39.3
+ },
+ "severidade_rebaixada": [],
+ "final": {
+  "mtime": 1796229093.952508,
+  "size": 241917782
+ },
+ "desvios": [],
+ "plano_resumo": {
+  "headline": false,
+  "fotos": 1,
+  "produto": 2,
+  "split": 0,
+  "fundo": 0,
+  "sons": 0,
+  "semLegenda": false,
+  "duplas": false
+ },
+ "quadros": [
+  {
+   "t": 0.3,
+   "motivo": "fotos foto-medico.png",
+   "luma": 129.5,
+   "arquivo": "out/conferir/fe-2611-ad05-folha.jpg"
+  },
+  {
+   "t": 0.3,
+   "motivo": "início",
+   "luma": 129.5,
+   "arquivo": "out/conferir/fe-2611-ad05-folha.jpg"
+  },
+  {
+   "t": 12.6,
+   "motivo": "REPROVA legenda-sincronia",
+   "luma": 121.7,
+   "arquivo": "out/conferir/fe-2611-ad05-folha.jpg"
+  },
+  {
+   "t": 18.1,
+   "motivo": "aviso legenda-relampago",
+   "luma": 124.1,
+   "arquivo": "out/conferir/fe-2611-ad05-folha.jpg"
+  },
+  {
+   "t": 25.88,
+   "motivo": "aviso copy-faltando",
+   "luma": 128.3,
+   "arquivo": "out/conferir/fe-2611-ad05-folha.jpg"
+  },
+  {
+   "t": 34.33,
+   "motivo": "aviso copy-nao-gravada",
+   "luma": 134.5,
+   "arquivo": "out/conferir/fe-2611-ad05-folha.jpg"
+  },
+  {
+   "t": 68.11,
+   "motivo": "aviso copy-faltando",
+   "luma": 135.2,
+   "arquivo": "out/conferir/fe-2611-ad05-folha.jpg"
+  },
+  {
+   "t": 76.9,
+   "motivo": "produto rejuvex-ultra.png",
+   "luma": 176.7,
+   "arquivo": "out/conferir/fe-2611-ad05-folha.jpg"
+  },
+  {
+   "t": 80.08,
+   "motivo": "aviso copy-faltando",
+   "luma": 172.2,
+   "arquivo": "out/conferir/fe-2611-ad05-folha.jpg"
+  },
+  {
+   "t": 102.24,
+   "motivo": "aviso legenda-falta",
+   "luma": 139.1,
+   "arquivo": "out/conferir/fe-2611-ad05-folha.jpg"
+  },
+  {
+   "t": 114.08,
+   "motivo": "aviso copy-nao-gravada",
+   "luma": 142.3,
+   "arquivo": "out/conferir/fe-2611-ad05-folha.jpg"
+  },
+  {
+   "t": 122.62,
+   "motivo": "aviso copy-nao-gravada",
+   "luma": 141.0,
+   "arquivo": "out/conferir/fe-2611-ad05-folha.jpg"
+  },
+  {
+   "t": 123.63,
+   "motivo": "produto rejuvex-ultra.png",
+   "luma": 169.9,
+   "arquivo": "out/conferir/fe-2611-ad05-folha.jpg"
+  },
+  {
+   "t": 124.61,
+   "motivo": "seta",
+   "luma": 169.5,
+   "arquivo": "out/conferir/fe-2611-ad05-folha.jpg"
+  },
+  {
+   "t": 130.87,
+   "motivo": "aviso rabo",
+   "luma": 176.6,
+   "arquivo": "out/conferir/fe-2611-ad05-folha.jpg"
+  },
+  {
+   "t": 130.87,
+   "motivo": "último quadro",
+   "luma": 176.6,
+   "arquivo": "out/conferir/fe-2611-ad05-folha.jpg"
+  }
+ ],
+ "quadros_omitidos": [],
+ "folha": "out/conferir/fe-2611-ad05-folha.jpg",
+ "aprovado": false,
+ "ok": false,
+ "status": "REPROVADO",
+ "falhas": [
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 10.3-14.9 s (até 1.3 s): \"ESSE PÉ GALINHA AQUI Ó\"",
+   "t": [
+    10.3,
+    14.9
+   ]
+  }
+ ],
+ "avisos": [
+  {
+   "tipo": "meta",
+   "msg": "sem out/ass/fe-2611-ad05-info.json: velocidade 1.1 tirada do plano (se montou com --vel, a conferência de tempo erra)"
+  },
+  {
+   "tipo": "rabo",
+   "msg": "folga depois da última fala 0.05 s (regra ≈ 0,13 s a 1,1x)",
+   "t": 130.89
+  },
+  {
+   "tipo": "legenda-relampago",
+   "msg": "9 grupo(s) de legenda < 0,25 s na tela (ilegíveis): [(18.1, 0.25, 'PORQUE ASSIM'), (47.2, 0.13, 'E COM O'), (63.7, 0.15, 'EU ENTREI EM'), (64.5, 0.24, 'PORQUE EU FALEI')]",
+   "t": 18.1
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 102.2 s: \"aí, eu fui\"",
+   "t": 102.24
+  },
+  {
+   "tipo": "copy-faltando",
+   "msg": "2 palavras da copy não ouvidas: \"e até\"",
+   "t": 25.88
+  },
+  {
+   "tipo": "copy-nao-gravada",
+   "msg": "copy que a criadora não gravou (não está no bruto nem no final): \"indicaram, e pra mim isso aí foi só\" -> avisar o usuário",
+   "t": [
+    32.2,
+    36.46
+   ]
+  },
+  {
+   "tipo": "copy-faltando",
+   "msg": "2 palavras da copy não ouvidas: \"ter que\"",
+   "t": 68.11
+  },
+  {
+   "tipo": "copy-faltando",
+   "msg": "rev não ouviu \"esse aqui, ó: o Rejuvex\", mas o whisper-cli na janela 78-82 s ouve: ok",
+   "t": [
+    77.67,
+    82.48
+   ]
+  },
+  {
+   "tipo": "copy-nao-gravada",
+   "msg": "copy que a criadora não gravou (não está no bruto nem no final): \"meu pra testar. Mas eu já sabia\" -> avisar o usuário",
+   "t": [
+    112.0,
+    116.16
+   ]
+  },
+  {
+   "tipo": "copy-nao-gravada",
+   "msg": "copy que a criadora não gravou (não está no bruto nem no final): \"peguei o meu, peguei mais 3 unidades numa promoção.\" -> avisar o usuário",
+   "t": [
+    120.04,
+    125.21
+   ]
+  }
+ ],
+ "tempo_total_s": 39.3
+}

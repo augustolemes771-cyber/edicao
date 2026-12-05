@@ -1,0 +1,273 @@
+{
+ "projeto": "fe-2611-ad07",
+ "arquivo": "out/fe-2611-ad07-final.mp4",
+ "reprova": [],
+ "aviso": [
+  {
+   "tipo": "meta",
+   "msg": "sem out/ass/fe-2611-ad07-info.json: velocidade 1.1 tirada do plano (se montou com --vel, a conferência de tempo erra)"
+  },
+  {
+   "tipo": "legenda-relampago",
+   "msg": "8 grupo(s) de legenda < 0,25 s na tela (ilegíveis): [(15.3, 0.07, 'DEU AÍ PRO'), (33.4, 0.07, 'E SABE O'), (36.1, 0.15, 'O NAC'), (39.6, 0.12, 'O NAC')]",
+   "t": 15.3
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 61.5 s: \"da Nação\"",
+   "t": 61.47
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 65.6 s: \"e ele é\"",
+   "t": 65.64
+  },
+  {
+   "tipo": "copy-faltando",
+   "msg": "2 palavras da copy não ouvidas: \"por nada.\"",
+   "t": 25.32
+  }
+ ],
+ "medidas": {
+  "janelas_ouvidas": 0,
+  "janelas_falhas": [],
+  "vel": 1.1,
+  "render_json_deste_final": false,
+  "dur_video": 110.5,
+  "dur_audio": 110.500021,
+  "res": "1080x1920",
+  "fps": "30/1",
+  "dur_audio_decodificado": 110.494,
+  "fim_voz": 110.35,
+  "folga_fim": 0.144,
+  "nivel_fala_dB": -12.9,
+  "piso_dB": -35.0,
+  "buracos": [],
+  "buracos_fortes": [],
+  "legenda_relampago": [
+   [
+    15.3,
+    0.07,
+    "DEU AÍ PRO"
+   ],
+   [
+    33.4,
+    0.07,
+    "E SABE O"
+   ],
+   [
+    36.1,
+    0.15,
+    "O NAC"
+   ],
+   [
+    39.6,
+    0.12,
+    "O NAC"
+   ],
+   [
+    61.3,
+    0.09,
+    "O NAC DA"
+   ],
+   [
+    88.6,
+    0.11,
+    "O NAC DA"
+   ],
+   [
+    94.8,
+    0.24,
+    "E É SÓ"
+   ],
+   [
+    102.0,
+    0.15,
+    "EU VOU DEIXAR"
+   ]
+  ],
+  "palavras_legenda": 406,
+  "legenda_casadas": 406,
+  "legenda_desvio_mediano": 0.1,
+  "copy_palavras": 334,
+  "final_palavras": 421,
+  "seta_inicio": 102.23,
+  "seta_fim": 110.49,
+  "cta_rev": 102.53,
+  "cta_palavra": "link",
+  "seta_pixels": [
+   15634,
+   15632
+  ],
+  "congelado_baixo": [],
+  "congelado_outros": [],
+  "quadros_rosto": 442,
+  "quadros_total": 442,
+  "legenda_tampa_rosto": [],
+  "foto_tampa_rosto": {},
+  "cabeca_cortada": [],
+  "cortes_tomada": [
+   {
+    "de": 17.4,
+    "ate": 18.28,
+    "texto": "você deu aí"
+   },
+   {
+    "de": 19.69,
+    "ate": 20.28,
+    "texto": "Se você"
+   },
+   {
+    "de": 70.34,
+    "ate": 70.62,
+    "texto": "Eu sei"
+   },
+   {
+    "de": 72.64,
+    "ate": 73.63,
+    "texto": "NAC da Nação"
+   },
+   {
+    "de": 78.42,
+    "ate": 78.88,
+    "texto": "e ele é"
+   },
+   {
+    "de": 105.61,
+    "ate": 105.91,
+    "texto": "NAC da"
+   },
+   {
+    "de": 113.05,
+    "ate": 113.3,
+    "texto": "Ó, e"
+   },
+   {
+    "de": 121.31,
+    "ate": 121.78,
+    "texto": "Eu vou"
+   },
+   {
+    "de": 130.04,
+    "ate": 130.31,
+    "texto": "já já"
+   }
+  ]
+ },
+ "tempos": {
+  "ffprobe": 0.0,
+  "audio": 0.6,
+  "legenda": 0.6,
+  "nomes": 0.6,
+  "copy": 0.6,
+  "seta": 0.8,
+  "congelado": 9.5,
+  "rosto": 19.2,
+  "folha": 20.6
+ },
+ "severidade_rebaixada": [],
+ "final": {
+  "mtime": 1796226865.9116488,
+  "size": 202583365
+ },
+ "desvios": [],
+ "plano_resumo": {
+  "headline": false,
+  "fotos": 0,
+  "produto": 2,
+  "split": 0,
+  "fundo": 0,
+  "sons": 0,
+  "semLegenda": false,
+  "duplas": false
+ },
+ "quadros": [
+  {
+   "t": 0.3,
+   "motivo": "início",
+   "luma": 122.8,
+   "arquivo": "out/conferir/fe-2611-ad07-folha.jpg"
+  },
+  {
+   "t": 15.3,
+   "motivo": "aviso legenda-relampago",
+   "luma": 141.9,
+   "arquivo": "out/conferir/fe-2611-ad07-folha.jpg"
+  },
+  {
+   "t": 25.32,
+   "motivo": "aviso copy-faltando",
+   "luma": 121.0,
+   "arquivo": "out/conferir/fe-2611-ad07-folha.jpg"
+  },
+  {
+   "t": 61.47,
+   "motivo": "aviso legenda-falta",
+   "luma": 165.5,
+   "arquivo": "out/conferir/fe-2611-ad07-folha.jpg"
+  },
+  {
+   "t": 61.53,
+   "motivo": "produto nac-nacaoverde.png",
+   "luma": 165.3,
+   "arquivo": "out/conferir/fe-2611-ad07-folha.jpg"
+  },
+  {
+   "t": 65.64,
+   "motivo": "aviso legenda-falta",
+   "luma": 174.4,
+   "arquivo": "out/conferir/fe-2611-ad07-folha.jpg"
+  },
+  {
+   "t": 102.25,
+   "motivo": "produto nac-nacaoverde.png",
+   "luma": 186.7,
+   "arquivo": "out/conferir/fe-2611-ad07-folha.jpg"
+  },
+  {
+   "t": 102.53,
+   "motivo": "seta",
+   "luma": 184.9,
+   "arquivo": "out/conferir/fe-2611-ad07-folha.jpg"
+  },
+  {
+   "t": 110.4,
+   "motivo": "último quadro",
+   "luma": 177.1,
+   "arquivo": "out/conferir/fe-2611-ad07-folha.jpg"
+  }
+ ],
+ "quadros_omitidos": [],
+ "folha": "out/conferir/fe-2611-ad07-folha.jpg",
+ "aprovado": true,
+ "ok": true,
+ "status": "APROVADO",
+ "falhas": [],
+ "avisos": [
+  {
+   "tipo": "meta",
+   "msg": "sem out/ass/fe-2611-ad07-info.json: velocidade 1.1 tirada do plano (se montou com --vel, a conferência de tempo erra)"
+  },
+  {
+   "tipo": "legenda-relampago",
+   "msg": "8 grupo(s) de legenda < 0,25 s na tela (ilegíveis): [(15.3, 0.07, 'DEU AÍ PRO'), (33.4, 0.07, 'E SABE O'), (36.1, 0.15, 'O NAC'), (39.6, 0.12, 'O NAC')]",
+   "t": 15.3
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 61.5 s: \"da Nação\"",
+   "t": 61.47
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 65.6 s: \"e ele é\"",
+   "t": 65.64
+  },
+  {
+   "tipo": "copy-faltando",
+   "msg": "2 palavras da copy não ouvidas: \"por nada.\"",
+   "t": 25.32
+  }
+ ],
+ "tempo_total_s": 20.6
+}

@@ -1,0 +1,330 @@
+{
+ "projeto": "al-1611-ad04",
+ "arquivo": "out/al-1611-ad04-final.mp4",
+ "reprova": [
+  {
+   "tipo": "ass-velho",
+   "msg": "out/ass/al-1611-ad04.ass é de outra montagem (mais novo que o final; o último render foi out/teste/al-1611-ad04-novo.mp4): legenda e seta conferidas só como aviso"
+  }
+ ],
+ "aviso": [
+  {
+   "tipo": "legenda-relampago",
+   "msg": "3 grupo(s) de legenda < 0,25 s na tela (ilegíveis): [(3.8, 0.03, 'VOU FALAR PRA'), (6.0, 0.24, 'PORQUE FAZ 10'), (8.9, 0.11, 'FAZ ALGUNS MESES')] [.ass de outra montagem: não vale para este final]",
+   "t": 3.8
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 8.7-11.1 s (até 1.0 s): \"BOM FAZ FAZER UNS 6\" [.ass de outra montagem: não vale para este final]",
+   "t": [
+    8.7,
+    11.1
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 40.3-41.9 s (até 0.7 s): \"E DEIXA O MÚSCULO MAIS\" [.ass de outra montagem: não vale para este final]",
+   "t": [
+    40.3,
+    41.9
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 56.3-58.6 s (até 0.6 s): \"A EXPERIMENTAR ESSA DAQUI EU\" [.ass de outra montagem: não vale para este final]",
+   "t": [
+    56.3,
+    58.6
+   ]
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 3.8 s: \"falar pra\" [.ass de outra montagem: não vale para este final]",
+   "t": 3.81
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 9.1 s: \"alguns meses, já vai\" [whisper-cli ouve] [.ass de outra montagem: não vale para este final]",
+   "t": 9.06
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 72.5 s: \"em 7\" [.ass de outra montagem: não vale para este final]",
+   "t": 72.54
+  },
+  {
+   "tipo": "legenda-sobra",
+   "msg": "legenda mostra palavras que não são faladas em 72.6 s: \"ENTRE OS SETE\" [whisper-cli confirma] [.ass de outra montagem: não vale para este final]",
+   "t": 72.62
+  },
+  {
+   "tipo": "transcricao-suspeita",
+   "msg": "3 palavra(s) suspeita(s) no transcricao.json (x ou confiança < 0,3 fora da copy): [(62.0, 'x'), (95.8, 'x'), (106.6, 'x')]"
+  },
+  {
+   "tipo": "seta",
+   "msg": "seta não aparece no quadro 63.6 s (0 px laranja) [.ass de outra montagem: não vale para este final]",
+   "t": 63.59
+  }
+ ],
+ "medidas": {
+  "janelas_ouvidas": 2,
+  "janelas_falhas": [],
+  "seta_origem": "frase",
+  "info": "out/ass/al-1611-ad04-info.json",
+  "vel": 1.1,
+  "render_json_deste_final": false,
+  "dur_video": 78.466667,
+  "dur_audio": 78.44725,
+  "res": "1080x1920",
+  "fps": "30/1",
+  "dur_audio_decodificado": 78.421,
+  "fim_voz": 78.02,
+  "folga_fim": 0.401,
+  "nivel_fala_dB": -11.3,
+  "piso_dB": -37.2,
+  "buracos": [],
+  "buracos_fortes": [],
+  "legenda_relampago": [
+   [
+    3.8,
+    0.03,
+    "VOU FALAR PRA"
+   ],
+   [
+    6.0,
+    0.24,
+    "PORQUE FAZ 10"
+   ],
+   [
+    8.9,
+    0.11,
+    "FAZ ALGUNS MESES"
+   ]
+  ],
+  "palavras_legenda": 253,
+  "legenda_casadas": 248,
+  "legenda_desvio_mediano": 0.21,
+  "whisper_vez": true,
+  "copy_palavras": 262,
+  "final_palavras": 259,
+  "seta_inicio": 63.29,
+  "seta_fim": 78.48,
+  "cta_rev": 63.79,
+  "cta_palavra": "link",
+  "seta_pixels": [
+   0,
+   15634
+  ],
+  "congelado_baixo": [],
+  "congelado_outros": [],
+  "quadros_rosto": 314,
+  "quadros_total": 314,
+  "legenda_tampa_rosto": [
+   63.2
+  ],
+  "foto_tampa_rosto": {},
+  "cabeca_cortada": [],
+  "cortes_tomada": [
+   {
+    "de": 5.05,
+    "ate": 5.92,
+    "texto": "Vou falar pra"
+   },
+   {
+    "de": 8.58,
+    "ate": 9.72,
+    "texto": "Porque faz 10"
+   },
+   {
+    "de": 12.78,
+    "ate": 14.98,
+    "texto": "Faz alguns meses, já vai"
+   },
+   {
+    "de": 78.25,
+    "ate": 78.68,
+    "texto": "E o"
+   }
+  ]
+ },
+ "tempos": {
+  "ffprobe": 0.1,
+  "audio": 0.2,
+  "legenda": 14.5,
+  "nomes": 14.5,
+  "copy": 14.5,
+  "seta": 14.8,
+  "congelado": 20.9,
+  "rosto": 28.1,
+  "folha": 29.4
+ },
+ "severidade_rebaixada": [],
+ "final": {
+  "mtime": 1796232886.387124,
+  "size": 142791122
+ },
+ "desvios": [],
+ "plano_resumo": {
+  "headline": false,
+  "fotos": 0,
+  "produto": 2,
+  "split": 0,
+  "fundo": 0,
+  "sons": 0,
+  "semLegenda": false,
+  "duplas": false
+ },
+ "quadros": [
+  {
+   "t": 0.3,
+   "motivo": "início",
+   "luma": 99.7,
+   "arquivo": "out/conferir/al-1611-ad04-folha.jpg"
+  },
+  {
+   "t": 3.8,
+   "motivo": "aviso legenda-relampago",
+   "luma": 94.5,
+   "arquivo": "out/conferir/al-1611-ad04-folha.jpg"
+  },
+  {
+   "t": 3.81,
+   "motivo": "aviso legenda-falta",
+   "luma": 94.5,
+   "arquivo": "out/conferir/al-1611-ad04-folha.jpg"
+  },
+  {
+   "t": 9.06,
+   "motivo": "aviso legenda-falta",
+   "luma": 97.8,
+   "arquivo": "out/conferir/al-1611-ad04-folha.jpg"
+  },
+  {
+   "t": 9.9,
+   "motivo": "aviso legenda-sincronia",
+   "luma": 93.0,
+   "arquivo": "out/conferir/al-1611-ad04-folha.jpg"
+  },
+  {
+   "t": 24.32,
+   "motivo": "produto creatina-soufit.pn",
+   "luma": 160.4,
+   "arquivo": "out/conferir/al-1611-ad04-folha.jpg"
+  },
+  {
+   "t": 41.1,
+   "motivo": "aviso legenda-sincronia",
+   "luma": 97.2,
+   "arquivo": "out/conferir/al-1611-ad04-folha.jpg"
+  },
+  {
+   "t": 57.45,
+   "motivo": "aviso legenda-sincronia",
+   "luma": 97.4,
+   "arquivo": "out/conferir/al-1611-ad04-folha.jpg"
+  },
+  {
+   "t": 63.35,
+   "motivo": "produto creatina-soufit.pn",
+   "luma": 157.9,
+   "arquivo": "out/conferir/al-1611-ad04-folha.jpg"
+  },
+  {
+   "t": 63.59,
+   "motivo": "seta",
+   "luma": 158.3,
+   "arquivo": "out/conferir/al-1611-ad04-folha.jpg"
+  },
+  {
+   "t": 72.54,
+   "motivo": "aviso legenda-falta",
+   "luma": 162.3,
+   "arquivo": "out/conferir/al-1611-ad04-folha.jpg"
+  },
+  {
+   "t": 72.62,
+   "motivo": "aviso legenda-sobra",
+   "luma": 162.1,
+   "arquivo": "out/conferir/al-1611-ad04-folha.jpg"
+  },
+  {
+   "t": 78.37,
+   "motivo": "último quadro",
+   "luma": 162.5,
+   "arquivo": "out/conferir/al-1611-ad04-folha.jpg"
+  }
+ ],
+ "quadros_omitidos": [],
+ "folha": "out/conferir/al-1611-ad04-folha.jpg",
+ "aprovado": false,
+ "ok": false,
+ "status": "REPROVADO",
+ "falhas": [
+  {
+   "tipo": "ass-velho",
+   "msg": "out/ass/al-1611-ad04.ass é de outra montagem (mais novo que o final; o último render foi out/teste/al-1611-ad04-novo.mp4): legenda e seta conferidas só como aviso"
+  }
+ ],
+ "avisos": [
+  {
+   "tipo": "legenda-relampago",
+   "msg": "3 grupo(s) de legenda < 0,25 s na tela (ilegíveis): [(3.8, 0.03, 'VOU FALAR PRA'), (6.0, 0.24, 'PORQUE FAZ 10'), (8.9, 0.11, 'FAZ ALGUNS MESES')] [.ass de outra montagem: não vale para este final]",
+   "t": 3.8
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 8.7-11.1 s (até 1.0 s): \"BOM FAZ FAZER UNS 6\" [.ass de outra montagem: não vale para este final]",
+   "t": [
+    8.7,
+    11.1
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 40.3-41.9 s (até 0.7 s): \"E DEIXA O MÚSCULO MAIS\" [.ass de outra montagem: não vale para este final]",
+   "t": [
+    40.3,
+    41.9
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 56.3-58.6 s (até 0.6 s): \"A EXPERIMENTAR ESSA DAQUI EU\" [.ass de outra montagem: não vale para este final]",
+   "t": [
+    56.3,
+    58.6
+   ]
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 3.8 s: \"falar pra\" [.ass de outra montagem: não vale para este final]",
+   "t": 3.81
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 9.1 s: \"alguns meses, já vai\" [whisper-cli ouve] [.ass de outra montagem: não vale para este final]",
+   "t": 9.06
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 72.5 s: \"em 7\" [.ass de outra montagem: não vale para este final]",
+   "t": 72.54
+  },
+  {
+   "tipo": "legenda-sobra",
+   "msg": "legenda mostra palavras que não são faladas em 72.6 s: \"ENTRE OS SETE\" [whisper-cli confirma] [.ass de outra montagem: não vale para este final]",
+   "t": 72.62
+  },
+  {
+   "tipo": "transcricao-suspeita",
+   "msg": "3 palavra(s) suspeita(s) no transcricao.json (x ou confiança < 0,3 fora da copy): [(62.0, 'x'), (95.8, 'x'), (106.6, 'x')]"
+  },
+  {
+   "tipo": "seta",
+   "msg": "seta não aparece no quadro 63.6 s (0 px laranja) [.ass de outra montagem: não vale para este final]",
+   "t": 63.59
+  }
+ ],
+ "tempo_total_s": 29.4
+}

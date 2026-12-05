@@ -1,0 +1,276 @@
+{
+ "projeto": "al-1511-ad04",
+ "arquivo": "out/al-1511-ad04-final.mp4",
+ "reprova": [],
+ "aviso": [
+  {
+   "tipo": "meta",
+   "msg": "sem out/ass/al-1511-ad04-info.json: velocidade 1.1 tirada do plano (se montou com --vel, a conferência de tempo erra)"
+  },
+  {
+   "tipo": "legenda-relampago",
+   "msg": "1 grupo(s) de legenda < 0,25 s na tela (ilegíveis): [(17.0, 0.19, 'AÍ ME INDICARAM')]",
+   "t": 17.0
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 4.4 s: \"Eu já tô\"",
+   "t": 4.38
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 17.3 s: \"me indicaram esse\"",
+   "t": 17.26
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 20.6 s: \"Covid Ele\"",
+   "t": 20.62
+  },
+  {
+   "tipo": "transcricao-suspeita",
+   "msg": "1 palavra(s) suspeita(s) no transcricao.json (x ou confiança < 0,3 fora da copy): [(78.1, 'está')]"
+  },
+  {
+   "tipo": "seta-atraso",
+   "msg": "seta entra em 45.0 s, 1.0 s depois de \"Clica\" (44.0 s): transcrição do bruto deslocada no CTA",
+   "t": [
+    44.02,
+    45.02
+   ]
+  }
+ ],
+ "medidas": {
+  "janelas_ouvidas": 0,
+  "janelas_falhas": [],
+  "vel": 1.1,
+  "render_json_deste_final": false,
+  "dur_video": 48.2,
+  "dur_audio": 48.193312,
+  "res": "1080x1920",
+  "fps": "30/1",
+  "dur_audio_decodificado": 48.192,
+  "fim_voz": 48.02,
+  "folga_fim": 0.172,
+  "nivel_fala_dB": -10.8,
+  "piso_dB": -26.1,
+  "buracos": [],
+  "buracos_fortes": [],
+  "legenda_relampago": [
+   [
+    17.0,
+    0.19,
+    "AÍ ME INDICARAM"
+   ]
+  ],
+  "palavras_legenda": 165,
+  "legenda_casadas": 164,
+  "legenda_desvio_mediano": 0.14,
+  "copy_palavras": 175,
+  "final_palavras": 174,
+  "seta_inicio": 45.02,
+  "seta_fim": 48.16,
+  "cta_rev": 44.02,
+  "cta_palavra": "Clica",
+  "seta_pixels": [
+   15634,
+   15633
+  ],
+  "congelado_baixo": [],
+  "congelado_outros": [],
+  "quadros_rosto": 193,
+  "quadros_total": 193,
+  "legenda_tampa_rosto": [
+   25.5
+  ],
+  "foto_tampa_rosto": {},
+  "cabeca_cortada": [],
+  "cortes_tomada": [
+   {
+    "de": 5.19,
+    "ate": 6.48,
+    "texto": "Eu já tô indo"
+   },
+   {
+    "de": 9.94,
+    "ate": 15.5,
+    "texto": "Eu tava numa fase que eu deitava destruída de cansaço."
+   },
+   {
+    "de": 24.57,
+    "ate": 24.86,
+    "texto": "de manhã"
+   },
+   {
+    "de": 27.09,
+    "ate": 30.45,
+    "texto": "Aí me indicaram esse"
+   },
+   {
+    "de": 35.09,
+    "ate": 36.01,
+    "texto": "Ele junta"
+   },
+   {
+    "de": 45.04,
+    "ate": 52.3,
+    "texto": "é em cápsula, fácil de tomar."
+   },
+   {
+    "de": 56.66,
+    "ate": 61.04,
+    "texto": "Eu comecei a tomar do jeito que..."
+   },
+   {
+    "de": 68.97,
+    "ate": 69.68,
+    "texto": "Você relaxa"
+   },
+   {
+    "de": 73.59,
+    "ate": 86.86,
+    "texto": "Se você também está passando por isso igual eu estava, clica nesse..."
+   }
+  ]
+ },
+ "tempos": {
+  "ffprobe": 0.0,
+  "audio": 0.3,
+  "legenda": 0.3,
+  "nomes": 0.3,
+  "copy": 0.3,
+  "seta": 0.7,
+  "congelado": 4.7,
+  "rosto": 9.1,
+  "folha": 10.0
+ },
+ "severidade_rebaixada": [],
+ "final": {
+  "mtime": 1796233467.1700704,
+  "size": 85542429
+ },
+ "desvios": [],
+ "plano_resumo": {
+  "headline": false,
+  "fotos": 1,
+  "produto": 2,
+  "split": 0,
+  "fundo": 0,
+  "sons": 0,
+  "semLegenda": false,
+  "duplas": false
+ },
+ "quadros": [
+  {
+   "t": 0.3,
+   "motivo": "fotos headline.png",
+   "luma": 124.1,
+   "arquivo": "out/conferir/al-1511-ad04-folha.jpg"
+  },
+  {
+   "t": 0.3,
+   "motivo": "início",
+   "luma": 124.1,
+   "arquivo": "out/conferir/al-1511-ad04-folha.jpg"
+  },
+  {
+   "t": 4.38,
+   "motivo": "aviso legenda-falta",
+   "luma": 118.7,
+   "arquivo": "out/conferir/al-1511-ad04-folha.jpg"
+  },
+  {
+   "t": 17.0,
+   "motivo": "aviso legenda-relampago",
+   "luma": 104.5,
+   "arquivo": "out/conferir/al-1511-ad04-folha.jpg"
+  },
+  {
+   "t": 17.26,
+   "motivo": "aviso legenda-falta",
+   "luma": 107.7,
+   "arquivo": "out/conferir/al-1511-ad04-folha.jpg"
+  },
+  {
+   "t": 17.55,
+   "motivo": "produto covitta-magnesio.j",
+   "luma": 161.1,
+   "arquivo": "out/conferir/al-1511-ad04-folha.jpg"
+  },
+  {
+   "t": 20.62,
+   "motivo": "aviso legenda-falta",
+   "luma": 160.7,
+   "arquivo": "out/conferir/al-1511-ad04-folha.jpg"
+  },
+  {
+   "t": 44.12,
+   "motivo": "produto covitta-magnesio.j",
+   "luma": 161.2,
+   "arquivo": "out/conferir/al-1511-ad04-folha.jpg"
+  },
+  {
+   "t": 44.52,
+   "motivo": "aviso seta-atraso",
+   "luma": 160.9,
+   "arquivo": "out/conferir/al-1511-ad04-folha.jpg"
+  },
+  {
+   "t": 45.32,
+   "motivo": "seta",
+   "luma": 161.4,
+   "arquivo": "out/conferir/al-1511-ad04-folha.jpg"
+  },
+  {
+   "t": 48.1,
+   "motivo": "último quadro",
+   "luma": 160.8,
+   "arquivo": "out/conferir/al-1511-ad04-folha.jpg"
+  }
+ ],
+ "quadros_omitidos": [],
+ "folha": "out/conferir/al-1511-ad04-folha.jpg",
+ "aprovado": true,
+ "ok": true,
+ "status": "APROVADO",
+ "falhas": [],
+ "avisos": [
+  {
+   "tipo": "meta",
+   "msg": "sem out/ass/al-1511-ad04-info.json: velocidade 1.1 tirada do plano (se montou com --vel, a conferência de tempo erra)"
+  },
+  {
+   "tipo": "legenda-relampago",
+   "msg": "1 grupo(s) de legenda < 0,25 s na tela (ilegíveis): [(17.0, 0.19, 'AÍ ME INDICARAM')]",
+   "t": 17.0
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 4.4 s: \"Eu já tô\"",
+   "t": 4.38
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 17.3 s: \"me indicaram esse\"",
+   "t": 17.26
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 20.6 s: \"Covid Ele\"",
+   "t": 20.62
+  },
+  {
+   "tipo": "transcricao-suspeita",
+   "msg": "1 palavra(s) suspeita(s) no transcricao.json (x ou confiança < 0,3 fora da copy): [(78.1, 'está')]"
+  },
+  {
+   "tipo": "seta-atraso",
+   "msg": "seta entra em 45.0 s, 1.0 s depois de \"Clica\" (44.0 s): transcrição do bruto deslocada no CTA",
+   "t": [
+    44.02,
+    45.02
+   ]
+  }
+ ],
+ "tempo_total_s": 10.0
+}

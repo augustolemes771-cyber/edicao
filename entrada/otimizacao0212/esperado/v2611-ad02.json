@@ -1,0 +1,203 @@
+{
+ "projeto": "v2611-ad02",
+ "arquivo": "out/v2611-ad02-final.mp4",
+ "reprova": [],
+ "aviso": [
+  {
+   "tipo": "meta",
+   "msg": "sem out/ass/v2611-ad02-info.json: velocidade 1.1 tirada do plano (se montou com --vel, a conferência de tempo erra)"
+  },
+  {
+   "tipo": "rabo",
+   "msg": "folga depois da última fala 0.08 s (regra ≈ 0,13 s a 1,1x)",
+   "t": 42.96
+  },
+  {
+   "tipo": "audio-buraco",
+   "msg": "7 buraco(s) curtos de silêncio digital em emendas/pausas: [(8.9, 0.06), (17.03, 0.04), (19.43, 0.03), (21.24, 0.03), (23.45, 0.04)]",
+   "t": 8.9
+  },
+  {
+   "tipo": "seta-atraso",
+   "msg": "seta 0.7 s depois de \"clicar\"",
+   "t": [
+    40.72,
+    41.38
+   ]
+  }
+ ],
+ "medidas": {
+  "janelas_ouvidas": 0,
+  "janelas_falhas": [],
+  "vel": 1.1,
+  "render_json_deste_final": false,
+  "dur_video": 43.066667,
+  "dur_audio": 43.065396,
+  "res": "1080x1920",
+  "fps": "30/1",
+  "dur_audio_decodificado": 43.008,
+  "fim_voz": 42.93,
+  "folga_fim": 0.078,
+  "nivel_fala_dB": -12.7,
+  "piso_dB": -45.4,
+  "buracos": [
+   [
+    8.9,
+    0.06
+   ],
+   [
+    17.03,
+    0.04
+   ],
+   [
+    19.43,
+    0.03
+   ],
+   [
+    21.24,
+    0.03
+   ],
+   [
+    23.45,
+    0.04
+   ],
+   [
+    24.71,
+    0.07
+   ],
+   [
+    37.22,
+    0.12
+   ]
+  ],
+  "buracos_fortes": [],
+  "legenda_relampago": [],
+  "palavras_legenda": 0,
+  "copy_palavras": 125,
+  "final_palavras": 129,
+  "seta_inicio": 41.38,
+  "seta_fim": 42.97,
+  "cta_rev": 40.72,
+  "cta_palavra": "clicar",
+  "seta_pixels": [
+   15638,
+   15633
+  ],
+  "congelado_baixo": [],
+  "congelado_outros": [],
+  "quadros_rosto": 172,
+  "quadros_total": 172,
+  "legenda_tampa_rosto": [],
+  "foto_tampa_rosto": {},
+  "cabeca_cortada": [],
+  "cortes_tomada": []
+ },
+ "tempos": {
+  "ffprobe": 0.1,
+  "audio": 0.2,
+  "legenda": 0.2,
+  "nomes": 0.2,
+  "copy": 0.2,
+  "seta": 0.5,
+  "congelado": 4.0,
+  "rosto": 8.3,
+  "folha": 9.2
+ },
+ "severidade_rebaixada": [],
+ "final": {
+  "mtime": 1796229976.2605743,
+  "size": 83770048
+ },
+ "desvios": [],
+ "plano_resumo": {
+  "headline": false,
+  "fotos": 0,
+  "produto": 0,
+  "split": 0,
+  "fundo": 0,
+  "sons": 0,
+  "semLegenda": true,
+  "duplas": false
+ },
+ "quadros": [
+  {
+   "t": 0.3,
+   "motivo": "início",
+   "luma": 125.9,
+   "arquivo": "out/conferir/v2611-ad02-folha.jpg"
+  },
+  {
+   "t": 8.9,
+   "motivo": "aviso audio-buraco",
+   "luma": 134.7,
+   "arquivo": "out/conferir/v2611-ad02-folha.jpg"
+  },
+  {
+   "t": 10.77,
+   "motivo": "grade",
+   "luma": 133.9,
+   "arquivo": "out/conferir/v2611-ad02-folha.jpg"
+  },
+  {
+   "t": 32.3,
+   "motivo": "grade",
+   "luma": 135.2,
+   "arquivo": "out/conferir/v2611-ad02-folha.jpg"
+  },
+  {
+   "t": 41.05,
+   "motivo": "aviso seta-atraso",
+   "luma": 141.4,
+   "arquivo": "out/conferir/v2611-ad02-folha.jpg"
+  },
+  {
+   "t": 41.68,
+   "motivo": "seta",
+   "luma": 141.9,
+   "arquivo": "out/conferir/v2611-ad02-folha.jpg"
+  },
+  {
+   "t": 42.96,
+   "motivo": "aviso rabo",
+   "luma": 138.4,
+   "arquivo": "out/conferir/v2611-ad02-folha.jpg"
+  },
+  {
+   "t": 42.97,
+   "motivo": "último quadro",
+   "luma": 138.4,
+   "arquivo": "out/conferir/v2611-ad02-folha.jpg"
+  }
+ ],
+ "quadros_omitidos": [],
+ "folha": "out/conferir/v2611-ad02-folha.jpg",
+ "aprovado": true,
+ "ok": true,
+ "status": "APROVADO",
+ "falhas": [],
+ "avisos": [
+  {
+   "tipo": "meta",
+   "msg": "sem out/ass/v2611-ad02-info.json: velocidade 1.1 tirada do plano (se montou com --vel, a conferência de tempo erra)"
+  },
+  {
+   "tipo": "rabo",
+   "msg": "folga depois da última fala 0.08 s (regra ≈ 0,13 s a 1,1x)",
+   "t": 42.96
+  },
+  {
+   "tipo": "audio-buraco",
+   "msg": "7 buraco(s) curtos de silêncio digital em emendas/pausas: [(8.9, 0.06), (17.03, 0.04), (19.43, 0.03), (21.24, 0.03), (23.45, 0.04)]",
+   "t": 8.9
+  },
+  {
+   "tipo": "seta-atraso",
+   "msg": "seta 0.7 s depois de \"clicar\"",
+   "t": [
+    40.72,
+    41.38
+   ]
+  }
+ ],
+ "tempo_total_s": 9.2
+}

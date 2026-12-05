@@ -1,0 +1,198 @@
+{
+ "projeto": "v2611-ad06",
+ "arquivo": "out/v2611-ad06-final.mp4",
+ "reprova": [
+  {
+   "tipo": "retranscricao",
+   "msg": "src/projetos/rev-v2611-ad06/transcricao.json é mais velho que o final: rode com --transcrever"
+  }
+ ],
+ "aviso": [
+  {
+   "tipo": "audio-buraco",
+   "msg": "7 buraco(s) curtos de silêncio digital em emendas/pausas: [(9.39, 0.03), (13.23, 0.03), (36.86, 0.04), (42.4, 0.04), (59.89, 0.04)]",
+   "t": 9.39
+  },
+  {
+   "tipo": "legenda-relampago",
+   "msg": "2 grupo(s) de legenda < 0,25 s na tela (ilegíveis): [(0.0, 0.03, 'ESSA AQUI ERA'), (3.9, 0.2, 'E EU FUI')]",
+   "t": 0.0
+  }
+ ],
+ "medidas": {
+  "janelas_ouvidas": 0,
+  "janelas_falhas": [],
+  "seta_origem": "frase",
+  "info": "out/ass/v2611-ad06-info.json",
+  "vel": 1.1,
+  "render_json_deste_final": true,
+  "dur_video": 101.3,
+  "dur_audio": 101.3,
+  "res": "1080x1920",
+  "fps": "30/1",
+  "dur_audio_decodificado": 101.288,
+  "fim_voz": 100.94,
+  "folga_fim": 0.348,
+  "nivel_fala_dB": -12.2,
+  "piso_dB": -38.9,
+  "buracos": [
+   [
+    9.39,
+    0.03
+   ],
+   [
+    13.23,
+    0.03
+   ],
+   [
+    36.86,
+    0.04
+   ],
+   [
+    42.4,
+    0.04
+   ],
+   [
+    59.89,
+    0.04
+   ],
+   [
+    76.26,
+    0.03
+   ],
+   [
+    78.7,
+    0.03
+   ]
+  ],
+  "buracos_fortes": [],
+  "legenda_relampago": [
+   [
+    0.0,
+    0.03,
+    "ESSA AQUI ERA"
+   ],
+   [
+    3.9,
+    0.2,
+    "E EU FUI"
+   ]
+  ],
+  "palavras_legenda": 340,
+  "seta_inicio": 96.45,
+  "seta_fim": 101.27,
+  "seta_pixels": [
+   15633,
+   15633
+  ],
+  "congelado_baixo": [],
+  "congelado_outros": [],
+  "quadros_rosto": 405,
+  "quadros_total": 405,
+  "legenda_tampa_rosto": [],
+  "foto_tampa_rosto": {},
+  "cabeca_cortada": [],
+  "cortes_tomada": []
+ },
+ "tempos": {
+  "ffprobe": 0.1,
+  "audio": 0.2,
+  "legenda": 0.2,
+  "nomes": 0.2,
+  "copy": 0.2,
+  "seta": 0.6,
+  "congelado": 10.4,
+  "rosto": 20.8,
+  "folha": 21.4
+ },
+ "severidade_rebaixada": [],
+ "final": {
+  "mtime": 1796245844.8228683,
+  "size": 186500611
+ },
+ "desvios": [],
+ "plano_resumo": {
+  "headline": false,
+  "fotos": 2,
+  "produto": 0,
+  "split": 0,
+  "fundo": 0,
+  "sons": 0,
+  "semLegenda": false,
+  "duplas": false
+ },
+ "quadros": [
+  {
+   "t": 0,
+   "motivo": "aviso legenda-relampago",
+   "luma": 156.8,
+   "arquivo": "out/conferir/v2611-ad06-folha.jpg"
+  },
+  {
+   "t": 0.3,
+   "motivo": "fotos vanessa-cansada.jp",
+   "luma": 155.9,
+   "arquivo": "out/conferir/v2611-ad06-folha.jpg"
+  },
+  {
+   "t": 0.3,
+   "motivo": "início",
+   "luma": 155.9,
+   "arquivo": "out/conferir/v2611-ad06-folha.jpg"
+  },
+  {
+   "t": 9.39,
+   "motivo": "aviso audio-buraco",
+   "luma": 155.8,
+   "arquivo": "out/conferir/v2611-ad06-folha.jpg"
+  },
+  {
+   "t": 17.8,
+   "motivo": "fotos vanessa-hoje.jpg",
+   "luma": 149.1,
+   "arquivo": "out/conferir/v2611-ad06-folha.jpg"
+  },
+  {
+   "t": 50.65,
+   "motivo": "grade",
+   "luma": 153.7,
+   "arquivo": "out/conferir/v2611-ad06-folha.jpg"
+  },
+  {
+   "t": 96.75,
+   "motivo": "seta",
+   "luma": 154.8,
+   "arquivo": "out/conferir/v2611-ad06-folha.jpg"
+  },
+  {
+   "t": 101.2,
+   "motivo": "último quadro",
+   "luma": 153.7,
+   "arquivo": "out/conferir/v2611-ad06-folha.jpg"
+  }
+ ],
+ "quadros_omitidos": [],
+ "folha": "out/conferir/v2611-ad06-folha.jpg",
+ "aprovado": false,
+ "ok": false,
+ "status": "REPROVADO",
+ "falhas": [
+  {
+   "tipo": "retranscricao",
+   "msg": "src/projetos/rev-v2611-ad06/transcricao.json é mais velho que o final: rode com --transcrever"
+  }
+ ],
+ "avisos": [
+  {
+   "tipo": "audio-buraco",
+   "msg": "7 buraco(s) curtos de silêncio digital em emendas/pausas: [(9.39, 0.03), (13.23, 0.03), (36.86, 0.04), (42.4, 0.04), (59.89, 0.04)]",
+   "t": 9.39
+  },
+  {
+   "tipo": "legenda-relampago",
+   "msg": "2 grupo(s) de legenda < 0,25 s na tela (ilegíveis): [(0.0, 0.03, 'ESSA AQUI ERA'), (3.9, 0.2, 'E EU FUI')]",
+   "t": 0.0
+  }
+ ],
+ "tempo_total_s": 21.4
+}

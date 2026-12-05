@@ -1,0 +1,221 @@
+{
+ "projeto": "la-2211-ad03",
+ "arquivo": "out/la-2211-ad03-final.mp4",
+ "reprova": [
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 6.5 s: \"Eu descobri algo\" [whisper-cli ouve]",
+   "t": 6.46
+  }
+ ],
+ "aviso": [
+  {
+   "tipo": "meta",
+   "msg": "sem out/ass/la-2211-ad03-info.json: velocidade 1.1 tirada do plano (se montou com --vel, a conferência de tempo erra)"
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 0.0-3.9 s (até 0.7 s): \"DEIXE ESSA PAPADA SUA CHEIA\"",
+   "t": [
+    0.0,
+    3.9
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 42.5-45.5 s (até 0.8 s): \"LIFE SUPLEMENTOS LINK AQUI EMBAIXO\"",
+   "t": [
+    42.5,
+    45.5
+   ]
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 44.1 s: \"É só clicar no\"",
+   "t": 44.1
+  }
+ ],
+ "medidas": {
+  "janelas_ouvidas": 1,
+  "janelas_falhas": [],
+  "vel": 1.1,
+  "render_json_deste_final": false,
+  "dur_video": 48.7,
+  "dur_audio": 48.688562,
+  "res": "1080x1920",
+  "fps": "30/1",
+  "dur_audio_decodificado": 48.683,
+  "fim_voz": 48.56,
+  "folga_fim": 0.123,
+  "nivel_fala_dB": -13.6,
+  "piso_dB": -34.3,
+  "buracos": [],
+  "buracos_fortes": [],
+  "legenda_relampago": [],
+  "palavras_legenda": 128,
+  "legenda_casadas": 128,
+  "legenda_desvio_mediano": 0.14,
+  "whisper_vez": true,
+  "copy_palavras": 142,
+  "final_palavras": 142,
+  "seta_inicio": 44.11,
+  "seta_fim": 48.65,
+  "cta_rev": 44.47,
+  "cta_palavra": "clicar",
+  "seta_pixels": [
+   15632,
+   15633
+  ],
+  "congelado_baixo": [],
+  "congelado_outros": [],
+  "quadros_rosto": 195,
+  "quadros_total": 195,
+  "legenda_tampa_rosto": [],
+  "foto_tampa_rosto": {},
+  "cabeca_cortada": [],
+  "cortes_tomada": [
+   {
+    "de": 7.94,
+    "ate": 9.5,
+    "texto": "Eu descobri algo"
+   },
+   {
+    "de": 13.71,
+    "ate": 13.99,
+    "texto": "Quem me"
+   },
+   {
+    "de": 36.24,
+    "ate": 36.73,
+    "texto": "Sem falar"
+   },
+   {
+    "de": 48.74,
+    "ate": 48.95,
+    "texto": "É só"
+   },
+   {
+    "de": 55.94,
+    "ate": 57.7,
+    "texto": "É só clicar no"
+   }
+  ]
+ },
+ "tempos": {
+  "ffprobe": 0.0,
+  "audio": 0.1,
+  "legenda": 4.7,
+  "nomes": 4.7,
+  "copy": 4.7,
+  "seta": 5.1,
+  "congelado": 8.5,
+  "rosto": 11.9,
+  "folha": 12.6
+ },
+ "severidade_rebaixada": [],
+ "final": {
+  "mtime": 1796224612.9943783,
+  "size": 77860241
+ },
+ "desvios": [],
+ "plano_resumo": {
+  "headline": false,
+  "fotos": 0,
+  "produto": 0,
+  "split": 0,
+  "fundo": 0,
+  "sons": 0,
+  "semLegenda": false,
+  "duplas": false
+ },
+ "quadros": [
+  {
+   "t": 0.3,
+   "motivo": "início",
+   "luma": 116.8,
+   "arquivo": "out/conferir/la-2211-ad03-folha.jpg"
+  },
+  {
+   "t": 1.95,
+   "motivo": "aviso legenda-sincronia",
+   "luma": 126.0,
+   "arquivo": "out/conferir/la-2211-ad03-folha.jpg"
+  },
+  {
+   "t": 6.46,
+   "motivo": "REPROVA legenda-falta",
+   "luma": 125.8,
+   "arquivo": "out/conferir/la-2211-ad03-folha.jpg"
+  },
+  {
+   "t": 12.18,
+   "motivo": "grade",
+   "luma": 123.3,
+   "arquivo": "out/conferir/la-2211-ad03-folha.jpg"
+  },
+  {
+   "t": 36.53,
+   "motivo": "grade",
+   "luma": 123.8,
+   "arquivo": "out/conferir/la-2211-ad03-folha.jpg"
+  },
+  {
+   "t": 44.0,
+   "motivo": "aviso legenda-sincronia",
+   "luma": 123.9,
+   "arquivo": "out/conferir/la-2211-ad03-folha.jpg"
+  },
+  {
+   "t": 44.41,
+   "motivo": "seta",
+   "luma": 122.3,
+   "arquivo": "out/conferir/la-2211-ad03-folha.jpg"
+  },
+  {
+   "t": 48.6,
+   "motivo": "último quadro",
+   "luma": 120.2,
+   "arquivo": "out/conferir/la-2211-ad03-folha.jpg"
+  }
+ ],
+ "quadros_omitidos": [],
+ "folha": "out/conferir/la-2211-ad03-folha.jpg",
+ "aprovado": false,
+ "ok": false,
+ "status": "REPROVADO",
+ "falhas": [
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 6.5 s: \"Eu descobri algo\" [whisper-cli ouve]",
+   "t": 6.46
+  }
+ ],
+ "avisos": [
+  {
+   "tipo": "meta",
+   "msg": "sem out/ass/la-2211-ad03-info.json: velocidade 1.1 tirada do plano (se montou com --vel, a conferência de tempo erra)"
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 0.0-3.9 s (até 0.7 s): \"DEIXE ESSA PAPADA SUA CHEIA\"",
+   "t": [
+    0.0,
+    3.9
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 42.5-45.5 s (até 0.8 s): \"LIFE SUPLEMENTOS LINK AQUI EMBAIXO\"",
+   "t": [
+    42.5,
+    45.5
+   ]
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 44.1 s: \"É só clicar no\"",
+   "t": 44.1
+  }
+ ],
+ "tempo_total_s": 12.6
+}

@@ -1,0 +1,107 @@
+{
+ "projeto": "v2411-ad03",
+ "fonteQ": "public/projetos/v2411-ad03/bruto-original.mov",
+ "fonteR": "public/projetos/v2411-ad03/bruto-original.mov",
+ "mascara": "public/projetos/mk-v2411-ad03/mascara-oclusao.mp4",
+ "mascaraDe": 0,
+ "recorte": {
+  "espelhar": false,
+  "x": -180,
+  "y": 0,
+  "escala": 1.0
+ },
+ "fundo": {
+  "escala": 1.0,
+  "x": 0,
+  "y": 0
+ },
+ "pares": [
+  {
+   "q": [
+    17.9,
+    20.3
+   ],
+   "falaQ": [
+    18.05,
+    20.2
+   ],
+   "pergunta": "Eu tomo biotina, e você?",
+   "r": [
+    87.25,
+    92.6
+   ],
+   "falaR": [
+    87.55,
+    92.5
+   ],
+   "resposta": "Eu tomo o Fit Hair, com 6 ativos essenciais numa cápsula só.",
+   "idleR": [
+    [
+     84.8,
+     87.25
+    ]
+   ],
+   "idleQ": [
+    [
+     20.3,
+     29.8
+    ]
+   ]
+  },
+  {
+   "q": [
+    31.9,
+    33.5
+   ],
+   "falaQ": [
+    32.05,
+    33.4
+   ],
+   "pergunta": "E qual que é a diferença?",
+   "r": [
+    129.45,
+    130.55
+   ],
+   "falaR": [
+    129.65,
+    130.4
+   ],
+   "resposta": "Eu vou explicar.",
+   "idleR": [
+    [
+     92.6,
+     95.3
+    ]
+   ],
+   "soPergunta": true
+  }
+ ],
+ "restoTrechos": [
+  [
+   158.95,
+   202.85
+  ],
+  [
+   217.95,
+   228.72
+  ],
+  [
+   253.4,
+   295.35
+  ]
+ ],
+ "_nota": "02/12 reeditar: verde (perguntas) no lado esquerdo em que foi gravada, sem espelhar, tamanho real, puxada 180 px para fora; amarela em tela cheia sem ampliar (a mão com a cápsula fica inteira). Par 2: 'Eu vou explicar' só existe no close (129,65 s), então o recorte sai quando ela responde (soPergunta). Corpo = os 3 trechos do script antigo (tomadas erradas fora).",
+ "mascaraR": {
+  "arquivo": "public/projetos/mk-v2411-ad03r/mascara.mp4",
+  "trechos": [
+   [
+    84.5,
+    96.0
+   ],
+   [
+    127.4,
+    131.0
+   ]
+  ]
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "projeto": "le-2911-ad07",
+ "fonteQ": "public/projetos/le-2911-ad07/orig.mov",
+ "fonteR": "public/projetos/le-2911-ad07/orig.mov",
+ "mascara": "public/projetos/mk-le-2911-ad07/mascara.mp4",
+ "pares": [
+  {
+   "q": [
+    1.0,
+    5.25
+   ],
+   "falaQ": [
+    1.1,
+    5.1
+   ],
+   "pergunta": "Eu acordo toda madrugada suando e não consigo mais dormir.",
+   "r": [
+    11.88,
+    13.05
+   ],
+   "falaR": [
+    12.08,
+    12.9
+   ],
+   "resposta": "composto.",
+   "idleR": [
+    [
+     9.47,
+     11.88
+    ]
+   ],
+   "idleQ": [
+    [
+     5.25,
+     9.47
+    ]
+   ]
+  },
+  {
+   "q": [
+    24.32,
+    30.1
+   ],
+   "falaQ": [
+    24.43,
+    29.95
+   ],
+   "pergunta": "Eu sinto um calor que vem do nada, que destrói a minha maquiagem e o meu cabelo.",
+   "r": [
+    33.73,
+    35.02
+   ],
+   "falaR": [
+    33.93,
+    34.88
+   ],
+   "resposta": "co-post o meio.",
+   "idleR": [
+    [
+     32.03,
+     33.73
+    ]
+   ],
+   "idleQ": [
+    [
+     30.1,
+     32.03
+    ]
+   ]
+  },
+  {
+   "q": [
+    40.75,
+    46.7
+   ],
+   "falaQ": [
+    40.85,
+    46.55
+   ],
+   "pergunta": "Meu corpo vive cansado e dolorido e eu nem tenho mais vontade de namorar.",
+   "r": [
+    50.65,
+    52.02
+   ],
+   "falaR": [
+    50.85,
+    51.88
+   ],
+   "resposta": "Com gosto, bem.",
+   "idleR": [
+    [
+     48.67,
+     50.65
+    ]
+   ],
+   "idleQ": [
+    [
+     46.7,
+     48.67
+    ]
+   ]
+  },
+  {
+   "q": [
+    56.58,
+    63.25
+   ],
+   "falaQ": [
+    56.68,
+    63.1
+   ],
+   "pergunta": "Minha pele e o meu corpo estão ressecados e o meu cabelo parece que está perdendo a saúde.",
+   "r": [
+    66.97,
+    68.58
+   ],
+   "falaR": [
+    67.17,
+    68.42
+   ],
+   "resposta": "Composto menos.",
+   "idleR": [
+    [
+     65.3,
+     66.97
+    ]
+   ],
+   "idleQ": [
+    [
+     63.25,
+     65.3
+    ]
+   ]
+  }
+ ],
+ "resto": 68.58,
+ "_nota": "RASCUNHO do duplas-medir.py: confira cada fala com a copy (pergunta/resposta = TEXTO DA COPY), o lado (x por par), se ela fica no lugar e calada nas esperas (folha/--stills), \"resto\"/\"restoFonte\"/\"restoTrechos\" e, se a mão passa por cima de quem responde, \"mascaraR\". Depois: duplas-lado.py <config> --checar e --mascaras.",
+ "_avisos": [
+  "tomada com 3 falas (usei a 1ª, 67.17-68.42; outras: 73.58-77.70, 80.15-204.68): confira",
+  "AVISAR O USUÁRIO: par 2, quem responde (idleR) em câmera lenta 3.40x: a criadora não gravou a espera (1.70 s de 5.78 s)",
+  "AVISAR O USUÁRIO: par 3, quem responde (idleR) em câmera lenta 3.01x: a criadora não gravou a espera (1.98 s de 5.95 s)",
+  "AVISAR O USUÁRIO: par 4, quem responde (idleR) em câmera lenta 4.00x: a criadora não gravou a espera (1.67 s de 6.67 s)"
+ ]
+}

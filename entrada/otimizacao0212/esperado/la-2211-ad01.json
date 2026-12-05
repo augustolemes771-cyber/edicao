@@ -1,0 +1,305 @@
+{
+ "projeto": "la-2211-ad01",
+ "arquivo": "out/la-2211-ad01-final.mp4",
+ "reprova": [
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 3.5-7.3 s (até 1.4 s): \"GALINHA BOM TÁ PRECISANDO DE\"",
+   "t": [
+    3.5,
+    7.3
+   ]
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 5.0 s: \"eu acho que a sua pele\"",
+   "t": 5.05
+  }
+ ],
+ "aviso": [
+  {
+   "tipo": "meta",
+   "msg": "sem out/ass/la-2211-ad01-info.json: velocidade 1.1 tirada do plano (se montou com --vel, a conferência de tempo erra)"
+  },
+  {
+   "tipo": "rabo",
+   "msg": "folga depois da última fala 0.05 s (regra ≈ 0,13 s a 1,1x)",
+   "t": 101.56
+  },
+  {
+   "tipo": "legenda-relampago",
+   "msg": "2 grupo(s) de legenda < 0,25 s na tela (ilegíveis): [(83.5, 0.21, 'SABE DO QUE'), (89.5, 0.17, 'SE O LINK')]",
+   "t": 83.5
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 10.0-13.2 s (até 0.7 s): \"DESCOBRI UMA COISINHA AQUI JÁ\"",
+   "t": [
+    10.0,
+    13.2
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 59.6-62.4 s (até 0.6 s): \"SÃO ANTIOXIDANTES QUE AJUDAM A\"",
+   "t": [
+    59.6,
+    62.4
+   ]
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 63.5 s: \"E a\"",
+   "t": 63.5
+  },
+  {
+   "tipo": "copy-faltando",
+   "msg": "2 palavras da copy não ouvidas: \"pra fora.\"",
+   "t": 40.86
+  }
+ ],
+ "medidas": {
+  "janelas_ouvidas": 0,
+  "janelas_falhas": [],
+  "vel": 1.1,
+  "render_json_deste_final": false,
+  "dur_video": 101.633333,
+  "dur_audio": 101.614562,
+  "res": "1080x1920",
+  "fps": "30/1",
+  "dur_audio_decodificado": 101.611,
+  "fim_voz": 101.56,
+  "folga_fim": 0.051,
+  "nivel_fala_dB": -13.8,
+  "piso_dB": -34.8,
+  "buracos": [],
+  "buracos_fortes": [],
+  "legenda_relampago": [
+   [
+    83.5,
+    0.21,
+    "SABE DO QUE"
+   ],
+   [
+    89.5,
+    0.17,
+    "SE O LINK"
+   ]
+  ],
+  "palavras_legenda": 279,
+  "legenda_casadas": 279,
+  "legenda_desvio_mediano": 0.15,
+  "copy_palavras": 281,
+  "final_palavras": 297,
+  "seta_inicio": 89.55,
+  "seta_fim": 101.66,
+  "cta_rev": 89.58,
+  "cta_palavra": "link",
+  "seta_pixels": [
+   15634,
+   15634
+  ],
+  "congelado_baixo": [],
+  "congelado_outros": [],
+  "quadros_rosto": 407,
+  "quadros_total": 407,
+  "legenda_tampa_rosto": [],
+  "foto_tampa_rosto": {},
+  "cabeca_cortada": [],
+  "cortes_tomada": [
+   {
+    "de": 5.56,
+    "ate": 6.96,
+    "texto": "barras e pés"
+   },
+   {
+    "de": 9.37,
+    "ate": 12.65,
+    "texto": "Bom, eu acho que a sua pele tá"
+   },
+   {
+    "de": 18.19,
+    "ate": 18.8,
+    "texto": "Gente, eu"
+   },
+   {
+    "de": 39.06,
+    "ate": 39.58,
+    "texto": "ela começa"
+   },
+   {
+    "de": 79.29,
+    "ate": 79.73,
+    "texto": "Já o"
+   },
+   {
+    "de": 85.44,
+    "ate": 85.93,
+    "texto": "E a"
+   },
+   {
+    "de": 120.31,
+    "ate": 121.61,
+    "texto": "Se o"
+   }
+  ]
+ },
+ "tempos": {
+  "ffprobe": 0.1,
+  "audio": 0.6,
+  "legenda": 0.6,
+  "nomes": 0.6,
+  "copy": 0.6,
+  "seta": 1.1,
+  "congelado": 10.3,
+  "rosto": 19.4,
+  "folha": 20.5
+ },
+ "severidade_rebaixada": [],
+ "final": {
+  "mtime": 1796224633.049064,
+  "size": 162484713
+ },
+ "desvios": [],
+ "plano_resumo": {
+  "headline": false,
+  "fotos": 0,
+  "produto": 0,
+  "split": 0,
+  "fundo": 0,
+  "sons": 0,
+  "semLegenda": false,
+  "duplas": false
+ },
+ "quadros": [
+  {
+   "t": 0.3,
+   "motivo": "início",
+   "luma": 122.1,
+   "arquivo": "out/conferir/la-2211-ad01-folha.jpg"
+  },
+  {
+   "t": 5.05,
+   "motivo": "REPROVA legenda-falta",
+   "luma": 124.9,
+   "arquivo": "out/conferir/la-2211-ad01-folha.jpg"
+  },
+  {
+   "t": 5.4,
+   "motivo": "REPROVA legenda-sincronia",
+   "luma": 120.1,
+   "arquivo": "out/conferir/la-2211-ad01-folha.jpg"
+  },
+  {
+   "t": 11.6,
+   "motivo": "aviso legenda-sincronia",
+   "luma": 118.9,
+   "arquivo": "out/conferir/la-2211-ad01-folha.jpg"
+  },
+  {
+   "t": 40.86,
+   "motivo": "aviso copy-faltando",
+   "luma": 117.7,
+   "arquivo": "out/conferir/la-2211-ad01-folha.jpg"
+  },
+  {
+   "t": 61.0,
+   "motivo": "aviso legenda-sincronia",
+   "luma": 121.0,
+   "arquivo": "out/conferir/la-2211-ad01-folha.jpg"
+  },
+  {
+   "t": 63.5,
+   "motivo": "aviso legenda-falta",
+   "luma": 118.1,
+   "arquivo": "out/conferir/la-2211-ad01-folha.jpg"
+  },
+  {
+   "t": 83.5,
+   "motivo": "aviso legenda-relampago",
+   "luma": 120.7,
+   "arquivo": "out/conferir/la-2211-ad01-folha.jpg"
+  },
+  {
+   "t": 89.85,
+   "motivo": "seta",
+   "luma": 121.2,
+   "arquivo": "out/conferir/la-2211-ad01-folha.jpg"
+  },
+  {
+   "t": 101.53,
+   "motivo": "aviso rabo",
+   "luma": 119.2,
+   "arquivo": "out/conferir/la-2211-ad01-folha.jpg"
+  },
+  {
+   "t": 101.53,
+   "motivo": "último quadro",
+   "luma": 119.2,
+   "arquivo": "out/conferir/la-2211-ad01-folha.jpg"
+  }
+ ],
+ "quadros_omitidos": [],
+ "folha": "out/conferir/la-2211-ad01-folha.jpg",
+ "aprovado": false,
+ "ok": false,
+ "status": "REPROVADO",
+ "falhas": [
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 3.5-7.3 s (até 1.4 s): \"GALINHA BOM TÁ PRECISANDO DE\"",
+   "t": [
+    3.5,
+    7.3
+   ]
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 5.0 s: \"eu acho que a sua pele\"",
+   "t": 5.05
+  }
+ ],
+ "avisos": [
+  {
+   "tipo": "meta",
+   "msg": "sem out/ass/la-2211-ad01-info.json: velocidade 1.1 tirada do plano (se montou com --vel, a conferência de tempo erra)"
+  },
+  {
+   "tipo": "rabo",
+   "msg": "folga depois da última fala 0.05 s (regra ≈ 0,13 s a 1,1x)",
+   "t": 101.56
+  },
+  {
+   "tipo": "legenda-relampago",
+   "msg": "2 grupo(s) de legenda < 0,25 s na tela (ilegíveis): [(83.5, 0.21, 'SABE DO QUE'), (89.5, 0.17, 'SE O LINK')]",
+   "t": 83.5
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 10.0-13.2 s (até 0.7 s): \"DESCOBRI UMA COISINHA AQUI JÁ\"",
+   "t": [
+    10.0,
+    13.2
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 59.6-62.4 s (até 0.6 s): \"SÃO ANTIOXIDANTES QUE AJUDAM A\"",
+   "t": [
+    59.6,
+    62.4
+   ]
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 63.5 s: \"E a\"",
+   "t": 63.5
+  },
+  {
+   "tipo": "copy-faltando",
+   "msg": "2 palavras da copy não ouvidas: \"pra fora.\"",
+   "t": 40.86
+  }
+ ],
+ "tempo_total_s": 20.5
+}

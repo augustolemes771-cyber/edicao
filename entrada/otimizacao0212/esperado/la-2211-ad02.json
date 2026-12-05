@@ -1,0 +1,429 @@
+{
+ "projeto": "la-2211-ad02",
+ "arquivo": "out/la-2211-ad02-final.mp4",
+ "reprova": [
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 21.6-25.9 s (até 1.6 s): \"BIOTINA E RÁPIDO QUE DEVERIA\"",
+   "t": [
+    21.6,
+    25.9
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 26.9-29.0 s (até 1.1 s): \"O PROBLEMA VOCÊ FOR COMPRAR\"",
+   "t": [
+    26.9,
+    29.0
+   ]
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 22.5 s: \"se o tempo tá te cobrando mais\"",
+   "t": 22.47
+  }
+ ],
+ "aviso": [
+  {
+   "tipo": "meta",
+   "msg": "sem out/ass/la-2211-ad02-info.json: velocidade 1.1 tirada do plano (se montou com --vel, a conferência de tempo erra)"
+  },
+  {
+   "tipo": "rabo",
+   "msg": "folga depois da última fala 0.04 s (regra ≈ 0,13 s a 1,1x)",
+   "t": 63.57
+  },
+  {
+   "tipo": "legenda-relampago",
+   "msg": "9 grupo(s) de legenda < 0,25 s na tela (ilegíveis): [(5.6, 0.16, 'SE O SEU'), (11.4, 0.2, 'SE A SUA'), (22.4, 0.14, 'E SE O'), (22.5, 0.06, 'COBRANDO MAIS RÁPIDO')]",
+   "t": 5.6
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 5.6-8.1 s (até 1.0 s): \"SE O CHINÊS TÁ APARECENDO\"",
+   "t": [
+    5.6,
+    8.1
+   ]
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 0.1 s: \"Se o seu\"",
+   "t": 0.11
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 5.8 s: \"seu bigode\"",
+   "t": 5.81
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 11.6 s: \"sua pele\"",
+   "t": 11.63
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 16.6 s: \"Se o seu\"",
+   "t": 16.64
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 27.7 s: \"é que se\"",
+   "t": 27.69
+  },
+  {
+   "tipo": "copy-nao-gravada",
+   "msg": "copy que a criadora não gravou (não está no bruto nem no final): \"Por isso que\" -> avisar o usuário",
+   "t": [
+    32.9,
+    36.54
+   ]
+  },
+  {
+   "tipo": "transcricao-suspeita",
+   "msg": "1 palavra(s) suspeita(s) no transcricao.json (x ou confiança < 0,3 fora da copy): [(86.5, 'Obrigada.')]"
+  }
+ ],
+ "medidas": {
+  "janelas_ouvidas": 1,
+  "janelas_falhas": [],
+  "vel": 1.1,
+  "render_json_deste_final": false,
+  "dur_video": 63.666667,
+  "dur_audio": 63.664208,
+  "res": "1080x1920",
+  "fps": "30/1",
+  "dur_audio_decodificado": 63.616,
+  "fim_voz": 63.58,
+  "folga_fim": 0.036,
+  "nivel_fala_dB": -10.9,
+  "piso_dB": -30.3,
+  "buracos": [],
+  "buracos_fortes": [],
+  "legenda_relampago": [
+   [
+    5.6,
+    0.16,
+    "SE O SEU"
+   ],
+   [
+    11.4,
+    0.2,
+    "SE A SUA"
+   ],
+   [
+    22.4,
+    0.14,
+    "E SE O"
+   ],
+   [
+    22.5,
+    0.06,
+    "COBRANDO MAIS RÁPIDO"
+   ],
+   [
+    26.9,
+    0.15,
+    "O PROBLEMA É"
+   ],
+   [
+    27.1,
+    0.07,
+    "QUE SE VOCÊ"
+   ],
+   [
+    42.3,
+    0.14,
+    "ELE É UM"
+   ],
+   [
+    47.7,
+    0.21,
+    "ELE É DA"
+   ],
+   [
+    55.5,
+    0.22,
+    "É POR ISSO"
+   ]
+  ],
+  "palavras_legenda": 184,
+  "legenda_casadas": 183,
+  "legenda_desvio_mediano": 0.13,
+  "whisper_vez": true,
+  "copy_palavras": 207,
+  "final_palavras": 207,
+  "seta_inicio": 58.32,
+  "seta_fim": 63.72,
+  "cta_rev": 58.52,
+  "cta_palavra": "link",
+  "seta_pixels": [
+   15637,
+   15636
+  ],
+  "congelado_baixo": [],
+  "congelado_outros": [],
+  "quadros_rosto": 255,
+  "quadros_total": 255,
+  "legenda_tampa_rosto": [],
+  "foto_tampa_rosto": {},
+  "cabeca_cortada": [],
+  "cortes_tomada": [
+   {
+    "de": 7.26,
+    "ate": 8.78,
+    "texto": "o seu bigode chinês"
+   },
+   {
+    "de": 15.34,
+    "ate": 16.25,
+    "texto": "sua pele"
+   },
+   {
+    "de": 22.07,
+    "ate": 23.61,
+    "texto": "Se o seu"
+   },
+   {
+    "de": 30.21,
+    "ate": 35.85,
+    "texto": "se o tempo tá te cobrando mais rápido"
+   },
+   {
+    "de": 41.24,
+    "ate": 43.23,
+    "texto": "problema é que se você"
+   },
+   {
+    "de": 60.79,
+    "ate": 61.18,
+    "texto": "é um"
+   },
+   {
+    "de": 67.39,
+    "ate": 67.68,
+    "texto": "é da"
+   },
+   {
+    "de": 76.47,
+    "ate": 76.78,
+    "texto": "É por"
+   },
+   {
+    "de": 78.59,
+    "ate": 78.86,
+    "texto": "Mas se"
+   }
+  ]
+ },
+ "tempos": {
+  "ffprobe": 0.1,
+  "audio": 0.4,
+  "legenda": 0.4,
+  "nomes": 0.4,
+  "copy": 3.5,
+  "seta": 3.9,
+  "congelado": 9.7,
+  "rosto": 15.8,
+  "folha": 17.3
+ },
+ "severidade_rebaixada": [],
+ "final": {
+  "mtime": 1796224618.4183297,
+  "size": 108912434
+ },
+ "desvios": [],
+ "plano_resumo": {
+  "headline": false,
+  "fotos": 0,
+  "produto": 0,
+  "split": 0,
+  "fundo": 0,
+  "sons": 0,
+  "semLegenda": false,
+  "duplas": false
+ },
+ "quadros": [
+  {
+   "t": 0.11,
+   "motivo": "aviso legenda-falta",
+   "luma": 110.6,
+   "arquivo": "out/conferir/la-2211-ad02-folha.jpg"
+  },
+  {
+   "t": 0.3,
+   "motivo": "início",
+   "luma": 110.5,
+   "arquivo": "out/conferir/la-2211-ad02-folha.jpg"
+  },
+  {
+   "t": 5.6,
+   "motivo": "aviso legenda-relampago",
+   "luma": 112.3,
+   "arquivo": "out/conferir/la-2211-ad02-folha.jpg"
+  },
+  {
+   "t": 5.81,
+   "motivo": "aviso legenda-falta",
+   "luma": 115.1,
+   "arquivo": "out/conferir/la-2211-ad02-folha.jpg"
+  },
+  {
+   "t": 6.85,
+   "motivo": "aviso legenda-sincronia",
+   "luma": 109.8,
+   "arquivo": "out/conferir/la-2211-ad02-folha.jpg"
+  },
+  {
+   "t": 11.63,
+   "motivo": "aviso legenda-falta",
+   "luma": 110.1,
+   "arquivo": "out/conferir/la-2211-ad02-folha.jpg"
+  },
+  {
+   "t": 16.64,
+   "motivo": "aviso legenda-falta",
+   "luma": 109.6,
+   "arquivo": "out/conferir/la-2211-ad02-folha.jpg"
+  },
+  {
+   "t": 22.47,
+   "motivo": "REPROVA legenda-falta",
+   "luma": 109.8,
+   "arquivo": "out/conferir/la-2211-ad02-folha.jpg"
+  },
+  {
+   "t": 23.75,
+   "motivo": "REPROVA legenda-sincronia",
+   "luma": 111.1,
+   "arquivo": "out/conferir/la-2211-ad02-folha.jpg"
+  },
+  {
+   "t": 27.69,
+   "motivo": "aviso legenda-falta",
+   "luma": 110.7,
+   "arquivo": "out/conferir/la-2211-ad02-folha.jpg"
+  },
+  {
+   "t": 27.95,
+   "motivo": "REPROVA legenda-sincronia",
+   "luma": 110.5,
+   "arquivo": "out/conferir/la-2211-ad02-folha.jpg"
+  },
+  {
+   "t": 34.72,
+   "motivo": "aviso copy-nao-gravada",
+   "luma": 117.9,
+   "arquivo": "out/conferir/la-2211-ad02-folha.jpg"
+  },
+  {
+   "t": 58.62,
+   "motivo": "seta",
+   "luma": 113.5,
+   "arquivo": "out/conferir/la-2211-ad02-folha.jpg"
+  },
+  {
+   "t": 63.57,
+   "motivo": "aviso rabo",
+   "luma": 115.4,
+   "arquivo": "out/conferir/la-2211-ad02-folha.jpg"
+  },
+  {
+   "t": 63.57,
+   "motivo": "último quadro",
+   "luma": 115.4,
+   "arquivo": "out/conferir/la-2211-ad02-folha.jpg"
+  }
+ ],
+ "quadros_omitidos": [],
+ "folha": "out/conferir/la-2211-ad02-folha.jpg",
+ "aprovado": false,
+ "ok": false,
+ "status": "REPROVADO",
+ "falhas": [
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 21.6-25.9 s (até 1.6 s): \"BIOTINA E RÁPIDO QUE DEVERIA\"",
+   "t": [
+    21.6,
+    25.9
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 26.9-29.0 s (até 1.1 s): \"O PROBLEMA VOCÊ FOR COMPRAR\"",
+   "t": [
+    26.9,
+    29.0
+   ]
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 22.5 s: \"se o tempo tá te cobrando mais\"",
+   "t": 22.47
+  }
+ ],
+ "avisos": [
+  {
+   "tipo": "meta",
+   "msg": "sem out/ass/la-2211-ad02-info.json: velocidade 1.1 tirada do plano (se montou com --vel, a conferência de tempo erra)"
+  },
+  {
+   "tipo": "rabo",
+   "msg": "folga depois da última fala 0.04 s (regra ≈ 0,13 s a 1,1x)",
+   "t": 63.57
+  },
+  {
+   "tipo": "legenda-relampago",
+   "msg": "9 grupo(s) de legenda < 0,25 s na tela (ilegíveis): [(5.6, 0.16, 'SE O SEU'), (11.4, 0.2, 'SE A SUA'), (22.4, 0.14, 'E SE O'), (22.5, 0.06, 'COBRANDO MAIS RÁPIDO')]",
+   "t": 5.6
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 5.6-8.1 s (até 1.0 s): \"SE O CHINÊS TÁ APARECENDO\"",
+   "t": [
+    5.6,
+    8.1
+   ]
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 0.1 s: \"Se o seu\"",
+   "t": 0.11
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 5.8 s: \"seu bigode\"",
+   "t": 5.81
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 11.6 s: \"sua pele\"",
+   "t": 11.63
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 16.6 s: \"Se o seu\"",
+   "t": 16.64
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 27.7 s: \"é que se\"",
+   "t": 27.69
+  },
+  {
+   "tipo": "copy-nao-gravada",
+   "msg": "copy que a criadora não gravou (não está no bruto nem no final): \"Por isso que\" -> avisar o usuário",
+   "t": [
+    32.9,
+    36.54
+   ]
+  },
+  {
+   "tipo": "transcricao-suspeita",
+   "msg": "1 palavra(s) suspeita(s) no transcricao.json (x ou confiança < 0,3 fora da copy): [(86.5, 'Obrigada.')]"
+  }
+ ],
+ "tempo_total_s": 17.3
+}

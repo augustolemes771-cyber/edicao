@@ -1,0 +1,789 @@
+{
+ "projeto": "al-1511-ad02",
+ "arquivo": "out/al-1511-ad02-final.mp4",
+ "reprova": [
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 93.3-97.5 s (até 1.4 s): \"DIA E GENTE NÃO CONSEGUE\"",
+   "t": [
+    93.3,
+    97.5
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 172.7-177.6 s (até 1.6 s): \"MUITO RÁPIDO APARECENDO AQUI EMBAIXO\"",
+   "t": [
+    172.7,
+    177.6
+   ]
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 13.4 s: \"venda. Fica nesse vídeo\" [whisper-cli ouve]",
+   "t": 13.4
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 46.9 s: \"E eu já tinha tentado\"",
+   "t": 46.94
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 94.2 s: \"é por isso que tanta\"",
+   "t": 94.25
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 107.0 s: \"que me ajudou foi isso aqui, ó. Monjar\"",
+   "t": 107.04
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 173.5 s: \"Se você der a sorte de ver o link\"",
+   "t": 173.52
+  }
+ ],
+ "aviso": [
+  {
+   "tipo": "meta",
+   "msg": "sem out/ass/al-1511-ad02-info.json: velocidade 1.1 tirada do plano (se montou com --vel, a conferência de tempo erra)"
+  },
+  {
+   "tipo": "audio-video",
+   "msg": "áudio decodificado acaba 0.08 s antes do vídeo",
+   "t": 179.69
+  },
+  {
+   "tipo": "legenda-relampago",
+   "msg": "11 grupo(s) de legenda < 0,25 s na tela (ilegíveis): [(6.0, 0.06, 'EU VOU TE'), (24.0, 0.13, 'MAS NÃO SE'), (24.1, 0.15, 'SINTA MAL'), (38.2, 0.07, 'E QUANDO FINALMENTE')]",
+   "t": 6.0
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 13.1-14.8 s (até 0.8 s): \"PRISÃO DE ATÉ O FINAL\"",
+   "t": [
+    13.1,
+    14.8
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 23.1-25.7 s (até 0.7 s): \"INTESTINO MAS MAL PORQUE EU\"",
+   "t": [
+    23.1,
+    25.7
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 37.5-39.3 s (até 0.7 s): \"VENTRE E SAÍA ALGUMA COISA\"",
+   "t": [
+    37.5,
+    39.3
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 41.8-44.3 s (até 0.7 s): \"CABRITO TRISTE FAZER TANTO ESFORÇO\"",
+   "t": [
+    41.8,
+    44.3
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 45.9-48.3 s (até 0.9 s): \"VER SÓ ÁGUA DE AMEIXA\"",
+   "t": [
+    45.9,
+    48.3
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 56.6-58.6 s (até 0.9 s): \"E EU MUITO CHATEADA QUE\"",
+   "t": [
+    56.6,
+    58.6
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 99.1-101.2 s (até 0.8 s): \"MAS PROBLEMA É QUE FICAR\"",
+   "t": [
+    99.1,
+    101.2
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 162.1-164.8 s (até 0.8 s): \"AQUI DENTRO INTESTINO NÃO FUNCIONA\"",
+   "t": [
+    162.1,
+    164.8
+   ]
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 6.0 s: \"Eu vou\"",
+   "t": 5.98
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 24.2 s: \"não se sinta\"",
+   "t": 24.24
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 28.0 s: \"E olha que eu\"",
+   "t": 28.02
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 38.4 s: \"quando finalmente\"",
+   "t": 38.4
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 57.0 s: \"estava ficando\"",
+   "t": 57.02
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 78.0 s: \"E quando\"",
+   "t": 78.02
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 96.3 s: \"ir ao\"",
+   "t": 96.26
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 99.4 s: \"o maior\"",
+   "t": 99.44
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 109.6 s: \"tem piscílio,\"",
+   "t": 109.57
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 163.3 s: \"Então, se o seu\"",
+   "t": 163.28
+  },
+  {
+   "tipo": "copy-faltando",
+   "msg": "2 palavras da copy não ouvidas: \"ver aquilo.\"",
+   "t": 46.94
+  }
+ ],
+ "medidas": {
+  "janelas_ouvidas": 1,
+  "janelas_falhas": [],
+  "vel": 1.1,
+  "render_json_deste_final": false,
+  "dur_video": 179.766667,
+  "dur_audio": 179.76075,
+  "res": "1080x1920",
+  "fps": "30/1",
+  "dur_audio_decodificado": 179.691,
+  "fim_voz": 179.27,
+  "folga_fim": 0.421,
+  "nivel_fala_dB": -10.7,
+  "piso_dB": -28.2,
+  "buracos": [],
+  "buracos_fortes": [],
+  "legenda_relampago": [
+   [
+    6.0,
+    0.06,
+    "EU VOU TE"
+   ],
+   [
+    24.0,
+    0.13,
+    "MAS NÃO SE"
+   ],
+   [
+    24.1,
+    0.15,
+    "SINTA MAL"
+   ],
+   [
+    38.2,
+    0.07,
+    "E QUANDO FINALMENTE"
+   ],
+   [
+    42.7,
+    0.06,
+    "ERA MUITO TRISTE"
+   ],
+   [
+    56.6,
+    0.1,
+    "E EU ESTAVA"
+   ],
+   [
+    78.0,
+    0.21,
+    "E QUANDO ELE"
+   ],
+   [
+    93.7,
+    0.09,
+    "E É POR"
+   ],
+   [
+    99.1,
+    0.18,
+    "MAS O MAIOR"
+   ],
+   [
+    119.4,
+    0.15,
+    "E ELE NÃO"
+   ],
+   [
+    142.3,
+    0.16,
+    "E AGORA EU"
+   ]
+  ],
+  "palavras_legenda": 533,
+  "legenda_casadas": 527,
+  "legenda_desvio_mediano": 0.21,
+  "whisper_vez": true,
+  "copy_palavras": 611,
+  "final_palavras": 602,
+  "seta_inicio": 167.93,
+  "seta_fim": 179.84,
+  "cta_rev": 167.93,
+  "cta_palavra": "link",
+  "seta_pixels": [
+   15635,
+   15636
+  ],
+  "congelado_baixo": [],
+  "congelado_outros": [],
+  "quadros_rosto": 719,
+  "quadros_total": 719,
+  "legenda_tampa_rosto": [],
+  "foto_tampa_rosto": {},
+  "cabeca_cortada": [],
+  "cortes_tomada": [
+   {
+    "de": 8.02,
+    "ate": 8.73,
+    "texto": "Eu vou te"
+   },
+   {
+    "de": 17.66,
+    "ate": 21.03,
+    "texto": "Fica nesse vídeo até"
+   },
+   {
+    "de": 34.79,
+    "ate": 35.95,
+    "texto": "não se sinta mal,"
+   },
+   {
+    "de": 40.37,
+    "ate": 45.37,
+    "texto": "E olha que eu fazia de... E olha que eu"
+   },
+   {
+    "de": 57.22,
+    "ate": 58.53,
+    "texto": "quando finalmente"
+   },
+   {
+    "de": 62.12,
+    "ate": 63.03,
+    "texto": "Parecia cocô"
+   },
+   {
+    "de": 64.27,
+    "ate": 65.61,
+    "texto": "Era muito triste"
+   },
+   {
+    "de": 70.42,
+    "ate": 72.33,
+    "texto": "E eu já tinha tentado"
+   },
+   {
+    "de": 83.47,
+    "ate": 85.16,
+    "texto": "eu estava ficando muito"
+   },
+   {
+    "de": 97.17,
+    "ate": 97.86,
+    "texto": "mais que"
+   },
+   {
+    "de": 100.61,
+    "ate": 102.46,
+    "texto": "E além"
+   },
+   {
+    "de": 107.52,
+    "ate": 108.63,
+    "texto": "Estava tudo"
+   },
+   {
+    "de": 111.97,
+    "ate": 112.38,
+    "texto": "O nosso"
+   },
+   {
+    "de": 115.22,
+    "ate": 116.18,
+    "texto": "E quando"
+   },
+   {
+    "de": 117.49,
+    "ate": 118.03,
+    "texto": "quando ele"
+   },
+   {
+    "de": 128.06,
+    "ate": 129.0,
+    "texto": "um médico"
+   },
+   {
+    "de": 138.54,
+    "ate": 140.56,
+    "texto": "é por isso que tanta gente"
+   },
+   {
+    "de": 141.86,
+    "ate": 142.56,
+    "texto": "ir ao"
+   },
+   {
+    "de": 147.51,
+    "ate": 148.63,
+    "texto": "o maior problema"
+   },
+   {
+    "de": 157.44,
+    "ate": 171.84,
+    "texto": "que me ajudou foi isso aqui, o Mounjar natural. Ele tem psyllium que... Ele tem psyllium... O que me ajudou foi isso aqui,"
+   },
+   {
+    "de": 174.59,
+    "ate": 175.0,
+    "texto": "Ele tem"
+   },
+   {
+    "de": 186.71,
+    "ate": 187.61,
+    "texto": "ele não"
+   },
+   {
+    "de": 207.09,
+    "ate": 208.66,
+    "texto": "cápsulas do jeito"
+   },
+   {
+    "de": 212.99,
+    "ate": 221.86,
+    "texto": "Quando eu comecei a tomar, eu fiquei assustada com tudo o que estava acontecendo dentro de mim."
+   },
+   {
+    "de": 225.76,
+    "ate": 226.75,
+    "texto": "agora eu"
+   },
+   {
+    "de": 252.19,
+    "ate": 261.37,
+    "texto": "Então, se o seu intestino não funciona como deveria, eu sugiro... Eu sugiro... Então, se o seu"
+   },
+   {
+    "de": 265.53,
+    "ate": 273.66,
+    "texto": "Eu vou tentar deixar o link para você aqui nesse vídeo. Mas como ele está em promoção"
+   },
+   {
+    "de": 281.35,
+    "ate": 298.03,
+    "texto": "Se você der a sorte de ver esse link aparecendo aqui embaixo, já clica aí para ver antes que você... Se você der a sorte de ver o link aparecendo aqui embaixo, já clica aí para ver antes... Se você der a sorte de ver o link"
+   }
+  ]
+ },
+ "tempos": {
+  "ffprobe": 0.1,
+  "audio": 0.9,
+  "legenda": 3.4,
+  "nomes": 3.4,
+  "copy": 3.4,
+  "seta": 3.8,
+  "congelado": 21.1,
+  "rosto": 42.8,
+  "folha": 44.7
+ },
+ "severidade_rebaixada": [],
+ "final": {
+  "mtime": 1796232910.1112032,
+  "size": 355593562
+ },
+ "desvios": [],
+ "plano_resumo": {
+  "headline": false,
+  "fotos": 0,
+  "produto": 2,
+  "split": 0,
+  "fundo": 0,
+  "sons": 0,
+  "semLegenda": false,
+  "duplas": false
+ },
+ "quadros": [
+  {
+   "t": 0.3,
+   "motivo": "início",
+   "luma": 91.9,
+   "arquivo": "out/conferir/al-1511-ad02-folha.jpg"
+  },
+  {
+   "t": 6.0,
+   "motivo": "aviso legenda-relampago",
+   "luma": 90.8,
+   "arquivo": "out/conferir/al-1511-ad02-folha.jpg"
+  },
+  {
+   "t": 13.4,
+   "motivo": "REPROVA legenda-falta",
+   "luma": 92.4,
+   "arquivo": "out/conferir/al-1511-ad02-folha.jpg"
+  },
+  {
+   "t": 13.95,
+   "motivo": "aviso legenda-sincronia",
+   "luma": 91.6,
+   "arquivo": "out/conferir/al-1511-ad02-folha.jpg"
+  },
+  {
+   "t": 24.4,
+   "motivo": "aviso legenda-sincronia",
+   "luma": 89.0,
+   "arquivo": "out/conferir/al-1511-ad02-folha.jpg"
+  },
+  {
+   "t": 46.94,
+   "motivo": "REPROVA legenda-falta",
+   "luma": 92.0,
+   "arquivo": "out/conferir/al-1511-ad02-folha.jpg"
+  },
+  {
+   "t": 94.25,
+   "motivo": "REPROVA legenda-falta",
+   "luma": 91.7,
+   "arquivo": "out/conferir/al-1511-ad02-folha.jpg"
+  },
+  {
+   "t": 95.4,
+   "motivo": "REPROVA legenda-sincronia",
+   "luma": 91.3,
+   "arquivo": "out/conferir/al-1511-ad02-folha.jpg"
+  },
+  {
+   "t": 107.04,
+   "motivo": "REPROVA legenda-falta",
+   "luma": 161.5,
+   "arquivo": "out/conferir/al-1511-ad02-folha.jpg"
+  },
+  {
+   "t": 107.29,
+   "motivo": "produto produto.png",
+   "luma": 158.9,
+   "arquivo": "out/conferir/al-1511-ad02-folha.jpg"
+  },
+  {
+   "t": 167.32,
+   "motivo": "produto produto.png",
+   "luma": 157.6,
+   "arquivo": "out/conferir/al-1511-ad02-folha.jpg"
+  },
+  {
+   "t": 168.23,
+   "motivo": "seta",
+   "luma": 160.6,
+   "arquivo": "out/conferir/al-1511-ad02-folha.jpg"
+  },
+  {
+   "t": 173.52,
+   "motivo": "REPROVA legenda-falta",
+   "luma": 160.3,
+   "arquivo": "out/conferir/al-1511-ad02-folha.jpg"
+  },
+  {
+   "t": 175.15,
+   "motivo": "REPROVA legenda-sincronia",
+   "luma": 160.5,
+   "arquivo": "out/conferir/al-1511-ad02-folha.jpg"
+  },
+  {
+   "t": 179.67,
+   "motivo": "aviso audio-video",
+   "luma": 164.0,
+   "arquivo": "out/conferir/al-1511-ad02-folha.jpg"
+  },
+  {
+   "t": 179.67,
+   "motivo": "último quadro",
+   "luma": 164.0,
+   "arquivo": "out/conferir/al-1511-ad02-folha.jpg"
+  }
+ ],
+ "quadros_omitidos": [
+  {
+   "t": 38.4,
+   "motivo": "aviso legenda-sincronia"
+  },
+  {
+   "t": 43.05,
+   "motivo": "aviso legenda-sincronia"
+  },
+  {
+   "t": 47.1,
+   "motivo": "aviso legenda-sincronia"
+  },
+  {
+   "t": 57.6,
+   "motivo": "aviso legenda-sincronia"
+  },
+  {
+   "t": 100.15,
+   "motivo": "aviso legenda-sincronia"
+  },
+  {
+   "t": 163.45,
+   "motivo": "aviso legenda-sincronia"
+  },
+  {
+   "t": 5.98,
+   "motivo": "aviso legenda-falta"
+  },
+  {
+   "t": 24.24,
+   "motivo": "aviso legenda-falta"
+  },
+  {
+   "t": 28.02,
+   "motivo": "aviso legenda-falta"
+  },
+  {
+   "t": 38.4,
+   "motivo": "aviso legenda-falta"
+  },
+  {
+   "t": 57.02,
+   "motivo": "aviso legenda-falta"
+  },
+  {
+   "t": 78.02,
+   "motivo": "aviso legenda-falta"
+  },
+  {
+   "t": 99.44,
+   "motivo": "aviso legenda-falta"
+  },
+  {
+   "t": 163.28,
+   "motivo": "aviso legenda-falta"
+  },
+  {
+   "t": 46.94,
+   "motivo": "aviso copy-faltando"
+  }
+ ],
+ "folha": "out/conferir/al-1511-ad02-folha.jpg",
+ "aprovado": false,
+ "ok": false,
+ "status": "REPROVADO",
+ "falhas": [
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 93.3-97.5 s (até 1.4 s): \"DIA E GENTE NÃO CONSEGUE\"",
+   "t": [
+    93.3,
+    97.5
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 172.7-177.6 s (até 1.6 s): \"MUITO RÁPIDO APARECENDO AQUI EMBAIXO\"",
+   "t": [
+    172.7,
+    177.6
+   ]
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 13.4 s: \"venda. Fica nesse vídeo\" [whisper-cli ouve]",
+   "t": 13.4
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 46.9 s: \"E eu já tinha tentado\"",
+   "t": 46.94
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 94.2 s: \"é por isso que tanta\"",
+   "t": 94.25
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 107.0 s: \"que me ajudou foi isso aqui, ó. Monjar\"",
+   "t": 107.04
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 173.5 s: \"Se você der a sorte de ver o link\"",
+   "t": 173.52
+  }
+ ],
+ "avisos": [
+  {
+   "tipo": "meta",
+   "msg": "sem out/ass/al-1511-ad02-info.json: velocidade 1.1 tirada do plano (se montou com --vel, a conferência de tempo erra)"
+  },
+  {
+   "tipo": "audio-video",
+   "msg": "áudio decodificado acaba 0.08 s antes do vídeo",
+   "t": 179.69
+  },
+  {
+   "tipo": "legenda-relampago",
+   "msg": "11 grupo(s) de legenda < 0,25 s na tela (ilegíveis): [(6.0, 0.06, 'EU VOU TE'), (24.0, 0.13, 'MAS NÃO SE'), (24.1, 0.15, 'SINTA MAL'), (38.2, 0.07, 'E QUANDO FINALMENTE')]",
+   "t": 6.0
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 13.1-14.8 s (até 0.8 s): \"PRISÃO DE ATÉ O FINAL\"",
+   "t": [
+    13.1,
+    14.8
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 23.1-25.7 s (até 0.7 s): \"INTESTINO MAS MAL PORQUE EU\"",
+   "t": [
+    23.1,
+    25.7
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 37.5-39.3 s (até 0.7 s): \"VENTRE E SAÍA ALGUMA COISA\"",
+   "t": [
+    37.5,
+    39.3
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 41.8-44.3 s (até 0.7 s): \"CABRITO TRISTE FAZER TANTO ESFORÇO\"",
+   "t": [
+    41.8,
+    44.3
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 45.9-48.3 s (até 0.9 s): \"VER SÓ ÁGUA DE AMEIXA\"",
+   "t": [
+    45.9,
+    48.3
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 56.6-58.6 s (até 0.9 s): \"E EU MUITO CHATEADA QUE\"",
+   "t": [
+    56.6,
+    58.6
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 99.1-101.2 s (até 0.8 s): \"MAS PROBLEMA É QUE FICAR\"",
+   "t": [
+    99.1,
+    101.2
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 162.1-164.8 s (até 0.8 s): \"AQUI DENTRO INTESTINO NÃO FUNCIONA\"",
+   "t": [
+    162.1,
+    164.8
+   ]
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 6.0 s: \"Eu vou\"",
+   "t": 5.98
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 24.2 s: \"não se sinta\"",
+   "t": 24.24
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 28.0 s: \"E olha que eu\"",
+   "t": 28.02
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 38.4 s: \"quando finalmente\"",
+   "t": 38.4
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 57.0 s: \"estava ficando\"",
+   "t": 57.02
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 78.0 s: \"E quando\"",
+   "t": 78.02
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 96.3 s: \"ir ao\"",
+   "t": 96.26
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 99.4 s: \"o maior\"",
+   "t": 99.44
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 109.6 s: \"tem piscílio,\"",
+   "t": 109.57
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 163.3 s: \"Então, se o seu\"",
+   "t": 163.28
+  },
+  {
+   "tipo": "copy-faltando",
+   "msg": "2 palavras da copy não ouvidas: \"ver aquilo.\"",
+   "t": 46.94
+  }
+ ],
+ "tempo_total_s": 44.7
+}

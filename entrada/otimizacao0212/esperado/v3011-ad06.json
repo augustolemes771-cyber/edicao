@@ -1,0 +1,168 @@
+{
+ "projeto": "v3011-ad06",
+ "arquivo": "out/v3011-ad06-final.mp4",
+ "reprova": [],
+ "aviso": [
+  {
+   "tipo": "audio-video",
+   "msg": "áudio decodificado acaba 0.09 s antes do vídeo",
+   "t": 71.68
+  },
+  {
+   "tipo": "rabo",
+   "msg": "folga depois da última fala 0.06 s (regra ≈ 0,13 s a 1,1x)",
+   "t": 71.63
+  },
+  {
+   "tipo": "seta-atraso",
+   "msg": "seta 0.8 s depois de \"aperta\"",
+   "t": [
+    69.42,
+    70.22
+   ]
+  }
+ ],
+ "medidas": {
+  "janelas_ouvidas": 0,
+  "janelas_falhas": [],
+  "seta_origem": "frase",
+  "info": "out/ass/v3011-ad06-info.json",
+  "vel": 1.1,
+  "render_json_deste_final": false,
+  "dur_video": 71.766667,
+  "dur_audio": 71.760667,
+  "res": "1080x1920",
+  "fps": "30/1",
+  "dur_audio_decodificado": 71.68,
+  "fim_voz": 71.62,
+  "folga_fim": 0.06,
+  "nivel_fala_dB": -13.6,
+  "piso_dB": -33.1,
+  "buracos": [],
+  "buracos_fortes": [],
+  "legenda_relampago": [],
+  "palavras_legenda": 0,
+  "copy_palavras": 216,
+  "final_palavras": 225,
+  "seta_inicio": 70.22,
+  "seta_fim": 71.67,
+  "cta_rev": 69.42,
+  "cta_palavra": "aperta",
+  "seta_pixels": [
+   15634,
+   15634
+  ],
+  "congelado_baixo": [],
+  "congelado_outros": [],
+  "quadros_rosto": 287,
+  "quadros_total": 287,
+  "legenda_tampa_rosto": [],
+  "foto_tampa_rosto": {},
+  "cabeca_cortada": [],
+  "cortes_tomada": []
+ },
+ "tempos": {
+  "ffprobe": 0.1,
+  "audio": 0.2,
+  "legenda": 0.2,
+  "nomes": 0.2,
+  "copy": 0.2,
+  "seta": 0.6,
+  "congelado": 7.6,
+  "rosto": 14.0,
+  "folha": 14.6
+ },
+ "severidade_rebaixada": [],
+ "final": {
+  "mtime": 1796232826.7904017,
+  "size": 133757714
+ },
+ "desvios": [],
+ "plano_resumo": {
+  "headline": false,
+  "fotos": 0,
+  "produto": 0,
+  "split": 0,
+  "fundo": 0,
+  "sons": 0,
+  "semLegenda": true,
+  "duplas": false
+ },
+ "quadros": [
+  {
+   "t": 0.3,
+   "motivo": "início",
+   "luma": 118.5,
+   "arquivo": "out/conferir/v3011-ad06-folha.jpg"
+  },
+  {
+   "t": 17.94,
+   "motivo": "grade",
+   "luma": 108.4,
+   "arquivo": "out/conferir/v3011-ad06-folha.jpg"
+  },
+  {
+   "t": 53.83,
+   "motivo": "grade",
+   "luma": 112.6,
+   "arquivo": "out/conferir/v3011-ad06-folha.jpg"
+  },
+  {
+   "t": 69.82,
+   "motivo": "aviso seta-atraso",
+   "luma": 113.6,
+   "arquivo": "out/conferir/v3011-ad06-folha.jpg"
+  },
+  {
+   "t": 70.52,
+   "motivo": "seta",
+   "luma": 116.2,
+   "arquivo": "out/conferir/v3011-ad06-folha.jpg"
+  },
+  {
+   "t": 71.63,
+   "motivo": "aviso rabo",
+   "luma": 117.7,
+   "arquivo": "out/conferir/v3011-ad06-folha.jpg"
+  },
+  {
+   "t": 71.67,
+   "motivo": "aviso audio-video",
+   "luma": 115.3,
+   "arquivo": "out/conferir/v3011-ad06-folha.jpg"
+  },
+  {
+   "t": 71.67,
+   "motivo": "último quadro",
+   "luma": 115.3,
+   "arquivo": "out/conferir/v3011-ad06-folha.jpg"
+  }
+ ],
+ "quadros_omitidos": [],
+ "folha": "out/conferir/v3011-ad06-folha.jpg",
+ "aprovado": true,
+ "ok": true,
+ "status": "APROVADO",
+ "falhas": [],
+ "avisos": [
+  {
+   "tipo": "audio-video",
+   "msg": "áudio decodificado acaba 0.09 s antes do vídeo",
+   "t": 71.68
+  },
+  {
+   "tipo": "rabo",
+   "msg": "folga depois da última fala 0.06 s (regra ≈ 0,13 s a 1,1x)",
+   "t": 71.63
+  },
+  {
+   "tipo": "seta-atraso",
+   "msg": "seta 0.8 s depois de \"aperta\"",
+   "t": [
+    69.42,
+    70.22
+   ]
+  }
+ ],
+ "tempo_total_s": 14.6
+}

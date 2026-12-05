@@ -1,0 +1,86 @@
+{
+ "projeto": "fe-2311-ad02",
+ "fonteQ": "public/projetos/fe-2311-ad02/bruto-original.mov",
+ "fonteR": "public/projetos/fe-2311-ad02/bruto-original.mov",
+ "mascara": "public/projetos/mk-fe-2311-ad02/mascara-oclusao.mp4",
+ "mascaraDe": 0,
+ "recorte": {
+  "espelhar": false,
+  "x": -130,
+  "y": 0,
+  "escala": 1.0
+ },
+ "pares": [
+  {
+   "q": [
+    0.35,
+    2.35
+   ],
+   "falaQ": [
+    0.5,
+    2.05
+   ],
+   "pergunta": "Eu tomo o Rejuvex normal e você?",
+   "r": [
+    4.95,
+    8.75
+   ],
+   "falaR": [
+    5.27,
+    8.65
+   ],
+   "resposta": "Eu tomo o Rejuvex Ultra, com 5 ativos numa cápsula só.",
+   "idleR": [
+    [
+     8.75,
+     9.95
+    ],
+    [
+     4.83,
+     4.95
+    ]
+   ],
+   "idleQ": [
+    [
+     2.35,
+     4.83
+    ]
+   ]
+  },
+  {
+   "q": [
+    10.95,
+    12.05
+   ],
+   "falaQ": [
+    11.05,
+    11.85
+   ],
+   "pergunta": "E qual é a diferença?",
+   "r": [
+    14.57,
+    16.5
+   ],
+   "falaR": [
+    15.12,
+    15.6
+   ],
+   "resposta": "Eu vou te explicar.",
+   "idleR": [
+    [
+     9.95,
+     10.6
+    ]
+   ],
+   "idleQ": [
+    [
+     12.05,
+     14.0
+    ]
+   ]
+  }
+ ],
+ "resto": 16.5,
+ "lentoMax": 1.7,
+ "_nota": "02/12 (reeditar): 4 tomadas no mesmo arquivo (cortes 4,83 / 10,63 / 14,57 s). Falas medidas pela energia (RMS 23 ms): Q1 0,51-2,05, R1 5,27-8,65, Q2 11,05-11,85, R2 15,12-15,6, corpo 'Ele reúne' em 16,62. Avatar 1 gravada à esquerda (recorte x -130, tamanho real, sem espelhar); avatar 2 à direita em tela cheia. Espera da avatar 2 = rabo calado da tomada 2 (8,9-10,6), repartido entre os pares para não repetir; no par 2 a resposta começa na tomada 4 desde 14,57 (0,55 s calada antes de falar). idleQ2 até 14,0 porque depois ela anda até a câmera."
+}

@@ -1,0 +1,20 @@
+{
+ "projeto": "fe-2311-ad01",
+ "fonteQ": "public/projetos/fe-2311-ad01/bruto-original.mov",
+ "fonteR": "public/projetos/fe-2311-ad01/bruto-original.mov",
+ "mascara": "public/projetos/mk-fe-2311-ad01/mascara-oclusao.mp4",
+ "mascaraDe": 0,
+ "lentoMax": 1.85,
+ "recorte": {"espelhar": false, "x": 0, "y": 0, "escala": 1.0},
+ "fundo": {"escala": 1.0, "x": 0, "y": 0},
+ "pares": [
+  {"q": [0.45, 2.15], "falaQ": [0.55, 2.05], "pergunta": "Eu tomo creatina normal e você?",
+   "r": [4.05, 7.95], "falaR": [4.1, 7.65], "resposta": "Eu tomo a creatina pura, sem sabor, sem adoçante, sem corante.",
+   "idleR": [[3.67, 4.05]], "idleQ": [[2.15, 2.95], [0.0, 0.45]], "x": 100},
+  {"q": [11.55, 12.5], "falaQ": [11.75, 12.35], "pergunta": "Qual a diferença?",
+   "r": [14.45, 15.6], "falaR": [14.7, 15.2], "resposta": "Eu vou te explicar.",
+   "idleR": [[13.9, 14.45]], "idleQ": [[12.55, 13.9]], "x": 90}
+ ],
+ "resto": 16.8,
+ "_nota": "02/12 reeditar: gancho refeito com duplas-lado.py (lado a lado, ninguém congela, oclusão: quem responde na frente)"
+}

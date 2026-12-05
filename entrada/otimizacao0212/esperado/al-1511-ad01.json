@@ -1,0 +1,707 @@
+{
+ "projeto": "al-1511-ad01",
+ "arquivo": "out/al-1511-ad01-final.mp4",
+ "reprova": [
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 22.4-25.4 s (até 1.3 s): \"INTESTINO MAS TAMBÉM ESTAVA ASSIM\"",
+   "t": [
+    22.4,
+    25.4
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 67.2-71.0 s (até 1.0 s): \"DE CONCENTRAÇÃO E UM CANSAÇO\"",
+   "t": [
+    67.2,
+    71.0
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 72.7-76.4 s (até 1.2 s): \"E ALÉM DISSO QUE POR\"",
+   "t": [
+    72.7,
+    76.4
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 135.4-139.8 s (até 2.1 s): \"ESTUFADA E PARA FICAR BRIGANDO\"",
+   "t": [
+    135.4,
+    139.8
+   ]
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 23.4 s: \"não se sinta mal, porque eu\"",
+   "t": 23.35
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 89.8 s: \"Mas quem me ajudou foi um médico\"",
+   "t": 89.76
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 136.4 s: \"sinceramente, depois desse vídeo aqui, você não tem mais desculpa\"",
+   "t": 136.42
+  }
+ ],
+ "aviso": [
+  {
+   "tipo": "meta",
+   "msg": "sem out/ass/al-1511-ad01-info.json: velocidade 1.1 tirada do plano (se montou com --vel, a conferência de tempo erra)"
+  },
+  {
+   "tipo": "legenda-relampago",
+   "msg": "5 grupo(s) de legenda < 0,25 s na tela (ilegíveis): [(17.8, 0.03, 'NÃO QUERENDO SER'), (23.3, 0.05, 'MAS NÃO SE'), (23.3, 0.07, 'PORQUE EU TAMBÉM'), (59.9, 0.15, 'E EU ESTAVA')]",
+   "t": 17.8
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 17.2-21.2 s (até 1.0 s): \"SÉRIO NÃO RUDE MAS VOCÊ\"",
+   "t": [
+    17.2,
+    21.2
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 88.8-90.8 s (até 0.8 s): \"TODO MUNDO AQUI DO TIKTOK\"",
+   "t": [
+    88.8,
+    90.8
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 102.8-104.8 s (até 0.7 s): \"BRASIL PROBLEMA É QUE FICAR\"",
+   "t": [
+    102.8,
+    104.8
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 147.7-151.2 s (até 0.7 s): \"A PLATAFORMA E ELE ESTÁ\"",
+   "t": [
+    147.7,
+    151.2
+   ]
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 3.4 s: \"leigo. Na\"",
+   "t": 3.35
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 6.2 s: \"Eu vou te\"",
+   "t": 6.22
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 13.1 s: \"vento. Fica\"",
+   "t": 13.08
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 18.0 s: \"querendo ser\"",
+   "t": 18.0
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 27.0 s: \"E olha que\"",
+   "t": 26.98
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 40.5 s: \"Parecia cocô\"",
+   "t": 40.48
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 46.4 s: \"E ó,\"",
+   "t": 46.38
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 74.3 s: \"só já era\"",
+   "t": 74.35
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 79.7 s: \"Não adianta.\"",
+   "t": 79.68
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 98.3 s: \"é por\"",
+   "t": 98.27
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 103.5 s: \"Mas o maior\"",
+   "t": 103.48
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 123.3 s: \"É só\"",
+   "t": 123.32
+  },
+  {
+   "tipo": "copy-faltando",
+   "msg": "rev não ouviu \"por mais que eu tivesse dormido a noite toda.\", mas o whisper-cli na janela 68-72 s ouve: ok",
+   "t": [
+    67.81,
+    71.92
+   ]
+  }
+ ],
+ "medidas": {
+  "janelas_ouvidas": 2,
+  "janelas_falhas": [],
+  "vel": 1.1,
+  "render_json_deste_final": false,
+  "dur_video": 168.5,
+  "dur_audio": 168.5,
+  "res": "1080x1920",
+  "fps": "30/1",
+  "dur_audio_decodificado": 168.499,
+  "fim_voz": 168.32,
+  "folga_fim": 0.179,
+  "nivel_fala_dB": -10.3,
+  "piso_dB": -27.8,
+  "buracos": [],
+  "buracos_fortes": [],
+  "legenda_relampago": [
+   [
+    17.8,
+    0.03,
+    "NÃO QUERENDO SER"
+   ],
+   [
+    23.3,
+    0.05,
+    "MAS NÃO SE"
+   ],
+   [
+    23.3,
+    0.07,
+    "PORQUE EU TAMBÉM"
+   ],
+   [
+    59.9,
+    0.15,
+    "E EU ESTAVA"
+   ],
+   [
+    131.3,
+    0.15,
+    "E AGORA"
+   ]
+  ],
+  "palavras_legenda": 513,
+  "legenda_casadas": 502,
+  "legenda_desvio_mediano": 0.16,
+  "whisper_vez": true,
+  "copy_palavras": 575,
+  "final_palavras": 563,
+  "seta_inicio": 156.58,
+  "seta_fim": 168.48,
+  "cta_rev": 156.43,
+  "cta_palavra": "link",
+  "seta_pixels": [
+   15635,
+   15634
+  ],
+  "congelado_baixo": [],
+  "congelado_outros": [],
+  "quadros_rosto": 674,
+  "quadros_total": 674,
+  "legenda_tampa_rosto": [
+   111.8,
+   119.2
+  ],
+  "foto_tampa_rosto": {},
+  "cabeca_cortada": [],
+  "cortes_tomada": [
+   {
+    "de": 9.29,
+    "ate": 10.13,
+    "texto": "Eu vou te mostrar"
+   },
+   {
+    "de": 18.49,
+    "ate": 28.41,
+    "texto": "Fica nesse vídeo até o final, porque eu ale... Fica comigo até o final. Fica"
+   },
+   {
+    "de": 33.49,
+    "ate": 34.83,
+    "texto": "Não querendo ser rude,"
+   },
+   {
+    "de": 40.89,
+    "ate": 44.48,
+    "texto": "Mas não se sinta mal, porque eu também"
+   },
+   {
+    "de": 48.69,
+    "ate": 52.42,
+    "texto": "E olha que eu fazia de... E olha que"
+   },
+   {
+    "de": 64.56,
+    "ate": 65.61,
+    "texto": "E quando"
+   },
+   {
+    "de": 69.97,
+    "ate": 81.72,
+    "texto": "Parecia cocô de cabrito? Era muito triste fazer tanto esforço, sentir dor e olhar para o vaso e ver aquilo. Parecia cocô"
+   },
+   {
+    "de": 96.09,
+    "ate": 98.71,
+    "texto": "ameixa, água"
+   },
+   {
+    "de": 110.09,
+    "ate": 111.33,
+    "texto": "estava ficando"
+   },
+   {
+    "de": 124.52,
+    "ate": 125.41,
+    "texto": "absoluto, por"
+   },
+   {
+    "de": 132.41,
+    "ate": 134.16,
+    "texto": "só já era"
+   },
+   {
+    "de": 141.51,
+    "ate": 149.25,
+    "texto": "Não adianta. O nosso intestino já é considerado o maior segundo. Não adianta."
+   },
+   {
+    "de": 156.34,
+    "ate": 157.21,
+    "texto": "quando ele"
+   },
+   {
+    "de": 162.49,
+    "ate": 176.48,
+    "texto": "Mas quem me ajudou foi um médico que eu vi aqui no TikTok. Ele que explicou que quase... Mas quem me ajudou foi um médico"
+   },
+   {
+    "de": 178.89,
+    "ate": 179.31,
+    "texto": "Ele me"
+   },
+   {
+    "de": 186.56,
+    "ate": 197.96,
+    "texto": "é por isso que tem tanta... E é por isso que tem tanta gente... E é por isso que tem tanta gente... E é por isso que tanta gente... E é por"
+   },
+   {
+    "de": 203.67,
+    "ate": 220.03,
+    "texto": "Mas o maior problema é que fica tudo... Mas o maior problema é que... Mas o maior problema é que... Mas o maior problema é que ficar... Mas o maior"
+   },
+   {
+    "de": 229.54,
+    "ate": 241.69,
+    "texto": "O que me ajudou foi isso aqui. O Mounjarin Psyllium. Ele tem Psyllium que é uma fibra solúvel de"
+   },
+   {
+    "de": 255.49,
+    "ate": 259.03,
+    "texto": "É só você tomar uma... É só"
+   },
+   {
+    "de": 263.26,
+    "ate": 264.0,
+    "texto": "Quando eu"
+   },
+   {
+    "de": 269.14,
+    "ate": 269.91,
+    "texto": "agora, eu"
+   },
+   {
+    "de": 275.56,
+    "ate": 281.27,
+    "texto": "sinceramente, depois desse vídeo aqui, você não tem mais desculpa"
+   },
+   {
+    "de": 286.62,
+    "ate": 296.5,
+    "texto": "O único problema é que um suplemento de fibras desse nível, normalmente, custa mais caro. Mas a Etron"
+   },
+   {
+    "de": 313.53,
+    "ate": 324.27,
+    "texto": "Eu vou tentar deixar o link aqui pra você, aqui nesse vídeo. Mas como ele está em promoção de lançamento, o estoque"
+   },
+   {
+    "de": 332.49,
+    "ate": 348.5,
+    "texto": "Se você der a sorte de ver o link aparecendo aqui embaixo, já clica, já clica aí para ver antes. Se você der sorte de ver o link aparecendo aqui embaixo, já clica e pede. Se você... Se você..."
+   }
+  ]
+ },
+ "tempos": {
+  "ffprobe": 0.1,
+  "audio": 0.9,
+  "legenda": 3.4,
+  "nomes": 3.4,
+  "copy": 5.6,
+  "seta": 6.0,
+  "congelado": 22.6,
+  "rosto": 38.7,
+  "folha": 40.8
+ },
+ "severidade_rebaixada": [],
+ "final": {
+  "mtime": 1796233857.0603592,
+  "size": 323259529
+ },
+ "desvios": [],
+ "plano_resumo": {
+  "headline": false,
+  "fotos": 0,
+  "produto": 2,
+  "split": 0,
+  "fundo": 0,
+  "sons": 0,
+  "semLegenda": false,
+  "duplas": false
+ },
+ "quadros": [
+  {
+   "t": 0.3,
+   "motivo": "início",
+   "luma": 104.6,
+   "arquivo": "out/conferir/al-1511-ad01-folha.jpg"
+  },
+  {
+   "t": 17.8,
+   "motivo": "aviso legenda-relampago",
+   "luma": 94.9,
+   "arquivo": "out/conferir/al-1511-ad01-folha.jpg"
+  },
+  {
+   "t": 19.2,
+   "motivo": "aviso legenda-sincronia",
+   "luma": 95.9,
+   "arquivo": "out/conferir/al-1511-ad01-folha.jpg"
+  },
+  {
+   "t": 23.35,
+   "motivo": "REPROVA legenda-falta",
+   "luma": 100.0,
+   "arquivo": "out/conferir/al-1511-ad01-folha.jpg"
+  },
+  {
+   "t": 23.9,
+   "motivo": "REPROVA legenda-sincronia",
+   "luma": 94.0,
+   "arquivo": "out/conferir/al-1511-ad01-folha.jpg"
+  },
+  {
+   "t": 69.1,
+   "motivo": "REPROVA legenda-sincronia",
+   "luma": 97.0,
+   "arquivo": "out/conferir/al-1511-ad01-folha.jpg"
+  },
+  {
+   "t": 74.55,
+   "motivo": "REPROVA legenda-sincronia",
+   "luma": 93.5,
+   "arquivo": "out/conferir/al-1511-ad01-folha.jpg"
+  },
+  {
+   "t": 89.76,
+   "motivo": "REPROVA legenda-falta",
+   "luma": 94.8,
+   "arquivo": "out/conferir/al-1511-ad01-folha.jpg"
+  },
+  {
+   "t": 89.8,
+   "motivo": "aviso legenda-sincronia",
+   "luma": 94.9,
+   "arquivo": "out/conferir/al-1511-ad01-folha.jpg"
+  },
+  {
+   "t": 103.8,
+   "motivo": "aviso legenda-sincronia",
+   "luma": 97.4,
+   "arquivo": "out/conferir/al-1511-ad01-folha.jpg"
+  },
+  {
+   "t": 112.01,
+   "motivo": "produto produto.png",
+   "luma": 161.3,
+   "arquivo": "out/conferir/al-1511-ad01-folha.jpg"
+  },
+  {
+   "t": 136.42,
+   "motivo": "REPROVA legenda-falta",
+   "luma": 99.6,
+   "arquivo": "out/conferir/al-1511-ad01-folha.jpg"
+  },
+  {
+   "t": 137.6,
+   "motivo": "REPROVA legenda-sincronia",
+   "luma": 100.3,
+   "arquivo": "out/conferir/al-1511-ad01-folha.jpg"
+  },
+  {
+   "t": 156.04,
+   "motivo": "produto produto.png",
+   "luma": 160.4,
+   "arquivo": "out/conferir/al-1511-ad01-folha.jpg"
+  },
+  {
+   "t": 156.88,
+   "motivo": "seta",
+   "luma": 166.2,
+   "arquivo": "out/conferir/al-1511-ad01-folha.jpg"
+  },
+  {
+   "t": 168.4,
+   "motivo": "último quadro",
+   "luma": 164.4,
+   "arquivo": "out/conferir/al-1511-ad01-folha.jpg"
+  }
+ ],
+ "quadros_omitidos": [
+  {
+   "t": 149.45,
+   "motivo": "aviso legenda-sincronia"
+  },
+  {
+   "t": 3.35,
+   "motivo": "aviso legenda-falta"
+  },
+  {
+   "t": 6.22,
+   "motivo": "aviso legenda-falta"
+  },
+  {
+   "t": 13.08,
+   "motivo": "aviso legenda-falta"
+  },
+  {
+   "t": 18.0,
+   "motivo": "aviso legenda-falta"
+  },
+  {
+   "t": 26.98,
+   "motivo": "aviso legenda-falta"
+  },
+  {
+   "t": 40.48,
+   "motivo": "aviso legenda-falta"
+  },
+  {
+   "t": 46.38,
+   "motivo": "aviso legenda-falta"
+  },
+  {
+   "t": 74.35,
+   "motivo": "aviso legenda-falta"
+  },
+  {
+   "t": 79.68,
+   "motivo": "aviso legenda-falta"
+  },
+  {
+   "t": 98.27,
+   "motivo": "aviso legenda-falta"
+  },
+  {
+   "t": 103.48,
+   "motivo": "aviso legenda-falta"
+  },
+  {
+   "t": 123.32,
+   "motivo": "aviso legenda-falta"
+  },
+  {
+   "t": 69.87,
+   "motivo": "aviso copy-faltando"
+  }
+ ],
+ "folha": "out/conferir/al-1511-ad01-folha.jpg",
+ "aprovado": false,
+ "ok": false,
+ "status": "REPROVADO",
+ "falhas": [
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 22.4-25.4 s (até 1.3 s): \"INTESTINO MAS TAMBÉM ESTAVA ASSIM\"",
+   "t": [
+    22.4,
+    25.4
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 67.2-71.0 s (até 1.0 s): \"DE CONCENTRAÇÃO E UM CANSAÇO\"",
+   "t": [
+    67.2,
+    71.0
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 72.7-76.4 s (até 1.2 s): \"E ALÉM DISSO QUE POR\"",
+   "t": [
+    72.7,
+    76.4
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 135.4-139.8 s (até 2.1 s): \"ESTUFADA E PARA FICAR BRIGANDO\"",
+   "t": [
+    135.4,
+    139.8
+   ]
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 23.4 s: \"não se sinta mal, porque eu\"",
+   "t": 23.35
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 89.8 s: \"Mas quem me ajudou foi um médico\"",
+   "t": 89.76
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 136.4 s: \"sinceramente, depois desse vídeo aqui, você não tem mais desculpa\"",
+   "t": 136.42
+  }
+ ],
+ "avisos": [
+  {
+   "tipo": "meta",
+   "msg": "sem out/ass/al-1511-ad01-info.json: velocidade 1.1 tirada do plano (se montou com --vel, a conferência de tempo erra)"
+  },
+  {
+   "tipo": "legenda-relampago",
+   "msg": "5 grupo(s) de legenda < 0,25 s na tela (ilegíveis): [(17.8, 0.03, 'NÃO QUERENDO SER'), (23.3, 0.05, 'MAS NÃO SE'), (23.3, 0.07, 'PORQUE EU TAMBÉM'), (59.9, 0.15, 'E EU ESTAVA')]",
+   "t": 17.8
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 17.2-21.2 s (até 1.0 s): \"SÉRIO NÃO RUDE MAS VOCÊ\"",
+   "t": [
+    17.2,
+    21.2
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 88.8-90.8 s (até 0.8 s): \"TODO MUNDO AQUI DO TIKTOK\"",
+   "t": [
+    88.8,
+    90.8
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 102.8-104.8 s (até 0.7 s): \"BRASIL PROBLEMA É QUE FICAR\"",
+   "t": [
+    102.8,
+    104.8
+   ]
+  },
+  {
+   "tipo": "legenda-sincronia",
+   "msg": "legenda fora da fala 147.7-151.2 s (até 0.7 s): \"A PLATAFORMA E ELE ESTÁ\"",
+   "t": [
+    147.7,
+    151.2
+   ]
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 3.4 s: \"leigo. Na\"",
+   "t": 3.35
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 6.2 s: \"Eu vou te\"",
+   "t": 6.22
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 13.1 s: \"vento. Fica\"",
+   "t": 13.08
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 18.0 s: \"querendo ser\"",
+   "t": 18.0
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 27.0 s: \"E olha que\"",
+   "t": 26.98
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 40.5 s: \"Parecia cocô\"",
+   "t": 40.48
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 46.4 s: \"E ó,\"",
+   "t": 46.38
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 74.3 s: \"só já era\"",
+   "t": 74.35
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 79.7 s: \"Não adianta.\"",
+   "t": 79.68
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 98.3 s: \"é por\"",
+   "t": 98.27
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 103.5 s: \"Mas o maior\"",
+   "t": 103.48
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 123.3 s: \"É só\"",
+   "t": 123.32
+  },
+  {
+   "tipo": "copy-faltando",
+   "msg": "rev não ouviu \"por mais que eu tivesse dormido a noite toda.\", mas o whisper-cli na janela 68-72 s ouve: ok",
+   "t": [
+    67.81,
+    71.92
+   ]
+  }
+ ],
+ "tempo_total_s": 40.8
+}

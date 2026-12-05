@@ -19,7 +19,8 @@ Motor de edição de vídeo em Remotion (canal Mateus Dias). Para editar um víd
   push na branch do painel: o painel do usuário puxa sozinho a cada 20 s e o player atualiza. Antes do push, `git pull --rebase`
   (o painel também envia ajustes e transcrições para a mesma branch).
 - Lotes de ADs das criadoras (regra de 29/11/2026): os vídeos prontos vão para o Drive "CONTAS A POSTAR(ttk)",
-  em `<Criadora>/videos prontos/<nome do final>/` com o final editado e o original. Use `scripts/entrega.py` (`pasta_final`).
+  em `<Criadora>/videos prontos/<nome do final>/` com o final editado e o original. Entregue com `python scripts/lote.py entregar` (usa `scripts/entrega.py`/`pasta_final`; só sai com o laudo
+  `out/conferir/<p>.json` aprovado de `python scripts/conferir-ad.py <p> --transcrever`).
   Nada novo vai para `augusto/`. Denner não é criador: não edite os vídeos dele. A pasta de origem que fica vazia depois de
   mover o original é apagada (`apagar_origem_vazia`, regra de 02/12).
 - Modelos e créditos (regra do usuário, 02/12/2026): economizar o máximo sem perder qualidade. Sessão principal, auditoria,

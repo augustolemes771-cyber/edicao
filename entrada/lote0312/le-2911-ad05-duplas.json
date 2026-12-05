@@ -1,0 +1,153 @@
+{
+ "projeto": "le-2911-ad05",
+ "fonteQ": "public/projetos/le-2911-ad05/orig.mov",
+ "fonteR": "public/projetos/le-2911-ad05/orig.mov",
+ "mascara": "public/projetos/mk-le-2911-ad05/mascara.mp4",
+ "recorte": {
+  "espelhar": false,
+  "x": 0,
+  "y": 0,
+  "escala": 1.0
+ },
+ "pares": [
+  {
+   "q": [
+    0.88,
+    3.73
+   ],
+   "falaQ": [
+    0.98,
+    3.58
+   ],
+   "pergunta": "Eu como e daqui a pouco já tô com fome de novo.",
+   "r": [
+    7.45,
+    8.73
+   ],
+   "falaR": [
+    7.65,
+    8.62
+   ],
+   "resposta": "Mounjarin Psyllium.",
+   "idleR": [
+    [
+     6.25,
+     7.45
+    ]
+   ],
+   "idleQ": [
+    [
+     3.73,
+     5.5
+    ]
+   ]
+  },
+  {
+   "q": [
+    11.65,
+    14.9
+   ],
+   "falaQ": [
+    11.7,
+    14.85
+   ],
+   "pergunta": "Meu intestino tá preso, tem dia que eu nem consigo ir ao banheiro.",
+   "r": [
+    18.1,
+    19.35
+   ],
+   "falaR": [
+    18.3,
+    19.2
+   ],
+   "resposta": "Mounjarin Psyllium.",
+   "idleR": [
+    [
+     17.15,
+     18.1
+    ]
+   ],
+   "idleQ": [
+    [
+     14.9,
+     16.27
+    ]
+   ]
+  },
+  {
+   "q": [
+    23.07,
+    26.12
+   ],
+   "falaQ": [
+    23.18,
+    25.98
+   ],
+   "pergunta": "Eu me sinto pesada e estufada depois de comer.",
+   "r": [
+    29.45,
+    30.68
+   ],
+   "falaR": [
+    29.65,
+    30.53
+   ],
+   "resposta": "Mounjarin Psyllium.",
+   "idleR": [
+    [
+     28.2,
+     29.45
+    ]
+   ],
+   "idleQ": [
+    [
+     26.12,
+     27.43
+    ]
+   ]
+  },
+  {
+   "q": [
+    35.83,
+    38.93
+   ],
+   "falaQ": [
+    35.93,
+    38.78
+   ],
+   "pergunta": "Eu tô sempre beliscando alguma coisa entre as refeições.",
+   "r": [
+    42.25,
+    43.5
+   ],
+   "falaR": [
+    42.45,
+    43.35
+   ],
+   "resposta": "Mounjarin Psyllium.",
+   "idleR": [
+    [
+     41.15,
+     42.25
+    ]
+   ],
+   "idleQ": [
+    [
+     38.93,
+     40.2
+    ]
+   ]
+  }
+ ],
+ "resto": 43.5,
+ "_nota": "03/12: 1 arquivo (bruto 30 fps copiado para orig.mov antes do duplas-lado); quem pergunta = Letícia inclinada entrando pela esquerda (voz do lado), quem responde = sentada no centro com a taça (joga o comprimido), como a ref ssstik.io_1795281074632; 03/12 correção do verificador: quem responde na frente (mascaraR), fundo 1,15x ancorado à esquerda (crop x 0) empurra quem responde para a direita, recorte x 0 (x +10 deixava 10 px de fundo na borda esquerda) para o rosto de quem pergunta não sair do quadro nas esperas; idleR dos pares 2 e 4 começa depois que ela termina de sentar (17,15 e 41,15) para o halo da oclusão não aparecer; 03/12 reedição (pedido do usuário: tirar o recorte da tela depois da pergunta): \"saiEntra\" — quem pergunta sai deslizando pela esquerda depois da pergunta e entra de volta antes da próxima (idleQ ignorado)",
+ "fundo": {
+  "escala": 1.15,
+  "x": 0,
+  "y": 0
+ },
+ "mascaraR": "public/projetos/mk-le-2911-ad05r/mascara.mp4",
+ "saiEntra": {
+  "dur": 0.35
+ }
+}

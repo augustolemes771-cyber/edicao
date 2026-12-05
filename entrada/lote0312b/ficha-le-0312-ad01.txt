@@ -1,0 +1,27 @@
+PROJETO: le-0312-ad01
+ARQUIVO DA CRIADORA: Letícia/03 12 ad 01 video-20261203-1332.mp4
+ROTEIRO: entrada/lote0312b/rot/le.md (e .html), seção [77] (casada pela fala, 0.84)
+TÍTULO: AD 01 - Mounjarin Psyllium
+FORMATO (detectado por palavra-chave; regras dele em entrada/lote0312b/brief-le-0312-ad01.md): som
+MARCA (copy): Mounjarin Psyllium (foto .painel/mcf/ref/mounjarin-psyllium.webp) | PASTA/TÍTULO: Mounjarin Psyllium
+
+LINHAS DO AD (headline, ref, instruções soltas):
+  Ref: [10 - 3 M - Pp.mp4](https://drive.google.com/file/d/1uncxU1LapqQa6Dkz2t_k7vdvv19lQhIC/view?usp=sharing)
+
+TABELA:
+  COPY: Copy: O seu intestino ronca assim? E as suas camisetas, marcam? Você tem mau hálito e seus gases cheiram ovo podre? Olha, eu não posso te culpar por isso porque eu também já fui assim. Eu vivia estufada, cheio de gases, constipada. E não é só desconforto. Junto vem a memória fraca, dificuldade de concentração, falta de energia. Isso sem contar que ficar com todo esse cocô preso aí dentro pode desencadear problemas mais sérios. Mas foi aí que eu vi um vídeo de um médico explicando a importância que as fibras têm o poder de melhorar o intestino. E estudos mostram que 7 em cada 10 brasileiros não consomem a quantidade ideal de fibras diariamente. E os alimentos ultraprocessados, altos níveis de estresse e maus hábitos pioram ainda mais essa situação. E o que finalmente me ajudou de verdade foi essa cápsula aqui, o Mounjarin Psyllium. Ela me ajudou a tirar tudo que estava preso aqui dentro de mim. Esse suplemento aqui é feito com Psyllium, uma fibra de origem vegetal que absorve água e forma um gel no intestino. Então ela ajuda a dar volume e a melhorar o trânsito intestinal, e ainda aumenta a saciedade. Ele é da Etron, uma marca muito segura e confiável, produzido sob rigoroso controle de qualidade, seguindo as Boas Práticas de Fabricação, tem regularização de acordo com as normas da Anvisa, é livre de glúten, lactose e corantes artificiais, e tem vários depoimentos positivos de quem já comprou. O único problema é que um suplemento de fibras desse nível aqui geralmente custa mais de R$100, mas a Etron está fazendo uma oferta somente hoje. Então se o link abaixo ainda estiver aparecendo em algum lugar aqui embaixo pra você, significa que ainda restam algumas unidades em estoque.
+  EDITOR: PARA CRIADORES E EDITOR Criadora: Grave o vídeo onde for melhor pra você, pode ser no carro, cozinha, área externa, quarto, etc. Só se atente com o cenário de fundo (não pode ser só uma parede branco, por exemplo) Criadora: Depois de falar essa frase, dá uma pausa de uns 3 segundos e toque no ouvido, pois irá entrar um som EDITOR: Coloca o som do começo desse vídeo aqui, enquanto a criadora está em silencio[ssstik.io_1795116183284.mp4](https://drive.google.com/file/d/1qYIDNajI_i6UQSYJJVFXjv155_HISlKK/view?usp=sharing) Criadora: Se tiver o produto, mostra ele nessa parte EDITOR: Se a criadora não tiver o produto coloca um B-rol do produto aqui, tela dividida EDITOR: Seta apontando para o botão laranja deixar até o final do vídeo.
+
+
+CHECKLIST (responda item a item no relatório: feito / não feito e por quê; [padrão] = o montar-ads já faz):
+  1. [padrão] Criadora: Grave o vídeo onde for melhor pra você, pode ser no carro, cozinha, área externa, quarto, etc. Só se atente com o cenário de fundo (não pode ser só uma parede branco, por exemplo)
+  2. Criadora: Depois de falar essa frase, dá uma pausa de uns 3 segundos e toque no ouvido, pois irá entrar um som
+  3. EDITOR: Coloca o som do começo desse vídeo aqui, enquanto a criadora está em silencio[ssstik.io_1795116183284.mp4](https://drive.google.com/file/d/1qYIDNajI_i6UQSYJJVFXjv155_HISlKK/view?usp=sharing)
+  4. [padrão] Criadora: Se tiver o produto, mostra ele nessa parte
+  5. [padrão] EDITOR: Se a criadora não tiver o produto coloca um B-rol do produto aqui, tela dividida
+  6. [padrão] EDITOR: Seta apontando para o botão laranja deixar até o final do vídeo.
+
+DIAGNÓSTICO (gerado pelo lote.py casar):
+  REFS/ARQUIVOS CITADOS (cópia local, se já existe):
+    10 - 3 M - Pp.mp4: sem cópia local -> node scripts/baixar-drive.mjs "https://drive.google.com/file/d/1uncxU1LapqQa6Dkz2t_k7vdvv19lQhIC/view?usp=sharing" public/projetos/le-0312-ad01
+    ssstik.io_1795116183284.mp4: sem cópia local -> node scripts/baixar-drive.mjs "https://drive.google.com/file/d/1qYIDNajI_i6UQSYJJVFXjv155_HISlKK/view?usp=sharing" public/projetos/le-0312-ad01

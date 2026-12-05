@@ -1,0 +1,390 @@
+{
+ "projeto": "fe-2611-ad04",
+ "arquivo": "out/fe-2611-ad04-final.mp4",
+ "reprova": [],
+ "aviso": [
+  {
+   "tipo": "legenda-relampago",
+   "msg": "2 grupo(s) de legenda < 0,25 s na tela (ilegíveis): [(28.2, 0.12, 'ESSE AQUI'), (50.4, 0.19, 'E PRA PEGAR')]",
+   "t": 28.2
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 50.5 s: \"e pra\"",
+   "t": 50.46
+  },
+  {
+   "tipo": "copy-nao-gravada",
+   "msg": "copy que a criadora não gravou (não está no bruto nem no final): \"pra ver como a minha pele tá agora. E\" -> avisar o usuário",
+   "t": [
+    3.44,
+    7.44
+   ]
+  },
+  {
+   "tipo": "copy-faltando",
+   "msg": "rev não ouviu \"isso aqui, gente. E\", mas o whisper-cli na janela 15-19 s ouve: ok",
+   "t": [
+    14.92,
+    18.54
+   ]
+  },
+  {
+   "tipo": "copy-faltando",
+   "msg": "rev não ouviu \"fazer essa suplementação aqui.\", mas o whisper-cli na janela 26-30 s ouve: ok",
+   "t": [
+    25.97,
+    29.62
+   ]
+  },
+  {
+   "tipo": "copy-faltando",
+   "msg": "2 palavras da copy não ouvidas: \"Ó, e\"",
+   "t": 46.76
+  },
+  {
+   "tipo": "transcricao-suspeita",
+   "msg": "1 palavra(s) suspeita(s) no transcricao.json (x ou confiança < 0,3 fora da copy): [(1.9, 'Bom,')]"
+  },
+  {
+   "tipo": "seta-atraso",
+   "msg": "seta 0.5 s depois de \"apertar\"",
+   "t": [
+    51.44,
+    51.96
+   ]
+  },
+  {
+   "tipo": "foto-tampa-rosto",
+   "msg": "headline HlAmarela em cima do rosto em 8 quadros (4/s), 0 com > 25% do rosto coberto: [(1.2, 0.16), (1.5, 0.17), (1.8, 0.13), (2.0, 0.17), (2.2, 0.17), (2.5, 0.18)]",
+   "t": 1.2
+  },
+  {
+   "tipo": "foto-tampa-rosto",
+   "msg": "headline HlPreta em cima do rosto em 3 quadros (4/s), 0 com > 25% do rosto coberto: [(2.2, 0.15), (2.5, 0.17), (2.8, 0.13)]",
+   "t": 2.2
+  }
+ ],
+ "medidas": {
+  "janelas_ouvidas": 3,
+  "janelas_falhas": [],
+  "seta_origem": "frase",
+  "info": "out/ass/fe-2611-ad04-info.json",
+  "vel": 1.1,
+  "render_json_deste_final": false,
+  "dur_video": 56.5,
+  "dur_audio": 56.500021,
+  "res": "1080x1920",
+  "fps": "30/1",
+  "dur_audio_decodificado": 56.483,
+  "fim_voz": 56.35,
+  "folga_fim": 0.133,
+  "nivel_fala_dB": -14.1,
+  "piso_dB": -35.0,
+  "buracos": [],
+  "buracos_fortes": [],
+  "legenda_relampago": [
+   [
+    28.2,
+    0.12,
+    "ESSE AQUI"
+   ],
+   [
+    50.4,
+    0.19,
+    "E PRA PEGAR"
+   ]
+  ],
+  "palavras_legenda": 226,
+  "legenda_casadas": 225,
+  "legenda_desvio_mediano": 0.08,
+  "whisper_vez": true,
+  "copy_palavras": 211,
+  "final_palavras": 233,
+  "seta_inicio": 51.96,
+  "seta_fim": 56.47,
+  "cta_rev": 51.44,
+  "cta_palavra": "apertar",
+  "seta_pixels": [
+   15634,
+   15635
+  ],
+  "congelado_baixo": [],
+  "congelado_outros": [],
+  "quadros_rosto": 223,
+  "quadros_total": 226,
+  "legenda_tampa_rosto": [],
+  "foto_tampa_rosto": {
+   "headline HlAmarela": [
+    [
+     1.2,
+     0.16
+    ],
+    [
+     1.5,
+     0.17
+    ],
+    [
+     1.8,
+     0.13
+    ],
+    [
+     2.0,
+     0.17
+    ],
+    [
+     2.2,
+     0.17
+    ],
+    [
+     2.5,
+     0.18
+    ],
+    [
+     2.8,
+     0.16
+    ],
+    [
+     3.0,
+     0.17
+    ]
+   ],
+   "headline HlPreta": [
+    [
+     2.2,
+     0.15
+    ],
+    [
+     2.5,
+     0.17
+    ],
+    [
+     2.8,
+     0.13
+    ]
+   ]
+  },
+  "cabeca_cortada": [],
+  "cortes_tomada": [
+   {
+    "de": 7.48,
+    "ate": 13.75,
+    "texto": "antes que alguém venha falar alguma coisa, eu não tô usando filtro nem maquiagem."
+   },
+   {
+    "de": 27.25,
+    "ate": 27.68,
+    "texto": "Eu nunca"
+   },
+   {
+    "de": 40.55,
+    "ate": 41.08,
+    "texto": "Esse aqui,"
+   },
+   {
+    "de": 57.42,
+    "ate": 57.98,
+    "texto": "Gente, eu"
+   },
+   {
+    "de": 61.12,
+    "ate": 61.45,
+    "texto": "a tomar"
+   },
+   {
+    "de": 66.85,
+    "ate": 67.22,
+    "texto": "e pra"
+   }
+  ]
+ },
+ "tempos": {
+  "ffprobe": 0.1,
+  "audio": 0.4,
+  "legenda": 0.4,
+  "nomes": 0.4,
+  "copy": 12.3,
+  "seta": 12.7,
+  "congelado": 16.5,
+  "rosto": 20.9,
+  "folha": 22.1
+ },
+ "severidade_rebaixada": [],
+ "final": {
+  "mtime": 1796232956.4638374,
+  "size": 96182982
+ },
+ "desvios": [],
+ "plano_resumo": {
+  "headline": true,
+  "fotos": 1,
+  "produto": 2,
+  "split": 0,
+  "fundo": 0,
+  "sons": 0,
+  "semLegenda": false,
+  "duplas": false
+ },
+ "quadros": [
+  {
+   "t": 0.3,
+   "motivo": "headline",
+   "luma": 125.2,
+   "arquivo": "out/conferir/fe-2611-ad04-folha.jpg"
+  },
+  {
+   "t": 0.3,
+   "motivo": "início",
+   "luma": 125.2,
+   "arquivo": "out/conferir/fe-2611-ad04-folha.jpg"
+  },
+  {
+   "t": 1.2,
+   "motivo": "aviso foto-tampa-rosto",
+   "luma": 123.9,
+   "arquivo": "out/conferir/fe-2611-ad04-folha.jpg"
+  },
+  {
+   "t": 4.16,
+   "motivo": "fotos fernanda-envelheci",
+   "luma": 107.0,
+   "arquivo": "out/conferir/fe-2611-ad04-folha.jpg"
+  },
+  {
+   "t": 5.44,
+   "motivo": "aviso copy-nao-gravada",
+   "luma": 120.1,
+   "arquivo": "out/conferir/fe-2611-ad04-folha.jpg"
+  },
+  {
+   "t": 16.73,
+   "motivo": "aviso copy-faltando",
+   "luma": 116.8,
+   "arquivo": "out/conferir/fe-2611-ad04-folha.jpg"
+  },
+  {
+   "t": 19.83,
+   "motivo": "produto rejuvex-ultra.png",
+   "luma": 177.8,
+   "arquivo": "out/conferir/fe-2611-ad04-folha.jpg"
+  },
+  {
+   "t": 27.8,
+   "motivo": "aviso copy-faltando",
+   "luma": 166.8,
+   "arquivo": "out/conferir/fe-2611-ad04-folha.jpg"
+  },
+  {
+   "t": 28.2,
+   "motivo": "aviso legenda-relampago",
+   "luma": 122.1,
+   "arquivo": "out/conferir/fe-2611-ad04-folha.jpg"
+  },
+  {
+   "t": 46.76,
+   "motivo": "aviso copy-faltando",
+   "luma": 117.1,
+   "arquivo": "out/conferir/fe-2611-ad04-folha.jpg"
+  },
+  {
+   "t": 50.38,
+   "motivo": "produto rejuvex-ultra.png",
+   "luma": 177.7,
+   "arquivo": "out/conferir/fe-2611-ad04-folha.jpg"
+  },
+  {
+   "t": 50.46,
+   "motivo": "aviso legenda-falta",
+   "luma": 177.0,
+   "arquivo": "out/conferir/fe-2611-ad04-folha.jpg"
+  },
+  {
+   "t": 51.7,
+   "motivo": "aviso seta-atraso",
+   "luma": 168.7,
+   "arquivo": "out/conferir/fe-2611-ad04-folha.jpg"
+  },
+  {
+   "t": 52.26,
+   "motivo": "seta",
+   "luma": 174.4,
+   "arquivo": "out/conferir/fe-2611-ad04-folha.jpg"
+  },
+  {
+   "t": 56.4,
+   "motivo": "último quadro",
+   "luma": 176.0,
+   "arquivo": "out/conferir/fe-2611-ad04-folha.jpg"
+  }
+ ],
+ "quadros_omitidos": [],
+ "folha": "out/conferir/fe-2611-ad04-folha.jpg",
+ "aprovado": true,
+ "ok": true,
+ "status": "APROVADO",
+ "falhas": [],
+ "avisos": [
+  {
+   "tipo": "legenda-relampago",
+   "msg": "2 grupo(s) de legenda < 0,25 s na tela (ilegíveis): [(28.2, 0.12, 'ESSE AQUI'), (50.4, 0.19, 'E PRA PEGAR')]",
+   "t": 28.2
+  },
+  {
+   "tipo": "legenda-falta",
+   "msg": "palavras faladas que a legenda nunca destaca em 50.5 s: \"e pra\"",
+   "t": 50.46
+  },
+  {
+   "tipo": "copy-nao-gravada",
+   "msg": "copy que a criadora não gravou (não está no bruto nem no final): \"pra ver como a minha pele tá agora. E\" -> avisar o usuário",
+   "t": [
+    3.44,
+    7.44
+   ]
+  },
+  {
+   "tipo": "copy-faltando",
+   "msg": "rev não ouviu \"isso aqui, gente. E\", mas o whisper-cli na janela 15-19 s ouve: ok",
+   "t": [
+    14.92,
+    18.54
+   ]
+  },
+  {
+   "tipo": "copy-faltando",
+   "msg": "rev não ouviu \"fazer essa suplementação aqui.\", mas o whisper-cli na janela 26-30 s ouve: ok",
+   "t": [
+    25.97,
+    29.62
+   ]
+  },
+  {
+   "tipo": "copy-faltando",
+   "msg": "2 palavras da copy não ouvidas: \"Ó, e\"",
+   "t": 46.76
+  },
+  {
+   "tipo": "transcricao-suspeita",
+   "msg": "1 palavra(s) suspeita(s) no transcricao.json (x ou confiança < 0,3 fora da copy): [(1.9, 'Bom,')]"
+  },
+  {
+   "tipo": "seta-atraso",
+   "msg": "seta 0.5 s depois de \"apertar\"",
+   "t": [
+    51.44,
+    51.96
+   ]
+  },
+  {
+   "tipo": "foto-tampa-rosto",
+   "msg": "headline HlAmarela em cima do rosto em 8 quadros (4/s), 0 com > 25% do rosto coberto: [(1.2, 0.16), (1.5, 0.17), (1.8, 0.13), (2.0, 0.17), (2.2, 0.17), (2.5, 0.18)]",
+   "t": 1.2
+  },
+  {
+   "tipo": "foto-tampa-rosto",
+   "msg": "headline HlPreta em cima do rosto em 3 quadros (4/s), 0 com > 25% do rosto coberto: [(2.2, 0.15), (2.5, 0.17), (2.8, 0.13)]",
+   "t": 2.2
+  }
+ ],
+ "tempo_total_s": 22.1
+}

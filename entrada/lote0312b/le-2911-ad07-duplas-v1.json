@@ -1,0 +1,25 @@
+{
+ "projeto": "le-2911-ad07",
+ "fonteQ": "public/projetos/le-2911-ad07/orig.mov",
+ "fonteR": "public/projetos/le-2911-ad07/orig.mov",
+ "mascara": "public/projetos/mk-le-2911-ad07/mascara.mp4",
+ "mascaraR": "public/projetos/mk-le-2911-ad07r/mascara.mp4",
+ "recorte": {"espelhar": false, "x": 0, "y": 0, "escala": 1.0},
+ "fundo": {"escala": 1.15, "x": 0, "y": 0},
+ "pares": [
+  {"q": [1.0, 5.3], "falaQ": [1.1, 5.1], "pergunta": "Eu acordo toda madrugada suando e não consigo mais dormir.",
+   "r": [11.88, 13.05], "falaR": [12.08, 12.9], "resposta": "Composto Meno.",
+   "idleR": [[9.6, 11.88]], "idleQ": [[5.3, 5.4], [0.75, 1.0]]},
+  {"q": [24.32, 30.0], "falaQ": [24.43, 29.95], "pergunta": "Eu sinto um calor que vem do nada, que destrói a minha maquiagem e o meu cabelo.",
+   "r": [33.73, 35.02], "falaR": [33.93, 34.88], "resposta": "Composto Meno.",
+   "idleR": [[32.05, 33.73]], "idleQ": [[23.85, 24.32]]},
+  {"q": [40.8, 46.65], "falaQ": [40.85, 46.55], "pergunta": "Meu corpo vive cansado e dolorido e eu nem tenho mais vontade de namorar.",
+   "r": [50.65, 52.02], "falaR": [50.85, 51.88], "resposta": "Composto Meno.",
+   "idleR": [[48.75, 50.65]], "idleQ": [[40.35, 40.8]]},
+  {"q": [56.58, 63.15], "falaQ": [56.68, 63.1], "pergunta": "Minha pele e o meu corpo estão ressecados e o meu cabelo parece que está perdendo a saúde.",
+   "r": [66.97, 68.58], "falaR": [67.17, 68.42], "resposta": "Composto Meno.",
+   "idleR": [[65.35, 66.97]], "idleQ": [[56.2, 56.58]]}
+ ],
+ "resto": 68.58,
+ "_nota": "03/12: 1 arquivo (bruto 30 fps copiado para orig.mov), mesmo esquema do le-2911-ad05: quem pergunta = Letícia inclinada entrando pela direita (voz do lado), quem responde = sentada no centro com a taça pingando o conta-gotas rosa (Composto Meno) enquanto diz o nome, como a ref ssstik.io_1795281074632. mascaraR (quem responde na frente), fundo 1,15x x 0, recorte x 0. idleR começa depois que ela termina de sentar. idleQ: ela vira o rosto para a câmera 0,05-0,3 s depois de cada pergunta, então a espera de quem pergunta usa o perfil calado logo ANTES da pergunta da mesma tomada (o pós-fala não existe gravado)."
+}
