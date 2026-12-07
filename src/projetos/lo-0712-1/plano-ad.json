@@ -15,8 +15,8 @@
    41.68
   ],
   [
-   101.95,
-   103.08
+   101.35,
+   102.58
   ]
  ],
  "_avisos": [
@@ -28,7 +28,7 @@
   "manter 0-6,1 s: gancho IA inteiro (sem microcorte no clipe silencioso).",
   "Verificador: o corte de pausas comia o começo dos nomes IA (Zinco -120 ms, Ferro -80 ms, Cisteína -50 ms). manter nos nomes IA: Biotina 18,45-19,45, Zinco 40,05-40,80, Ferro 59,65-60,30, Cisteína 76,60-77,50 (fala IA medida 18,64-19,30 / 40,16-40,70 / 59,84-60,20 / 76,70-77,40).",
   "transcricao.json: 'nota' (de 'nota 4') retemporizada 41,44 -> 41,70 s pelo vale de energia, senão o montar começava o trecho em 41,48 s com o rabo do 'Olha' cortado.",
-  "101,95-103,08 s (orig 95,65-96,78): o 2º 'por isso' é um murmúrio (-45 a -57 dB, o montar já o cortava e o final ficava 'viu? eu peguei'); fica o 1º 'Por isso,' claro (101,4-101,85) + 'eu peguei o Fit Hair'."
+  "101,35-102,58 s (orig 95,05-96,28): 1º 'Por isso' + murmúrio; fica o 2º 'Por isso, eu peguei o Fit Hair' (whisper-janela 103,1-104,6: 'Por 103,18 isso, eu peguei o Fit')."
  ],
  "_pendenciasUsuario": [
   {
