@@ -1,0 +1,29 @@
+{
+ "_roteiro": "Vanessa: 05/12 AD 02 - Complexo B Revita Beauty (mostra o pote a partir de ~88 s: sem B-roll); piii na palavra 'perigosa'; legenda padrão vermelho (letras brancas, borda preta, marcação vermelha = captura do roteiro); seta do CTA até o fim; sem headline (o roteiro não pede)",
+ "_copy": "Bom, hoje é meu quarto dia vitamina B12 e tome cuidado, ele é perigoso. Fica comigo que eu vou te explicar o que você precisa saber antes de começar a usar. Bom, muita gente toma B12 e fala que depois não vê efeito nenhum, e eu vou te explicar o porquê de uma forma bem direta. Como especialista, eu vejo que o problema não é tomar. A pessoa até vai na boa intenção, mas o problema é a absorção. A B12, a gente sabe, é essencial pra proteger os nossos nervos. Ela ajuda na memória, ajuda na disposição, na saúde do nosso cérebro. Por isso ela é tão procurada por quem sente aquele formigamento, aquele choquezinho nas mãos, aquela neuropatia. Só que o erro começa na forma da vitamina. Essas versões mais baratas normalmente estão na forma de cianocobalamina. Isso significa que o nosso corpo ainda precisa converter essa vitamina pra forma ativa. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. A B12 não trabalha sozinha. Ela depende de duas amigas, a B6 e a B9, pra funcionar de verdade no nosso corpo. E é exatamente por isso que muita gente toma, toma, toma e não sente diferença nenhuma. Mas agora vem a parte prática. Em vez de sair comprando tudo separado, que sai caríssimo, e virar um porta-comprimidos ambulante tomando várias cápsulas ao dia, esse produto aqui, o Complexo B Revita Beauty, me chamou muito a atenção. Esse aqui é um complexo B já completo. Ele tem a B12 na forma de metilcobalamina, a B9 na forma de metilfolato e a B6 junto. E ainda vem com as 8 vitaminas do complexo B numa cápsula só. Ou seja, você não precisa montar a fórmula sozinha. Já vem tudo junto, e as duas principais, a B12 e a B9, já vêm na forma ativa. Outra coisa que eu gosto na Revita Beauty é que a fórmula é bem estruturada e não contém glúten, diferente de muito produto genérico que a gente encontra por aí. É produto original, bem embalado e com pronta entrega. Já deixei o link aqui abaixo. É só apertar e pegar a sua.",
+ "_avisos": [
+  "ads-literal: REPETIÇÕES SUSPEITAS ('o problema... o problema', 'ajuda na memória, ajuda na', 'na forma... na forma', 'complexo B... complexo B', 'na forma metilcobalamina, a B9 na forma') são da copy (paralelas/anáfora): uma tomada só, nada cortado.",
+  "Casamento: a fala começa 'Bom, hoje é o meu quarto dia tomando vitamina B12 e tomem cuidado porque ela é perigosa' = seção [323] (AD 02) do roteiro; o v0512-ad01 começa 'Compro vitamina B12 na farmácia' = seção [322].",
+  "Piii: a criadora fala 'perigosa' (copy: 'perigoso'); medida pela energia no bruto: 'ela é' acaba em 4,94 s, oclusão do P 4,96-5,04, 'perigosa' 5,04-5,66 (Whisper 4,95/5,10-5,64), 'Fica' começa em 6,00. mudosBruto [5.02, 5.72] + bipe 1 kHz (piii.wav gerado, 0,9 s, pico -27 dBFS) cobrindo a janela."
+ ],
+ "split": [],
+ "fotos": [],
+ "produto": [],
+ "headline": null,
+ "estiloLegenda": "vermelho",
+ "cortar": [],
+ "mudosBruto": [
+  [
+   5.02,
+   5.72
+  ]
+ ],
+ "sons": [
+  {
+   "de": 5.02,
+   "arquivo": "public/projetos/v0512-ad02/piii.wav",
+   "dur": 0.7,
+   "volume": 1.4
+  }
+ ]
+}
