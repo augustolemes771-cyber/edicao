@@ -4,15 +4,30 @@
  "semLegenda": true,
  "headline": null,
  "cortar": [
-  [72.3, 72.7]
+  [
+   72.3,
+   72.7
+  ]
  ],
  "manter": [],
- "mudosBruto": [[9.62, 10.15]],
- "sons": [{"de": 9.62, "arquivo": "public/projetos/lo-0512-4/piii.wav", "dur": 0.53, "volume": 1.0}],
+ "mudosBruto": [
+  [
+   9.47,
+   10.15
+  ]
+ ],
+ "sons": [
+  {
+   "de": 9.47,
+   "arquivo": "public/projetos/lo-0512-4/piii.wav",
+   "dur": 0.68,
+   "volume": 1.0
+  }
+ ],
  "fotos": [],
  "produto": [],
  "_avisos": [
-  "Piii: 'inchada' medida no bruto pela energia/espectro em 9,64-10,12 s ('tá' 9,49-9,62 com o T em 9,49; 'ch' 9,73-9,87; voz decai em 10,12; 'aqui' começa em 10,21; whisper-janela a partir de 10,14 ouve só 'aqui, aqui também'). Mutada em 9,62-10,15 (mudosBruto) e coberta por bipe de 1 kHz de 0,53 s.",
+  "Piii: 'inchada' medida no bruto pela energia/espectro (refeito após o verificador): 'tá' = T em 9,12 s decaindo até 9,46; 'in' 9,48-9,72; 'ch' 9,73-9,87; 'ada' até 10,12; 'aqui' começa em 10,21. Mutada em 9,47-10,15 (mudosBruto) e coberta por bipe de 1 kHz de 0,68 s.",
   "Repetições do ads-literal (1,2-5,9 s 'isso aqui... isso aqui', 26-29 s 'coisa... coisa', 32,9-35,2 s 'Psyllium... Psyllium') são da copy: mantidas, sem tomada errada.",
   "Cortado 72,3-72,7 s: 'Tá bom?' depois do 'Aproveita, viu?' começa a 0,3 s do fim do bruto e sai truncado (fora da copy).",
   "Produto sem fundo entra por sobreposição com alfa DEPOIS do render do montar-ads (o montar-ads achata PNG transparente; precedente lo-0212-7). Pote recortado de .painel/mcf/ref/mounjarin-psyllium.webp (fundo branco, flood fill das bordas) em public/projetos/lo-0512-4/mounjarin-psyllium-sem-fundo.png. Script: out/lo-0512-4-sobrepor.py; base em out/lo-0512-4-final-base.mp4."
