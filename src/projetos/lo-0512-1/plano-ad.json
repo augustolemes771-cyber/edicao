@@ -12,14 +12,40 @@
   ]
  ],
  "manter": [],
- "produto": [],
+ "produto": [
+  {
+   "de": 17.6,
+   "ate": 23.05,
+   "img": "public/projetos/lo-0512-1/mounjarin-psyllium-1.png",
+   "modo": "canto",
+   "box": [
+    800,
+    40,
+    240,
+    400
+   ]
+  },
+  {
+   "de": 55.85,
+   "ate": 61.6,
+   "img": "public/projetos/lo-0512-1/mounjarin-psyllium-2.png",
+   "modo": "canto",
+   "box": [
+    800,
+    40,
+    240,
+    400
+   ]
+  }
+ ],
  "_avisos": [
   "Tomada errada cortada 36,1-41,2 s do bruto: 'E como eu não posso acordar e já tomar café, né?' (1ª tomada, pausa de 2,3 s) -> fica a última 'E como eu não posso acordar e já tomar o café, que esse é meu cafezinho' (41,28 s).",
   "Transcrição: o Whisper do preparar inventou 'eu não sei se não sei se você gostar dessa promoção' (53-56 s); whisper-janela 2x (51,5-56,5 e 52,4-57,2) ouve uma vez só 'Eu não sei se ainda tá nessa promoção, tá?' -> corrigido (não é tomada repetida; original em transcricao-orig.json). Retemporizados por whisper-janela/energia: 15-24 s (~0,5 s), 30,4-45,8 s (~0,7 s) e 55,9-60,6 s (~1 s, CTA).",
   "REPETIÇÃO SUSPEITA 3,7-15,1 s ('toda hora... toda hora', 'nem bom de... nem bom de') e 15,4-24,3 s ('acabei com o pote e acabei pedindo outro') = da copy/fala natural, mantidas.",
   "Headline 'bem no centro da tela, igual à ref': no y 960 ela cai na boca da criadora (câmera reta, rosto no meio; na ref a câmera é de baixo e o centro cai na testa). Posta logo abaixo do queixo (centro y 1330, como no lo-0212-7 já entregue), com a legenda descida para y 1460 para não encostar nela.",
   "Ângulo de baixo para cima (pedido à criadora): não cumprido, gravou de frente; a edição não corrige.",
-  "B-roll: foto .painel/mcf/ref/mounjarin-psyllium.webp (etron Mounjarin Psyllium), fundo branco removido e composto sobre a mediana do bruto (out/lo-0512-1-produto.py)."
+  "B-roll: foto .painel/mcf/ref/mounjarin-psyllium.webp (etron Mounjarin Psyllium), fundo branco removido e composto sobre a mediana do bruto (out/lo-0512-1-produto.py).",
+  "checar-plano 'a ficha tem HEADLINE e o plano não tem headline': a headline existe, mas é sobreposta depois do render (emoji colorido não passa pelo montar-ads, lição de 04/12)."
  ],
  "_pendenciasUsuario": []
 }
