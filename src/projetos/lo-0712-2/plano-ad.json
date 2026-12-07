@@ -1,0 +1,47 @@
+{
+ "_roteiro": "Lorena: 07/12 AD 02 - Complexo B da Always Fit (mostra o pote no fim: sem B-roll); sem legenda, sem headline; partes em AZUL da copy (gancho '4 vitaminas...B12 de farmácia.' e os nomes Vitamina B6/B9/B7/B12) na voz IA (edge-tts pt-BR-FranciscaNeural, -10,5 dB): bruto.mov = 7,1 s de clipe silencioso dela (bruto-orig 7,35-14,45 s, com o som ambiente do próprio clipe) com o gancho IA + bruto-orig inteiro com os nomes IA nas pausas que ela deixou (src/projetos/lo-0712-2/ia.json, ia-bruto.json; out/lo-0712-1-ia.py); lista 1./2./3./4. à esquerda com VITAMINA B6(3), B9(4), B7(2), B12(1) entrando na fala da IA, como a captura da ref (out/lo-0712-1-lista.py sobre o final-base); seta até o fim",
+ "_copy": "Copy: 4 vitaminas que toda mulher que vive cansada precisa conhecer antes de comprar mais uma B12 de farmácia. Opa, vem comigo! Vitamina B6, nota 3. Contribuiu pro metabolismo de proteínas, carboidratos e gorduras e ajudou a imunidade. Mas sozinha ela não deu conta, e foi por isso que eu vivia frustrada: tomava vitamina solta e continuava acordando cansada mesmo dormindo 8 horas. Vitamina B9, nota 4. É o metilfolato, a forma ativa da B9. Ajuda na formação das células vermelhas do sangue e na síntese de aminoácidos, e deu aquela sensação de corpo mais no eixo. Vitamina B7, top 2. Atua na manutenção da pele, do cabelo e das mucosas. Foi a que fez eu sentir que meu corpo tava sendo cuidado por dentro, e não só por fora. Vitamina B12, top 1. É a metilcobalamina, a forma ativa da B12, a que o corpo consegue reconhecer e absorver. Contribui pro metabolismo energético reduzindo o cansaço e a fadiga. Foi a que mais pesou na minha rotina de quem vivia sem energia, sem ânimo pra nada. Só que comprar tudo isso separado, uma B6 num pote, B9 em outro, B12 em outro, sai mais de R$200 por mês. E você ainda vira um porta-comprimidos ambulante. Por isso eu peguei o Complexo B aqui, da Always Fit. Com apenas 1 cápsula por dia, ele junta todas as 8 vitaminas do complexo B no mesmo pote. A B9 e a B12 vêm na forma ativa. Cada pote tem 60 cápsulas e dura 2 meses. Tá saindo bem mais em conta comprar por aqui do que em farmácia. Pra não correr o risco de pegar um produto que não é o original, eu recomendo pegar da loja oficial aqui. Você clica no link aqui abaixo e cai direto na página do produto, com a ficha completa. Se o link tiver aparecendo aqui embaixo, deu sorte, viu? Ainda tem estoque, e o estoque voa todo dia. Clica e garante o seu antes que acabe.",
+ "semLegenda": true,
+ "headline": null,
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "manter": [
+  [
+   0.0,
+   6.95
+  ]
+ ],
+ "cortar": [
+  [
+   48.7,
+   51.9
+  ],
+  [
+   126.4,
+   128.25
+  ],
+  [
+   145.02,
+   148.48
+  ]
+ ],
+ "_avisos": [
+  "Tempos no bruto NOVO (= bruto-orig + 7,1 s, gancho IA na frente). bruto-orig.mov guardado.",
+  "manter 0-6,95 s: gancho IA inteiro.",
+  "48,7-51,9 s (orig 41,6-44,8): 1ª tomada 'Nota 4. É o meu...' interrompida; fica 'Nota 4. É o metilfolato...'.",
+  "126,4-128,25 s (orig 119,3-121,15): 1º 'Por isso,' (gaguejada); fica 'por isso eu peguei o Complexo B'.",
+  "145,02-148,48 s (orig 137,92-141,38): 'A gente tá saindo bem mais em conta do que comprar.' (tomada errada); fica 'Tá saindo bem mais em conta comprar por aqui do que na farmácia.'",
+  "Repetições suspeitas 'em outro, B12 em outro', 'complexo B ... complexo B' e 'aqui embaixo ... aqui embaixo' são texto da copy, não regravação.",
+  "Criadora de blazer creme claro com blusa branca (roteiro: jaleco ou blusa branca): ok."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "Cria uma voz na IA que irá falar isso (partes em azul)",
+   "temos": "sem ElevenLabs (sem créditos, regra 24/11)",
+   "fez": "voz neural grátis edge-tts pt-BR-FranciscaNeural (feminina) no gancho e nos 4 nomes",
+   "pergunta": "A voz IA feminina (Francisca) serve ou prefere outra? [manter Francisca] [trocar por voz masculina Antonio] [outra voz que você mandar]",
+   "bloqueia": false
+  }
+ ]
+}
