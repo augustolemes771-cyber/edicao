@@ -1,0 +1,22 @@
+{
+ "_roteiro": "Lorena: 04/12 arquivo '04.12 3' = AD 03 - Complexo B Always Fit (não mostra o produto em nenhuma parte: B-roll do produto sem fundo, pequeno no canto de cima à direita, na 1ª menção 'esse produto aqui, o complexo B da Always Fit' e do CTA ('Eu já deixei o link do carrinho') até o fim); legenda 'vermelho' (letras brancas, borda preta, marcação vermelha = a mesma captura 2026-12-04 114837 do lo-0412-1/2); seta do CTA até o fim; sem headline (o roteiro não pede).",
+ "_copy": "Compro vitamina B12 na farmácia, pago 15 reais, bem baratinho, será que é a mesma coisa? Bom, muita gente toma B12 e fala que depois não vê efeito nenhum, e eu vou te explicar o porquê de uma forma bem direta.\u000b Como especialista, eu vejo que o problema não é tomar. A pessoa até vai na boa intenção, mas o problema é a absorção.\u000b A B12, a gente sabe, é essencial pra proteger os nossos nervos. Ela ajuda na memória, ajuda na disposição, na saúde do nosso cérebro.\u000b Por isso ela é tão procurada por quem sente aquele formigamento nos pés e nas mãos, aquele choquezinho nas mãos, aquela neuropatia.\u000b Só que o erro começa na forma da vitamina.\u000b Essas versões mais baratas normalmente estão na forma de cianocobalamina. Isso significa que o nosso corpo ainda precisa converter essa vitamina pra forma ativa.\u000b Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. A B12 não trabalha sozinha. Ela depende de duas amigas, a B6 e a B9, pra funcionar de verdade no nosso corpo.\u000b E é exatamente por isso que muita gente toma, toma, toma e não sente diferença nenhuma.\u000b Mas agora vem a parte prática. Em vez de sair comprando tudo separado, que sai caríssimo, e virar um porta-comprimidos ambulante tomando várias cápsulas o dia todo, esse produto aqui, o Complexo B da Always Fit, me chamou muito a atenção.\u000b Esse aqui é um complexo B já completo. Ele tem a B12 na forma de metilcobalamina, que é a forma ativa da B12, a B9 na forma de metilfolato, que é a forma ativa da B9, e a B6 junto. E ainda vem com as 8 vitaminas do complexo B numa cápsula só.\u000b Ou seja, você não precisa montar a fórmula sozinha. Já vem tudo junto, e as duas principais, a B12 e a B9, já vêm na forma ativa.\u000b Outra coisa que eu gosto na Always Fit é que a fórmula é bem estruturada, é uma cápsula por dia e um pote dura 2 meses, diferente de ficar montando um monte de potinho em casa. Já deixei o link no carrinho aqui abaixo.\u000b Se ele estiver aparecendo pra você, deu sorte, viu?\u000b É só apertar, garantir o seu e começar a cuidar de você.",
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "cortar": [
+  [
+   52.65,
+   60.42
+  ]
+ ],
+ "manter": [],
+ "produto": [],
+ "_avisos": [
+  "Tomada errada cortada 52,65-60,42 s do bruto: 'Essas versões mais baratinhas, normalmente, elas estão na forma de cia-' (interrompida, whisper-janela 55,5-62,3) -> fica o recomeço 'Essas versões mais baratinhas, elas normalmente estão na forma de cianocobalamina' (60,48 s). Transcrição da janela 52,6-66,3 refeita com whisper-janela (TOMADA ENGOLIDA do ads-literal) e 82,4-94,7 s retemporizada (+0,5 s); original em transcricao-orig.json.",
+  "REPETIÇÃO SUSPEITA 21-27 s ('o problema'), 32-35 s ('ajuda na'), 91-92 s ('toma, toma, toma'), 108-115 s ('complexo B'), 116-125 s ('na forma de... a forma ativa') = anáforas/frases paralelas da própria copy, mantidas.",
+  "Roupa: começa com blusa branca normal (dúvida, 0-~9 s) e passa para blazer vermelho sobre blusa branca (sem jaleco) na parte do especialista: é o que foi gravado.",
+  "B-roll: foto .painel/mcf/ref/complexo-b-alwaysfit.jpg (marca falada = Always Fit, igual à pasta), fundo branco removido e composto sobre a mediana do próprio bruto (out/lo-0412-3-produto.py, receita do lo-0412-1)."
+ ],
+ "_pendenciasUsuario": []
+}
