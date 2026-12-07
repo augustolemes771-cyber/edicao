@@ -1,0 +1,38 @@
+{
+ "_roteiro": "Lorena: 06/12 arquivo '06.12 3' = AD 03 - Super Fibras Soufit (não mostra o produto: nenhum pote nos quadros -> B-roll do produto SEM FUNDO no canto de cima à direita, sem tela dividida, em 'Então essa é a Super Fibras da Soufit ... cúrcuma' e do CTA 'Aperta no link' até o fim); headline 'P@nça de baiacu 🐡🐡🐡' / 'NUNCA MAIS' em 2 linhas no centro (abaixo do rosto), tipografia da captura (branca, sombra escura, estilo TikTok), do início ao fim; piii em 'inchada'; legenda padrão vermelho; seta do CTA até o fim.",
+ "_copy": "Copy: Eu não sei vocês, mas baiacu esse final de ano... Ahn, ahn, ahn, ahn! Não sei se você sofre disso também, amiga. Mas assim, eu até acordo com a barriguinha ok. Mas eu como uma coisa diferente, e aí já vira um baiacu. Eu fico muito inchada, principalmente com glúten. Então essa é a Super Fibras da Soufit, e ela é sem glúten, tá? Tem tudo quanto é tipo de fibra aqui dentro, minha filha. Tem psyllium, tem inulina e ainda vem com magnésio, L-glutamina e cúrcuma. Ela entra na minha rotina do dia a dia, e principalmente pra quem é constipado, ter a fibra do dia a dia faz toda a diferença. Então, meu amor, isso aqui, ó, nas viagens de fim de ano, como é prático, né, que você só mistura 1 dosador com água. Vai ser meu melhor amigo. E é difícil confiar nessas coisas da internet, então eu fiquei meio receosa quando eu peguei pra mim. Mas eles têm uma política de devolução que se você não tiver os resultados que você espera, enfim... Porque eles se garantem, entendeu? Você podia devolver. Mas óbvio que eu não quis devolver. Inclusive, eu tô aproveitando promoção que tá tendo agora pra repor o meu estoque daqui pro fim do ano, tá? E aproveita agora que ela tá com promoção, porque eu nunca vi por esse preço, sério. Essa aqui vai ser nossa melhor amiga nas viagens. Aperte no link abaixo e pegue o seu.",
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "legendaY": 1530,
+ "headline": null,
+ "cortar": [
+  [
+   82.12,
+   83.36
+  ]
+ ],
+ "mudosBruto": [
+  [
+   19.53,
+   20.23
+  ]
+ ],
+ "sons": [
+  {
+   "de": 19.53,
+   "arquivo": "public/projetos/lo-0612-3/piii.wav",
+   "dur": 0.7,
+   "volume": 1.0
+  }
+ ],
+ "produto": [],
+ "_avisos": [
+  "Tomada cortada: 82,12-83,36 s 'Pro final,' (começou e recomeçou; fica 'pro final de ano inteiro'), medido pela energia (pausa 82,9-83,3) + whisper-janela.",
+  "Repetições do ads-literal (20,9-26,5 'glúten... glúten' e 38-42 'dia a dia... dia a dia') são da copy: mantidas.",
+  "piii: 'inchada' medido pela energia + whisper-janela em janelas curtas (17,4-19,55 acaba em 'muito'; 19,55-21,2 começa em 'inchada'; 19,95/20,25-21,2 começam em 'principalmente') = 19,53-20,23 s do bruto; mudosBruto + bipe de 1 kHz 0,70 s. Na legenda a palavra sai como 'inch@da' (mesmo recurso do 'P@nça' da headline), para não mostrar por escrito a palavra bipada.",
+  "Headline e produto sem fundo entram por sobreposição com alfa DEPOIS do render do montar-ads (o montar-ads achata PNG transparente e não desenha emoji colorido; precedentes lo-0212-7, lo-0512-3). Script: out/lo-0612-3-sobrepor.py; base em out/lo-0612-3-final-base.mp4.",
+  "ALTURA da headline: 'no centro do vídeo' (y 960) cai na boca/queixo da Lorena (queixo medido 1090-1360, mediana 1163); na ref a headline fica na barriga, abaixo do rosto. Pus logo abaixo do queixo (centro ~y 1370) e a legenda desceu para y 1530 (legendaY) para as duas não se cruzarem.",
+  "Transcrição: só retemporizado 'Olha, eu fico muito inchada, principalmente' (18,4-21,0 s) pela energia; nada apagado (original em transcricao-orig.json)."
+ ],
+ "_pendenciasUsuario": []
+}
