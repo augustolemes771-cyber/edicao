@@ -25,10 +25,10 @@
    "img": "public/projetos/v0212-ad04/foto2.png",
    "modo": "canto",
    "box": [
-    680,
+    780,
     40,
-    360,
-    169
+    260,
+    122
    ]
   },
   {
@@ -62,7 +62,8 @@
   "Produto 'sem fundo': ela não mostra a embalagem (taça com bebida rosa e colher, folha do bruto a cada 2 s). B-roll da Creatina Soufit sem fundo (creatina-soufit-sem-fundo.png, o recorte do lo-0212-3 de .painel/mcf/ref/creatina-soufit.png) no canto de cima à direita, sem tela dividida, composto com alfa DEPOIS do render (o montar-ads achata PNG transparente): out/v0212-ad04-final-base.mp4 -> out/v0212-ad04-sobrepor.py -> out/v0212-ad04-final.mp4. Janela única de 'E tomar essa creatina melhorou até o meu treino, olha só' (bruto 40,45 s, onde o roteiro pede) ao fim (CTA, padrão regra 4): entre as duas há só 'Sério, amiga, é só benefício' (~2 s), então ficou contínuo em vez de piscar.",
   "Palavra 'pochete' fica: a copy deste AD começa com 'Pochete marcando' e o roteiro não manda mutar (regra 6).",
   "ads-literal: nenhuma repetição nem tomada engolida; uma tomada só.",
-  "A frase 'E o sistema nervoso acelerado te dá insônia, estresse, só coisa boa' (com as aspas com as mãos, item 5 do checklist) NÃO foi gravada: whisper-janela 12,9-19,2 s ouve '...acalma o seu sistema nervoso depois do treino. Fora que...' (pendência copy-nao-gravada)."
+  "A frase 'E o sistema nervoso acelerado te dá insônia, estresse, só coisa boa' (com as aspas com as mãos, item 5 do checklist) NÃO foi gravada: whisper-janela 12,9-19,2 s ouve '...acalma o seu sistema nervoso depois do treino. Fora que...' (pendência copy-nao-gravada).",
+  "Portão (1º render): REPROVA foto-tampa-rosto em foto2 (olheira) = falso positivo: o YuNet detectava os OLHOS DA FOTO (caixa 360x169) como o maior rosto do quadro; o rosto da Vanessa estava livre (stills 1,0/2,5/3,5 s). Corrigido reduzindo a foto2 para 260x122 (teste offline: com <= 300 px o maior rosto volta a ser o dela)."
  ],
  "_pendenciasUsuario": [
   {

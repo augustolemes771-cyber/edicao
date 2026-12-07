@@ -25,7 +25,8 @@
   "41,0-41,68 s (orig 34,7-35,38): 'Olha,' antes de 'nota 4' sai (a IA fala 'Zinco.' logo antes; copy = 'Zinco, nota 4').",
   "101,35-102,58 s (orig 95,05-96,28): 1º 'Por isso' (gaguejada), fica o 2º 'Por isso eu peguei o Fit Hair'.",
   "Repetições suspeitas 80,90-86,86 ('o cabelo...') e 95,59-97,99 ('em outro, B12 metilado em outro') são texto da copy (frases paralelas), não regravação.",
-  "Criadora gravou de blazer PRETO (o roteiro pedia jaleco/blusa branca): material da criadora, não dá para corrigir na edição."
+  "Criadora gravou de blazer PRETO (o roteiro pedia jaleco/blusa branca): material da criadora, não dá para corrigir na edição.",
+  "manter 0-6,1 s: gancho IA inteiro (sem microcorte no clipe silencioso)."
  ],
  "_pendenciasUsuario": [
   {
@@ -36,5 +37,11 @@
    "pergunta": "A voz IA feminina (Francisca) serve ou prefere outra? [manter Francisca] [trocar por voz masculina Antonio] [outra voz que você mandar]",
    "bloqueia": false
   }
+ ],
+ "manter": [
+  [
+   0.0,
+   6.1
+  ]
  ]
 }
