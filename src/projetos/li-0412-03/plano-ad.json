@@ -1,0 +1,157 @@
+{
+  "_roteiro": "Lívia: 04/12 AD 03 - Fit Hair (não mostra o produto: B-roll do Fit Hair sem fundo no canto de cima à direita na 1ª menção e do CTA ao fim); sem headline, sem legenda; clipe do cabelo crescendo da ref (ssstik.io_1796220332569, região do cartão, o mesmo recorte do le-0212-ad03/lo-0212-4) em tela dividida durante a lista de nutrientes (biotina..ferro), como a ref; seta até o fim",
+  "_copy": "A biotina ajuda a combater a queda de cabelos. O zinco ajuda os cabelos que não nascem. O cobre ajuda os cabelos que estão perdendo a cor natural. O selênio ajuda os cabelos opacos e sem volume. O silício ajuda os cabelos finos e fracos. O ferro ajuda os cabelos que não crescem ou quebram no meio do caminho. O problema é que comprar cada uma dessas vitaminas e minerais de forma separada vai ficar muito caro, e olha só o tanto de cápsulas que você vai ter que ficar tomando. É justamente por isso que eu tomo esse suplemento aqui, o Fit Hair. Olha só, ele possui todos os nutrientes que eu mencionei e além disso tem L-cisteína, vitamina E, vitamina C e o complexo B na composição. E sim, todos eles atendem ao valor diário recomendado. Ele é da Always Fit, é uma marca muito segura e confiável, tem os selos CTP e Silício Max que vão garantir pureza e qualidade, tem o número de regularização de acordo com as normas da Anvisa e vários depoimentos positivos de quem já comprou. Só não cometa o erro que eu cometi, eu comprei ele, paguei o preço cheio e ele acabou de entrar em oferta. Então se o link ainda tiver aparecendo em algum lugar aqui embaixo para você, significa que ainda tem estoque.",
+  "split": [
+    {
+      "de": 0,
+      "ate": 20.28,
+      "video": "public/projetos/li-0412-03/clipe-cabelo.mp4",
+      "inicio": 0
+    }
+  ],
+  "fotos": [],
+  "produto": [
+    {
+      "de": 34.75,
+      "ate": 42.44,
+      "img": "public/projetos/li-0412-03/fit-hair-1.png",
+      "modo": "canto",
+      "box": [
+        800,
+        40,
+        248,
+        330
+      ]
+    },
+    {
+      "de": 75.55,
+      "ate": 84.08,
+      "img": "public/projetos/li-0412-03/fit-hair-2.png",
+      "modo": "canto",
+      "box": [
+        800,
+        40,
+        248,
+        330
+      ]
+    }
+  ],
+  "headline": null,
+  "semLegenda": true,
+  "legenda": "meio",
+  "estiloLegenda": "vermelho",
+  "cortar": [],
+  "manter": [
+    [
+      5.4,
+      5.6
+    ],
+    [
+      6.5,
+      6.6
+    ],
+    [
+      8.53,
+      8.8
+    ],
+    [
+      11.83,
+      12.1
+    ],
+    [
+      13.1,
+      13.2
+    ],
+    [
+      14.95,
+      15.4
+    ],
+    [
+      17.34,
+      17.57
+    ],
+    [
+      18.36,
+      18.6
+    ],
+    [
+      27.88,
+      28.14
+    ],
+    [
+      37.73,
+      37.97
+    ],
+    [
+      39.03,
+      39.34
+    ],
+    [
+      42.43,
+      42.57
+    ],
+    [
+      46.1,
+      46.3
+    ],
+    [
+      48.4,
+      48.57
+    ],
+    [
+      52.7,
+      52.94
+    ],
+    [
+      56.93,
+      57.14
+    ],
+    [
+      57.9,
+      58.14
+    ],
+    [
+      59.7,
+      59.84
+    ],
+    [
+      62.1,
+      62.24
+    ],
+    [
+      68.86,
+      69.07
+    ],
+    [
+      71.0,
+      71.1
+    ],
+    [
+      75.93,
+      76.24
+    ],
+    [
+      79.8,
+      80.0
+    ],
+    [
+      80.76,
+      80.9
+    ],
+    [
+      82.7,
+      82.9
+    ]
+  ],
+  "seta": 75.55,
+  "_avisos": [
+    "Clipe do cabelo crescendo: o roteiro pede gerar na IA; sem serviço de vídeo por IA neste PC, usei o próprio clipe da ref (ssstik.io_1796220332569), o mesmo recorte do cartão (sem a tarja e sem o rapaz) preparado no le-0212-ad03/lo-0212-4, em tela dividida (cartão em cima, ela embaixo) só durante a lista de nutrientes (0-20,28 s do bruto, até o fim de 'quebram no meio do caminho'), exatamente como a ref (o cartão sai no fim de 'caminho', 17,5 s da ref). Painéis realinhados à fala da Lívia: cada rótulo B7/Zn/Cu/Se/Si/Fe entra no nome do nutriente (velocidade de cada painel 1,0-1,45x antes do 1,1x); faixa aac muda (o clipe não tem som; a voz dela continua). Script: out/li-0412-03-clipe.py.",
+    "Composição: a ref põe o cartão no canto de cima à esquerda com o rapaz embaixo à direita; a Lívia gravou no centro (não no canto como o roteiro pediu) e o motor só põe vídeo em tela dividida (topo): cartão em cima, ela embaixo.",
+    "Produto 'sem fundo': ela não mostra o produto em nenhuma parte (folha do bruto a cada 3 s e quadros 34-43 s e 75-84 s conferidos); B-roll do Fit Hair (.painel/mcf/ref/fit-hair.jpg) recortado do fundo branco e composto sobre a mediana do próprio bruto (teto), pequeno no canto de cima à direita, sem tela dividida, na 1ª menção ('É justamente por isso que eu tomo esse suplemento aqui, o Fit Hair. Olha só... mencionei', 34,75-42,44 s) e do CTA ('Então, se o link...', 75,55 s) até o fim. Script: out/li-0412-03-produto.py (o montar-ads achata PNG transparente).",
+    "Transcrição retemporizada pela energia + whisper-janela (nada apagado; original em transcricao-orig.json): 'A biotina' (Whisper em 0,06 s; voz começa em 1,05 s), 'É justamente... aqui' (Whisper 30,7-37,5 s sobre 4 s de silêncio; voz em 34,75 s), 'O problema... vitaminas' (21,70-24,88 s) e 'E olha só... tomando' (28,12-30,70 s).",
+    "manter nas 25 emendas curtas em que o corte de pausas comia sopro/sibilante (energia 50-65 dB, chão do bruto 11-15 dB): S de 'seleno', 'silício', 'Silício Max', 'se o link', 'Significa', 'só', F de 'ferro' e 'Fit Hair', 'O' de 'O cobre' etc. (regra do verificador: consoante inicial comida). Só ficam cortados os silêncios reais (20,28-21,65; 30,92-34,75; 38,82-39,05...).",
+    "ads-literal: REPETIÇÃO SUSPEITA 3,74-16,73 s = frases paralelas da copy ('O X ajuda os cabelos...'), não regravação; 77,39-80,70 s 'aparecendo para você aqui embaixo, em algum lugar, para você' = frase contínua sem recomeço (whisper-janela 75-84,7 s), mantida. Nenhuma tomada errada no bruto. 'Aproveite' no fim (improviso dela, fora da copy) mantido como última palavra.",
+    "Seta em 75,55 s do bruto (início de 'Então, se o link...', a frase do CTA) até o fim."
+  ],
+  "_pendenciasUsuario": []
+}

@@ -1,0 +1,106 @@
+{
+  "_roteiro": "Lívia: 04/12 AD 01 - Magnésio 3 em 1 Covitta (não mostra o produto: sem frasco em nenhum quadro, aponta com o dedo vazio em 'isso aqui' -> B-roll do produto SEM FUNDO no canto de cima à direita, sobreposto com alfa depois do montar-ads); sem headline, sem legenda; fotos do roteiro (Captura 170032 calcinha, 170042 olheira, 170054 ombro) nos 'isso é cortisol alto', caixas da ref ssstik.io_1796216930302 escaladas x1,875; seta do CTA até o fim.",
+  "_copy": "Isso é cortisol alto, isso é cortisol alto, isso é cortisol alto, e isso também é cortisol alto. Sua boca tá podre, acordando às 3 com aquela vontade de fazer xixi, cabelo caindo, zumbido no ouvido, dor no ombro, acordar às 3, sente cansaço mesmo dormindo muito, aquela vontade de comer açúcar à noite e aquela sensação de estar sempre estufada. Olha, eu tive tudo isso por muito tempo sem perceber, quando uma nutricionista me indicou isso aqui, ó, o Magnésio 3 em 1 da Covitta, que eu comecei a prestar mais atenção na minha rotina, viu? Ele reúne 3 formas de magnésio, Treonato, Dimalato e Quelato, em uma única fórmula, num frasco com 60 cápsulas. O magnésio auxilia no metabolismo energético e no funcionamento normal do sistema nervoso. O problema é comprar cada tipo de magnésio separado. Eu gastava um dinheirão todo mês, sem falar, né, que tinha que ficar com vários potes e tomando um monte de cápsula de marcas diferentes. Foi aí que essa nutricionista me explicou que eu poderia encontrar essas 3 formas reunidas em uma única fórmula, com ingredientes selecionados e cápsulas de fácil consumo. Gente, ele é um suplemento, tá? Não é medicamento não. E ele tá com uma oferta super especial somente hoje. Se o link aparecer aqui embaixo, ó, aproveita e confere o preço disponível.",
+  "_avisos": [
+    "Ela gravou só 2x 'isso é cortisol alto' + 'e isso também é cortisol alto' (a copy tem 3x + 'e isso também'): ads-literal marcou 0.53-7.16 s como repetição suspeita, mas é a anáfora da copy (whisper-janela 0-13 s) -> semRegravacao: true, nada cortado. Uma repetição não gravada = copy-nao-gravada (aviso).",
+    "Fotos: o roteiro lista 4 'coloca essa foto aqui', mas o 4º link é o MESMO arquivo do 3º (Captura 170054, ombro) e ela falou só 3 frases do gancho: 1 foto por frase (170032 calcinha 1,45-2,85 s; 170042 olheira 2,85-4,62 s; 170054 ombro 4,62-7,40 s do bruto, cobrindo o 3º e o 4º pedido). Imagens = recortes da ref já usados no le-0212-ad01 (mesmo conteúdo das capturas do Drive, que estão em public/projetos/li-0412-01/drv/, com resolução um pouco maior); caixas = posição/tamanho da ref ssstik.io_1796216930302 escaladas x1,875 (foto 2 (olheira) subida de y 285 para y 60, mesmo tamanho, porque na posição da ref encostava na testa/óculos da Lívia (portão: foto-tampa-rosto 26%); fotos 1 e 3 na posição exata da ref).",
+    "'ficar por 3 segundos': não cabe sem perder a sincronia com 'isso é cortisol alto' (as 3 frases somam ~5,8 s no bruto, ~5,3 s no final a 1,1x); cada foto fica a frase dela (~1,3/1,6/2,5 s no final), como na ref (fotos de ~1,3 s). Ver _pendenciasUsuario.",
+    "Transcrição retemporizada pela energia de 0 a 12,1 s (Whisper adiantado ~1 s no gancho e com 'Sua' em 7,16 s dentro da pausa de 3,7 s; voz real começa em 1,50 s e 'Sua boca' em 10,30 s com o sopro do S).",
+    "manter nos sopros de S/F antes da voz depois de pausa: Sua 10,25, Se sente 21,48, formas 42,2, frasco 47,68, separado 57,6, Sem falar 60,65, Foi 66,15, selecionados 73,08, super 81,5, Se o link 84,12.",
+    "'Aproveite!' (89,1-89,9 s) depois de 'confere o preço disponível' não está na copy, mas é fala real e alta (energia), não tomada errada: mantido como fim do CTA.",
+    "Seta: o gatilho automático pegava 'frase > 4 s' antes de 'link' (67,9 s do final); fixada em 84,15 s do bruto, início de 'Se o link aparecer aqui embaixo'.",
+    "Produto 'sem fundo': ela não mostra o frasco em nenhum quadro (aponta com o dedo vazio em 'isso aqui'). O montar-ads achata PNG transparente, então o final do montar vai para out/li-0412-01-final-base.mp4 e o frasco recortado (covitta-magnesio-sem-fundo.png do le-0212-ad01, da foto .painel/mcf/ref/covitta-magnesio.jpg) é sobreposto com alfa por out/li-0412-01-sobrepor.py em 34,86-41,33 s do bruto ('isso aqui, ó, o Magnésio 3 em 1 da Covitta ... rotina') e do CTA (84,15 s) ao fim, caixa [790,40,259,460] no canto de cima à direita (a caixa maior do le tampava o cabelo/óculos dela).",
+    "Ela aponta com o dedo (pedido 'não é para apontar'): gravação, sem como corrigir na edição.",
+    "Usuário (05/12): fotos do gancho ficam junto de cada frase, como na ref (não 3 s cada)."
+  ],
+  "_pendenciasUsuario": [],
+  "semLegenda": true,
+  "headline": null,
+  "legenda": "meio",
+  "estiloLegenda": "vermelho",
+  "cortar": [],
+  "manter": [
+    [
+      10.25,
+      10.75
+    ],
+    [
+      21.48,
+      21.65
+    ],
+    [
+      42.2,
+      42.6
+    ],
+    [
+      47.68,
+      48.05
+    ],
+    [
+      57.6,
+      57.9
+    ],
+    [
+      60.65,
+      60.8
+    ],
+    [
+      66.15,
+      66.32
+    ],
+    [
+      73.08,
+      73.22
+    ],
+    [
+      81.5,
+      81.75
+    ],
+    [
+      84.12,
+      84.3
+    ]
+  ],
+  "split": [],
+  "fotos": [
+    {
+      "de": 1.45,
+      "ate": 2.85,
+      "img": "public/projetos/li-0412-01/foto1-calcinha.png",
+      "modo": "canto",
+      "box": [
+        474,
+        83,
+        583,
+        364
+      ]
+    },
+    {
+      "de": 2.85,
+      "ate": 4.62,
+      "img": "public/projetos/li-0412-01/foto2-olheira.png",
+      "modo": "canto",
+      "box": [
+        71,
+        60,
+        426,
+        309
+      ]
+    },
+    {
+      "de": 4.62,
+      "ate": 7.4,
+      "img": "public/projetos/li-0412-01/foto3-ombro.png",
+      "modo": "canto",
+      "box": [
+        561,
+        1238,
+        446,
+        351
+      ]
+    }
+  ],
+  "produto": [],
+  "semRegravacao": true,
+  "seta": 84.15
+}

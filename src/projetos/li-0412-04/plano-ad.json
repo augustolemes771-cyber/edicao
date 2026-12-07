@@ -1,0 +1,122 @@
+{
+  "_roteiro": "Lívia: 04/12 AD 04 - Creatina Soufit (não mostra o produto: só um copo de vidro com água e creatina -> B-roll do produto SEM FUNDO no canto de cima à direita na frase 'E tomar essa creatina... olha só' e do CTA até o fim); sem headline, sem legenda; 4 fotos do roteiro (pochete, olheira, estresse, ansiedade) por 2 s cada, em seguida, na parte superior sem tapar o rosto; seta do CTA até o fim.",
+  "_copy": "Pochete marcando, olheira, estresse, ansiedade, fora aquela falta de energia para a semana toda, né? Tudo isso nesse copo com água vai te dar uma boa equilibrada. E além de ajudar com o relaxamento, ele também acalma o seu sistema nervoso depois do treino. E o sistema nervoso acelerado te dá insônia, estresse, “só coisa boa”. Fora que quando você tá nesse modo alerta o dia inteiro, nada no seu corpo parece funcionar. Com a L-teanina eu fico focada no treino, sem aquela aceleração do café. E a creatina monohidratada deixa o glúteo e o braço mais cheios e a última série mais possível. É por isso que lá na gringa a mulherada já usa. E tomar essa creatina melhorou até o meu treino, olha só! Sério, amiga, é só benefício! Eu vou deixar o link desse daqui direto da Soufit, que tá numa mega oferta relâmpago. Clica no link aqui abaixo e já aproveita pra pegar o seu com frete grátis, antes que o estoque acabe!",
+  "semLegenda": true,
+  "headline": null,
+  "cortar": [],
+  "fotos": [
+    {
+      "de": 0,
+      "ate": 3.45,
+      "img": "public/projetos/li-0412-04/foto1.png",
+      "modo": "canto",
+      "box": [
+        793,
+        40,
+        247,
+        260
+      ]
+    },
+    {
+      "de": 3.45,
+      "ate": 5.75,
+      "img": "public/projetos/li-0412-04/foto2.png",
+      "modo": "canto",
+      "box": [
+        680,
+        40,
+        360,
+        169
+      ]
+    },
+    {
+      "de": 5.75,
+      "ate": 8.25,
+      "img": "public/projetos/li-0412-04/foto3.png",
+      "modo": "canto",
+      "box": [
+        680,
+        40,
+        360,
+        225
+      ]
+    },
+    {
+      "de": 8.25,
+      "ate": 10.45,
+      "img": "public/projetos/li-0412-04/foto4.png",
+      "modo": "canto",
+      "box": [
+        700,
+        40,
+        340,
+        261
+      ]
+    }
+  ],
+  "produto": [],
+  "_avisos": [
+    "Uma tomada só: ads-literal achou só 'sistema nervoso depois do treino. E o sistema nervoso' (14,7-18,0 s), que é anáfora da copy: fica. Nenhum corte de tomada.",
+    "manter no P de 'Pochete' (0,62-0,95 s: estouro do P em 0,71 s; o 1º render começava em 0,78 s e o portão avisou onset cortado) e nas pausas antes/depois de consoantes sopradas medidas pela energia 4-12 kHz (fora 5,73; sistema 14,75; só 20,60; Fora 22,72; funcionar; sério 47,63; frete 58,25; S final de estresse 4,3 e de cheios 37,6; 'mais cheios' 36,45-36,95; 'no meu treino' 29,4-29,85; 'Soufit, que tá' 52,72-53,18) para o corte de pausas não comer o sopro inicial (lição do verificador 04/12).",
+    "Fotos: as 4 capturas do roteiro (barriga/pochete, olheira, estresse, ansiedade) são as mesmas do lo-0212-3 (mesmos links do Drive; copiadas de public/projetos/lo-0212-3/foto1-4.png). 2 s cada no FINAL, em seguida, a partir de 'Pochete' (0-8 s do final), no canto de cima à direita como na ref ssstik.io_1796257122363, acima da cabeça: não tampam o rosto. Por seguir os '2 segundos' do roteiro, cada foto não cai exatamente na palavra dela (as 4 palavras são ditas em ~3 s).",
+    "Produto: a criadora NÃO mostra o produto (só o copo de vidro com água e o pó, conferido na folha do bruto): B-roll da Creatina Soufit SEM FUNDO (recorte da .painel/mcf/ref/creatina-soufit.png por flood fill, receita out/lo-0212-3-produto.py -> out/li-0412-04-produto.py) sobreposto com alfa DEPOIS do render (montar-ads achata PNG transparente; out/li-0412-04-sobrepor.py: final-base -> final), no canto de cima à direita, sem tela dividida, na frase 'E tomar essa creatina melhorou até o meu treino, olha só' (43,7-47,62 s do bruto) e do CTA 'Eu vou deixar o link' até o fim (49,75 s-fim).",
+    "Palavra 'pochete' fica: é a 1ª palavra da copy e o roteiro não manda mutar (regra 6 só quando o roteiro pede).",
+    "Marca: ela fala 'SoulFit' (Whisper) = Soufit; grafia corrigida pelo montar; B-roll da Creatina Soufit (regra 8).",
+    "Portão: AVISO audio-buraco (10 buracos de 0,03-0,09 s de silêncio digital, ex. 2,32/3,04/8,51/17,07/18,13 s do final) = emendas do montar em pausas, antes do início da palavra seguinte (o bruto não tem silêncio digital); a transcrição do final tem a copy inteira, nenhuma palavra comida. 'palavras mantidas sem áudio' do --so-cortes = tempos do Whisper em palavras curtas (o, a, E), todas dentro de trechos mantidos; o 'a' de 'E a última' (37,74 s) é falado junto em 37,98 s."
+  ],
+  "_pendenciasUsuario": [],
+  "manter": [
+    [
+      0.62,
+      0.95
+    ],
+    [
+      4.28,
+      4.42
+    ],
+    [
+      5.7,
+      5.9
+    ],
+    [
+      14.73,
+      15.05
+    ],
+    [
+      20.57,
+      20.72
+    ],
+    [
+      22.69,
+      22.83
+    ],
+    [
+      26.78,
+      26.9
+    ],
+    [
+      29.4,
+      29.85
+    ],
+    [
+      36.45,
+      36.95
+    ],
+    [
+      37.5,
+      37.74
+    ],
+    [
+      47.6,
+      47.78
+    ],
+    [
+      52.72,
+      53.18
+    ],
+    [
+      58.22,
+      58.38
+    ]
+  ]
+}

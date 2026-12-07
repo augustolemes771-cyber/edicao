@@ -1,0 +1,100 @@
+{
+ "_roteiro": "Lívia: 04/12 AD 05 - Alivo Life (não mostra o produto: B-roll do produto SEM FUNDO no canto de cima à direita na 1ª menção 'Foi aí que eu descobri esse aqui ó, o Alivo Life...' e do CTA 'Mas se o link...' ao fim, sobreposto com alfa depois do render); sem headline, sem legenda; piii em 'veneno'; tela dividida nos primeiros ~5 s com o clipe de cima da ref ssstik.io_1796321982381 (ilustrações em fundo verde, sem a tarja de texto); seta até o fim",
+ "_copy": "O maior veneno para quem sente dor no joelho, na coluna ou nas articulações em geral é algo muito mais profundo. Então, se você tem dificuldade para subir uma escada, a coluna trava para pegar alguma coisa no chão ou as suas articulações já não estão como antes, presta muita atenção nisso daqui. Primeiro, saiba que isso não é normal e no fundo você até sabe disso. E eu sei disso porque o meu pai lidou com tudo isso por muito tempo e parecia que nada realmente ajudava ele de verdade. Ele vivia reclamando da dor no joelho, na coluna, no tornozelo, até nos dedos das mãos e dos pés. Então eu vi o quanto isso atrapalhava o dia a dia dele. Preocupada com essa situação e pesquisando mais a fundo, eu descobri algo muito interessante: Com o tempo e a idade, o nosso corpo vai perdendo a capacidade de absorver vitaminas e minerais essenciais para a saúde óssea e muscular. E esses nutrientes são, por exemplo, o colágeno, que é um dos grandes nomes na manutenção do corpo. O magnésio, que é bem conhecido e auxilia no funcionamento muscular e neuromuscular, além de participar da formação dos ossos e dos dentes. Ou seja, nutrientes que atuam de forma complementar para te ajudar a manter a mobilidade no dia a dia, na hora de subir uma escada, se abaixar e se levantar. Só que depois que eu vi que comprar cada nutriente desses separado estava fazendo o meu pai gastar muito dinheiro, e ainda complicava a rotina dele, porque ele tinha que tomar várias cápsulas todos os dias. Foi aí que eu descobri esse daqui, o Alivo Life da Life in, e eu comprei para o meu pai porque aqui dentro vêm os nutrientes essenciais que eu acabei de falar. É uma fórmula exclusiva, sai muito mais barato, e são cápsulas de fácil ingestão: basta tomar depois do café da manhã e só. Só que como a demanda é gigante, o estoque já está quase esgotando. Mas se o link ainda estiver aparecendo aqui embaixo, quer dizer que ainda tem, e você pode garantir o seu pote. Mas não deixa para depois, até porque o seu corpo vai te agradecer.",
+ "_avisos": [
+  "'O maior veneno' retemporizado pela energia/whisper-janela (o Whisper punha 'O' em 0,06 s sobre estalos e 'veneno' em 1,80-2,90; a fala real começa em 1,80). Veneno medido em 2,32-2,93 s do bruto (3 núcleos de vogal ve-ne-no 2,37/2,60/2,82; mudo em 2,27 comia o fim de 'maior' -> 'mais'): mudosBruto + piii.wav (1 kHz, 0,61 s, gerado com ffmpeg). cortar [0, 1.74] = estalos antes da fala; manter [1.77, 2.0] protege o 'O'.",
+  "Tela dividida dos primeiros ~5 s (pedido 'nos primeiros 5 segundos repita o vídeo da parte de cima da ref'): clipe de cima da ref ssstik.io_1796321982381 (ref 0,033-5,63 s, do 1º quadro do clipe até o corte para a apresentadora; sem o quadro 0 e sem o último quadro escurecido da transição), crop 576x400 só das ilustrações (sem a tarja 'O maior VENENO...'), esticado 2,4% para cobrir o split (bruto 0-7,40 = final 0-5,1 s, até 'articulações em geral'); mudo (na ref é coberto pela narração), mudoOk.",
+  "Tomadas erradas achadas na transcrição do 1º final (o ads-literal não viu; o Whisper do bruto engoliu as duas e estava ~1 s adiantado): 'Eu sei...' 24,33-25,00 s (recomeça 'eu sei disso porque' em 25,88) e 'Só como...' 120,16-121,12 s (recomeça 'só que como a demanda' em 121,76). Medidas pela energia + whisper-janela isolada; palavras da tomada errada acrescentadas no transcricao.json e as da boa retemporizadas (backup transcricao-antes-retempo.json); cortar [24.28, 25.84] e [119.84, 121.70].",
+  "Produto: a Lívia não mostra o Alivo Life (mãos vazias em 'esse aqui ó'; folha a cada 3 s + 99-107 s a cada 0,5 s). B-roll SEM FUNDO: alivo-life-sem-fundo.png (o mesmo recorte do lo-0212-5, de .painel/mcf/ref/alivo-life.png), 230x428 em x820 y40 (canto de cima à direita), composto com alfa DEPOIS do render (o montar-ads achata PNG transparente): out/li-0412-05-final-base.mp4 -> out/li-0412-05-sobrepor.py -> out/li-0412-05-final.mp4. Janelas: 'Foi aí que eu descobri esse aqui ó, o Alivo Life... acabei de falar' (bruto 98,55-110,50) e do CTA 'Mas se o link...' (bruto 125,60) ao fim.",
+  "'Palavras mantidas sem áudio' do --so-cortes = Whisper do bruto adiantado 0,3-1 s em vários trechos (sem legenda, não retemporizei tudo); a copy inteira confere na transcrição do final.",
+  "Verificador (1ª entrega): o corte de pausas comia 'desse' (90,20-90,46), 'e' (114,48-114,80), 'do' (118,28-118,52) e 'e' (130,55-130,90): protegidos com manter. Rabo: manter [136.30, 137.15] para deixar ~0,5 s de silêncio depois de 'agradecer'. Janelas do produto agora encaixadas nas bordas dos trechos (sobrepor.py ajusta sozinho)."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "copy-nao-gravada",
+   "pediu": "'o nosso corpo vai perdendo a capacidade de absorver vitaminas e minerais'",
+   "temos": "ela diz 'perdendo a capacidade e minerais essenciais' (bruto 52,4-53,1), sem 'de absorver vitaminas'",
+   "fez": "mantido como gravado",
+   "pergunta": "Aceita assim ou ela regrava a frase? [aceitar] [regravar]",
+   "bloqueia": false
+  },
+  {
+   "tipo": "copy-nao-gravada",
+   "pediu": "'sai muito mais barato'",
+   "temos": "ela diz 'sai muito barato' (bruto ~113 s), sem 'mais'",
+   "fez": "mantido como gravado",
+   "pergunta": "Aceita assim ou ela regrava? [aceitar] [regravar]",
+   "bloqueia": false
+  }
+ ],
+ "semLegenda": true,
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "cortar": [
+  [
+   0,
+   1.74
+  ],
+  [
+   24.28,
+   25.84
+  ],
+  [
+   119.84,
+   121.7
+  ]
+ ],
+ "manter": [
+  [
+   1.77,
+   2.0
+  ],
+  [
+   90.2,
+   90.46
+  ],
+  [
+   114.48,
+   114.8
+  ],
+  [
+   118.28,
+   118.52
+  ],
+  [
+   130.55,
+   130.9
+  ],
+  [
+   136.3,
+   137.15
+  ]
+ ],
+ "split": [
+  {
+   "de": 0,
+   "ate": 7.4,
+   "video": "public/projetos/li-0412-05/ref-clipe-dores.mp4",
+   "inicio": 0,
+   "mudoOk": true
+  }
+ ],
+ "fotos": [],
+ "produto": [],
+ "mudosBruto": [
+  [
+   2.32,
+   2.93
+  ]
+ ],
+ "sons": [
+  {
+   "de": 2.32,
+   "arquivo": "public/projetos/li-0412-05/piii.wav",
+   "dur": 0.61,
+   "volume": 1.0
+  }
+ ],
+ "seta": 125.92
+}
