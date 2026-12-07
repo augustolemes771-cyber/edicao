@@ -3,7 +3,8 @@
  "_copy": "Para intestino preso, não é o Yakult, não é a farinha de aveia também, e muito menos o mamão, embora todos ajudem. Existe um ingrediente natural que quase ninguém usa, e ele pode ajudar a melhorar o intestino como você nunca viu. Imagine só, você acorda de manhã e seu intestino funciona sozinho, no horário certo, sem esforço, sem dor, sem aquele desconforto o dia inteiro, sem aquela sensação ruim que não passa nunca. Esse ingrediente é consumido há gerações em comunidades da Índia e do Mediterrâneo, justamente por pessoas que cuidam do intestino com fibra todos os dias. Ele estimula o movimento intestinal, alimenta as bactérias boas do intestino e amolece as fezes naturalmente, de forma suave. E serve tanto para quem sofre com intestino preguiçoso no dia a dia, quanto para quem passa dias sem conseguir ir ao banheiro. Por que funciona tão bem? Porque o Mounjarin Psyllium é feito com Psyllium, uma fibra solúvel que absorve água e forma um gel que empurra tudo pelo intestino. E ainda tem um bônus: ele dá aquela sensação de saciedade. E agora vem o melhor: você não precisa de nada caro nem complicado, é só tomar a cápsula todos os dias, com bastante água. Caso queira experimentar, aperte no link aqui abaixo e pegue o seu.",
  "_avisos": [
   "ads-literal: as 2 'REPETIÇÃO SUSPEITA' (33,92 'do intestino... boas do intestino'; 43,67 'para quem sofre... quanto para quem') são frases paralelas da própria copy, ditas uma vez cada: tomada única, nada cortado.",
-  "Produto: a Fernanda não mostra o Mounjarin Psyllium (folha a cada 3 s + 51-57 s a cada 0,67 s: só banana, faca e prato). B-roll .painel/mcf/ref/mounjarin-psyllium.webp em tela dividida. A marca só é citada em 51 s, por isso o 1º B-roll fica lá."
+  "Produto: a Fernanda não mostra o Mounjarin Psyllium (folha a cada 3 s + 51-57 s a cada 0,67 s: só banana, faca e prato). B-roll .painel/mcf/ref/mounjarin-psyllium.webp em tela dividida. A marca só é citada em 51 s, por isso o 1º B-roll fica lá.",
+  "Início: manter [0, 0.3] (1º render começava em 0,12 s, colado no ataque do 'Para' em ~0,13 s; portão avisou onset; agora o trecho começa em 0,02 s)."
  ],
  "_pendenciasUsuario": [],
  "semLegenda": true,
@@ -11,7 +12,7 @@
  "legenda": "meio",
  "estiloLegenda": "vermelho",
  "cortar": [],
- "manter": [],
+ "manter": [[0.0, 0.3]],
  "produto": [
   {"de": 51.15, "ate": 59.85, "img": ".painel/mcf/ref/mounjarin-psyllium.webp", "modo": "topo"},
   {"de": 72.05, "ate": 77.48, "img": ".painel/mcf/ref/mounjarin-psyllium.webp", "modo": "topo"}

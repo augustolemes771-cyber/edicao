@@ -7,10 +7,71 @@
  "estiloLegenda": "vermelho",
  "cortar": [],
  "fotos": [
-  {"de": 0, "ate": 2.6, "img": "public/projetos/v0212-ad04/foto1.png", "modo": "canto", "box": [793, 40, 247, 260]},
-  {"de": 2.6, "ate": 5.2, "img": "public/projetos/v0212-ad04/foto2.png", "modo": "canto", "box": [680, 40, 360, 169]},
-  {"de": 5.2, "ate": 7.8, "img": "public/projetos/v0212-ad04/foto3.png", "modo": "canto", "box": [680, 40, 360, 225]},
-  {"de": 7.8, "ate": 10.4, "img": "public/projetos/v0212-ad04/foto4.png", "modo": "canto", "box": [700, 40, 340, 261]}
+  {
+   "de": 0,
+   "ate": 2.75,
+   "img": "public/projetos/v0212-ad04/foto1.png",
+   "modo": "canto",
+   "box": [
+    793,
+    40,
+    247,
+    260
+   ]
+  },
+  {
+   "de": 2.75,
+   "ate": 5.317,
+   "img": "public/projetos/v0212-ad04/foto2.png",
+   "modo": "canto",
+   "box": [
+    680,
+    40,
+    360,
+    169
+   ]
+  },
+  {
+   "de": 5.317,
+   "ate": 7.517,
+   "img": "public/projetos/v0212-ad04/foto3.png",
+   "modo": "canto",
+   "box": [
+    680,
+    40,
+    360,
+    225
+   ]
+  },
+  {
+   "de": 7.517,
+   "ate": 9.883,
+   "img": "public/projetos/v0212-ad04/foto4.png",
+   "modo": "canto",
+   "box": [
+    700,
+    40,
+    340,
+    261
+   ]
+  }
  ],
- "produto": []
+ "produto": [],
+ "_avisos": [
+  "Fotos: as 4 capturas do roteiro (baixadas dos links; md5 iguais às do lo-0212-3: barriga/pochete, olheira, estresse, ansiedade) por 2 s cada no final, em seguida, a partir do início (final 0-2-4-6-8 s = bruto 0/2,75/5,32/7,52/9,88 pelos trechos), no canto de cima à direita como na ref ssstik.io_1796257122363, acima/ao lado da cabeça: não tampam o rosto (conferido na folha). Por seguir os '2 segundos' do roteiro, cada foto não cai exatamente na palavra dela (as 4 palavras são ditas em ~3,5 s).",
+  "Produto 'sem fundo': ela não mostra a embalagem (taça com bebida rosa e colher, folha do bruto a cada 2 s). B-roll da Creatina Soufit sem fundo (creatina-soufit-sem-fundo.png, o recorte do lo-0212-3 de .painel/mcf/ref/creatina-soufit.png) no canto de cima à direita, sem tela dividida, composto com alfa DEPOIS do render (o montar-ads achata PNG transparente): out/v0212-ad04-final-base.mp4 -> out/v0212-ad04-sobrepor.py -> out/v0212-ad04-final.mp4. Janela única de 'E tomar essa creatina melhorou até o meu treino, olha só' (bruto 40,45 s, onde o roteiro pede) ao fim (CTA, padrão regra 4): entre as duas há só 'Sério, amiga, é só benefício' (~2 s), então ficou contínuo em vez de piscar.",
+  "Palavra 'pochete' fica: a copy deste AD começa com 'Pochete marcando' e o roteiro não manda mutar (regra 6).",
+  "ads-literal: nenhuma repetição nem tomada engolida; uma tomada só.",
+  "A frase 'E o sistema nervoso acelerado te dá insônia, estresse, só coisa boa' (com as aspas com as mãos, item 5 do checklist) NÃO foi gravada: whisper-janela 12,9-19,2 s ouve '...acalma o seu sistema nervoso depois do treino. Fora que...' (pendência copy-nao-gravada)."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "copy-nao-gravada",
+   "pediu": "'E o sistema nervoso acelerado te dá insônia, estresse, “só coisa boa”' com aspas feitas com as mãos (ironia)",
+   "temos": "ela pula a frase: '...acalma o seu sistema nervoso depois do treino. Fora que quando você tá nesse modo alerta...' (bruto ~15-19 s)",
+   "fez": "mantido como gravado (sem a frase e sem as aspas)",
+   "pergunta": "Aceita assim ou ela regrava a frase com as aspas? [aceitar] [regravar]",
+   "bloqueia": false
+  }
+ ]
 }
