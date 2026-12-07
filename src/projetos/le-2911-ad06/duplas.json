@@ -1,6 +1,13 @@
 {
- "gancho": 26.67,
+ "gancho": 27.42,
  "resto": 47.27,
+ "saiEntra": {
+  "dur": 0.35,
+  "apos": 0.08,
+  "primeira": "tela",
+  "lado": "esquerda",
+  "px": 638
+ },
  "pares": [
   {
    "q": [
@@ -24,71 +31,67 @@
   {
    "q": [
     4.79,
-    8.24
+    8.49
    ],
    "falaQ": [
-    4.89,
-    8.09
+    5.14,
+    8.34
    ],
    "r": [
-    8.24,
-    10.18
+    8.49,
+    10.43
    ],
    "falaR": [
-    8.44,
-    10.03
+    8.69,
+    10.28
    ],
-   "lento": 4.66
+   "lento": 4.48
   },
   {
    "q": [
-    10.18,
-    15.93
+    10.43,
+    16.43
    ],
    "falaQ": [
-    10.28,
-    15.78
+    10.78,
+    16.28
    ],
    "r": [
-    15.93,
-    18.67
+    16.43,
+    19.17
    ],
    "falaR": [
-    16.65,
-    18.52
+    17.15,
+    19.02
    ],
-   "lento": 5.95
+   "lento": 6.0
   },
   {
    "q": [
-    18.67,
-    23.85
+    19.17,
+    24.6
    ],
    "falaQ": [
-    18.77,
-    23.7
+    19.52,
+    24.45
    ],
    "r": [
-    23.85,
-    26.67
+    24.6,
+    27.42
    ],
    "falaR": [
-    24.58,
-    26.52
+    25.33,
+    27.27
    ],
-   "lento": 5.79
+   "lento": 4.86
   }
  ],
  "suave": true,
  "avisos": [
   "AVISAR O USUÁRIO: par 1, quem responde em câmera lenta 3.76x (passa de 1,85x): a criadora não gravou a espera (0.82 s gravados para 2.96 s de fala da outra)",
-  "AVISAR O USUÁRIO: par 1, quem pergunta em câmera lenta 3.41x (passa de 1,85x): a criadora não gravou a espera (0.57 s gravados para 1.83 s de fala da outra)",
-  "AVISAR O USUÁRIO: par 2, quem responde em câmera lenta 4.17x (passa de 1,85x): a criadora não gravou a espera (0.86 s gravados para 3.45 s de fala da outra)",
-  "AVISAR O USUÁRIO: par 2, quem pergunta em câmera lenta 4.66x (passa de 1,85x): a criadora não gravou a espera (0.45 s gravados para 1.94 s de fala da outra)",
-  "AVISAR O USUÁRIO: par 3, quem responde em câmera lenta 5.95x (passa de 1,85x): a criadora não gravou a espera (1.00 s gravados para 5.75 s de fala da outra)",
-  "AVISAR O USUÁRIO: par 3, quem pergunta em câmera lenta 5.30x (passa de 1,85x): a criadora não gravou a espera (0.55 s gravados para 2.74 s de fala da outra)",
-  "AVISAR O USUÁRIO: par 4, quem responde em câmera lenta 4.64x (passa de 1,85x): a criadora não gravou a espera (1.15 s gravados para 5.18 s de fala da outra)",
-  "AVISAR O USUÁRIO: par 4, quem pergunta em câmera lenta 5.79x (passa de 1,85x): a criadora não gravou a espera (0.52 s gravados para 2.82 s de fala da outra)"
+  "AVISAR O USUÁRIO: par 2, quem responde em câmera lenta 4.48x (passa de 1,85x): a criadora não gravou a espera (0.86 s gravados para 3.70 s de fala da outra)",
+  "AVISAR O USUÁRIO: par 3, quem responde em câmera lenta 6.00x (passa de 1,85x): a criadora não gravou a espera (1.00 s gravados para 6.00 s de fala da outra)",
+  "AVISAR O USUÁRIO: par 4, quem responde em câmera lenta 4.86x (passa de 1,85x): a criadora não gravou a espera (1.15 s gravados para 5.43 s de fala da outra)"
  ],
  "congelado": [],
  "permitido": {}
