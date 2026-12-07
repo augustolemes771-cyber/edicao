@@ -4,7 +4,7 @@
  "_avisos": [
   "Tela dividida: na ref o apresentador fica em cima e os clipes de esqueleto (IA) embaixo; aqui o clipe vai na metade de cima (padrão do motor) e a criadora embaixo, como 'diferente na edição para cada creator'. Usei só os clipes de esqueleto que casam com a copy dela; os insertos da ref sobre intestino/estudos/fibras não entram (a copy da Soufit não fala disso). Os números '50%/40%...' que a ref escreve em cima não entram (roteiro não pede; regra 1).",
   "Tomada errada cortada: 'Foi o que uma amiga minha me iniciou.' (72,45-75,20 s no bruto, medido pela energia: fala 72,52-74,38, silêncio até 75,26), fica 'Foi o que uma amiga minha me indicou.'. A transcrição está ~1-1,8 s adiantada entre 60 e 80 s (whisper-janela), por isso os tempos do corte e do B-roll foram tirados da energia/whisper-janela.",
-  "'E aí' no fim (123,64-124,19 s) é alucinação do Whisper no silêncio (whisper-janela 121,5-125,5 não ouve): cortado."
+  "'E aí' no fim (123,64-124,19 s) é alucinação do Whisper no silêncio (whisper-janela 121,5-125,5 não ouve; só um sopro de 123,64-123,80): corte a partir de 123,84 s, deixando o sopro como rabo para o 'Soufit' não acabar seco."
  ],
  "_pendenciasUsuario": [],
  "semLegenda": true,
@@ -14,7 +14,7 @@
    75.2
   ],
   [
-   123.7,
+   123.84,
    124.72
   ]
  ],

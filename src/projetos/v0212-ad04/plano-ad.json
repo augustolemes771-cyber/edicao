@@ -64,7 +64,7 @@
   "ads-literal: nenhuma repetição nem tomada engolida; uma tomada só.",
   "A frase 'E o sistema nervoso acelerado te dá insônia, estresse, só coisa boa' (com as aspas com as mãos, item 5 do checklist) NÃO foi gravada: whisper-janela 12,9-19,2 s ouve '...acalma o seu sistema nervoso depois do treino. Fora que...' (pendência copy-nao-gravada).",
   "Portão (1º render): REPROVA foto-tampa-rosto em foto2 (olheira) = falso positivo: o YuNet detectava os OLHOS DA FOTO (caixa 360x169) como o maior rosto do quadro; o rosto da Vanessa estava livre (stills 1,0/2,5/3,5 s). Corrigido reduzindo a foto2 para 260x122 (teste offline: com <= 300 px o maior rosto volta a ser o dela).",
-  "Verificador: o final começava no meio do P de 'Pochete' (trecho em 0,57 s; explosão do P em ~0,547 s): manter [0.50, 0.60] para o 1º trecho começar em ~0,50 s."
+  "Verificador: o final começava no meio do P de 'Pochete' (trecho em 0,57 s; explosão do P em ~0,547 s): manter [0.48, 0.60] para o 1º trecho começar em ~0,50 s."
  ],
  "_pendenciasUsuario": [
   {
@@ -78,7 +78,7 @@
  ],
  "manter": [
   [
-   0.5,
+   0.48,
    0.6
   ]
  ]
