@@ -1,0 +1,59 @@
+{
+ "deslocamento": 7.1000000000000005,
+ "gancho_clipe_orig": [
+  3.3,
+  10.4
+ ],
+ "gancho_fala_bruto_novo": [
+  0.25,
+  6.75
+ ],
+ "itens": [
+  {
+   "texto": "Vitamina B6.",
+   "fala_bruto_novo": [
+    19.09,
+    20.35
+   ],
+   "fala_bruto_orig": [
+    11.99,
+    13.25
+   ]
+  },
+  {
+   "texto": "Vitamina B9.",
+   "fala_bruto_novo": [
+    44.67,
+    45.85
+   ],
+   "fala_bruto_orig": [
+    37.57,
+    38.75
+   ]
+  },
+  {
+   "texto": "Vitamina B7.",
+   "fala_bruto_novo": [
+    68.32,
+    69.6
+   ],
+   "fala_bruto_orig": [
+    61.22,
+    62.5
+   ]
+  },
+  {
+   "texto": "Vitamina B12.",
+   "fala_bruto_novo": [
+    90.96,
+    92.2
+   ],
+   "fala_bruto_orig": [
+    83.86,
+    85.1
+   ]
+  }
+ ],
+ "audio_start_orig": 0.055011,
+ "dur_novo": 177.566667
+}
