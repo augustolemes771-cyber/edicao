@@ -5,21 +5,41 @@
   "Tomada errada 16.6-23.15 s: 'Começa pelo menos...' (recomeça em 23.17 'Começa pelo que tem mais ciência por trás'); cortada junto com a pausa em que ela mexe o copo.",
   "Tomada errada 52.0-60.30 s: 'É assim que eu vou cuidando ... tomando isso aqui uma vez por dia, sem fórmula complicada' (repetida inteira em 60.33 e continuada até 'gosto de giz'); fica a última.",
   "TOMADA ENGOLIDA 65-75 s do ads-literal é falso alarme: o literal espalhou 'Mas ó, a soldier está aqui' no silêncio 71.45-75.79 (ela bebe o copo); whisper-janela 63.5-72 e 75.6-80 confirmam uma fala só. Silêncio cortado explicitamente.",
-  "Pote da Soldiers não aparece em nenhum quadro do bruto (só scoop e copo): B-roll com creatina-soldiers.jpg."
+  "Pote da Soldiers não aparece em nenhum quadro do bruto (só scoop e copo): B-roll com creatina-soldiers.jpg.",
+  "Transcrição deste bruto vinha adiantada 0,3-1,0 s (5 s no trecho da tomada errada): retemporizada por âncoras de energia (início de cada frase depois de silêncio) com interpolação, e 'Falta de memória ... creatina' palavra a palavra. Original guardado em transcricao-whisper-semvad.json; nenhuma palavra apagada. (O VAD foi testado e não melhorou: pôs 'Mas ó' em 71,39 s.)"
  ],
  "split": [],
  "fotos": [],
  "produto": [
-  {"de": 25.72, "ate": 30.85, "img": "public/projetos/la-2811-ad03/creatina-soldiers.jpg", "modo": "topo"},
-  {"de": 75.79, "ate": 91.76, "img": "public/projetos/la-2811-ad03/creatina-soldiers.jpg", "modo": "topo"}
+  {
+   "de": 25.72,
+   "ate": 30.85,
+   "img": "public/projetos/la-2811-ad03/creatina-soldiers.jpg",
+   "modo": "topo"
+  },
+  {
+   "de": 75.79,
+   "ate": 91.76,
+   "img": "public/projetos/la-2811-ad03/creatina-soldiers.jpg",
+   "modo": "topo"
+  }
  ],
  "headline": null,
  "legenda": "meio",
  "estiloLegenda": "vermelho",
  "cortar": [
-  [16.6, 23.15],
-  [52.0, 60.3],
-  [71.5, 75.75]
+  [
+   16.6,
+   23.15
+  ],
+  [
+   52.0,
+   60.3
+  ],
+  [
+   71.5,
+   75.75
+  ]
  ],
  "manter": [],
  "_pendenciasUsuario": []
