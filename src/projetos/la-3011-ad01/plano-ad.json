@@ -4,13 +4,14 @@
  "_avisos": [
   "Suspeitas do ads-literal são falsas: 'E se você adiciona...' é a anáfora da copy e 'aqui embaixo' aparece 2x no CTA. Nenhuma tomada errada.",
   "Clipes da ref com crop da borda do clipe (y=610; intestino y=593) como no v3011-ad01 corrigido em 02/12: sem a tarja de headline da ref e sem o corpo do apresentador. Cada split termina antes do fim do clipe na ref (cortes medidos por cena: 5,37 / 10,87 / 39,0 / 77,73 s).",
-  "'Diferente na edição para cada creator': clipes da própria ref, nas mesmas frases que a ref, como no v3011-ad01; a Larissa grava com copo e pote na mesa, então o vídeo dela já difere."
+  "'Diferente na edição para cada creator': clipes da própria ref, nas mesmas frases que a ref, como no v3011-ad01; a Larissa grava com copo e pote na mesa, então o vídeo dela já difere.",
+  "Verificador (07/12): o quadro 149 (4,967 s) do final mostrava o clipe seguinte da ref (copo com o apresentador); split 1 encurtado para ate 5,74 (acaba antes do corte da ref em 5,37 s, que no final cai em ~4,95 s porque o clipe roda junto com o 1,1x). Bordas dos splits 2-4 conferidas quadro a quadro: limpas."
  ],
  "_pendenciasUsuario": [],
  "split": [
   {
    "de": 0.0,
-   "ate": 5.85,
+   "ate": 5.74,
    "video": "public/projetos/la-3011-ad01/ref-1795872260471.mp4",
    "inicio": 0.0,
    "crop": "576:414:0:610",
