@@ -27,7 +27,16 @@
   "Produto: ela NÃO mostra o produto (só um conta-gotas com algodão no início e perto do rosto em ~39 s, sem embalagem nem rótulo; nenhum frasco Zencial nos quadros) -> B-roll 'sem fundo' do Zencial EnvySkin GHK-Cu (foto da Amazon B0H6NBYVQB; não há foto em .painel/mcf/ref nem no Drive PRODUTOS) recortado do fundo branco e composto sobre a mediana do próprio bruto (script out/lo-0212-6-produto.py, mesmo método do lo-0212-4r), pequeno no canto de cima à direita, acima da cabeça, na fala 'É o Zencial com GHK-CU... ácido hialurônico' e do CTA ('Então, eu vou deixar o link') até o fim.",
   "Copy: ela diz 'Ele não é muito leve não, tá?' segundo o Whisper (2 janelas) onde a copy diz 'Ele é muito leve' - provável 'Ele, nossa, é muito leve' ou erro do Whisper; mantido como gravado. Começa com 'Olha, vou te falar por experiência própria' (sem 'agora') e termina com 'Aproveita!' extra: mantidos."
  ],
- "_pendenciasUsuario": [],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "copy-nao-gravada",
+   "pediu": "'Ele é muito leve, não fica pegajoso'",
+   "temos": "ela diz 'Ele não é muito leve não, tá?' (Whisper 7x; fala contínua 62,12-63,3 s do bruto); não há outra tomada",
+   "fez": "final de 04/12 aprovado no portão e no verificador, mantido como gravado; segurado na entrega de 04/12 esperando esta resposta",
+   "pergunta": "Lorena 02.12 6: entrego como foi gravado ou corto os dois 'não' (bruto 62,13-62,34 e 63,02-63,30 s; a emenda pode ficar perceptível)? [entregar como gravado] [cortar os dois 'não' e remontar]",
+   "bloqueia": true
+  }
+ ],
  "produto": [
   {
    "de": 51.6,

@@ -1,0 +1,48 @@
+{
+ "_roteiro": "Larissa: 28/11 AD 05 - Mounjarin Psyllium (não mostra o produto, só uma cápsula amarela solta: B-roll do produto em tela dividida (produto topo) em 'essa cápsula aqui, ó' e de 'esse camaradinha aqui' ao fim); sem headline; tela dividida igual da ref ssstik 1795809962622 (clipe da dor de barriga que fica em cima na ref de 0 a ~3 s, recortado sem a tarja de texto e sem o apresentador) na frase do gancho; piii em 'vilão'; seta até o fim",
+ "_copy": "O maior vilão de quem vive com o intestino preso não é pão e não é leite. Na verdade, nem é só aquilo que você come. E eu vou te mostrar como ir ao banheiro de forma regular. Não é querendo ser rude, mas se você vai pouco ao banheiro, seu intestino pode estar sobrecarregado. Mas não se sinta mal, porque eu também já fui assim. Eu fazia tudo certo, bebia água, comia mamão, treinava, mas nada resolvia. E quando saía, eram aquelas bolinhas de cabrito, ó. Eu também já tinha tentado laxante, mas me dava uma diarreia danada. E eu ficava bem incomodado e pra piorar, eu vivia com fome fora de hora, beliscando o dia inteiro. Mas o que me ajudou foi uma profissional da saúde que me explicou que a maioria dos brasileiros não consome a quantidade de fibras que o corpo precisa, e nem sabe disso. E ultraprocessados, correria e maus hábitos só pioram a situação. É exatamente por isso que tanta gente não consegue ter regularidade no banheiro. E o que me ajudou foi essa cápsula aqui, ó. Ela é de Psyllium, uma fibra de origem vegetal que absorve água e forma um gel aqui dentro. Esse gel ajuda o intestino a funcionar com regularidade e ainda dá aquela sensação de saciedade. Basta tomar as cápsulas como está no rótulo, com um copo d'água, ó, e colocar isso na sua rotina todos os dias. Nos primeiros dias eu já senti a diferença. Me senti até mais leve, né? Então, se você sente que seu intestino não anda regular, eu recomendo você testar esse camaradinha aqui. Esse aqui é o Mounjarin Psyllium, da Etron, produto nacional e livre de glúten, lactose e corantes artificiais. Mas já aviso: como ele tá com um ótimo preço, tá esgotando muito rápido. Então, se você der sorte, vai aparecer um link aqui embaixo. Se tiver aparecendo pra você, clica e já dá uma olhada pra finalizar, porque se não aparecer, é porque já esgotou.",
+ "_avisos": [
+  "piii: 'vilão' medido no bruto pela energia (150-3500 Hz) em 0,60-1,24 s (pausa 0,52-0,60 depois de 'maior', vale 1,20-1,26 antes de 'de'); piii.wav próprio de 0,62 s (1 kHz, -18 dB médio).",
+  "Suspeitas do ads-literal são falsas: 'não é o pão, não é o leite' é a anáfora da copy; 'ao banheiro' aparece 2x na copy (10,7 e 16,6 s). Nenhuma tomada errada no bruto.",
+  "'Tchau, tchau' (126,5-129 s) é alucinação do Whisper no silêncio final (energia ~42 dB, ruído): cortado."
+ ],
+ "_pendenciasUsuario": [],
+ "cortar": [[126.75, 129.0]],
+ "split": [
+  {
+   "de": 0,
+   "ate": 3.65,
+   "video": "public/projetos/la-2811-ad05/ref-1795809962622.mp4",
+   "inicio": 0,
+   "crop": "576:215:0:0",
+   "mudoOk": true
+  }
+ ],
+ "fotos": [],
+ "produto": [
+  {
+   "de": 67.0,
+   "ate": 75.2,
+   "img": ".painel/mcf/ref/mounjarin-psyllium.webp",
+   "modo": "topo"
+  },
+  {
+   "de": 99.55,
+   "ate": 129.0,
+   "img": ".painel/mcf/ref/mounjarin-psyllium.webp",
+   "modo": "topo"
+  }
+ ],
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "mudosBruto": [[0.60, 1.24]],
+ "sons": [
+  {
+   "de": 0.60,
+   "arquivo": "public/projetos/la-2811-ad05/piii.wav",
+   "dur": 0.62,
+   "volume": 1.0
+  }
+ ]
+}
