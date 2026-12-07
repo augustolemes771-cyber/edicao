@@ -1,0 +1,29 @@
+{
+ "_roteiro": "Fernanda: 29/11 AD 04 - Mounjarin Psyllium da Etron (não mostra o produto: B-roll em tela dividida na 1ª menção 'E esse psyllium da Etron... não tem gosto de nada' e do CTA 'Confere nesse link' ao fim); sem legenda e sem headline; seta até o fim",
+ "_copy": "O segredo para ir ao banheiro todos os dias não é isso aqui. O mamão ajuda, não vou mentir, mas tem algo melhor. Eu tô falando do psyllium, uma fibra que alimenta as bactérias boas que ficam dentro do nosso intestino e ajuda ele a funcionar todos os dias, reguladinho. E esse Psyllium da Etron tem tudo que você precisa, pois… é a fibra do psyllium numa cápsula que não tem gosto de nada. Você toma junto com a sua refeição, com um copo de água, sem misturar nada em nada, e se beneficia de tudo que essa fibra boa faz pra gente. Inclusive, ajudar quando o intestino tá travado. Confere aqui nesse link abaixo por quanto tá saindo pra você, porque eu já garanti o meu do resto do ano. Eu tenho certeza que depois que você começar a tomar essas cápsulas, o seu intestino vai agradecer.",
+ "_avisos": [
+  "ads-literal: 0 repetições, tomada única; nada cortado.",
+  "Marca: a copy diz 'Psyllium da Etron' = Mounjarin Psyllium (Etron), como a pasta; foto .painel/mcf/ref/mounjarin-psyllium.webp (rótulo etron Mounjarin Psyllium, mesma do fe-1611-ad02).",
+  "Produto: a Fernanda não mostra o produto nem o mamão (folha a cada 3 s + 17-21 s a cada 0,5 s: mãos vazias). B-roll em tela dividida."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "Criadora começa o vídeo com mamão em mãos igual ao da ref ('não é isso aqui')",
+   "temos": "ela grava sem o mamão (mãos vazias em 'não é só comer mamão')",
+   "fez": "mantido como gravado, sem B-roll de mamão (o roteiro não pede ao editor)",
+   "pergunta": "Aceita sem o mamão ou ela regrava o começo com o mamão em mãos? [aceitar] [regravar]",
+   "bloqueia": false
+  }
+ ],
+ "semLegenda": true,
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "cortar": [],
+ "manter": [],
+ "produto": [
+  {"de": 17.5, "ate": 24.9, "img": ".painel/mcf/ref/mounjarin-psyllium.webp", "modo": "topo"},
+  {"de": 37.1, "ate": 49.5, "img": ".painel/mcf/ref/mounjarin-psyllium.webp", "modo": "topo"}
+ ]
+}

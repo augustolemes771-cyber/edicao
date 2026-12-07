@@ -1,0 +1,20 @@
+{
+ "_roteiro": "Lorena: 05/12 arquivo '05.12 3' = AD 03 - Super Fibras Soufit (não mostra o produto: segura uma caneta/seringa no começo, nenhum pote nos quadros -> B-roll do produto SEM FUNDO, flutuando no canto de cima à direita, sem tela dividida, em 'a Soufit lançou o Super Fibras... 13 calorias por porção' e do CTA 'Olha, eu vou deixar o link' até o fim); sem headline e sem legenda; seta do CTA até o fim.",
+ "_copy": "Se você tá usando isso aqui toda semana e só tá indo ao banheiro uma vez ou outra, isso aqui tá saindo no ralo do chuveiro. Tá flácido aqui, aqui tbm e você tá frustrada igual eu estava? Bom, escuta isso que eu vou te falar. Eu não sabia que precisava ter fibras, magnésio, L-glutamina e cúrcuma na minha rotina. E em vez de comprar tudo separado e ficar com um monte de pó e cápsula diferente, a Soufit lançou o Super Fibras, que tem tudo isso num pote só, com apenas 13 calorias por porção. É sem lactose, sem glúten, e o sabor é gostoso de verdade, não tô brincando. Dissolve fácil, é só uma colher na água, e o pote rende 40 porções. Isso facilita demais eu manter minha rotina diária com ele. Então, se você tá com dificuldade de ter uma boa rotina e tá percebendo essas coisas também, eu super recomendo o Super Fibras Soufit. Vou deixar o link pra você ver com seus próprios olhos. Olha o preço e vê se tem desconto extra também.",
+ "semLegenda": true,
+ "headline": null,
+ "cortar": [
+  [15.83, 19.53],
+  [69.17, 70.92]
+ ],
+ "manter": [],
+ "fotos": [],
+ "produto": [],
+ "_avisos": [
+  "Tomadas cortadas (energia + whisper-janela): 15,83-19,53 s 'olha, escuta o que, aí, não adianta,' (errou e recomeçou; fica 'olha, escuta isso que eu vou te falar'); 69,17-70,92 s 'vê se tem desconto, e' (repetiu; fica 'Olha o preço e vê se tem desconto extra também').",
+  "Repetição 1,24-5,92 s 'isso aqui, ó ... isso aqui' é da copy (dois 'isso aqui'): mantida.",
+  "Produto sem fundo entra por sobreposição com alfa DEPOIS do render do montar-ads (o montar-ads achata PNG transparente; precedente lo-0212-7). Pote recortado de .painel/mcf/ref/super-fibras.png (fundo verde, recorte por GrabCut) em public/projetos/lo-0512-3/super-fibras-sem-fundo.png. Script: out/lo-0512-3-sobrepor.py; base em out/lo-0512-3-final-base.mp4.",
+  "Extras da fala que não estão na copy ficam (naturais, sem tomada errada): 'tá?', 'Gente,', 'Aproveita, viu?' no fim."
+ ],
+ "_pendenciasUsuario": []
+}
