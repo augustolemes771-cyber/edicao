@@ -27,7 +27,8 @@
   "20,7-26,72 s (orig 13,6-19,62): 1ª tomada 'Nota 4. Contribui para o metabolismo de proteínas, carboidratos' interrompida; fica a 2ª.",
   "69,6-76,25 s (orig 62,5-69,15): 'Top 2. Atua na manutenção da pele' + 'Ixi... top 2, atua na man...' (2 tomadas erradas); fica a 3ª 'Top 2, atua na manutenção da pele, do cabelo e das mucosas'.",
   "Repetições suspeitas 'em outro, B12 em outro' e 'Complexo B ... Complexo B' são texto da copy.",
-  "'Vitamina B7' da IA em orig 61,22-62,5 (fim da pausa, onde ela ainda se mexe; antes havia ~0,4 s imóvel que o portão poderia ler como congelado)."
+  "'Vitamina B7' da IA em orig 61,22-62,5 (fim da pausa, onde ela ainda se mexe; antes havia ~0,4 s imóvel que o portão poderia ler como congelado).",
+  "transcricao.json: a 3ª tomada 'Top 2, atua na manutenção' não estava transcrita (Whisper engoliu; o montar cortava 'Top 2' do final). Inseridas as 5 palavras com tempo do whisper-janela/energia (76,30-78,16 s) e retemporizadas 'da pele, do cabelo e das mucosas'; nenhuma palavra apagada."
  ],
  "_pendenciasUsuario": [
   {
