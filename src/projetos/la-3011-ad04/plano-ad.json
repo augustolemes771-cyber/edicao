@@ -8,12 +8,29 @@
  "split": [],
  "fotos": [],
  "produto": [
-  {"de": 19.7, "ate": 28.3, "img": "public/projetos/la-3011-ad04/mounjarin-psyllium.jpg", "modo": "topo"},
-  {"de": 40.6, "ate": 57.45, "img": "public/projetos/la-3011-ad04/mounjarin-psyllium.jpg", "modo": "topo"}
+  {
+   "de": 19.7,
+   "ate": 28.3,
+   "img": "public/projetos/la-3011-ad04/mounjarin-psyllium.jpg",
+   "modo": "topo"
+  },
+  {
+   "de": 40.6,
+   "ate": 57.45,
+   "img": "public/projetos/la-3011-ad04/mounjarin-psyllium.jpg",
+   "modo": "topo"
+  }
  ],
  "headline": null,
  "semLegenda": true,
  "legenda": "meio",
  "estiloLegenda": "vermelho",
- "cortar": [[57.45, 59.7]]
+ "cortar": [
+  [
+   57.45,
+   59.7
+  ]
+ ],
+ "rostoY": 815,
+ "olhosY": 764
 }
