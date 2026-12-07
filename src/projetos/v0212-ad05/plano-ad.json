@@ -42,5 +42,14 @@
   "ads-literal: nenhuma repetição nem tomada engolida. 'Só que... como a demanda' (121,2-122,0 s) é pausa no meio da frase, não recomeço.",
   "'Palavras mantidas sem áudio' do --so-cortes = Whisper do bruto adiantado 0,2-0,4 s em vários trechos; sem legenda, não retemporizei (a copy é conferida na transcrição do final)."
  ],
- "_pendenciasUsuario": []
+ "_pendenciasUsuario": [
+  {
+   "tipo": "copy-nao-gravada",
+   "pediu": "'atrapalhava o dia a dia dele' e 'manter a mobilidade no dia a dia'",
+   "temos": "ela diz 'atrapalhava o dia dele' (bruto ~41-44 s) e 'mobilidade no dia, na hora de subir' (bruto ~83 s)",
+   "fez": "mantido como gravado",
+   "pergunta": "Aceita assim ou ela regrava? [aceitar] [regravar]",
+   "bloqueia": false
+  }
+ ]
 }

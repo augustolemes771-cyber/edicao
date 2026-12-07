@@ -30,7 +30,9 @@
   "Repetição 41,9-46,2 'dia a dia... dia a dia' é da copy: mantida.",
   "piii: 'inchada' medido pela energia + whisper-janela em janelas curtas (14,6-16,5 acaba em 'muito'; 16,48-18,2 começa em 'inchada'; vale de energia 17,10-17,15 antes de 'intestino') = 16,49-17,14 s do bruto; mudosBruto + bipe 1 kHz 0,65 s. Na legenda a palavra sai 'inch@da' (mesmo recurso do 'P@nça' da headline).",
   "Headline entra por sobreposição com alfa DEPOIS do render do montar-ads (emoji colorido; precedente lo-0212-7). Script: out/lo-0612-4-sobrepor.py; base em out/lo-0612-4-final-base.mp4.",
-  "Transcrição: retemporizado 'Eu fico muito inchada, intestino' (15,5-17,8 s) e 'seu agora' do fim pela energia; o 'Agora.' final do Whisper (95,16 s) era alucinação (whisper-janela 94,42-96,5 ouve um 'Agora' só, em 94,54-95,20; energia muda depois de 95,3 s) e saiu do transcricao.json para a legenda não repetir 'AGORA'."
+  "Transcrição: retemporizado 'Eu fico muito inchada, intestino' (15,5-17,8 s) e 'seu agora' do fim pela energia; o 'Agora.' final do Whisper (95,16 s) era alucinação (whisper-janela 94,42-96,5 ouve um 'Agora' só, em 94,54-95,20; energia muda depois de 95,3 s) e saiu do transcricao.json para a legenda não repetir 'AGORA'.",
+  "Transcrição: 'Esse aqui é o Mounjarin Psyllium' (21,3-26,2 s) retemporizado pela energia e 'piscino'/'piscínio' grafados 'Psyllium'/'psyllium' (legenda saía 'MOUNJARIN PISCINO'; sugestão para o nomes.json: \bpisc[ií]n(o|io)\b -> psyllium).",
+  "Portão rodado com --aviso transcricao-editada: as 2 'palavras apagadas' são o 'Agora.' alucinado do fim (prova acima) e 'inchada' grafada 'inch@da' na legenda (a palavra continua no transcricao.json); nenhuma palavra da copy falada foi tirada."
  ],
  "_pendenciasUsuario": []
 }
