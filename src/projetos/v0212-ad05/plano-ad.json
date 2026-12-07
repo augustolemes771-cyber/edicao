@@ -33,5 +33,14 @@
   }
  ],
  "rostoY": 513,
- "olhosY": 461
+ "olhosY": 461,
+ "_avisos": [
+  "'O maior veneno pra quem sente dor no' retemporizado no transcricao.json pela energia/whisper-janela (o Whisper geral estava ~0,45 s adiantado e punha 'O' em 0,08 s, criando um trecho de 0,1 s de silêncio no começo; fala começa em 0,52 s). Backup transcricao-antes-retempo.json; transcricao-orig.json salvo antes. Nenhuma palavra apagada.",
+  "Veneno medido em 0,93-1,59 s do bruto (energia 150-1500 Hz: fim de 'maior' ~0,92, 'v' 0,92-1,02, vogais 1,04-1,52, vale 1,58 antes de 'pra'): mudosBruto + piii.wav (1 kHz, 0,66 s, gerado com ffmpeg sine).",
+  "Tela dividida dos primeiros ~6 s (pedido 'nos primeiros 5 segundos repita o vídeo da parte de cima da ref'): o clipe de cima da ref ssstik.io_1796321982381 já recortado no lo-0212-5 (ref 0,033-5,667 s, só as ilustrações em fundo verde, sem a tarja 'O maior VENENO...' e sem a apresentadora, desacelerado 1,2x, aac mudo), copiado para public/projetos/v0212-ad05/ref-clipe-dores.mp4, durante a frase do gancho inteira (bruto 0-7,85 s, até 'muito mais profundo'); mudoOk (na ref o trecho é coberto pela narração).",
+  "Produto: a Vanessa não mostra o Alivo Life (jaleco, segura um notebook/tablet; folha a cada 4 s e 101-112 s a cada 1 s). B-roll SEM FUNDO: alivo-life-sem-fundo.png (o recorte do lo-0212-5 de .painel/mcf/ref/alivo-life.png), caixa 230x430 em x820 y40 (canto de cima à direita), composto com alfa DEPOIS do render: out/v0212-ad05-final-base.mp4 -> out/v0212-ad05-sobrepor.py -> out/v0212-ad05-final.mp4. Janelas: 'Foi aí que eu descobri esse daqui, o Alivo Life... acabei de falar' (bruto 101,75-112,18, bordas de trecho) e do CTA 'E o link ainda estiver aparecendo...' (bruto 126,02) ao fim.",
+  "ads-literal: nenhuma repetição nem tomada engolida. 'Só que... como a demanda' (121,2-122,0 s) é pausa no meio da frase, não recomeço.",
+  "'Palavras mantidas sem áudio' do --so-cortes = Whisper do bruto adiantado 0,2-0,4 s em vários trechos; sem legenda, não retemporizei (a copy é conferida na transcrição do final)."
+ ],
+ "_pendenciasUsuario": []
 }
