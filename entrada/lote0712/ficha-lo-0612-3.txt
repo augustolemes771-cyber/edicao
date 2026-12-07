@@ -1,0 +1,33 @@
+PROJETO: lo-0612-3
+ARQUIVO DA CRIADORA: Lorena/06.12/06.12 3.mp4
+ROTEIRO: entrada/lote0712/rot/lo.md (e .html), seção [319] (casada pela fala, 0.66)
+TÍTULO: AD 03 - Super Fibras
+FORMATO (detectado por palavra-chave; regras dele em entrada/lote0712/brief-lo-0612-3.md): headline
+MARCA (copy): Creatina Soufit (foto .painel/mcf/ref/creatina-soufit.png), Super Fibras (foto .painel/mcf/ref/super-fibras.png) | PASTA/TÍTULO: Super Fibras
+NOTA Creatina Soufit: a pasta do Drive pode dizer Soldiers e a copy/fala Soufit (Aline 16/11 AD 04): o B-roll segue a marca que a criadora FALA.
+
+LINHAS DO AD (headline, ref, instruções soltas):
+  HEADLINE: P@nça de baiacu 🐡🐡🐡
+  NUNCA MAIS
+  REF: [ssstik.io_1796464696494.mp4](https://drive.google.com/file/d/15JmgfJbQRmAi-9R3VYQpIPxf6_dicko3/view?usp=sharing)
+
+TABELA:
+  COPY: Copy: Eu não sei vocês, mas baiacu esse final de ano... Ahn, ahn, ahn, ahn! Não sei se você sofre disso também, amiga. Mas assim, eu até acordo com a barriguinha ok. Mas eu como uma coisa diferente, e aí já vira um baiacu. Eu fico muito inchada, principalmente com glúten. Então essa é a Super Fibras da Soufit, e ela é sem glúten, tá? Tem tudo quanto é tipo de fibra aqui dentro, minha filha. Tem psyllium, tem inulina e ainda vem com magnésio, L-glutamina e cúrcuma. Ela entra na minha rotina do dia a dia, e principalmente pra quem é constipado, ter a fibra do dia a dia faz toda a diferença. Então, meu amor, isso aqui, ó, nas viagens de fim de ano, como é prático, né, que você só mistura 1 dosador com água. Vai ser meu melhor amigo. E é difícil confiar nessas coisas da internet, então eu fiquei meio receosa quando eu peguei pra mim. Mas eles têm uma política de devolução que se você não tiver os resultados que você espera, enfim... Porque eles se garantem, entendeu? Você podia devolver. Mas óbvio que eu não quis devolver. Inclusive, eu tô aproveitando promoção que tá tendo agora pra repor o meu estoque daqui pro fim do ano, tá? E aproveita agora que ela tá com promoção, porque eu nunca vi por esse preço, sério. Essa aqui vai ser nossa melhor amiga nas viagens. Aperte no link abaixo e pegue o seu.
+  EDITOR: PARA CRIADORES E EDITOR Criadora: Grave o vídeo onde for melhor pra você, pode ser no carro, cozinha, área externa, quarto, etc. Só se atente com o cenário de fundo (não pode ser só uma parede branco, por exemplo) EDITOR: Headline no centro do vídeo com essa tipografia dessa imagem aqui [Captura de tela 2026-12-05 072531.png](https://drive.google.com/file/d/1J215MoyRaXwLBPSyaV0M2NhdethFJ-3F/view?usp=sharing) Criadora: Não precisa estar vestida da mesma forma que a moça da ref. grave com uma roupa de academia que já funciona. Grave de forma leve e espontânea EDITOR: Coloca “piiiii” na palavra inchada Criadora: Se tiver o produto, mostra ele nessa parte EDITOR: Se a criadora não tiver o produto coloca um B-rol do produto aqui sem fundo EDITOR: Seta apontando para o botão laranja deixar até o final do vídeo.
+
+
+CHECKLIST (responda item a item no relatório: feito / não feito e por quê; [padrão] = o montar-ads já faz):
+  1. [padrão] Criadora: Grave o vídeo onde for melhor pra você, pode ser no carro, cozinha, área externa, quarto, etc. Só se atente com o cenário de fundo (não pode ser só uma parede branco, por exemplo)
+  2. EDITOR: Headline no centro do vídeo com essa tipografia dessa imagem aqui [Captura de tela 2026-12-05 072531.png](https://drive.google.com/file/d/1J215MoyRaXwLBPSyaV0M2NhdethFJ-3F/view?usp=sharing)
+  3. Criadora: Não precisa estar vestida da mesma forma que a moça da ref. grave com uma roupa de academia que já funciona. Grave de forma leve e espontânea
+  4. EDITOR: Coloca “piiiii” na palavra inchada
+  5. [padrão] Criadora: Se tiver o produto, mostra ele nessa parte
+  6. [padrão] EDITOR: Se a criadora não tiver o produto coloca um B-rol do produto aqui sem fundo
+  7. [padrão] EDITOR: Seta apontando para o botão laranja deixar até o final do vídeo.
+  HEADLINE em 2 linha(s), uma por linha, sem quebrar nem juntar: 1) P@nça de baiacu 🐡🐡🐡 2) NUNCA MAIS
+
+DIAGNÓSTICO (gerado pelo lote.py casar):
+  IMAGENS NA PASTA DA CRIADORA NO DRIVE: nenhuma. Se o EDITOR pede foto DA CRIADORA: gerar do quadro e DESTACAR (_pendenciasUsuario tipo foto-criadora). "Captura de tela" com link = baixar o link.
+  REFS/ARQUIVOS CITADOS (cópia local, se já existe):
+    ssstik.io_1796464696494.mp4: sem cópia local -> node scripts/baixar-drive.mjs "https://drive.google.com/file/d/15JmgfJbQRmAi-9R3VYQpIPxf6_dicko3/view?usp=sharing" public/projetos/lo-0612-3
+    Captura de tela 2026-12-05 072531.png: sem cópia local -> node scripts/baixar-drive.mjs "https://drive.google.com/file/d/1J215MoyRaXwLBPSyaV0M2NhdethFJ-3F/view?usp=sharing" public/projetos/lo-0612-3
