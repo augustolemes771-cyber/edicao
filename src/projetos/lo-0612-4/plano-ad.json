@@ -1,0 +1,36 @@
+{
+ "_roteiro": "Lorena: 06/12 arquivo '06.12 4' = AD 04 - Mounjarin Psyllium (mostra o pote: sem B-roll); headline 'P@nça de baiacu 🐡🐡🐡' / 'NUNCA MAIS' em 2 linhas no centro (abaixo do rosto), tipografia da captura (branca, sombra escura, estilo TikTok), do início ao fim; piii em 'inchada'; legenda padrão vermelho; seta do CTA até o fim. 'Voz de IA para ter como ref' = referência de voz para a criadora (nada a editar).",
+ "_copy": "Copy: Eu não sei vocês, mas baiacu esse final de ano... Ahn, ahn, ahn, ahn! Não sei se você sofre disso também, amiga. Mas assim, eu até acordo com a barriguinha ok. Mas eu como uma coisa diferente, e aí já vira um baiacu. Eu fico muito inchada, intestino preso, e ainda dá aquela vontade de beliscar o dia inteiro. Então esse é o Mounjarin Psyllium, e ele é sem glúten, tá? É psyllium puro, minha filha, aquela fibra vegetal que pega água e forma um gel no estômago. Sem lactose, sem corante artificial, produto nacional, regularizado na ANVISA. Ele entra na minha rotina do dia a dia, e principalmente pra quem é constipada, ter a fibra do dia a dia faz toda a diferença. E de quebra eu sinto mais saciedade e não fico beliscando toda hora. Então, meu amor, isso aqui, ó, nas viagens de fim de ano, como é prático, né, que é cápsula. Sem misturar nada, sem sujeira, joga na bolsa e pronto. Vai ser meu melhor amigo. E é difícil confiar nessas coisas da internet, então eu fiquei meio receosa quando eu peguei pra mim. Inclusive, eu tô aproveitando a promoção que tá tendo agora pra repor o meu estoque daqui pro fim do ano, tá? E aproveita agora que ela tá com promoção, porque eu nunca vi por esse preço, sério. Essa aqui vai ser nossa melhor amiga nas viagens. Aperte no link abaixo e pegue o seu.",
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "headline": null,
+ "cortar": [
+  [
+   56.14,
+   58.28
+  ]
+ ],
+ "mudosBruto": [
+  [
+   16.49,
+   17.14
+  ]
+ ],
+ "sons": [
+  {
+   "de": 16.49,
+   "arquivo": "public/projetos/lo-0612-4/piii.wav",
+   "dur": 0.65,
+   "volume": 1.0
+  }
+ ],
+ "produto": [],
+ "_avisos": [
+  "Tomada cortada: 56,14-58,28 s 'como é prático, né?' (falou 2 vezes; fica a última, 'como ... é prático, né?' 58,3-60,0 s, a pausa dentro dela sai no corte de pausas), medido pela energia + whisper-janela.",
+  "Repetição 41,9-46,2 'dia a dia... dia a dia' é da copy: mantida.",
+  "piii: 'inchada' medido pela energia + whisper-janela em janelas curtas (14,6-16,5 acaba em 'muito'; 16,48-18,2 começa em 'inchada'; vale de energia 17,10-17,15 antes de 'intestino') = 16,49-17,14 s do bruto; mudosBruto + bipe 1 kHz 0,65 s. Na legenda a palavra sai 'inch@da' (mesmo recurso do 'P@nça' da headline).",
+  "Headline entra por sobreposição com alfa DEPOIS do render do montar-ads (emoji colorido; precedente lo-0212-7). Script: out/lo-0612-4-sobrepor.py; base em out/lo-0612-4-final-base.mp4.",
+  "Transcrição: retemporizado 'Eu fico muito inchada, intestino' (15,5-17,8 s) e 'seu agora' do fim pela energia; o 'Agora.' final do Whisper (95,16 s) era alucinação (whisper-janela 94,42-96,5 ouve um 'Agora' só, em 94,54-95,20; energia muda depois de 95,3 s) e saiu do transcricao.json para a legenda não repetir 'AGORA'."
+ ],
+ "_pendenciasUsuario": []
+}
