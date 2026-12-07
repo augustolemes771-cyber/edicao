@@ -8,15 +8,45 @@
  ],
  "_pendenciasUsuario": [],
  "split": [
-  {"de": 0.0, "ate": 5.85, "video": "public/projetos/la-3011-ad01/ref-1795872260471.mp4", "inicio": 0.0, "crop": "576:414:0:610", "mudoOk": true},
-  {"de": 28.3, "ate": 32.6, "video": "public/projetos/la-3011-ad01/ref-1795872260471.mp4", "inicio": 6.93, "crop": "576:414:0:610", "mudoOk": true},
-  {"de": 40.0, "ate": 44.9, "video": "public/projetos/la-3011-ad01/ref-1795872260471.mp4", "inicio": 34.5, "crop": "576:414:0:610", "mudoOk": true},
-  {"de": 78.4, "ate": 82.9, "video": "public/projetos/la-3011-ad01/ref-1795872260471.mp4", "inicio": 73.6, "crop": "576:431:0:593", "mudoOk": true}
+  {
+   "de": 0.0,
+   "ate": 5.85,
+   "video": "public/projetos/la-3011-ad01/ref-1795872260471.mp4",
+   "inicio": 0.0,
+   "crop": "576:414:0:610",
+   "mudoOk": true
+  },
+  {
+   "de": 28.3,
+   "ate": 32.6,
+   "video": "public/projetos/la-3011-ad01/ref-1795872260471.mp4",
+   "inicio": 6.93,
+   "crop": "576:414:0:610",
+   "mudoOk": true
+  },
+  {
+   "de": 40.0,
+   "ate": 44.9,
+   "video": "public/projetos/la-3011-ad01/ref-1795872260471.mp4",
+   "inicio": 34.5,
+   "crop": "576:414:0:610",
+   "mudoOk": true
+  },
+  {
+   "de": 78.4,
+   "ate": 82.9,
+   "video": "public/projetos/la-3011-ad01/ref-1795872260471.mp4",
+   "inicio": 73.6,
+   "crop": "576:431:0:593",
+   "mudoOk": true
+  }
  ],
  "fotos": [],
  "produto": [],
  "headline": null,
  "semLegenda": true,
  "legenda": "meio",
- "estiloLegenda": "vermelho"
+ "estiloLegenda": "vermelho",
+ "rostoY": 560,
+ "olhosY": 517
 }

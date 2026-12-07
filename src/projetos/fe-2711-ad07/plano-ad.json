@@ -1,0 +1,26 @@
+{
+ "_roteiro": "Fernanda: 27/11 AD 07 - Creatina Soldiers (não mostra o produto: B-roll em tela dividida na 1ª menção 'essa daqui' e do CTA ao fim); sem headline; tela dividida igual da ref ssstik 1795824755391: Simpsons (ref 0-5,13 s) no gancho, desenho do Family Guy COM o som dele nas caras e bocas (ref 5,13-21,05 s, até 'Mas isso é insano.'), caixa do Cariani (ref 32,43-38,23 s) desde 'do que esse especialista' e Cariani COM o som dele nas caras e bocas seguintes (ref 38,23-57,35 s, até 'muito comum em idosos'); seta até o fim",
+ "_copy": "Os Simpsons previram novamente, mas dessa vez foi assustador. Só assiste. Eu sei que pode parecer loucura, mas depois do que esse especialista falou, o vídeo dele foi removido de todas as plataformas. Dá só uma olhada. E a creatina não é só para crescer perna e bunda: ela serve pra quem treina e também pra quem não treina e já passou dos 40. O único problema é que tem muita creatina falsificada ou adulterada por aí, e é difícil achar uma de alta pureza que não pese no bolso. Mas eu fiz essa pesquisa para você e acabei encontrando isso daqui e resolvi testar. Essa aqui é a creatina monohidratada da Soldiers Nutrition, 100% pura e importada. É só creatina: sem corante, sem adoçante, sem aromatizante, sem lactose e sem glúten. É a forma mais estudada cientificamente, e basta 1 dose de 5g por dia, misturada na água ou no suco. O horário é livre, o que importa é tomar todo dia. O único problema é que uma creatina dessa geralmente pesa no bolso, mas hoje a Soldiers tá fazendo uma oferta relâmpago e por isso o estoque vive acabando. Então, se você tiver sorte, vai aparecer um link aqui embaixo, o que significa que ainda restam algumas unidades disponíveis. E se aparecer frete grátis, aproveite, porque nem todo mundo tem essa vantagem. Então, se você tiver interesse em experimentar, é só clicar para dar uma olhada.",
+ "_avisos": [
+  "Transcrição retemporizada nas duas pausas de caras e bocas (Whisper esticou 'Gente, eu sei que pode parecer loucura' por 5,9-26,8 s e 'Gente, a creatina não é só...' por 33,2-55,6 s): tempos tirados do whisper-janela 24,5-33,5 e 52,2-60,5 e do início da voz pela energia (24,92 e 52,58 s). Original guardado em transcricao-whisper-bruto.json.",
+  "Pausa 1 da criadora (5,85-24,92 s) tem 19,1 s; o desenho da ref vai até 29,98 s. O clipe vai até o fim de frase 'Mas isso é insano.' (ref 21,05 s, 15,9 s de clipe) e o resto das caras e bocas (21,75-24,85 s do bruto) foi cortado para não cortar o desenho no meio de uma fala.",
+  "Clipes recortados da ref por mim (public/projetos/fe-2711-ad07/clip-*.mp4): Simpsons e Family Guy sem a tarja 'Os Simpsons PREVIRAM novamente' e sem a marca d'água, com fundo desfocado do próprio clipe (na ref são caixas flutuantes, largas demais para a metade de cima); Cariani = metade de cima da ref (576x482), que já vem com as palavras da fala dele queimadas como na ref (não dá para tirar sem cortar o rosto)."
+ ],
+ "_pendenciasUsuario": [],
+ "cortar": [[21.75, 24.85]],
+ "manter": [[5.86, 21.75], [33.25, 52.36]],
+ "split": [
+  {"de": 0, "ate": 5.86, "video": "public/projetos/fe-2711-ad07/clip-simpsons.mp4", "inicio": 0},
+  {"de": 5.86, "ate": 21.75, "video": "public/projetos/fe-2711-ad07/clip-fg.mp4", "inicio": 0, "audio": true},
+  {"de": 27.5, "ate": 33.25, "video": "public/projetos/fe-2711-ad07/clip-cariani-box.mp4", "inicio": 0},
+  {"de": 33.25, "ate": 52.36, "video": "public/projetos/fe-2711-ad07/clip-cariani.mp4", "inicio": 0, "audio": true}
+ ],
+ "fotos": [],
+ "produto": [
+  {"de": 75.27, "ate": 84.9, "img": ".painel/mcf/ref/creatina-soldiers.jpg", "modo": "topo"},
+  {"de": 112.72, "ate": 131.0, "img": ".painel/mcf/ref/creatina-soldiers.jpg", "modo": "topo"}
+ ],
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho"
+}
