@@ -2,7 +2,13 @@
  "_roteiro": "Vanessa: 02/12 AD 03 - Fit Hair (mostra o pote do Fit Hair de ~36 s ao fim: sem B-roll); sem headline, sem legenda; clipe do cabelo crescendo da ref ssstik.io_1796220332569 (só a região do cartão) em tela dividida durante a lista de nutrientes (biotina..ferro), como a ref mostra, no lugar do vídeo gerado por IA; seta até o fim",
  "_copy": "A biotina ajuda a combater a queda de cabelos. O zinco ajuda os cabelos que não nascem. O cobre ajuda os cabelos que estão perdendo a cor natural. O selênio ajuda os cabelos opacos e sem volume. O silício ajuda os cabelos finos e fracos. O ferro ajuda os cabelos que não crescem ou quebram no meio do caminho. O problema é que comprar cada uma dessas vitaminas e minerais de forma separada vai ficar muito caro, e olha só o tanto de cápsulas que você vai ter que ficar tomando. É justamente por isso que eu tomo esse suplemento aqui, o Fit Hair. Olha só, ele possui todos os nutrientes que eu mencionei e além disso tem L-cisteína, vitamina E, vitamina C e o complexo B na composição. E sim, todos eles atendem ao valor diário recomendado. Ele é da Always Fit, é uma marca muito segura e confiável, tem os selos CTP e Silício Max que vão garantir pureza e qualidade, tem o número de regularização de acordo com as normas da Anvisa e vários depoimentos positivos de quem já comprou. Só não cometa o erro que eu cometi, eu comprei ele, paguei o preço cheio e ele acabou de entrar em oferta. Então se o link ainda tiver aparecendo em algum lugar aqui embaixo para você, significa que ainda tem estoque.",
  "split": [
-  {"de": 0, "ate": 22.9, "video": "public/projetos/le-0212-ad03/clipe-cabelo.mp4", "inicio": 0, "mudoOk": true}
+  {
+   "de": 0,
+   "ate": 22.95,
+   "video": "public/projetos/v0212-ad03/clipe-cabelo.mp4",
+   "inicio": 0,
+   "mudoOk": true
+  }
  ],
  "fotos": [],
  "produto": [],
@@ -10,5 +16,25 @@
  "semLegenda": true,
  "legenda": "meio",
  "estiloLegenda": "vermelho",
- "cortar": []
+ "cortar": [],
+ "_avisos": [
+  "Clipe do cabelo crescendo: o roteiro pede gerar na IA; sem serviço de vídeo por IA neste PC (mesma decisão do le-0212-ad03), usei o próprio clipe da ref ssstik.io_1796220332569 (0,03-17,70 s, só o cartão, sem a tarja 'Cabelo fino, fraco ou caindo' e sem o rapaz; o corte para o rapaz é em 17,77 s) em tela dividida durante a lista de nutrientes (bruto 0-22,95 s), como a ref mostra. Cada painel (B7, Zn, Cu, Se, Si, Fe; trocas na ref em 3,00/5,45/8,30/11,32/14,12 s medidas pela diferença da região do título) foi alinhado ao início da frase do nutriente dela (silencios/trechos.json), fator 0,89-1,35x; faixa aac muda (a voz dela continua). Receita: out/v0212-ad03-clipe.py.",
+  "Composição: a ref põe o cartão no canto de cima à esquerda com o rapaz no canto de baixo à direita; a Vanessa gravou de corpo inteiro no centro da sala (não no canto, item 4 do checklist é instrução para a criadora) e o motor põe o vídeo em tela dividida (topo): cartão em cima, ela embaixo, recorte centrado no rosto (rosto-topo).",
+  "ads-literal: REPETIÇÃO SUSPEITA 3.93-19.41 = anáfora da copy ('ajuda os cabelos...' x6), fica. TOMADA ENGOLIDA 30-40 s: falso alarme, é a mesma tomada; o literal só ouviu palavras a mais ('aqui, ó', 'Olha só', 'gente') que o Whisper geral juntou; nenhuma frase dita 2x (sem legenda, transcrição não precisou de correção).",
+  "Produto: ela mostra o pote do Fit Hair (Always Fit) de ~36 s ao fim: sem B-roll (regra 4).",
+  "Fim: ela acrescenta 'Faz o seguinte, aproveita!' depois de 'estoque, tá?' (fora da copy): mantido, é fala dela fechando o CTA.",
+  "Início: 'A biotina' -> ela diz só 'Biotina' (whisper-janela 0,3-2,5 s; antes de 0,8 s só respiração a -25 dB)."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "gerar na IA o mesmo vídeo do cabelo crescendo da ref e pôr ao lado da criadora",
+   "temos": "o clipe da própria ref (cartão animado do cabelo crescendo, 17,7 s); nenhum serviço/chave de geração de vídeo por IA neste PC",
+   "fez": "usei o clipe da ref recortado só no cartão, em tela dividida (cartão em cima, Vanessa embaixo) durante a lista de nutrientes, com cada painel alinhado à fala dela",
+   "pergunta": "Quer que eu gere o clipe na IA? [sim, com o serviço X / chave Y] [não, o clipe da ref serve]",
+   "bloqueia": false
+  }
+ ],
+ "rostoY": 481,
+ "olhosY": 447
 }

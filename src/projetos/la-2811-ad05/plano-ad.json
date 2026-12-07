@@ -4,10 +4,16 @@
  "_avisos": [
   "piii: 'vilão' medido no bruto pela energia (150-3500 Hz) em 0,60-1,24 s (pausa 0,52-0,60 depois de 'maior', vale 1,20-1,26 antes de 'de'); piii.wav próprio de 0,62 s (1 kHz, -18 dB médio).",
   "Suspeitas do ads-literal são falsas: 'não é o pão, não é o leite' é a anáfora da copy; 'ao banheiro' aparece 2x na copy (10,7 e 16,6 s). Nenhuma tomada errada no bruto.",
-  "'Tchau, tchau' (126,5-129 s) é alucinação do Whisper no silêncio final (energia ~42 dB, ruído): cortado."
+  "'Tchau, tchau' (126,5-129 s) é alucinação do Whisper no silêncio final (energia ~42 dB, ruído): cortado.",
+  "Transcrição retemporizada à mão (energia + whisper-janela em janelas curtas) em 'Mas o que me ajudou' (44,5 s) e 'E o que mais me ajudou foi essa cápsula aqui, ó' (66,1-68,8 s): o Whisper adiantava ~0,5 s e as legendas 'MAS O QUE'/'E O QUE' piscavam < 0,25 s."
  ],
  "_pendenciasUsuario": [],
- "cortar": [[126.75, 129.0]],
+ "cortar": [
+  [
+   126.75,
+   129.0
+  ]
+ ],
  "split": [
   {
    "de": 0,
@@ -21,7 +27,7 @@
  "fotos": [],
  "produto": [
   {
-   "de": 67.0,
+   "de": 67.26,
    "ate": 75.2,
    "img": ".painel/mcf/ref/mounjarin-psyllium.webp",
    "modo": "topo"
@@ -36,10 +42,15 @@
  "headline": null,
  "legenda": "meio",
  "estiloLegenda": "vermelho",
- "mudosBruto": [[0.60, 1.24]],
+ "mudosBruto": [
+  [
+   0.6,
+   1.24
+  ]
+ ],
  "sons": [
   {
-   "de": 0.60,
+   "de": 0.6,
    "arquivo": "public/projetos/la-2811-ad05/piii.wav",
    "dur": 0.62,
    "volume": 1.0
