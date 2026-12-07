@@ -1,0 +1,25 @@
+{
+ "_roteiro": "Lorena: 05/12 arquivo '05.12 2' = AD 02 - Creatina 3 em 1 Soufit (não mostra o produto: só um pincel de maquiagem, nenhum pote/scoop/copo nos quadros -> B-roll do produto sem fundo, pequeno no canto de cima à direita, em 'Eu comprei essa creatina 3 em 1 da Soufit...' e do CTA ('é só apertar aqui') até o fim); headline '💫 PAGUEI MINHA LÍNGUA 💫' em 1 linha, branca com contorno escuro (estilo da ref ssstik.io_1796325227012), do início ao fim, sobreposta depois do render (out/lo-0512-2-sobrepor.py, receita do lo-0212-7); legenda padrão 'vermelho' (o roteiro não pede sem legenda); seta do CTA até o fim.",
+ "_copy": "Sabe essas propagandas de TikTok Shop que aparecem toda hora? Pois é, aí você fala, nossa, deve ser mó golpe, porque toda hora alguém posta e isso não deve ser bom pro intestino, nem bom de engolir, nem bom de nada. Paguei minha língua, comprei essa CREATINA 3 EM 1 da Soufit e acabei com o pote e pedi outro porque eu gostei. Eu sempre fui a falsa magra, a tabarreta das minhas amigas, e queria ver meu corpo ganhando forma. Simplesmente estou fazendo a minha rotina de todo dia, que eu faço todo dia de manhã. Eu coloco 2 scoops da CREATINA 3 EM 1 em 200ml de água gelada, que é creatina monohidratada com GABA e L-teanina, e lá na gringa já é febre. E como eu não posso acordar e já tomar o café, que é esse meu cafezinho, eu tomo primeiro a minha creatina e depois eu tomo o café. Ela não tem cafeína, então ajuda no foco sem me deixar acelerada. E tava na promoção, eu comprei por uma fração do preço. Não sei se ainda tá nessa promoção. Só apertar aqui no link abaixo e pegar o seu.",
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "legendaY": 1460,
+ "headline": null,
+ "cortar": [
+  [
+   58.85,
+   60.08
+  ]
+ ],
+ "manter": [],
+ "produto": [],
+ "_avisos": [
+  "Frase recomeçada cortada 58,85-60,08 s do bruto: 'Então assim, eu tava...' (pausa) -> fica 'E tava na promoção' (60,1 s), como na copy (whisper-janela 58,4-59,8 e 59,95-61,6 + energia; transcrição dessa janela corrigida, original em transcricao-orig.json).",
+  "REPETIÇÃO SUSPEITA 3,4-11 s ('toda hora... toda hora') = da copy, mantida. Fora isso uma tomada só.",
+  "Headline 'bem no centro da tela, igual à ref': no y 960 ela cai na boca/queixo da criadora; posta logo abaixo do queixo (centro y 1330, como no lo-0212-7 já entregue e no lo-0512-1), legenda descida para y 1460.",
+  "checar-plano 'a ficha tem HEADLINE e o plano não tem headline': a headline existe, sobreposta depois do render (emoji colorido não passa pelo montar-ads, lição de 04/12).",
+  "Ângulo de baixo para cima: ela grava levemente de baixo, de frente; ok.",
+  "B-roll: .painel/mcf/ref/creatina-soufit.png (Creatina 3em1 Soufit, a marca que ela fala), fundo branco removido e composto sobre a mediana do bruto (out/lo-0512-2-produto.py, receita do lo-0212-4r)."
+ ],
+ "_pendenciasUsuario": []
+}
