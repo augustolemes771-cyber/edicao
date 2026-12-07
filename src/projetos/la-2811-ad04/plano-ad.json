@@ -4,7 +4,8 @@
  "_avisos": [
   "'vilão' mutado por mudosBruto [1.63, 2.12] medido pela energia ('O maior' lento 0.91-1.62, fechamento antes do 'vi' em 1.63-1.71, nasal do 'ão' até 2.10, fechamento do 'p' de 'pra' 2.12-2.22) e conferido no whisper-janela com o trecho mudo: ouve 'O maior pra quem tem intestino preso', sem 'vilão' (com mudo só até 1.81 ainda ouvia 'maiolão').",
   "Portão pode reprovar audio-buraco no mudo de 'vilão' (silêncio pedido pelo roteiro 'Muta a palavra vilão'): não é emenda.",
-  "Repetições suspeitas do ads-literal ('não é o pão e não é o', 'ficava bem', 'que mais', 'o Monjar', 'se não tiver aparecendo') são frases paralelas da copy: nada cortado."
+  "Repetições suspeitas do ads-literal ('não é o pão e não é o', 'ficava bem', 'que mais', 'o Monjar', 'se não tiver aparecendo') são frases paralelas da copy: nada cortado.",
+  "Transcrição retemporizada pela energia onde o Whisper pôs palavras dentro de pausas (iam ficar sem tempo na legenda): 'Mas o que' 47.69 s, 'E o problema' 69.19 s, 'E o que me ajudou' 77.62 s, 'E o psyllium' 85.85 s. Nenhuma palavra apagada."
  ],
  "split": [],
  "fotos": [],
@@ -13,8 +14,15 @@
  "legenda": "meio",
  "estiloLegenda": "vermelho",
  "cortar": [],
- "mutar": ["vilão"],
- "mudosBruto": [[1.63, 2.12]],
+ "mutar": [
+  "vilão"
+ ],
+ "mudosBruto": [
+  [
+   1.63,
+   2.12
+  ]
+ ],
  "manter": [],
  "_pendenciasUsuario": []
 }
