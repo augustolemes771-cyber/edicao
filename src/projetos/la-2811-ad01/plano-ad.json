@@ -3,7 +3,7 @@
  "_copy": "Quem tem gordura no fígado bate as botas cedo, e eu, como especialista, vou te dizer o que você pode fazer para mudar isso. Bom, você pode se perguntar “Mas eu não sei se eu tenho gordura no fígado”. Vamos ver? Você tem aquela pancinha que não sai com nada? Provavelmente você tem. Se quando você peida ninguém aguenta ficar perto de você, isso é um sinal. Se você tem aquelas manchas escuras aqui no pescoço, virilhas e axilas, tem que ficar atento, porque isso é sinal de resistência insulínica. “Ai, mas eu fui no médico, deu lá a gordura no fígado, a esteatose hepática, e ele falou que era para mudar somente a alimentação e fazer exercício físico.” Tá corretíssimo. Mas tem uma coisa que você pode fazer além disso, que é usar uma suplementação. Vou te mostrar algo que pode te ajudar. E eu tô falando do NAC, a N-Acetil Cisteína. Ela é a precursora da glutationa, um dos maiores e mais importantes antioxidantes do nosso organismo, e quando o fígado melhora de verdade, aquela pancinha persistente vai embora junto. Por isso ele está sendo tão estudado ultimamente para a gordura no fígado. Se no caso seu médico não te passou, ele pode estar desatualizado. Porque é um suplemento super fácil de achar, super acessível, que você pode tomar por no mínimo uns 3 meses. Uma cápsula por dia já faz uma grande diferença. E sabe o que eu achei? O NAC original aqui no link abaixo. Sim, gente, a Always Fit, a marca oficial, disponível com procedência verificada, a preço de fábrica. Então corre e aproveita, que eu não sei até quando vai estar disponível.",
  "_avisos": [
   "EDITOR: 'Se a criadora não tiver o produto coloca um B-roll ... tela dividida': ela mostra o pote do NAC no CTA (quadros 99-100 s e 110 s do bruto), então sem B-roll (regra 4).",
-  "mudosBruto (corrigidos pelo verificador): gordura 1.26-1.78, 12.52-12.83 (vale de energia 12.52-12.55 entre 'tenho' e 'gordura'; com 12.54 a grade levava o início a 12.561 e sobrava o 'g'), 40.08-40.43, 80.04-80.35 (o 'pra a' fica em 79.86-80.02, mudo começa no vale 80.02-80.06). Prova com whisper-janela no WAV mudo: '...se eu tenho' | 'no fígado'; 'ultimamente para' | 'do fígado'.",
+  "mudosBruto (decisão do verificador): gordura 1.26-1.78, 12.50-12.83 (volume=enable atrasa ~20-40 ms: efetivo ~12.54, no vale entre 'tenho' e 'gordura'), 40.08-40.43, 80.04-80.35.",
   "manter 79.50-79.85 retirado: o trecho não tem fala (o 'pra a' está em 79.86-80.02).",
   "Portão pode reprovar audio-buraco nos 4 mudos de 'gordura' (silêncio pedido pelo roteiro 'Muta a palavra gordura'): não é emenda.",
   "Repetições suspeitas do ads-literal (7.08-9.96 'você pode' / 14.34-27.85 'você tem') são frases paralelas da copy: nada cortado.",
@@ -31,7 +31,7 @@
    1.78
   ],
   [
-   12.52,
+   12.5,
    12.83
   ],
   [
