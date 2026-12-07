@@ -1,0 +1,28 @@
+{
+ "_roteiro": "Fernanda: 29/11 AD 03 - Mounjar Natural (não mostra o produto: B-roll em tela dividida na 1ª menção 'E isso aqui, o Mounjar natural... feno grego' e do CTA 'Confere aqui nesse link' ao fim); sem legenda e sem headline; seta até o fim",
+ "_copy": "O segredo para ir ao banheiro todos os dias não é isso aqui. O mamão ajuda, não vou mentir, mas tem algo melhor. Eu to falando do psyllium, uma fibra que alimenta as bactérias boas que ficam dentro do nosso intestino e que faz ele funcionar todos os dias, reguladinho. E isso aqui, o Mounjar natural tem tudo que você precisa, pois… são fibras prebióticas do psyllium, junto com berberina, garcínia e feno-grego, tudo numa cápsula que não tem gosto de nada e você toma junto com a sua refeição, com um copo de água, sem misturar nada em nada e se beneficia de tudo que essas fibras boas fazem pra gente. Inclusive, tratar o nosso intestino travado. Confere aqui nesse link abaixo por quanto tá saindo pra você, porque eu já garanti o meu do resto do ano. Eu tenho certeza que depois que você começar a tomar essas cápsulas, você vai ao banheiro todos os dias.",
+ "_avisos": [
+  "ads-literal: 'REPETIÇÃO SUSPEITA 22.22-28.60' = falso positivo ('junto com a berberina' x 'você toma junto com a sua refeição', as duas na copy); tomada única, nada cortado.",
+  "Produto: a Fernanda não mostra o Mounjar Natural nem o mamão (folha a cada 3 s + 0-4 s e 15,5-19,5 s a cada 0,5 s: mãos vazias). B-roll .painel/mcf/ref/mounjar-natural.png (mesma foto do fe-2111-ad04) em tela dividida."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "Criadora começa o vídeo com mamão em mãos igual ao da ref ('não é isso aqui')",
+   "temos": "ela grava sem o mamão (mãos vazias em 'não é só comer mamão')",
+   "fez": "mantido como gravado, sem B-roll de mamão (o roteiro não pede ao editor)",
+   "pergunta": "Aceita sem o mamão ou ela regrava o começo com o mamão em mãos? [aceitar] [regravar]",
+   "bloqueia": false
+  }
+ ],
+ "semLegenda": true,
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "cortar": [],
+ "manter": [],
+ "produto": [
+  {"de": 16.2, "ate": 25.15, "img": ".painel/mcf/ref/mounjar-natural.png", "modo": "topo"},
+  {"de": 39.25, "ate": 52.16, "img": ".painel/mcf/ref/mounjar-natural.png", "modo": "topo"}
+ ]
+}
