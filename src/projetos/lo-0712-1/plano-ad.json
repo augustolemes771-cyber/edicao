@@ -1,0 +1,40 @@
+{
+ "_roteiro": "Lorena: 07/12 AD 01 - Fit Hair (Always Fit) (mostra o pote no fim: sem B-roll); sem legenda, sem headline; partes em AZUL da copy (gancho '4 suplementos...ampola.' e os nomes Biotina/Zinco/Ferro/Cisteína) na voz IA (edge-tts pt-BR-FranciscaNeural, -10,5 dB p/ casar com a voz dela): bruto.mov = 6,3 s de clipe silencioso dela (bruto-orig 4,6-10,9 s) com o gancho IA + bruto-orig inteiro com os nomes IA nas pausas que ela deixou (src/projetos/lo-0712-1/ia.json e ia-bruto.json; out/lo-0712-1-ia.py); lista 1./2./3./4. à esquerda com BIOTINA(3), ZINCO(4), FERRO(2), CISTEÍNA(1) entrando na fala da IA, como a captura da ref (out/lo-0712-1-lista.py, sobreposta ao final-base); seta até o fim",
+ "_copy": "Copy: 4 suplementos que toda mulher com queda de cabelo precisa conhecer antes de comprar mais uma ampola. Opa, vem comigo! Biotina, nota 3. Colaborou para o aspecto dos meus fios e das minhas unhas, mas sozinha ela não deu conta, e foi por isso que eu vivia frustrada, tomando biotina e vendo o cabelo no ralo do mesmo jeito. Zinco, nota 4. Contribuiu para manter os fios e as unhas mais resistentes e deu aquela sensação de que o cabelo parou de ficar tão quebradiço. Ferro, top 2. Auxiliou no transporte de oxigênio até a raiz e ajudou a tirar aquela sensação de cansaço que vinha junto com a queda. Cisteína, top 1. Esse é o aminoácido que forma o cabelo, a matéria-prima do fio. Colaborou para a estrutura da queratina, e o cabelo ficou com mais corpo e mais bonito. Só que tu comprar tudo isso separado, ferro num pote, zinco em outro, cisteína em outro e B12 metilada em outro, sai mais de R$200 por mês. Por isso eu peguei o Fit Hair aqui, da Always Fit. Com apenas 1 cápsula por dia, ele junta ferro, zinco, cobre, selênio, cisteína, biotina, B12 metilada (a forma ativa), vitamina C, vitamina E e o complexo B inteiro. Os minerais vêm na forma de bisglicinato, que é quelada, de alta absorção. Tá saindo bem mais em conta comprar por aqui do que em farmácia. Pra não correr o risco de pegar um produto que não é o original, eu recomendo pegar da loja oficial aqui. Se tiver aparecendo o link aqui embaixo, é porque ainda tem estoque, então clica e leva antes que acabe.",
+ "semLegenda": true,
+ "headline": null,
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "cortar": [
+  [
+   19.6,
+   22.88
+  ],
+  [
+   41.0,
+   41.68
+  ],
+  [
+   101.35,
+   102.58
+  ]
+ ],
+ "_avisos": [
+  "Tempos no bruto NOVO (= bruto-orig + 6,3 s, por causa do gancho IA na frente). bruto-orig.mov guardado.",
+  "19,6-22,88 s (orig 13,3-16,58): 1ª tomada 'Nota 3. Colaborou...' interrompida; fica a 2ª 'Nota 3, tá? Colaborou para o aspecto...'.",
+  "41,0-41,68 s (orig 34,7-35,38): 'Olha,' antes de 'nota 4' sai (a IA fala 'Zinco.' logo antes; copy = 'Zinco, nota 4').",
+  "101,35-102,58 s (orig 95,05-96,28): 1º 'Por isso' (gaguejada), fica o 2º 'Por isso eu peguei o Fit Hair'.",
+  "Repetições suspeitas 80,90-86,86 ('o cabelo...') e 95,59-97,99 ('em outro, B12 metilado em outro') são texto da copy (frases paralelas), não regravação.",
+  "Criadora gravou de blazer PRETO (o roteiro pedia jaleco/blusa branca): material da criadora, não dá para corrigir na edição."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "Cria uma voz na IA que irá falar isso (partes em azul)",
+   "temos": "sem ElevenLabs (sem créditos, regra 24/11)",
+   "fez": "voz neural grátis edge-tts pt-BR-FranciscaNeural (feminina) no gancho e nos 4 nomes",
+   "pergunta": "A voz IA feminina (Francisca) serve ou prefere outra? [manter Francisca] [trocar por voz masculina Antonio] [outra voz que você mandar]",
+   "bloqueia": false
+  }
+ ]
+}
