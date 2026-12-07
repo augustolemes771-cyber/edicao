@@ -5,7 +5,9 @@
   "ads-literal: REPETIÇÕES SUSPEITAS (2.93-10.78 'toda hora... toda hora', 11.97-14.57 'não é bom de engolir, não é bom de nada', 24.68-26.42 'todos os dias... todos os dias') são da copy (anáfora): uma tomada só, nada cortado.",
   "Headline entra por sobreposição com alfa DEPOIS do render do montar-ads (emoji colorido; precedente lo-0212-7, mesmo AD com a Lorena). Script out/v0212-ad07-sobrepor.py; base out/v0212-ad07-final-base.mp4.",
   "Altura da headline: 'bem no centro da tela' (y 960) cai no queixo/boca da Vanessa (queixo medido 850-1195 px no rosto.json; na ref o centro cai na testa porque o rapaz grava de baixo para cima). Pus logo abaixo do queixo (centro y 1290), o mais perto do centro sem tampar o rosto; legenda desce para y >= 1440 (legendaY) para não encostar na headline.",
-  "Legenda: a coluna EDITOR deste AD na Vanessa não traz 'Sem headline e sem legendas' (o da Lorena trazia, copiado do AD 06): mantive a legenda padrão vermelha."
+  "Legenda: a coluna EDITOR deste AD na Vanessa não traz 'Sem headline e sem legendas' (o da Lorena trazia, copiado do AD 06): mantive a legenda padrão vermelha.",
+  "Seta em 45,88 s do bruto ('mas faz o seguinte, confere aqui, clica nesse link'): o automático pegava 'Eu não sei se ainda tá nessa promoção' (44,22 s), que é outra frase da copy.",
+  "checar-plano 'a ficha tem HEADLINE e o plano não tem headline': a headline existe, entra por sobreposição (headline.png), por isso 'headline': null no plano."
  ],
  "split": [],
  "fotos": [],
@@ -14,5 +16,6 @@
  "legenda": "meio",
  "estiloLegenda": "vermelho",
  "legendaY": 1440,
- "cortar": []
+ "cortar": [],
+ "seta": 45.88
 }

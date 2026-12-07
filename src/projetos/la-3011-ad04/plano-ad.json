@@ -1,0 +1,19 @@
+{
+ "_roteiro": "Larissa: 30/11 AD 04 - Mounjarin Psyllium da Etron (não mostra o pote, só a cápsula amarela na mão: B-roll do produto em cima na 1ª menção 'esse psyllium da Etron' e do CTA 'Confere' ao fim); começa com mamão em mãos; sem legenda e sem headline; seta até o fim",
+ "_copy": "O segredo para ir ao banheiro todos os dias não é isso aqui. O mamão ajuda, não vou mentir, mas tem algo melhor. Eu tô falando do psyllium, uma fibra que alimenta as bactérias boas que ficam dentro do nosso intestino e ajuda ele a funcionar todos os dias, reguladinho. E esse Psyllium da Etron tem tudo que você precisa, pois… é a fibra do psyllium numa cápsula que não tem gosto de nada. Você toma junto com a sua refeição, com um copo de água, sem misturar nada em nada, e se beneficia de tudo que essa fibra boa faz pra gente. Inclusive, ajudar quando o intestino tá travado. Confere aqui nesse link abaixo por quanto tá saindo pra você, porque eu já garanti o meu do resto do ano. Eu tenho certeza que depois que você começar a tomar essas cápsulas, o seu intestino vai agradecer.",
+ "_avisos": [
+  "'Obrigado.' em 58.38 s do bruto é alucinação do Whisper (confiança 0,48; whisper-janela 55.5-59.7 não ouve nada depois de 'agradecer' 57.06 s; energia < -36 dB): cortado 57.45 s até o fim do bruto.",
+  "Produto: em nenhum quadro do bruto aparece o pote, só a cápsula amarela (folhas fps 1/3 e 24-54 s a 1 fps): B-roll do Mounjarin Psyllium (foto .painel/mcf/ref/mounjarin-psyllium.webp, marca Etron, a mesma que a criadora fala)."
+ ],
+ "split": [],
+ "fotos": [],
+ "produto": [
+  {"de": 19.7, "ate": 28.3, "img": "public/projetos/la-3011-ad04/mounjarin-psyllium.jpg", "modo": "topo"},
+  {"de": 40.6, "ate": 57.45, "img": "public/projetos/la-3011-ad04/mounjarin-psyllium.jpg", "modo": "topo"}
+ ],
+ "headline": null,
+ "semLegenda": true,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "cortar": [[57.45, 59.7]]
+}
