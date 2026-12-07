@@ -8,12 +8,30 @@
  "cortar": [],
  "manter": [],
  "split": [
-  {"de": 0, "ate": 7.85, "video": "public/projetos/v0212-ad05/ref-clipe-dores.mp4", "inicio": 0, "mudoOk": true}
+  {
+   "de": 0,
+   "ate": 7.85,
+   "video": "public/projetos/v0212-ad05/ref-clipe-dores.mp4",
+   "inicio": 0,
+   "mudoOk": true
+  }
  ],
  "fotos": [],
  "produto": [],
- "mudosBruto": [[0.93, 1.59]],
+ "mudosBruto": [
+  [
+   0.93,
+   1.59
+  ]
+ ],
  "sons": [
-  {"de": 0.93, "arquivo": "public/projetos/v0212-ad05/piii.wav", "dur": 0.66, "volume": 1.0}
- ]
+  {
+   "de": 0.93,
+   "arquivo": "public/projetos/v0212-ad05/piii.wav",
+   "dur": 0.66,
+   "volume": 1.0
+  }
+ ],
+ "rostoY": 513,
+ "olhosY": 461
 }
