@@ -11,7 +11,56 @@
   ]
  ],
  "manter": [],
- "produto": [],
+ "produto": [
+  {
+   "de": 106.74,
+   "ate": 111.3,
+   "img": "public/projetos/lo-0412-3/alwaysfit-complexo-b-1.png",
+   "modo": "canto",
+   "box": [
+    800,
+    40,
+    248,
+    330
+   ]
+  },
+  {
+   "de": 111.3,
+   "ate": 115.9,
+   "img": "public/projetos/lo-0412-3/alwaysfit-complexo-b-2.png",
+   "modo": "canto",
+   "box": [
+    800,
+    40,
+    248,
+    330
+   ]
+  },
+  {
+   "de": 155.18,
+   "ate": 162.5,
+   "img": "public/projetos/lo-0412-3/alwaysfit-complexo-b-3.png",
+   "modo": "canto",
+   "box": [
+    800,
+    40,
+    248,
+    330
+   ]
+  },
+  {
+   "de": 162.5,
+   "ate": 171.1,
+   "img": "public/projetos/lo-0412-3/alwaysfit-complexo-b-4.png",
+   "modo": "canto",
+   "box": [
+    800,
+    40,
+    248,
+    330
+   ]
+  }
+ ],
  "_avisos": [
   "Tomada errada cortada 52,65-60,42 s do bruto: 'Essas versões mais baratinhas, normalmente, elas estão na forma de cia-' (interrompida, whisper-janela 55,5-62,3) -> fica o recomeço 'Essas versões mais baratinhas, elas normalmente estão na forma de cianocobalamina' (60,48 s). Transcrição da janela 52,6-66,3 refeita com whisper-janela (TOMADA ENGOLIDA do ads-literal) e 82,4-94,7 s retemporizada (+0,5 s); original em transcricao-orig.json.",
   "REPETIÇÃO SUSPEITA 21-27 s ('o problema'), 32-35 s ('ajuda na'), 91-92 s ('toma, toma, toma'), 108-115 s ('complexo B'), 116-125 s ('na forma de... a forma ativa') = anáforas/frases paralelas da própria copy, mantidas.",
