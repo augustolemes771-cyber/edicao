@@ -4,17 +4,44 @@
  "_avisos": [
   "Clipe da ref recortado só na região do desenho (crop 560x344 a partir de y 12 do 576x1024, sem a tarja 'Suplemento para dores articulares' e sem a apresentadora), zoom leve, contraste +7%, cor mais quente e câmera lenta 1,2x para cumprir 'muda um pouco na edição' (variação diferente da usada em fe-2711-ad02, que foi espelhada). A ref fica em tela dividida até 8,43 s; o recorte vai de 0 a 8,4 s (10,07 s depois da câmera lenta) e o split termina em 10,30 s do bruto, no fim de 'articulações', junto com a headline.",
   "Headline sem o emoji ‼️ da ref: texto exatamente como a ficha, em 1 linha (mesmo PNG do fe-2711-ad02).",
-  "Pausa real 38,44-41,80 s no bruto antes de 'E é por isso que eu gosto' (o Whisper espalhou as palavras no silêncio): B-roll começa em 41,80."
+  "Pausa real 38,44-41,80 s no bruto antes de 'E é por isso que eu gosto' (o Whisper espalhou as palavras no silêncio): B-roll começa em 41,80.",
+  "Transcrição retemporizada pela energia + whisper-janela onde o Whisper pôs palavras no silêncio: 'Artrite, nervo' (12,24 s), 'E é por isso que eu gosto de usar o Alivo Life' (41,81 s), 'E sabe o que é melhor? Ele' (92,46 s). Nenhuma palavra apagada."
  ],
  "split": [
-  {"de": 0, "ate": 10.3, "video": "public/projetos/la-2811-ad02/ref-camis-var.mp4", "inicio": 0}
+  {
+   "de": 0,
+   "ate": 10.3,
+   "video": "public/projetos/la-2811-ad02/ref-camis-var.mp4",
+   "inicio": 0
+  }
  ],
  "fotos": [
-  {"de": 0, "ate": 10.3, "img": "public/projetos/la-2811-ad02/headline.png", "modo": "canto", "box": [60, 790, 960, 110]}
+  {
+   "de": 0,
+   "ate": 10.3,
+   "img": "public/projetos/la-2811-ad02/headline.png",
+   "modo": "canto",
+   "box": [
+    60,
+    790,
+    960,
+    110
+   ]
+  }
  ],
  "produto": [
-  {"de": 41.8, "ate": 51.2, "img": "public/projetos/la-2811-ad02/alivo-life.png", "modo": "topo"},
-  {"de": 93.3, "ate": 104.96, "img": "public/projetos/la-2811-ad02/alivo-life.png", "modo": "topo"}
+  {
+   "de": 41.8,
+   "ate": 51.2,
+   "img": "public/projetos/la-2811-ad02/alivo-life.png",
+   "modo": "topo"
+  },
+  {
+   "de": 93.8,
+   "ate": 104.96,
+   "img": "public/projetos/la-2811-ad02/alivo-life.png",
+   "modo": "topo"
+  }
  ],
  "headline": null,
  "legenda": "meio",
