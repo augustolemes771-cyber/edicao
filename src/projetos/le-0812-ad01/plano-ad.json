@@ -6,7 +6,8 @@
   "Gaguejada 125,69-125,99 s ('Só para pra pensar'): sai o 'para' (energia: Só 125,4-125,66 / para 125,72-125,96 / pra 126,02-126,14 / pensar 126,23-126,68; whisper-janela confirma 'Só para para pensar' e janela a partir de 126,18 começa em 'pensar'). Fica 'Só pra pensar' (copy).",
   "Repetições do ads-literal mantidas por serem da copy ou fala corrida sem regravação: 'começou a ... começou a' (33-37 s), 'o óleo de ... o óleo de' (84-86 s), 'aqui embaixo, que vai aparecer aqui pra vocês aqui embaixo' (154-158 s).",
   "Telas divididas casadas com os gestos (quadros a 2 fps): mão direita para cima 8,0-10,0 s, esquerda 10,3-12,3 s, direita 12,5-14,7 s. A criadora apontou ~2,2 s em cada (não 3 s) e as pausas entre os 'assim' têm 1,3-1,5 s; clipe 1 de 7,95 a 10,3 s, clipe 2 de 10,25 a 12,5 s, clipe 3 de 12,45 a 15,8 s (entra no 'você precisa' para fechar 3 s). Pausas dos gestos mantidas (manter). Clipes mudos de propósito (mudoOk), como em lo-0812-1: o som da ref é a voz do apresentador.",
-  "'composto meno' -> 'Composto Meno' (grafia). Original em transcricao-orig.json."
+  "'composto meno' -> 'Composto Meno' (grafia). Original em transcricao-orig.json.",
+  "Transcrição retemporizada pela energia no início ('Só fica nesse' 0,60 s) e nas duas tomadas de 'Só pra pensar' (Whisper adiantado ~1 s); 'ela' 32,95 s e 'não' 135,5 s são fracos (-41/-44 dB) e o corte de pausas os comia: manter."
  ],
  "_pendenciasUsuario": [
   {
@@ -31,6 +32,10 @@
  ],
  "manter": [
   [
+   0.5,
+   1.0
+  ],
+  [
    9.25,
    10.85
   ],
@@ -41,6 +46,14 @@
   [
    14.05,
    15.65
+  ],
+  [
+   32.85,
+   33.35
+  ],
+  [
+   135.3,
+   135.8
   ]
  ],
  "split": [
