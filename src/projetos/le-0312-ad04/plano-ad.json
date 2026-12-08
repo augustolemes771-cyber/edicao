@@ -4,7 +4,8 @@
  "_avisos": [
   "Tomadas erradas (a criadora diz 'Errei!'): 25,3-29,5 'Você pode ter aquela famosa... Errei!' (fica a 2a tomada); 33,25-34,0 só o 'Errei!' depois de 'búfala' (ela segue com 'Você pode ter mais vontade', não regravou a frase); 48,85-60,5 'Mas eu já vinha ... de quem quer cuidar... Errei!' (fica a 2a); 120,15-127,75 'Mas você precisa ter muito cuidado, gente, porque tem muita... Errei!' (fica a 2a).",
   "Anáfora da copy mantida: 'têm esse volume aqui. Se você tem esse volume' e 'loja oficial ... Na loja oficial' (ads-literal marcou REPETIÇÃO SUSPEITA; são da copy). '100mg de magnésio, 100mg de L-glutamina': a copy diz 1000mg na L-glutamina, o Whisper ouve '100' nas duas (janela curta 85,4-86,75 = '100 miligramas'); legenda segue a fala.",
-  "Foto do começo da ref: recortada do quadro de 1,0 s da ref (576x1024, caixa [111,112,465,470], foto + legenda branca da ref), ampliada para 480x485 e posta em [40,200]: em cima da ponta do apontador (a criadora aponta para cima com um apontador de mãozinha à esquerda, 0-4 s), acima da cabeça, sem tampar o rosto. Fica de 0 a 5,0 s (fim de 'têm esse volume aqui'), como na ref (some antes de 'Se você tem esse volume')."
+  "Foto do começo da ref: recortada do quadro de 1,0 s da ref (576x1024, caixa [111,112,465,470], foto + legenda branca da ref), ampliada para 480x485 e posta em [40,200]: em cima da ponta do apontador (a criadora aponta para cima com um apontador de mãozinha à esquerda, 0-4 s), acima da cabeça, sem tampar o rosto. Fica de 0 a 5,0 s (fim de 'têm esse volume aqui'), como na ref (some antes de 'Se você tem esse volume').",
+  "manter em fala baixa (40-55 dB, piso ~15 dB) que o detector de silêncio marcou como pausa e o montar dava como 'palavra sem áudio': 34,6-35,66 'Você pode', 41,8-42,33 'Eu sei', 137,45-137,98 'que é o'."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
@@ -26,7 +27,20 @@
    127.75
   ]
  ],
- "manter": [],
+ "manter": [
+  [
+   34.6,
+   35.66
+  ],
+  [
+   41.8,
+   42.33
+  ],
+  [
+   137.45,
+   137.98
+  ]
+ ],
  "split": [],
  "fotos": [
   {
