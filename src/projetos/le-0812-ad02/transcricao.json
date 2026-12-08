@@ -51,48 +51,48 @@
  {
   "text": " assim,",
   "startMs": 2700,
-  "endMs": 3300,
+  "endMs": 3330,
   "timestampMs": null,
   "confidence": 0.999432
  },
  {
   "text": " assim",
-  "startMs": 3300,
-  "endMs": 4880,
+  "startMs": 4850,
+  "endMs": 5520,
   "timestampMs": null,
   "confidence": 0.97507
  },
  {
   "text": " ou",
-  "startMs": 4880,
-  "endMs": 5200,
+  "startMs": 6800,
+  "endMs": 7050,
   "timestampMs": null,
   "confidence": 0.822058
  },
  {
   "text": " assim.",
-  "startMs": 5200,
-  "endMs": 7440,
+  "startMs": 7050,
+  "endMs": 7420,
   "timestampMs": null,
   "confidence": 0.999977
  },
  {
   "text": " Você",
-  "startMs": 7440,
-  "endMs": 7990,
+  "startMs": 7820,
+  "endMs": 8200,
   "timestampMs": null,
   "confidence": 0.999905
  },
  {
   "text": " precisa",
-  "startMs": 7990,
-  "endMs": 8330,
+  "startMs": 8350,
+  "endMs": 8700,
   "timestampMs": null,
   "confidence": 0.999973
  },
  {
   "text": " saber",
-  "startMs": 8330,
+  "startMs": 8700,
   "endMs": 8700,
   "timestampMs": null,
   "confidence": 0.999968
@@ -1211,14 +1211,14 @@
   "confidence": 0.984932
  },
  {
-  "text": " magnésio",
+  "text": " Magnésio",
   "startMs": 84780,
   "endMs": 85680,
   "timestampMs": null,
   "confidence": 0.988314
  },
  {
-  "text": " ativo,",
+  "text": " Active,",
   "startMs": 85680,
   "endMs": 86230,
   "timestampMs": null,
@@ -1290,79 +1290,135 @@
  {
   "text": " gente.",
   "startMs": 90110,
-  "endMs": 90720,
+  "endMs": 91280,
   "timestampMs": null,
   "confidence": 0.995366
  },
  {
-  "text": " É",
-  "startMs": 91260,
-  "endMs": 91330,
+  "text": " Dimalato,",
+  "startMs": 91280,
+  "endMs": 92900,
   "timestampMs": null,
-  "confidence": 0.879773
+  "confidence": 0.9
+ },
+ {
+  "text": " bisglicinato,",
+  "startMs": 92900,
+  "endMs": 95420,
+  "timestampMs": null,
+  "confidence": 0.9
+ },
+ {
+  "text": " citrato,",
+  "startMs": 95420,
+  "endMs": 97040,
+  "timestampMs": null,
+  "confidence": 0.9
+ },
+ {
+  "text": " taurato,",
+  "startMs": 97040,
+  "endMs": 98660,
+  "timestampMs": null,
+  "confidence": 0.9
+ },
+ {
+  "text": " treonato,",
+  "startMs": 98660,
+  "endMs": 100590,
+  "timestampMs": null,
+  "confidence": 0.9
+ },
+ {
+  "text": " quelato",
+  "startMs": 100590,
+  "endMs": 101720,
+  "timestampMs": null,
+  "confidence": 0.9
+ },
+ {
+  "text": " e",
+  "startMs": 101720,
+  "endMs": 102020,
+  "timestampMs": null,
+  "confidence": 0.9
+ },
+ {
+  "text": " óxido.",
+  "startMs": 102020,
+  "endMs": 103000,
+  "timestampMs": null,
+  "confidence": 0.9
+ },
+ {
+  "text": " É",
+  "startMs": 103000,
+  "endMs": 103200,
+  "timestampMs": null,
+  "confidence": 0.9
  },
  {
   "text": " uma",
-  "startMs": 91330,
-  "endMs": 92170,
+  "startMs": 103200,
+  "endMs": 103380,
   "timestampMs": null,
-  "confidence": 0.998296
+  "confidence": 0.9
  },
  {
   "text": " suplementação",
-  "startMs": 92170,
-  "endMs": 97560,
+  "startMs": 103380,
+  "endMs": 104520,
   "timestampMs": null,
-  "confidence": 0.999075
+  "confidence": 0.9
  },
  {
   "text": " muito",
-  "startMs": 97560,
-  "endMs": 97950,
+  "startMs": 104520,
+  "endMs": 104900,
   "timestampMs": null,
-  "confidence": 0.999788
+  "confidence": 0.9
  },
  {
   "text": " mais",
-  "startMs": 97950,
-  "endMs": 99110,
+  "startMs": 104900,
+  "endMs": 105280,
   "timestampMs": null,
-  "confidence": 0.999931
+  "confidence": 0.9
  },
  {
   "text": " completa",
-  "startMs": 99110,
-  "endMs": 101430,
+  "startMs": 105280,
+  "endMs": 105810,
   "timestampMs": null,
-  "confidence": 0.99967
+  "confidence": 0.9
  },
  {
   "text": " que",
-  "startMs": 101430,
-  "endMs": 102300,
+  "startMs": 105810,
+  "endMs": 106040,
   "timestampMs": null,
-  "confidence": 0.99802
+  "confidence": 0.9
  },
  {
   "text": " um",
-  "startMs": 102300,
-  "endMs": 103340,
+  "startMs": 106040,
+  "endMs": 106210,
   "timestampMs": null,
-  "confidence": 0.534869
+  "confidence": 0.9
  },
  {
   "text": " magnésio",
-  "startMs": 103340,
-  "endMs": 105750,
+  "startMs": 106210,
+  "endMs": 107250,
   "timestampMs": null,
-  "confidence": 0.999962
+  "confidence": 0.9
  },
  {
   "text": " comum,",
-  "startMs": 105750,
-  "endMs": 107550,
+  "startMs": 107250,
+  "endMs": 107540,
   "timestampMs": null,
-  "confidence": 0.999853
+  "confidence": 0.9
  },
  {
   "text": " com",

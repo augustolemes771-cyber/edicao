@@ -1,0 +1,99 @@
+{
+ "_roteiro": "Letícia: 08/12 AD 01 - Composto Meno (não mostra o produto: B-roll em tela dividida na 1ª menção 'mas é isso que o Composto Meno entrega' e do CTA 'É só você apertar no link' ao fim); headline 1 linha no formato da Captura de tela 2026-12-07 215912.png (tarja vermelha, texto branco) reaproveitada de lo-0812-1 (mesmo roteiro), via fotos modo canto box [20,276,1039,70], só no gancho; legenda estilo 'pop' (ref tt-7658629602050411793, mesma decisão de lo-0812-1); 3 telas divididas com o clipe de cima das refs ZSqXcCwjW / ZSqX3r4UR / ZSqX36B4t (recortes já feitos em lo-0812-1, sem tarja e sem apresentador, pré-esticados 1,1x) casadas com os 3 gestos de apontar para cima; seta até o fim",
+ "_copy": "Só fica nesse vídeo se lá embaixo está seco igual um deserto do Saara, se não passa! Se você tá assim assim ou assim Você precisa saber da polêmica que a indústria prefere esconder. Esse composto tá explodindo na gringa, mas aqui no Brasil quase ninguém fala sobre ele. Olha só essas 4 coisas que aconteceram com a mãe da minha amiga depois que ela começou a usar. Primeiro, seu corpo começou a responder diferente, tipo se a imunidade tivesse subido de nível. Segundo, os sintomas da menopausa e da TPM começaram a diminuir. Aquele ressecamento que ninguém fala, foi ficando pra trás. Os fogachos que surgem do nada, de madrugada, no trabalho, no carro? Foram amenizando. Terceiro, a lubrificação íntima voltou a fluir naturalmente, a pele passou a hidratar de dentro pra fora e até o humor foi estabilizando. Sabe aquela irritação sem motivo, aquele nervoso do nada? Foi diminuindo. E quarto, que é o último mas não menos importante: o óleo de prímula e o óleo de borragem são riquíssimos em GLA, um tipo de ômega que atua como um apoio natural pro corpo. E ainda tem o óleo de linhaça com ômega-3 vegetal e a vitamina E, que ajuda a proteger suas células contra os radicais livres. Ou seja, um apoio da cabeça aos pés. Eu sei que parece bom demais pra ser verdade, mas é isso que o Composto Meno entrega: mais leveza no dia a dia, sem ter que gastar rios de dinheiro com tratamentos complicados. Só pra pensar: você já ouviu falar nele? Olha só, se você fosse comprar cada ativo separado, colágeno, ácido hialurônico, biotina, resveratrol e retinol, ia sair bem mais caro que R$150. Eu não pago isso nunca. Eu sempre compro aqui no TikTok Shop, na loja oficial. Já são milhares de avaliações 5 estrelas de pessoas que usaram e aprovaram, inclusive eu. E atenção, só quem ficou até o final do vídeo vai aproveitar uma super campanha de desconto. É só apertar o link aqui abaixo, ó, que vai aparecer aqui embaixo. Se aparecer para você, hein, porque o estoque acaba super rápido.",
+ "_avisos": [
+  "Tomada errada 120,75-125,35 s ('Só para pra pensar, você já ouviu nele? Errei.') cortada pela energia (fala 121,1-123,5 e 'errei' 124,1-124,5; o Whisper estava adiantado ~1 s); fica a 2ª tomada.",
+  "Gaguejada 125,69-125,99 s ('Só para pra pensar'): sai o 'para' (energia: Só 125,4-125,66 / para 125,72-125,96 / pra 126,02-126,14 / pensar 126,23-126,68; whisper-janela confirma 'Só para para pensar' e janela a partir de 126,18 começa em 'pensar'). Fica 'Só pra pensar' (copy).",
+  "Repetições do ads-literal mantidas por serem da copy ou fala corrida sem regravação: 'começou a ... começou a' (33-37 s), 'o óleo de ... o óleo de' (84-86 s), 'aqui embaixo, que vai aparecer aqui pra vocês aqui embaixo' (154-158 s).",
+  "Telas divididas casadas com os gestos (quadros a 2 fps): mão direita para cima 8,0-10,0 s, esquerda 10,3-12,3 s, direita 12,5-14,7 s. A criadora apontou ~2,2 s em cada (não 3 s) e as pausas entre os 'assim' têm 1,3-1,5 s; clipe 1 de 7,95 a 10,3 s, clipe 2 de 10,25 a 12,5 s, clipe 3 de 12,45 a 15,8 s (entra no 'você precisa' para fechar 3 s). Pausas dos gestos mantidas (manter). Clipes mudos de propósito (mudoOk), como em lo-0812-1: o som da ref é a voz do apresentador.",
+  "'composto meno' -> 'Composto Meno' (grafia). Original em transcricao-orig.json."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "Criadora aponta para cima por 3 s em cada um dos 3 'assim' e a tela dividida com o clipe fica 3 s",
+   "temos": "Ela apontou ~2,2 s em cada gesto (pausas de 1,3-1,5 s)",
+   "fez": "Clipes 1 e 2 ficam ~2 s no final (na duração do gesto) e o clipe 3 fica 3 s, entrando no começo de 'você precisa saber'",
+   "pergunta": "Está bom assim? [manter] [esticar os 3 clipes para 3 s cada, passando por cima da fala seguinte]",
+   "bloqueia": false
+  }
+ ],
+ "estiloLegenda": "pop",
+ "cortar": [
+  [
+   120.75,
+   125.35
+  ],
+  [
+   125.69,
+   125.99
+  ]
+ ],
+ "manter": [
+  [
+   9.25,
+   10.85
+  ],
+  [
+   11.45,
+   12.85
+  ],
+  [
+   14.05,
+   15.65
+  ]
+ ],
+ "split": [
+  {
+   "de": 7.95,
+   "ate": 10.3,
+   "video": "public/projetos/le-0812-ad01/ref-split1-7684417982751182098.mp4",
+   "inicio": 0,
+   "mudoOk": true
+  },
+  {
+   "de": 10.25,
+   "ate": 12.5,
+   "video": "public/projetos/le-0812-ad01/ref-split2-7645299761201024274.mp4",
+   "inicio": 0,
+   "mudoOk": true
+  },
+  {
+   "de": 12.45,
+   "ate": 15.8,
+   "video": "public/projetos/le-0812-ad01/ref-split3-7678448184955342081.mp4",
+   "inicio": 0,
+   "mudoOk": true
+  }
+ ],
+ "fotos": [
+  {
+   "img": "public/projetos/le-0812-ad01/headline.png",
+   "de": 0,
+   "ate": 7.0,
+   "modo": "canto",
+   "box": [
+    20,
+    276,
+    1039,
+    70
+   ]
+  }
+ ],
+ "produto": [
+  {
+   "de": 109.97,
+   "ate": 120.72,
+   "img": "public/projetos/le-0812-ad01/composto-meno.jpg",
+   "modo": "topo"
+  },
+  {
+   "de": 152.92,
+   "ate": 164.3,
+   "img": "public/projetos/le-0812-ad01/composto-meno.jpg",
+   "modo": "topo"
+  }
+ ],
+ "rostoY": 986,
+ "olhosY": 915
+}
