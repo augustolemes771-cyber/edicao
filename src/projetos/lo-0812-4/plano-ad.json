@@ -6,7 +6,8 @@
   "Item 2 = SEGUNDO vídeo dentro da ref ssstik.io_1796697068521: o 1º item da ref (0-2,6 s) é a imagem do homem no vaso (a mesma da Captura 233047) e o 2º (2,8-6,6 s) é o desenho do homem com nuvem verde; recorte crop 396:220:90:576 (só o desenho, sem o intestino de acrílico nem o apresentador), inicio 3,0 s, sem som (na ref ele roda com a fala do apresentador por cima): mudoOk.",
   "Itens no topo centralizados, proporção original (box com a mesma razão da imagem/recorte): foto1 720x481, vídeo 780x433, foto3 560x486, y=90; não cobrem o rosto (no máximo a ponta do cabelo a 13 s).",
   "REPETIÇÃO SUSPEITA 63,04-68,64 s ('aquela vontade de ... Aquela vontade de') e 130,22-132,64 s ('muito mais trabalho e sair muito mais caro') = anáfora/frase da copy, não regravação: mantidas.",
-  "'Aproveita!' no fim (150,1-151,15 s) é fala a mais da criadora (fecho do CTA, como 'gente'/'tá'): mantido; a pausa entre 'rápido' e 'Aproveita' tem só 0,04 s e cortar ali comeria o fim de 'rápido'."
+  "'Aproveita!' no fim (150,1-151,15 s) é fala a mais da criadora (fecho do CTA, como 'gente'/'tá'): mantido; a pausa entre 'rápido' e 'Aproveita' tem só 0,04 s e cortar ali comeria o fim de 'rápido'.",
+  "Pausa falsa 141,675-142,025 s no silencios.json: é 'apertar no' falado baixo (whisper-janela 141,62-142,16 ouve 'só apertando'); protegido com manter [141.62, 142.16] e transcrição retemporizada pela energia (também no gancho 0-25 s, 'que é o último' e 'O Mounjarin')."
  ],
  "_pendenciasUsuario": [],
  "headline": null,
@@ -24,6 +25,10 @@
   [
    13.5,
    16.2
+  ],
+  [
+   141.62,
+   142.16
   ]
  ],
  "split": [
