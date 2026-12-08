@@ -6,7 +6,8 @@
   "Ref '10 - 3 M - Pp.mp4' assistida (24 quadros, modo local): sem legenda, sem headline; tem uma foto pequena de rosto com acne no canto ~0:21 e a apresentadora mostrando os potes; o roteiro não pede a foto nem clipe da ref: não colocados (roteiro à risca, nada a mais).",
   "A criadora não falou 'sem dor' (copy: 'sem esforço, sem dor, sem aquele desconforto'); conferido com whisper-janela 18,5-23,5 s: fala dela, nada a cortar (pendência copy-nao-gravada, não bloqueia).",
   "'Obrigado.' no fim (85,84 s, confiança 0,34) é alucinação do Whisper no silêncio final (whisper-janela 82-86,1 s não ouve nada depois de 'pegue o seu'; energia -56 a -67 dB depois de 85,35 s): cortar [[85,75, 86,17]] para o rabo sair de 'seu' (85,30 s) e não do silêncio.",
-  "Transcrição retemporizada pela energia (sem apagar palavras): 'Por que funciona' 54,44 -> 55,00 s (havia pausa 54,5-55,0 s) e 'Caso você queira experimentar' 78,80 -> 80,62 s (pausa 78,9-80,6 s); o Whisper tinha posto essas palavras dentro das pausas."
+  "Transcrição retemporizada pela energia (sem apagar palavras): 'Por que funciona' 54,44 -> 55,00 s (havia pausa 54,5-55,0 s) e 'Caso você queira experimentar' 78,80 -> 80,62 s (pausa 78,9-80,6 s); o Whisper tinha posto essas palavras dentro das pausas.",
+  "manter (1º render conferido: a transcrição do final perdeu palavras): o pausas-fala marcou como pausa trechos de fala baixa (-25 a -40 dB) e o corte comeu 'preso' (0,78-1,48 s), o começo de 'Yakult' (1,90-2,35 s), 'ele' (59,17-59,48 s, cortado pela metade) e 'a' de 'tomar a cápsula' (75,20-75,67 s); protegidos com manter [[0,75,1,5],[1,85,2,4],[59,1,59,5],[75,15,75,72]]. 'ele é feito' fica como a criadora falou (copy: 'Psyllium é feito'): cortar meia palavra seria pior que o pronome."
  ],
  "_pendenciasUsuario": [
   {
@@ -39,6 +40,24 @@
   [
    85.75,
    86.17
+  ]
+ ],
+ "manter": [
+  [
+   0.75,
+   1.5
+  ],
+  [
+   1.85,
+   2.4
+  ],
+  [
+   59.1,
+   59.5
+  ],
+  [
+   75.15,
+   75.72
   ]
  ]
 }
