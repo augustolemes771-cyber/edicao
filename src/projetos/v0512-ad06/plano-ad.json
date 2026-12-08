@@ -3,7 +3,12 @@
  "_copy": "Sabe essas propagandas de TikTok Shop que aparecem toda hora? Pois é, aí você fala, nossa, deve ser mó golpe, porque toda hora alguém posta e isso não deve ser bom pro intestino, nem bom de engolir, nem bom de nada. Paguei minha língua, comprei essa CREATINA 3 EM 1 da Soufit e acabei com o pote e pedi outro porque eu gostei. Eu sempre fui a falsa magra, a tabarreta das minhas amigas, e queria ver meu corpo ganhando forma. Simplesmente estou fazendo a minha rotina de todo dia, que eu faço todo dia de manhã. Eu coloco 2 scoops da CREATINA 3 EM 1 em 200ml de água gelada, que é creatina monohidratada com GABA e L-teanina, e lá na gringa já é febre. E como eu não posso acordar e já tomar o café, que é esse meu cafezinho, eu tomo primeiro a minha creatina e depois eu tomo o café. Ela não tem cafeína, então ajuda no foco sem me deixar acelerada. E tava na promoção, eu comprei por uma fração do preço. Não sei se ainda tá nessa promoção. Só apertar aqui no link abaixo e pegar o seu.",
  "headline": null,
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   0.19,
+   0.5
+  ]
+ ],
  "fotos": [],
  "produto": [],
  "_avisos": [
@@ -14,7 +19,8 @@
   "Ângulo: o roteiro pede à criadora gravar de baixo para cima como a ref; ela gravou de frente, levemente de cima (material dela, não dá para corrigir na edição sem inventar efeito).",
   "seta: o montar-ads punha a seta em 61,4 s do bruto ('Eu comprei por uma fração', gatilho frase > 4 s); fixada em 66,45 s do bruto, no início de 'Aperta aqui embaixo no link' (frase do CTA), até o fim.",
   "Transcrição (original em transcricao-orig.json, nada apagado): 'Sabe' retemporizado de 0,02-0,28 para 0,25-0,44 s e 'aquelas' para 0,44 s (o S de 'Sabe' começa em 0,25 s: sibilante >4 kHz 54-79% em 0,26-0,34 s, vogal em 0,36 s; o som em 0,02-0,16 s é um baque grave; o montar deixava um fragmento de 0,13 s antes da voz); grafia 'esculpes' -> 'scoops' e '3M1' -> '3 em 1' (como a copy).",
-  "AVISO 'a ficha tem HEADLINE e o plano não tem headline': justificado, a headline entra pela sobreposição (out/v0512-ad06-sobrepor.py)."
+  "AVISO 'a ficha tem HEADLINE e o plano não tem headline': justificado, a headline entra pela sobreposição (out/v0512-ad06-sobrepor.py).",
+  "manter [0.19, 0.5]: o S de 'Sabe' (sibilante desde 0,25 s); sem ele o 1º trecho começava em 0,28 s e comia o S."
  ],
  "_pendenciasUsuario": [],
  "seta": 66.45
