@@ -8,12 +8,17 @@
   "manter [132,33-132,73]: 'e o' (de 'loja oficial e o produto') é fala baixa (-42 dB) confirmada pela whisper-janela (e 132,34 / o 132,52); o corte de silêncio comia.",
   "Repetições suspeitas do ads-literal (56-58 'na hora de', 110-113 'depende de', 119-126 'em outro', 145-147 'aparecer pra você') são frases paralelas da copy: nada cortado. Sem tomada errada no bruto.",
   "Produto: em nenhum quadro (folha a cada 5 s) ela mostra o Fit Hair: B-roll fit-hair.jpg (mesma foto de lo-0812-3, .painel/mcf/ref/fit-hair.jpg) em tela dividida de 'O Fit Hair da Always Fit' (89,6) até 'complexo B' (103,55) e do CTA 'É só você apertar no link' (141,7) ao fim.",
-  "Copy não gravada: ela não fala 'biotina' na lista de ativos nem '(metilcobalamina)'; diz 'você' no lugar de 'tu' e acrescenta 'gente/amigas' (fala dela, mantida)."
+  "Copy não gravada: ela não fala 'biotina' na lista de ativos nem '(metilcobalamina)'; diz 'você' no lugar de 'tu' e acrescenta 'gente/amigas' (fala dela, mantida).",
+  "Início: o 'S' de 'Só' começa em 0,75 s no bruto (agudos >3,5 kHz); a 1ª montagem começava ~0,78 s (portão: aviso 'fala começa em 0,00 s'); manter [0,7-1,0] e remontado."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "pop",
  "cortar": [],
  "manter": [
+  [
+   0.7,
+   1.0
+  ],
   [
    3.1,
    4.0
