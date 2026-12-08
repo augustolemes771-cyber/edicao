@@ -23,10 +23,10 @@
       "img": "public/projetos/fe-0412-ad04/foto2.png",
       "modo": "canto",
       "box": [
-        620,
+        760,
         40,
-        420,
-        197
+        280,
+        131
       ]
     },
     {
@@ -61,7 +61,8 @@
     "Palavra 'pochete' fica: o roteiro deste AD não manda mutar (regra 6 só quando o roteiro pede).",
     "Fotos: as 4 capturas do roteiro por 2,0 s do final cada, em seguida, desde a 1ª palavra ('Pochete'), no canto de cima à direita acima da cabeça (topo da cabeça ~y 380), como na ref. Por seguir os '2 segundos' do roteiro, cada foto não cai exatamente na palavra dela (as 4 palavras são ditas em ~3 s).",
     "Produto 'sem fundo': a criadora não mostra o produto; B-roll da Creatina Soufit (.painel/mcf/ref/creatina-soufit.png) recortado do fundo branco e sobreposto com alfa depois do render (montar-ads achata PNG transparente; receita lo-0212-7): out/fe-0412-ad04-sobrepor.py, base em out/fe-0412-ad04-final-base.mp4.",
-    "manter 0,78-0,90 ('P' de 'Pochete', ataque em ~0,85 s) e 21,40-21,50 (sibilante de 'só' começa em 21,46 s pela energia >4 kHz; a emenda automática cortava em 21,48)."
+    "manter 0,78-0,90 ('P' de 'Pochete', ataque em ~0,85 s) e 21,40-21,50 (sibilante de 'só' começa em 21,46 s pela energia >4 kHz; a emenda automática cortava em 21,48).",
+    "Foto 2 (olheira, close dos olhos) em 280x131 (e não 420x197 como a ref): o detector de rosto do portão tomava os olhos da foto pelo rosto da criadora (foto-tampa-rosto/cabeca-cortada falsos no 1º render, provado compondo a foto sobre o bruto: em <= 300 px de largura o maior rosto volta a ser o dela em 22/22 quadros). Ela continua na parte superior, sem tapar o rosto."
   ],
   "_pendenciasUsuario": [
     {
