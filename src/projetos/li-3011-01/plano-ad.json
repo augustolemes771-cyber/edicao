@@ -6,7 +6,8 @@
   "Tela dividida: na ref o apresentador fica em cima e os clipes de IA embaixo; aqui (padrão do motor e dos outros vídeos deste AD) o clipe vai em cima e a criadora embaixo. Clipes recortados por mim da ref (public/projetos/li-3011-01/clipA-D.mp4): só a região do clipe (abaixo da tarja da ref, y>=616/600), sem headline e sem corpo do apresentador, trecho exato entre os cortes de cena medidos na ref (scdet: 0-5,367 / 6,400-10,867 / 34,500-39,000 / 73,533-77,733 s).",
   "Variação desta creator ('diferente na edição para cada creator'): clipes A, C e D espelhados na horizontal e enquadramento ~8% mais fechado que nos outros vídeos; o clipe do sal (B) não foi espelhado porque tem o texto 'Na+' (sairia de trás pra frente). O 2º clipe começa em 6,40 s da ref (copo com o sal caindo), como na ref, e não em 6,93 como no la-3011-ad01; os 5,37-6,40 s da ref são a mão do apresentador no copo (corpo dele) e ficam fora.",
   "Momentos da ref sem tela dividida não entram: intestino em tela cheia e print de estudo (ref 47-50 e 58-59 s, falas sobre 'múltiplos estudos'/'bactérias' que a copy da Soufit não tem) e fotos pequenas de comida (ref 54-56 s): o roteiro pede só a tela dividida (regra 1). O intestino (ref 73,5 s, fala de ingredientes para o intestino que não existe nesta copy) foi para 'Seu corpo não aproveita o que você consome', mesma escolha do la-3011-ad01/v3011-ad01 (ref mostra o intestino logo antes dessa frase). Os números '50%/40%...' que a ref escreve não entram (roteiro não pede).",
-  "Palavras 'sem áudio' do --so-cortes (Se 0,90, Eu 55,42, É/o/que 83,5, na 93,64, aí 94,73, a 72,92, se 109,04...) são o Whisper adiantado: medi energia + vozeamento (autocorrelação) + bandas (100-1k/1-4k/>4k Hz) nos vãos cortados e todos são inspiração (ruído 1-6 kHz sem vozeamento, 50-60 dB contra 75-85 da fala); 'Se' inicial = sibilante >4 kHz a partir de 1,10 s (dentro do 1º trecho); 's' de 'E se' em 108,82-108,94 fica dentro do trecho. Único ajuste: manter 119,95-120,08 = cauda vozeada do 'ativo' (o corte começava em 119,98)."
+  "Palavras 'sem áudio' do --so-cortes (Se 0,90, Eu 55,42, É/o/que 83,5, na 93,64, aí 94,73, a 72,92, se 109,04...) são o Whisper adiantado: medi energia + vozeamento (autocorrelação) + bandas (100-1k/1-4k/>4k Hz) nos vãos cortados e todos são inspiração (ruído 1-6 kHz sem vozeamento, 50-60 dB contra 75-85 da fala); 'Se' inicial = sibilante >4 kHz a partir de 1,10 s (dentro do 1º trecho); 's' de 'E se' em 108,82-108,94 fica dentro do trecho. Único ajuste: manter 119,95-120,08 = cauda vozeada do 'ativo' (o corte começava em 119,98).",
+  "Splits 1 e 2 emendados (1 vai até o início do 2, 6,10 s do bruto) para não piscar a tela cheia por ~0,2 s entre eles; na ref a tela continua dividida nesse intervalo."
  ],
  "_pendenciasUsuario": [],
  "semLegenda": true,
@@ -14,7 +15,7 @@
  "split": [
   {
    "de": 0.0,
-   "ate": 5.75,
+   "ate": 6.1,
    "video": "public/projetos/li-3011-01/clipA.mp4",
    "inicio": 0.0,
    "mudoOk": true
