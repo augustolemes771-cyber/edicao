@@ -1,12 +1,13 @@
 // Revisão dos ADs das criadoras (pedido do usuário de 08/12/2026): lista os vídeos de CONTAS A POSTAR(ttk)/<Criadora>/
 // videos prontos/ (prontos, reeditados e reeditar), mostra o editado com o original ao lado e deixa aprovar ou reprovar.
 //   Aprovar  -> move a pasta do vídeo para <Criadora>/aprovados/<nome>/ (fora de videos prontos).
-//   Reprovar -> move para videos prontos/reeditar/<nome>/ e renomeia o editado com o que refazer (o mesmo jeito que o
-//               usuário fazia à mão; o botão "Reeditar vídeos errados" e o fluxo de reedição já pegam dali).
-import {existsSync, readFileSync, readdirSync, renameSync, statSync, mkdirSync} from 'node:fs';
+//   Reprovar -> move para videos prontos/reeditar/<nome>/ com o pedido completo em "o que refazer.txt" e o editado com o
+//               nome original (08/12). Pastas antigas de reeditar podem ter o pedido no nome do arquivo (jeito manual).
+import {existsSync, readFileSync, readdirSync, renameSync, statSync, mkdirSync, writeFileSync} from 'node:fs';
 import path from 'node:path';
 
 const VIDEO = /\.(mp4|mov|m4v|webm)$/i;
+export const ARQ_PEDIDO = 'o que refazer.txt';
 const IGNORAR = new Set(['desktop.ini', '.ds_store', 'thumbs.db']);
 const NAO_EDITAR = ['denner'];
 const norm = (s) => s.normalize('NFKD').replace(/[^\w ]/g, ' ').replace(/\s+/g, ' ').trim().toLowerCase();
@@ -33,6 +34,12 @@ export const criarRevisar = ({raiz}) => {
 		return r;
 	};
 	const mtime = (f) => { try { return statSync(f).mtimeMs; } catch { return 0; } };
+	// Pedido de reedição: o .txt gravado pela revisão; senão, o nome do arquivo editado (jeito manual antigo).
+	const pedido = (dir, editado, nome) => {
+		const f = path.join(dir, ARQ_PEDIDO);
+		if (existsSync(f)) { try { return readFileSync(f, 'utf8').trim(); } catch {} }
+		return norm(path.parse(editado).name) !== norm(nome) ? path.parse(editado).name : '';
+	};
 	const item = (base, dir, criadora, estado) => {
 		const nome = path.basename(dir);
 		const vs = videos(dir);
@@ -46,7 +53,7 @@ export const criarRevisar = ({raiz}) => {
 			criadora, estado, nome,
 			editado,
 			originais: vs.filter((v) => v !== editado),
-			nota: estado === 'reeditar' && norm(path.parse(editado).name) !== norm(nome) ? path.parse(editado).name : '',
+			nota: estado === 'reeditar' ? pedido(dir, editado, nome) : '',
 			quando: mtime(path.join(dir, editado)),
 		};
 	};
@@ -101,15 +108,13 @@ export const criarRevisar = ({raiz}) => {
 		return {ok: true, para: path.relative(v.base, para).split(path.sep).join('/')};
 	};
 	const reprovar = ({id, texto}) => {
-		const t = String(texto ?? '').replace(/[\\/:*?"<>|\r\n\t]+/g, ' ').replace(/\s+/g, ' ').trim().replace(/[. ]+$/, '').slice(0, 150);
+		const t = String(texto ?? '').replace(/\r\n?/g, '\n').trim().slice(0, 20000);
 		if (t.length < 3) throw Object.assign(new Error('Escreva o que precisa ser refeito.'), {codigo: 400});
 		const v = pastaDoVideo(id);
-		const it = item(v.base, v.f, '', '');
-		if (!it) throw Object.assign(new Error('Não achei o vídeo editado nessa pasta.'), {codigo: 404});
-		// Renomeia o editado com o pedido e leva a pasta para reeditar/<nome>/ (se já estiver em reeditar, só renomeia).
-		const ext = path.extname(it.editado);
-		let novo = path.join(v.f, t + ext);
-		if (path.join(v.f, it.editado) !== novo) { if (existsSync(novo)) novo = path.join(v.f, `${t} (2)${ext}`); renameSync(path.join(v.f, it.editado), novo); }
+		if (!item(v.base, v.f, '', '')) throw Object.assign(new Error('Não achei o vídeo editado nessa pasta.'), {codigo: 404});
+		// Grava o pedido completo ao lado do vídeo (sem limite: não vira mais nome de arquivo) e leva a pasta para
+		// reeditar/<nome>/ (se já estiver em reeditar, só troca o pedido).
+		writeFileSync(path.join(v.f, ARQ_PEDIDO), `${t}\n`, 'utf8');
 		const pastaRe = path.join(v.vp, sub(v.vp, 'reeditar') ?? 'reeditar');
 		let para = v.f;
 		if (path.resolve(path.dirname(v.f)) !== path.resolve(pastaRe)) { para = livre(path.join(pastaRe, v.nome)); mover(v.f, para); }

@@ -381,7 +381,7 @@ const desenharAtalhos = () => {
 	const lista = t?.atalhos ?? [];
 	$('#atalhos').hidden = !lista.length;
 	$('#maisMidias').hidden = !!t?.semMidias;
-	$('#atalhosLista').innerHTML = lista.map((a, i) => `<button class="btn mini${i < 2 ? ' principal' : ''}" data-i="${i}" title="${esc(a.texto)}">${esc(a.rotulo)}</button>`).join('');
+	$('#atalhosLista').innerHTML = lista.map((a, i) => `<button class="btn mini${a.destaque ? ' principal' : ''}" data-i="${i}" title="${esc(a.texto)}">${esc(a.rotulo)}</button>`).join('');
 	$('#atalhosLista').onclick = (e) => {
 		const b = e.target.closest('button');
 		if (b) mandarPedido(lista[Number(b.dataset.i)]);

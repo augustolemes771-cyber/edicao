@@ -129,7 +129,7 @@ $('#mandar').onclick = async () => {
 		await carregar(it.id);
 	} catch (e) { toast(e.message); $('#vEditado').src = video(it, it.editado); } finally { travar(false); }
 };
-$('#texto').onkeydown = (e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); $('#mandar').click(); } };
+$('#texto').onkeydown = (e) => { if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); $('#mandar').click(); } };
 
 // ---------- Filtros e lista ----------
 $('#filtros').onclick = (e) => { const b = e.target.closest('button'); if (!b) return; S.filtro = b.dataset.f; desenharLista(); };
