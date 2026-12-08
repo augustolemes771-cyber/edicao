@@ -1,5 +1,5 @@
 {
- "_roteiro": "Lorena: 07/12 AD 04 - Magnésio Active 7 da Revita Beauty (NÃO mostra o produto e NÃO há foto deste produto: sem B-roll + pendência foto-produto, como em lo-0412-4); sem legenda, sem headline; partes em AZUL da copy (gancho '4 formas de magnésio...ir à farmácia.' e os nomes Magnésio Citrato/Taurato/Bisglicinato/Dimalato) na voz IA (edge-tts pt-BR-FranciscaNeural, -10,5 dB): bruto.mov = 6,4 s de clipe silencioso dela (bruto-orig 6,2-12,6 s, com o som ambiente do clipe) com o gancho IA + bruto-orig inteiro com os nomes IA nas pausas que ela deixou (src/projetos/lo-0712-4/ia.json, ia-bruto.json; out/lo-0712-1-ia.py); lista 1./2./3./4. à esquerda com MAGNÉSIO CITRATO(4), TAURATO(3), BISGLICINATO(2), DIMALATO(1) entrando na fala da IA, como a captura da ref (out/lo-0712-1-lista.py sobre o final-base); seta até o fim",
+ "_roteiro": "Lorena: 07/12 AD 04 - Magnésio Active 7 da Revita Beauty (NÃO mostra o produto: B-roll do pote SEM FUNDO, foto mandada pelo usuário em 08/12 .painel/mcf/ref/magnesio-active7.jpg -> public/projetos/lo-0712-4/magnesio-active-7-sem-fundo.png, canto de cima à direita box [740,40,320,360], do corte de 'eu peguei o Magnésio Active 7' (bruto 115,217 s = final 61,33 s) até o fim, sobreposto pelo out/lo-0712-1-lista.py via lista.json 'produto'); sem legenda, sem headline; partes em AZUL da copy (gancho '4 formas de magnésio...ir à farmácia.' e os nomes Magnésio Citrato/Taurato/Bisglicinato/Dimalato) na voz IA (edge-tts pt-BR-FranciscaNeural, -10,5 dB): bruto.mov = 6,4 s de clipe silencioso dela (bruto-orig 6,2-12,6 s, com o som ambiente do clipe) com o gancho IA + bruto-orig inteiro com os nomes IA nas pausas que ela deixou (src/projetos/lo-0712-4/ia.json, ia-bruto.json; out/lo-0712-1-ia.py); lista 1./2./3./4. à esquerda com MAGNÉSIO CITRATO(4), TAURATO(3), BISGLICINATO(2), DIMALATO(1) entrando na fala da IA, como a captura da ref (out/lo-0712-1-lista.py sobre o final-base); seta até o fim",
  "_copy": "Copy: 4 formas de magnésio que toda mulher de mais de 30 precisa conhecer antes de ir à farmácia. Opa, vem comigo! Magnésio Citrato, , nota 4.Contribui pro funcionamento muscular e neuromuscular. Mas sozinho ele não deu conta, e foi por isso que eu vivia frustrada: tomava magnésio solto e continuava acordando cansada mesmo dormindo 8 horas. Magnésio Taurato , nota 3. Auxilia no funcionamento do sistema nervoso, e dá aquela sensação de corpo mais no eixo. Magnésio Bisglicinato , top 2. Auxilia na formação e na manutenção dos ossos e dos dentes. Foi o que fez eu sentir que meu corpo tava sendo cuidado por dentro, e não só por fora. Magnésio Dimalato , top 1. Contribui pro metabolismo energético, reduzindo o cansaço e a fadiga. Foi o que mais pesou na minha rotina de quem vivia sem energia, sem ânimo pra nada. Só que comprar tudo isso separado, um citrato num pote, um taurato em outro, um bisglicinato em outro, sai caro. E você ainda vira um porta-comprimidos ambulante. Por isso eu peguei o Magnésio Active 7 aqui, da Revita Beauty. Ele junta 7 formas de magnésio na mesma fórmula, essas 4 e mais 3, tudo no mesmo pote. Cada pote tem 60 cápsulas. Tá saindo bem mais em conta comprar por aqui do que em farmácia. Pra não correr o risco de pegar um produto que não é o original, eu recomendo pegar da loja oficial aqui. Você clica no link aqui abaixo e cai direto na página do produto, com a ficha completa. Se o link tiver aparecendo aqui embaixo, deu sorte, viu? Ainda tem estoque, e o estoque voa todo dia. Clica e garante o seu antes que acabe.",
  "semLegenda": true,
  "headline": null,
@@ -16,7 +16,8 @@
   "manter 0-6,25 s: gancho IA inteiro.",
   "Sem tomada errada; repetições suspeitas 'em outro, um bisglicinato em outro' e 'aqui embaixo ... aqui embaixo' são texto da copy.",
   "'Olha, nota 4' depois de 'Magnésio Citrato' (IA): 'Olha' fica (sem pausa medível entre 'Olha' e 'nota', corte arriscaria comer 'nota').",
-  "Criadora de blazer PRETO com blusa branca (roteiro: jaleco ou blusa branca)."
+  "Criadora de blazer PRETO com blusa branca (roteiro: jaleco ou blusa branca).",
+  "Reedição 08/12: única mudança = B-roll do produto sem fundo (lista.json 'produto'); final anterior guardado em out/lo-0712-4-final-sem-produto.mp4. Janela única do 1º 'Magnésio Active 7' ao fim porque a 1ª menção e o CTA são seguidos (a ref também mostra o pote do fim da lista até o fim). Entra no quadro do corte 114,92/115,22 s, logo depois da lista sumir (60,77 s)."
  ],
  "_pendenciasUsuario": [
   {
@@ -25,14 +26,6 @@
    "temos": "sem ElevenLabs (sem créditos, regra 24/11)",
    "fez": "voz neural grátis edge-tts pt-BR-FranciscaNeural (feminina) no gancho e nos 4 nomes",
    "pergunta": "A voz IA feminina (Francisca) serve ou prefere outra? [manter Francisca] [trocar por voz masculina Antonio] [outra voz que você mandar]",
-   "bloqueia": false
-  },
-  {
-   "tipo": "foto-produto",
-   "pediu": "B-roll do produto sem fundo se a criadora não tiver o produto",
-   "temos": "a criadora não mostra o produto; não há foto do Magnésio Active 7 da Revita Beauty em .painel/mcf/ref nem na web (busca 07/12 sem resultado; só a do Complexo B da Revita, outro produto)",
-   "fez": "entregue sem B-roll do produto",
-   "pergunta": "Manda a foto do Magnésio Active 7 da Revita Beauty para eu pôr o B-roll na fala do produto e no CTA? [mando a foto e reedita] [fica sem B-roll]",
    "bloqueia": false
   }
  ]
