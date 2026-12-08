@@ -8,7 +8,7 @@
   "REPETIÇÃO SUSPEITA 55,97-61,98 s ('aquela vontade de ... Aquela vontade de') e 128,39-130,88 s ('muito mais trabalho e sai, ó, muito mais caro') = anáfora/frase da copy, não regravação: mantidas.",
   "Falas a mais da criadora mantidas (fecho natural, não tomada errada): 'amigas'/'amiga', 'gente'.",
   "Pausa falsa 141,525-142,2 s no silencios.json: é 'que vai' falado baixo (energia 40-46 dB até 141,9 s); protegido com manter [141.5, 142.2]. Transcrição retemporizada pela energia (cópia em transcricao-antes-retempo.json) no gancho 0-22 s, 'O Mounjarin', 'É só' do CTA e 'que vai aparecer aqui, ó, gente': o Whisper estava até 0,9 s adiantado/atrasado e marcava 'ninguém' e 'aparecer' dentro de pausas.",
-  "B-roll 1 de 85,35 s ('O Mounjarin') até 95,4 s ('É isso'); B-roll 2 de 138,45 s ('É só você apertar no link') até o fim."
+  "B-roll 1 de 85,55 s ('O Mounjarin') até 95,4 s ('É isso'); B-roll 2 de 138,62 s ('É só você apertar no link') até o fim."
  ],
  "_pendenciasUsuario": [],
  "headline": null,
@@ -69,13 +69,13 @@
  ],
  "produto": [
   {
-   "de": 85.35,
+   "de": 85.55,
    "ate": 95.4,
    "img": "public/projetos/le-0812-ad04/mounjarin-psyllium.webp",
    "modo": "topo"
   },
   {
-   "de": 138.45,
+   "de": 138.62,
    "ate": 148.0,
    "img": "public/projetos/le-0812-ad04/mounjarin-psyllium.webp",
    "modo": "topo"
