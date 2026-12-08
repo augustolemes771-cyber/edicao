@@ -7,13 +7,58 @@
  "cortar": [],
  "manter": [],
  "fotos": [
-  {"de": 3.0, "ate": 5.1, "img": "public/projetos/le-0812-ad03/foto1-cozy-corner.jpg", "modo": "canto", "box": [310, 40, 460, 572]},
-  {"de": 5.1, "ate": 6.75, "img": "public/projetos/le-0812-ad03/foto2-bathroom.jpg", "modo": "canto", "box": [311, 40, 458, 572]},
-  {"de": 6.75, "ate": 7.55, "img": "public/projetos/le-0812-ad03/foto3-vision-board.jpg", "modo": "canto", "box": [325, 40, 429, 572]}
+  {
+   "de": 3.0,
+   "ate": 5.1,
+   "img": "public/projetos/le-0812-ad03/foto1-cozy-corner.jpg",
+   "modo": "canto",
+   "box": [
+    310,
+    40,
+    460,
+    572
+   ]
+  },
+  {
+   "de": 5.1,
+   "ate": 6.75,
+   "img": "public/projetos/le-0812-ad03/foto2-bathroom.jpg",
+   "modo": "canto",
+   "box": [
+    311,
+    40,
+    458,
+    572
+   ]
+  },
+  {
+   "de": 6.75,
+   "ate": 7.55,
+   "img": "public/projetos/le-0812-ad03/foto3-vision-board.jpg",
+   "modo": "canto",
+   "box": [
+    325,
+    40,
+    429,
+    572
+   ]
+  }
  ],
  "produto": [
-  {"de": 89.6, "ate": 103.55, "img": "public/projetos/le-0812-ad03/fit-hair.jpg", "modo": "topo"},
-  {"de": 141.7, "ate": 9999, "img": "public/projetos/le-0812-ad03/fit-hair.jpg", "modo": "topo"}
+  {
+   "de": 89.6,
+   "ate": 103.55,
+   "img": "public/projetos/le-0812-ad03/fit-hair.jpg",
+   "modo": "topo"
+  },
+  {
+   "de": 141.7,
+   "ate": 152.8,
+   "img": "public/projetos/le-0812-ad03/fit-hair.jpg",
+   "modo": "topo"
+  }
  ],
- "split": []
+ "split": [],
+ "rostoY": 1029,
+ "olhosY": 943
 }
