@@ -1,10 +1,75 @@
 {
  "_roteiro": "Fernanda: 04/12 AD 01 - Magnésio 3 em 1 Covitta (não mostra o produto: B-roll do produto SEM FUNDO); sem headline e sem legenda; 4 fotos (uma por 'isso é cortisol alto'), tamanho/posição da ref ssstik.io_1796216930302, 3 s cada; seta até o fim",
  "_copy": "Isso é cortisol alto, isso é cortisol alto, isso é cortisol alto, e isso também é cortisol alto. Sua boca tá podre, acordando às 3 com aquela vontade de fazer xixi, cabelo caindo, zumbido no ouvido, dor no ombro, acordar às 3, sente cansaço mesmo dormindo muito, aquela vontade de comer açúcar à noite e aquela sensação de estar sempre estufada. Olha, eu tive tudo isso por muito tempo sem perceber, quando uma nutricionista me indicou isso aqui, ó, o Magnésio 3 em 1 da Covitta, que eu comecei a prestar mais atenção na minha rotina, viu? Ele reúne 3 formas de magnésio, Treonato, Dimalato e Quelato, em uma única fórmula, num frasco com 60 cápsulas. O magnésio auxilia no metabolismo energético e no funcionamento normal do sistema nervoso. O problema é comprar cada tipo de magnésio separado. Eu gastava um dinheirão todo mês, sem falar, né, que tinha que ficar com vários potes e tomando um monte de cápsula de marcas diferentes. Foi aí que essa nutricionista me explicou que eu poderia encontrar essas 3 formas reunidas em uma única fórmula, com ingredientes selecionados e cápsulas de fácil consumo. Gente, ele é um suplemento, tá? Não é medicamento não. E ele tá com uma oferta super especial somente hoje. Se o link aparecer aqui embaixo, ó, aproveita e confere o preço disponível.",
- "_avisos": [],
- "_pendenciasUsuario": [],
+ "_avisos": [
+  "Fotos: tamanho e posição medidos na ref ssstik.io_1796216930302 (576x1024, template matching) e escalados x1,875: calcinha [471,113,579,328] (sem a faixa de 13 px do ícone '•••' da captura; original em foto1-orig.png), olheira 426x298, ombro [562,1238,443,347], barriga [131,1099,371,368]. Cada foto entra no início da sua frase 'isso é cortisol alto' e fica 3,0 s no final (tempos calculados pelos trechos mantidos e 1,1x), então até 4 ficam juntas na tela, sem se sobrepor.",
+  "Foto 2 (olheira): mesmo tamanho da ref, mas posição [40,150] em vez de [62,293]: na posição da ref a caixa tampava o olho/sobrancelha direita da Fernanda (rosto mais alto e maior que o da criadora da ref) e encostava na foto 1 (17 px), que fica junto na tela por causa dos 3 s.",
+  "Foto 4: o roteiro repete o link da Captura 170054 (ombro) para a 4a foto; a ref mostra na 4a frase ('e isso também é cortisol alto') outra imagem (barriga estufada). Usei a barriga recortada da ref (precedente aprovado v0212-ad01). Ver _pendenciasUsuario.",
+  "Anáfora 'isso é cortisol alto' x4 e 'acordando às 3'/'acorda às 3' são da copy: mantidas (ads-literal marcou REPETIÇÃO SUSPEITA; conferido, sem tomada errada).",
+  "manter nas emendas onde o sopro da consoante (energia > 4 kHz) começava antes/no meio do corte de pausa: 7,02 'Sua', 16,9 'sente', 56,6 'sem', 73,35 'Gente', 78,4 'especial', 84,35 'disponível'.",
+  "Produto SEM FUNDO (a criadora não mostra o produto em nenhum quadro): frasco recortado (covitta-magnesio-sem-fundo.png, mesmo do le-0212-ad01) sobreposto com alfa depois do montar-ads (out/fe-0412-ad01-sobrepor.py, final-base -> final), canto de cima à direita, altura 440 px, fora do rosto; na frase 'isso aqui, ó, o magnésio 3 em 1 da Covitta ... viu?' (30,95-36,3 s do bruto) e do CTA (76,65 s, junto com a seta) até o fim."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "4a foto = link da 'Captura de tela 2026-12-02 170054.png' (mesmo link da 3a foto, ombro)",
+   "temos": "a ref mostra na 4a frase uma foto de barriga estufada",
+   "fez": "usei a barriga recortada da ref na 4a foto (como no v0212-ad01)",
+   "pergunta": "A 4a foto deve ser a barriga da ref ou repetir a do ombro? [manter barriga da ref] [repetir ombro]",
+   "bloqueia": false
+  }
+ ],
  "split": [],
- "fotos": [],
+ "fotos": [
+  {
+   "de": 0.75,
+   "ate": 4.62,
+   "img": "public/projetos/fe-0412-ad01/foto1.png",
+   "modo": "canto",
+   "box": [
+    471,
+    113,
+    579,
+    328
+   ]
+  },
+  {
+   "de": 2.19,
+   "ate": 6.0,
+   "img": "public/projetos/fe-0412-ad01/foto2.png",
+   "modo": "canto",
+   "box": [
+    40,
+    150,
+    426,
+    298
+   ]
+  },
+  {
+   "de": 3.55,
+   "ate": 7.52,
+   "img": "public/projetos/fe-0412-ad01/foto3.png",
+   "modo": "canto",
+   "box": [
+    562,
+    1238,
+    443,
+    347
+   ]
+  },
+  {
+   "de": 4.89,
+   "ate": 8.63,
+   "img": "public/projetos/fe-0412-ad01/foto4.png",
+   "modo": "canto",
+   "box": [
+    131,
+    1099,
+    371,
+    368
+   ]
+  }
+ ],
  "produto": [],
  "headline": null,
  "semLegenda": true,

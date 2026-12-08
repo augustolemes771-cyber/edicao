@@ -5,7 +5,8 @@
   "Suspeitas do ads-literal (4,90-10,71 e 11,32-20,20 s) são a anáfora da copy ('E se você ... você já tá no top'): nenhuma tomada errada; nenhuma TOMADA ENGOLIDA.",
   "Tela dividida: na ref o apresentador fica em cima e os clipes de IA embaixo; aqui (padrão do motor e dos outros vídeos deste AD) o clipe vai em cima e a criadora embaixo. Clipes recortados por mim da ref (public/projetos/li-3011-01/clipA-D.mp4): só a região do clipe (abaixo da tarja da ref, y>=616/600), sem headline e sem corpo do apresentador, trecho exato entre os cortes de cena medidos na ref (scdet: 0-5,367 / 6,400-10,867 / 34,500-39,000 / 73,533-77,733 s).",
   "Variação desta creator ('diferente na edição para cada creator'): clipes A, C e D espelhados na horizontal e enquadramento ~8% mais fechado que nos outros vídeos; o clipe do sal (B) não foi espelhado porque tem o texto 'Na+' (sairia de trás pra frente). O 2º clipe começa em 6,40 s da ref (copo com o sal caindo), como na ref, e não em 6,93 como no la-3011-ad01; os 5,37-6,40 s da ref são a mão do apresentador no copo (corpo dele) e ficam fora.",
-  "Momentos da ref sem tela dividida não entram: intestino em tela cheia e print de estudo (ref 47-50 e 58-59 s, falas sobre 'múltiplos estudos'/'bactérias' que a copy da Soufit não tem) e fotos pequenas de comida (ref 54-56 s): o roteiro pede só a tela dividida (regra 1). O intestino (ref 73,5 s, fala de ingredientes para o intestino que não existe nesta copy) foi para 'Seu corpo não aproveita o que você consome', mesma escolha do la-3011-ad01/v3011-ad01 (ref mostra o intestino logo antes dessa frase). Os números '50%/40%...' que a ref escreve não entram (roteiro não pede)."
+  "Momentos da ref sem tela dividida não entram: intestino em tela cheia e print de estudo (ref 47-50 e 58-59 s, falas sobre 'múltiplos estudos'/'bactérias' que a copy da Soufit não tem) e fotos pequenas de comida (ref 54-56 s): o roteiro pede só a tela dividida (regra 1). O intestino (ref 73,5 s, fala de ingredientes para o intestino que não existe nesta copy) foi para 'Seu corpo não aproveita o que você consome', mesma escolha do la-3011-ad01/v3011-ad01 (ref mostra o intestino logo antes dessa frase). Os números '50%/40%...' que a ref escreve não entram (roteiro não pede).",
+  "manter em 72,70-73,20 ('E a' antes de 'solução'), 108,85-109,20 ('E se' antes de 'você não gostar') e 119,90-120,40 ('Mas eu' antes de 'seria'): conectivos falados baixo (~15 dB abaixo da fala, 50-65 dB contra ~42 dB do silêncio) que o corte de pausas tirava; whisper-janela ouve 'e a', 'E se' e 'mas eu' nessas janelas. 'Se' inicial confirmado pela sibilante (>4 kHz) a partir de 1,10 s, dentro do 1º trecho."
  ],
  "_pendenciasUsuario": [],
  "semLegenda": true,
@@ -46,5 +47,19 @@
  "legenda": "meio",
  "estiloLegenda": "vermelho",
  "rostoY": 690,
- "olhosY": 630
+ "olhosY": 630,
+ "manter": [
+  [
+   72.7,
+   73.2
+  ],
+  [
+   108.85,
+   109.2
+  ],
+  [
+   119.9,
+   120.4
+  ]
+ ]
 }
