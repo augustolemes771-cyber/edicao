@@ -124,3 +124,4 @@ Checklist curto: brief + ficha → ads-literal → whisper-janela nas suspeitas 
 - **Reeditados**: vídeo devolvido em `videos prontos/reeditar/<nome>/` → o nome do arquivo é o pedido de correção; corrija, entregue em `videos prontos/reeditados/<nome>/` como `<nome>.mp4` + original e, conferido, apague a pasta em reeditar (02/12).
 - Fluxo da reedição: diagnóstico → correção → verificador → reeditados (02/12).
 - PC: 90% de CPU e 95% de RAM (`scripts/limite-cpu-90.ps1`, `scripts/whisper-vez.ps1 -vagas 3 -memMax 95`); filas: `python scripts/vaga.py --estado` (02/12).
+- (08/12) REGRA DO USUÁRIO: reprova do portão que o verificador independente comprovou ser alarme falso pode ser entregue sem perguntar. Registrar em out/conferir/<p>.json o campo aceito_por_principal com o motivo e a evidência (o laudo tem de ser deste final) e rodar lote.py entregar; citar no relatório. Sem verificação independente continua bloqueado.
