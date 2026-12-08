@@ -1,6 +1,58 @@
 {
- "nome": "edicao simples",
- "descricao": "",
+ "nome": "Vídeos criadoras",
+ "descricao": "ADs das criadoras: os vídeos vêm sozinhos do Drive delas e saem prontos em videos prontos. É só apertar um botão.",
+ "destaque": true,
+ "semMidias": true,
+ "projetoFixo": "videos-criadoras",
+ "atalhos": [
+  {
+   "rotulo": "Editar os vídeos de hoje",
+   "texto": "Edite todos os vídeos das criadoras que chegaram hoje no Drive CONTAS(FELIPE EDITAR) e ainda não foram editados. Siga o fluxo de lote do CLAUDE.md (scripts/lote.py, conferir-ad.py aprovado e entrega em CONTAS A POSTAR(ttk)/<Criadora>/videos prontos, apagando a pasta de origem vazia). Vá até o fim sem me perguntar e no final diga quantos foram entregues e o tempo gasto."
+  },
+  {
+   "rotulo": "Reeditar vídeos errados",
+   "texto": "Olhe as pastas reeditar dentro de videos prontos de cada criadora em CONTAS A POSTAR(ttk). O nome de cada arquivo diz o erro: corrija cada um, passe no verificador e entregue em reeditados com o nome da pasta, apagando o arquivo de reeditar. Vá até o fim sem me perguntar e no final diga o que foi corrigido em cada um."
+  },
+  {
+   "rotulo": "Editar tudo que falta no Drive",
+   "texto": "Varra o Drive inteiro das criadoras (CONTAS(FELIPE EDITAR), incluindo pastas FEITO) e edite todos os vídeos que ainda não foram editados e entregues, seguindo o fluxo de lote do CLAUDE.md. Vá até o fim sem me perguntar e no final diga quantos foram entregues e o tempo gasto."
+  },
+  {
+   "rotulo": "Editar uma criadora…",
+   "texto": "Edite todos os vídeos da pasta da criadora {criadora} no Drive CONTAS(FELIPE EDITAR) que ainda não foram editados, seguindo o fluxo de lote do CLAUDE.md, e entregue em videos prontos dela. Vá até o fim sem me perguntar.",
+   "pedir": "criadora",
+   "pergunta": "Qual criadora?"
+  },
+  {
+   "rotulo": "Continuar o lote parado",
+   "texto": "Retome o lote que parou, de onde parou: todos os vídeos do Drive das criadoras têm que estar editados e entregues. Vá até o fim sem me perguntar."
+  },
+  {
+   "rotulo": "Tem vídeo para editar?",
+   "texto": "Veja quantos vídeos das criadoras estão esperando edição no Drive CONTAS(FELIPE EDITAR) e quantos estão nas pastas reeditar. Só liste por criadora; não edite nada ainda."
+  },
+  {
+   "rotulo": "Quanto falta?",
+   "texto": "Quanto falta para terminar o lote que está rodando? Diga quantos já foram entregues, quantos faltam e o tempo estimado."
+  },
+  {
+   "rotulo": "Entregues hoje",
+   "texto": "Quantos vídeos foram entregues hoje em videos prontos e em reeditados? Liste por criadora."
+  },
+  {
+   "rotulo": "Sobrou algum sem editar?",
+   "texto": "Confira se ficou algum vídeo sem editar ou sem entregar no Drive das criadoras e nas pastas reeditar. Se sobrou, me diga quais."
+  },
+  {
+   "rotulo": "Não deixar o PC dormir",
+   "texto": "Não deixe o PC suspender nem desligar a tela enquanto o lote estiver rodando."
+  },
+  {
+   "rotulo": "Desligar o PC no fim",
+   "texto": "Quando terminar todo o trabalho e entregar tudo, desligue o PC.",
+   "confirmar": "Desligar o PC quando o Claude terminar o trabalho?"
+  }
+ ],
  "projetos": [
   "teste",
   "ad-03",
