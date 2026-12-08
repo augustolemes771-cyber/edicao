@@ -113,6 +113,7 @@ Checklist curto: brief + ficha → ads-literal → whisper-janela nas suspeitas 
 - Com clipe da ref em cima, a headline não pode sumir antes do pedido (lo-2711-2) (02/12).
 - "Sem legenda" = `"semLegenda": true` (seta e B-roll continuam) (27/11).
 - (04/12) (lote 0412) PNG transparente (produto sem fundo, headline com emoji) não passa pelo montar-ads: render em -final-base.mp4 e sobrepor depois (out/<p>-sobrepor.py, lo-0212-7/lo-0212-5); remontar exige refazer a sobreposição. Fotos novas em .painel/mcf/ref: zencial-ghk*, nac-alwaysfit* (a antiga tinha sumido). Sem foto do Magnésio Active 7 da Revita Beauty.
+- (08/12) Foto de produto no Drive pode estar SEM extensão (PRODUTOS/'magnesio active 7' é um JPEG): listar a pasta PRODUTOS inteira, não só *.jpg/png, antes de dizer que não há foto. Magnésio Active 7 da Revita Beauty: .painel/mcf/ref/magnesio-active7.jpg (não usar a foto do Revita Complexo B).
 
 ## Entrega (só o principal)
 - Preparar o lote: `python scripts/lote.py tudo --lote <lote>` (listar, copiar, roteiros, preparar, casar, fotos, adiantar); o casar gera fichas, `brief-<p>.md`, `duplas.tsv` e avisa lição sem etiqueta no aprendizado.
