@@ -11,22 +11,79 @@
  "_pendenciasUsuario": [],
  "estiloLegenda": "pop",
  "cortar": [
-  [8.3, 8.8],
-  [15.5, 17.85]
+  [
+   8.3,
+   8.8
+  ],
+  [
+   15.5,
+   17.85
+  ]
  ],
  "manter": [
-  [4.9, 8.3],
-  [8.8, 15.5]
+  [
+   4.9,
+   8.3
+  ],
+  [
+   8.8,
+   15.5
+  ]
  ],
  "fotos": [
-  {"de": 4.95, "ate": 8.25, "img": "public/projetos/lo-0812-3/foto1-cozy-corner.jpg", "modo": "canto", "box": [363, 70, 354, 440]},
-  {"de": 8.85, "ate": 12.15, "img": "public/projetos/lo-0812-3/foto2-bathroom.jpg", "modo": "canto", "box": [364, 70, 352, 440]},
-  {"de": 12.15, "ate": 15.45, "img": "public/projetos/lo-0812-3/foto3-vision-board.jpg", "modo": "canto", "box": [375, 70, 330, 440]}
+  {
+   "de": 4.95,
+   "ate": 8.25,
+   "img": "public/projetos/lo-0812-3/foto1-cozy-corner.jpg",
+   "modo": "canto",
+   "box": [
+    363,
+    70,
+    354,
+    440
+   ]
+  },
+  {
+   "de": 8.85,
+   "ate": 12.15,
+   "img": "public/projetos/lo-0812-3/foto2-bathroom.jpg",
+   "modo": "canto",
+   "box": [
+    364,
+    70,
+    352,
+    440
+   ]
+  },
+  {
+   "de": 12.15,
+   "ate": 15.45,
+   "img": "public/projetos/lo-0812-3/foto3-vision-board.jpg",
+   "modo": "canto",
+   "box": [
+    375,
+    70,
+    330,
+    440
+   ]
+  }
  ],
  "produto": [
-  {"de": 93.38, "ate": 102.06, "img": "public/projetos/lo-0812-3/fit-hair.jpg", "modo": "topo"},
-  {"de": 146.66, "ate": 9999, "img": "public/projetos/lo-0812-3/fit-hair.jpg", "modo": "topo"}
+  {
+   "de": 93.38,
+   "ate": 102.06,
+   "img": "public/projetos/lo-0812-3/fit-hair.jpg",
+   "modo": "topo"
+  },
+  {
+   "de": 146.66,
+   "ate": 9999,
+   "img": "public/projetos/lo-0812-3/fit-hair.jpg",
+   "modo": "topo"
+  }
  ],
  "split": [],
- "headline": null
+ "headline": null,
+ "rostoY": 880,
+ "olhosY": 807
 }
