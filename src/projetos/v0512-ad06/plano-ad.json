@@ -20,7 +20,9 @@
   "seta: o montar-ads punha a seta em 61,4 s do bruto ('Eu comprei por uma fração', gatilho frase > 4 s); fixada em 66,45 s do bruto, no início de 'Aperta aqui embaixo no link' (frase do CTA), até o fim.",
   "Transcrição (original em transcricao-orig.json, nada apagado): 'Sabe' retemporizado de 0,02-0,28 para 0,25-0,44 s e 'aquelas' para 0,44 s (o S de 'Sabe' começa em 0,25 s: sibilante >4 kHz 54-79% em 0,26-0,34 s, vogal em 0,36 s; o som em 0,02-0,16 s é um baque grave; o montar deixava um fragmento de 0,13 s antes da voz); grafia 'esculpes' -> 'scoops' e '3M1' -> '3 em 1' (como a copy).",
   "AVISO 'a ficha tem HEADLINE e o plano não tem headline': justificado, a headline entra pela sobreposição (out/v0512-ad06-sobrepor.py).",
-  "manter [0.19, 0.5]: o S de 'Sabe' (sibilante desde 0,25 s); sem ele o 1º trecho começava em 0,28 s e comia o S."
+  "manter [0.19, 0.5]: o S de 'Sabe' (sibilante desde 0,25 s); sem ele o 1º trecho começava em 0,28 s e comia o S.",
+  "Retemporizados pela energia (aviso legenda-relampago 'Ó E EU' 0,25 s): 'aqui' 19,09, 'ó' 19,29-19,45 (vogal), 'E eu acabei' 19,71/19,76/19,85 s (voz volta em 19,72 s depois do vale 19,45-19,70).",
+  "Portão 'frase-repetida' 'meu café da manhã' (~43 e 48 s do final): NÃO é tomada errada. É a frase da copy 'E como eu não posso acordar e já tomar o café, que é esse meu cafezinho, eu tomo primeiro a minha creatina e depois eu tomo o café' (o 'café' aparece 2x na copy; ela fala 'café da manhã' nas duas vezes). Cortar qualquer uma tiraria copy. Conferido no bruto 46,3-55,3 s com whisper-janela: uma frase contínua, sem recomeço."
  ],
  "_pendenciasUsuario": [],
  "seta": 66.45

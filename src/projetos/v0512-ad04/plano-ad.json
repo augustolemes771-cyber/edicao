@@ -12,7 +12,15 @@
   "ads-literal: 3 REPETIÇÕES SUSPEITAS são texto da copy, não regravação: 15.51-20.06 ('o problema não é tomar ... mas o problema' = frase paralela da copy), 32.20-34.06 ('dos nossos ossos e dos nossos dentes'), 115.98-123.50 ('num pote só ... 60 num pote'). Uma tomada só, sem tomada errada; 0 tomada engolida.",
   "Transcrição: grafia corrigida em 3 palavras (sem apagar nenhuma): 'Compre' -> 'Compro' (copy; 'pago' na 1ª pessoa), 'porta-comprimento' -> 'porta-comprimidos' (copy), 'ativo' -> 'Active' (nome do produto; o Whisper não ouve o '7', então a legenda não inventa o número).",
   "Produto 'sem fundo': o montar-ads achata PNG transparente; render em out/v0512-ad04-final-base.mp4 e sobreposição com alfa por out/v0512-ad04-sobrepor.py -> out/v0512-ad04-final.mp4 (receita v0212-ad04/lo-0212-5).",
-  "Roupa (itens 3 e 4 da criadora): gancho 'Compro magnésio ... mesma coisa?' com blusa rosa (roupa normal), resto de jaleco branco: gravado como pede, nada a editar."
+  "Roupa (itens 3 e 4 da criadora): gancho 'Compro magnésio ... mesma coisa?' com blusa rosa (roupa normal), resto de jaleco branco: gravado como pede, nada a editar.",
+  "manter [0.55, 0.7]: a voz começa em 0,66 s (energia) e o 1º trecho começava em 0,65 s (portão: 'fala começa em 0.02 s'); 0,1 s de folga antes do 'Compro' para não comer o 'C'. O ruído de 0,18-0,50 s (antes) continua fora.",
+  "Sobreposição do produto também pela fila da placa (gpu-vez.py -- python out/v0512-ad04-sobrepor.py)."
  ],
- "_pendenciasUsuario": []
+ "_pendenciasUsuario": [],
+ "manter": [
+  [
+   0.55,
+   0.7
+  ]
+ ]
 }
