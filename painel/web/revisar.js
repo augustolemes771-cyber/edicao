@@ -1,0 +1,156 @@
+'use strict';
+// Revisão dos ADs das criadoras: editado + original ao lado + roteiro (só a edição); aprovar ou reprovar com o que refazer.
+const T = location.hash.slice(1);
+const H = {'content-type': 'application/json', 'x-painel-token': T};
+const $ = (s) => document.querySelector(s);
+const esc = (t) => String(t ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const enc = encodeURIComponent;
+const api = async (url, corpo) => {
+	const r = await fetch(url, corpo === undefined ? {headers: H} : {method: 'POST', headers: H, body: JSON.stringify(corpo)});
+	const j = await r.json().catch(() => ({}));
+	if (!r.ok || j.erro) throw new Error(j.erro || `Erro ${r.status}`);
+	return j;
+};
+let toastT;
+const toast = (msg) => { const el = $('#toast'); el.textContent = msg; el.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => el.classList.remove('on'), 4200); };
+const lembrar = (k, v) => { try { if (v === undefined) return localStorage.getItem(`revisar:${k}`); localStorage.setItem(`revisar:${k}`, v); } catch {} };
+
+const NOMES = {pronto: 'Pronto', reeditado: 'Reeditado', reeditar: 'Reeditar'};
+const S = {itens: [], filtro: 'todos', criadora: '', atual: null, verOriginal: lembrar('original') === '1', verRoteiro: lembrar('roteiro') === '1'};
+const video = (it, arq) => `/api/revisar/video?id=${enc(it.id)}&arq=${enc(arq)}&t=${enc(T)}`;
+const visiveis = () => S.itens.filter((i) => (S.filtro === 'todos' || i.estado === S.filtro) && (!S.criadora || i.criadora === S.criadora));
+
+const desenharLista = () => {
+	const vs = visiveis();
+	for (const b of document.querySelectorAll('#filtros button')) {
+		const f = b.dataset.f;
+		const n = S.itens.filter((i) => (f === 'todos' || i.estado === f) && (!S.criadora || i.criadora === S.criadora)).length;
+		b.innerHTML = `${{todos: 'Todos', pronto: 'Prontos', reeditado: 'Reeditados', reeditar: 'Reeditar'}[f]} <small>${n}</small>`;
+		b.setAttribute('aria-selected', String(f === S.filtro));
+	}
+	$('#lista').innerHTML = vs.length
+		? vs.map((i) => `<li data-id="${esc(i.id)}" aria-current="${S.atual?.id === i.id}"><b>${esc(i.nome)}</b><span><i class="selo ${i.estado}">${NOMES[i.estado]}</i>${esc(i.criadora)}</span>${i.nota ? `<em title="${esc(i.nota)}">${esc(i.nota)}</em>` : ''}</li>`).join('')
+		: '<li class="carregando">Nenhum vídeo aqui.</li>';
+	$('#resumo').textContent = `${S.itens.length} vídeo${S.itens.length === 1 ? '' : 's'} para revisar`;
+};
+const desenharPaineis = () => {
+	$('#verOriginal').setAttribute('aria-pressed', String(S.verOriginal));
+	$('#verRoteiro').setAttribute('aria-pressed', String(S.verRoteiro));
+	$('#pOriginal').hidden = !S.verOriginal;
+	$('#pRoteiro').hidden = !S.verRoteiro;
+	const it = S.atual;
+	if (!it) return;
+	const vo = $('#vOriginal');
+	if (S.verOriginal && it.originais.length) {
+		const arq = $('#qualOriginal').value || it.originais[0];
+		const src = video(it, arq);
+		if (vo.dataset.src !== src) { vo.dataset.src = src; vo.src = src; }
+	} else if (!S.verOriginal && vo.src) { vo.pause(); }
+	if (S.verRoteiro && $('#roteiro').dataset.id !== it.id) carregarRoteiro(it);
+};
+const abrir = (it) => {
+	S.atual = it;
+	$('#vazio').hidden = !!it;
+	$('#detalhe').hidden = !it;
+	desenharLista();
+	if (!it) return;
+	$('#titulo').textContent = it.nome;
+	$('#sub').textContent = `${it.criadora} · ${NOMES[it.estado]}${it.originais.length ? '' : ' · sem original na pasta'}`;
+	$('#nota').hidden = !it.nota;
+	$('#nota').textContent = it.nota ? `Pedido de reedição: ${it.nota}` : '';
+	const ve = $('#vEditado');
+	ve.src = video(it, it.editado);
+	const vo = $('#vOriginal');
+	vo.removeAttribute('src'); vo.dataset.src = ''; vo.load();
+	const q = $('#qualOriginal');
+	q.innerHTML = it.originais.map((o) => `<option value="${esc(o)}">${esc(o)}</option>`).join('');
+	q.hidden = it.originais.length < 2;
+	vo.hidden = !it.originais.length;
+	$('#semOriginal').hidden = !!it.originais.length;
+	$('#roteiro').dataset.id = '';
+	$('#roteiro').innerHTML = '';
+	fecharReprovar();
+	desenharPaineis();
+};
+const carregarRoteiro = async (it) => {
+	const el = $('#roteiro');
+	el.dataset.id = it.id;
+	el.innerHTML = '<p>Lendo o roteiro…</p>';
+	try {
+		const r = await api(`/api/revisar/roteiro?id=${enc(it.id)}`);
+		if (S.atual?.id !== it.id) return;
+		if (!r.achou) { el.innerHTML = '<p>Não achei o roteiro deste vídeo (vídeos editados antes de 16/11 não têm ficha guardada).</p>'; return; }
+		const meta = [r.formato && `Formato: ${r.formato}`, r.marca && `Produto: ${r.marca}`].filter(Boolean);
+		el.innerHTML = `
+			<p class="ad">${esc(r.titulo || it.nome)}</p>
+			${meta.length ? `<div class="meta">${meta.map((m) => `<span>${esc(m)}</span>`).join('')}</div>` : ''}
+			${r.headline.length ? `<h4>Headline</h4>${r.headline.map((h) => `<div class="headline">${esc(h)}</div>`).join('')}` : ''}
+			<h4>O que o editor tinha de fazer</h4>
+			${r.editor.length ? `<ol>${r.editor.map((e) => `<li>${esc(e.texto)}${e.padrao ? '<small>padrão</small>' : ''}</li>`).join('')}</ol>` : '<p>O roteiro não tem pedido específico para a edição.</p>'}
+			${r.outras.length ? `<h4>Outras instruções</h4><ol>${r.outras.map((o) => `<li>${esc(o)}</li>`).join('')}</ol>` : ''}
+			${r.refs.length ? `<h4>Referência</h4>${r.refs.map((f) => `<p>${f.url ? `<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.texto || 'Abrir a ref')}</a>` : esc(f.texto)}</p>`).join('')}` : ''}`;
+	} catch (e) { if (S.atual?.id === it.id) el.innerHTML = `<p>${esc(e.message)}</p>`; }
+};
+
+// ---------- Decidir ----------
+const proximo = (id) => {
+	const vs = visiveis();
+	const i = vs.findIndex((x) => x.id === id);
+	S.itens = S.itens.filter((x) => x.id !== id);
+	const nv = visiveis();
+	abrir(nv[Math.min(Math.max(i, 0), nv.length - 1)] ?? null);
+};
+const travar = (sim) => { for (const b of ['#aprovar', '#reprovar', '#mandar']) $(b).disabled = sim; };
+$('#aprovar').onclick = async () => {
+	const it = S.atual;
+	if (!it) return;
+	travar(true);
+	try {
+		$('#vEditado').pause(); $('#vOriginal').pause();
+		$('#vEditado').removeAttribute('src'); $('#vOriginal').removeAttribute('src'); // solta o arquivo antes de mover
+		await api('/api/revisar/aprovar', {id: it.id});
+		toast(`Aprovado: ${it.nome} foi para ${it.criadora}/aprovados`);
+		proximo(it.id);
+	} catch (e) { toast(e.message); $('#vEditado').src = video(it, it.editado); } finally { travar(false); }
+};
+const fecharReprovar = () => { $('#caixaReprovar').hidden = true; $('#botoesDecidir').hidden = false; $('#texto').value = ''; };
+$('#reprovar').onclick = () => { $('#caixaReprovar').hidden = false; $('#botoesDecidir').hidden = true; $('#texto').focus(); };
+$('#cancelar').onclick = fecharReprovar;
+$('#mandar').onclick = async () => {
+	const it = S.atual;
+	const texto = $('#texto').value.trim();
+	if (texto.length < 3) { $('#texto').focus(); toast('Escreva o que precisa ser refeito.'); return; }
+	travar(true);
+	try {
+		$('#vEditado').pause(); $('#vOriginal').pause();
+		$('#vEditado').removeAttribute('src'); $('#vOriginal').removeAttribute('src');
+		await api('/api/revisar/reprovar', {id: it.id, texto});
+		toast(`Reprovado: ${it.nome} foi para reeditar`);
+		await carregar(it.id);
+	} catch (e) { toast(e.message); $('#vEditado').src = video(it, it.editado); } finally { travar(false); }
+};
+$('#texto').onkeydown = (e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); $('#mandar').click(); } };
+
+// ---------- Filtros e lista ----------
+$('#filtros').onclick = (e) => { const b = e.target.closest('button'); if (!b) return; S.filtro = b.dataset.f; desenharLista(); };
+$('#criadora').onchange = (e) => { S.criadora = e.target.value; desenharLista(); };
+$('#lista').onclick = (e) => { const li = e.target.closest('li[data-id]'); if (li) abrir(S.itens.find((i) => i.id === li.dataset.id)); };
+$('#verOriginal').onclick = () => { S.verOriginal = !S.verOriginal; lembrar('original', S.verOriginal ? '1' : '0'); desenharPaineis(); };
+$('#verRoteiro').onclick = () => { S.verRoteiro = !S.verRoteiro; lembrar('roteiro', S.verRoteiro ? '1' : '0'); desenharPaineis(); };
+$('#qualOriginal').onchange = () => desenharPaineis();
+
+// Reprovado: some da posição antiga e volta como "Reeditar"; abre o próximo da lista.
+const carregar = async (saiu) => {
+	const antes = visiveis();
+	const pos = saiu ? antes.findIndex((x) => x.id === S.atual?.id) : -1;
+	try {
+		S.itens = (await api('/api/revisar/lista')).itens;
+	} catch (e) { $('#lista').innerHTML = `<li class="carregando">${esc(e.message)}</li>`; return; }
+	const cs = [...new Set(S.itens.map((i) => i.criadora))].sort((a, b) => a.localeCompare(b));
+	$('#criadora').innerHTML = '<option value="">Todas as criadoras</option>' + cs.map((c) => `<option ${c === S.criadora ? 'selected' : ''}>${esc(c)}</option>`).join('');
+	const vs = visiveis();
+	if (saiu) abrir(vs.filter((x) => x.estado !== 'reeditar' || S.filtro === 'reeditar')[Math.max(pos, 0)] ?? vs[0] ?? null);
+	else desenharLista();
+};
+if (!T) document.body.innerHTML = '<p style="padding:40px">Abra pelo botão “Revisar vídeos” do painel.</p>';
+else { $('#voltar').href = `/#${T}`; carregar(); }

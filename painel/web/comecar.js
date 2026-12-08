@@ -449,6 +449,7 @@ const iniciar = async () => {
 		$('#p1').innerHTML = '<div class="cabeca"><h1>Abra pelo atalho do painel</h1><p>Este endereço precisa do código de acesso. Feche esta aba e abra o painel pelo atalho “Painel de Edição”.</p></div>';
 		return;
 	}
+	$('#linkRevisar').href = `/revisar.html#${T}`;
 	S.formato = lembrar('formato') || 'vertical';
 	for (const x of $$('#formato button')) x.setAttribute('aria-checked', String(x.dataset.v === S.formato));
 	try {

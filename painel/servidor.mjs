@@ -23,6 +23,7 @@ import {testarPod} from './pod.mjs';
 import {criarTarefas} from './tarefas.mjs';
 import {criarPendencias, textoPendencias} from './pendencias.mjs';
 import {criarPlayer} from './player.mjs';
+import {criarRevisar} from './revisar.mjs';
 
 const raiz = path.resolve(import.meta.dirname, '..');
 const porta = Number(process.env.PORTA ?? 4000);
@@ -696,6 +697,7 @@ const arquivo = (req, res, f) => {
 
 // Player embutido (mesma composição do Studio), recompilado sozinho quando a edição muda.
 const player = await criarPlayer({raiz, estado});
+const revisao = criarRevisar({raiz});
 const paginaPlayer = (v) => `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Player</title>
 <style>html,body,#raiz{margin:0;height:100%;background:#000;overflow:hidden}.msg{color:#9aa4a6;font:14px system-ui,sans-serif;display:flex;align-items:center;justify-content:center;height:100%;text-align:center;padding:16px}</style></head>
 <body><div id="raiz"></div><script src="/player/player.js?v=${v}"></script></body></html>`;
@@ -771,6 +773,17 @@ createServer(async (req, res) => {
 		}
 		ultimoPedido = Date.now();
 
+		// Revisão dos ADs das criadoras (revisar.html): lista, vídeo, roteiro simplificado, aprovar e reprovar.
+		if (p.startsWith('/api/revisar')) {
+			try {
+				if (p === '/api/revisar/lista') return json(res, {itens: revisao.listar()});
+				if (p === '/api/revisar/video') return arquivo(req, res, revisao.caminhoVideo(url.searchParams.get('id'), url.searchParams.get('arq')));
+				if (p === '/api/revisar/roteiro') return json(res, revisao.roteiro({id: url.searchParams.get('id')}));
+				if (p === '/api/revisar/aprovar' && req.method === 'POST') return json(res, revisao.aprovar(await corpo(req)));
+				if (p === '/api/revisar/reprovar' && req.method === 'POST') return json(res, revisao.reprovar(await corpo(req)));
+			} catch (e) { return json(res, {erro: e.message}, e.codigo ?? 500); }
+			return json(res, {erro: 'Rota desconhecida'}, 404);
+		}
 		if (p === '/api/biblioteca') return json(res, biblioteca());
 		if (p === '/api/projetos/apagar' && req.method === 'POST') {
 			const {nome} = await corpo(req);

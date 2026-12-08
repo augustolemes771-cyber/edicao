@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Revisar vídeos · Painel de Edição</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23030405'/%3E%3Cpath d='M12 9l11 7-11 7z' fill='%2312d4cd'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="comecar.css">
+<link rel="stylesheet" href="revisar.css">
+</head>
+<body>
+
+<header class="topo">
+	<div class="marca">
+		<span class="logo" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></svg></span>
+		<b>Revisar vídeos</b>
+	</div>
+	<span class="resumo" id="resumo"></span>
+	<a class="avancado" id="voltar" href="/">Voltar ao painel</a>
+</header>
+
+<main class="rev">
+	<aside class="rev-lista">
+		<div class="filtros" id="filtros" role="tablist">
+			<button data-f="todos" aria-selected="true">Todos</button>
+			<button data-f="pronto">Prontos</button>
+			<button data-f="reeditado">Reeditados</button>
+			<button data-f="reeditar">Reeditar</button>
+		</div>
+		<select id="criadora" aria-label="Criadora"><option value="">Todas as criadoras</option></select>
+		<ul id="lista"><li class="carregando">Lendo o Drive das criadoras…</li></ul>
+	</aside>
+
+	<section class="rev-centro" id="centro">
+		<div class="vazio" id="vazio">Escolha um vídeo na lista.</div>
+		<div id="detalhe" hidden>
+			<div class="rev-topo">
+				<div><b id="titulo"></b><small id="sub"></small></div>
+				<div class="alternar">
+					<button class="btn" id="verOriginal" aria-pressed="false">Original ao lado</button>
+					<button class="btn" id="verRoteiro" aria-pressed="false">Roteiro ao lado</button>
+				</div>
+			</div>
+			<p class="nota" id="nota" hidden></p>
+			<div class="paineis" id="paineis">
+				<figure class="painel">
+					<figcaption>Editado</figcaption>
+					<video id="vEditado" controls preload="metadata" playsinline></video>
+				</figure>
+				<figure class="painel" id="pOriginal" hidden>
+					<figcaption>Original <select id="qualOriginal" hidden></select></figcaption>
+					<video id="vOriginal" controls preload="metadata" playsinline></video>
+					<div class="sem" id="semOriginal" hidden>Esta pasta não tem o vídeo original.</div>
+				</figure>
+				<article class="painel roteiro" id="pRoteiro" hidden>
+					<h3>Roteiro · só a edição</h3>
+					<div id="roteiro"></div>
+				</article>
+			</div>
+			<div class="decidir">
+				<div class="reprovar" id="caixaReprovar" hidden>
+					<label for="texto">O que precisa ser refeito?</label>
+					<textarea id="texto" rows="3" maxlength="150" placeholder="ex.: headline cortada no fim, foto em cima do rosto aos 8 s"></textarea>
+					<div class="botoes">
+						<button class="btn fantasma" id="cancelar">Cancelar</button>
+						<button class="btn perigo" id="mandar">Mandar para reeditar</button>
+					</div>
+				</div>
+				<div class="botoes" id="botoesDecidir">
+					<button class="btn perigo-contorno grande" id="reprovar">Reprovar</button>
+					<button class="btn aprovar grande" id="aprovar">Aprovar</button>
+				</div>
+			</div>
+		</div>
+	</section>
+</main>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="revisar.js"></script>
+</body>
+</html>
