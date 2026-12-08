@@ -5,11 +5,20 @@
  "_pendenciasUsuario": [],
  "estiloLegenda": "pop",
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   3.1,
+   4.0
+  ],
+  [
+   132.33,
+   132.73
+  ]
+ ],
  "fotos": [
   {
    "de": 3.0,
-   "ate": 5.1,
+   "ate": 4.6,
    "img": "public/projetos/le-0812-ad03/foto1-cozy-corner.jpg",
    "modo": "canto",
    "box": [
@@ -20,8 +29,8 @@
    ]
   },
   {
-   "de": 5.1,
-   "ate": 6.75,
+   "de": 4.6,
+   "ate": 6.3,
    "img": "public/projetos/le-0812-ad03/foto2-bathroom.jpg",
    "modo": "canto",
    "box": [
@@ -32,7 +41,7 @@
    ]
   },
   {
-   "de": 6.75,
+   "de": 6.3,
    "ate": 7.55,
    "img": "public/projetos/le-0812-ad03/foto3-vision-board.jpg",
    "modo": "canto",
@@ -53,7 +62,7 @@
   },
   {
    "de": 141.7,
-   "ate": 152.8,
+   "ate": 9999,
    "img": "public/projetos/le-0812-ad03/fit-hair.jpg",
    "modo": "topo"
   }
