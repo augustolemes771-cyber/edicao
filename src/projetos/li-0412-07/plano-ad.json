@@ -4,14 +4,21 @@
  "estiloLegenda": "vermelho",
  "headline": null,
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   0.38,
+   0.9
+  ]
+ ],
  "fotos": [],
  "produto": [],
  "_avisos": [
   "Repetições do ads-literal (3,23-9,83 s 'toda hora... toda hora', 10,52-12,77 s 'nem bom de... nem bom de', 24,32-25,85 s 'todo dia... todo dia') são da copy (anáfora/frases paralelas): uma tomada só, transcrição sem frase repetida.",
   "Headline e produto sem fundo entram por sobreposição com alfa DEPOIS do render do montar-ads (PNG transparente com emoji colorido não passa pelo montar-ads; regra 04/12, precedentes lo-0212-7 e fe-0412-ad07, mesmo AD/ref). Script: out/li-0412-07-sobrepor.py; base em out/li-0412-07-final-base.mp4.",
   "Headline '💫 PAGUEI MINHA LÍNGUA 💫' em 1 linha (= ficha), do início ao fim, bem no centro da tela (centro y 960, como na ref), Segoe UI Semibold 70 px branca com contorno fino escuro e sombra leve, emoji colorido. Como na ref (onde cai sobre a testa/olhos do rapaz), no centro ela passa sobre o rosto da Lívia: pedido literal do roteiro.",
-  "Produto 'sem fundo': ela NÃO mostra o produto (folha do bruto a cada 3 s: só rosto e mão, nenhum pote). Pote do Mounjar Natural (.painel/mcf/ref/mounjar-natural.png) recortado do fundo branco, canto de cima à direita."
+  "Produto 'sem fundo': ela NÃO mostra o produto (folha do bruto a cada 3 s: só rosto e mão, nenhum pote). Pote do Mounjar Natural (.painel/mcf/ref/mounjar-natural.png) recortado do fundo branco, canto de cima à direita.",
+  "Retemporizados no transcricao.json pela energia + whisper-janela (nada apagado; original em transcricao-orig.json): 'Sabe' (Whisper 0,06 s; voz em ~0,44 s: o montar deixava um fragmento mudo de 0,13 s no começo) e 'que esse é o meu cafezinho' (Whisper punha 'esse é o' dentro do silêncio digital 36,8-37,75 s; voz real 37,8-39,0 s). manter [0.38,0.9]: sopro do S de 'Sabe'.",
+  "AVISO do checar-plano 'a ficha tem HEADLINE e o plano não tem headline': a headline existe, entra pela sobreposição (out/li-0412-07-sobrepor.py), não pelo campo headline do montar-ads."
  ],
  "_pendenciasUsuario": []
 }

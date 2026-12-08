@@ -4,7 +4,7 @@
   "semLegenda": true,
   "headline": null,
   "cortar": [[52.60, 62.60]],
-  "manter": [[0.90, 1.05], [81.55, 81.94]],
+  "manter": [[0.90, 1.05], [10.08, 10.66], [20.48, 20.95], [46.38, 46.70], [62.62, 63.10], [67.17, 67.40], [81.55, 81.94]],
   "fotos": [
     {"de": 0.90, "ate": 3.10, "img": "public/projetos/le-0312-ad09/foto1.png", "modo": "canto", "box": [740, 40, 300, 316]},
     {"de": 3.10, "ate": 5.30, "img": "public/projetos/le-0312-ad09/foto2.png", "modo": "canto", "box": [760, 40, 280, 131]},
@@ -18,6 +18,7 @@
     "Palavra 'pochete' fica: o roteiro deste AD não manda mutar (regra 6 só quando o roteiro pede).",
     "Fotos: as 4 capturas do roteiro (as mesmas baixadas para fe-0412-ad04/lo-0212-3, mesmos IDs do Drive) por ~2 s do final cada, em seguida, desde a 1ª palavra ('Pochete'), no canto superior direito acima da cabeça, como na ref. Foto 2 (olheira) em 280x131 como em fe-0412-ad04 (maior, o detector de rosto do portão confunde os olhos da foto com o rosto da criadora).",
     "Produto 'sem fundo': a criadora não mostra o produto; B-roll da Creatina Soufit recortado do fundo branco (mesmo PNG de fe-0412-ad04) e sobreposto com alfa depois do render (montar-ads achata PNG transparente; receita lo-0212-7): out/le-0312-ad09-sobrepor.py, base em out/le-0312-ad09-final-base.mp4.",
+    "Fala de conexão gravada baixa (~45 dB contra 65-75 dB da fala) que o corte de pausas comia, protegida com manter (whisper-janela + energia): 10,08-10,66 'Tudo', 20,48-20,95 'E o (sistema nervoso)', 46,38-46,70 'E a (última série)', 62,62-63,10 'E (tomar essa creatina)', 67,17-67,40 'é (só benefício)'.",
     "manter 0,90-1,05 (ataque do 'P' de 'Pochete' em 1,00 s) e 81,55-81,94 ('acabe' termina em ~81,85 s, o bruto acaba em 81,94 s)."
   ],
   "_pendenciasUsuario": []
