@@ -6,7 +6,8 @@
   "Tomada errada cortada [53.45, 64.55]: 'Aquele corpo pesado que chega do nada no trabalho, no trânsito, na hora de fazer, sabe o que precisa? Vou fazer de novo.' Fica a última tomada (64.6 s).",
   "'Aproveita.' solto depois de 'super rápido.' (164.45-165.2 s) não está na copy: cortado [164.3, 166.25]; 'rápido' termina em ~163.75 (energia).",
   "Fotos: só a borda/sobra de captura de tela (tarja preta de 1-7 px e restos de legenda na borda) foi aparada com crop; a imagem inteira aparece, ampliada 2x exata na mesma proporção (box com a mesma proporção do crop).",
-  "Sem B-roll do produto: a criadora não mostra o produto (folha do bruto a cada 5 s e 1 fps na fala do produto 92-101 s e no CTA 142-164 s) e não existe foto do Magnésio Active 7 da Revita (.painel/mcf/ref, outros projetos; lição de 04/12)."
+  "Sem B-roll do produto: a criadora não mostra o produto (folha do bruto a cada 5 s e 1 fps na fala do produto 92-101 s e no CTA 142-164 s) e não existe foto do Magnésio Active 7 da Revita (.painel/mcf/ref, outros projetos; lição de 04/12).",
+  "Transcrição retemporizada (sem apagar palavra) em 'Primeiro, gente, a minha rotina ... subido de nível' (33.9-42.4 s: Whisper adiantado ~1,9 s dentro da pausa 34,0-35,8; tempos do whisper-janela 35.5-43 batem com a energia) e em 'rápido.'/'Aproveita.' no fim (energia: 'rápido' até 163,85, 'Aproveita' 164,45-165,15). manter [163.3, 164.25] para o rabo de 'rápido' (lição 04/12)."
  ],
  "_pendenciasUsuario": [
   {
@@ -42,6 +43,10 @@
   [
    12.1,
    15.0
+  ],
+  [
+   163.3,
+   164.25
   ]
  ],
  "split": [],
