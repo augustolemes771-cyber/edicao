@@ -1,0 +1,16 @@
+{
+ "_roteiro": "Fernanda: 04/12 AD07 - Mounjar Natural (não mostra o produto: nenhum pote nos quadros do bruto, conferido a 1-2 q/s em 14-23 s, 26-42 s e 44-52 s -> B-roll do produto SEM FUNDO flutuando no canto de cima à direita, sem tela dividida, em 'Eu comprei esse Mounjar e eu acabei com o pote e já comprei outro... porque eu gostei muito' e do CTA 'É só apertar no link' até o fim); headline '💫 PAGUEI MINHA LÍNGUA 💫' em 1 linha, bem no centro da tela (y 960), do início ao fim, texto branco com contorno fino escuro e sombra leve como a ref ssstik.io_1796325227012; legenda padrão (o roteiro do AD 07 não pede 'sem legenda'); seta do CTA até o fim.",
+ "_copy": "Sabe essas propagandas de TikTok Shop que aparecem toda hora? Pois é, aí você fala, nossa, deve ser mó golpe, porque toda hora alguém posta e isso não deve ser bom pro intestino, nem bom de engolir, nem bom de nada. Paguei minha língua, comprei esse MONJAR e acabei com o pote e pedindo outro porque eu gostei. Simplesmente estou fazendo a minha rotina de todo dia, que eu faço todo dia de manhã. Tomo as minhas cápsulas do MONJAR, que tem psyllium, berberina, garcínia, feno-grego e muito mais. E como eu não posso acordar e já tomar o café, que é esse meu cafezinho, então eu tomo primeiro o MONJAR e depois eu tomo o café. E tava na promoção, eu comprei por uma fração do preço. Não sei se ainda tá nessa promoção. Só apertar aqui no link abaixo e pgar o seu.",
+ "headline": null,
+ "cortar": [],
+ "manter": [],
+ "fotos": [],
+ "produto": [],
+ "_avisos": [
+  "Repetições do ads-literal (2,85-10,09 s 'toda hora... toda hora' e 25,08-26,71 s 'todo dia... todo dia') são da copy: uma tomada só, sem frase repetida.",
+  "Headline e produto sem fundo entram por sobreposição com alfa DEPOIS do render do montar-ads (PNG transparente com emoji colorido não passa pelo montar-ads; regra 04/12, precedente lo-0212-7). Script: out/fe-0412-ad07-sobrepor.py; base em out/fe-0412-ad07-final-base.mp4.",
+  "Headline '💫 PAGUEI MINHA LÍNGUA 💫' em 1 linha (= ficha), do início ao fim, bem no centro da tela (centro em y 960, como na ref: centro do quadro), Segoe UI Semibold ~58 px branca com contorno fino escuro e sombra leve (texto padrão do TikTok da ref), emoji colorido Segoe UI Emoji. Como na ref (onde cai na testa/olhos do rapaz), no centro ela passa sobre o rosto (nariz) da Fernanda: pedido literal do roteiro.",
+  "Produto 'sem fundo': ela NÃO mostra o produto. Pote do Mounjar Natural (.painel/mcf/ref/mounjar-natural.png) recortado do fundo branco, flutuando no canto de cima à direita."
+ ],
+ "_pendenciasUsuario": []
+}

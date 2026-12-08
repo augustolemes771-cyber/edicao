@@ -1,0 +1,17 @@
+{
+ "_roteiro": "Fernanda: 04/12 AD06 = AD 06 - GHKCU (Zencial GHK-Cu; não mostra o produto: só um disco de algodão limpando o rosto, nenhum frasco nos quadros -> B-roll do produto SEM FUNDO, pequeno no canto de cima à direita, na frase 'eu tô falando do Zencial com GHK-CU ... ácido hialurônico' e do CTA 'então eu vou deixar o link' até o fim); sem headline, sem legenda; seta do CTA até o fim.",
+ "_copy": "Vou te falar agora, e falo por experiência própria: se você só tá lavando o rosto, principalmente só com as mãos, eu espero que você saiba que não tá dando pra sua pele todo o cuidado que ela precisa. Mesmo que você lave com aquela esponjinha de silicone, ainda não tá. Você precisa, precisa mesmo, entrar com um sérum depois. E eu tô te falando, gente, olha o meu rosto. Olha, a prova tá aqui. Esse sérum ajudou muito a minha pele, porque ele entrega aquela hidratação e aquele viço que eu não consigo só lavando o rosto. Eu lavo, entro com ele logo em seguida, e vejo a diferença, gente: a pele fica macia, com cara de revitalizada. É o Zencial com GHK-CU, o peptídeo de cobre que tá todo mundo falando, mais colágeno e ácido hialurônico. Ele é muito leve, não fica pegajoso, e ajuda na firmeza e na elasticidade da pele. Se você não conhece o GHK-CU, pesquisa. É um ativo muito interessante, e eu tô te falando, esse aqui eu garanto. Então vou deixar o link aqui embaixo, só clicar e pegar o seu.",
+ "semLegenda": true,
+ "headline": null,
+ "cortar": [],
+ "manter": [],
+ "fotos": [],
+ "produto": [],
+ "_avisos": [
+  "Repetição do ads-literal 7,60-19,48 s ('que você saiba que...', 'Você precisa, mas assim, precisa mesmo') é a anáfora da copy ('Você precisa, precisa mesmo'); conferida com whisper-janela 14,5-21,5 s: uma tomada só, sem frase recomeçada. Nenhum corte de tomada.",
+  "Produto 'sem fundo': ela NÃO mostra o produto (folha de quadros do bruto a cada 3 s: só disco de algodão e as mãos). B-roll = .painel/mcf/ref/zencial-ghk-sem-fundo.png (RGBA, alfa real) sobreposto com alfa DEPOIS do render (o montar-ads achata PNG transparente; regra 04/12, precedente lo-0212-7). Script out/fe-0412-ad06-sobrepor.py; base out/fe-0412-ad06-final-base.mp4. Janelas no bruto: 42,52-50,21 s (frase do produto) e 64,50 s (CTA) até o fim. Mesmo AD da Lorena (lo-0212-6) usou as mesmas falas.",
+  "Ângulo: o roteiro pede à criadora gravar de baixo para cima limpando o rosto como a ref; ela gravou de baixo para cima, limpando o rosto com algodão (cumprido pela criadora; nada a fazer na edição).",
+  "Fala diferente da copy mantida como gravada: começa 'Ó, eu vou te falar agora', 'eu tô falando do Zencial' no lugar de 'É o Zencial', 'mas assim', 'sabe', 'já na hora' extras; sem palavra da copy faltando de forma relevante."
+ ],
+ "_pendenciasUsuario": []
+}
