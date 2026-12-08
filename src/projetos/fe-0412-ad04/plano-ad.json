@@ -5,10 +5,54 @@
   "headline": null,
   "cortar": [],
   "fotos": [
-    {"de": 0.9, "ate": 3.1, "img": "public/projetos/fe-0412-ad04/foto1.png", "modo": "canto", "box": [740, 40, 300, 316]},
-    {"de": 3.1, "ate": 5.3, "img": "public/projetos/fe-0412-ad04/foto2.png", "modo": "canto", "box": [620, 40, 420, 197]},
-    {"de": 5.3, "ate": 7.5, "img": "public/projetos/fe-0412-ad04/foto3.png", "modo": "canto", "box": [620, 40, 420, 262]},
-    {"de": 7.5, "ate": 9.7, "img": "public/projetos/fe-0412-ad04/foto4.png", "modo": "canto", "box": [640, 40, 400, 307]}
+    {
+      "de": 0.9,
+      "ate": 3.1,
+      "img": "public/projetos/fe-0412-ad04/foto1.png",
+      "modo": "canto",
+      "box": [
+        740,
+        40,
+        300,
+        316
+      ]
+    },
+    {
+      "de": 3.1,
+      "ate": 5.3,
+      "img": "public/projetos/fe-0412-ad04/foto2.png",
+      "modo": "canto",
+      "box": [
+        620,
+        40,
+        420,
+        197
+      ]
+    },
+    {
+      "de": 5.3,
+      "ate": 7.5,
+      "img": "public/projetos/fe-0412-ad04/foto3.png",
+      "modo": "canto",
+      "box": [
+        620,
+        40,
+        420,
+        262
+      ]
+    },
+    {
+      "de": 7.5,
+      "ate": 9.7,
+      "img": "public/projetos/fe-0412-ad04/foto4.png",
+      "modo": "canto",
+      "box": [
+        640,
+        40,
+        400,
+        307
+      ]
+    }
   ],
   "produto": [],
   "_avisos": [
@@ -16,9 +60,27 @@
     "'olha só!' não foi gravado (whisper-janela 42-47,2 s: 'melhorou até o meu treino. Sério, amiga'): copy-nao-gravada, só aviso.",
     "Palavra 'pochete' fica: o roteiro deste AD não manda mutar (regra 6 só quando o roteiro pede).",
     "Fotos: as 4 capturas do roteiro por 2,0 s do final cada, em seguida, desde a 1ª palavra ('Pochete'), no canto de cima à direita acima da cabeça (topo da cabeça ~y 380), como na ref. Por seguir os '2 segundos' do roteiro, cada foto não cai exatamente na palavra dela (as 4 palavras são ditas em ~3 s).",
-    "Produto 'sem fundo': a criadora não mostra o produto; B-roll da Creatina Soufit (.painel/mcf/ref/creatina-soufit.png) recortado do fundo branco e sobreposto com alfa depois do render (montar-ads achata PNG transparente; receita lo-0212-7): out/fe-0412-ad04-sobrepor.py, base em out/fe-0412-ad04-final-base.mp4."
+    "Produto 'sem fundo': a criadora não mostra o produto; B-roll da Creatina Soufit (.painel/mcf/ref/creatina-soufit.png) recortado do fundo branco e sobreposto com alfa depois do render (montar-ads achata PNG transparente; receita lo-0212-7): out/fe-0412-ad04-sobrepor.py, base em out/fe-0412-ad04-final-base.mp4.",
+    "manter 0,78-0,90 ('P' de 'Pochete', ataque em ~0,85 s) e 21,40-21,50 (sibilante de 'só' começa em 21,46 s pela energia >4 kHz; a emenda automática cortava em 21,48)."
   ],
   "_pendenciasUsuario": [
-    {"tipo": "copy-nao-gravada", "pediu": "'E tomar essa creatina melhorou até o meu treino, olha só!'", "temos": "a criadora não falou 'olha só'", "fez": "frase usada como gravada; B-roll do produto nessa frase", "pergunta": "Aceita sem o 'olha só'? [aceito] [regravar]", "bloqueia": false}
+    {
+      "tipo": "copy-nao-gravada",
+      "pediu": "'E tomar essa creatina melhorou até o meu treino, olha só!'",
+      "temos": "a criadora não falou 'olha só'",
+      "fez": "frase usada como gravada; B-roll do produto nessa frase",
+      "pergunta": "Aceita sem o 'olha só'? [aceito] [regravar]",
+      "bloqueia": false
+    }
+  ],
+  "manter": [
+    [
+      0.78,
+      0.9
+    ],
+    [
+      21.4,
+      21.5
+    ]
   ]
 }
