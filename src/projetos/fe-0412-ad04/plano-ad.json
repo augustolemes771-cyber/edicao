@@ -1,0 +1,24 @@
+{
+  "_roteiro": "Fernanda: 04/12 AD 04 - Creatina Soufit (não mostra o produto: só o copo de vidro com água e o medidor -> B-roll do produto SEM FUNDO no canto de cima à direita, sobreposto com alfa depois do render, na frase 'E tomar essa creatina melhorou até o meu treino' e do CTA até o fim); sem headline, sem legenda; 4 fotos do roteiro (pochete, olheira, estresse, ansiedade) por 2 s cada, em seguida, desde o início, na parte superior (canto de cima à direita como na ref ssstik.io_1796257122363) sem tapar o rosto; seta do CTA até o fim.",
+  "_copy": "Pochete marcando, olheira, estresse, ansiedade, fora aquela falta de energia para a semana toda, né? Tudo isso nesse copo com água vai te dar uma boa equilibrada. E além de ajudar com o relaxamento, ele também acalma o seu sistema nervoso depois do treino. E o sistema nervoso acelerado te dá insônia, estresse, “só coisa boa”. Fora que quando você tá nesse modo alerta o dia inteiro, nada no seu corpo parece funcionar. Com a L-teanina eu fico focada no treino, sem aquela aceleração do café. E a creatina monohidratada deixa o glúteo e o braço mais cheios e a última série mais possível. É por isso que lá na gringa a mulherada já usa. E tomar essa creatina melhorou até o meu treino, olha só! Sério, amiga, é só benefício! Eu vou deixar o link desse daqui direto da Soufit, que tá numa mega oferta relâmpago. Clica no link aqui abaixo e já aproveita pra pegar o seu com frete grátis, antes que o estoque acabe!",
+  "semLegenda": true,
+  "headline": null,
+  "cortar": [],
+  "fotos": [
+    {"de": 0.9, "ate": 3.1, "img": "public/projetos/fe-0412-ad04/foto1.png", "modo": "canto", "box": [740, 40, 300, 316]},
+    {"de": 3.1, "ate": 5.3, "img": "public/projetos/fe-0412-ad04/foto2.png", "modo": "canto", "box": [620, 40, 420, 197]},
+    {"de": 5.3, "ate": 7.5, "img": "public/projetos/fe-0412-ad04/foto3.png", "modo": "canto", "box": [620, 40, 420, 262]},
+    {"de": 7.5, "ate": 9.7, "img": "public/projetos/fe-0412-ad04/foto4.png", "modo": "canto", "box": [640, 40, 400, 307]}
+  ],
+  "produto": [],
+  "_avisos": [
+    "Tomada única: a repetição 'sistema nervoso depois do seu treino. E o sistema nervoso' (15,5-18,8 s) é da copy (anáfora), fica.",
+    "'olha só!' não foi gravado (whisper-janela 42-47,2 s: 'melhorou até o meu treino. Sério, amiga'): copy-nao-gravada, só aviso.",
+    "Palavra 'pochete' fica: o roteiro deste AD não manda mutar (regra 6 só quando o roteiro pede).",
+    "Fotos: as 4 capturas do roteiro por 2,0 s do final cada, em seguida, desde a 1ª palavra ('Pochete'), no canto de cima à direita acima da cabeça (topo da cabeça ~y 380), como na ref. Por seguir os '2 segundos' do roteiro, cada foto não cai exatamente na palavra dela (as 4 palavras são ditas em ~3 s).",
+    "Produto 'sem fundo': a criadora não mostra o produto; B-roll da Creatina Soufit (.painel/mcf/ref/creatina-soufit.png) recortado do fundo branco e sobreposto com alfa depois do render (montar-ads achata PNG transparente; receita lo-0212-7): out/fe-0412-ad04-sobrepor.py, base em out/fe-0412-ad04-final-base.mp4."
+  ],
+  "_pendenciasUsuario": [
+    {"tipo": "copy-nao-gravada", "pediu": "'E tomar essa creatina melhorou até o meu treino, olha só!'", "temos": "a criadora não falou 'olha só'", "fez": "frase usada como gravada; B-roll do produto nessa frase", "pergunta": "Aceita sem o 'olha só'? [aceito] [regravar]", "bloqueia": false}
+  ]
+}
