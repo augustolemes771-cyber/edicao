@@ -1,0 +1,21 @@
+{
+ "_roteiro": "Lívia: 30/11 AD 03 - Mounjar Natural (não mostra o produto: só mamão; B-roll em tela dividida, foto mounjar-natural.png modo topo, em 'E isso aqui, o Mounjar natural ... tudo numa cápsula' e do CTA 'Confere aqui nesse link' ao fim); SEM legenda e SEM headline (EDITOR); começa com o mamão em mãos (gravado assim); seta laranja do CTA até o fim",
+ "_copy": "O segredo para ir ao banheiro todos os dias não é isso aqui. O mamão ajuda, não vou mentir, mas tem algo melhor. Eu to falando do psyllium, uma fibra que alimenta as bactérias boas que ficam dentro do nosso intestino e que faz ele funcionar todos os dias, reguladinho. E isso aqui, o Mounjar natural tem tudo que você precisa, pois… são fibras prebióticas do psyllium, junto com berberina, garcínia e feno-grego, tudo numa cápsula que não tem gosto de nada e você toma junto com a sua refeição, com um copo de água, sem misturar nada em nada e se beneficia de tudo que essas fibras boas fazem pra gente. Inclusive, tratar o nosso intestino travado. Confere aqui nesse link abaixo por quanto tá saindo pra você, porque eu já garanti o meu do resto do ano. Eu tenho certeza que depois que você começar a tomar essas cápsulas, você vai ao banheiro todos os dias.",
+ "_avisos": [
+  "REPETIÇÃO SUSPEITA 24.32-31.17 s ('junto com'): são as duas ocorrências da copy ('junto com berberina' / 'toma junto com a sua refeição'), tomada única; nada cortado.",
+  "Produto: em nenhum quadro do bruto (folha a cada 3 s) ela mostra o pote do Mounjar Natural, só o mamão: B-roll (foto .painel/mcf/ref/mounjar-natural.png, PNG RGBA mas alfa todo 255 = opaco) em tela dividida.",
+  "Falas fora da copy mantidas (gravadas pela criadora, CTA coerente, não são tomada errada): 'ó' (43,0 s), 'Aproveite você também.' (47,5-49,2 s) e 'Clique aqui.' no fim (55,3-56,5 s, confirmado com whisper-janela). 'travado' de 'intestino travado' não foi gravado."
+ ],
+ "_pendenciasUsuario": [],
+ "semLegenda": true,
+ "headline": null,
+ "cortar": [],
+ "manter": [],
+ "split": [],
+ "fotos": [],
+ "sons": [],
+ "produto": [
+  {"de": 17.7, "ate": 28.6, "img": "public/projetos/li-3011-03/mounjar-natural.png", "modo": "topo"},
+  {"de": 41.0, "ate": 9999, "img": "public/projetos/li-3011-03/mounjar-natural.png", "modo": "topo"}
+ ]
+}

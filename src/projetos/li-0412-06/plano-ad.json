@@ -4,14 +4,20 @@
  "semLegenda": true,
  "headline": null,
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   20.38,
+   21.15
+  ]
+ ],
  "produto": [],
  "fotos": [],
  "_avisos": [
   "ads-literal: REPETIÇÃO SUSPEITA 6,90-12,16 s ('que você ... que você') é da copy ('espero que você saiba' / 'Mesmo que você lave'); whisper-janela 5-21 s: uma tomada só, sem frase repetida. Nenhum corte de tomada.",
   "Produto: ela MOSTRA o frasco GHK-Cu (de ~42 s, 'esse aqui, ó, o Zencial', até o fim, CTA incluso) -> sem B-roll (regra 4).",
   "Diferenças de fala x copy mantidas (gravado assim, uma tomada): 'Você precisa entrar com o sérum' (sem 'precisa mesmo'), 'Ele é esse aqui, ó, o Zencial' (copy 'É o Zencial'), 'Esse aqui, ó, eu garanto', 'pra você só clicar'.",
-  "Ângulo de baixo para cima como a ref: cumprido pela criadora (quadros do bruto)."
+  "Ângulo de baixo para cima como a ref: cumprido pela criadora (quadros do bruto).",
+  "manter 20,38-21,15 s: 'Eu tô te' dito baixo (-25 a -37 dB, piso -60) antes de 'falando'; o corte de pausa (silêncio 20,375-21,15) comia as palavras; whisper-janela 20,35-22,3 s ouve 'Eu estou te falando'."
  ],
  "_pendenciasUsuario": []
 }

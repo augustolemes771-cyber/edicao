@@ -1,0 +1,17 @@
+{
+ "_roteiro": "Lívia: 04/12 arquivo '04 12 07' = AD 07 - Mounjar Natural (seção do roteiro li.md linha 2945, confirmada pela fala: 'psyllium, berberina, garcínia, feno grego' = Mounjar Natural, não o Mounjarin). Não mostra o produto: nenhum pote nos quadros do bruto -> B-roll do produto SEM FUNDO flutuando no canto de cima à direita em 'comprei esse Mounjar e acabei com o pote pedindo outro, porque gostei' e do CTA 'Só apertar no link' até o fim; headline '💫 PAGUEI MINHA LÍNGUA 💫' em 1 linha, bem no centro da tela (y 960), do início ao fim, branca com contorno fino escuro como a ref ssstik.io_1796325227012; legenda padrão (o AD 07 não pede 'sem legenda'); seta do CTA até o fim.",
+ "_copy": "Sabe essas propagandas de TikTok Shop que aparecem toda hora? Pois é, aí você fala, nossa, deve ser mó golpe, porque toda hora alguém posta e isso não deve ser bom pro intestino, nem bom de engolir, nem bom de nada. Paguei minha língua, comprei esse MONJAR e acabei com o pote e pedindo outro porque eu gostei. Simplesmente estou fazendo a minha rotina de todo dia, que eu faço todo dia de manhã. Tomo as minhas cápsulas do MONJAR, que tem psyllium, berberina, garcínia, feno-grego e muito mais. E como eu não posso acordar e já tomar o café, que é esse meu cafezinho, então eu tomo primeiro o MONJAR e depois eu tomo o café. E tava na promoção, eu comprei por uma fração do preço. Não sei se ainda tá nessa promoção. Só apertar aqui no link abaixo e pgar o seu.",
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "cortar": [],
+ "manter": [],
+ "fotos": [],
+ "produto": [],
+ "_avisos": [
+  "Repetições do ads-literal (3,23-9,83 s 'toda hora... toda hora', 10,52-12,77 s 'nem bom de... nem bom de', 24,32-25,85 s 'todo dia... todo dia') são da copy (anáfora/frases paralelas): uma tomada só, transcrição sem frase repetida.",
+  "Headline e produto sem fundo entram por sobreposição com alfa DEPOIS do render do montar-ads (PNG transparente com emoji colorido não passa pelo montar-ads; regra 04/12, precedentes lo-0212-7 e fe-0412-ad07, mesmo AD/ref). Script: out/li-0412-07-sobrepor.py; base em out/li-0412-07-final-base.mp4.",
+  "Headline '💫 PAGUEI MINHA LÍNGUA 💫' em 1 linha (= ficha), do início ao fim, bem no centro da tela (centro y 960, como na ref), Segoe UI Semibold 70 px branca com contorno fino escuro e sombra leve, emoji colorido. Como na ref (onde cai sobre a testa/olhos do rapaz), no centro ela passa sobre o rosto da Lívia: pedido literal do roteiro.",
+  "Produto 'sem fundo': ela NÃO mostra o produto (folha do bruto a cada 3 s: só rosto e mão, nenhum pote). Pote do Mounjar Natural (.painel/mcf/ref/mounjar-natural.png) recortado do fundo branco, canto de cima à direita."
+ ],
+ "_pendenciasUsuario": []
+}
