@@ -11,7 +11,11 @@
   "Headline e produto sem fundo entram por sobreposição com alfa DEPOIS do render do montar-ads (PNG transparente com emoji colorido não passa pelo montar-ads; regra 04/12, precedentes lo-0212-7 e fe-0412-ad07, mesma ref). Script: out/v0512-ad06-sobrepor.py; base em out/v0512-ad06-final-base.mp4.",
   "Headline '💫 PAGUEI MINHA LÍNGUA 💫' em 1 linha (= ficha), do início ao fim, bem no centro da tela (centro em y 960, como na ref: centro do quadro), Segoe UI Semibold 70 px branca com contorno fino escuro e sombra leve (texto padrão do TikTok da ref), emoji colorido Segoe UI Emoji. Como na ref (onde cai sobre o rosto do rapaz), no centro ela passa perto da boca/queixo da Vanessa: pedido literal do roteiro.",
   "Produto 'sem fundo': ela NÃO mostra o produto (segura um microfone de lapela com espuma preta). Pote da Creatina 3 em 1 Soufit (.painel/mcf/ref/creatina-soufit.png, marca que ela fala) recortado do fundo branco, flutuando no canto de cima à direita.",
-  "Ângulo: o roteiro pede à criadora gravar de baixo para cima como a ref; ela gravou de frente, levemente de cima (material dela, não dá para corrigir na edição sem inventar efeito)."
+  "Ângulo: o roteiro pede à criadora gravar de baixo para cima como a ref; ela gravou de frente, levemente de cima (material dela, não dá para corrigir na edição sem inventar efeito).",
+  "seta: o montar-ads punha a seta em 61,4 s do bruto ('Eu comprei por uma fração', gatilho frase > 4 s); fixada em 66,45 s do bruto, no início de 'Aperta aqui embaixo no link' (frase do CTA), até o fim.",
+  "Transcrição (original em transcricao-orig.json, nada apagado): 'Sabe' retemporizado de 0,02 para 0,27 s (voz começa em 0,25 s pela energia; o montar deixava um fragmento de 0,13 s antes da voz); grafia 'esculpes' -> 'scoops' e '3M1' -> '3 em 1' (como a copy).",
+  "AVISO 'a ficha tem HEADLINE e o plano não tem headline': justificado, a headline entra pela sobreposição (out/v0512-ad06-sobrepor.py)."
  ],
- "_pendenciasUsuario": []
+ "_pendenciasUsuario": [],
+ "seta": 66.45
 }

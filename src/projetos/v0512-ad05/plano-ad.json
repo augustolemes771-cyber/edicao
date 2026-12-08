@@ -1,0 +1,16 @@
+{
+ "_roteiro": "Vanessa: 05/12 AD 05 - Mounjarin Psyllium (mostra o pote Mounjarin da etron de ~15 s até o fim: sem B-roll); legenda padrão vermelho (o roteiro não pede 'sem legenda'); headline '💫 PAGUEI MINHA LÍNGUA 💫' em 1 linha, bem no centro da tela (y 960), do início ao fim, texto branco semibold com contorno escuro fino como o texto da ref ssstik.io_1796325227012 (sobreposta com alfa depois do render: out/v0512-ad05-sobrepor.py); seta do CTA até o fim.",
+ "_copy": "Sabe essas propagandas de TikTok Shop que aparecem toda hora? Pois é, aí você fala, nossa, deve ser mó golpe, porque toda hora alguém posta e isso não deve ser bom pro intestino, nem bom de engolir, nem bom de nada. Paguei minha língua, comprei esse MOUNJARIN e acabei com o pote e pedi outro porque eu gostei. Simplesmente estou fazendo a minha rotina de todo dia, que eu faço todo dia de manhã. Tomo as minhas cápsulas do MOUNJARIN, que é de psyllium, uma fibra de origem vegetal. E como eu não posso acordar e já tomar o café, que é esse meu cafezinho, então eu tomo primeiro o MOUNJARIN e depois eu tomo o café. E tava na promoção, eu comprei por uma fração do preço. Não sei se ainda tá nessa promoção. Só apertar aqui no link abaixo e pegar o seu.",
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "split": [],
+ "fotos": [],
+ "produto": [],
+ "cortar": [],
+ "_avisos": [
+  "ads-literal: REPETIÇÕES SUSPEITAS 3,4-11,9 s ('toda hora... toda hora') e 12,8-15,1 s ('nem bom de engolir, nem bom de nada') são da copy; 50,3-52,4 s ('aperta aqui embaixo, ó. Aperta aqui, ó') é ênfase do CTA apontando para o botão, fala contínua sem recomeço (conferido com whisper-janela 48-54,8 s): uma tomada só, nada cortado.",
+  "Whisper: 'monjaerim' -> Mounjarin (4x) e 'TikTok Shopping' -> 'TikTok Shop' corrigidos no transcricao.json (original em transcricao-orig.json). Sugestão para o nomes.json: {re: \b[Mm]onjaerim\b, por: Mounjarin}.",
+  "Headline sobreposta com alfa DEPOIS do render do montar-ads (o montar-ads não desenha PNG transparente nem emoji colorido; precedente lo-0212-7). Script out/v0512-ad05-sobrepor.py; base em out/v0512-ad05-final-base.mp4."
+ ],
+ "_pendenciasUsuario": []
+}
