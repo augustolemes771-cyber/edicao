@@ -6,7 +6,8 @@
   "Fotos: 564x702, 564x704, 564x752 em box com a MESMA proporção (354x440, 352x440, 330x440), centradas no alto (y 70-510), sem cortar nem distorcer; acima da cabeça dela.",
   "transcricao.json: Whisper tinha espalhado 'Só fica nesse vídeo ... esconder' (0-22,8 s) pelas pausas mudas; retemporizado pela energia + whisper-janela (Só 1,15; tá 4,4; assim 4,95; assim 8,85; ou assim 12,15; Você 17,95). Grafias: 'forma'->'fórmula' (whisper-janela ouviu 'fórmula'), 'FITRE'->'Fit Hair', 'formativa'->'forma ativa'. Cópia anterior em out/lo-0812-3-transcricao-antes.json.",
   "Repetições suspeitas do ads-literal (57-72 'isso foi', 114-117 'depende de', 122-128 'em outro', 148-151 'aqui embaixo') são frases paralelas da copy, não regravação: nada cortado.",
-  "Produto: em nenhum quadro do bruto (folha a cada 3 s) ela mostra o pote do Fit Hair, só uma escova rosa: B-roll (foto .painel/mcf/ref/fit-hair.jpg) em tela dividida em 'O Fit Hair da Always Fit reúne ... biotina' (93,38-102,06 s) e do CTA 'É só apertar o link' (146,66 s) ao fim."
+  "Produto: em nenhum quadro do bruto (folha a cada 3 s) ela mostra o pote do Fit Hair, só uma escova rosa: B-roll (foto .painel/mcf/ref/fit-hair.jpg) em tela dividida em 'O Fit Hair da Always Fit reúne ... biotina' (93,38-102,06 s) e do CTA 'É só apertar o link' (146,66 s) ao fim.",
+  "Início: o 'S' de 'Só' começa em 1,08 s no bruto (agudos >3,5 kHz); manter [1,0, 1,3] e Só retemporizado para 1,08 s, senão o 1º render comia ~0,06 s do 'S'."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "pop",
@@ -21,6 +22,10 @@
   ]
  ],
  "manter": [
+  [
+   1.0,
+   1.3
+  ],
   [
    4.9,
    8.3
