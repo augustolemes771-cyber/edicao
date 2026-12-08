@@ -11,9 +11,21 @@
   [
    47.55,
    51.55
+  ],
+  [
+   62.25,
+   62.35
+  ],
+  [
+   63.05,
+   63.85
   ]
  ],
  "manter": [
+  [
+   63.85,
+   64.05
+  ],
   [
    83.4,
    84.15
@@ -25,16 +37,17 @@
   "Grafia na transcrição (sem legenda, só para a conferência): cérebro -> sérum, vício -> viço, garoto -> garanto.",
   "manter 83,4-84,15 s: 'é só' (antes de 'clicar') é dito baixo e o corte de pausa (silêncio 83,25-84,03 s) comia as duas palavras.",
   "Produto: ela NÃO mostra o produto (só um conta-gotas com algodão no início e perto do rosto em ~39 s, sem embalagem nem rótulo; nenhum frasco Zencial nos quadros) -> B-roll 'sem fundo' do Zencial EnvySkin GHK-Cu (foto da Amazon B0H6NBYVQB; não há foto em .painel/mcf/ref nem no Drive PRODUTOS) recortado do fundo branco e composto sobre a mediana do próprio bruto (script out/lo-0212-6-produto.py, mesmo método do lo-0212-4r), pequeno no canto de cima à direita, acima da cabeça, na fala 'É o Zencial com GHK-CU... ácido hialurônico' e do CTA ('Então, eu vou deixar o link') até o fim.",
-  "Copy: ela diz 'Ele não é muito leve não, tá?' segundo o Whisper (2 janelas) onde a copy diz 'Ele é muito leve' - provável 'Ele, nossa, é muito leve' ou erro do Whisper; mantido como gravado. Começa com 'Olha, vou te falar por experiência própria' (sem 'agora') e termina com 'Aproveita!' extra: mantidos."
+  "Copy: começa com 'Olha, vou te falar por experiência própria' (sem 'agora') e termina com 'Aproveita!' extra: mantidos.",
+  "08/12 (decisão do principal para seguir o roteiro 'Ele é muito leve, não fica pegajoso'): gravado 'Ele não é muito leve não, tá? Não fica pegajoso'. Cortados os dois 'não' medidos pela energia/espectro + whisper-janela em janelas truncadas: cortar [62,25, 62,35] (o 1º 'não', reduzido, nasal em ~62,28-62,34 entre 'Ele' 62,12 e 'é' 62,35) e cortar [63,05, 63,85] (o 2º 'não' começa no murmúrio nasal em 63,05; o 'tá?' 63,42-63,68 que vem colado nele também sai, porque não está na copy e porque assim a emenda cai no silêncio antes de 'Não fica' em vez de no meio da fala). manter [63,85, 64,05] = respiro de silêncio entre 'leve' e 'Não fica' (sem ele a emenda ficava sem pausa). Palavras retemporizadas no transcricao.json (Ele/não/é/muito/leve/não,/tá?/Não/fica), nada apagado. Teste do áudio emendado no whisper-cli: 'Ele é muito leve, não fica pegajoso'."
  ],
  "_pendenciasUsuario": [
   {
    "tipo": "copy-nao-gravada",
    "pediu": "'Ele é muito leve, não fica pegajoso'",
-   "temos": "ela diz 'Ele não é muito leve não, tá?' (Whisper 7x; fala contínua 62,12-63,3 s do bruto); não há outra tomada",
-   "fez": "final de 04/12 aprovado no portão e no verificador, mantido como gravado; segurado na entrega de 04/12 esperando esta resposta",
-   "pergunta": "Lorena 02.12 6: entrego como foi gravado ou corto os dois 'não' (bruto 62,13-62,34 e 63,02-63,30 s; a emenda pode ficar perceptível)? [entregar como gravado] [cortar os dois 'não' e remontar]",
-   "bloqueia": true
+   "temos": "ela diz 'Ele não é muito leve não, tá? Não fica pegajoso' (bruto 62,12-64,4 s); não há outra tomada",
+   "fez": "08/12: cortados os dois 'não' (bruto 62,25-62,35 e 63,05-63,68) e o 'tá?' colado no 2º; fica 'Ele é muito leve, não fica pegajoso'; o resto do final igual ao aprovado de 04/12",
+   "pergunta": "Lorena 02.12 6: os dois 'não' foram cortados (emenda conferida no Whisper); se a emenda soar estranha ao ouvir, prefere a versão como gravada? [manter o corte] [voltar ao gravado]",
+   "bloqueia": false
   }
  ],
  "produto": [
