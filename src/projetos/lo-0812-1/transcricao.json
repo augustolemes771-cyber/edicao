@@ -2123,20 +2123,27 @@
  {
   "text": " retinol,",
   "startMs": 134680,
-  "endMs": 135560,
+  "endMs": 135700,
   "timestampMs": null,
   "confidence": 0.999016
  },
  {
-  "text": " Carinha,",
-  "startMs": 135560,
-  "endMs": 136120,
+  "text": " cara,",
+  "startMs": 135980,
+  "endMs": 136170,
   "timestampMs": null,
   "confidence": 0.426319
  },
  {
-  "text": " sai",
-  "startMs": 136120,
+  "text": " ia",
+  "startMs": 136170,
+  "endMs": 136220,
+  "timestampMs": null,
+  "confidence": 0.426319
+ },
+ {
+  "text": " sair",
+  "startMs": 136220,
   "endMs": 136310,
   "timestampMs": null,
   "confidence": 0.991951
