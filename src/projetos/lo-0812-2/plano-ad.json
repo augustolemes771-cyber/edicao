@@ -1,0 +1,91 @@
+{
+ "_roteiro": "Lorena: 08/12 AD 02 - Magnésio Active (Revita) (NÃO mostra o produto: B-roll pedido, mas não há foto deste produto -> sem B-roll + pendência foto-produto, como lo-0412-4/lo-0712-4); legenda formato da ref tt 7658629602050411793 = estiloLegenda pop (uma palavra por vez, pombinha); 3 fotos (Capturas 223158, 223245, 223217, na ordem do roteiro) no tamanho/proporção original (2x exato, sem distorcer), modo canto centralizado na parte de cima, 3,0 s cada no final, nos 3 'assim' em que ela aponta pra cima (NÃO é tela dividida); seta laranja do CTA até o fim; sem headline",
+ "_copy": "Só fica nesse vídeo se Se você tá assim assim ou assim Você precisa saber da polêmica que a indústria prefere esconder.\u000b Tem uma fórmula de magnésio explodindo na gringa, mas aqui no Brasil quase ninguém fala sobre ela.\u000b Olha só essas 4 coisas que aconteceram comigo depois que eu comecei a usar. Primeiro, minha rotina começou a render diferente, tipo se o meu corpo tivesse subido de nível. Aquele cansaço que bate no meio da tarde e ninguém fala, foi ficando pra trás.\u000b Segundo, a sensação de fadiga no fim do dia foi diminuindo. Aquele corpo pesado que chega do nada, no trabalho, no trânsito, na hora de fazer o que precisa? Foi amenizando.\u000b Terceiro, minha disposição passou a aparecer de forma mais natural, meus músculos passaram a responder melhor ao esforço do dia a dia e até a cabeça foi ficando mais leve. Sabe aquele peso, aquele desânimo do nada? Foi diminuindo. E quarto, que é o último mas não menos importante: o Magnésio Active reúne 7 formas de magnésio numa fórmula só: dimalato, bisglicinato, citrato, taurato, treonato, quelato e óxido. É uma suplementação muito mais completa que um magnésio comum, com uma fórmula pensada pra ter alta absorção.\u000b E ainda tem o magnésio que contribui pro metabolismo energético, pro funcionamento do sistema nervoso e pra manutenção dos ossos e dentes.\u000b Ou seja, um apoio da cabeça aos pés. Olha só, se você fosse comprar cada forma de magnésio separada, dimalato, bisglicinato, citrato, taurato, treonato e quelato, ia sair bem mais caro. Eu não pago isso nunca. Eu sempre compro aqui na loja oficial. \u000bE atenção, só quem ficou até o final do vídeo vai aproveitar uma super campanha de desconto. É só apertar o link aqui abaixo, ó, que vai aparecer aqui embaixo.\u000b Se aparecer para você, hein, porque o estoque acaba super rápido.",
+ "_avisos": [
+  "REPETIÇÃO SUSPEITA 3.25-11.94 s ('assim, ou assim, ou assim') é a anáfora da copy: mantida, com as pausas em que ela aponta pra cima protegidas (manter) para as fotos ficarem 3 s.",
+  "Tomada errada cortada [53.45, 64.55]: 'Aquele corpo pesado que chega do nada no trabalho, no trânsito, na hora de fazer, sabe o que precisa? Vou fazer de novo.' Fica a última tomada (64.6 s).",
+  "'Aproveita.' solto depois de 'super rápido.' (164.45-165.2 s) não está na copy: cortado [164.3, 166.25]; 'rápido' termina em ~163.75 (energia).",
+  "Fotos: só a borda/sobra de captura de tela (tarja preta de 1-7 px e restos de legenda na borda) foi aparada com crop; a imagem inteira aparece, ampliada 2x exata na mesma proporção (box com a mesma proporção do crop).",
+  "Sem B-roll do produto: a criadora não mostra o produto (folha do bruto a cada 5 s e 1 fps na fala do produto 92-101 s e no CTA 142-164 s) e não existe foto do Magnésio Active 7 da Revita (.painel/mcf/ref, outros projetos; lição de 04/12)."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "foto-produto",
+   "pediu": "B-roll do produto em tela dividida se a criadora não tiver o produto",
+   "temos": "a criadora não mostra o produto; não há foto do Magnésio Active 7 da Revita (só a do Complexo B da Revita, que é outro produto)",
+   "fez": "entregue sem B-roll do produto",
+   "pergunta": "Manda a foto do Magnésio Active 7 da Revita para eu pôr o B-roll na fala do produto (~1:25) e no CTA? [opção A: mando a foto e reedita] [opção B: fica sem B-roll]",
+   "bloqueia": false
+  }
+ ],
+ "headline": null,
+ "estiloLegenda": "pop",
+ "cortar": [
+  [
+   53.45,
+   64.55
+  ],
+  [
+   164.3,
+   166.25
+  ]
+ ],
+ "manter": [
+  [
+   4.0,
+   6.6
+  ],
+  [
+   7.7,
+   11.5
+  ],
+  [
+   12.1,
+   15.0
+  ]
+ ],
+ "split": [],
+ "fotos": [
+  {
+   "img": "public/projetos/lo-0812-2/foto1.png",
+   "de": 3.45,
+   "ate": 6.75,
+   "modo": "canto",
+   "crop": "308:182:0:7",
+   "box": [
+    232,
+    170,
+    616,
+    364
+   ]
+  },
+  {
+   "img": "public/projetos/lo-0812-2/foto2.png",
+   "de": 7.1,
+   "ate": 10.4,
+   "modo": "canto",
+   "crop": "302:177:0:0",
+   "box": [
+    238,
+    170,
+    604,
+    354
+   ]
+  },
+  {
+   "img": "public/projetos/lo-0812-2/foto3.png",
+   "de": 11.45,
+   "ate": 14.75,
+   "modo": "canto",
+   "crop": "297:175:0:1",
+   "box": [
+    243,
+    170,
+    594,
+    350
+   ]
+  }
+ ],
+ "produto": [],
+ "sons": []
+}
