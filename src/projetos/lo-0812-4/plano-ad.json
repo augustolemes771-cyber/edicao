@@ -13,9 +13,18 @@
  "estiloLegenda": "pop",
  "cortar": [],
  "manter": [
-  [4.0, 6.5],
-  [8.0, 10.7],
-  [13.5, 16.2]
+  [
+   4.0,
+   6.5
+  ],
+  [
+   8.0,
+   10.7
+  ],
+  [
+   13.5,
+   16.2
+  ]
  ],
  "split": [
   {
@@ -25,7 +34,12 @@
    "inicio": 3.0,
    "crop": "396:220:90:576",
    "modo": "canto",
-   "box": [150, 90, 780, 433],
+   "box": [
+    150,
+    90,
+    780,
+    433
+   ],
    "mudoOk": true
   }
  ],
@@ -35,14 +49,24 @@
    "ate": 6.5,
    "img": "public/projetos/lo-0812-4/foto1-captura-233047.png",
    "modo": "canto",
-   "box": [180, 90, 720, 481]
+   "box": [
+    180,
+    90,
+    720,
+    481
+   ]
   },
   {
    "de": 12.9,
    "ate": 16.2,
    "img": "public/projetos/lo-0812-4/foto3-captura-000002.png",
    "modo": "canto",
-   "box": [260, 90, 560, 486]
+   "box": [
+    260,
+    90,
+    560,
+    486
+   ]
   }
  ],
  "produto": [
@@ -59,5 +83,7 @@
    "modo": "topo"
   }
  ],
- "sons": []
+ "sons": [],
+ "rostoY": 1031,
+ "olhosY": 956
 }
