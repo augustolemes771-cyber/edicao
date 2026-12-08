@@ -4,15 +4,56 @@
  "_avisos": [
   "ads-literal: REPETIÇÃO SUSPEITA 51,56-55,30 ('para quem sofre... quanto para quem'), 64,61-69,87 ('feno grego' 2x) e 84,18-86,71 ('não precisa de' 2x) = frases da própria copy; gravação de uma tomada só (transcrição conferida frase a frase): nada cortado.",
   "Ref '10 - 3 M - Pp.mp4' assistida (24 quadros): sem legenda, sem headline; tem uma foto pequena de rosto com acne no canto ~0:21 e a apresentadora mostrando os potes; o roteiro não pede a foto nem clipe da ref: não colocados (roteiro à risca, nada a mais).",
-  "Fala da criadora diz 'duas cápsulas' (copy: 'a cápsula') e 'tá?' depois do gancho: fala dela, mantida."
+  "Fala da criadora diz 'duas cápsulas' (copy: 'a cápsula') e 'tá?' depois do gancho: fala dela, mantida.",
+  "manter (fala baixa dentro de pausa do pausas-fala, medida pela energia do bruto: -22 a -28 dB contra -70 dB das pausas reais): 11,45-12,05 'usa e ela', 26,20-26,95 'ruim de que não', 45,75-46,25 'intestino e', 48,80-49,15 'sem' (sibilante), 56,35-56,60 'dias sem', 69,05-69,45 'psyllium e o feno', 71,98-72,30 'solúveis que'; sem isso o corte de pausas come essas palavras (montar-ads listou 'palavras mantidas sem áudio')."
  ],
  "_pendenciasUsuario": [],
  "produto": [
-  {"de": 60.9, "ate": 68.34, "img": ".painel/mcf/ref/mounjar-natural.png", "modo": "topo"},
-  {"de": 90.0, "ate": 96.53, "img": ".painel/mcf/ref/mounjar-natural.png", "modo": "topo"}
+  {
+   "de": 60.9,
+   "ate": 68.34,
+   "img": ".painel/mcf/ref/mounjar-natural.png",
+   "modo": "topo"
+  },
+  {
+   "de": 90.0,
+   "ate": 96.53,
+   "img": ".painel/mcf/ref/mounjar-natural.png",
+   "modo": "topo"
+  }
  ],
  "fotos": [],
  "headline": null,
  "semLegenda": true,
- "cortar": []
+ "cortar": [],
+ "manter": [
+  [
+   11.45,
+   12.05
+  ],
+  [
+   26.2,
+   26.95
+  ],
+  [
+   45.75,
+   46.25
+  ],
+  [
+   48.8,
+   49.15
+  ],
+  [
+   56.35,
+   56.6
+  ],
+  [
+   69.05,
+   69.45
+  ],
+  [
+   71.98,
+   72.3
+  ]
+ ]
 }

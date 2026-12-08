@@ -1,0 +1,21 @@
+{
+ "_roteiro": "Livia: 30/11 AD 06 - Mounjarin Psyllium (não mostra o produto: nenhum pote nos quadros do bruto, folha a cada 3 s de 0-86 s -> B-roll do produto (foto .painel/mcf/ref/mounjarin-psyllium.webp) em tela dividida padrão na 1ª menção 'Bom, porque o Mounjarin psyllium, ele é feito com psyllium ... empurra tudo pelo intestino' e do CTA 'Caso você queira experimentar' até o fim); sem legenda e sem headline (pedido do EDITOR); criadora gravou cortando mamão/melancia (pedido da criadora, cumprido no bruto); seta do CTA até o fim. Ref '10 - 3 M - Pp.mp4' = referência de estilo (mulher cortando banana e mostrando os potes): nada dela é pedido como clipe.",
+ "_copy": "Para intestino preso, não é o Yakult, não é a farinha de aveia também, e muito menos o mamão, embora todos ajudem. Existe um ingrediente natural que quase ninguém usa, e ele pode ajudar a melhorar o intestino como você nunca viu. Imagine só, você acorda de manhã e seu intestino funciona sozinho, no horário certo, sem esforço, sem dor, sem aquele desconforto o dia inteiro, sem aquela sensação ruim que não passa nunca. Esse ingrediente é consumido há gerações em comunidades da Índia e do Mediterrâneo, justamente por pessoas que cuidam do intestino com fibra todos os dias. Ele estimula o movimento intestinal, alimenta as bactérias boas do intestino e amolece as fezes naturalmente, de forma suave. E serve tanto para quem sofre com intestino preguiçoso no dia a dia, quanto para quem passa dias sem conseguir ir ao banheiro. Por que funciona tão bem? Porque o Mounjarin Psyllium é feito com Psyllium, uma fibra solúvel que absorve água e forma um gel que empurra tudo pelo intestino. E ainda tem um bônus: ele dá aquela sensação de saciedade. E agora vem o melhor: você não precisa de nada caro nem complicado, é só tomar a cápsula todos os dias, com bastante água. Caso queira experimentar, aperte no link aqui abaixo e pegue o seu.",
+ "_avisos": [
+  "ads-literal: REPETIÇÃO SUSPEITA 34,77-43,52 ('do intestino' 2x) e 48,74-52,31 ('para quem ... quanto para quem') = frases da própria copy; gravação de uma tomada só (transcrição conferida frase a frase e com whisper-janela): nada cortado.",
+  "Ref '10 - 3 M - Pp.mp4' assistida (24 quadros, modo local): sem legenda, sem headline; tem uma foto pequena de rosto com acne no canto ~0:21 e a apresentadora mostrando os potes; o roteiro não pede a foto nem clipe da ref: não colocados (roteiro à risca, nada a mais).",
+  "A criadora não falou 'sem dor' (copy: 'sem esforço, sem dor, sem aquele desconforto'); conferido com whisper-janela 18,5-23,5 s: fala dela, nada a cortar (pendência copy-nao-gravada, não bloqueia).",
+  "'Obrigado.' no fim (85,84 s, confiança 0,34) é alucinação do Whisper no silêncio final (whisper-janela 82-86,1 s não ouve nada depois de 'pegue o seu')."
+ ],
+ "_pendenciasUsuario": [
+  {"tipo": "copy-nao-gravada", "pediu": "copy: 'sem esforço, sem dor, sem aquele desconforto o dia inteiro'", "temos": "a criadora falou 'sem esforço, sem aquele desconforto um dia inteiro' (sem 'sem dor')", "fez": "mantida a fala como gravada", "pergunta": "Pode ficar sem 'sem dor'? [opção A: fica assim] [opção B: a criadora regrava a frase]", "bloqueia": false}
+ ],
+ "produto": [
+  {"de": 56.65, "ate": 66.7, "img": ".painel/mcf/ref/mounjarin-psyllium.webp", "modo": "topo"},
+  {"de": 80.6, "ate": 86.1, "img": ".painel/mcf/ref/mounjarin-psyllium.webp", "modo": "topo"}
+ ],
+ "fotos": [],
+ "headline": null,
+ "semLegenda": true,
+ "cortar": []
+}
