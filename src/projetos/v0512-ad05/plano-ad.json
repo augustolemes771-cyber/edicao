@@ -10,7 +10,14 @@
  "_avisos": [
   "ads-literal: REPETIÇÕES SUSPEITAS 3,4-11,9 s ('toda hora... toda hora') e 12,8-15,1 s ('nem bom de engolir, nem bom de nada') são da copy; 50,3-52,4 s ('aperta aqui embaixo, ó. Aperta aqui, ó') é ênfase do CTA apontando para o botão, fala contínua sem recomeço (conferido com whisper-janela 48-54,8 s): uma tomada só, nada cortado.",
   "Whisper: 'monjaerim' -> Mounjarin (4x) e 'TikTok Shopping' -> 'TikTok Shop' corrigidos no transcricao.json (original em transcricao-orig.json). Sugestão para o nomes.json: {re: \b[Mm]onjaerim\b, por: Mounjarin}.",
-  "Headline sobreposta com alfa DEPOIS do render do montar-ads (o montar-ads não desenha PNG transparente nem emoji colorido; precedente lo-0212-7). Script out/v0512-ad05-sobrepor.py; base em out/v0512-ad05-final-base.mp4."
+  "Headline sobreposta com alfa DEPOIS do render do montar-ads (o montar-ads não desenha PNG transparente nem emoji colorido; precedente lo-0212-7). Script out/v0512-ad05-sobrepor.py; base em out/v0512-ad05-final-base.mp4.",
+  "Início: o 1º render começava 0,03 s antes da voz (portão: 'fala começa em 0,01 s'); a voz sobe de 0,22 s (pré-sonorização do 'Você') a 0,32 s no bruto. manter [0.15,0.6] dá folga ao onset; 'Você/sabe/essas' retemporizados pela energia (Whisper punha 'Você' com 0,01 s, sem legenda)."
  ],
- "_pendenciasUsuario": []
+ "_pendenciasUsuario": [],
+ "manter": [
+  [
+   0.15,
+   0.6
+  ]
+ ]
 }
