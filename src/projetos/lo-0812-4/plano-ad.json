@@ -7,7 +7,8 @@
   "Itens no topo centralizados, proporção original (box com a mesma razão da imagem/recorte): foto1 720x481, vídeo 780x433, foto3 560x486, y=90; não cobrem o rosto (no máximo a ponta do cabelo a 13 s).",
   "REPETIÇÃO SUSPEITA 63,04-68,64 s ('aquela vontade de ... Aquela vontade de') e 130,22-132,64 s ('muito mais trabalho e sair muito mais caro') = anáfora/frase da copy, não regravação: mantidas.",
   "'Aproveita!' no fim (150,1-151,15 s) é fala a mais da criadora (fecho do CTA, como 'gente'/'tá'): mantido; a pausa entre 'rápido' e 'Aproveita' tem só 0,04 s e cortar ali comeria o fim de 'rápido'.",
-  "Pausa falsa 141,675-142,025 s no silencios.json: é 'apertar no' falado baixo (whisper-janela 141,62-142,16 ouve 'só apertando'); protegido com manter [141.62, 142.16] e transcrição retemporizada pela energia (também no gancho 0-25 s, 'que é o último' e 'O Mounjarin')."
+  "Pausa falsa 141,675-142,025 s no silencios.json: é 'apertar no' falado baixo (whisper-janela 141,62-142,16 ouve 'só apertando'); protegido com manter [141.62, 142.16] e transcrição retemporizada pela energia (também no gancho 0-25 s, 'que é o último' e 'O Mounjarin').",
+  "B-roll 1 termina em 101,72 s (início do 'É' seguinte) para a legenda 'ESTÔMAGO' (que fica na emenda da tela dividida) sair junto com o B-roll e não ficar sobre o rosto em tela cheia."
  ],
  "_pendenciasUsuario": [],
  "headline": null,
@@ -76,8 +77,8 @@
  ],
  "produto": [
   {
-   "de": 91.9,
-   "ate": 101.2,
+   "de": 91.92,
+   "ate": 101.72,
    "img": "public/projetos/lo-0812-4/mounjarin-psyllium.webp",
    "modo": "topo"
   },
