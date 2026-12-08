@@ -416,6 +416,7 @@ if os.path.exists(arq_ass):
         if not l.startswith('Dialogue:'): continue
         c = l.split(',', 9); a_, b_, st_, txt = tsec(c[1]) / vel, tsec(c[2]) / vel, c[3], c[9].strip()
         if st_ == 'Seta': seta_ev.append((a_, b_)); continue
+        if st_ == 'Pombo': continue  # enfeite da legenda "pop" (desenho vetorial, sem texto)
         textos_tela.append((a_, re.sub(r'\{[^}]*\}', '', txt).replace('\\N', ' ')))
         if st_ in ('HlPreta', 'HlAmarela', 'Caixa', 'CaixaTopo'): hl_ev.append((a_, b_, st_, txt)); continue
         if st_ == 'Verm': continue  # texto por cima; a palavra falada está na VermCaixa
@@ -423,6 +424,7 @@ if os.path.exists(arq_ass):
         toks = [(tg, t) for tg, t in re.findall(r'(\{[^}]*\})?([^{}\s]+)', txt) if not (tg == '' and t.startswith(chr(92)))]
         if st_ == 'VermCaixa': falada = [t for tag, t in toks if tag and 'alpha&H00&' in tag]
         elif st_ == 'Roxo': falada = [t for tag, t in toks if tag and '3a&H00&' in tag]
+        elif st_ == 'Pop': falada = [t for _, t in toks]  # 1 palavra por evento
         else: falada = [t for tag, t in toks if tag and 'E6FF' in tag]
         if falada: ass_words.append(dict(t=falada[0], a=a_, b=b_, y=y, grupo=' '.join(t for _, t in toks)))
     W2 = []

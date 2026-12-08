@@ -680,19 +680,27 @@ roxo = plano.get('estiloLegenda') == 'roxo'
 # Estilo "vermelho" (ref. ssstik.io_1789378895428): Anton pequeno em caixa alta branca com contorno preto, até 3 palavras,
 # palavra falada numa caixa vermelha, embaixo (~82% da altura). Duas camadas: caixa (só a palavra falada) e texto por cima.
 verm = plano.get('estiloLegenda') == 'vermelho'
+# Estilo "pop" (ref tiktok @compraslari 7658629602050411793, 08/12): UMA palavra por vez, Titan One branca com contorno preto,
+# entrando com "pop", e uma pombinha branca atrás da palavra, à esquerda. Fonte em out/ass/fontes (cópia de public/fontes).
+pop = plano.get('estiloLegenda') == 'pop'
+import shutil
+if pop:
+    os.makedirs('out/ass/fontes', exist_ok=True)
+    if not os.path.exists('out/ass/fontes/TitanOne.ttf'): shutil.copy('public/fontes/titan-one.ttf', 'out/ass/fontes/TitanOne.ttf')
+POMBO = r'{\p1}m 20 6 b 23 6 24 9 23 12 b 28 12 34 6 40 4 b 38 14 33 19 25 21 l 27 32 l 20 28 l 13 32 l 15 21 b 7 19 2 14 0 4 b 6 6 12 12 17 12 b 16 9 17 6 20 6{\p0}'
 grupos, g = [], []
 for w in VL:
     g.append(w)
-    if len(g) == (6 if roxo else 3) or re.search(r'[.,!?;:]$', w['t']):
+    if len(g) == (6 if roxo else 1 if pop else 3) or re.search(r'[.,!?;:]$', w['t']):
         grupos.append(g); g = []
 if g: grupos.append(g)
 ev = []
 # Altura da legenda (pedido do usuário, 12/11): embaixo, fora do alcance da boca; no meio (na emenda) só quando a tela está
 # dividida (split, foto ou produto em "topo"). Durante foto em "caixa" (que ocupa a parte de baixo) também vai para o meio.
 # legendaY no plano troca a altura de baixo.
-Y_BAIXO, Y_MEIO = plano.get('legendaY', 1200), 960  # 1200 = 1/4 abaixo do meio (pedido do usuário, 12/11)
+Y_BAIXO, Y_MEIO = plano.get('legendaY', 1400 if pop else 1200), 960  # 1200 = 1/4 abaixo do meio (pedido do usuário, 12/11)
 _div = [(editado(max(0, it['de'])), ate_ed(it['ate'])) for k_ in ('split', 'fotos', 'produto') for it in plano.get(k_, [])
-        if (k_ == 'split' or it.get('modo', 'topo') in ('topo', 'caixa'))]
+        if it.get('modo', 'topo') in ('topo', 'caixa')]
 def altura(a, b):
     m = (a + b) / 2
     return Y_MEIO if any(x <= m <= y for x, y in _div) else Y_BAIXO
@@ -701,7 +709,7 @@ def altura(a, b):
 # centro que fica abaixo do queixo em 85% do trecho; nunca acima de Y_BAIXO. Na tela dividida continua no meio.
 _rp = f'src/projetos/{proj}/rosto.json'
 _ro = json.load(open(_rp)) if os.path.exists(_rp) else None
-MEIA = 125 if roxo else (42 if verm else 52)  # meia altura do bloco de texto (roxo: até 2 linhas)
+MEIA = 125 if roxo else (42 if verm else 34 if pop else 52)  # meia altura do bloco de texto (roxo: até 2 linhas)
 def alvo_grupo(g):
     if not _ro: return Y_BAIXO
     pa, q = _ro['passo'], _ro['queixo']
@@ -748,6 +756,12 @@ for gi, g in enumerate(grupos):
             txt = ' '.join((r'{\3a&H00&}' if x is w else r'{\3a&HFF&}') + lim(x) for x in g)
             ev.append(f'Dialogue: 0,{ts(a)},{ts(b)},Roxo,,0,0,0,,' + POS(a, b) + txt)
             continue
+        if pop:
+            pos_ = POS(a, b)
+            y_ = int(re.search(r',(\d+)\)', pos_).group(1))
+            ev.append(f'Dialogue: 0,{ts(a)},{ts(b)},Pombo,,0,0,0,,{{\pos(478,{y_ - 4})}}{POMBO}')
+            ev.append(f'Dialogue: 1,{ts(a)},{ts(b)},Pop,,0,0,0,,{pos_[:-1]}\fscx35\fscy35\t(0,90,\fscx100\fscy100)}}{lim(w)}')
+            continue
         if verm:
             caixa_ = ' '.join((r'{\alpha&H00&}' if x is w else r'{\alpha&HFF&}') + lim(x) for x in g)  # contorno grosso só na palavra falada = caixa
             ev.append(f'Dialogue: 0,{ts(a)},{ts(b)},VermCaixa,,0,0,0,,' + POS(a, b) + caixa_)
@@ -790,6 +804,8 @@ Style: Leg,Arial Black,{72 if plano.get('estiloLegenda') != 'contorno' else 66},
 Style: Roxo,Anton,104,&H00FFFFFF,&H00FFFFFF,&H00EE2C8A,&H00000000,0,0,0,0,100,100,1,0,3,9,0,5,110,110,0,1
 Style: Verm,Anton,66,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,3.5,0,5,110,110,0,1
 Style: VermCaixa,Anton,66,&H003A20E8,&H003A20E8,&H003A20E8,&H00000000,0,0,0,0,100,100,1,0,1,13,0,5,110,110,0,1
+Style: Pop,Titan One,56,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4.5,0,5,60,60,0,1
+Style: Pombo,Arial,10,&H00FFFFFF,&H00FFFFFF,&H00D0D0D0,&H00000000,0,0,0,0,100,100,0,0,1,0.6,0,5,0,0,0,1
 Style: Seta,Arial,10,&H00168CFF,&H00168CFF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,5,0,7,0,0,0,1
 Style: Caixa,Arial,58,&H00111111,&H00111111,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,3,34,0,5,90,90,0,1
 Style: HlPreta,Arial,62,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,3,16,0,5,60,60,0,1
@@ -853,7 +869,7 @@ if any('img' not in p_ for p_ in plano.get('produto', [])) and not os.path.exist
                     '-frames:v', '1', prod_png])
 itens = []
 for s_ in plano.get('split', []):
-    itens.append(('video', s_['video'], s_['de'], s_['ate'], 'topo', s_.get('inicio', 0), s_.get('loop', False), s_.get('crop'), s_.get('len'), 'audio' if s_.get('audio') else None))
+    itens.append(('video', s_['video'], s_['de'], s_['ate'], s_.get('modo', 'topo'), s_.get('inicio', 0), s_.get('loop', False), s_.get('crop'), s_.get('len'), 'audio' if s_.get('audio') else s_.get('box')))
 for f_ in plano.get('fotos', []):
     itens.append(('img', f_['img'], f_['de'], f_['ate'], f_.get('modo', 'topo'), 0, False, f_.get('crop'), None, f_.get('box')))
 # Produto: foto real (img) quando houver; sem ela, o aviso "PRODUTO AQUI".

@@ -1,0 +1,154 @@
+{
+ "projeto": "le-2911-ad06",
+ "fonteQ": "public/projetos/le-2911-ad06/orig-espelho.mov",
+ "fonteR": "public/projetos/le-2911-ad06/orig.mov",
+ "mascara": "public/projetos/mk-le-2911-ad06qe/mascara.mp4",
+ "recorte": {
+  "espelhar": false,
+  "x": -120,
+  "y": 0,
+  "escala": 1.0
+ },
+ "fundo": {
+  "escala": 1.25,
+  "x": 0,
+  "y": 0
+ },
+ "pares": [
+  {
+   "q": [
+    0.974,
+    3.93
+   ],
+   "falaQ": [
+    1.07,
+    3.78
+   ],
+   "pergunta": "Eu acordo cansada mesmo dormindo oito horas.",
+   "r": [
+    6.95,
+    8.78
+   ],
+   "falaR": [
+    7.15,
+    8.62
+   ],
+   "resposta": "Vitamina B12.",
+   "idleR": [
+    [
+     6.13,
+     6.95
+    ]
+   ],
+   "idleQ": [
+    [
+     3.93,
+     4.5
+    ]
+   ]
+  },
+  {
+   "q": [
+    12.3,
+    15.754
+   ],
+   "falaQ": [
+    12.404,
+    15.6
+   ],
+   "pergunta": "Eu tô sem energia e sem ânimo pra nada.",
+   "r": [
+    18.33,
+    20.27
+   ],
+   "falaR": [
+    18.53,
+    20.12
+   ],
+   "resposta": "Vitamina B3.",
+   "idleR": [
+    [
+     17.47,
+     18.33
+    ]
+   ],
+   "idleQ": [
+    [
+     15.75,
+     16.2
+    ]
+   ]
+  },
+  {
+   "q": [
+    23.15,
+    28.9
+   ],
+   "falaQ": [
+    23.25,
+    28.75
+   ],
+   "pergunta": "Meu cabelo e minhas unhas são tão fracos que tão quebrando por qualquer coisinha.",
+   "r": [
+    31.68,
+    34.42
+   ],
+   "falaR": [
+    32.4,
+    34.27
+   ],
+   "resposta": "Vitamina B7.",
+   "idleR": [
+    [
+     34.5,
+     35.5
+    ]
+   ],
+   "idleQ": [
+    [
+     28.9,
+     29.45
+    ]
+   ]
+  },
+  {
+   "q": [
+    37.15,
+    42.33
+   ],
+   "falaQ": [
+    37.253,
+    42.18
+   ],
+   "pergunta": "Minha imunidade tá lá embaixo, qualquer ventinho eu já fico mal.",
+   "r": [
+    44.45,
+    47.27
+   ],
+   "falaR": [
+    45.18,
+    47.12
+   ],
+   "resposta": "Vitamina B6.",
+   "idleR": [
+    [
+     47.35,
+     48.5
+    ]
+   ],
+   "idleQ": [
+    [
+     42.33,
+     42.85
+    ]
+   ]
+  }
+ ],
+ "resto": 47.27,
+ "_nota": "03/12 lote0312b: 1 arquivo (bruto 30 fps copiado para orig.mov); quem pergunta = Letícia inclinada entrando pela DIREITA (voz do lado), quem responde = sentada no centro com a taça (joga o comprimido), ref ssstik.io_1795281074632; modelo le-2911-ad05 espelhado: fundo 1,15x com crop x 162 (empurra quem responde para a ESQUERDA, longe de quem pergunta), recorte x 0, mascaraR; idleQ curto porque logo depois ela estende a mão para a câmera e sai andando (quadro inutilizável); idleR começa 0,1 s depois do corte de tomada (a interpolação do 1º quadro misturava a mão de quem pergunta no rosto de quem responde); 03/12 correção do verificador (fantasma da mão esticada 4-6x): o gesto de levantar a cápsula entra em velocidade normal no começo de 'r' e a espera de quem responde = trecho parado DEPOIS da resposta (mesma tomada) + trecho parado antes do gesto, autorizado pelo coordenador (só pares 3 e 4: com os 4 pares em 2 pedaços o ffmpeg falhou 2x com 'Cannot allocate memory' no minterpolate; pares 1 e 2 ficaram como antes, aceitos pelo verificador); 2º ajuste: com 2 pedaços no idleR o ffmpeg falhou 3x com 'Cannot allocate memory' (memória virtual do PC compartilhado, 12 GB livres); pares 3 e 4 usam só o trecho parado depois da resposta e 'r' começa no gesto da cápsula ; 03/12 18h reedição (pedido do usuário: 'você escolheu o canto com menos espaço para colocar o recorte' + recorte sai depois da fala e entra antes da próxima pergunta): quem pergunta no lado ESQUERDO (o lado com mais espaço: cadeira e estante vazias; à direita ela ficava atrás do cabelo de quem responde e cortada pela borda), ESPELHADA na FONTE (fonteQ = orig-espelho.mov = hflip do orig.mov; máscara mk-le-2911-ad06e = hflip da máscara RVM dos mesmos trechos), recorte x -120; fundo 1,25x ancorado à esquerda (crop x 0) empurra quem responde para a DIREITA; espelho justificado: o tronco dela entra pela borda direita do quadro gravado, então levar para a esquerda sem espelhar deixaria o corpo cortado no meio da tela e de costas para quem responde; espelhado na fonte (e não com recorte.espelhar) porque o grafo só aceita a oclusão mascaraR sem espelhar e, sem ela, a mão de quem pergunta passava por cima do cabelo/ombro de quem responde (15,0 e 24,5 s do gancho); comparados por --stills: A (atual + saiEntra: atrás do cabelo dela, apertada), B (fundo 1,25x x270 + recorte x+100: rosto cortado pela borda direita), C (espelho à esquerda) -> C; saiEntra {dur 0.35, lado esquerda} (o medidor automático lê o lado pelo centro do recorte) ; 07/12: o final entregue (16:28 de 03/12) ainda era o antigo (recorte à direita atrás do cabelo, sempre na tela): este config C nunca tinha sido renderizado; renderizado em 07/12 (gancho 27,42 s), corpo deslocado +23 quadros no plano/transcrição, conferir-ad aprovado. ; 07/12 2ª correção (verificador: pedaços da cadeira gamer flutuando com a mão e mão semitransparente com verde através, 5,2-6,2 s e 19,8-20,3 s do final): máscara de quem pergunta refinada sem IA na zona da cadeira (entrada/reeditar0712/refinar-mascara-le-2911-ad06.py: tira verde-limão e couro cinza sem saturação, firma pele/manga perto do RVM) -> mk-le-2911-ad06f; espelho MANTIDO: sem espelhar, à esquerda o tronco dela (que entra pela borda direita do quadro gravado) ficaria cortado no meio da tela e de costas para quem responde, e à direita (lado gravado) é o canto apertado que o usuário reprovou (teste B de 03/12: rosto cortado pela borda). ; 07/12 3ª correção — CAUSA REAL do \"pedaço da cadeira flutuando com a mão / mão some\": a máscara andava 1 QUADRO fora da imagem nos pares 1, 2 e 4 (trims do ffmpeg com 3 casas: 22.667 > 22.6667 pula o quadro 680 da máscara; trechos da máscara começando fora da grade de 30 fps, 0.47 e 11.55, deixam máscara j = fonte j+14,5/j+172,5). Na mão rápida a silhueta do quadro vizinho recortava cadeira e cortava a mão. Corrigido alinhando os cortes à grade: par1 q[0] 0.97->0.974, par2 falaQ[0] 12.40->12.404 e q[1] 15.75->15.754, par4 falaQ[0] 37.25->37.253 (conferido com fundo magenta: out/teste/sync-e e sync-f). Mantida a máscara refinada mk-le-2911-ad06f (tira o verde da cadeira que aparecia pelo cabelo).",
+ "saiEntra": {
+  "dur": 0.35,
+  "lado": "esquerda"
+ },
+ "mascaraR": "public/projetos/mk-le-2911-ad06r2/mascara.mp4"
+}
