@@ -1,0 +1,17 @@
+{
+ "_roteiro": "Vanessa: 05/12 AD 06 - Creatina 3 em 1 Soufit (não mostra o produto: segura só um microfone de lapela com espuma preta, nenhum pote nos quadros de 15-23 s, 35-41 s, 49-53 s e 64-70 s -> B-roll do produto SEM FUNDO flutuando no canto de cima à direita, sem tela dividida, em 'comprei essa creatina 3 em 1 da Soufit aqui, ó... porque eu gostei' e do CTA 'Aperta aqui embaixo no link' até o fim); headline '💫 PAGUEI MINHA LÍNGUA 💫' em 1 linha, bem no centro da tela (y 960), do início ao fim, texto branco com contorno fino escuro e sombra leve como a ref ssstik.io_1796325227012; legenda padrão (o roteiro não pede 'sem legenda'); seta do CTA até o fim.",
+ "_copy": "Sabe essas propagandas de TikTok Shop que aparecem toda hora? Pois é, aí você fala, nossa, deve ser mó golpe, porque toda hora alguém posta e isso não deve ser bom pro intestino, nem bom de engolir, nem bom de nada. Paguei minha língua, comprei essa CREATINA 3 EM 1 da Soufit e acabei com o pote e pedi outro porque eu gostei. Eu sempre fui a falsa magra, a tabarreta das minhas amigas, e queria ver meu corpo ganhando forma. Simplesmente estou fazendo a minha rotina de todo dia, que eu faço todo dia de manhã. Eu coloco 2 scoops da CREATINA 3 EM 1 em 200ml de água gelada, que é creatina monohidratada com GABA e L-teanina, e lá na gringa já é febre. E como eu não posso acordar e já tomar o café, que é esse meu cafezinho, eu tomo primeiro a minha creatina e depois eu tomo o café. Ela não tem cafeína, então ajuda no foco sem me deixar acelerada. E tava na promoção, eu comprei por uma fração do preço. Não sei se ainda tá nessa promoção. Só apertar aqui no link abaixo e pegar o seu.",
+ "headline": null,
+ "cortar": [],
+ "manter": [],
+ "fotos": [],
+ "produto": [],
+ "_avisos": [
+  "Repetições do ads-literal (3,07-10,53 s 'toda hora... toda hora', 11,75-13,47 s 'nem bom de... nem bom de', 48,37-55,28 s 'café da manhã... café da manhã') são da copy: uma tomada só, sem frase repetida nem 'errei'. 0 tomadas engolidas.",
+  "Headline e produto sem fundo entram por sobreposição com alfa DEPOIS do render do montar-ads (PNG transparente com emoji colorido não passa pelo montar-ads; regra 04/12, precedentes lo-0212-7 e fe-0412-ad07, mesma ref). Script: out/v0512-ad06-sobrepor.py; base em out/v0512-ad06-final-base.mp4.",
+  "Headline '💫 PAGUEI MINHA LÍNGUA 💫' em 1 linha (= ficha), do início ao fim, bem no centro da tela (centro em y 960, como na ref: centro do quadro), Segoe UI Semibold 70 px branca com contorno fino escuro e sombra leve (texto padrão do TikTok da ref), emoji colorido Segoe UI Emoji. Como na ref (onde cai sobre o rosto do rapaz), no centro ela passa perto da boca/queixo da Vanessa: pedido literal do roteiro.",
+  "Produto 'sem fundo': ela NÃO mostra o produto (segura um microfone de lapela com espuma preta). Pote da Creatina 3 em 1 Soufit (.painel/mcf/ref/creatina-soufit.png, marca que ela fala) recortado do fundo branco, flutuando no canto de cima à direita.",
+  "Ângulo: o roteiro pede à criadora gravar de baixo para cima como a ref; ela gravou de frente, levemente de cima (material dela, não dá para corrigir na edição sem inventar efeito)."
+ ],
+ "_pendenciasUsuario": []
+}
