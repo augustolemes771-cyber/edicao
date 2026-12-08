@@ -13,14 +13,59 @@
  "cortar": [],
  "manter": [],
  "fotos": [
-  {"de": 2.68, "ate": 4.78, "img": "public/projetos/le-0812-ad02/foto1-ombro.png", "modo": "canto", "box": [140, 60, 800, 495]},
-  {"de": 4.78, "ate": 6.74, "img": "public/projetos/le-0812-ad02/foto2-cabelo.png", "modo": "canto", "box": [127, 60, 826, 495]},
-  {"de": 6.74, "ate": 7.75, "img": "public/projetos/le-0812-ad02/foto3-ouvido.png", "modo": "canto", "box": [125, 60, 830, 495]}
+  {
+   "de": 2.68,
+   "ate": 4.78,
+   "img": "public/projetos/le-0812-ad02/foto1-ombro.png",
+   "modo": "canto",
+   "box": [
+    140,
+    60,
+    800,
+    495
+   ]
+  },
+  {
+   "de": 4.78,
+   "ate": 6.74,
+   "img": "public/projetos/le-0812-ad02/foto2-cabelo.png",
+   "modo": "canto",
+   "box": [
+    127,
+    60,
+    826,
+    495
+   ]
+  },
+  {
+   "de": 6.74,
+   "ate": 7.75,
+   "img": "public/projetos/le-0812-ad02/foto3-ouvido.png",
+   "modo": "canto",
+   "box": [
+    125,
+    60,
+    830,
+    495
+   ]
+  }
  ],
  "produto": [
-  {"de": 84.6, "ate": 90.74, "img": "public/projetos/le-0812-ad02/magnesio-active7.jpg", "modo": "topo"},
-  {"de": 153.0, "ate": 9999, "img": "public/projetos/le-0812-ad02/magnesio-active7.jpg", "modo": "topo"}
+  {
+   "de": 84.6,
+   "ate": 90.74,
+   "img": "public/projetos/le-0812-ad02/magnesio-active7.jpg",
+   "modo": "topo"
+  },
+  {
+   "de": 153.0,
+   "ate": 9999,
+   "img": "public/projetos/le-0812-ad02/magnesio-active7.jpg",
+   "modo": "topo"
+  }
  ],
  "split": [],
- "headline": null
+ "headline": null,
+ "rostoY": 1038,
+ "olhosY": 948
 }
