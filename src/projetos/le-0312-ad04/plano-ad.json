@@ -5,8 +5,11 @@
   "Tomadas erradas (a criadora diz 'Errei!'): 25,3-29,35 'Você pode ter aquela famosa... Errei!' (fica a 2a tomada); 33,25-35,6 o 'Errei' depois de 'búfala' (34,05-34,65; conferido com whisper-janela 33,9-35,62 = 'Errei.') e o respiro (ela segue com 'Você pode ter mais vontade', não regravou a frase); 48,85-59,5 'Mas eu já vinha ... de quem quer cuidar... Errei!' (fica a 2a); 120,15-127,5 'Mas você precisa ter muito cuidado, gente, porque tem muita... Errei!' (fica a 2a). Fim de cada corte posto no silêncio antes do recomeço (o Whisper adianta 'Você pode'/'Mas eu já'/'Mas' do recomeço para dentro do silêncio; o corte de pausas tira o resto do silêncio).",
   "Anáfora da copy mantida: 'têm esse volume aqui. Se você tem esse volume' e 'loja oficial ... Na loja oficial' (ads-literal marcou REPETIÇÃO SUSPEITA; são da copy). '100mg de magnésio, 100mg de L-glutamina': a copy diz 1000mg na L-glutamina, o Whisper ouve '100' nas duas (janela curta 85,4-86,75 = '100 miligramas'); legenda segue a fala.",
   "Foto do começo da ref: recortada do quadro de 1,0 s da ref (576x1024, caixa [111,112,465,470], foto + legenda branca da ref), ampliada para 480x485 e posta em [40,200]: em cima da ponta do apontador (a criadora aponta para cima com um apontador de mãozinha à esquerda, 0-4 s), acima da cabeça, sem tampar o rosto. Fica de 0 a 5,0 s (fim de 'têm esse volume aqui'), como na ref (some antes de 'Se você tem esse volume').",
-  "manter em fala baixa (40-55 dB, piso ~15 dB) que o detector de silêncio marcou como pausa e o montar dava como 'palavra sem áudio': 41,8-42,33 'Eu sei', 137,45-137,98 'que é o'. Transcrição retemporizada pelo whisper-janela (o Whisper geral adiantava ~0,9 s): 'Você pode ter mais vontade ... à noite' (35,66-40,28) e 'Mas eu já vinha ... sobre uma' (60,55-65,28)."
+  "manter em fala baixa (40-55 dB, piso ~15 dB) que o detector de silêncio marcou como pausa e o montar dava como 'palavra sem áudio': 41,8-42,33 'Eu sei', 137,45-137,98 'que é o'. Transcrição retemporizada pelo whisper-janela (o Whisper geral adiantava ~0,9 s): 'Você pode ter mais vontade ... à noite' (35,66-40,28) e 'Mas eu já vinha ... sobre uma' (60,55-65,28).",
+  "cortar [162,45-163,12]: tira a palavra 'amiga' truncada no fim do bruto (o final acaba em 'sem').",
+  "semGrafia: a legenda deve mostrar '100mg' como ela fala, não '1000mg' (a grafia pela copy trocava)."
  ],
+ "semGrafia": true,
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
  "cortar": [
@@ -25,6 +28,10 @@
   [
    120.15,
    127.5
+  ],
+  [
+   162.45,
+   163.12
   ]
  ],
  "manter": [
