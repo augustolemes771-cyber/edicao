@@ -1,0 +1,101 @@
+{
+ "_roteiro": "Lorena: 08/12 AD 01 - Composto Meno (não mostra o produto: B-roll em tela dividida na 1ª menção 'é exatamente isso que o Composto Meno entrega' e do CTA 'é só apertar o link' ao fim); headline 1 linha no formato da Captura de tela 2026-12-07 215912.png (tarja VERMELHA, texto branco, Montserrat Black) gerada com PIL (headline.png) via fotos modo canto box [20,276,1039,70], só no gancho; legenda estilo 'pop' (ref tt-7658629602050411793); 3 telas divididas de 3 s (clipe de cima das refs ZSqXcCwjW / ZSqX3r4UR / ZSqX36B4t, recortado sem a tarja de texto e sem o apresentador, pré-esticado 1,1x para tocar em velocidade natural no final) quando ela aponta para cima nos 3 'assim'; seta até o fim",
+ "_copy": "Só fica nesse vídeo se lá embaixo está seco igual um deserto do Saara, se não passa! Se você tá assim assim ou assim Você precisa saber da polêmica que a indústria prefere esconder. Esse composto tá explodindo na gringa, mas aqui no Brasil quase ninguém fala sobre ele. Olha só essas 4 coisas que aconteceram com a mãe da minha amiga depois que ela começou a usar. Primeiro, seu corpo começou a responder diferente, tipo se a imunidade tivesse subido de nível. Segundo, os sintomas da menopausa e da TPM começaram a diminuir. Aquele ressecamento que ninguém fala, foi ficando pra trás. Os fogachos que surgem do nada, de madrugada, no trabalho, no carro? Foram amenizando. Terceiro, a lubrificação íntima voltou a fluir naturalmente, a pele passou a hidratar de dentro pra fora e até o humor foi estabilizando. Sabe aquela irritação sem motivo, aquele nervoso do nada? Foi diminuindo. E quarto, que é o último mas não menos importante: o óleo de prímula e o óleo de borragem são riquíssimos em GLA, um tipo de ômega que atua como um apoio natural pro corpo. E ainda tem o óleo de linhaça com ômega-3 vegetal e a vitamina E, que ajuda a proteger suas células contra os radicais livres. Ou seja, um apoio da cabeça aos pés. Eu sei que parece bom demais pra ser verdade, mas é isso que o Composto Meno entrega: mais leveza no dia a dia, sem ter que gastar rios de dinheiro com tratamentos complicados. Só pra pensar: você já ouviu falar nele? Olha só, se você fosse comprar cada ativo separado, colágeno, ácido hialurônico, biotina, resveratrol e retinol, ia sair bem mais caro que R$150. Eu não pago isso nunca. Eu sempre compro aqui no TikTok Shop, na loja oficial. Já são milhares de avaliações 5 estrelas de pessoas que usaram e aprovaram, inclusive eu. E atenção, só quem ficou até o final do vídeo vai aproveitar uma super campanha de desconto. É só apertar o link aqui abaixo, ó, que vai aparecer aqui embaixo. Se aparecer para você, hein, porque o estoque acaba super rápido.",
+ "_avisos": [
+  "Tomada errada 33,88-39,98 s ('Olha só essas quatro coisas que aconteceram com a minha mãe.') cortada; fica a 2ª ('... com a mãe da minha amiga'), igual à copy.",
+  "Tomada errada 112,50-115,60 s ('Mas é exatamente isso.') cortada; fica 'Mas é exatamente isso que o Composto Meno entrega'.",
+  "Tomada errada 162,60-166,50 s ('Se aparecer pra você, aproveita porque o...') cortada; fica a 2ª, completa.",
+  "Gaguejada 124,92-125,36 s ('Só para pra pensar'): sai o 1º 'para', fica 'Só pra pensar' (copy).",
+  "Repetições do ads-literal mantidas por serem da copy: 'começou a ... começou a' (43-47 s) e 'o óleo de ... o óleo de' (87-97 s).",
+  "Pausas de 'apontar para cima' mantidas (manter) e cobertas pelos 3 clipes em tela dividida, mudos de propósito (mudoOk): na ref o clipe de cima não tem som próprio (o som da ref é a voz do apresentador, que não pode entrar).",
+  "Clipe 3 (ZSqX36B4t): a tela dividida da ref dura só 2,85 s limpos (depois vem um fade com o apresentador); esticado 5% para fechar 3,0 s no final sem mostrar quadro do apresentador.",
+  "Transcrição retemporizada pela energia + whisper-janela (Whisper adiantado até 3 s nas pausas de apontar e nas tomadas repetidas); 'composto humano' -> 'Composto Meno' e 'levesa' -> 'leveza' (grafia). Original em transcricao-orig.json."
+ ],
+ "_pendenciasUsuario": [],
+ "estiloLegenda": "pop",
+ "cortar": [
+  [
+   33.88,
+   39.98
+  ],
+  [
+   112.5,
+   115.6
+  ],
+  [
+   124.92,
+   125.36
+  ],
+  [
+   162.6,
+   166.5
+  ]
+ ],
+ "manter": [
+  [
+   9.45,
+   12.45
+  ],
+  [
+   13.1,
+   15.75
+  ],
+  [
+   19.25,
+   22.7
+  ]
+ ],
+ "split": [
+  {
+   "de": 9.1,
+   "ate": 12.4,
+   "video": "public/projetos/lo-0812-1/ref-split1-7684417982751182098.mp4",
+   "inicio": 0,
+   "mudoOk": true
+  },
+  {
+   "de": 12.4,
+   "ate": 15.7,
+   "video": "public/projetos/lo-0812-1/ref-split2-7645299761201024274.mp4",
+   "inicio": 0,
+   "mudoOk": true
+  },
+  {
+   "de": 18.65,
+   "ate": 21.95,
+   "video": "public/projetos/lo-0812-1/ref-split3-7678448184955342081.mp4",
+   "inicio": 0,
+   "mudoOk": true
+  }
+ ],
+ "fotos": [
+  {
+   "img": "public/projetos/lo-0812-1/headline.png",
+   "de": 0,
+   "ate": 6.95,
+   "modo": "canto",
+   "box": [
+    20,
+    276,
+    1039,
+    70
+   ]
+  }
+ ],
+ "produto": [
+  {
+   "de": 115.62,
+   "ate": 124.05,
+   "img": "public/projetos/lo-0812-1/composto-meno.jpg",
+   "modo": "topo"
+  },
+  {
+   "de": 158.83,
+   "ate": 172.9,
+   "img": "public/projetos/lo-0812-1/composto-meno.jpg",
+   "modo": "topo"
+  }
+ ],
+ "rostoY": 923,
+ "olhosY": 850
+}
