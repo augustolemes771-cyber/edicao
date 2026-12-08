@@ -9,7 +9,7 @@
   "'composto meno' -> 'Composto Meno' (grafia). Original em transcricao-orig.json.",
   "Transcrição retemporizada pela energia no início ('Só fica nesse' 0,60 s) e nas duas tomadas de 'Só pra pensar' (Whisper adiantado ~1 s); 'ela' 32,95 s e 'não' 135,5 s são fracos (-41/-44 dB) e o corte de pausas os comia: manter.",
   "Fim: 'rápido' decai até 163,78 s e o bruto tem 0,5 s de silêncio depois; manter [163,2, 164,2] para dar rabo (1ª montagem saiu com rabo 0,02 s).",
-  "Correção 08/12 (verificador): legenda 7,3-18,5 s do bruto retemporizada pela energia (Se 7,30; você 7,62; tá 8,10; assim 8,45; assim 10,84; ou 12,84; assim 13,33 (a-ss-im 13,35-14,15, igual aos outros dois); você 15,60; precisa 15,85; saber 16,48; da 16,88; polêmica 17,10, confirmados por whisper-janela). Trocas da tela dividida 2 quadros antes da troca de palavra (o overlay entra/sai ~2 quadros depois da legenda): split1.de 8,027 (tá 8,10), split3.ate 15,777 (precisa 15,85), produto2.de 152,847 (É 152,92). manter 7,25-7,75 ('Se', -45 dB, era cortado), 8,6-9,05 e 13,55-13,9 (o 'ss' dos 'assim' era cortado como silêncio)."
+  "Correção 08/12 (verificador): legenda 7,3-18,5 s do bruto retemporizada pela energia (Se 7,30; você 7,62; tá 8,10; assim 8,45; assim 10,84; ou 12,84; assim 13,33 (a-ss-im 13,35-14,15, igual aos outros dois); você 15,60; precisa 15,85; saber 16,48; da 16,88; polêmica 17,10, confirmados por whisper-janela). Trocas da tela dividida no MESMO quadro da troca de palavra da legenda (quadro F = 1º quadro >= início da palavra no .ass, centésimos; borda do overlay em F - meio quadro, no tempo editado): split1.de 8,10 (tá), split3.ate 15,867 (precisa 15,85), produto2.de 152,90 (É 152,92). manter 7,25-7,75 ('Se', -45 dB, era cortado), 8,6-9,05 e 13,55-13,9 (o 'ss' dos 'assim' era cortado como silêncio)."
  ],
  "_pendenciasUsuario": [
   {
@@ -76,7 +76,7 @@
  ],
  "split": [
   {
-   "de": 8.027,
+   "de": 8.1,
    "ate": 10.3,
    "video": "public/projetos/le-0812-ad01/ref-split1-7684417982751182098.mp4",
    "inicio": 0,
@@ -91,7 +91,7 @@
   },
   {
    "de": 12.45,
-   "ate": 15.777,
+   "ate": 15.867,
    "video": "public/projetos/le-0812-ad01/ref-split3-7678448184955342081.mp4",
    "inicio": 0,
    "mudoOk": true
@@ -119,7 +119,7 @@
    "modo": "topo"
   },
   {
-   "de": 152.847,
+   "de": 152.9,
    "ate": 164.3,
    "img": "public/projetos/le-0812-ad01/composto-meno.jpg",
    "modo": "topo"
