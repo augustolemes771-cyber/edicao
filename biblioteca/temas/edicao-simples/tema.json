@@ -6,16 +6,17 @@
  "projetoFixo": "videos-criadoras",
  "atalhos": [
   {
-   "rotulo": "Editar os vídeos de hoje",
-   "texto": "Edite todos os vídeos das criadoras que chegaram hoje no Drive CONTAS(FELIPE EDITAR) e ainda não foram editados. Siga o fluxo de lote do CLAUDE.md (scripts/lote.py, conferir-ad.py aprovado e entrega em CONTAS A POSTAR(ttk)/<Criadora>/videos prontos, apagando a pasta de origem vazia). Vá até o fim sem me perguntar e no final diga quantos foram entregues e o tempo gasto."
+   "rotulo": "Editar todos os pendentes",
+   "destaque": true,
+   "texto": "Edite TODOS os vídeos pendentes das criadoras: os que chegaram hoje, os antigos que ficaram sem editar (varra o Drive CONTAS(FELIPE EDITAR) inteiro, incluindo pastas FEITO) e os das pastas reeditar. Novos e antigos: siga o fluxo de lote do CLAUDE.md (scripts/lote.py, conferir-ad.py aprovado e entrega em CONTAS A POSTAR(ttk)/<Criadora>/videos prontos, apagando a pasta de origem vazia). Reeditar: nas pastas reeditar (dentro de videos prontos de cada criadora em CONTAS A POSTAR(ttk)) o pedido de cada vídeo está no arquivo \"o que refazer.txt\" da pasta (nas pastas antigas, no nome do arquivo editado): corrija tudo o que ele pede, passe no verificador e entregue em reeditados com o nome da pasta, apagando a pasta de reeditar. Vá até o fim sem me perguntar e no final diga quantos foram entregues, quantos reeditados e o tempo gasto."
+  },
+  {
+   "rotulo": "Só os vídeos de hoje",
+   "texto": "Edite só os vídeos das criadoras que chegaram hoje no Drive CONTAS(FELIPE EDITAR) e ainda não foram editados. Siga o fluxo de lote do CLAUDE.md (scripts/lote.py, conferir-ad.py aprovado e entrega em CONTAS A POSTAR(ttk)/<Criadora>/videos prontos, apagando a pasta de origem vazia). Vá até o fim sem me perguntar e no final diga quantos foram entregues e o tempo gasto."
   },
   {
    "rotulo": "Reeditar vídeos errados",
-   "texto": "Olhe as pastas reeditar dentro de videos prontos de cada criadora em CONTAS A POSTAR(ttk). O nome de cada arquivo diz o erro: corrija cada um, passe no verificador e entregue em reeditados com o nome da pasta, apagando o arquivo de reeditar. Vá até o fim sem me perguntar e no final diga o que foi corrigido em cada um."
-  },
-  {
-   "rotulo": "Editar tudo que falta no Drive",
-   "texto": "Varra o Drive inteiro das criadoras (CONTAS(FELIPE EDITAR), incluindo pastas FEITO) e edite todos os vídeos que ainda não foram editados e entregues, seguindo o fluxo de lote do CLAUDE.md. Vá até o fim sem me perguntar e no final diga quantos foram entregues e o tempo gasto."
+   "texto": "Reedite os vídeos das pastas reeditar: nas pastas reeditar (dentro de videos prontos de cada criadora em CONTAS A POSTAR(ttk)) o pedido de cada vídeo está no arquivo \"o que refazer.txt\" da pasta (nas pastas antigas, no nome do arquivo editado): corrija tudo o que ele pede, passe no verificador e entregue em reeditados com o nome da pasta, apagando a pasta de reeditar. Vá até o fim sem me perguntar e no final diga o que foi corrigido em cada um."
   },
   {
    "rotulo": "Editar uma criadora…",
