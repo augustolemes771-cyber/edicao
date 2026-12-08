@@ -3,9 +3,17 @@
  "_copy": "O que acontece se você tomar creatina todo dia? No dia 1. Começa mal. Você bebe uma água com o gosto de giz. Você se olha no espelho e nada mudou. Parece que você foi enganado. A sede toma conta. Você bebe litros e litros de água. Mas não é nada demais, são só seus músculos que estão com sede. Eles puxam a água para dentro das células, como uma esponja. Dia 14. A saturação chega. Seus estoques de energia ficam cheios, enchendo o corpo de combustível de alta performance. Na academia, o peso pode parecer mais leve. O cansaço demora mais a chegar. Você parece maior porque seus músculos estão mais cheios. Dia 30. Não são só os músculos. A névoa mental pode ir embora. A creatina também alimenta o seu cérebro. Aquela última repetição que sempre te esmagava pode subir sozinha. Sua recuperação tende a ficar bem mais rápida. Dia 60. Você se olha no espelho e vê outra pessoa, mais denso, mais definido e mais forte. Você não ganhou só músculo. Deixei uma creatina no carrinho por um preço que compensa muito. Dá uma olhada e garante a sua.",
  "_avisos": [
   "Sem B-roll do produto: a criadora não mostra o pote, mas o EDITOR pede 'é só o vídeo na parte de cima' durante o vídeo todo; o clipe já termina no pote/pó de creatina.",
-  "Tomada errada cortada 29.00-37.55 s do bruto: 1ª tomada 'a saturação chega, seus estoques de energia ficam cheios, enchendo o corpo... errei' (o Whisper tinha engolido, confirmada por whisper-janela 32.5-37.7 e 36.95-40); fica 'Dia 14,' da 1ª e a 2ª tomada a partir de 'A saturação' (37.62). Transcrição retemporizada para a 2ª tomada (cópia em transcricao-antes-tomada.json)."
+  "Tomada errada cortada 29.00-37.55 s do bruto: 1ª tomada 'a saturação chega, seus estoques de energia ficam cheios, enchendo o corpo... errei' (o Whisper tinha engolido, confirmada por whisper-janela 32.5-37.7 e 36.95-40); fica 'Dia 14,' da 1ª e a 2ª tomada a partir de 'A saturação' (37.62). Transcrição retemporizada para a 2ª tomada (cópia em transcricao-antes-tomada.json).",
+  "Clipe de cima = ssstik.io_1795126299776 (Drive do roteiro), sem áudio, recortado 576x512 a partir de y=60 para tirar a legenda queimada do clipe, filtro quente próprio da Letícia (eq + colorbalance) e esticado 1,245x para durar o vídeo inteiro sem loop (clipe-topo.mp4)."
  ],
- "split": [],
+ "split": [
+  {
+   "de": 0,
+   "ate": 91.5,
+   "video": "public/projetos/le-0312-ad05/clipe-topo.mp4",
+   "inicio": 0
+  }
+ ],
  "legenda": "meio",
  "estiloLegenda": "vermelho",
  "cortar": [
