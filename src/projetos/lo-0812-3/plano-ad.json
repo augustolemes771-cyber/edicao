@@ -9,7 +9,8 @@
   "Produto: em nenhum quadro do bruto (folha a cada 3 s) ela mostra o pote do Fit Hair, só uma escova rosa: B-roll (foto .painel/mcf/ref/fit-hair.jpg) em tela dividida em 'O Fit Hair da Always Fit reúne ... biotina' (93,38-102,06 s) e do CTA 'É só apertar o link' (146,66 s) ao fim.",
   "Início: o 'S' de 'Só' começa em 1,08 s no bruto (agudos >3,5 kHz); manter [1,0, 1,3] e Só retemporizado para 1,08 s, senão o 1º render comia ~0,06 s do 'S'.",
   "'Você precisa saber da polêmica ... esconder' retemporizado por sílabas de energia + whisper-janela começando depois da respiração (17,96-18,45 s é respiração, não fala; 'Você' 18,55 s). Na 2ª montagem o VOCÊ aparecia 1,4 s antes da voz, ainda com a foto 3. Portão rodado com COM_VAD=1: sem VAD o Whisper do rev espalha 'assim, assim ou assim' pelas 3 pausas mudas das fotos (reprova falsa de legenda-sincronia 2,6-15,9 s; energia do final: fala 0-3,7 / 6,2-6,8 / 9,2-9,7 / 12,2 s em diante, e a legenda segue a energia).",
-  "rosto.json: 2 picos falsos do detector de queixo (12,0 s = 1874 e 15,0 s = 1861 px, vizinhos ~1100) trocados pela mediana dos vizinhos; faziam o 'OU' pular para y 1700 por 0,2 s. Original em out/lo-0812-3-rosto-antes.json."
+  "rosto.json: 2 picos falsos do detector de queixo (12,0 s = 1874 e 15,0 s = 1861 px, vizinhos ~1100) trocados pela mediana dos vizinhos; faziam o 'OU' pular para y 1700 por 0,2 s. Original em out/lo-0812-3-rosto-antes.json.",
+  "transcricao.json (VAD) ~0,6 s adiantada em 74,6-78,5 s ('cabelo passou a ter um aspecto bem mais forte e mais cuidado', conferido com whisper-janela) e 122,9-128,7 s ('em outro ... B12 metilada em outro, cara', tempos da retranscrição do final mapeados para o bruto): retemporizado; também 50,9-51,9 ('parou de ser uma batalha') e 147,1-152,1 ('É só apertar o link aqui embaixo, ó. Ele vai aparecer aqui embaixo. Se aparecer') por whisper-janela/energia."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "pop",
