@@ -1,0 +1,50 @@
+{
+ "_roteiro": "Lívia: 30/11 AD 01 - Creatina Soufit (mostra o pote da Creatina 3 em 1 Soufit na mão de ~75 s, 'a solução pra isso é a creatina...', até o fim: sem B-roll); sem headline e SEM LEGENDA; tela dividida como a ref ssstik 1795872260471 nos MESMOS momentos da ref (clipes de IA da própria ref em cima, criadora embaixo): esqueleto bebendo água ref 0-5,37 s no 'copo com água... top 50'; sal na água/Na+/corredor ref 6,40-10,87 s na 'pitadinha de sal... maioria não faz'; esqueleto na cozinha ref 34,5-39,0 s na 'resistência. Mesmo antes de começar a sua manhã'; intestino ref 73,53-77,73 s em 'Seu corpo não aproveita o que você consome'; variação desta creator: clipes espelhados (exceto o do sal, que tem o texto Na+) e enquadramento mais fechado; seta até o fim",
+ "_copy": "Se você toma um copo de água antes do café da manhã, você já tá no top 50%. E se você ainda coloca uma pitadinha de sal, você já faz o que a maioria não faz, e tá no top 40%. E se você adiciona própolis, você melhora a imunidade, diminuindo o estresse oxidativo. Agora você já é top 30%. E se você adiciona gengibre, você tira o corpo daquela lentidão estranha do começo da manhã. E você já tá no top 20%. Agora, se você colocar creatina, você aumenta a sua força, o seu rendimento no treino e a sua resistência. Mesmo antes de começar a sua manhã, e agora você tá no top 5%. Só que nada disso funciona se o seu corpo não aproveitar o que você consome. Eu sempre fui a mais tabarreta das minhas amigas, aquela falsa magra: tinha pancinha, mas não tinha bunda. Eu tentei academia, hipercalórico, treino doido da internet, e nada funcionava direito. Eu comecei a ganhar bucho ao invés de bunda. Seu corpo não aproveita o que você consome, e você joga suplemento, nutriente e dinheiro no lixo. E a solução pra isso é a creatina junto com GABA e L-teanina. Foi o que uma amiga minha me indicou, um suplemento muito usado lá nos Estados Unidos. É o que o seu músculo e o seu sistema nervoso precisam pra funcionar direito. E tem um jeito muito fácil de garantir isso sem adicionar mais suplementos na sua manhã. E aí sim, agora você tá no top 1%. O sabor é pink lemonade, sem cafeína e sem aquele gosto arenoso da creatina pura. E o mais louco é que essa marca deixa você testar por 30 dias. E se você não gostar do sabor ou não tiver resultado, eles devolvem o seu dinheiro. Se você ainda estiver vendo o link aqui embaixo, é porque o estoque ainda está ativo, mas eu seria rápido porque tá esgotando o tempo todo. Clica logo e compra logo a sua Creatina 3 em 1 da Soufit.",
+ "_avisos": [
+  "Suspeitas do ads-literal (4,90-10,71 e 11,32-20,20 s) são a anáfora da copy ('E se você ... você já tá no top'): nenhuma tomada errada; nenhuma TOMADA ENGOLIDA.",
+  "Tela dividida: na ref o apresentador fica em cima e os clipes de IA embaixo; aqui (padrão do motor e dos outros vídeos deste AD) o clipe vai em cima e a criadora embaixo. Clipes recortados por mim da ref (public/projetos/li-3011-01/clipA-D.mp4): só a região do clipe (abaixo da tarja da ref, y>=616/600), sem headline e sem corpo do apresentador, trecho exato entre os cortes de cena medidos na ref (scdet: 0-5,367 / 6,400-10,867 / 34,500-39,000 / 73,533-77,733 s).",
+  "Variação desta creator ('diferente na edição para cada creator'): clipes A, C e D espelhados na horizontal e enquadramento ~8% mais fechado que nos outros vídeos; o clipe do sal (B) não foi espelhado porque tem o texto 'Na+' (sairia de trás pra frente). O 2º clipe começa em 6,40 s da ref (copo com o sal caindo), como na ref, e não em 6,93 como no la-3011-ad01; os 5,37-6,40 s da ref são a mão do apresentador no copo (corpo dele) e ficam fora.",
+  "Momentos da ref sem tela dividida não entram: intestino em tela cheia e print de estudo (ref 47-50 e 58-59 s, falas sobre 'múltiplos estudos'/'bactérias' que a copy da Soufit não tem) e fotos pequenas de comida (ref 54-56 s): o roteiro pede só a tela dividida (regra 1). O intestino (ref 73,5 s, fala de ingredientes para o intestino que não existe nesta copy) foi para 'Seu corpo não aproveita o que você consome', mesma escolha do la-3011-ad01/v3011-ad01 (ref mostra o intestino logo antes dessa frase). Os números '50%/40%...' que a ref escreve não entram (roteiro não pede)."
+ ],
+ "_pendenciasUsuario": [],
+ "semLegenda": true,
+ "cortar": [],
+ "split": [
+  {
+   "de": 0.0,
+   "ate": 5.75,
+   "video": "public/projetos/li-3011-01/clipA.mp4",
+   "inicio": 0.0,
+   "mudoOk": true
+  },
+  {
+   "de": 6.1,
+   "ate": 10.4,
+   "video": "public/projetos/li-3011-01/clipB.mp4",
+   "inicio": 0.0,
+   "mudoOk": true
+  },
+  {
+   "de": 34.6,
+   "ate": 39.0,
+   "video": "public/projetos/li-3011-01/clipC.mp4",
+   "inicio": 0.0,
+   "mudoOk": true
+  },
+  {
+   "de": 65.7,
+   "ate": 69.7,
+   "video": "public/projetos/li-3011-01/clipD.mp4",
+   "inicio": 0.0,
+   "mudoOk": true
+  }
+ ],
+ "fotos": [],
+ "produto": [],
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "rostoY": 690,
+ "olhosY": 630
+}
