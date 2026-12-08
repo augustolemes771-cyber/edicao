@@ -7,9 +7,19 @@
   "Repetições do ads-literal: 'na hora da gente abaixar, da gente se levantar' (79,07-80,51) e 'todos os dias, em todos os horários' (94,60-95,97) são frases paralelas da fala (copy: 'se abaixar e se levantar' / 'todos os dias'), não tomada errada: mantidas.",
   "Produto: a Fernanda não mostra o Alivo Life (folha do bruto a cada 3 s + 96-108 s a cada 0,5 s: mãos vazias, só um objeto preto em forma de Mickey em alguns trechos). B-roll SEM FUNDO alivo-life-sem-fundo.png (o mesmo recorte do li-0412-05/lo-0212-5, de .painel/mcf/ref/alivo-life.png) no canto de cima à direita, composto com alfa DEPOIS do render (o montar-ads achata PNG transparente): out/fe-0412-ad05-final-base.mp4 -> out/fe-0412-ad05-sobrepor.py -> out/fe-0412-ad05-final.mp4.",
   "Início: cortar [0, 0.36] = silêncio antes de 'O maior' (sem ele sobrava um fragmento de 0,13 s de silêncio e um pulo de imagem no 1º quadro). Tela dividida até 6,04 s do bruto (vale de energia entre 'em geral' e 'é algo'), ~5,0 s no final.",
-  "Seta em 122,08 s do bruto: o Whisper punha 'Mas se o link' em 121,72, dentro da inspiração (121,58-122,05, ~36-40 dB contra 60-67 dB da fala); a voz do 'Mas' começa em 122,08 pela energia. As 'palavras mantidas sem áudio' do --so-cortes (sua, Eu, o, Foi aí, uma, que, Mas se) são o mesmo caso: Whisper adiantado sobre inspirações (energia 35-40 dB), a fala vem logo depois e fica (conferido em whisper-janela 8,8-11 / 22,5-24,5 / 45,2-47 / 95,8-97,8 / 106,4-109 / 116,3-118,6 / 120,6-123)."
+  "Seta em 122,08 s do bruto: o Whisper punha 'Mas se o link' em 121,72, dentro da inspiração (121,58-122,05, ~36-40 dB contra 60-67 dB da fala); a voz do 'Mas' começa em 122,08 pela energia. As 'palavras mantidas sem áudio' do --so-cortes (sua, Eu, o, Foi aí, uma, que, Mas se) são o mesmo caso: Whisper adiantado sobre inspirações (energia 35-40 dB), a fala vem logo depois e fica (conferido em whisper-janela 8,8-11 / 22,5-24,5 / 45,2-47 / 95,8-97,8 / 106,4-109 / 116,3-118,6 / 120,6-123).",
+  "Transcrição: retemporizados só 'O maior veneno para quem' (O 0,42-0,50, maior 0,50-0,84, veneno 0,85-1,48, para 1,57, quem 1,79) pela energia, porque o Whisper punha 'O maior' em 0-0,5 e o cortar [0, 0.36] apagava as duas palavras; backup em transcricao-antes-retempo.json. O transcricao-orig.json foi criado pelo portão a partir desta versão (nenhuma palavra apagada). Fala livre da criadora (paráfrases da copy: 'já tem consciência disso', 'uma coisa muito interessante', 'garantir o seu pó' (Whisper ouve 'pó' em 128,2 s do bruto), 'algumas unidades', 'tá pronto') mantida como gravada."
  ],
- "_pendenciasUsuario": [],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "copy-nao-gravada",
+   "pediu": "'Foi aí que eu descobri esse daqui, o Alivo Life da Life in'",
+   "temos": "ela diz 'Foi aí que eu descobri o Alivo Life da Life In' (bruto ~97,1-99,5), sem 'esse daqui' (ela também não mostra o produto; o B-roll sem fundo cobre esse trecho)",
+   "fez": "mantido como gravado",
+   "pergunta": "Aceita assim ou ela regrava a frase? [aceitar] [regravar]",
+   "bloqueia": false
+  }
+ ],
  "semLegenda": true,
  "headline": null,
  "legenda": "meio",
