@@ -26,6 +26,7 @@ const toast = (msg) => {
 const tamanho = (b) => (b >= 1e9 ? `${(b / 1e9).toFixed(1)} GB` : b >= 1e6 ? `${(b / 1e6).toFixed(1)} MB` : `${Math.max(1, Math.round(b / 1e3))} KB`);
 
 const S = {tema: null, formato: 'vertical', projeto: null, temas: []};
+const temaAtual = () => S.temas.find((x) => x.id === S.tema);
 
 // ---------- Etapas ----------
 let passoAtual = 1;
@@ -37,6 +38,9 @@ const irPara = (n) => {
 		li.classList.toggle('atual', i === n);
 		li.classList.toggle('feito', i < n);
 	}
+	// Tema sem mídias (Vídeos criadoras): a etapa "Mídias" some da barra de cima.
+	const t = n === 1 ? temaAtual() : (S.temas.find((x) => x.projetoFixo === S.projeto) ?? temaAtual());
+	$('#passos li[data-passo="2"]').hidden = !!t?.semMidias;
 	scrollTo(0, 0);
 	if (n === 2) abrirMidias();
 	if (n === 3) abrirPedido();
@@ -46,12 +50,16 @@ const irPara = (n) => {
 const desenharTemas = () => {
 	const el = $('#temas');
 	if (!S.temas.length) { el.innerHTML = '<div class="carregando">Nenhum tema encontrado.</div>'; return; }
-	el.innerHTML = S.temas
-		.map((t) => `<button type="button" class="tema" role="radio" data-id="${esc(t.id)}" aria-checked="${S.tema === t.id}">
-			<b>${esc(t.nome)}</b><span>${esc(t.descricao || 'Sem descrição.')}</span>
+	const ordem = [...S.temas].sort((a, b) => Number(b.destaque) - Number(a.destaque));
+	el.innerHTML = ordem
+		.map((t) => `<button type="button" class="tema${t.destaque ? ' destaque' : ''}" role="radio" data-id="${esc(t.id)}" aria-checked="${S.tema === t.id}">
+			${t.destaque ? '<em>Uso diário</em>' : ''}<b>${esc(t.nome)}</b><span>${esc(t.descricao || 'Sem descrição.')}</span>
 			<small>${t.regras ? `${t.regras} regra${t.regras > 1 ? 's' : ''} aprendida${t.regras > 1 ? 's' : ''}` : 'Ainda sem regras aprendidas'}</small></button>`)
 		.join('');
 	$('#seguir1').disabled = !S.tema;
+	// Tema com projeto fixo (Vídeos criadoras): sem nome nem formato, os vídeos vêm do Drive das criadoras.
+	$('#linhaForm').hidden = !!temaAtual()?.projetoFixo;
+	$('#passos li[data-passo="2"]').hidden = !!temaAtual()?.semMidias;
 };
 $('#temas').addEventListener('click', (e) => {
 	const b = e.target.closest('.tema');
@@ -78,12 +86,21 @@ $('#seguir1').onclick = async () => {
 	bt.disabled = true;
 	$('#erro1').textContent = '';
 	try {
-		const nome = $('#nome').value.trim() || `${S.tema}-${dataCurta()}`;
-		const r = await api('/api/projetos', {nome, tema: S.tema, formato: S.formato});
-		S.projeto = r.nome;
-		S.formato = r.formato;
+		const t = temaAtual();
+		if (t?.projetoFixo) {
+			// Sempre a mesma sessão: não cria um vídeo novo por dia.
+			const lista = await api('/api/projetos');
+			const achou = lista.find((p) => p.nome === t.projetoFixo);
+			if (achou) { S.projeto = achou.nome; S.formato = achou.formato ?? 'vertical'; }
+			else { const r = await api('/api/projetos', {nome: t.projetoFixo, tema: S.tema, formato: 'vertical'}); S.projeto = r.nome; S.formato = r.formato; }
+		} else {
+			const nome = $('#nome').value.trim() || `${S.tema}-${dataCurta()}`;
+			const r = await api('/api/projetos', {nome, tema: S.tema, formato: S.formato});
+			S.projeto = r.nome;
+			S.formato = r.formato;
+		}
 		guardar('projeto', S.projeto);
-		irPara(2);
+		irPara(t?.semMidias ? 3 : 2);
 	} catch (e) {
 		$('#erro1').textContent = e.message;
 	} finally {
@@ -352,9 +369,39 @@ const abrirPedido = () => {
 	api(`/api/drive-link/estado?projeto=${enc(S.projeto)}`).then((s) => { if (s.lista?.length) $('#subDrive').textContent = `Drive anexado · ${s.lista.length} arquivo${s.lista.length === 1 ? '' : 's'} · a IA puxa o que precisar`; }).catch(() => {});
 	api('/api/player').then((p) => carregarPlayer(p.versao)).catch(() => carregarPlayer(''));
 	vigiarPlayer();
+	desenharAtalhos();
 	if (!term) iniciarTerminal();
 	// Espera o painel aparecer para medir o tamanho certo do terminal antes de conectar.
 	setTimeout(() => { ajustar(); if (!ws || ws.readyState > 1) conectar(); else term.focus(); }, 80);
+};
+// Botões de pedido pronto (tema.json "atalhos"): digitam o pedido no Claude Code e apertam Enter.
+const temaDoProjeto = () => S.temas.find((t) => t.projetoFixo === S.projeto) ?? S.temas.find((t) => t.projetos?.some((p) => p.nome === S.projeto));
+const desenharAtalhos = () => {
+	const t = temaDoProjeto() ?? temaAtual();
+	const lista = t?.atalhos ?? [];
+	$('#atalhos').hidden = !lista.length;
+	$('#maisMidias').hidden = !!t?.semMidias;
+	$('#atalhosLista').innerHTML = lista.map((a, i) => `<button class="btn mini${i < 2 ? ' principal' : ''}" data-i="${i}" title="${esc(a.texto)}">${esc(a.rotulo)}</button>`).join('');
+	$('#atalhosLista').onclick = (e) => {
+		const b = e.target.closest('button');
+		if (b) mandarPedido(lista[Number(b.dataset.i)]);
+	};
+};
+const mandarPedido = (a) => {
+	if (!a) return;
+	let texto = a.texto;
+	if (a.pedir) {
+		const v = prompt(a.pergunta || 'Qual?');
+		if (!v?.trim()) return;
+		texto = texto.replaceAll(`{${a.pedir}}`, v.trim());
+	}
+	if (a.confirmar && !confirm(a.confirmar)) return;
+	if (ws?.readyState !== 1) { toast('O Claude Code ainda não está conectado. Espere um instante e clique de novo.'); return; }
+	// Texto e Enter separados: colado junto, o Claude Code trata o Enter como parte do texto.
+	ws.send(JSON.stringify({t: 'i', d: texto.replace(/\s+/g, ' ').trim()}));
+	setTimeout(() => { if (ws?.readyState === 1) ws.send(JSON.stringify({t: 'i', d: String.fromCharCode(13)})); }, 250);
+	toast(`Pedido enviado: ${a.rotulo}`);
+	term?.focus();
 };
 $('#reconectar').onclick = () => { tentativas = 0; if (encerrado) term.reset(); conectar(); };
 $('#maisMidias').onclick = () => irPara(2);

@@ -32,7 +32,7 @@
 	</div>
 	<div id="continuar" class="continuar" hidden></div>
 	<div class="temas" id="temas" role="radiogroup" aria-label="Temas"><div class="carregando">Carregando os temas…</div></div>
-	<div class="linha-form">
+	<div class="linha-form" id="linhaForm">
 		<label class="campo"><span>Nome do vídeo <small>(opcional)</small></span><input id="nome" type="text" maxlength="40" placeholder="ex.: lancamento-curso" autocomplete="off"></label>
 		<div class="campo"><span>Formato</span>
 			<div class="seg" id="formato" role="radiogroup" aria-label="Formato">
@@ -112,6 +112,7 @@
 	</aside>
 	<section class="lado-claude">
 		<div class="faixa-estado" id="estadoTerm"><i class="ponto"></i><span>Conectando ao Claude Code…</span><button class="btn mini" id="reconectar" hidden>Reconectar</button></div>
+		<div class="atalhos" id="atalhos" hidden><span class="atalhos-titulo">Pedidos prontos · clique e o Claude começa</span><div id="atalhosLista"></div></div>
 		<div id="term" class="term"></div>
 	</section>
 </main>

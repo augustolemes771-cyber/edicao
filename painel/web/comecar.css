@@ -67,6 +67,13 @@ input:focus{outline:none;border-color:var(--cor2);box-shadow:0 0 0 3px var(--cor
 .tema b{font-size:16px;font-weight:600}
 .tema span{color:var(--txt-2);font-size:13px;line-height:1.45;flex:1}
 .tema small{display:block}
+.tema.destaque{grid-column:1/-1;min-height:0;padding:22px 24px;border-color:var(--cor2);background:linear-gradient(135deg,var(--cor-fundo),var(--card) 70%)}
+.tema.destaque b{font-size:20px}
+.tema.destaque em{align-self:flex-start;font-style:normal;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#031413;background:var(--cor);border-radius:999px;padding:3px 10px}
+.atalhos{padding:10px 14px;border-bottom:1px solid var(--linha);background:var(--bg-2)}
+.atalhos-titulo{display:block;font-size:11.5px;color:var(--mudo);margin-bottom:8px}
+#atalhosLista{display:flex;flex-wrap:wrap;gap:8px}
+#atalhosLista button.principal{border-color:var(--cor2);background:var(--cor-fundo);color:var(--cor);font-weight:600}
 .linha-form{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:end;margin-bottom:8px}
 .rodape-passo{display:flex;align-items:center;justify-content:flex-end;gap:14px;margin-top:28px;padding-top:20px;border-top:1px solid var(--linha)}
 .rodape-passo .erro{margin-right:auto}

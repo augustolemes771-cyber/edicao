@@ -326,7 +326,8 @@ const temas = () => {
 				const t = ler(path.join(dirTemas, d.name, 'tema.json'), {});
 				const ap = path.join(dirTemas, d.name, 'aprendizado.md');
 				const regras = existsSync(ap) ? readFileSync(ap, 'utf8').split('\n').filter((l) => l.startsWith('- ')).length : 0;
-				return {id: d.name, nome: t.nome ?? d.name, descricao: t.descricao ?? '', regras, modelos: listarModelos(d.name).length, projetos: (t.projetos ?? []).filter((n) => n in formatos).map((n) => ({nome: n, formato: formatos[n]}))};
+				// destaque/semMidias/projetoFixo/atalhos: tema de uso diário (Vídeos criadoras) com botões de pedido prontos.
+				return {id: d.name, nome: t.nome ?? d.name, descricao: t.descricao ?? '', destaque: !!t.destaque, semMidias: !!t.semMidias, projetoFixo: t.projetoFixo ?? null, atalhos: Array.isArray(t.atalhos) ? t.atalhos : [], regras, modelos: listarModelos(d.name).length, projetos: (t.projetos ?? []).filter((n) => n in formatos).map((n) => ({nome: n, formato: formatos[n]}))};
 			})
 		: [];
 	const usados = new Set(lista.flatMap((t) => t.projetos.map((p) => p.nome)));
