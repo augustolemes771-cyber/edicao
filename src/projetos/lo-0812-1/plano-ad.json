@@ -9,7 +9,8 @@
   "Repetições do ads-literal mantidas por serem da copy: 'começou a ... começou a' (43-47 s) e 'o óleo de ... o óleo de' (87-97 s).",
   "Pausas de 'apontar para cima' mantidas (manter) e cobertas pelos 3 clipes em tela dividida, mudos de propósito (mudoOk): na ref o clipe de cima não tem som próprio (o som da ref é a voz do apresentador, que não pode entrar).",
   "Clipe 3 (ZSqX36B4t): a tela dividida da ref dura só 2,85 s limpos (depois vem um fade com o apresentador); esticado 5% para fechar 3,0 s no final sem mostrar quadro do apresentador.",
-  "Transcrição retemporizada pela energia + whisper-janela (Whisper adiantado até 3 s nas pausas de apontar e nas tomadas repetidas); 'composto humano' -> 'Composto Meno' e 'levesa' -> 'leveza' (grafia). Original em transcricao-orig.json."
+  "Transcrição retemporizada pela energia + whisper-janela (Whisper adiantado até 3 s nas pausas de apontar e nas tomadas repetidas); 'composto humano' -> 'Composto Meno' e 'levesa' -> 'leveza' (grafia). Original em transcricao-orig.json.",
+  "Áudio do bruto: pausas de apontar (9,55-12,35 / 13,2-18,6 / 19,35-22,6 s) atenuadas -18 dB (não mudas) porque o loudnorm subia o chiado/ruído de mão a ~-28 dB e o Whisper do portão espalhava 'assim/ou assim/você precisa' dentro delas; original guardado em public/projetos/lo-0812-1/bruto-orig.mov (vídeo copiado, áudio alinhado: correlação 0 amostras)."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "pop",
