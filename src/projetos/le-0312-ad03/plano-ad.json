@@ -5,7 +5,7 @@
   "Abertura \"Gente, deixa eu falar uma coisa pra vocês.\" não está na copy: improviso da criadora, mantido (não é erro de tomada).",
   "\"Toma, toma, toma\" (copy: \"Toma, toma\") é ênfase natural numa frase só, mantido.",
   "Grafia: Whisper ouviu \"porta-comprimentos\"; corrigido para \"porta-comprimidos\" (copy).",
-  "Transcrição retemporizada pela energia/whisper-janela em 0,4-1,3 s (Gente), 18,5-24,5 s (da B5 ... da B9; pausa de 2 s antes de 'da B6') e 92,3-95,6 s (Errei / É o Complexo B da Revita Beauty). 'Sabe a' (44,6-45,4 s) falado baixo: manter. Falas baixas protegidas com manter: 'da' antes de B6 (21,25-21,8), 'Sabe a' (44,6-45,4), 'Ah, e' (72,55-73,2), 'Se' (119,45-119,75)."
+  "Transcrição retemporizada pela energia/whisper-janela em 0,4-1,3 s (Gente), 18,5-24,5 s (da B5 ... da B9; pausa de 2 s antes de 'da B6') e 92,3-95,6 s (Errei / É o Complexo B da Revita Beauty). 'Sabe a' (44,6-45,4 s) falado baixo: manter. Falas baixas protegidas com manter: 'da' antes de B6 (21,25-21,8), 'Sabe a' (44,6-45,4), 'Ah, e' (72,55-73,2), 'Se' (119,45-119,75). 'B' de 'B5' (18,6-19,45, falado baixo) era comido pelo corte de pausas (rev ouvia 'da B1'): manter."
  ],
  "_pendenciasUsuario": [],
  "split": [],
@@ -28,6 +28,10 @@
  "legenda": "meio",
  "estiloLegenda": "vermelho",
  "manter": [
+  [
+   18.6,
+   19.45
+  ],
   [
    21.25,
    21.8
