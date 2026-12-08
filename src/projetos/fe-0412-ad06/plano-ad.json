@@ -11,7 +11,10 @@
   "Repetição do ads-literal 7,60-19,48 s ('que você saiba que...', 'Você precisa, mas assim, precisa mesmo') é a anáfora da copy ('Você precisa, precisa mesmo'); conferida com whisper-janela 14,5-21,5 s: uma tomada só, sem frase recomeçada. Nenhum corte de tomada.",
   "Produto 'sem fundo': ela NÃO mostra o produto (folha de quadros do bruto a cada 3 s: só disco de algodão e as mãos). B-roll = .painel/mcf/ref/zencial-ghk-sem-fundo.png (RGBA, alfa real) sobreposto com alfa DEPOIS do render (o montar-ads achata PNG transparente; regra 04/12, precedente lo-0212-7). Script out/fe-0412-ad06-sobrepor.py; base out/fe-0412-ad06-final-base.mp4. Janelas no bruto: 42,52-50,21 s (frase do produto) e 64,50 s (CTA) até o fim. Mesmo AD da Lorena (lo-0212-6) usou as mesmas falas.",
   "Ângulo: o roteiro pede à criadora gravar de baixo para cima limpando o rosto como a ref; ela gravou de baixo para cima, limpando o rosto com algodão (cumprido pela criadora; nada a fazer na edição).",
-  "Fala diferente da copy mantida como gravada: começa 'Ó, eu vou te falar agora', 'eu tô falando do Zencial' no lugar de 'É o Zencial', 'mas assim', 'sabe', 'já na hora' extras; sem palavra da copy faltando de forma relevante."
+  "Fala diferente da copy mantida como gravada: começa 'Ó, eu vou te falar agora', 'eu tô falando do Zencial' no lugar de 'É o Zencial', 'mas assim', 'sabe', 'já na hora' extras; sem palavra da copy faltando de forma relevante.",
+  "seta: 64,85 s do bruto (início de 'Então eu vou deixar o link', medido pela energia e whisper-janela 64,85-66,6 s que ainda ouve 'Então'); a detecção automática punha em 60,36 s ('é um ativo muito interessante') porque a transcrição não tem ponto antes de 'então'.",
+  "Palavras 'sem áudio' do --so-cortes ('eu' 21,43, 'eu' 34,89, 'o' 44,82) são só tempo deslocado do Whisper: energia mostra a voz voltando em 21,80/35,10/44,90 s, dentro dos trechos mantidos; nada da fala é cortado. Sem legenda, não afeta a tela."
  ],
- "_pendenciasUsuario": []
+ "_pendenciasUsuario": [],
+ "seta": 64.85
 }
