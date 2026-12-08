@@ -5,19 +5,26 @@
   "Veneno medido pela energia em bandas (bruto 0,85-1,50 s): 'maior' termina em 0,84 (banda 1,5-4 kHz cai), 'v' sonoro 0,85-0,93, ve 0,94-1,03, n 1,04-1,15, ne 1,16-1,30, n 1,31-1,35, no 1,36-1,48, silêncio 1,49-1,56, 'pra' começa em 1,57. whisper-janela: 0-0,88 = 'O maior' (sem veneno); janela a partir de 1,30 = 'para quem sente' (sem veneno). mudosBruto [0.85, 1.50] + piii.wav (1 kHz, 0,65 s, mesmo nível do li-0412-05).",
   "Tela dividida dos primeiros ~5 s (pedido 'nos primeiros 5 segundos repita o vídeo da parte de cima da ref'): clipe de cima da ref ssstik.io_1796321982381 (o mesmo recorte do li-0412-05: ref 0,033-5,63 s, crop 576x400 só das ilustrações, sem a tarja 'O maior VENENO...'), mudo (na ref ele é coberto pela narração), mudoOk; a ref volta a mostrar tela dividida depois (homem na escada, dor nas costas), mas o roteiro só pede os primeiros 5 s: não usado.",
   "Repetições do ads-literal: 'na hora da gente abaixar, da gente se levantar' (79,07-80,51) e 'todos os dias, em todos os horários' (94,60-95,97) são frases paralelas da fala (copy: 'se abaixar e se levantar' / 'todos os dias'), não tomada errada: mantidas.",
-  "Produto: a Fernanda não mostra o Alivo Life (folha do bruto a cada 3 s + 96-108 s a cada 0,5 s: mãos vazias, só um objeto preto em forma de Mickey em alguns trechos). B-roll SEM FUNDO alivo-life-sem-fundo.png (o mesmo recorte do li-0412-05/lo-0212-5, de .painel/mcf/ref/alivo-life.png) no canto de cima à direita, composto com alfa DEPOIS do render (o montar-ads achata PNG transparente): out/fe-0412-ad05-final-base.mp4 -> out/fe-0412-ad05-sobrepor.py -> out/fe-0412-ad05-final.mp4."
+  "Produto: a Fernanda não mostra o Alivo Life (folha do bruto a cada 3 s + 96-108 s a cada 0,5 s: mãos vazias, só um objeto preto em forma de Mickey em alguns trechos). B-roll SEM FUNDO alivo-life-sem-fundo.png (o mesmo recorte do li-0412-05/lo-0212-5, de .painel/mcf/ref/alivo-life.png) no canto de cima à direita, composto com alfa DEPOIS do render (o montar-ads achata PNG transparente): out/fe-0412-ad05-final-base.mp4 -> out/fe-0412-ad05-sobrepor.py -> out/fe-0412-ad05-final.mp4.",
+  "Início: cortar [0, 0.36] = silêncio antes de 'O maior' (sem ele sobrava um fragmento de 0,13 s de silêncio e um pulo de imagem no 1º quadro). Tela dividida até 6,04 s do bruto (vale de energia entre 'em geral' e 'é algo'), ~5,0 s no final.",
+  "Seta em 122,08 s do bruto: o Whisper punha 'Mas se o link' em 121,72, dentro da inspiração (121,58-122,05, ~36-40 dB contra 60-67 dB da fala); a voz do 'Mas' começa em 122,08 pela energia. As 'palavras mantidas sem áudio' do --so-cortes (sua, Eu, o, Foi aí, uma, que, Mas se) são o mesmo caso: Whisper adiantado sobre inspirações (energia 35-40 dB), a fala vem logo depois e fica (conferido em whisper-janela 8,8-11 / 22,5-24,5 / 45,2-47 / 95,8-97,8 / 106,4-109 / 116,3-118,6 / 120,6-123)."
  ],
  "_pendenciasUsuario": [],
  "semLegenda": true,
  "headline": null,
  "legenda": "meio",
  "estiloLegenda": "vermelho",
- "cortar": [],
+ "cortar": [
+  [
+   0,
+   0.36
+  ]
+ ],
  "manter": [],
  "split": [
   {
    "de": 0,
-   "ate": 6.25,
+   "ate": 6.04,
    "video": "public/projetos/fe-0412-ad05/ref-clipe-dores.mp4",
    "inicio": 0,
    "mudoOk": true
@@ -39,5 +46,5 @@
    "volume": 1.0
   }
  ],
- "seta": 121.72
+ "seta": 122.08
 }

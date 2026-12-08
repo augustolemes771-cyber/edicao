@@ -1,0 +1,33 @@
+{
+ "_roteiro": "Lívia: 30/11 AD 02 - NAC Always Fit (mostra o pote do NAC de ~21 s ao fim: sem B-roll); sem headline e SEM LEGENDA; mesmo barulho e efeito de explosão do início da ref ssstik 1795874303250 (som da ref 0-0,5 s na pausa gravada 0-0,55 s + explosão da ref composta ATRÁS da criadora no bruto, mesma solução do fe-2911-ad02/la-3011-ad02); seta até o fim; sem tomada errada",
+ "_copy": "Tá soltando puns podres. Tá com o cc que ninguém aguenta chegar perto. Acorda toda noite pra urinar. Mal hálito, fadiga constante, dores no corpo. Vive arrotando mal, má digestão constante. Pode ter algo aí dentro de você que não tá bem e você não tá percebendo isso. E isso aqui pode te ajudar a solucionar esses problemas. Não é estômago, não é intestino, é o seu fígado que pode não estar saudável. Quando o fígado não funciona bem, o corpo não consegue eliminar as toxinas direito. Então a digestão fica lenta e você sem energia o dia inteiro acumulando toxinas. Esse suplemento aqui vai ajudar exatamente nisso. Auxiliar o fígado, melhorar a digestão. Além de ajudar na saúde respiratória e na imunidade. Antes de falar que suplemento é esse, você precisa entender uma coisa. Fígado sobrecarregado é igual a corpo intoxicado. O suplemento que eu tô falando é esse aqui. NAC — N-acetilcisteína. Com apenas uma cápsula ao dia após uma refeição principal, ele ajuda na produção da glutationa, que é o principal antioxidante do nosso organismo. Ajudando na limpeza hepática e no funcionamento correto do fígado. Então se você se identificou com esses sinais, o problema pode não ser o que você come, mas como o seu fígado está funcionando. O NAC que eu indico é esse aqui da Always Fit. Loja oficial com procedência verificada e o número de regularização da Anvisa disponível na página. Se esse tiver aparecendo um link aqui abaixo pra você, deu sorte, aproveita a promoção e já garante pelo menos 3 meses, que é o tempo de uso que eu indico. Adquire antes que o seu corpo cobre bem mais caro.",
+ "_avisos": [
+  "Efeito: bruto.mov = bruto-orig.mov (cópia do bruto convertido) + camada da explosão da ref out/fe-2911-ad02-fx3/x001-x024.png (0,8 s, a mesma aprovada no fe-2911-ad02/la-3011-ad02) composta ATRÁS da criadora com a máscara RVM dela (public/projetos/li-3011-02/mascara-fx2.mp4, 0-1,5 s; buraco da estampa branca do moletom preenchido por out/li-3011-02-maskfill.py, senão a explosão aparecia dentro do Snoopy); composição out/li-3011-02-comp2.sh pela fila da placa; áudio copiado sem re-encode (start_time 0).",
+  "Som: barulho da ref (pum + explosão) 0-0,5 s da ref, sem voz (a fala do criador da ref começa em 0,60 s; energia da ref cai a -60 dB em 0,50-0,55 s); colocado sobre a pausa gravada 0-0,55 s do bruto (fala começa em 0,55 s pela energia), protegida com manter [0, 0,6]. Volume 1,8: na ref o barulho fica ~5,7 dB acima da média da voz; a voz da Lívia é ~6 dB mais alta que a da ref (média -14,5 dB x -20,3 dB).",
+  "AVISO 'transcricao.json mais velha que bruto.mov': só a imagem dos quadros 0-23 mudou (explosão composta), áudio copiado sem re-encode."
+ ],
+ "_pendenciasUsuario": [],
+ "semLegenda": true,
+ "cortar": [],
+ "manter": [
+  [
+   0,
+   0.6
+  ]
+ ],
+ "sons": [
+  {
+   "de": 0,
+   "arquivo": "public/projetos/li-3011-02/ref-1795874303250.mp4",
+   "inicio": 0,
+   "dur": 0.5,
+   "volume": 1.8
+  }
+ ],
+ "split": [],
+ "fotos": [],
+ "produto": [],
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho"
+}

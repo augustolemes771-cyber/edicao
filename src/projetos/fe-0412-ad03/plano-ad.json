@@ -24,6 +24,22 @@
  "legenda": "meio",
  "estiloLegenda": "vermelho",
  "cortar": [],
- "_avisos": [],
- "_pendenciasUsuario": []
+ "_avisos": [
+  "Clipe do cabelo crescendo: o roteiro pede gerar na IA; não há gerador de vídeo por IA neste PC (mesma decisão de le-0212-ad03/v0212-ad03), usei o próprio clipe da ref ssstik.io_1796220332569 (0,10-17,70 s: sem os 3 quadros de capa 'Zn' do início e sem o rapaz, que entra em 17,77 s; só o cartão, sem a tarja 'Cabelo fino, fraco ou caindo'). Cada painel (B7, Zn, Cu, Se, Si, Fe; trocas na ref em 3,00/5,45/8,30/11,32/14,12 s) alinhado ao início pela energia da frase do nutriente dela (bruto 0,45/3,40/5,90/9,45/12,30/14,95 s; fim da lista 18,90 s), fator 0,76-1,09x; faixa aac muda (mudoOk: a voz dela continua). Receita: out/fe-0412-ad03-clipe.py.",
+  "Composição como na ref: o cartão fica sobreposto no canto de cima à esquerda (split modo canto, box [30,230,470,748], ~90% do tamanho do cartão da ref [40,230,525,836]) e a Fernanda em tela cheia, que gravou à direita do quadro deixando o lado esquerdo livre (item 4 cumprido por ela); tamanho reduzido para o cartão não encostar no cabelo dela (conferido a 2 qps de 0 a 19,5 s do bruto). Sem tela dividida (a ref não divide a tela).",
+  "ads-literal: REPETIÇÃO SUSPEITA 3,52-15,46 s = anáfora da copy ('ajuda os cabelos...' x6), fica. Nenhuma TOMADA ENGOLIDA; nenhuma frase dita 2x: sem cortes de tomada.",
+  "Produto: ela mostra o pote do Fit Hair (Always Fit) de ~36 s do bruto ao fim: sem B-roll (regra 4).",
+  "Falas dela fora da copy mantidas (não são tomada errada): 'se você for comprar', 'o dia inteiro', 'gente', 'e já experimentou', 'porque', e no fim 'Corre e já garante o seu' (fecha o CTA).",
+  "--so-cortes: 'palavras mantidas sem áudio' (o 3.09, que 7.44, a 8.37, e 11.12, o 14.62, o 35.15, Fit 35.25, só 36.68, Ele 50.22, e 53.78, ele 53.80, de 64.51) = tempo do Whisper deslocado ~0,3-0,5 s para dentro das pausas; energia nesses cortes -55 a -63 dB (silêncio real) e whisper-janela confirma 'O Fit' 34,88 s e 'Ele é da' 50,60 s dentro dos trechos mantidos; sem legenda, nada a retemporizar."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "gerar na IA o mesmo vídeo do cabelo crescendo da ref e pôr no lado livre ao lado da criadora",
+   "temos": "o clipe da própria ref (cartão animado do cabelo crescendo, 17,6 s); nenhum serviço/chave de geração de vídeo por IA neste PC",
+   "fez": "usei o clipe da ref recortado só no cartão, no canto de cima à esquerda como na ref, durante a lista de nutrientes, com cada painel alinhado à fala dela",
+   "pergunta": "Quer que eu gere o clipe na IA? [sim, com o serviço X / chave Y] [não, o clipe da ref serve]",
+   "bloqueia": false
+  }
+ ]
 }
