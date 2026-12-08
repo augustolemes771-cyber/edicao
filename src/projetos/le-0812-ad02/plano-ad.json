@@ -2,15 +2,25 @@
  "_roteiro": "Letícia: 08/12 AD 02 - Magnésio Active 7 da Revita Beauty (não mostra o produto: B-roll do Magnésio Active 7 em tela dividida na 1ª menção do nome e do CTA ao fim); legenda estilo pop (ref tiktok @compraslari 7658629602050411793: uma palavra por vez, Titan One branca com contorno, pombinha); 3 capturas do roteiro na proporção original, no alto (modo canto, sem tela dividida), nos 3 'assim' em que ela aponta pra cima, dinâmicas como na reedição de lo-0812-3 (cada uma entra na palavra/gesto e sai quando entra a próxima, maiores); seta até o fim",
  "_copy": "Só fica nesse vídeo se Se você tá assim assim ou assim Você precisa saber da polêmica que a indústria prefere esconder. Tem uma fórmula de magnésio explodindo na gringa, mas aqui no Brasil quase ninguém fala sobre ela. Olha só essas 4 coisas que aconteceram comigo depois que eu comecei a usar. Primeiro, minha rotina começou a render diferente, tipo se o meu corpo tivesse subido de nível. Aquele cansaço que bate no meio da tarde e ninguém fala, foi ficando pra trás. Segundo, a sensação de fadiga no fim do dia foi diminuindo. Aquele corpo pesado que chega do nada, no trabalho, no trânsito, na hora de fazer o que precisa? Foi amenizando. Terceiro, minha disposição passou a aparecer de forma mais natural, meus músculos passaram a responder melhor ao esforço do dia a dia e até a cabeça foi ficando mais leve. Sabe aquele peso, aquele desânimo do nada? Foi diminuindo. E quarto, que é o último mas não menos importante: o Magnésio Active reúne 7 formas de magnésio numa fórmula só: dimalato, bisglicinato, citrato, taurato, treonato, quelato e óxido. É uma suplementação muito mais completa que um magnésio comum, com uma fórmula pensada pra ter alta absorção. E ainda tem o magnésio que contribui pro metabolismo energético, pro funcionamento do sistema nervoso e pra manutenção dos ossos e dentes. Ou seja, um apoio da cabeça aos pés. Olha só, se você fosse comprar cada forma de magnésio separada, dimalato, bisglicinato, citrato, taurato, treonato e quelato, ia sair bem mais caro. Eu não pago isso nunca. Eu sempre compro aqui na loja oficial. E atenção, só quem ficou até o final do vídeo vai aproveitar uma super campanha de desconto. É só apertar o link aqui abaixo, ó, que vai aparecer aqui embaixo. Se aparecer para você, hein, porque o estoque acaba super rápido.",
  "_avisos": [
+  "Tomadas erradas cortadas (achadas pelo portão + whisper-janela + energia): [77,83-81,53] 'E quarto, que é o último... Errei.' (fica o 2º 'E quarto' em 81,55); [91,20-94,88] 'Dimalato... e aí' (recomeço da lista em 94,90). transcricao.json retemporizado nesses trechos e em 7,8-13,4 / 32,6-39 / 85-90,7 / 102-104,8 (o Whisper estava ~0,5-0,7 s adiantado; respirações de 0,3 s antes de 'Você', 'Tem', 'tipo' e 'É uma' são agudo puro e saem no corte de pausas).",
   "Gancho (energia + whisper-janela + quadros 4/s): 'tá' 2,30; 'assim,' 2,70-3,33 (dedo esquerdo erguido 2,55-4,4); pausa muda 3,35-4,83; 'assim' 4,85-5,52 (dedo direito 4,6-6,3); pausa muda 5,55-6,78; 'ou assim' 6,80-7,42 (dedo esquerdo 6,4-7,6); 'Você' 7,82. O roteiro pede 3 s por imagem, mas o usuário pediu na reedição de lo-0812-3 (mesmo roteiro, 08/12) fotos dinâmicas, uma emendada na outra, 30% maiores: as pausas mudas saem pelo corte de silêncio e cada captura entra na palavra/gesto e sai quando entra a próxima.",
   "Capturas do roteiro 310x192, 297x178, 302x180 (pequenas, ampliadas ~2,6x): box com a MESMA proporção, centradas no alto (y 60-555), acima da cabeça dela, sem cortar nem distorcer. Ordem da ficha: 223158 (ombro), 223245 (cabelo), 223217 (ouvido).",
   "transcricao.json: TOMADA ENGOLIDA 90-108 s (o Whisper tinha comido 'dimalato, bisglicinato, citrato, taurato, treonato, quelato e óxido' e esticado 'É uma suplementação ... comum'): refeito com os tempos do whisper-janela 89-108. Gancho retemporizado pela energia. Grafia 'magnésio ativo' -> 'Magnésio Active'. Cópia anterior em out/le-0812-ad02-transcricao-antes.json.",
   "REPETIÇÃO SUSPEITA 106,27-112,84 ('o magnésio comum ... E ainda tem o magnésio') = frases da copy, não regravação: nada cortado.",
-  "Produto: em nenhum quadro do bruto (folha a cada 3 s) ela mostra o pote: B-roll (.painel/mcf/ref/magnesio-active7.jpg, Magnésio Active 7 da Revita Beauty) em tela dividida em 'o Magnésio Active, ele reúne sete formas de magnésio numa fórmula só' (84,6-90,7 s) e do CTA 'É só você apertar no link' (153,0 s) ao fim. Pasta dizia 'Revita Complexo B', mas a criadora fala do Magnésio Active (regra 8)."
+  "Produto: em nenhum quadro do bruto (folha a cada 3 s) ela mostra o pote: B-roll (.painel/mcf/ref/magnesio-active7.jpg, Magnésio Active 7 da Revita Beauty) em tela dividida em 'o Magnésio Active, ele reúne sete formas de magnésio numa fórmula só' (85,1-90,74 s) e do CTA 'É só você apertar no link' (153,0 s) ao fim. Pasta dizia 'Revita Complexo B', mas a criadora fala do Magnésio Active (regra 8)."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "pop",
- "cortar": [],
+ "cortar": [
+  [
+   77.83,
+   81.53
+  ],
+  [
+   91.2,
+   94.88
+  ]
+ ],
  "manter": [],
  "fotos": [
   {
@@ -52,7 +62,7 @@
  ],
  "produto": [
   {
-   "de": 84.6,
+   "de": 85.1,
    "ate": 90.74,
    "img": "public/projetos/le-0812-ad02/magnesio-active7.jpg",
    "modo": "topo"
