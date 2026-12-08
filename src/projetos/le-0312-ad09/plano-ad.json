@@ -1,0 +1,24 @@
+{
+  "_roteiro": "Letícia: 03/12 AD 09 - Creatina Soufit (não mostra o produto: só o copo de vidro com água e o medidor -> B-roll do produto SEM FUNDO no canto de cima à direita, sobreposto com alfa depois do render, na frase 'E tomar essa creatina melhorou até o meu treino' e do CTA até o fim); sem headline, sem legenda; 4 fotos do roteiro (pochete, olheira, estresse, ansiedade) por 2 s cada, em seguida, desde o início, no canto superior direito como na ref ssstik.io_1796257122363, sem tapar o rosto; seta do CTA até o fim.",
+  "_copy": "Pochete marcando, olheira, estresse, ansiedade, fora aquela falta de energia para a semana toda, né? Tudo isso nesse copo com água vai te dar uma boa equilibrada. E além de ajudar com o relaxamento, ele também acalma o seu sistema nervoso depois do treino. E o sistema nervoso acelerado te dá insônia, estresse, “só coisa boa”. Fora que quando você tá nesse modo alerta o dia inteiro, nada no seu corpo parece funcionar. Com a L-teanina eu fico focada no treino, sem aquela aceleração do café. E a creatina monohidratada deixa o glúteo e o braço mais cheios e a última série mais possível. É por isso que lá na gringa a mulherada já usa. E tomar essa creatina melhorou até o meu treino, olha só! Sério, amiga, é só benefício! Eu vou deixar o link desse daqui direto da Soufit, que tá numa mega oferta relâmpago. Clica no link aqui abaixo e já aproveita pra pegar o seu com frete grátis, antes que o estoque acabe!",
+  "semLegenda": true,
+  "headline": null,
+  "cortar": [[52.60, 62.60]],
+  "manter": [[0.90, 1.05], [81.55, 81.94]],
+  "fotos": [
+    {"de": 0.90, "ate": 3.10, "img": "public/projetos/le-0312-ad09/foto1.png", "modo": "canto", "box": [740, 40, 300, 316]},
+    {"de": 3.10, "ate": 5.30, "img": "public/projetos/le-0312-ad09/foto2.png", "modo": "canto", "box": [760, 40, 280, 131]},
+    {"de": 5.30, "ate": 7.50, "img": "public/projetos/le-0312-ad09/foto3.png", "modo": "canto", "box": [620, 40, 420, 262]},
+    {"de": 7.50, "ate": 9.70, "img": "public/projetos/le-0312-ad09/foto4.png", "modo": "canto", "box": [640, 40, 400, 307]}
+  ],
+  "produto": [],
+  "_avisos": [
+    "Tomada errada cortada: 52,60-62,60 s do bruto ('E tomar essa creatina melhorou até o meu treino. Olha só, gente, é só benefício. Eu vou deixar o link desse... Errei.'); fica a última tomada (começa em 62,65 s pela energia).",
+    "A repetição 'sistema nervoso depois do treino. E o sistema nervoso' (18,3-21,9 s) é da copy (anáfora), fica.",
+    "Palavra 'pochete' fica: o roteiro deste AD não manda mutar (regra 6 só quando o roteiro pede).",
+    "Fotos: as 4 capturas do roteiro (as mesmas baixadas para fe-0412-ad04/lo-0212-3, mesmos IDs do Drive) por ~2 s do final cada, em seguida, desde a 1ª palavra ('Pochete'), no canto superior direito acima da cabeça, como na ref. Foto 2 (olheira) em 280x131 como em fe-0412-ad04 (maior, o detector de rosto do portão confunde os olhos da foto com o rosto da criadora).",
+    "Produto 'sem fundo': a criadora não mostra o produto; B-roll da Creatina Soufit recortado do fundo branco (mesmo PNG de fe-0412-ad04) e sobreposto com alfa depois do render (montar-ads achata PNG transparente; receita lo-0212-7): out/le-0312-ad09-sobrepor.py, base em out/le-0312-ad09-final-base.mp4.",
+    "manter 0,90-1,05 (ataque do 'P' de 'Pochete' em 1,00 s) e 81,55-81,94 ('acabe' termina em ~81,85 s, o bruto acaba em 81,94 s)."
+  ],
+  "_pendenciasUsuario": []
+}

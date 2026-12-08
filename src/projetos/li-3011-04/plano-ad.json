@@ -5,6 +5,7 @@
   "ads-literal: 0 repetições suspeitas e 0 tomadas engolidas; gravação de uma tomada só (transcrição conferida frase a frase): nada cortado.",
   "Final 'hein? Clique já!' (51,92-53,04 s) não está na copy, mas é fala real da criadora (whisper-janela 48-54 s confirma): mantido como CTA dela, não é tomada errada.",
   "Marca: a copy fala 'Psyllium da Etron' (não está no marcas.json); pasta/título = Mounjarin Psyllium: B-roll com a foto do Mounjarin Psyllium já usada nos outros ADs deste produto (li-3011-06, fe-1011-ad1).",
+  "manter [[49,35, 49,85]]: o --so-cortes deu 'seu' 49,69 s sem áudio; energia mostra fala baixa (-32 a -35 dB, 49,55-49,75 s) entre 'o' e 'intestino' que o corte de pausas comia. 'Você' 26,51 s também saiu sem áudio no --so-cortes (voz começa em 26,60 s): manter [[26,45, 26,90]].",
   "Pequenas diferenças de fala x copy mantidas como gravadas: 'algo muito melhor', 'sem misturar em nada', 'ajuda até quando', 'vai te agradecer'."
  ],
  "_pendenciasUsuario": [],
@@ -24,5 +25,15 @@
  ],
  "fotos": [],
  "headline": null,
- "semLegenda": true
+ "semLegenda": true,
+ "manter": [
+  [
+   26.45,
+   26.9
+  ],
+  [
+   49.35,
+   49.85
+  ]
+ ]
 }
