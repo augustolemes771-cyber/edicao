@@ -3,11 +3,15 @@
 //   Aprovar  -> move a pasta do vídeo para <Criadora>/aprovados/<nome>/ (fora de videos prontos).
 //   Reprovar -> move para videos prontos/reeditar/<nome>/ com o pedido completo em "o que refazer.txt" e o editado com o
 //               nome original (08/12). Pastas antigas de reeditar podem ter o pedido no nome do arquivo (jeito manual).
-import {existsSync, readFileSync, readdirSync, renameSync, statSync, mkdirSync, writeFileSync} from 'node:fs';
+// Vídeo SOLTO em reeditar (09/12: o usuário move só o arquivo, renomeado com o erro, sem a pasta): é identificado pelo
+// tamanho igual ao out/<p>-final.mp4 deste PC (a entrega copia byte a byte); o original vem da cópia local do projeto
+// (public/projetos/<p>/bruto-orig.mov ou bruto.mov) e, ao aprovar/reprovar, o vídeo ganha a pasta <nome>/ certa.
+import {copyFileSync, existsSync, readFileSync, readdirSync, renameSync, statSync, mkdirSync, writeFileSync} from 'node:fs';
 import path from 'node:path';
 
 const VIDEO = /\.(mp4|mov|m4v|webm)$/i;
 export const ARQ_PEDIDO = 'o que refazer.txt';
+const LOCAL = '__local__'; // "arquivo" do original guardado neste PC
 const IGNORAR = new Set(['desktop.ini', '.ds_store', 'thumbs.db']);
 const NAO_EDITAR = ['denner'];
 const norm = (s) => s.normalize('NFKD').replace(/[^\w ]/g, ' ').replace(/\s+/g, ' ').trim().toLowerCase();
@@ -40,6 +44,42 @@ export const criarRevisar = ({raiz}) => {
 		if (existsSync(f)) { try { return readFileSync(f, 'utf8').trim(); } catch {} }
 		return norm(path.parse(editado).name) !== norm(nome) ? path.parse(editado).name : '';
 	};
+	// Finais montados neste PC: tamanho -> projeto e nome entregue (out/conferir/entregas.jsonl).
+	const finais = () => {
+		const entregue = {};
+		const fe = path.join(raiz, 'out/conferir/entregas.jsonl');
+		if (existsSync(fe)) for (const l of readFileSync(fe, 'utf8').split('\n')) { try { const j = JSON.parse(l); if (j.projeto && j.alvo) entregue[j.projeto] = path.parse(j.alvo.replace(/\\/g, '/')).name; } catch {} }
+		const porTam = new Map();
+		for (const n of ls(path.join(raiz, 'out'))) {
+			const m = /^(.+)-final\.mp4$/.exec(n);
+			if (!m) continue;
+			try { porTam.set(statSync(path.join(raiz, 'out', n)).size, {projeto: m[1], nome: entregue[m[1]] ?? null}); } catch {}
+		}
+		return porTam;
+	};
+	const originalLocal = (projeto) => {
+		if (!projeto || !/^[\w.-]+$/.test(projeto)) return null;
+		for (const n of ['bruto-orig.mov', 'bruto.mov']) { const f = path.join(raiz, 'public/projetos', projeto, n); if (existsSync(f)) return f; }
+		return null;
+	};
+	const soltoItem = (base, f, criadora, porTam) => {
+		let tam = 0;
+		try { tam = statSync(f).size; } catch {}
+		const ach = porTam.get(tam);
+		const arq = path.basename(f);
+		return {
+			id: path.relative(base, f).split(path.sep).join('/'),
+			criadora, estado: 'reeditar', solto: true,
+			nome: ach?.nome ?? path.parse(arq).name,
+			projeto: ach?.projeto ?? null,
+			editado: arq,
+			originais: originalLocal(ach?.projeto) ? [LOCAL] : [],
+			nota: path.parse(arq).name,
+			quando: mtime(f),
+		};
+	};
+	// Pasta sem o original (a equipe moveu só o editado): usa a cópia guardada neste PC, achada pelo nome entregue.
+	const semOrig = (origs, nome) => (origs.length || !originalLocal(projetoDoFinal(nome)) ? origs : [LOCAL]);
 	const item = (base, dir, criadora, estado) => {
 		const nome = path.basename(dir);
 		const vs = videos(dir);
@@ -52,7 +92,7 @@ export const criarRevisar = ({raiz}) => {
 			id: path.relative(base, dir).split(path.sep).join('/'),
 			criadora, estado, nome,
 			editado,
-			originais: vs.filter((v) => v !== editado),
+			originais: semOrig(vs.filter((v) => v !== editado), nome),
 			nota: estado === 'reeditar' ? pedido(dir, editado, nome) : '',
 			quando: mtime(path.join(dir, editado)),
 		};
@@ -60,6 +100,7 @@ export const criarRevisar = ({raiz}) => {
 	const listar = () => {
 		const base = destino();
 		const itens = [];
+		let porTam = null;
 		for (const c of ls(base)) {
 			const pc = path.join(base, c);
 			if (!ehDir(pc) || NAO_EDITAR.some((x) => norm(c).startsWith(x))) continue;
@@ -72,7 +113,11 @@ export const criarRevisar = ({raiz}) => {
 				if (!ehDir(f)) continue;
 				const k = n.toLowerCase();
 				if (k === 'reeditar' || k === 'reeditados') {
-					for (const m of ls(f)) if (ehDir(path.join(f, m))) itens.push(item(base, path.join(f, m), criadora, k === 'reeditar' ? 'reeditar' : 'reeditado'));
+						for (const m of ls(f)) {
+							const fm = path.join(f, m);
+							if (ehDir(fm)) itens.push(item(base, fm, criadora, k === 'reeditar' ? 'reeditar' : 'reeditado'));
+							else if (k === 'reeditar' && VIDEO.test(m)) itens.push(soltoItem(base, fm, criadora, (porTam ??= finais())));
+						}
 				} else itens.push(item(base, f, criadora, 'pronto'));
 			}
 		}
@@ -90,7 +135,14 @@ export const criarRevisar = ({raiz}) => {
 		const partes = path.relative(base, f).split(path.sep);
 		// <Criadora>/videos prontos/<nome>  ou  <Criadora>/videos prontos/(reeditar|reeditados)/<nome>
 		const ok = partes.length >= 3 && norm(partes[1]) === 'videos prontos' && (partes.length === 3 || (partes.length === 4 && ['reeditar', 'reeditados'].includes(partes[2].toLowerCase())));
-		if (!ok || !ehDir(f)) throw Object.assign(new Error('Esse vídeo não está mais lá (talvez já tenha sido movido). Atualize a lista.'), {codigo: 404});
+		const sumiu = () => Object.assign(new Error('Esse vídeo não está mais lá (talvez já tenha sido movido). Atualize a lista.'), {codigo: 404});
+		const solto = partes.length === 4 && partes[2].toLowerCase() === 'reeditar' && VIDEO.test(f);
+		if (solto) {
+			if (!existsSync(f) || ehDir(f)) throw sumiu();
+			const it = soltoItem(base, f, partes[0], finais());
+			return {base, f, solto: it, criadora: path.join(base, partes[0]), vp: path.join(base, partes[0], partes[1]), nome: it.nome};
+		}
+		if (!ok || !ehDir(f)) throw sumiu();
 		return {base, f, criadora: path.join(base, partes[0]), vp: path.join(base, partes[0], partes[1]), nome: path.basename(f)};
 	};
 	const livre = (alvo) => {
@@ -101,8 +153,19 @@ export const criarRevisar = ({raiz}) => {
 		mkdirSync(path.dirname(para), {recursive: true});
 		renameSync(de, para);
 	};
+	// Solto: cria a pasta <destino>/<nome>/ com o editado como <nome>.mp4 e o original copiado deste PC (se houver).
+	const empastar = (v, pai, texto) => {
+		const pasta = livre(path.join(pai, v.nome));
+		mkdirSync(pasta, {recursive: true});
+		if (texto) writeFileSync(path.join(pasta, ARQ_PEDIDO), `${texto}\n`, 'utf8');
+		const orig = originalLocal(v.solto.projeto);
+		if (orig) copyFileSync(orig, path.join(pasta, nomeOriginal(v.solto.projeto) ?? `original${path.extname(orig)}`));
+		renameSync(v.f, path.join(pasta, `${v.nome}${path.extname(v.f)}`));
+		return pasta;
+	};
 	const aprovar = ({id}) => {
 		const v = pastaDoVideo(id);
+		if (v.solto) { const para = empastar(v, path.join(v.criadora, 'aprovados')); return {ok: true, para: path.relative(v.base, para).split(path.sep).join('/')}; }
 		const para = livre(path.join(v.criadora, 'aprovados', v.nome));
 		mover(v.f, para);
 		return {ok: true, para: path.relative(v.base, para).split(path.sep).join('/')};
@@ -111,6 +174,12 @@ export const criarRevisar = ({raiz}) => {
 		const t = String(texto ?? '').replace(/\r\n?/g, '\n').trim().slice(0, 20000);
 		if (t.length < 3) throw Object.assign(new Error('Escreva o que precisa ser refeito.'), {codigo: 400});
 		const v = pastaDoVideo(id);
+		if (v.solto) {
+			// O nome do arquivo solto já era um pedido: fica junto no .txt.
+			const antes = norm(v.solto.nota) !== norm(v.nome) ? `Pedido anterior (nome do arquivo): ${v.solto.nota}\n\n` : '';
+			const para = empastar(v, path.dirname(v.f), antes + t);
+			return {ok: true, para: path.relative(v.base, para).split(path.sep).join('/')};
+		}
 		if (!item(v.base, v.f, '', '')) throw Object.assign(new Error('Não achei o vídeo editado nessa pasta.'), {codigo: 404});
 		// Grava o pedido completo ao lado do vídeo (sem limite: não vira mais nome de arquivo) e leva a pasta para
 		// reeditar/<nome>/ (se já estiver em reeditar, só troca o pedido).
@@ -122,6 +191,12 @@ export const criarRevisar = ({raiz}) => {
 	};
 	const caminhoVideo = (id, arq) => {
 		const v = pastaDoVideo(id);
+		if (v.solto) {
+			if (arq === LOCAL) { const o = originalLocal(v.solto.projeto); if (o) return o; }
+			if (arq === v.solto.editado) return v.f;
+			throw Object.assign(new Error('Arquivo inválido'), {codigo: 400});
+		}
+		if (arq === LOCAL) { const o = originalLocal(projetoDoFinal(v.nome)); if (o) return o; }
 		const f = path.resolve(v.f, String(arq ?? ''));
 		if (!f.startsWith(path.resolve(v.f) + path.sep) || !VIDEO.test(f)) throw Object.assign(new Error('Arquivo inválido'), {codigo: 400});
 		return f;
@@ -185,8 +260,18 @@ export const criarRevisar = ({raiz}) => {
 			headline, refs, outras, editor,
 		};
 	};
+	// Nome do arquivo original da criadora (linha ARQUIVO DA CRIADORA da ficha do projeto).
+	const nomeOriginal = (projeto) => {
+		const f = projeto && fichas().find((x) => path.basename(x) === `ficha-${projeto}.txt`);
+		const m = f && /^ARQUIVO DA CRIADORA: (.+)$/m.exec(readFileSync(f, 'utf8'));
+		return m ? path.basename(m[1].trim()).replace(/[\\/:*?"<>|]/g, ' ') : null;
+	};
 	const roteiro = ({id}) => {
 		const v = pastaDoVideo(id);
+		if (v.solto) {
+			const f = v.solto.projeto && fichas().find((x) => path.basename(x) === `ficha-${v.solto.projeto}.txt`);
+			return f ? {achou: true, projeto: v.solto.projeto, ...lerFicha(readFileSync(f, 'utf8'))} : {achou: false};
+		}
 		const it = item(v.base, v.f, path.basename(v.criadora), '');
 		if (!it) throw Object.assign(new Error('Não achei o vídeo editado nessa pasta.'), {codigo: 404});
 		const achou = acharFicha(it);

@@ -55,7 +55,7 @@ const abrir = (it) => {
 	desenharLista();
 	if (!it) return;
 	$('#titulo').textContent = it.nome;
-	$('#sub').textContent = `${it.criadora} · ${NOMES[it.estado]}${it.originais.length ? '' : ' · sem original na pasta'}`;
+	$('#sub').textContent = `${it.criadora} · ${NOMES[it.estado]}${it.solto ? ' · arquivo solto em reeditar (ganha a pasta certa ao aprovar ou reprovar)' : ''}${it.originais.length ? '' : ' · sem original'}`;
 	$('#nota').hidden = !it.nota;
 	$('#nota').textContent = it.nota ? `Pedido de reedição: ${it.nota}` : '';
 	const ve = $('#vEditado');
@@ -63,8 +63,8 @@ const abrir = (it) => {
 	const vo = $('#vOriginal');
 	vo.removeAttribute('src'); vo.dataset.src = ''; vo.load();
 	const q = $('#qualOriginal');
-	q.innerHTML = it.originais.map((o) => `<option value="${esc(o)}">${esc(o)}</option>`).join('');
-	q.hidden = it.originais.length < 2;
+	q.innerHTML = it.originais.map((o) => `<option value="${esc(o)}">${o === '__local__' ? 'cópia guardada neste PC' : esc(o)}</option>`).join('');
+	q.hidden = it.originais.length < 2 && it.originais[0] !== '__local__';
 	vo.hidden = !it.originais.length;
 	$('#semOriginal').hidden = !!it.originais.length;
 	$('#roteiro').dataset.id = '';
