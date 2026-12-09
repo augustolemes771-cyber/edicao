@@ -8,7 +8,7 @@
   {
    "rotulo": "Editar todos os pendentes",
    "destaque": true,
-   "texto": "Edite TODOS os vídeos pendentes das criadoras: os que chegaram hoje, os antigos que ficaram sem editar (varra o Drive CONTAS(FELIPE EDITAR) inteiro, incluindo pastas FEITO) e os das pastas reeditar. Novos e antigos: siga o fluxo de lote do CLAUDE.md (scripts/lote.py, conferir-ad.py aprovado e entrega em CONTAS A POSTAR(ttk)/<Criadora>/videos prontos, apagando a pasta de origem vazia). Reeditar: nas pastas reeditar (dentro de videos prontos de cada criadora em CONTAS A POSTAR(ttk)) o pedido de cada vídeo está no arquivo \"o que refazer.txt\" da pasta (nas pastas antigas, no nome do arquivo editado): corrija tudo o que ele pede, passe no verificador e entregue em reeditados com o nome da pasta, apagando a pasta de reeditar. Vá até o fim sem me perguntar e no final diga quantos foram entregues, quantos reeditados e o tempo gasto."
+   "texto": "Edite TODOS os vídeos pendentes das criadoras: os que chegaram hoje, os antigos que ficaram sem editar (varra o Drive CONTAS(FELIPE EDITAR) inteiro, incluindo pastas FEITO) e os das pastas reeditar. Novos e antigos: siga o fluxo de lote do CLAUDE.md (scripts/lote.py, conferir-ad.py aprovado e entrega em CONTAS A POSTAR(ttk)/<Criadora>/videos prontos, apagando a pasta de origem vazia). Reeditar: nas pastas reeditar (dentro de videos prontos de cada criadora em CONTAS A POSTAR(ttk)) o pedido de cada vídeo está no arquivo \"o que refazer.txt\" da pasta (nas pastas antigas, no nome do arquivo editado): corrija tudo o que ele pede, passe no verificador e entregue em reeditados com o nome da pasta, apagando a pasta de reeditar. Vá até o fim sem me perguntar. Aprenda com cada reprovação (regra de 09/12 em regras-lote.md, Entrega): para cada correção, decida se o erro foi só daquele vídeo ou pode se repetir; se pode se repetir, registre a regra com python scripts/aprendizado.py add \"...\" --regras <seção> antes de entregar. No final diga quantos foram entregues, quantos reeditados e o tempo gasto. No final, além dos totais, uma linha por vídeo reeditado: \"Regra nova: ...\" ou \"Só deste vídeo: ...\"."
   },
   {
    "rotulo": "Só os vídeos de hoje",
@@ -16,7 +16,7 @@
   },
   {
    "rotulo": "Reeditar vídeos errados",
-   "texto": "Reedite os vídeos das pastas reeditar: nas pastas reeditar (dentro de videos prontos de cada criadora em CONTAS A POSTAR(ttk)) o pedido de cada vídeo está no arquivo \"o que refazer.txt\" da pasta (nas pastas antigas, no nome do arquivo editado): corrija tudo o que ele pede, passe no verificador e entregue em reeditados com o nome da pasta, apagando a pasta de reeditar. Vá até o fim sem me perguntar e no final diga o que foi corrigido em cada um."
+   "texto": "Reedite os vídeos das pastas reeditar: nas pastas reeditar (dentro de videos prontos de cada criadora em CONTAS A POSTAR(ttk)) o pedido de cada vídeo está no arquivo \"o que refazer.txt\" da pasta (nas pastas antigas, no nome do arquivo editado): corrija tudo o que ele pede, passe no verificador e entregue em reeditados com o nome da pasta, apagando a pasta de reeditar. Vá até o fim sem me perguntar. Aprenda com cada reprovação (regra de 09/12 em regras-lote.md, Entrega): para cada correção, decida se o erro foi só daquele vídeo ou pode se repetir; se pode se repetir, registre a regra com python scripts/aprendizado.py add \"...\" --regras <seção> antes de entregar. No final, uma linha por vídeo com o que foi corrigido e \"Regra nova: ...\" ou \"Só deste vídeo: ...\"."
   },
   {
    "rotulo": "Editar uma criadora…",
