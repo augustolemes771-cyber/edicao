@@ -1,5 +1,5 @@
 # Regras do lote de ADs das criadoras (resumo vigente para agentes; histórico completo em aprendizado.md)
-<!-- regras sincronizadas até 2026-12-02 -->
+<!-- regras sincronizadas até 2026-12-09 -->
 <!-- Lição nova: python scripts/aprendizado.py add "<texto>" --regras <seção|nenhuma> (escreve no aprendizado.md e aqui). -->
 <!-- Estrutura usada por scripts: "## Regras do usuário" numeradas 1-12 (formato-ad.py repete 5, 6, 9, 10, 11 pelo número) e
      "## Formatos especiais" com bullets "- **Título**" (formato-ad.py só põe no brief-<p>.md o bullet do formato detectado).
@@ -72,6 +72,8 @@ Checklist curto: brief + ficha → ads-literal → whisper-janela nas suspeitas 
   - Corpo depois do gancho: `restoFonte` "Q", `restoTrechos` [[a, b|null], ...]; par com resposta só em close: `"soPergunta": true` (02/12).
   - Copo de vidro na frente de quem pergunta mostra o cenário de quem responde: `scripts/mascara_vidro.py public/projetos/mk-<p>r --config <duplas.json> --stats` e `"mascaraR"` apontando para `mascara-vidro.mp4` (opt-in, 02/12).
   - Depois do bruto novo: retranscrever (`ELEVENLABS_API_KEY= node scripts/transcrever.mjs <p> public/projetos/<p>/bruto.mov`), palavras do gancho = `duplas-gancho.json`, plano com `manter [[0, gancho]]` e `semRegravacao: true`, refazer `ads-literal.py <p> --refazer`, `pausas-fala.py`, `rosto-legenda.py`.
+  - Duplas de 1 arquivo: depois da pergunta o recorte SAI da tela deslizando pela borda dele e ENTRA de volta antes da próxima pergunta (`"saiEntra": {"dur": 0.35}` no config, refazer `--mascaras`); nada de quem pergunta parada, em câmera lenta ou andando até a câmera. Recorte no lado com MAIS espaço e na frente o bastante para ser visto; o portão acusa "congelado" no canto vazio quando o recorte saiu: medir e usar `--aviso congelado`. "Atrás da porta" = recorte a 1,4x empurrado para fora pela borda, só cabeça a peito (CORREÇÃO DO USUÁRIO em reedição, 03/12).
+  - Refazer as duplas muda o tamanho do gancho e DESLOCA o corpo: somar a diferença em todo `manter`/`cortar`/`produto` do corpo e montar a transcrição = `duplas-gancho.json` + corpo antigo deslocado (não retranscrever o bruto novo; `ads-literal.py --refazer`); conferir cada emenda de tomada pela energia (03/12).
   - Ficaram só para `--stats`: `entrada/lote0212d/oclusao.py` e `entrada/reeditar0212/oclusao-trechos.py`; as cópias duplas-lado-suave/trechos foram aposentadas (02/12).
 - **Vídeo de fundo com a criadora no canto** (17/11)
   - `fundo` [{de, ate|dur, video, inicio, audio:"troca"|"mistura"}] + `python scripts/mascara.py <p>`; criadora a 0,5 no canto de baixo à direita (17/11).
@@ -106,6 +108,7 @@ Checklist curto: brief + ficha → ads-literal → whisper-janela nas suspeitas 
 - Foto da criadora: `lote.py fotos` já deixou `public/projetos/<p>/fotos/{indice.json,folha.jpg}` + sugestão `foto-criadora.jpg`; CONFIRA na folha quem é (pode ser terceiro); sem foto no Drive = `_pendenciasUsuario` foto-criadora (02/12).
 - Envelhecer: `python scripts/fotos-criadora.py <p> --envelhecer` (grade suave pela fila da placa; nunca sobrescreve `<slug>-envelhecida.jpg`) ou `scripts/envelhecer.py` (venv-ia, força 0,28-0,33) (01/12, 02/12).
 - Vanessa "cansada": foto original do Drive + SD CANSADA só na região dos olhos + saturação 0,84/brilho 0,96; nunca o rosto inteiro (02/12).
+- Foto "cansada/exausta" de qualquer criadora: o SD img2img TROCA O ROSTO ("o rosto da foto não tem nada a ver com ela", CORREÇÃO DO USUÁRIO em reedição, 03/12). Fazer edição local sobre a foto REAL, sem IA: olheiras, pálpebra sombreada, pele opaca/pálida, lábios com menos cor, saturação -17%, contraste -8% (receita `entrada/reeditar0212/cansar-la-2611-ad06.py`); crop na proporção do topo, sem distorcer.
 - O checar-plano exige "envelhecid" no nome quando o roteiro pede envelhecida: pedido diferente do usuário → `_avisos` + `--forcar` (02/12).
 - Headline: `{"texto", "de", "ate"}` ou estilo TikTok `{"linhas": [...], "de", "ate", "y"}` (tarjas pretas, última amarela).
 - Headline com o MESMO nº de linhas da ficha (`HEADLINE em N linhas`), sem quebrar nem juntar (al-1511-ad04) (02/12).
@@ -122,7 +125,10 @@ Checklist curto: brief + ficha → ads-literal → whisper-janela nas suspeitas 
 - Entregar: `python scripts/lote.py entregar [--seco] [--reter] [--forcar] [p ...]`; só com `out/conferir/<p>.json` aprovado e deste final (mtime/tamanho); confere a cópia no Drive (tamanho + duração; truncada é apagada) e registra em `out/conferir/entregas.jsonl` (02/12).
 - Destino: Drive "CONTAS A POSTAR(ttk)" `<Criadora>/videos prontos/<nome do final>/` com o final e o original; nada novo em `augusto/` (29/11).
 - A pasta de origem que fica vazia depois de mover o original é apagada (`apagar_origem_vazia`; nunca a pasta da criadora) (02/12).
-- **Reeditados**: vídeo devolvido em `videos prontos/reeditar/<nome>/` → o nome do arquivo é o pedido de correção; corrija, entregue em `videos prontos/reeditados/<nome>/` como `<nome>.mp4` + original e, conferido, apague a pasta em reeditar (02/12).
+- **Reeditados**: vídeo devolvido em `videos prontos/reeditar/<nome>/` → o pedido de correção está em `o que refazer.txt` na pasta (reprovado pela tela "Revisar vídeos"; ler inteiro) ou, nas pastas antigas, no nome do arquivo editado; corrija tudo, entregue em `videos prontos/reeditados/<nome>/` como `<nome>.mp4` + original (sem o .txt) e, conferido, apague a pasta em reeditar (02/12, 08/12). Aprovados vão para `<Criadora>/aprovados/<nome>/`: não mexer (08/12).
 - Fluxo da reedição: diagnóstico → correção → verificador → reeditados (02/12).
+- **Aprender com cada reprovação (REGRA DO USUÁRIO, 09/12)**: para cada correção de reedição, decida se o erro foi só daquele vídeo (material da criadora, pedido específico) ou é um erro que pode se repetir em outros. Se pode se repetir, registre a regra que evita o erro com `python scripts/aprendizado.py add "<o que fazer, com o caso entre parênteses>" --regras <seção deste arquivo>` (nunca `nenhuma` para erro que se repete) ANTES de entregar. Na mensagem ao usuário, uma linha por vídeo: "Regra nova: ..." ou "Só deste vídeo: ...".
+- Partes de um AD em pastas diferentes ("AD 06 - Parte II" dentro da pasta do AD 07): o `lote.py entregar` só junta partes da mesma pasta; entregar à mão com o original junto do final certo (03/12).
+- Final que sumiu de "videos prontos" depois da entrega pode ter sido movido pela equipe (ex.: `<Criadora>/facebook`, `aprovados`): procurar o nome no CONTAS A POSTAR inteiro antes de achar que falta (03/12).
 - PC: 90% de CPU e 95% de RAM (`scripts/limite-cpu-90.ps1`, `scripts/whisper-vez.ps1 -vagas 3 -memMax 95`); filas: `python scripts/vaga.py --estado` (02/12).
 - (08/12) REGRA DO USUÁRIO: reprova do portão que o verificador independente comprovou ser alarme falso pode ser entregue sem perguntar. Registrar em out/conferir/<p>.json o campo aceito_por_principal com o motivo e a evidência (o laudo tem de ser deste final) e rodar lote.py entregar; citar no relatório. Sem verificação independente continua bloqueado.
