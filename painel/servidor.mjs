@@ -756,6 +756,8 @@ createServer(async (req, res) => {
 			const base = path.join(import.meta.dirname, 'web');
 			const f = dentro(base, rel);
 			if (!f) { res.writeHead(403); return res.end(); }
+			// Telas do painel: o navegador sempre confere a versão nova (sem isso, mostrava a página antiga depois de atualizar).
+			res.setHeader('cache-control', 'no-cache');
 			return arquivo(req, res, f);
 		}
 		const t = req.headers['x-painel-token'] ?? url.searchParams.get('t');

@@ -140,17 +140,44 @@ $('#verRoteiro').onclick = () => { S.verRoteiro = !S.verRoteiro; lembrar('roteir
 $('#qualOriginal').onchange = () => desenharPaineis();
 
 // Reprovado: some da posição antiga e volta como "Reeditar"; abre o próximo da lista.
+// Sem "saiu": atualização (botão, a cada 30 s e ao voltar para a aba) com o que mudou direto no Drive.
+let lendo = false;
 const carregar = async (saiu) => {
+	if (lendo) return;
+	lendo = true;
+	$('#atualizar').disabled = true;
 	const antes = visiveis();
-	const pos = saiu ? antes.findIndex((x) => x.id === S.atual?.id) : -1;
+	const pos = antes.findIndex((x) => x.id === S.atual?.id);
 	try {
 		S.itens = (await api('/api/revisar/lista')).itens;
-	} catch (e) { $('#lista').innerHTML = `<li class="carregando">${esc(e.message)}</li>`; return; }
+	} catch (e) {
+		if (!S.itens.length) $('#lista').innerHTML = `<li class="carregando">${esc(e.message)}</li>`;
+		else toast(e.message);
+		return;
+	} finally { lendo = false; $('#atualizar').disabled = false; }
 	const cs = [...new Set(S.itens.map((i) => i.criadora))].sort((a, b) => a.localeCompare(b));
+	if (S.criadora && !cs.includes(S.criadora)) S.criadora = '';
 	$('#criadora').innerHTML = '<option value="">Todas as criadoras</option>' + cs.map((c) => `<option ${c === S.criadora ? 'selected' : ''}>${esc(c)}</option>`).join('');
 	const vs = visiveis();
-	if (saiu) abrir(vs.filter((x) => x.estado !== 'reeditar' || S.filtro === 'reeditar')[Math.max(pos, 0)] ?? vs[0] ?? null);
-	else desenharLista();
+	if (saiu) { abrir(vs.filter((x) => x.estado !== 'reeditar' || S.filtro === 'reeditar')[Math.max(pos, 0)] ?? vs[0] ?? null); return; }
+	if (!S.atual) { desenharLista(); return; }
+	const mesmo = S.itens.find((x) => x.id === S.atual.id);
+	if (mesmo) {
+		// Continua lá: só troca os dados (pedido, originais) sem reiniciar o vídeo que está tocando.
+		S.atual = mesmo;
+		$('#nota').hidden = !mesmo.nota;
+		$('#nota').textContent = mesmo.nota ? `Pedido de reedição: ${mesmo.nota}` : '';
+		desenharLista();
+	} else if (!$('#caixaReprovar').hidden && $('#texto').value.trim()) {
+		desenharLista(); // está escrevendo o pedido: não troca de vídeo no meio
+		toast('Este vídeo foi movido no Drive. O pedido não será enviado.');
+	} else {
+		toast(`${S.atual.nome} foi movido direto no Drive e saiu da lista.`);
+		abrir(vs[Math.min(Math.max(pos, 0), vs.length - 1)] ?? null);
+	}
 };
+$('#atualizar').onclick = () => carregar();
+setInterval(() => { if (!document.hidden) carregar(); }, 30000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) carregar(); });
 if (!T) document.body.innerHTML = '<p style="padding:40px">Abra pelo botão “Revisar vídeos” do painel.</p>';
 else { $('#voltar').href = `/#${T}`; carregar(); }
