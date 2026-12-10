@@ -1,0 +1,20 @@
+{
+ "_roteiro": "Lívia: 05/12 AD 02 - Complexo B Revita Beauty (não mostra o produto: B-roll SEM FUNDO .painel/mcf/ref/revita-complexo-b-sem-fundo.png, sobreposto com alfa depois do montar-ads por out/li-0512-02-sobrepor.py, final-base -> final, canto de cima à direita; janelas do bruto 83,30-92,28 s ('esse produto aqui, o Complexo B Revita Beauty ... já completo') e 126,62 s ao fim ('Eu já deixei o link')); piii em 'perigosa' (mudosBruto medido na energia); legenda estilo 'vermelho' (= captura de tela do EDITOR: branca, borda preta, marcação vermelha); seta até o fim; sem headline",
+ "_copy": "Bom, hoje é meu quarto dia vitamina B12 e tome cuidado, ele é perigoso. Fica comigo que eu vou te explicar o que você precisa saber antes de começar a usar. Bom, muita gente toma B12 e fala que depois não vê efeito nenhum, e eu vou te explicar o porquê de uma forma bem direta. Como especialista, eu vejo que o problema não é tomar. A pessoa até vai na boa intenção, mas o problema é a absorção. A B12, a gente sabe, é essencial pra proteger os nossos nervos. Ela ajuda na memória, ajuda na disposição, na saúde do nosso cérebro. Por isso ela é tão procurada por quem sente aquele formigamento, aquele choquezinho nas mãos, aquela neuropatia. Só que o erro começa na forma da vitamina. Essas versões mais baratas normalmente estão na forma de cianocobalamina. Isso significa que o nosso corpo ainda precisa converter essa vitamina pra forma ativa. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. A B12 não trabalha sozinha. Ela depende de duas amigas, a B6 e a B9, pra funcionar de verdade no nosso corpo. E é exatamente por isso que muita gente toma, toma, toma e não sente diferença nenhuma. Mas agora vem a parte prática. Em vez de sair comprando tudo separado, que sai caríssimo, e virar um porta-comprimidos ambulante tomando várias cápsulas ao dia, esse produto aqui, o Complexo B Revita Beauty, me chamou muito a atenção. Esse aqui é um complexo B já completo. Ele tem a B12 na forma de metilcobalamina, a B9 na forma de metilfolato e a B6 junto. E ainda vem com as 8 vitaminas do complexo B numa cápsula só. Ou seja, você não precisa montar a fórmula sozinha. Já vem tudo junto, e as duas principais, a B12 e a B9, já vêm na forma ativa. Outra coisa que eu gosto na Revita Beauty é que a fórmula é bem estruturada e não contém glúten, diferente de muito produto genérico que a gente encontra por aí. É produto original, bem embalado e com pronta entrega. Já deixei o link aqui abaixo. É só apertar e pegar a sua.",
+ "_avisos": [
+  "Tomada única, sem regravação: as 5 REPETIÇÕES SUSPEITAS do ads-literal são paralelas/anáfora da copy ('o problema... o problema', 'na forma... na forma', 'toma, toma, toma', 'complexo B... complexo B', 'na forma... na forma').",
+  "Troca de roupa no bruto (0-~9 s vestido verde no gancho, depois camisa social branca) é a pedida pelo roteiro (roupa normal na dúvida, blusa branca social na parte de especialista).",
+  "A criadora falou 'ela é perigosa' (a copy diz 'ele é perigoso'): piii na palavra falada. 'perigosa' medida na energia (150-1500 Hz): 'é' termina em 5,14, fechamento do /p/ 5,16-5,20, '-sa' termina 5,68, 'Fica' começa 5,74; whisper-janela 3,30-5,18 = '... cuidado. Ela é' (sem 'pe'), 5,71-7,0 começa em 'Fica'. mudosBruto [5.16, 5.72] + piii.wav (1 kHz, 0,56 s, mesmo nível do li-0412-05).",
+  "Produto: a Lívia não mostra o Complexo B (mãos vazias em 'esse produto aqui', folha 82-94 s a cada 1 s, e no CTA 120-132 s). Produto sem fundo (PNG com alfa) não passa pelo montar-ads: sobreposto depois por out/li-0512-02-sobrepor.py (precedentes fe-0512-ad01, li-0412-05)."
+ ],
+ "_pendenciasUsuario": [],
+ "cortar": [],
+ "produto": [],
+ "headline": null,
+ "estiloLegenda": "vermelho",
+ "mudosBruto": [[5.16, 5.72]],
+ "sons": [
+  {"de": 5.16, "arquivo": "public/projetos/li-0512-02/piii.wav", "dur": 0.56, "volume": 1.0}
+ ],
+ "seta": 126.62
+}
