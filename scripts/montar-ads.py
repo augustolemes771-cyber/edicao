@@ -402,7 +402,10 @@ def ajusta_emendas():
         jv = J(b) - 1
         if vz[jv] or vz[min(nj - 1, jv + 1)]:
             fv = fim_run(jv)
-            if fv - b <= 0.12:
+            # a voz depois do fim é de palavra apagada (tomada errada colada: "sozinha. Já– | Já vem", li-0512-04, 10/12): não estende
+            apagada_depois = any(n in apagar and W[n]['b'] > b + 0.02 and W[n]['a'] < fv + 0.08 for n in range(len(W)))
+            if apagada_depois: emendas_log.append(f'fim {b:.2f} mantido: voz até {fv:.2f} é de palavra apagada')
+            elif fv - b <= 0.12:
                 teto = min(prox_voz(fv) - 0.03, a2 - 0.01, dur, b + 0.14 + max(0, fv - b))
                 nb = min(fv + FOLGA_FIM, teto)
                 if nb > b + 0.005:
@@ -412,6 +415,8 @@ def ajusta_emendas():
             fv = voz_antes(b)
             if b - fv < FOLGA_FIM and fv > a:
                 teto = min(prox_voz(b) - 0.03, a2 - 0.01, dur)
+                ap = [W[n]['a'] for n in apagar if W[n]['a'] >= fv - 0.03]  # não entra em palavra apagada (li-0512-04, 10/12)
+                if ap: teto = min(teto, max(b, min(ap) - 0.02))
                 nb = min(fv + FOLGA_FIM, teto)
                 if nb > b + 0.005: novo[k][1] = nb; emendas_log.append(f'fim {b:.2f} -> {nb:.2f} (voz até {fv:.2f})')
     for k in range(1, len(novo)):

@@ -1,0 +1,30 @@
+PROJETO: li-0512-01
+ARQUIVO DA CRIADORA: LIVIA/05 12 01/05 12 01.MP4
+ROTEIRO: entrada/lote1012/rot/li.md (e .html), seção [311] (casada pela fala, 0.83)
+TÍTULO: AD 01 - Complexo B - Revita Beauty
+FORMATO (detectado por palavra-chave; regras dele em entrada/lote1012/brief-li-0512-01.md): simples
+MARCA (copy): Revita Complexo B (foto .painel/mcf/ref/revita-complexo-b.webp) | PASTA/TÍTULO: Revita Complexo B
+
+LINHAS DO AD (headline, ref, instruções soltas):
+  Ref: [ssstik.io_1796395335915.mp4](https://drive.google.com/file/d/14Y0A-I9tIpF6OOPOLTVHr9fxfZJma5jd/view?usp=sharing)
+
+TABELA:
+  COPY: Copy: Compro vitamina B12 na farmácia, pago 15 reais, bem baratinho, será que é a mesma coisa? Bom, muita gente toma B12 e fala que depois não vê efeito nenhum, e eu vou te explicar o porquê de uma forma bem direta. Como especialista, eu vejo que o problema não é tomar. A pessoa até vai na boa intenção, mas o problema é a absorção. A B12, a gente sabe, é essencial pra proteger os nossos nervos. Ela ajuda na memória, ajuda na disposição, na saúde do nosso cérebro. Por isso ela é tão procurada por quem sente aquele formigamento, aquele choquezinho nas mãos, aquela neuropatia. Só que o erro começa na forma da vitamina. Essas versões mais baratas normalmente estão na forma de cianocobalamina. Isso significa que o nosso corpo ainda precisa converter essa vitamina pra forma ativa. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. A B12 não trabalha sozinha. Ela depende de duas amigas, a B6 e a B9, pra funcionar de verdade no nosso corpo. E é exatamente por isso que muita gente toma, toma, toma e não sente diferença nenhuma. Mas agora vem a parte prática. Em vez de sair comprando tudo separado, que sai caríssimo, e virar um porta-comprimidos ambulante tomando várias cápsulas ao dia, esse produto aqui, o Complexo B Revita Beauty, me chamou muito a atenção. Esse aqui é um complexo B já completo. Ele tem a B12 na forma de metilcobalamina, a B9 na forma de metilfolato e a B6 junto. E ainda vem com as 8 vitaminas do complexo B numa cápsula só. Ou seja, você não precisa montar a fórmula sozinha. Já vem tudo junto, e as duas principais, a B12 e a B9, já vêm na forma ativa. Outra coisa que eu gosto na Revita Beauty é que a fórmula é bem estruturada e não contém glúten, diferente de muito produto genérico que a gente encontra por aí. É produto original, bem embalado e com pronta entrega. Já deixei o link aqui abaixo. É só apertar e pegar a sua.
+  EDITOR: PARA CRIADORES E EDITOR Criadora: Grave o vídeo onde for melhor pra você, pode ser no carro, cozinha, área externa, quarto, etc. Só se atente com o cenário de fundo (não pode ser só uma parede branco, por exemplo) EDITOR: Quero o formato das legendas com letras brancas bordas pretas e marcação vermelha, como nessa imagem aqui [Captura de tela 2026-12-04 114837.png](https://drive.google.com/file/d/1NSHhXBlD_IBJMSiaxTfC5wI4OflyR2Zy/view?usp=sharing) Criadora: Aqui fale com uma roupa normal, trazendo essa dúvida, veja a ref. Criadora: Se tiver jaleco use nessa parte, caso não tenha use uma blusa branca ou uma blusa clara social, precisa passar um aspecto de especialista Criadora: Se tiver o produto, mostra ele nessa parte EDITOR: Se a criadora não tiver o produto coloca um B-rol do produto aqui sem fundo EDITOR: Seta apontando para o botão laranja deixar até o final do vídeo.
+
+
+CHECKLIST (responda item a item no relatório: feito / não feito e por quê; [padrão] = o montar-ads já faz):
+  1. [padrão] Criadora: Grave o vídeo onde for melhor pra você, pode ser no carro, cozinha, área externa, quarto, etc. Só se atente com o cenário de fundo (não pode ser só uma parede branco, por exemplo)
+  2. EDITOR: Quero o formato das legendas com letras brancas bordas pretas e marcação vermelha, como nessa imagem aqui [Captura de tela 2026-12-04 114837.png](https://drive.google.com/file/d/1NSHhXBlD_IBJMSiaxTfC5wI4OflyR2Zy/view?usp=sharing)
+  3. Criadora: Aqui fale com uma roupa normal, trazendo essa dúvida, veja a ref.
+  4. Criadora: Se tiver jaleco use nessa parte, caso não tenha use uma blusa branca ou uma blusa clara social, precisa passar um aspecto de especialista
+  5. [padrão] Criadora: Se tiver o produto, mostra ele nessa parte
+  6. [padrão] EDITOR: Se a criadora não tiver o produto coloca um B-rol do produto aqui sem fundo
+  7. [padrão] EDITOR: Seta apontando para o botão laranja deixar até o final do vídeo.
+
+DIAGNÓSTICO (gerado pelo lote.py casar):
+  IMAGENS NA PASTA DA CRIADORA NO DRIVE (1; a foto pedida pode ser de terceiro — confira; HEIC: ffmpeg -i x.HEIC -frames:v 1 x.jpg):
+    G:/.shortcut-targets-by-id/1wd5aD4PLLcLaBC4yBvvauHS2cM1YVbW0/CONTAS(FELIPE EDITAR)/LIVIA/Foto perfil/IMG_7504.HEIC
+  REFS/ARQUIVOS CITADOS (cópia local, se já existe):
+    ssstik.io_1796395335915.mp4: public/projetos/lo-0412-1/ssstik.io_1796395335915.mp4, public/projetos/lo-0412-2/ssstik.io_1796395335915.mp4, public/projetos/lo-0412-4/ref-1796395335915.mp4
+    Captura de tela 2026-12-04 114837.png: sem cópia local -> node scripts/baixar-drive.mjs "https://drive.google.com/file/d/1NSHhXBlD_IBJMSiaxTfC5wI4OflyR2Zy/view?usp=sharing" public/projetos/li-0512-01
