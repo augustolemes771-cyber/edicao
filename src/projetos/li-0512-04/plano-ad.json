@@ -1,34 +1,35 @@
 {
- "_roteiro": "Lívia: 05/12 AD 04 - Magnésio Active 7 da Revita Beauty (não mostra o produto em nenhum quadro: B-roll do pote SEM FUNDO no canto de cima à direita, composto com alfa depois do render, de 'esse produto aqui, ó gente, o magnésio Active 7 da Revita Beauty' (bruto 85,64 s) ao fim, passando pelo CTA, como a ref ssstik.io_1796395335915 e como o v0512-ad04 do mesmo roteiro); legenda formato da captura 2026-12-04 114837 (branca, borda preta, marcação vermelha = estiloLegenda vermelho); seta laranja do CTA até o fim; sem headline (o roteiro não pede)",
- "_copy": "Compro magnésio na farmácia, pago 15 reais, bem baratinho, será que é a mesma coisa? Bom, muita gente toma magnésio e fala que depois não vê efeito nenhum, e eu vou te explicar o porquê de uma forma bem direta. O que eu vejo é que o problema não é tomar. A pessoa até vai na boa intenção, mas o problema é o tipo de magnésio que ela escolhe. O magnésio, a gente sabe, é essencial pro nosso corpo. Ele auxilia no funcionamento dos músculos, do sistema nervoso, na produção de energia e na saúde dos ossos e dos dentes. Por isso ele é tão procurado por quem vive naquele cansaço, aquela fadiga, aquele corpo pesado, que chega no fim do dia sem pique pra nada. Só que o erro começa na forma do magnésio. Muitas dessas versões mais baratas trazem só o óxido de magnésio. E essa é uma forma que o nosso corpo costuma absorver pouco. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. Magnésio não é tudo igual. Existe o dimalato, o bisglicinato, o citrato, o taurato, o treonato, e cada um é uma forma diferente de levar magnésio pro nosso corpo. E é por isso que não dá pra escolher só pelo preço, sem olhar o que tem dentro do pote. Mas agora vem a parte prática. Em vez de sair comprando tudo separado, que sai caríssimo, e virar um porta-comprimidos ambulante tomando várias cápsulas o dia todo, esse produto aqui, o Magnésio Active 7 da Revita Beauty, me chamou muito a atenção. Esse aqui é um magnésio já completo. Ele tem o dimalato, o bisglicinato, o citrato, o taurato, o treonato, o quelato e o óxido. São 7 formas de magnésio numa fórmula só. Ou seja, você não precisa montar a fórmula sozinha. Já vem tudo junto, num pote só. Outra coisa que eu gosto nesse da Revita Beauty é que é prático, vem em cápsulas, são 60 no pote, e tem um ótimo custo-benefício, diferente de ficar montando um monte de potinho em casa. Já deixei o link aqui abaixo. Se ele estiver aparecendo pra você, deu sorte, viu? É só apertar, garantir o seu e começar a cuidar de você.",
- "legenda": "meio",
- "estiloLegenda": "vermelho",
- "cortar": [
-  [
-   106.95,
-   110.43
-  ]
- ],
- "produto": [],
- "fotos": [],
- "headline": null,
- "_avisos": [
-  "Marca: a ficha diz 'Revita Complexo B' (detecção pela palavra Revita), mas a copy e a fala são do Magnésio Active 7 da Revita Beauty (regra 8). B-roll com o PNG sem fundo já recortado do pote (public/projetos/v0512-ad04/magnesio-active-7-sem-fundo.png, da foto do Drive PRODUTOS) copiado para public/projetos/li-0512-04/.",
-  "Tomada errada cortada [107,00-110,43] do bruto: 'Já vem tudo junto. Já...' + silêncio; fica a última 'Já vem tudo junto num pote só' (energia: 1ª leitura 107,0-108,1, recomeço abortado 108,55-108,85, silêncio 108,9-110,4, tomada boa a partir de 110,45; o Whisper desloca esses tempos ~1 s). REPETIÇÃO SUSPEITA 16,30-21,26 ('o problema não é não tomar ... mas o problema') é frase da copy: mantida.",
-  "Fim: 'Clique aqui!' (135,0-135,6) depois da última frase da copy é fala real dela (whisper-janela 135,0-136,6 e energia) reforçando o CTA: mantido.",
-  "Produto 'sem fundo': o montar-ads achata PNG transparente; render em out/li-0512-04-final-base.mp4 e sobreposição com alfa por out/li-0512-04-sobrepor.py -> out/li-0512-04-final.mp4 (receita v0512-ad04), também pela fila da placa.",
-  "Roupa (itens 3 e 4 da criadora): gancho 'Compro magnésio ... mesma coisa?' com blusa florida (roupa normal), resto de camisa branca social com óculos (aspecto de especialista): gravado como pede, nada a editar.",
-  "manter [12,85-13,20] ('E eu vou' dito baixo, energia -30 a -49 dB vs fala -10/-20) e [69,85-70,32] ('E é por isso', idem): o corte de pausas comia 'eu', 'vou' e 'é'. Transcrição retemporizada pela energia em 'Já vem tudo junto ... Outra coisa' (106,3-113,5 s; palavras mantidas, só tempos; Whisper deslocado ~1 s)."
- ],
- "_pendenciasUsuario": [],
- "manter": [
-  [
-   12.85,
-   13.2
+  "_roteiro": "Lívia: 05/12 AD 04 - Magnésio Active 7 da Revita Beauty (não mostra o produto em nenhum quadro: B-roll do pote SEM FUNDO no canto de cima à direita, composto com alfa depois do render, de 'esse produto aqui, ó gente, o magnésio Active 7 da Revita Beauty' (bruto 85,64 s) ao fim, passando pelo CTA, como a ref ssstik.io_1796395335915 e como o v0512-ad04 do mesmo roteiro); legenda formato da captura 2026-12-04 114837 (branca, borda preta, marcação vermelha = estiloLegenda vermelho); seta laranja do CTA até o fim; sem headline (o roteiro não pede)",
+  "_copy": "Compro magnésio na farmácia, pago 15 reais, bem baratinho, será que é a mesma coisa? Bom, muita gente toma magnésio e fala que depois não vê efeito nenhum, e eu vou te explicar o porquê de uma forma bem direta. O que eu vejo é que o problema não é tomar. A pessoa até vai na boa intenção, mas o problema é o tipo de magnésio que ela escolhe. O magnésio, a gente sabe, é essencial pro nosso corpo. Ele auxilia no funcionamento dos músculos, do sistema nervoso, na produção de energia e na saúde dos ossos e dos dentes. Por isso ele é tão procurado por quem vive naquele cansaço, aquela fadiga, aquele corpo pesado, que chega no fim do dia sem pique pra nada. Só que o erro começa na forma do magnésio. Muitas dessas versões mais baratas trazem só o óxido de magnésio. E essa é uma forma que o nosso corpo costuma absorver pouco. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. Magnésio não é tudo igual. Existe o dimalato, o bisglicinato, o citrato, o taurato, o treonato, e cada um é uma forma diferente de levar magnésio pro nosso corpo. E é por isso que não dá pra escolher só pelo preço, sem olhar o que tem dentro do pote. Mas agora vem a parte prática. Em vez de sair comprando tudo separado, que sai caríssimo, e virar um porta-comprimidos ambulante tomando várias cápsulas o dia todo, esse produto aqui, o Magnésio Active 7 da Revita Beauty, me chamou muito a atenção. Esse aqui é um magnésio já completo. Ele tem o dimalato, o bisglicinato, o citrato, o taurato, o treonato, o quelato e o óxido. São 7 formas de magnésio numa fórmula só. Ou seja, você não precisa montar a fórmula sozinha. Já vem tudo junto, num pote só. Outra coisa que eu gosto nesse da Revita Beauty é que é prático, vem em cápsulas, são 60 no pote, e tem um ótimo custo-benefício, diferente de ficar montando um monte de potinho em casa. Já deixei o link aqui abaixo. Se ele estiver aparecendo pra você, deu sorte, viu? É só apertar, garantir o seu e começar a cuidar de você.",
+  "legenda": "meio",
+  "estiloLegenda": "vermelho",
+  "cortar": [
+    [
+      106.95,
+      110.43
+    ]
   ],
-  [
-   69.85,
-   70.32
+  "produto": [],
+  "fotos": [],
+  "headline": null,
+  "_avisos": [
+    "Marca: a ficha diz 'Revita Complexo B' (detecção pela palavra Revita), mas a copy e a fala são do Magnésio Active 7 da Revita Beauty (regra 8). B-roll com o PNG sem fundo já recortado do pote (public/projetos/v0512-ad04/magnesio-active-7-sem-fundo.png, da foto do Drive PRODUTOS) copiado para public/projetos/li-0512-04/.",
+    "Tomada errada cortada [107,00-110,43] do bruto: 'Já vem tudo junto. Já...' + silêncio; fica a última 'Já vem tudo junto num pote só' (energia: 1ª leitura 107,0-108,1, recomeço abortado 108,55-108,85, silêncio 108,9-110,4, tomada boa a partir de 110,45; o Whisper desloca esses tempos ~1 s). REPETIÇÃO SUSPEITA 16,30-21,26 ('o problema não é não tomar ... mas o problema') é frase da copy: mantida.",
+    "Fim: 'Clique aqui!' (135,0-135,6) depois da última frase da copy é fala real dela (whisper-janela 135,0-136,6 e energia) reforçando o CTA: mantido.",
+    "Produto 'sem fundo': o montar-ads achata PNG transparente; render em out/li-0512-04-final-base.mp4 e sobreposição com alfa por out/li-0512-04-sobrepor.py -> out/li-0512-04-final.mp4 (receita v0512-ad04), também pela fila da placa.",
+    "Roupa (itens 3 e 4 da criadora): gancho 'Compro magnésio ... mesma coisa?' com blusa florida (roupa normal), resto de camisa branca social com óculos (aspecto de especialista): gravado como pede, nada a editar.",
+    "manter [12,85-13,20] ('E eu vou' dito baixo, energia -30 a -49 dB vs fala -10/-20) e [69,85-70,32] ('E é por isso', idem): o corte de pausas comia 'eu', 'vou' e 'é'. Transcrição retemporizada pela energia em 'Já vem tudo junto ... Outra coisa' (106,3-113,5 s; palavras mantidas, só tempos; Whisper deslocado ~1 s).",
+    "tempos de 'sozinha'/'Já' (106,90/106,94) acertados pela energia; montar-ads não estende emenda para dentro de palavra apagada (10/12): sai o 'já' solto da 1ª tomada"
+  ],
+  "_pendenciasUsuario": [],
+  "manter": [
+    [
+      12.85,
+      13.2
+    ],
+    [
+      69.85,
+      70.32
+    ]
   ]
- ]
 }
