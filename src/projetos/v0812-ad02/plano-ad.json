@@ -1,0 +1,35 @@
+{
+ "_roteiro": "Vanessa: 08/12 AD 02 - Complexo B (Always Fit) (mostra o pote a partir de 'E foi por isso que eu peguei esse aqui, ó': sem B-roll); sem legenda, sem headline; partes em AZUL da copy (gancho '4 vitaminas ... B12 de farmácia.' e os nomes Vitamina B6/B9/B7/B12) na voz IA (edge-tts pt-BR-FranciscaNeural, mesma voz do v0812-ad01), misturada no bruto: bruto.mov = bruto-orig com o trecho calado 4,03-5,17 s repetido logo depois de 5,17 s (pose parada, fusão de 0,2 s) para caber o gancho IA de 6,5 s (0,20-6,70 s); nomes IA nas pausas que ela deixou (src/projetos/v0812-ad02/ia.json, ia-bruto.json; out/v0812-ad02-ia.py); lista 1./2./3./4. à esquerda com VITAMINA B6(3), VITAMINA B9(4), VITAMINA B7(2), VITAMINA B12(1) entrando na fala da IA, como a captura da ref, até o produto aparecer (src/projetos/v0812-ad02/lista.json; out/v0812-ad02-lista.py sobreposta ao final-base); seta até o fim",
+ "_copy": "Copy: 4 vitaminas que toda mulher que vive cansada precisa conhecer antes de comprar mais uma B12 de farmácia. Opa, vem comigo! Vitamina B6, nota 3. Contribuiu pro metabolismo de proteínas, carboidratos e gorduras e ajudou a imunidade. Mas sozinha ela não deu conta, e foi por isso que eu vivia frustrada: tomava vitamina solta e continuava acordando cansada mesmo dormindo 8 horas. Vitamina B9, nota 4. É o metilfolato, a forma ativa da B9. Ajuda na formação das células vermelhas do sangue e na síntese de aminoácidos, e deu aquela sensação de corpo mais no eixo. Vitamina B7, top 2. Atua na manutenção da pele, do cabelo e das mucosas. Foi a que fez eu sentir que meu corpo tava sendo cuidado por dentro, e não só por fora. Vitamina B12, top 1. É a metilcobalamina, a forma ativa da B12, a que o corpo consegue reconhecer e absorver. Contribui pro metabolismo energético reduzindo o cansaço e a fadiga. Foi a que mais pesou na minha rotina de quem vivia sem energia, sem ânimo pra nada. Só que comprar tudo isso separado, uma B6 num pote, B9 em outro, B12 em outro, sai mais de R$200 por mês. E você ainda vira um porta-comprimidos ambulante. Por isso eu peguei o Complexo B aqui, da Always Fit. Com apenas 1 cápsula por dia, ele junta todas as 8 vitaminas do complexo B no mesmo pote. A B9 e a B12 vêm na forma ativa. Cada pote tem 60 cápsulas e dura 2 meses. Tá saindo bem mais em conta comprar por aqui do que em farmácia. Pra não correr o risco de pegar um produto que não é o original, eu recomendo pegar da loja oficial aqui. Você clica no link aqui abaixo e cai direto na página do produto, com a ficha completa. Se o link tiver aparecendo aqui embaixo, deu sorte, viu? Ainda tem estoque, e o estoque voa todo dia. Clica e garante o seu antes que acabe.",
+ "semLegenda": true,
+ "headline": null,
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "cortar": [],
+ "manter": [
+  [0.0, 7.1],
+  [8.77, 10.43],
+  [27.45, 29.03],
+  [41.4, 43.08],
+  [54.29, 55.93]
+ ],
+ "_avisos": [
+  "Casamento conferido: a fala do bruto é a copy do AD 02 (Complexo B, ranking B6/B9/B7/B12), não a do AD 01 (Fit Hair); o score 0,67 é só porque o gancho e os nomes não foram gravados por ela (são da IA).",
+  "Tempos no bruto NOVO (= bruto-orig + 1,133 s depois de 5,17 s): ela deixou só 5,95 s calados antes do 'Opa' e o gancho IA tem 6,5 s; o trecho calado 4,03-5,17 s (pose de mão no queixo) foi repetido logo depois de 5,17 s com fusão de 0,2 s. bruto-orig.mov e src/projetos/v0812-ad02/orig/ guardados.",
+  "Sem tomada errada: as 2 repetições suspeitas (77,25-78,84 'em outro, B12 em outro'; 85,40-92,69 'Complexo B ... oito vitaminas do Complexo B') são frases da copy.",
+  "transcricao.json retranscrito do bruto novo (original em transcricao-orig.json): Opa, Vitamina B6/B9/B7/B12 (tempo exato da voz IA), Nota 3/4, Top 2/1 e Atua retemporizados pela energia (o Whisper esticava por cima das pausas).",
+  "manter nos nomes IA (fala IA 8,97-10,23 / 27,65-28,83 / 41,60-42,88 / 54,49-55,73) e no gancho para o corte de pausas não comer a voz IA.",
+  "Voz IA: edge-tts Francisca +5 dB com limitador 0,89 (igual ao v0812-ad01) para casar com a voz da Vanessa.",
+  "Ela fala algumas frases um pouco diferentes da copy ('E ainda você vai virar aí um porta comprimido ambulante', 'E foi por isso que eu peguei esse aqui, ó. Ele é o Complexo B da Always Fit', 'eu te recomendo pegar aqui, ó. Dessa loja oficial aqui'): gravado assim, mantido."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "Cria uma voz na IA que irá falar isso (partes em azul)",
+   "temos": "sem ElevenLabs (regra do lote)",
+   "fez": "voz neural grátis edge-tts pt-BR-FranciscaNeural (feminina), a mesma do v0812-ad01, no gancho e nos 4 nomes de vitamina",
+   "pergunta": "A voz IA feminina (Francisca) serve ou prefere outra? [manter Francisca] [trocar por voz masculina Antonio] [outra voz que você mandar]",
+   "bloqueia": false
+  }
+ ]
+}
