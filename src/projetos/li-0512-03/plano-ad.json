@@ -15,7 +15,8 @@
   "Produto: ela segura o pote AlwaysFit durante todo o CTA (parte .2): pela regra 4 (mostra em alguma parte = sem B-roll) não há B-roll, mesmo sem o pote em 'esse produto aqui' do corpo.",
   "CTA gravado diferente da copy: 'Já deixei o link do potinho aqui embaixo para você. Aproveita, clica no link agora e garante o seu.' (a copy tem 'no carrinho aqui abaixo. Se ele estiver aparecendo pra você, deu sorte, viu? É só apertar, garantir o seu e começar a cuidar de você.'): usado como gravado.",
   "Roupa (itens 3 e 4 da criadora): gancho com roupa normal (verde), corpo e CTA de camisa branca social com óculos: gravado como pede, nada a editar.",
-  "Retemporizado pela energia (só tempos, palavras iguais): 'Bom, muita gente' 12,04/12,78/13,10 s (o Whisper punha 'Bom,' em 8,09 s, no silêncio de -77 dB do início da parte .1, 7,6-11,55 s; 11,58-11,94 é respiração a -40/-47 dB); 'Como' 20,84 s (whisper-janela: 20,87); 'E é exatamente' 76,04/76,10/76,60 s. manter [75,78-76,62]: o corte de pausas comia o fim de 'corpo.' e o 'E é' baixo (-14/-17 dB entre trechos de -35/-44 dB)."
+  "Retemporizado pela energia (só tempos, palavras iguais): 'Bom, muita gente' 12,04/12,78/13,10 s (o Whisper punha 'Bom,' em 8,09 s, no silêncio de -77 dB do início da parte .1, 7,6-11,55 s; 11,58-11,94 é respiração a -40/-47 dB); 'Como' 20,84 s (whisper-janela: 20,87); 'E é exatamente' 76,04/76,10/76,60 s. manter [75,78-76,62]: o corte de pausas comia o fim de 'corpo.' e o 'E é' baixo (-14/-17 dB entre trechos de -35/-44 dB).",
+  "manter [16,97-17,45] ('E eu vou', -33/-39 dB), [83,85-84,40] ('Em vez de', -31/-40 dB) e [100,47-101,00] ('Ele tem a', -28/-37 dB): ditos baixo no início da frase, o corte de pausas (limiar -24 dB) os comprimia (1º portão: legenda-relampago). 'A B12 não trabalha sozinha' retemporizado para 68,18-70,25 s (o Whisper punha 'A B12 não' no silêncio de -75 dB de 66,9-68,14 s; whisper-janela: B12 68,14, não 68,90, trabalha 69,16, sozinha 69,74)."
  ],
  "_pendenciasUsuario": [
   {
@@ -29,8 +30,20 @@
  ],
  "manter": [
   [
+   16.97,
+   17.45
+  ],
+  [
    75.78,
    76.62
+  ],
+  [
+   83.85,
+   84.4
+  ],
+  [
+   100.47,
+   101.0
   ]
  ]
 }
