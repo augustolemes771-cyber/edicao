@@ -3,7 +3,14 @@
  "_copy": "A sua pele tá assim? Ou os seus olhos estão ficando caídos? O rosto tá derretendo e acabando com a sua beleza? Olha, eu não posso te culpar por isso porque eu também já fui assim. Eu vivia gastando com creme novo e olhando pro espelho achando que a pele ia melhorar. E não é só a frustração. Junto vem a pele mole, sem firmeza, aquele aspecto de mexerica velha, o tchauzinho do braço, a flacidez no colo e no pescoço. Fica aquela sensação de que você faz tudo certo e nada muda. Isso sem contar o dinheiro que a gente joga fora toda vez que compra uma coisa nova na esperança de resolver. Mas foi aí que eu vi um vídeo de um profissional de saúde explicando que a pele não depende só do que você passa por fora. Os sinais não começam na superfície, eles começam de dentro das células. Com o passar do tempo, a produção de colágeno cai, o ácido hialurônico diminui e a pele vai perdendo sustentação. Pra ela ficar firme e hidratada, ela precisa de vários nutrientes trabalhando juntos: colágeno hidrolisado, ácido hialurônico, resveratrol, retinol e biotina. Quando falta algum deles, o creme sozinho não dá conta. E o que finalmente me ajudou de verdade foi esse Rejuvex Ultra aqui, da Life In. Ele me ajudou a dar pra minha pele, meu cabelo e minhas unhas os nutrientes que eu não estava conseguindo só com a alimentação. É um suplemento em cápsulas que tem colágeno hidrolisado, que ajuda a manter a firmeza e a sustentação da pele, e ácido hialurônico, que ajuda na retenção de água e contribui pra hidratação e pro viço. E ainda vem com resveratrol e retinol, antioxidantes que ajudam a combater os radicais livres, e a biotina, que também atua no cabelo e nas unhas. São os 5 ativos juntos, trabalhando em conjunto, em uma só cápsula. O único problema é que comprar colágeno, ácido hialurônico, resveratrol, retinol e biotina separados geralmente custa muito caro. Então, se o link ainda tiver aparecendo em algum lugar aqui embaixo pra você, significa que ainda restam algumas unidades em estoque. Só clicar no link abaixo e pegar o seu.",
  "estiloLegenda": "vermelho",
  "split": [
-  {"de": 0, "ate": 9.9, "video": "public/projetos/lo-0912-4/ssstik.io_1796776329279.mp4", "inicio": 0, "crop": "400:352:88:0", "mudoOk": true}
+  {
+   "de": 0,
+   "ate": 17.85,
+   "video": "public/projetos/lo-0912-4/ssstik.io_1796776329279.mp4",
+   "inicio": 0,
+   "crop": "400:352:88:0",
+   "mudoOk": true
+  }
  ],
  "cortar": [],
  "produto": [],
@@ -11,8 +18,21 @@
   "Repetições suspeitas do ads-literal conferidas e mantidas (são da copy, não tomadas erradas): 54,5-57,3 'que a gente joga fora toda vez que a gente compra' (copy: 'que a gente joga fora toda vez que compra'); 99,5-104,7 'me ajudou de verdade ... Ele me ajudou' (copy); 157,2-165,4 'aqui embaixo ... link aqui embaixo' (copy: 'aqui embaixo' / 'link abaixo').",
   "TOMADA ENGOLIDA 110-120 s = falso positivo: é deslocamento de tempo do literal/whisper-janela (~1,4 s), não fala a mais. Energia do bruto: fala contínua 108,1-112,2 s, pausa 112,2-113,0, 'Gente' em 113,0, igual ao transcricao.json; nenhuma palavra a mais em nenhuma das duas listas.",
   "Transcrição: grafia corrigida (palavras não apagadas) 'mitirica'->'mexerica', 'Retrovax'->'Rejuvex', 'vício'->'viço'. 'Aproveita!' (167,1-168,0 s) foi falado de verdade (energia) e fica.",
-  "Headline e B-roll do produto entram por sobreposição com alfa DEPOIS do render (tarja vermelha com cantos arredondados; produto PNG sem fundo flutuando). Script out/lo-0912-4-sobrepor.py; base out/lo-0912-4-final-base.mp4. Headline centrada em y 850 (logo acima da emenda da tela dividida) porque a legenda fica no meio (y 960) durante a tela dividida; na captura de referência a headline também fica na emenda entre o vídeo de cima e a criadora.",
-  "Tela dividida: só a ilustração de cima do ssstik.io_1796776329279 (crop 400x352 a partir de x 88, sem a tarja 'TOMEM CUIDADO...' e sem a apresentadora), sem o áudio dele (o pedido é só o vídeo), 8 s no final."
+  "Tela dividida: só a ilustração de cima do ssstik.io_1796776329279 (crop 400x352 a partir de x 88, sem a tarja 'TOMEM CUIDADO...' e sem a apresentadora), sem o áudio dele (o pedido é só o vídeo), 8 s no final.",
+  "Headline e B-roll do produto entram por sobreposição com alfa DEPOIS do render (tarja vermelha de cantos arredondados; produto PNG sem fundo, recorte já existente de fe-0412-ad02, flutuando com sobe-e-desce de 14 px e sombra). Script out/lo-0912-4-sobrepor.py; base out/lo-0912-4-final-base.mp4. Headline no centro exato (y 960, orientação do principal 10/12 e captura 2026-12-08 211520, onde ela fica na emenda da tela dividida); nos 3 s dela a legenda (que na tela dividida também fica em y 960) fica por baixo da tarja: decisão de seguir o pedido da posição.",
+  "Início retemporizado pela energia + whisper-janela (o Whisper tinha espalhado 'A sua pele tá assim? ... Olha, eu não posso te culpar por isso, tá?' de 0 a 24 s em cima das pausas): A 2,60 / Ou 7,70 / O rosto 15,30 / Olha 21,35 / eu não posso 22,45. Palavras só retemporizadas, nenhuma apagada.",
+  "manter [[4.6,5.6],[10.3,11.2]]: 1 s de cada pausa em que ela aponta pra cima para o vídeo de cima (pedido 'Criadora: Aponta pra cima'); o resto das pausas longas (até 4,6 s) foi cortado pelo padrão.",
+  "Tela dividida de 0 a 17,85 s do bruto = 0 a ~8,0 s do final (pedido: 8 s)."
  ],
- "_pendenciasUsuario": []
+ "_pendenciasUsuario": [],
+ "manter": [
+  [
+   4.6,
+   5.6
+  ],
+  [
+   10.3,
+   11.2
+  ]
+ ]
 }
