@@ -5,16 +5,33 @@
   "Tomada única, sem regravação: as 5 REPETIÇÕES SUSPEITAS do ads-literal são paralelas/anáfora da copy ('o problema... o problema', 'na forma... na forma', 'toma, toma, toma', 'complexo B... complexo B', 'na forma... na forma').",
   "Troca de roupa no bruto (0-~9 s vestido verde no gancho, depois camisa social branca) é a pedida pelo roteiro (roupa normal na dúvida, blusa branca social na parte de especialista).",
   "A criadora falou 'ela é perigosa' (a copy diz 'ele é perigoso'): piii na palavra falada. 'perigosa' medida na energia (150-1500 Hz): 'é' termina em 5,14, fechamento do /p/ 5,16-5,20, '-sa' termina 5,68, 'Fica' começa 5,74; whisper-janela 3,30-5,18 = '... cuidado. Ela é' (sem 'pe'), 5,71-7,0 começa em 'Fica'. mudosBruto [5.16, 5.72] + piii.wav (1 kHz, 0,56 s, mesmo nível do li-0412-05).",
-  "Produto: a Lívia não mostra o Complexo B (mãos vazias em 'esse produto aqui', folha 82-94 s a cada 1 s, e no CTA 120-132 s). Produto sem fundo (PNG com alfa) não passa pelo montar-ads: sobreposto depois por out/li-0512-02-sobrepor.py (precedentes fe-0512-ad01, li-0412-05)."
+  "Produto: a Lívia não mostra o Complexo B (mãos vazias em 'esse produto aqui', folha 82-94 s a cada 1 s, e no CTA 120-132 s). Produto sem fundo (PNG com alfa) não passa pelo montar-ads: sobreposto depois por out/li-0512-02-sobrepor.py (precedentes fe-0512-ad01, li-0412-05).",
+  "Início: a voz começa em 0,56 s (energia), o trecho saía em 0,617 e comia o ataque do 'Bom': manter [0.48, 0.70]. 'Palavras mantidas sem áudio' do --so-cortes ('Bom, hoje' 0,36, 'muita gente' 9,19, 'a' 110,81 etc.) = Whisper do bruto adiantado; whisper-janela/energia confirmam a fala em 0,56 e 9,98-10,8 dentro dos trechos."
  ],
  "_pendenciasUsuario": [],
  "cortar": [],
  "produto": [],
  "headline": null,
  "estiloLegenda": "vermelho",
- "mudosBruto": [[5.16, 5.72]],
- "sons": [
-  {"de": 5.16, "arquivo": "public/projetos/li-0512-02/piii.wav", "dur": 0.56, "volume": 1.0}
+ "mudosBruto": [
+  [
+   5.16,
+   5.72
+  ]
  ],
- "seta": 126.62
+ "sons": [
+  {
+   "de": 5.16,
+   "arquivo": "public/projetos/li-0512-02/piii.wav",
+   "dur": 0.56,
+   "volume": 1.0
+  }
+ ],
+ "seta": 126.62,
+ "manter": [
+  [
+   0.48,
+   0.7
+  ]
+ ]
 }

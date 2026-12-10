@@ -16,6 +16,14 @@
   [
    0.05,
    0.5
+  ],
+  [
+   25.2,
+   25.55
+  ],
+  [
+   45.45,
+   46.12
   ]
  ],
  "_avisos": [
@@ -27,7 +35,8 @@
   "AVISO do checar-plano 'a ficha tem HEADLINE e o plano não tem headline': a headline existe, entra pela sobreposição.",
   "Copy: extras gravados mantidos ('Pois é.' antes de 'Paguei', 'gente,' depois de 'promoção', CTA gravado como 'mas aperta aqui no link embaixo e aproveita pra pegar o seu').",
   "Ângulo: o roteiro pede gravar de baixo para cima como a ref; ela gravou levemente de baixo, de frente (material dela, sem correção na edição).",
-  "Seta em 52,15 s do bruto (início de 'mas aperta aqui no link'): sem o campo, o montar punha a seta desde 'Não sei se ainda tá na promoção' (49,98 s), frase que não é o CTA. 'E tava na' (45,58-46,38 s) retemporizados pelo whisper-janela ('tava' tinha duração zero e ficava sem legenda)."
+  "Seta em 52,15 s do bruto (início de 'mas aperta aqui no link'): sem o campo, o montar punha a seta desde 'Não sei se ainda tá na promoção' (49,98 s), frase que não é o CTA. 'E tava na' (45,58-46,38 s) retemporizados pelo whisper-janela ('tava' tinha duração zero e ficava sem legenda).",
+  "manter [25.2,25.55] e [45.45,46.12]: o corte de pausas tirava fala baixa (48-54 dB) de 'que é a' (25,35-25,45 s) e de 'E tava' (45,72-46,05 s); o 1º portão deu legenda-relampago 'QUE É A' e 'E TAVA NA' (0,15-0,18 s na tela, 'tava' com 0,05 s no Whisper do final). Remontado com as palavras inteiras."
  ],
  "_pendenciasUsuario": [],
  "seta": 52.15

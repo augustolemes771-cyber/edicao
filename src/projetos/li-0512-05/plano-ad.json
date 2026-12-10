@@ -13,7 +13,8 @@
   "Headline '💫 PAGUEI MINHA LÍNGUA 💫' em 1 linha (= ficha), do início ao fim, centralizada na horizontal, branca com contorno escuro (texto padrão do TikTok, como a ref). ALTURA: o centro exato (y 960) cai nos óculos/olhos da Lívia (medido na grade de quadros: olhos ~y 900-1000, topo da cabeça ~y 610-780); pus logo acima da cabeça, na parede (centro y 545), o mais perto do centro sem tampar o rosto. Na ref o centro cai na testa do rapaz.",
   "Produto 'sem fundo': ela NÃO mostra o produto (só gesticula; nenhum pote nos quadros de 0-51 s). Foto .painel/mcf/ref/mounjarin-psyllium.webp (fundo branco) recortada por flood fill das bordas, no canto de cima à direita (sobre a parede), em 'com esse Mounjarin e acabei com o pote e pedi outro' (15,12-20,97 s do bruto) e do CTA 'Eu vou deixar o link' (47,38 s) até o fim.",
   "Legenda 'vermelho' (regra 2 / específico do lote 1012).",
-  "Transcrição: só grafia 'Toma' -> 'Tomo' (copy); original em transcricao-orig.json."
+  "Transcrição (nada apagado; original em transcricao-orig.json): grafia 'Toma' -> 'Tomo'; retemporizados pela energia + whisper-janela 'Nem bom de engolir' (Whisper em 9,62-10,42 s, dentro do silêncio 9,7-10,2 s; voz real 10,25-11,45 s) e 'E como eu não' (voz 32,25-32,85 s).",
+  "AVISO do checar-plano 'a ficha tem HEADLINE e o plano não tem headline': a headline existe, entra pela sobreposição (out/li-0512-05-sobrepor.py), não pelo campo headline do montar-ads."
  ],
  "_pendenciasUsuario": [
   {
