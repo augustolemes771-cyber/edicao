@@ -65,7 +65,7 @@
  "cortar": [
   [
    44.98,
-   46.97
+   47.2
   ],
   [
    50.85,
@@ -87,7 +87,7 @@
   ]
  ],
  "_avisos": [
-  "Tomada errada 44,98-46,97 s do bruto cortada: 'a importância que as fibras têm.' (ela recomeça); fica 'A importância que as fibras têm pra regular o intestino' (47,0 s).",
+  "Tomada errada 44,98-47,2 s do bruto cortada: 'a importância que as fibras têm. A' (ela recomeça); fica 'explicando a | importância que as fibras têm pra regular o intestino' (o 'a' da 1ª tomada colado em 'explicando' + 'importância' da 2ª, 47,25 s).",
   "Tomada errada 50,85-56,28 s cortada: 'Porque estudos mostram que 7 de 10 cada...' (erro); fica 'Porque estudos mostram que 7 em cada 10...' (56,3 s).",
   "Pausas gravadas mantidas (ela aponta pra cima, pedido do roteiro): 2,45-4,35 s (foto 1 + ronco) e 6,75-8,6 s (foto 2); o resto da pausa 8,6-10,95 s cortado para a foto 2 ficar no máximo 3 s.",
   "Ronco: recorte da ref 1,5-4,6 s no stem no_vocals do demucs; sem energia acima de 1 kHz (voz 0-4%); o whisper-cli 'ouve' 'A CIDADE NO BRASIL' em caixa alta = alucinação em ruído grave (o stem vocals no mesmo trecho diz 'E as suas camisetas', que não aparece no no_vocals). Volume 1,0 na pausa e 0,3 por baixo de 'E as suas camisetas' (regra 10), 3 s no total.",
