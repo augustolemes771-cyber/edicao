@@ -22,7 +22,8 @@
   "Headline e B-roll do produto entram por sobreposição com alfa DEPOIS do render (tarja vermelha de cantos arredondados; produto PNG sem fundo, recorte já existente de fe-0412-ad02, flutuando com sobe-e-desce de 14 px e sombra). Script out/lo-0912-4-sobrepor.py; base out/lo-0912-4-final-base.mp4. Headline no centro exato (y 960, orientação do principal 10/12 e captura 2026-12-08 211520, onde ela fica na emenda da tela dividida); nos 3 s dela a legenda (que na tela dividida também fica em y 960) fica por baixo da tarja: decisão de seguir o pedido da posição.",
   "Início retemporizado pela energia + whisper-janela (o Whisper tinha espalhado 'A sua pele tá assim? ... Olha, eu não posso te culpar por isso, tá?' de 0 a 24 s em cima das pausas): A 2,60 / Ou 7,70 / O rosto 15,30 / Olha 21,35 / eu não posso 22,45. Palavras só retemporizadas, nenhuma apagada.",
   "manter [[4.6,5.6],[10.3,11.2]]: 1 s de cada pausa em que ela aponta pra cima para o vídeo de cima (pedido 'Criadora: Aponta pra cima'); o resto das pausas longas (até 4,6 s) foi cortado pelo padrão.",
-  "Tela dividida de 0 a 17,85 s do bruto = 0 a ~8,0 s do final (pedido: 8 s)."
+  "Tela dividida de 0 a 17,85 s do bruto = 0 a ~8,0 s do final (pedido: 8 s).",
+  "Portão 1 (legenda-sincronia 79,7-84,2 s): 'Ele me ajudou ... só com a alimentação' (103,6-111,5 s do bruto) e 'E ainda vem com resveratrol ... também atua' (125,7-136,3 s) retemporizados pela transcrição do próprio final (rev) mapeada de volta ao bruto; o 'TOMADA ENGOLIDA 110-120' era esse mesmo deslocamento (meu 1º julgamento pela energia estava errado)."
  ],
  "_pendenciasUsuario": [],
  "manter": [
