@@ -1,0 +1,22 @@
+{
+ "_roteiro": "Larissa: 05/12 AD05 - Mounjarin Psyllium (seção AD 05 do la.md). NÃO mostra o produto (nenhum pote nos quadros do bruto, folha 1/3 s de 0 a 57 s: só gestos com as mãos) -> B-roll do produto SEM FUNDO flutuando no canto de cima à direita, sem tela dividida, em 'comprei esse Mounjarin e acabei com o pote e pedi outro porque eu gostei' e do CTA 'mas aperta aqui no link' até o fim; headline '💫 PAGUEI MINHA LÍNGUA 💫' em 1 linha, bem no centro da tela (y 960), do início ao fim, texto branco com contorno fino escuro e sombra leve como a ref ssstik.io_1796325227012 (sobreposta com alfa depois do render: out/la-0512-ad05-sobrepor.py); legenda padrão vermelho (o roteiro não pede 'sem legenda'); seta do CTA até o fim.",
+ "_copy": "Sabe essas propagandas de TikTok Shop que aparecem toda hora? Pois é, aí você fala, nossa, deve ser mó golpe, porque toda hora alguém posta e isso não deve ser bom pro intestino, nem bom de engolir, nem bom de nada. Paguei minha língua, comprei esse MOUNJARIN e acabei com o pote e pedi outro porque eu gostei. Simplesmente estou fazendo a minha rotina de todo dia, que eu faço todo dia de manhã. Tomo as minhas cápsulas do MOUNJARIN, que é de psyllium, uma fibra de origem vegetal. E como eu não posso acordar e já tomar o café, que é esse meu cafezinho, então eu tomo primeiro o MOUNJARIN e depois eu tomo o café. E tava na promoção, eu comprei por uma fração do preço. Não sei se ainda tá nessa promoção. Só apertar aqui no link abaixo e pegar o seu.",
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "split": [],
+ "fotos": [],
+ "produto": [],
+ "cortar": [[32.62, 36.48]],
+ "manter": [[0.05, 0.5]],
+ "_avisos": [
+  "Tomada errada (cortar 32,62-36,48 s do bruto): 'E como eu não posso...' (32,60-34,55 s, interrompida) + 2 s de silêncio -> fica o recomeço 'E como eu não posso acordar e já tomar o café' (36,52 s). Medido pela energia (silêncio 32,55-32,75 e 34,55-36,50 s) e whisper-janela 32,6-34,6 e 36,4-39,6 s.",
+  "Retemporizados no transcricao.json (nada apagado; original em transcricao-orig.json): o Whisper espremia 'E como eu não posso acordar ... que esse é o meu cafezinho' em 34,58-40,4 s, 2 s antes da voz real (36,52-41,64 s); tempos trocados pelos do whisper-janela. 'Sabe' começa em 0,15 s (sopro do S; Whisper punha 0,00); manter [0.05,0.5] protege o ataque.",
+  "Repetições do ads-literal 3,44-10,68 ('toda hora... toda hora'), 11,65-13,05 ('nem bom de... nem bom de'), 24,39-26,32 ('todo dia... todo dia') e 45,92-52,15 ('promoção... promoção') são da copy: uma tomada só, nada cortado.",
+  "Headline e produto sem fundo entram por sobreposição com alfa DEPOIS do render do montar-ads (PNG transparente com emoji colorido não passa pelo montar-ads; regra 04/12, precedentes lo-0212-7, fe-0512-ad05 = mesmo AD). headline.png e mounjarin-psyllium-sem-fundo.png copiados do fe-0512-ad05 (mesma headline, mesmo produto). Script: out/la-0512-ad05-sobrepor.py; base em out/la-0512-ad05-final-base.mp4.",
+  "Headline '💫 PAGUEI MINHA LÍNGUA 💫' em 1 linha (= ficha), do início ao fim, bem no centro da tela (centro em y 960, como na ref), Segoe UI Semibold 70 px branca com contorno fino escuro. Como na ref (onde cai na testa do rapaz), no centro ela passa sobre o rosto da Larissa (queixo em y ~900-1100): pedido literal do roteiro (mesma decisão do la-0412-ad06, mesma criadora, e do fe-0512-ad05).",
+  "AVISO do checar-plano 'a ficha tem HEADLINE e o plano não tem headline': a headline existe, entra pela sobreposição.",
+  "Copy: extras gravados mantidos ('Pois é.' antes de 'Paguei', 'gente,' depois de 'promoção', CTA gravado como 'mas aperta aqui no link embaixo e aproveita pra pegar o seu').",
+  "Ângulo: o roteiro pede gravar de baixo para cima como a ref; ela gravou levemente de baixo, de frente (material dela, sem correção na edição)."
+ ],
+ "_pendenciasUsuario": []
+}
