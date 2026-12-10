@@ -3,9 +3,10 @@
  "_copy": "Ai, amiga, mas eu tô sofrendo com o meu intestino, eu não vou ao banheiro, não faço o número 2. Olha, esse pode ser um sinal que o intestino está precisando de ajuda. E eu só tô te falando tudo isso porque eu também tava assim. Eu vivia estufado, cheio de gases, constipado. E não é só desconforto, né? Junto vem a memória fraca, dificuldade de concentração, falta de energia. E isso sem contar que ficar com todo esse cocô preso aí dentro pode desencadear problemas mais sérios. Mas foi aí que eu vi um vídeo de um médico explicando a importância que as fibras têm pra poder regular o intestino. Estudos mostram que 7 em cada 10 brasileiros não consomem a quantidade suficiente de fibras diariamente. E os alimentos ultraprocessados, estresse e maus hábitos pioram ainda mais a situação. É justamente por isso que eu tô suplementando fibras. Olha só, esse suplemento aqui é o Mounjarin Psyllium, em cápsula, feito de psyllium, uma fibra solúvel de origem vegetal que absorve água e forma um gel no intestino. Então ele ajuda o intestino e a melhorar o trânsito intestinal. E ainda por cima é prático, é só tomar a cápsula, e é livre de glúten, lactose e corantes artificiais. O único problema é que um suplemento de fibras desse nível aqui geralmente custa mais de R$100, mas a Etron tá fazendo uma oferta aqui e somente hoje. Então se o link ainda tiver aparecendo em algum lugar aqui embaixo pra você, significa que ainda tem estoque.",
  "_avisos": [
   "Sem tomada errada: ads-literal 0 repetições e 0 tomadas engolidas.",
-  "'Eu, e eu só tô te falando' (14,96-15,36 s): fala contínua sem vale de energia (whisper-janela ouve 'eu e'), mantida; cortar seria no meio da emenda.",
+  "Gaguejada 15,55-16,45 s ('Eu,' + pausa antes de 'e eu só tô te falando'): cortada (energia: 'Eu' 15,6-16,0, silêncio 16,05-16,45, recomeço 16,5).",
   "Transcrição: 'um monjaro em piscilho. Um cápsula feito de piscilho' -> 'o Mounjarin Psyllium. Em cápsula feito de psyllium' (whisper-janela: 'monjarim piscil', sem o 'em'; o 'em' alucinado foi fundido no 'Mounjarin'). Original em transcricao-orig.json.",
-  "Produto: foto .painel/mcf/ref/mounjarin-psyllium (cópia PNG já usada em lo-2811-6)."
+  "Produto: foto .painel/mcf/ref/mounjarin-psyllium (cópia PNG já usada em lo-2811-6).",
+  "Transcrição retemporizada pela energia (150-4000 Hz) + whisper-janela onde o Whisper estava adiantado em pausas: 8,3-21 s (até 2 s), 23,4-25,3, 36,9-38,7, 47,4-50,8 (pausa de 2,2 s depois de 'cada') e 95,2-96,6 s."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
@@ -23,6 +24,11 @@
    "modo": "topo"
   }
  ],
- "cortar": [],
+ "cortar": [
+  [
+   15.55,
+   16.45
+  ]
+ ],
  "manter": []
 }

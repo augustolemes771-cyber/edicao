@@ -1,0 +1,18 @@
+{
+  "_roteiro": "Lorena: 09/12 AD 03 - Fit Hair (Always Fit) (mostra: sem B-roll, segura o pote a partir de ~84 s do bruto); headline 1 linha caixa vermelha/texto branco no centro nos 3 primeiros s; tela dividida com a 1a foto (colagem) da ref ssstik.io_1796775078797 por 3 s; foto da mão com cabelo (Captura 211310) um pouco grande, sem dividir, por até 3 s; seta até o fim; legenda vermelha.",
+  "_copy": "O seu cabelo tá assim? Ou ele tá ficando assim na sua mão? Já tomou biotina, ampola, máscara, shampoo antiqueda e o cabelo continua indo pro ralo do mesmo jeito? Olha, eu não posso te culpar por isso porque eu também já fui assim. Eu vivia gastando com produto novo e olhando o ralo cheio depois de cada banho. E não é só a frustração. Junto vem o fio fraco, sem vida, quebradiço, a unha fraca, aquela sensação de que você faz tudo certo e nada muda. Isso sem contar o dinheiro que a gente joga fora toda vez que compra uma coisa nova na esperança de resolver. Mas foi aí que eu vi um vídeo de um profissional de saúde explicando que cabelo não depende só de biotina. Porque o fio precisa de vários nutrientes trabalhando juntos: ferro, zinco, cobre, cisteína, biotina e B12. Quando falta algum deles, a biotina sozinha não dá conta. E a rotina corrida, a alimentação pobre em nutrientes, o estresse e as dietas restritivas pioram ainda mais essa situação. E o que finalmente me ajudou de verdade foi esse Fit Hair aqui, da Always Fit. Ele me ajudou a dar pro meu cabelo, minha pele e minhas unhas os nutrientes que eu não estava conseguindo só com a alimentação. É um suplemento em cápsulas que tem cisteína, o aminoácido que é a matéria-prima do fio, colágeno hidrolisado e metilcobalamina, a forma ativa da B12, que contribui pro metabolismo dos nutrientes e traz o equilíbrio de volta pra sua rotina. E ainda vem com ferro, zinco, cobre, selênio, biotina, vitamina C, vitamina E e o complexo B, nutrientes que completam a fórmula e trabalham em conjunto com a cisteína. O único problema é que comprar ferro, zinco, cobre, cisteína e B12 metilada separados geralmente custa muito caro. Então, se o link ainda tiver aparecendo em algum lugar aqui embaixo pra você, significa que ainda restam algumas unidades em estoque. Só clicar no link abaixo e pegar o seu.",
+  "_avisos": [
+    "Tomada errada: 77.36-79.94 s 'O que finalmente me ajudou, gente, de verdade,' cortada; fica a última ('o que finalmente me ajudou, de verdade, foi esse Fit Hair').",
+    "Repetição suspeita 36.21-41.61 s ('a gente ... a gente') não é regravação: frases diferentes da copy, mantida.",
+    "Tela dividida 0-3 s (final) com a colagem da ref; a foto da mão entra quando a tela dividida sai (3 s) e fica 2,5 s, cobrindo 'assim na sua mão?' (as duas frases do gancho duram ~3,7 s no final, então não dá para cada foto ter a própria frase inteira com 3 s de tela dividida).",
+    "Headline como imagem (caixa vermelha, Arial Bold branco, 1 linha) em fotos modo canto logo acima da emenda da tela dividida, para não ficar em cima da legenda (que no split vai para o meio, y 960).",
+    "'Aproveita!' no fim é fala extra da criadora fora da copy; mantida como fecho."
+  ],
+  "estiloLegenda": "vermelho",
+  "cortar": [[77.36, 79.94]],
+  "fotos": [
+    {"img": "public/projetos/lo-0912-214/topo-colagem.png", "de": 0, "ate": 3.9, "modo": "topo"},
+    {"img": "public/projetos/lo-0912-214/headline.png", "de": 0, "ate": 3.9, "modo": "canto", "box": [68, 800, 943, 102]},
+    {"img": "public/projetos/lo-0912-214/Captura de tela 2026-12-08 211310.png", "de": 3.9, "ate": 7.0, "modo": "canto", "box": [40, 230, 480, 446]}
+  ]
+}
