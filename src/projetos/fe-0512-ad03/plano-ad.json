@@ -5,7 +5,8 @@
   "ads-literal: 7 REPETIÇÕES SUSPEITAS (15,13-19,52 'o problema'; 24,98-26,47 'ajuda na'; 32,37-34,74 'nas mãos'; 37,84-48,82 'na forma'; 63,81-64,80 'toma, toma, toma'; 78,77-85,19 'complexo B'; 87,47-95,29 'forma ativa da') = frases paralelas/anáfora da copy; gravação de tomada única (transcrição lida frase a frase, nenhuma frase dita 2x, 0 TOMADA ENGOLIDA): nada cortado.",
   "Produto: a criadora segura o pote do Complexo B Always Fit da fala 'esse produto aqui' (~78 s) até o fim (folha do bruto a cada 3 s): sem B-roll (regra 4).",
   "transcricao.json retemporizado (sem apagar palavras) onde o Whisper estava 0,4-0,6 s adiantado e caía em pausa cortada: 0-2,1 s, 4,8-13,5 s, 25,1-26, 29, 36,4-38,4, 55,2-56, 59, 67,75-69,4, 83,6-86,3, 92,3-96,8 e 128,9-129,9 s (energia 50 ms + whisper-janela). Cópia anterior em out/fe-0512-ad03-transcricao-antes.json.",
-  "manter [0,47-0,60]: a voz começa seca em 0,55 s do bruto; 0,08 s de respiro antes do \"Eu\" para o onset não sair cortado (aviso inicio do portão no 1º render)."
+  "manter [0,47-0,60]: a voz começa seca em 0,55 s do bruto; 0,08 s de respiro antes do \"Eu\" para o onset não sair cortado (aviso inicio do portão no 1º render).",
+  "Whisper ouviu \"um potinho indicado em casa\"; ela diz \"um potinho de cada em casa\" (whisper-janela 116-121 e rev): corrigido na transcrição (\"de\" + \"cada\") e trecho 117,4-121 retemporizado."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
