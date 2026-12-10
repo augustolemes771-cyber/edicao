@@ -1,3 +1,4 @@
 {"voz": "pt-BR-FranciscaNeural", "ganho_db": 5.0, "limitador": 0.89,
- "gancho": {"texto": "4 vitaminas que toda mulher que vive cansada precisa conhecer antes de comprar mais uma B12 de farmácia.", "clipe": [0, 0.1], "invade_orig": 5.9},
- "itens": [{"texto": "Vitamina B6.", "fim_fala": 9.4}, {"texto": "Vitamina B9.", "fim_fala": 28.0}, {"texto": "Vitamina B7.", "fim_fala": 42.0}, {"texto": "Vitamina B12.", "fim_fala": 54.9}]}
+ "gancho": {"texto": "4 vitaminas que toda mulher que vive cansada precisa conhecer antes de comprar mais uma B12 de farmácia.", "fala_orig": 5.95, "lead": 0.2,
+            "insercao": {"x": 5.166667, "c0": 4.033333, "fade": 0.2}},
+ "itens": [{"texto": "Vitamina B6.", "fim_fala": 9.1}, {"texto": "Vitamina B9.", "fim_fala": 27.7}, {"texto": "Vitamina B7.", "fim_fala": 41.75}, {"texto": "Vitamina B12.", "fim_fala": 54.6}]}
