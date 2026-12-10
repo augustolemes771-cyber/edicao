@@ -8,22 +8,22 @@
  "produto": [],
  "mudosBruto": [
   [
-   7.15,
+   7.1,
    8.09
   ]
  ],
  "sons": [
   {
-   "de": 7.15,
+   "de": 7.1,
    "arquivo": "public/projetos/fe-0712-ad02/piii.wav",
-   "dur": 0.94,
+   "dur": 0.99,
    "volume": 1.0
   }
  ],
  "_avisos": [
   "Repetição suspeita do ads-literal 20,01-22,48 s ('de coisa com fibra ou tomar um monte de coisa') é texto da copy, uma tomada só (sem frase repetida). 0 tomadas engolidas. Nenhum corte de tomada.",
   "cortar 0-0,17 s: fragmento de 0,13 s de ruído de fundo antes da 1ª palavra ('Se' começa no S em 0,26 s pela energia); o montar deixava o trecho [0,02-0,15].",
-  "'inchada' medida pela energia 150-1500 Hz/sibilantes no bruto: 'você tá' termina em ~7,17 s (whisper-janela 6,6-7,18 s = 'Você está'), 'ch' 7,22-7,36, 'a' 7,38-7,68, 'da' 7,84-8,06, 'aqui' começa em 8,10 (whisper-janela 8,09-9,2 = 'Aqui e aqui'): mudosBruto 7,15-8,09 + piii.wav (1 kHz, 0,94 s, -19 dBFS).",
+  "'inchada' medida no bruto: 'tá' = vogal A (F1 550-1100 Hz acima de 120-450 Hz) 7,00-7,09 s, 'in' nasal começa em 7,10 (F1 baixo -9 a -25 dB), 'ch' 7,22-7,36, 'a' 7,38-7,68, 'da' 7,84-8,06, 'aqui' começa em 8,10 (whisper-janela 8,09-9,2 = 'Aqui e aqui'; 7,0-7,4 = 'em xoom'): mudosBruto 7,10-8,09 + piii.wav (1 kHz, 0,99 s, -19 dBFS). 1º render tinha o mudo em 7,15 e o Whisper do final ouviu 'tá em ***' (o 'in' vazava): corrigido.",
   "Produto 'sem fundo': ela NÃO mostra o pote (cápsulas brancas soltas na mesa e uma cápsula entre os dedos em ~39 s e ~60 s, sem marca). Foto .painel/mcf/ref/mounjarin-psyllium.webp (fundo branco) recortada por flood fill -> public/projetos/fe-0712-ad02/mounjarin-psyllium-sem-fundo.png, sobreposta com alfa no canto de cima à direita depois do montar-ads (montar-ads achata PNG transparente; precedentes v0512-ad06, v0212-ad05). Base em out/fe-0712-ad02-final-base.mp4.",
   "Itens da criadora (mesa cheia, seringa no começo, mexe no cabelo, toca rosto e barriga) estão gravados; nada a fazer na edição.",
   "Transcrição: 'Se você tá usando isso aqui toda semana' retemporizado pelo whisper-janela 0,2-2,2 s + energia (S em 0,26 s; o Whisper geral punha 'Se' em 0,00 s, ~0,3 s adiantado). Original em transcricao-orig.json, nada apagado): 'Gente, isso facilita demais a manter a minha rotina todos os dias. Então se você tá' retemporizado pelo whisper-janela 47,9-51,2 e 51,3-54,0 s (o Whisper geral estava ~1,4 s adiantado: punha 'Gente' em 45,94 s, dentro de 2 s de silêncio medido 45,86-47,94 s); backup transcricao-antes-retempo.json.",
