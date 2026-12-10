@@ -5,17 +5,62 @@
   "headline": null,
   "cortar": [],
   "fotos": [
-    {"de": 0.66, "ate": 3.0, "img": "public/projetos/la-0412-ad04/foto1.png", "modo": "canto", "box": [800, 40, 240, 253]},
-    {"de": 3.0, "ate": 5.5, "img": "public/projetos/la-0412-ad04/foto2.png", "modo": "canto", "box": [800, 40, 240, 115]},
-    {"de": 5.5, "ate": 7.8, "img": "public/projetos/la-0412-ad04/foto3.png", "modo": "canto", "box": [800, 40, 240, 150]},
-    {"de": 7.8, "ate": 10.5, "img": "public/projetos/la-0412-ad04/foto4.png", "modo": "canto", "box": [800, 40, 240, 181]}
+    {
+      "de": 0.66,
+      "ate": 2.983,
+      "img": "public/projetos/la-0412-ad04/foto1.png",
+      "modo": "canto",
+      "box": [
+        800,
+        40,
+        240,
+        253
+      ]
+    },
+    {
+      "de": 2.983,
+      "ate": 5.717,
+      "img": "public/projetos/la-0412-ad04/foto2.png",
+      "modo": "canto",
+      "box": [
+        800,
+        40,
+        240,
+        115
+      ]
+    },
+    {
+      "de": 5.717,
+      "ate": 7.917,
+      "img": "public/projetos/la-0412-ad04/foto3.png",
+      "modo": "canto",
+      "box": [
+        800,
+        40,
+        240,
+        150
+      ]
+    },
+    {
+      "de": 7.917,
+      "ate": 10.783,
+      "img": "public/projetos/la-0412-ad04/foto4.png",
+      "modo": "canto",
+      "box": [
+        800,
+        40,
+        240,
+        181
+      ]
+    }
   ],
   "produto": [],
   "_avisos": [
     "Tomada única: a repetição 'sistema nervoso depois do treino. E o sistema nervoso' (16,3-20,0 s) e 'link aqui embaixo ... Clica no link aqui' (53,8-59,6 s) são da copy, ficam.",
     "Palavra 'pochete' fica: o roteiro deste AD não manda mutar (regra 6 só quando o roteiro pede).",
     "Produto: a criadora mostra o pote da creatina (bancada o vídeo todo e segurando a partir de ~40 s e no CTA): sem B-roll (regra 4).",
-    "Fotos: as 4 capturas do roteiro por ~2 s do final cada, em seguida, desde 'Pochete', no canto de cima à direita (x >= 800, fora do cabelo/rosto). Por seguir os '2 segundos', cada foto não cai exatamente na palavra dela (as 4 palavras são ditas em ~4,5 s)."
+    "Fotos: as 4 capturas do roteiro por 2,0 s do final cada (0-8 s do final; tempos no bruto calculados pelos trechos do --so-cortes a 1,1x), em seguida, desde 'Pochete', no canto de cima à direita (x 800-1040, y 40-293, fora do cabelo/rosto), como na ref. Por seguir os '2 segundos', cada foto não cai exatamente na palavra dela (as 4 palavras são ditas em ~4,5 s do bruto).",
+    "Palavras 'mantidas sem áudio' do --so-cortes (fora 5,17, falta 6,07, isso 8,42, além 12,96, o 16,06, a 36,00, e 60,01): tempo do Whisper deslocado; pela energia (RMS 50 ms) 8,15-9,0 / 12,95-13,28 / 35,85-36,22 / 5,05-5,38 são silêncio real e o whisper-janela põe 'isso' depois de 9,0, 'além' em 13,38, 'e a' em 35,74-36,48, 'fora' em 5,41: nenhuma palavra perdida; sem legenda neste AD, não precisa retemporizar."
   ],
   "_pendenciasUsuario": []
 }

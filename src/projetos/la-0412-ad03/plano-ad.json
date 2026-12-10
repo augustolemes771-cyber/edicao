@@ -6,6 +6,37 @@
  "produto": [],
  "fotos": [],
  "cortar": [],
- "_avisos": [],
- "_pendenciasUsuario": []
+ "_avisos": [
+  "Clipe do cabelo crescendo: o roteiro pede gerar na IA; não há gerador de vídeo por IA neste PC (mesma decisão de le-0212-ad03/v0212-ad03/fe-0412-ad03), usei o próprio clipe da ref ssstik.io_1796220332569 (0,10-17,70 s, só o cartão, sem a tarja 'Cabelo fino, fraco ou caindo' e sem o rapaz). Cada painel (B7, Zn, Cu, Se, Si, Fe; trocas na ref 3,00/5,45/8,30/11,32/14,12 s) alinhado ao início pela energia da frase do nutriente dela (bruto 0,8/4,65/8,30/12,90/17,30/21,00 s; fim da lista 25,35 s), fator 1,01-1,44x; faixa aac muda (mudoOk: a voz dela continua). Receita: out/la-0412-ad03-clipe.py.",
+  "Composição como na ref: cartão sobreposto no canto de cima à esquerda (split modo canto, box [30,230,470,748]) e a Larissa em tela cheia; ela gravou de plano médio um pouco à direita, o cartão não cobre o rosto (rosto em x ~640-900).",
+  "ads-literal: REPETIÇÃO SUSPEITA 4,83-21,94 s = anáfora da copy ('ajuda os cabelos...' x6), fica; nenhuma tomada errada, nenhum corte de tomada.",
+  "Produto: ela mostra o pote do Fit Hair (Always Fit) de ~45 s ao fim: sem B-roll (regra 4).",
+  "'palavras mantidas sem áudio' (A, O, cobre, ferro, E, Ele, é, Só): o Whisper adiantou ~0,5-0,8 s nesses inícios de frase; a energia confirma que o áudio está todo nos trechos (onsets 0,8/4,65/8,30/21,0 s dentro de trechos). Sem legenda, então não retemporizei."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "gerar na IA o mesmo vídeo do cabelo crescendo da ref e pôr no lado livre ao lado da criadora",
+   "temos": "o clipe da própria ref (cartão animado do cabelo crescendo, 17,6 s); nenhum serviço/chave de geração de vídeo por IA neste PC",
+   "fez": "usei o clipe da ref recortado só no cartão, no canto de cima à esquerda como na ref, durante a lista de nutrientes, com cada painel alinhado à fala dela",
+   "pergunta": "Quer que eu gere o clipe na IA? [sim, com o serviço X / chave Y] [não, o clipe da ref serve]",
+   "bloqueia": false
+  }
+ ],
+ "split": [
+  {
+   "de": 0,
+   "ate": 25.35,
+   "video": "public/projetos/la-0412-ad03/clipe-cabelo.mp4",
+   "inicio": 0,
+   "modo": "canto",
+   "box": [
+    30,
+    230,
+    470,
+    748
+   ],
+   "mudoOk": true
+  }
+ ]
 }

@@ -1,0 +1,18 @@
+{
+ "_roteiro": "Fernanda: 07/12 AD 02 - Mounjarin Psyllium da Etron (não mostra o pote: só cápsulas soltas na mesa e uma cápsula na mão -> B-roll do produto SEM FUNDO no canto de cima à direita, sem tela dividida, na 1ª menção 'a Etron lançou o Mounjarin Psyllium... em cápsula' e de 'eu super recomendo o Mounjarin Psyllium' até o fim, sobreposto com alfa depois do render por out/fe-0712-ad02-sobrepor.py); sem headline e sem legenda; piii em 'inchada'; seta laranja do CTA até o fim",
+ "_copy": "Se você tá usando isso aqui toda semana e só tá indo ao banheiro uma vez ou outra, isso aqui tá saindo no ralo do chuveiro. Tá inchada aqui, aqui também. E você tá frustrada igual eu estava? Bom, escuta isso que eu vou te falar. Eu não sabia que o que faltava na minha rotina era fibra, e do tipo certo: o Psyllium. E em vez de ficar tentando encher o prato de coisa com fibra, ou tomar um monte de coisa diferente, a Etron lançou o Mounjarin Psyllium, que é só o Psyllium puro, em cápsula. O Psyllium é uma fibra que absorve água e forma um gel no estômago. Isso ajuda na saciedade e na regularidade do intestino. É sem glúten, sem lactose, sem corante artificial, e é cápsula, então não tem pó, não tem sabor ruim, não tem misturar nada. Tomou, pronto. Isso facilita demais eu manter minha rotina todo dia. Então, se você tá com dificuldade de ter fibra na rotina e tá percebendo essas coisas também, eu super recomendo o Mounjarin Psyllium. Vou deixar o link pra você ver com seus próprios olhos. Olha o preço e vê se tem desconto extra também.",
+ "semLegenda": true,
+ "headline": null,
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "produto": [],
+ "mudosBruto": [[7.15, 8.09]],
+ "sons": [{"de": 7.15, "arquivo": "public/projetos/fe-0712-ad02/piii.wav", "dur": 0.94, "volume": 1.0}],
+ "_avisos": [
+  "Repetição suspeita do ads-literal 20,01-22,48 s ('de coisa com fibra ou tomar um monte de coisa') é texto da copy, uma tomada só (sem frase repetida). 0 tomadas engolidas. Nenhum corte de tomada.",
+  "'inchada' medida pela energia 150-1500 Hz/sibilantes no bruto: 'você tá' termina em ~7,17 s (whisper-janela 6,6-7,18 s = 'Você está'), 'ch' 7,22-7,36, 'a' 7,38-7,68, 'da' 7,84-8,06, 'aqui' começa em 8,10 (whisper-janela 8,09-9,2 = 'Aqui e aqui'): mudosBruto 7,15-8,09 + piii.wav (1 kHz, 0,94 s, -19 dBFS).",
+  "Produto 'sem fundo': ela NÃO mostra o pote (cápsulas brancas soltas na mesa e uma cápsula entre os dedos em ~39 s e ~60 s, sem marca). Foto .painel/mcf/ref/mounjarin-psyllium.webp (fundo branco) recortada por flood fill -> public/projetos/fe-0712-ad02/mounjarin-psyllium-sem-fundo.png, sobreposta com alfa no canto de cima à direita depois do montar-ads (montar-ads achata PNG transparente; precedentes v0512-ad06, v0212-ad05). Base em out/fe-0712-ad02-final-base.mp4.",
+  "Itens da criadora (mesa cheia, seringa no começo, mexe no cabelo, toca rosto e barriga) estão gravados; nada a fazer na edição."
+ ],
+ "_pendenciasUsuario": []
+}
