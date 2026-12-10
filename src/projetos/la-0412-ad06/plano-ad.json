@@ -1,0 +1,20 @@
+{
+ "_roteiro": "Larissa: 04/12 arquivo '04 12 AD06' = AD 07 - Mounjar Natural (seção [303] do la.md, casada pela fala: 'psyllium, berberina, garcínia, feno grego'). MOSTRA o produto (pote Mounjaro Natural na mão em 'É esse aqui, ó, gente' ~52-57 s do bruto) -> sem B-roll; headline '💫 PAGUEI MINHA LÍNGUA 💫' em 1 linha, bem no centro da tela (y 960), do início ao fim, branca com contorno fino escuro como a ref ssstik.io_1796325227012; legenda padrão vermelha (o AD 07 não pede 'sem legenda'); seta do CTA até o fim.",
+ "_copy": "Sabe essas propagandas de TikTok Shop que aparecem toda hora? Pois é, aí você fala, nossa, deve ser mó golpe, porque toda hora alguém posta e isso não deve ser bom pro intestino, nem bom de engolir, nem bom de nada. Paguei minha língua, comprei esse MONJAR e acabei com o pote e pedindo outro porque eu gostei. Simplesmente estou fazendo a minha rotina de todo dia, que eu faço todo dia de manhã. Tomo as minhas cápsulas do MONJAR, que tem psyllium, berberina, garcínia, feno-grego e muito mais. E como eu não posso acordar e já tomar o café, que é esse meu cafezinho, então eu tomo primeiro o MONJAR e depois eu tomo o café. E tava na promoção, eu comprei por uma fração do preço. Não sei se ainda tá nessa promoção. Só apertar aqui no link abaixo e pgar o seu.",
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "cortar": [],
+ "manter": [[1.15, 1.6]],
+ "fotos": [],
+ "produto": [],
+ "_avisos": [
+  "Repetições do ads-literal (4,26-11,31 s 'toda hora... toda hora', 12,25-13,40 s 'nem bom de... nem bom de', 25,29-27,09 s 'todo dia... todo dia') são da copy (anáfora): uma tomada só, sem frase repetida nem recomeço (bruto inteiro lido na transcrição + whisper-janela 0-4 s e 13,4-17 s).",
+  "Retemporizados/grafia no transcricao.json pela energia + whisper-janela (nada apagado; original em transcricao-orig.json): 'Sabe' (Whisper 0,06 s; voz em 1,25 s), 'Então, apaguei minha língua, comprei esse' -> 'Então' 14,60-15,05 e 'paguei minha língua' 15,65-16,70 (whisper-janela 15,55-17,2 s ouve 'Paguei'; o 'a' era do 'Então'), 'comprei' 16,90 s; grafia 'Shopping' -> 'Shop' e 'intestinho' -> 'intestino' (copy). manter [1.15,1.6]: ataque do S de 'Sabe'.",
+  "Headline entra por sobreposição com alfa DEPOIS do render do montar-ads (emoji colorido não passa pelo montar-ads; regra 04/12, precedentes lo-0212-7/fe-0412-ad07/li-0412-07, mesmo AD/ref). Script: out/la-0412-ad06-sobrepor.py; base em out/la-0412-ad06-final-base.mp4.",
+  "Headline '💫 PAGUEI MINHA LÍNGUA 💫' em 1 linha (= ficha), do início ao fim, bem no centro da tela (centro y 960, como na ref), Segoe UI Semibold 70 px branca com contorno fino escuro e sombra leve, emoji colorido. Como na ref (onde cai sobre a testa do rapaz), no centro ela passa sobre o rosto da Larissa: pedido literal do roteiro (mesma decisão do li-0412-07, entregue 08/12).",
+  "AVISO do checar-plano 'a ficha tem HEADLINE e o plano não tem headline': a headline existe, entra pela sobreposição, não pelo campo headline do montar-ads.",
+  "Copy: extras gravados mantidos ('Então,' antes de 'Paguei', 'Gente,' antes de 'e estava na promoção', 'tá? É esse aqui, ó, gente.' antes do CTA, que é onde ela mostra o pote); 'link abaixo' gravado como 'link'.",
+  "Ângulo: o roteiro pede gravar de baixo para cima como a ref; ela gravou levemente de baixo (celular abaixo do rosto, teto ao fundo): material dela, sem correção na edição."
+ ],
+ "_pendenciasUsuario": []
+}
