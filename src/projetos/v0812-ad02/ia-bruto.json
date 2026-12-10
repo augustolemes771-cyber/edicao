@@ -1,0 +1,60 @@
+{
+ "deslocamento": 1.1333340000000005,
+ "insercao": {
+  "x": 5.166667,
+  "c0": 4.033333,
+  "fade": 0.2
+ },
+ "gancho_fala_bruto_novo": [
+  0.2,
+  6.7
+ ],
+ "itens": [
+  {
+   "texto": "Vitamina B6.",
+   "fala_bruto_novo": [
+    8.973,
+    10.233
+   ],
+   "fala_bruto_orig": [
+    7.84,
+    9.1
+   ]
+  },
+  {
+   "texto": "Vitamina B9.",
+   "fala_bruto_novo": [
+    27.653,
+    28.833
+   ],
+   "fala_bruto_orig": [
+    26.52,
+    27.7
+   ]
+  },
+  {
+   "texto": "Vitamina B7.",
+   "fala_bruto_novo": [
+    41.603,
+    42.883
+   ],
+   "fala_bruto_orig": [
+    40.47,
+    41.75
+   ]
+  },
+  {
+   "texto": "Vitamina B12.",
+   "fala_bruto_novo": [
+    54.493,
+    55.733
+   ],
+   "fala_bruto_orig": [
+    53.36,
+    54.6
+   ]
+  }
+ ],
+ "audio_start_orig": 0.0,
+ "dur_novo": 123.15275
+}
