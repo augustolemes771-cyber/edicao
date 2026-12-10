@@ -6,7 +6,8 @@
   "Troca de roupa no bruto (~0-9 s regata verde no gancho, depois camisa social branca + óculos) é a pedida pelo roteiro (roupa normal na dúvida, blusa branca social na parte de especialista).",
   "Produto sem fundo (PNG com alfa) não passa pelo montar-ads: sobreposto depois por out/li-0512-01-sobrepor.py (precedente fe-0512-ad01, mesmo AD).",
   "Início: onset de 'Compro' no bruto em 0,90 s (energia); o 1º render começava em 0,95 s e comia o 'C'. manter [[0.85, 1.5]] para o trecho começar antes da voz.",
-  "Transcrição retemporizada pela energia + rev do 1º final em 8,93-12,42 s do bruto ('muita gente toma B12 e fala depois que não houve efeito nenhum'): o Whisper punha 'muita gente toma' dentro da pausa cortada (7,48-8,98 s). Nenhuma palavra apagada."
+  "Transcrição retemporizada pela energia + rev do 1º final em 8,93-12,42 s do bruto ('muita gente toma B12 e fala depois que não houve efeito nenhum'): o Whisper punha 'muita gente toma' dentro da pausa cortada (7,48-8,98 s). Nenhuma palavra apagada.",
+  "manter 76,70-76,92 ('caríssimo' perdia o -mo) e 70,26-70,40 ('nenhuma'); firmigamento→formigamento (verificador 10/12)"
  ],
  "_pendenciasUsuario": [],
  "cortar": [],
@@ -17,6 +18,14 @@
   [
    0.85,
    1.5
+  ],
+  [
+   76.7,
+   76.92
+  ],
+  [
+   70.26,
+   70.4
   ]
  ]
 }
