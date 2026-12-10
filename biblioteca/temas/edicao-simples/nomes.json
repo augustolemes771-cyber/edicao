@@ -33,7 +33,7 @@
  {"re": "\\bNeoqu[ií]mica", "por": "Neo Química", "exemplos": [["Neoquímica", "Neo Química"]]},
  {"re": "\\bE-tron\\b", "por": "Etron", "exemplos": [["E-tron", "Etron"]]},
  {"re": "\\bSo(l|ul)?fit\\b", "por": "Soufit", "exemplos": [["Solfit", "Soufit"], ["Soulfit", "Soufit"], ["Sofit.", "Soufit."], ["Soufit", "Soufit"]]},
- {"re": "\\bSulfite\\b", "por": "Soufit", "exemplos": [["Sulfite", "Soufit"]]},
+ {"re": "\\b[Ss]ulfite\\b", "por": "Soufit", "exemplos": [["Sulfite", "Soufit"], ["sulfite.", "Soufit."]]},
  {"re": "\\bCovii?ta\\b", "por": "Covitta", "exemplos": [["Covita", "Covitta"], ["Coviita", "Covitta"], ["Covitta", "Covitta"]]},
  {"re": "\\bCovid[ae]?\\b", "por": "Covitta", "exemplos": [["Covida", "Covitta"]]},
  {"re": "\\bQuanto\\b", "por": "Quantum", "seguinte": "(?i)^nutrition", "exemplos": [["Quanto Nutrition", "Quantum Nutrition"], ["Quanto custa", "Quanto custa"]]},
