@@ -1,0 +1,98 @@
+{
+ "_roteiro": "Lorena: 09/12 AD 01 - Mounjarin Psyllium (mostra o produto de ~93 s a ~117 s: sem B-roll); headline 1 linha 'Gases que cheiram 🥚🥚 podres!' caixa vermelha/texto branco (formato da captura de tela do roteiro) nos 3 primeiros s, acima da cabeça; foto 1 da ref (intestino) + barulho de estômago da ref (demucs, sem voz) por 3 s a partir do fim de 'ronca assim?', na pausa gravada em que ela aponta pra cima; foto 2 da ref (barriga estufada) maior, ~2,6 s, em 'marcam assim?' + pausa em que ela aponta; nenhuma é tela dividida; legenda vermelho; seta do CTA até o fim",
+ "_copy": "O seu intestino ronca assim? E as suas camisetas marcam assim? Você tem mau hálito e seus gases cheiram ovo podre? Olha, eu não posso te culpar por isso porque eu também já fui assim. Eu vivia estufada, cheio de gases, constipada E não é só desconforto, junto vem a memória fraca, dificuldade de concentração, falta de energia. Isso sem contar que ficar com todo esse cocô preso aí dentro pode desencadear problemas mais sérios. Mas foi aí que eu vi um vídeo de um médico explicando a importância que as fibras têm para regular o intestino. Porque estudos mostram que 7 em cada 10 brasileiros não consomem a quantidade ideal de fibras diariamente. E os alimentos ultraprocessados, altos níveis de estresse e maus hábitos pioram ainda mais essa situação. E o que finalmente me ajudou de verdade foi esse Mounjarin aqui. Ele me ajudou a colocar o intestino pra funcionar e a tirar tudo que tava preso dentro de mim. É um suplemento em cápsulas de Psyllium, uma fibra solúvel de origem vegetal, que forma um gel aqui dentro, ajuda no trânsito intestinal e traz o equilíbrio de volta pra sua rotina. E é livre de glúten, lactose e corantes artificiais. O único problema é que um suplemento de fibras desse nível geralmente custa mais de R$100, mas a Etron tá fazendo uma oferta de lançamento aqui. Então, se o link ainda tiver aparecendo em algum lugar aqui embaixo pra você, significa que ainda restam algumas unidades em estoque. Só clicar no link abaixo e pegar o seu.",
+ "split": [],
+ "fotos": [
+  {
+   "de": 0,
+   "ate": 3.3,
+   "img": "public/projetos/lo-0912-1/headline.png",
+   "modo": "canto",
+   "box": [
+    72,
+    300,
+    935,
+    90
+   ]
+  },
+  {
+   "de": 2.45,
+   "ate": 5.8,
+   "img": "public/projetos/lo-0912-1/foto1-intestino.png",
+   "modo": "canto",
+   "box": [
+    40,
+    420,
+    340,
+    478
+   ]
+  },
+  {
+   "de": 5.8,
+   "ate": 8.6,
+   "img": "public/projetos/lo-0912-1/foto2-barriga.png",
+   "modo": "canto",
+   "box": [
+    30,
+    420,
+    440,
+    538
+   ]
+  }
+ ],
+ "produto": [],
+ "headline": null,
+ "sons": [
+  {
+   "de": 2.45,
+   "arquivo": "public/projetos/lo-0912-1/ronco-estomago.wav",
+   "inicio": 0,
+   "dur": 1.68,
+   "volume": 1.0,
+   "modo": "mistura"
+  },
+  {
+   "de": 4.35,
+   "arquivo": "public/projetos/lo-0912-1/ronco-estomago.wav",
+   "inicio": 1.68,
+   "dur": 1.32,
+   "volume": 0.3,
+   "modo": "mistura"
+  }
+ ],
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "cortar": [
+  [
+   44.98,
+   46.97
+  ],
+  [
+   50.85,
+   56.28
+  ],
+  [
+   8.6,
+   10.95
+  ]
+ ],
+ "manter": [
+  [
+   2.45,
+   4.35
+  ],
+  [
+   6.75,
+   8.6
+  ]
+ ],
+ "_avisos": [
+  "Tomada errada 44,98-46,97 s do bruto cortada: 'a importância que as fibras têm.' (ela recomeça); fica 'A importância que as fibras têm pra regular o intestino' (47,0 s).",
+  "Tomada errada 50,85-56,28 s cortada: 'Porque estudos mostram que 7 de 10 cada...' (erro); fica 'Porque estudos mostram que 7 em cada 10...' (56,3 s).",
+  "Pausas gravadas mantidas (ela aponta pra cima, pedido do roteiro): 2,45-4,35 s (foto 1 + ronco) e 6,75-8,6 s (foto 2); o resto da pausa 8,6-10,95 s cortado para a foto 2 ficar no máximo 3 s.",
+  "Ronco: recorte da ref 1,5-4,6 s no stem no_vocals do demucs; sem energia acima de 1 kHz (voz 0-4%); o whisper-cli 'ouve' 'A CIDADE NO BRASIL' em caixa alta = alucinação em ruído grave (o stem vocals no mesmo trecho diz 'E as suas camisetas', que não aparece no no_vocals). Volume 1,0 na pausa e 0,3 por baixo de 'E as suas camisetas' (regra 10), 3 s no total.",
+  "'72-80 s: me ajudou de verdade / Ele me ajudou a colocar o intestino' e '115-123 s: aqui embaixo / link aqui embaixo' são frases da copy (paralelas), não regravação.",
+  "Transcrição: 'monjaurinho' -> 'Mounjarinho' e 'epicílio' -> 'Psyllium' (Whisper)."
+ ],
+ "_pendenciasUsuario": []
+}
