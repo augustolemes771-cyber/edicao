@@ -29,7 +29,7 @@
  {"re": "\\bReguex\\b", "por": "Rejuvex", "exemplos": [["Reguex", "Rejuvex"]]},
  {"re": "\\bRejivex\\b", "por": "Rejuvex", "exemplos": [["Rejivex", "Rejuvex"]]},
  {"par": "^(Regio|Rejo|Reju|Regi) [VB]ex(?=[.,!?]?$)", "por": "Rejuvex", "exemplos": [["Regio Vex,", "Rejuvex,"], ["Rejo Bex", "Rejuvex"], ["Regio Vexame", "Regio Vexame"]]},
- {"re": "\\b[Pp]isc[ií]li(o|on|um)\\b", "por": "psyllium", "exemplos": [["piscílio", "psyllium"], ["Piscilium,", "psyllium,"]]},
+ {"re": "\\b[Pp](isc|s)[ií]li(o|on|um)\\b", "por": "psyllium", "exemplos": [["piscílio", "psyllium"], ["Piscilium,", "psyllium,"]]},
  {"re": "\\bNeoqu[ií]mica", "por": "Neo Química", "exemplos": [["Neoquímica", "Neo Química"]]},
  {"re": "\\bE-tron\\b", "por": "Etron", "exemplos": [["E-tron", "Etron"]]},
  {"re": "\\bSo(l|ul)?fit\\b", "por": "Soufit", "exemplos": [["Solfit", "Soufit"], ["Soulfit", "Soufit"], ["Sofit.", "Soufit."], ["Soufit", "Soufit"]]},
