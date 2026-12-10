@@ -6,13 +6,33 @@
  "estiloLegenda": "vermelho",
  "legenda": "meio",
  "produto": [],
- "mudosBruto": [[7.15, 8.09]],
- "sons": [{"de": 7.15, "arquivo": "public/projetos/fe-0712-ad02/piii.wav", "dur": 0.94, "volume": 1.0}],
+ "mudosBruto": [
+  [
+   7.15,
+   8.09
+  ]
+ ],
+ "sons": [
+  {
+   "de": 7.15,
+   "arquivo": "public/projetos/fe-0712-ad02/piii.wav",
+   "dur": 0.94,
+   "volume": 1.0
+  }
+ ],
  "_avisos": [
   "Repetição suspeita do ads-literal 20,01-22,48 s ('de coisa com fibra ou tomar um monte de coisa') é texto da copy, uma tomada só (sem frase repetida). 0 tomadas engolidas. Nenhum corte de tomada.",
+  "cortar 0-0,2 s: fragmento de 0,13 s de ruído de fundo antes da 1ª palavra ('Se' começa no S em 0,26 s pela energia); o montar deixava o trecho [0,02-0,15].",
   "'inchada' medida pela energia 150-1500 Hz/sibilantes no bruto: 'você tá' termina em ~7,17 s (whisper-janela 6,6-7,18 s = 'Você está'), 'ch' 7,22-7,36, 'a' 7,38-7,68, 'da' 7,84-8,06, 'aqui' começa em 8,10 (whisper-janela 8,09-9,2 = 'Aqui e aqui'): mudosBruto 7,15-8,09 + piii.wav (1 kHz, 0,94 s, -19 dBFS).",
   "Produto 'sem fundo': ela NÃO mostra o pote (cápsulas brancas soltas na mesa e uma cápsula entre os dedos em ~39 s e ~60 s, sem marca). Foto .painel/mcf/ref/mounjarin-psyllium.webp (fundo branco) recortada por flood fill -> public/projetos/fe-0712-ad02/mounjarin-psyllium-sem-fundo.png, sobreposta com alfa no canto de cima à direita depois do montar-ads (montar-ads achata PNG transparente; precedentes v0512-ad06, v0212-ad05). Base em out/fe-0712-ad02-final-base.mp4.",
-  "Itens da criadora (mesa cheia, seringa no começo, mexe no cabelo, toca rosto e barriga) estão gravados; nada a fazer na edição."
+  "Itens da criadora (mesa cheia, seringa no começo, mexe no cabelo, toca rosto e barriga) estão gravados; nada a fazer na edição.",
+  "Transcrição (original em transcricao-orig.json, nada apagado): 'Gente, isso facilita demais a manter a minha rotina todos os dias. Então se você tá' retemporizado pelo whisper-janela 47,9-51,2 e 51,3-54,0 s (o Whisper geral estava ~1,4 s adiantado: punha 'Gente' em 45,94 s, dentro de 2 s de silêncio medido 45,86-47,94 s); backup transcricao-antes-retempo.json."
  ],
- "_pendenciasUsuario": []
+ "_pendenciasUsuario": [],
+ "cortar": [
+  [
+   0.0,
+   0.2
+  ]
+ ]
 }
