@@ -7,11 +7,34 @@
  "legenda": "meio",
  "cortar": [],
  "manter": [
-  [0.0, 7.1],
-  [8.77, 10.43],
-  [27.45, 29.03],
-  [41.4, 43.08],
-  [54.29, 55.93]
+  [
+   0.0,
+   7.1
+  ],
+  [
+   8.77,
+   10.43
+  ],
+  [
+   27.45,
+   29.03
+  ],
+  [
+   40.7,
+   41.2
+  ],
+  [
+   41.4,
+   43.08
+  ],
+  [
+   54.29,
+   55.93
+  ],
+  [
+   72.5,
+   72.75
+  ]
  ],
  "_avisos": [
   "Casamento conferido: a fala do bruto é a copy do AD 02 (Complexo B, ranking B6/B9/B7/B12), não a do AD 01 (Fit Hair); o score 0,67 é só porque o gancho e os nomes não foram gravados por ela (são da IA).",
@@ -20,7 +43,8 @@
   "transcricao.json retranscrito do bruto novo (original em transcricao-orig.json): Opa, Vitamina B6/B9/B7/B12 (tempo exato da voz IA), Nota 3/4, Top 2/1 e Atua retemporizados pela energia (o Whisper esticava por cima das pausas).",
   "manter nos nomes IA (fala IA 8,97-10,23 / 27,65-28,83 / 41,60-42,88 / 54,49-55,73) e no gancho para o corte de pausas não comer a voz IA.",
   "Voz IA: edge-tts Francisca +5 dB com limitador 0,89 (igual ao v0812-ad01) para casar com a voz da Vanessa.",
-  "Ela fala algumas frases um pouco diferentes da copy ('E ainda você vai virar aí um porta comprimido ambulante', 'E foi por isso que eu peguei esse aqui, ó. Ele é o Complexo B da Always Fit', 'eu te recomendo pegar aqui, ó. Dessa loja oficial aqui'): gravado assim, mantido."
+  "Ela fala algumas frases um pouco diferentes da copy ('E ainda você vai virar aí um porta comprimido ambulante', 'E foi por isso que eu peguei esse aqui, ó. Ele é o Complexo B da Always Fit', 'eu te recomendo pegar aqui, ó. Dessa loja oficial aqui'): gravado assim, mantido.",
+  "manter 40,70-41,20: rabo fraco (-22 dB) de 'eixo' antes do 'Vitamina B7' da IA; o corte de pausas (limiar -20,4 dB) cortava em 40,88 s, dentro da palavra. manter 72,50-72,75: sibilante do 'Só que comprar' (-27 dB) que o corte comia."
  ],
  "_pendenciasUsuario": [
   {
