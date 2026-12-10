@@ -1,0 +1,28 @@
+{
+ "_roteiro": "Lívia: 05/12 AD 05 - Mounjarin Psyllium (não mostra o produto: nenhum pote/cápsula nos quadros -> B-roll do produto SEM FUNDO no canto de cima à direita, em 'comprei esse Mounjarin e acabei com o pote e pedi outro' e do CTA 'Eu vou deixar o link' até o fim); headline '💫 PAGUEI MINHA LÍNGUA 💫' em 1 linha, centralizada, branca com contorno escuro como a ref ssstik.io_1796325227012, do início ao fim; legenda vermelha padrão; seta do CTA até o fim.",
+ "_copy": "Sabe essas propagandas de TikTok Shop que aparecem toda hora? Pois é, aí você fala, nossa, deve ser mó golpe, porque toda hora alguém posta e isso não deve ser bom pro intestino, nem bom de engolir, nem bom de nada. Paguei minha língua, comprei esse MOUNJARIN e acabei com o pote e pedi outro porque eu gostei. Simplesmente estou fazendo a minha rotina de todo dia, que eu faço todo dia de manhã. Tomo as minhas cápsulas do MOUNJARIN, que é de psyllium, uma fibra de origem vegetal. E como eu não posso acordar e já tomar o café, que é esse meu cafezinho, então eu tomo primeiro o MOUNJARIN e depois eu tomo o café. E tava na promoção, eu comprei por uma fração do preço. Não sei se ainda tá nessa promoção. Só apertar aqui no link abaixo e pegar o seu.",
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "cortar": [],
+ "manter": [],
+ "produto": [],
+ "fotos": [],
+ "_avisos": [
+  "Repetições do ads-literal (0,15-12,28 s 'toda hora... toda hora', 'nem bom... nem bom'; 23,37-25,28 s 'todo dia... todo dia') são da própria copy; conferidas com whisper-janela (0-4 s, 12,4-21,5 s): uma tomada só, sem frase regravada. Nada cortado.",
+  "Headline e produto sem fundo entram por sobreposição com alfa DEPOIS do render do montar-ads (o montar-ads achata PNG transparente e não desenha emoji colorido; precedente lo-0212-7, mesmo AD/ref da Lorena). Script out/li-0512-05-sobrepor.py; base out/li-0512-05-final-base.mp4.",
+  "Headline '💫 PAGUEI MINHA LÍNGUA 💫' em 1 linha (= ficha), do início ao fim, centralizada na horizontal, branca com contorno escuro (texto padrão do TikTok, como a ref). ALTURA: o centro exato (y 960) cai nos óculos/olhos da Lívia (medido na grade de quadros: olhos ~y 900-1000, topo da cabeça ~y 610-780); pus logo acima da cabeça, na parede (centro y 545), o mais perto do centro sem tampar o rosto. Na ref o centro cai na testa do rapaz.",
+  "Produto 'sem fundo': ela NÃO mostra o produto (só gesticula; nenhum pote nos quadros de 0-51 s). Foto .painel/mcf/ref/mounjarin-psyllium.webp (fundo branco) recortada por flood fill das bordas, no canto de cima à direita (sobre a parede), em 'com esse Mounjarin e acabei com o pote e pedi outro' (15,12-20,97 s do bruto) e do CTA 'Eu vou deixar o link' (47,38 s) até o fim.",
+  "Legenda 'vermelho' (regra 2 / específico do lote 1012).",
+  "Transcrição: só grafia 'Toma' -> 'Tomo' (copy); original em transcricao-orig.json."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "copy-nao-gravada",
+   "pediu": "'Sabe essas propagandas de TikTok Shop que aparecem toda hora?'",
+   "temos": "o arquivo da criadora começa já em '...toda hora? Pois é' (0,12 s do bruto; a gravação original tem a mesma duração, sem trecho antes)",
+   "fez": "o vídeo começa em 'toda hora? Pois é, aí você fala...'",
+   "pergunta": "Lívia 05 12 05: o começo 'Sabe essas propagandas de TikTok Shop que aparecem' não foi gravado; entregar assim ou pedir regravação do gancho? [entregar assim] [pedir regravação]",
+   "bloqueia": false
+  }
+ ]
+}
