@@ -1,0 +1,28 @@
+{
+ "_roteiro": "Vanessa: 08/12 AD 01 - Fit Hair (Always Fit) (mostra o pote a partir de 'E foi por isso que eu peguei o Fit Hair': sem B-roll); sem legenda, sem headline; partes em AZUL da copy (gancho '4 suplementos...ampola.' e os nomes Biotina/Zinco/Ferro/Cisteína) na voz IA (edge-tts pt-BR-FranciscaNeural, mesma voz do lo-0712-1), misturada no bruto: bruto.mov = 3,3 s de clipe calado dela (bruto-orig 20,5-23,8 s) + bruto-orig inteiro; gancho IA 0,25-5,93 s; nomes IA nas pausas que ela deixou (src/projetos/v0812-ad01/ia.json, ia-bruto.json; out/v0812-ad01-ia.py); lista 1./2./3./4. à esquerda com BIOTINA(3), ZINCO(4), FERRO(2), CISTEÍNA(1) entrando na fala da IA, como a captura da ref, até o produto aparecer (src/projetos/v0812-ad01/lista.json; out/v0812-ad01-lista.py sobreposta ao final-base); seta até o fim",
+ "_copy": "Copy: 4 suplementos que toda mulher com queda de cabelo precisa conhecer antes de comprar mais uma ampola. Opa, vem comigo! Biotina, nota 3. Colaborou para o aspecto dos meus fios e das minhas unhas, mas sozinha ela não deu conta, e foi por isso que eu vivia frustrada, tomando biotina e vendo o cabelo no ralo do mesmo jeito. Zinco, nota 4. Contribuiu para manter os fios e as unhas mais resistentes e deu aquela sensação de que o cabelo parou de ficar tão quebradiço. Ferro, top 2. Auxiliou no transporte de oxigênio até a raiz e ajudou a tirar aquela sensação de cansaço que vinha junto com a queda. Cisteína, top 1. Esse é o aminoácido que forma o cabelo, a matéria-prima do fio. Colaborou para a estrutura da queratina, e o cabelo ficou com mais corpo e mais bonito. Só que tu comprar tudo isso separado, ferro num pote, zinco em outro, cisteína em outro e B12 metilada em outro, sai mais de R$200 por mês. Por isso eu peguei o Fit Hair aqui, da Always Fit. Com apenas 1 cápsula por dia, ele junta ferro, zinco, cobre, selênio, cisteína, biotina, B12 metilada (a forma ativa), vitamina C, vitamina E e o complexo B inteiro. Os minerais vêm na forma de bisglicinato, que é quelada, de alta absorção. Tá saindo bem mais em conta comprar por aqui do que em farmácia. Pra não correr o risco de pegar um produto que não é o original, eu recomendo pegar da loja oficial aqui. Se tiver aparecendo o link aqui embaixo, é porque ainda tem estoque, então clica e leva antes que acabe.",
+ "semLegenda": true,
+ "headline": null,
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "cortar": [],
+ "manter": [[0.0, 6.1], [10.05, 11.05], [26.45, 27.3], [39.3, 40.0], [50.85, 51.9]],
+ "_avisos": [
+  "Tempos no bruto NOVO (= bruto-orig + 3,3 s, por causa do clipe calado na frente para caber o gancho IA de 5,7 s; ela deixou só 3,8 s de pausa no começo). bruto-orig.mov e src/projetos/v0812-ad01/orig/ guardados. O gancho passa por uma emenda em 3,3 s (clipe 20,5-23,8 -> início do bruto-orig): ela está parada esperando nos dois lados.",
+  "Sem tomada errada: as 3 repetições suspeitas (55,05-60,38 'o cabelo...'; 67,26-70,78 'em outro...'; 86,33-94,59 'a vitamina C...') são frases da copy.",
+  "transcricao.json (retranscrito do bruto novo; original em transcricao-orig.json): Opa/Vem comigo, Biotina, Nota 3, Zinco, Nota 4, Ferro, Top 2, Cisteína, Top 1 retemporizados pela energia/tempo da voz IA (o Whisper esticava cada um por cima das pausas).",
+  "manter nos nomes IA (fala IA 10,24-10,90 / 26,61-27,15 / 39,49-39,85 / 51,05-51,75) para o corte de pausas não comer o começo (lição do lo-0712-1).",
+  "Voz IA: edge-tts Francisca +5 dB com limitador 0,89 para casar com a voz da Vanessa (bruto alto, média -13 dB).",
+  "Ela fala algumas frases diferentes da copy ('vai sair muito mais caro que uns 200 reais por mês', 'Olha só, ele é da Always Fit', 'que é a quelada de altíssima absorção'): gravado assim, mantido."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "Cria uma voz na IA que irá falar isso (partes em azul)",
+   "temos": "sem ElevenLabs (sem créditos, regra 24/11)",
+   "fez": "voz neural grátis edge-tts pt-BR-FranciscaNeural (feminina), a mesma do AD da Lorena 07/12, no gancho e nos 4 nomes",
+   "pergunta": "A voz IA feminina (Francisca) serve ou prefere outra? [manter Francisca] [trocar por voz masculina Antonio] [outra voz que você mandar]",
+   "bloqueia": false
+  }
+ ]
+}
