@@ -6,14 +6,40 @@
  "estiloLegenda": "vermelho",
  "legenda": "meio",
  "cortar": [],
- "manter": [[0.0, 6.1], [10.05, 11.05], [26.45, 27.3], [39.3, 40.0], [50.85, 51.9]],
+ "manter": [
+  [
+   0.0,
+   6.1
+  ],
+  [
+   10.05,
+   11.05
+  ],
+  [
+   26.45,
+   27.3
+  ],
+  [
+   36.45,
+   36.95
+  ],
+  [
+   39.3,
+   40.0
+  ],
+  [
+   50.85,
+   51.9
+  ]
+ ],
  "_avisos": [
   "Tempos no bruto NOVO (= bruto-orig + 3,3 s, por causa do clipe calado na frente para caber o gancho IA de 5,7 s; ela deixou só 3,8 s de pausa no começo). bruto-orig.mov e src/projetos/v0812-ad01/orig/ guardados. O gancho passa por uma emenda em 3,3 s (clipe 20,5-23,8 -> início do bruto-orig): ela está parada esperando nos dois lados.",
   "Sem tomada errada: as 3 repetições suspeitas (55,05-60,38 'o cabelo...'; 67,26-70,78 'em outro...'; 86,33-94,59 'a vitamina C...') são frases da copy.",
   "transcricao.json (retranscrito do bruto novo; original em transcricao-orig.json): Opa/Vem comigo, Biotina, Nota 3, Zinco, Nota 4, Ferro, Top 2, Cisteína, Top 1 retemporizados pela energia/tempo da voz IA (o Whisper esticava cada um por cima das pausas).",
   "manter nos nomes IA (fala IA 10,24-10,90 / 26,61-27,15 / 39,49-39,85 / 51,05-51,75) para o corte de pausas não comer o começo (lição do lo-0712-1).",
   "Voz IA: edge-tts Francisca +5 dB com limitador 0,89 para casar com a voz da Vanessa (bruto alto, média -13 dB).",
-  "Ela fala algumas frases diferentes da copy ('vai sair muito mais caro que uns 200 reais por mês', 'Olha só, ele é da Always Fit', 'que é a quelada de altíssima absorção'): gravado assim, mantido."
+  "Ela fala algumas frases diferentes da copy ('vai sair muito mais caro que uns 200 reais por mês', 'Olha só, ele é da Always Fit', 'que é a quelada de altíssima absorção'): gravado assim, mantido.",
+  "manter 36,45-36,95: rabo fraco (-27 dB) de 'quebradiço' antes do 'Ferro' da IA; o corte de pausas (limiar -22,4 dB) comia ~0,1 s e o Whisper do final ouvia 'quebradiz'."
  ],
  "_pendenciasUsuario": [
   {
