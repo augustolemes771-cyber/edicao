@@ -5,7 +5,7 @@
  "split": [
   {
    "de": 0,
-   "ate": 17.85,
+   "ate": 18.6,
    "video": "public/projetos/lo-0912-4/ssstik.io_1796776329279.mp4",
    "inicio": 0,
    "crop": "400:352:88:0",
@@ -27,8 +27,10 @@
   "Headline e B-roll do produto entram por sobreposição com alfa DEPOIS do render (tarja vermelha de cantos arredondados; produto PNG sem fundo, recorte já existente de fe-0412-ad02, flutuando com sobe-e-desce de 14 px e sombra). Script out/lo-0912-4-sobrepor.py; base out/lo-0912-4-final-base.mp4. Headline no centro exato (y 960, orientação do principal 10/12 e captura 2026-12-08 211520, onde ela fica na emenda da tela dividida); nos 3 s dela a legenda (que na tela dividida também fica em y 960) fica por baixo da tarja: decisão de seguir o pedido da posição.",
   "Início retemporizado pela energia + whisper-janela (o Whisper tinha espalhado 'A sua pele tá assim? ... Olha, eu não posso te culpar por isso, tá?' de 0 a 24 s em cima das pausas): A 2,60 / Ou 7,70 / O rosto 15,30 / Olha 21,35 / eu não posso 22,45. Palavras só retemporizadas, nenhuma apagada.",
   "manter [[4.6,5.6],[10.3,11.2]]: 1 s de cada pausa em que ela aponta pra cima para o vídeo de cima (pedido 'Criadora: Aponta pra cima'); o resto das pausas longas (até 4,6 s) foi cortado pelo padrão.",
-  "Tela dividida de 0 a 17,85 s do bruto = 0 a ~8,0 s do final (pedido: 8 s).",
-  "Portão 1 (legenda-sincronia 79,7-84,2 s): 'Ele me ajudou ... só com a alimentação' (103,6-111,5 s do bruto) e 'E ainda vem com resveratrol ... também atua' (125,7-136,3 s) retemporizados pela transcrição do próprio final (rev) mapeada de volta ao bruto; o 'TOMADA ENGOLIDA 110-120' era esse mesmo deslocamento (meu 1º julgamento pela energia estava errado)."
+  "Portão 1 (legenda-sincronia 79,7-84,2 s): 'Ele me ajudou ... só com a alimentação' (103,6-111,5 s do bruto) e 'E ainda vem com resveratrol ... também atua' (125,7-136,3 s) retemporizados pela transcrição do próprio final (rev) mapeada de volta ao bruto; o 'TOMADA ENGOLIDA 110-120' era esse mesmo deslocamento (meu 1º julgamento pela energia estava errado).",
+  "Tela dividida de 0 a 18,6 s do bruto (= ~8,7 s do final), terminando no início do grupo de legenda 'COM A SUA' para a legenda não descer com a tela dividida ainda ativa (verificador, quadro 242).",
+  "Correção do verificador (legenda adiantada 0,5-0,9 s): retemporizado pela energia (pausas medidas no bruto, RMS 20 ms) + whisper-janela com a janela começando no fim de cada pausa (o whisper-janela prende a 1ª palavra no início da janela, então só janelas que começam numa retomada de fala valem): 36,8-43,4 / 55,5-60,9 / 61,4-66,3 / 79,4-83,3 / 125,1-140,3 / 158,1-162,8 s do bruto. Âncoras do verificador conferem: sem 38,7, mexerica 41,0, tchauzinho 42,55, cabelo 137,2, gente 138,7.",
+  "Tomada cortada: 130,0-131,4 s do bruto, 'antioxidan-' interrompido e repetido ('antioxidantes' inteiro em 131,42-132,38). Prova: whisper-janela só 130,04-130,90 = 'anti-oxiden'; só 131,42-132,40 = 'antioxidantes'; espectrogramas dos dois trechos parecidos (DTW 0,18 contra 0,26-0,29 com outras palavras). Fica a última."
  ],
  "_pendenciasUsuario": [],
  "manter": [
