@@ -3,18 +3,36 @@
  "_copy": "Sabe essas propagandas de TikTok Shop que aparecem toda hora? Pois é, aí você fala, nossa, deve ser mó golpe, porque toda hora alguém posta e isso não deve ser bom pro intestino, nem bom de engolir, nem bom de nada. Paguei minha língua, comprei esse MOUNJARIN e acabei com o pote e pedi outro porque eu gostei. Simplesmente estou fazendo a minha rotina de todo dia, que eu faço todo dia de manhã. Tomo as minhas cápsulas do MOUNJARIN, que é de psyllium, uma fibra de origem vegetal. E como eu não posso acordar e já tomar o café, que é esse meu cafezinho, então eu tomo primeiro o MOUNJARIN e depois eu tomo o café. E tava na promoção, eu comprei por uma fração do preço. Não sei se ainda tá nessa promoção. Só apertar aqui no link abaixo e pegar o seu.",
  "estiloLegenda": "vermelho",
  "headline": null,
- "cortar": [],
- "manter": [],
+ "cortar": [
+  [
+   0.0,
+   0.19
+  ]
+ ],
+ "manter": [
+  [
+   17.9,
+   18.1
+  ],
+  [
+   20.98,
+   21.3
+  ],
+  [
+   44.85,
+   45.24
+  ]
+ ],
  "produto": [],
  "fotos": [],
  "_avisos": [
   "Repetições do ads-literal (0,15-12,28 s 'toda hora... toda hora', 'nem bom... nem bom'; 23,37-25,28 s 'todo dia... todo dia') são da própria copy; conferidas com whisper-janela (0-4 s, 12,4-21,5 s): uma tomada só, sem frase regravada. Nada cortado.",
   "Headline e produto sem fundo entram por sobreposição com alfa DEPOIS do render do montar-ads (o montar-ads achata PNG transparente e não desenha emoji colorido; precedente lo-0212-7, mesmo AD/ref da Lorena). Script out/li-0512-05-sobrepor.py; base out/li-0512-05-final-base.mp4.",
-  "Headline '💫 PAGUEI MINHA LÍNGUA 💫' em 1 linha (= ficha), do início ao fim, centralizada na horizontal, branca com contorno escuro (texto padrão do TikTok, como a ref). ALTURA: o centro exato (y 960) cai nos óculos/olhos da Lívia (medido na grade de quadros: olhos ~y 900-1000, topo da cabeça ~y 610-780); pus logo acima da cabeça, na parede (centro y 545), o mais perto do centro sem tampar o rosto. Na ref o centro cai na testa do rapaz.",
   "Produto 'sem fundo': ela NÃO mostra o produto (só gesticula; nenhum pote nos quadros de 0-51 s). Foto .painel/mcf/ref/mounjarin-psyllium.webp (fundo branco) recortada por flood fill das bordas, no canto de cima à direita (sobre a parede), em 'com esse Mounjarin e acabei com o pote e pedi outro' (15,12-20,97 s do bruto) e do CTA 'Eu vou deixar o link' (47,38 s) até o fim.",
   "Legenda 'vermelho' (regra 2 / específico do lote 1012).",
   "Transcrição (nada apagado; original em transcricao-orig.json): grafia 'Toma' -> 'Tomo'; retemporizados pela energia + whisper-janela 'Nem bom de engolir' (Whisper em 9,62-10,42 s, dentro do silêncio 9,7-10,2 s; voz real 10,25-11,45 s) e 'E como eu não' (voz 32,25-32,85 s).",
-  "AVISO do checar-plano 'a ficha tem HEADLINE e o plano não tem headline': a headline existe, entra pela sobreposição (out/li-0512-05-sobrepor.py), não pelo campo headline do montar-ads."
+  "AVISO do checar-plano 'a ficha tem HEADLINE e o plano não tem headline': a headline existe, entra pela sobreposição (out/li-0512-05-sobrepor.py), não pelo campo headline do montar-ads.",
+  "10/12 correção do verificador: (a) manter [44.85,45.24] para o 'o' final de 'preço' (ia até ~45,20 s, trecho terminava em 45,05); (b) manter [20.98,21.3] para o 'S' de 'Simplesmente' (21,01-21,19 s); (c) o 'de' em 0,10 s é só chiado (Whisper inventou): texto trocado para '[chiado]' (lixo, fora da legenda; transcricao-orig intacto) e cortar [0,0.19] para o vídeo começar antes de 'toda'; opcional: manter [17.9,18.1] para o 'tchi' final de 'pote'. Headline HL_Y 960 (centro exato, decisão do principal para o lote: igual aos AD 05 da Fernanda/Larissa)."
  ],
  "_pendenciasUsuario": [
   {
