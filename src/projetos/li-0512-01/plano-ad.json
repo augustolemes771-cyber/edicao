@@ -4,11 +4,19 @@
  "_avisos": [
   "Tomada única, sem regravação: as 4 REPETIÇÕES SUSPEITAS do ads-literal são paralelas/anáfora da copy ('o problema... o problema', 'na forma da... na forma', 'complexo B... complexo B', 'na forma de... na forma de'); a transcrição segue a copy em ordem sem frase repetida e o literal não acusa TOMADA ENGOLIDA.",
   "Troca de roupa no bruto (~0-9 s regata verde no gancho, depois camisa social branca + óculos) é a pedida pelo roteiro (roupa normal na dúvida, blusa branca social na parte de especialista).",
-  "Produto sem fundo (PNG com alfa) não passa pelo montar-ads: sobreposto depois por out/li-0512-01-sobrepor.py (precedente fe-0512-ad01, mesmo AD)."
+  "Produto sem fundo (PNG com alfa) não passa pelo montar-ads: sobreposto depois por out/li-0512-01-sobrepor.py (precedente fe-0512-ad01, mesmo AD).",
+  "Início: onset de 'Compro' no bruto em 0,90 s (energia); o 1º render começava em 0,95 s e comia o 'C'. manter [[0.85, 1.5]] para o trecho começar antes da voz.",
+  "Transcrição retemporizada pela energia + rev do 1º final em 8,93-12,42 s do bruto ('muita gente toma B12 e fala depois que não houve efeito nenhum'): o Whisper punha 'muita gente toma' dentro da pausa cortada (7,48-8,98 s). Nenhuma palavra apagada."
  ],
  "_pendenciasUsuario": [],
  "cortar": [],
  "produto": [],
  "headline": null,
- "estiloLegenda": "vermelho"
+ "estiloLegenda": "vermelho",
+ "manter": [
+  [
+   0.85,
+   1.5
+  ]
+ ]
 }

@@ -14,7 +14,8 @@
   "REPETIÇÕES SUSPEITAS do ads-literal (22,3-27,3 'o problema ... o problema'; 40,3-42,9 'nas mãos ... nas mãos'; 46,1-52,0 'na forma ... na forma'; 78,7-79,8 'toma, toma, toma'; 93,5-99,2 'complexo B ... complexo B'; 101,6-108,7 'forma ativa da B12 ... da B9'): todas são frases da copy, mantidas. Nenhuma tomada engolida.",
   "Produto: ela segura o pote AlwaysFit durante todo o CTA (parte .2): pela regra 4 (mostra em alguma parte = sem B-roll) não há B-roll, mesmo sem o pote em 'esse produto aqui' do corpo.",
   "CTA gravado diferente da copy: 'Já deixei o link do potinho aqui embaixo para você. Aproveita, clica no link agora e garante o seu.' (a copy tem 'no carrinho aqui abaixo. Se ele estiver aparecendo pra você, deu sorte, viu? É só apertar, garantir o seu e começar a cuidar de você.'): usado como gravado.",
-  "Roupa (itens 3 e 4 da criadora): gancho com roupa normal (verde), corpo e CTA de camisa branca social com óculos: gravado como pede, nada a editar."
+  "Roupa (itens 3 e 4 da criadora): gancho com roupa normal (verde), corpo e CTA de camisa branca social com óculos: gravado como pede, nada a editar.",
+  "Retemporizado pela energia (só tempos, palavras iguais): 'Bom, muita gente' 12,04/12,78/13,10 s (o Whisper punha 'Bom,' em 8,09 s, no silêncio de -77 dB do início da parte .1, 7,6-11,55 s; 11,58-11,94 é respiração a -40/-47 dB); 'Como' 20,84 s (whisper-janela: 20,87); 'E é exatamente' 76,04/76,10/76,60 s. manter [75,78-76,62]: o corte de pausas comia o fim de 'corpo.' e o 'E é' baixo (-14/-17 dB entre trechos de -35/-44 dB)."
  ],
  "_pendenciasUsuario": [
   {
@@ -26,5 +27,10 @@
    "bloqueia": false
   }
  ],
- "manter": []
+ "manter": [
+  [
+   75.78,
+   76.62
+  ]
+ ]
 }
