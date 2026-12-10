@@ -8,7 +8,8 @@
     "Caixas = tamanho da ref escalado x1,875. Fotos 3 (ombro) e 4 (barriga) na posição exata da ref. Foto 1 (calcinha) subida/encostada à direita de [474,83] para [497,10] e foto 2 (olheira) de [71,285] para [10,285], mesmo tamanho, porque nas posições da ref tampavam a testa/óculos da Larissa (ela está de corpo inteiro e com o rosto no alto do quadro no gancho).",
     "'ficar por 3 segundos': cada foto fica a frase dela (a 1,1x ~2,0/1,9/2,3/2,3 s no final), como na ref e como o usuário decidiu em 05/12 (li-0412-01: 'fotos do gancho ficam junto de cada frase, como na ref, não 3 s cada').",
     "Produto 'sem fundo': ela não mostra o frasco em nenhum quadro (folha do bruto e quadros 34-40 s e 92-99 s). O montar-ads achata PNG transparente, então o final do montar vai para out/la-0412-ad01-final-base.mp4 e o frasco recortado (covitta-magnesio-sem-fundo.png do le-0212-ad01, da foto .painel/mcf/ref/covitta-magnesio.jpg) é sobreposto com alfa por out/la-0412-ad01-sobrepor.py em 'isso aqui, ó, o Magnésio 3 em 1 da Covitta ... rotina' e do CTA ao fim, caixa no canto de cima à direita.",
-    "Ela aponta (caneta azul no gancho e dedo depois), apesar do pedido 'não é para apontar': gravação, sem como corrigir na edição."
+    "Ela aponta (caneta azul no gancho e dedo depois), apesar do pedido 'não é para apontar': gravação, sem como corrigir na edição.",
+    "manter nos sibilantes (S/F, energia acima de 4 kHz) que o corte de pausas comia: sopro de 'Sua' 10,8; 33,72-33,86; 64,78-64,86; fim de 'diferentes' 70,40-70,53; 79,86-79,97, 85,06-85,20 e 89,53-89,70 (lacunas de 0,07-0,14 s inteiras de sibilante no meio da frase, ex.: 'super especial'); 'Se o link' 91,50-91,64."
   ],
   "_pendenciasUsuario": [
     {
@@ -26,14 +27,89 @@
   "estiloLegenda": "vermelho",
   "cortar": [],
   "manter": [
-    [10.8, 11.1]
+    [
+      10.8,
+      11.1
+    ],
+    [
+      33.72,
+      33.86
+    ],
+    [
+      64.78,
+      64.86
+    ],
+    [
+      70.4,
+      70.53
+    ],
+    [
+      79.86,
+      79.97
+    ],
+    [
+      85.06,
+      85.2
+    ],
+    [
+      89.53,
+      89.7
+    ],
+    [
+      91.5,
+      91.64
+    ]
   ],
   "split": [],
   "fotos": [
-    {"de": 0, "ate": 2.55, "img": "public/projetos/la-0412-ad01/foto1-calcinha.png", "modo": "canto", "box": [497, 10, 583, 364]},
-    {"de": 2.55, "ate": 4.7, "img": "public/projetos/la-0412-ad01/foto2-olheira.png", "modo": "canto", "box": [10, 285, 426, 309]},
-    {"de": 4.7, "ate": 7.25, "img": "public/projetos/la-0412-ad01/foto3-ombro.png", "modo": "canto", "box": [561, 1238, 446, 351]},
-    {"de": 7.25, "ate": 9.9, "img": "public/projetos/la-0412-ad01/foto4-barriga.png", "modo": "canto", "box": [128, 1095, 381, 377]}
+    {
+      "de": 0,
+      "ate": 2.55,
+      "img": "public/projetos/la-0412-ad01/foto1-calcinha.png",
+      "modo": "canto",
+      "box": [
+        497,
+        10,
+        583,
+        364
+      ]
+    },
+    {
+      "de": 2.55,
+      "ate": 4.7,
+      "img": "public/projetos/la-0412-ad01/foto2-olheira.png",
+      "modo": "canto",
+      "box": [
+        10,
+        285,
+        426,
+        309
+      ]
+    },
+    {
+      "de": 4.7,
+      "ate": 7.25,
+      "img": "public/projetos/la-0412-ad01/foto3-ombro.png",
+      "modo": "canto",
+      "box": [
+        561,
+        1238,
+        446,
+        351
+      ]
+    },
+    {
+      "de": 7.25,
+      "ate": 9.9,
+      "img": "public/projetos/la-0412-ad01/foto4-barriga.png",
+      "modo": "canto",
+      "box": [
+        128,
+        1095,
+        381,
+        377
+      ]
+    }
   ],
   "produto": []
 }
