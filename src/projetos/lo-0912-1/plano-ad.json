@@ -5,7 +5,7 @@
  "fotos": [
   {
    "de": 0,
-   "ate": 3.3,
+   "ate": 4.18,
    "img": "public/projetos/lo-0912-1/headline.png",
    "modo": "canto",
    "box": [
@@ -92,7 +92,9 @@
   "Pausas gravadas mantidas (ela aponta pra cima, pedido do roteiro): 2,45-4,35 s (foto 1 + ronco) e 6,75-8,6 s (foto 2); o resto da pausa 8,6-10,95 s cortado para a foto 2 ficar no máximo 3 s.",
   "Ronco: recorte da ref 1,5-4,6 s no stem no_vocals do demucs; sem energia acima de 1 kHz (voz 0-4%); o whisper-cli 'ouve' 'A CIDADE NO BRASIL' em caixa alta = alucinação em ruído grave (o stem vocals no mesmo trecho diz 'E as suas camisetas', que não aparece no no_vocals). Volume 0,25 na pausa e 0,12 por baixo de 'E as suas camisetas' (o recorte do ronco mede -12,2 LUFS contra -23,8 da voz no bruto; com 1,0 o ronco saía 7,5 LU acima da voz), 3 s no total.",
   "'72-80 s: me ajudou de verdade / Ele me ajudou a colocar o intestino' e '115-123 s: aqui embaixo / link aqui embaixo' são frases da copy (paralelas), não regravação.",
-  "Transcrição: 'monjaurinho' -> 'Mounjarinho' e 'epicílio' -> 'Psyllium' (Whisper)."
+  "Transcrição: 'monjaurinho' -> 'Mounjarinho' e 'epicílio' -> 'Psyllium' (Whisper).",
+  "Headline 0-4,18 s do bruto = 0-3,0 s no final (o montar tira 0,88 s de silêncio do começo e acelera 1,1x); foto 1 = 1,4-4,5 s do final (3,0 s), foto 2 = 4,5-7,0 s (2,5 s), ronco 1,4-4,4 s.",
+  "Transcrição retemporizada (out/lo-0912-1-encaixar.py): o Whisper adiantava as frases até 0,9 s e punha palavras nas pausas; cada frase foi encaixada no trecho de fala medido pela energia (silencios.json). Os avisos de sincronia que sobram (4,6-8,4 s) são do Whisper do portão esticando palavras nas pausas mantidas: a energia do final mostra a pausa 5,4-7,25 s e 'Você' começando em 7,3 s, igual à legenda."
  ],
  "_pendenciasUsuario": []
 }
