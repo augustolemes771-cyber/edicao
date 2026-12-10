@@ -10,6 +10,9 @@
   "Repetições do ads-literal (3,47-9,51 s 'toda hora... toda hora', 10,54-12,85 s 'nem bom de... nem bom de', 54,83-60,64 s 'promoção... promoção') são frases da copy; transcrição lida inteira: uma tomada só, sem frase recomeçada.",
   "Grafia na transcrição (original em transcricao-orig.json, nada apagado): 'tabarra' -> 'tabarreta' (como na copy), 'escoopos' -> 'scoops'.",
   "Headline com emoji colorido entra por sobreposição com alfa DEPOIS do render do montar-ads (o montar-ads não desenha emoji colorido; precedente lo-0212-7): out/li-0512-06-sobrepor.py, base out/li-0512-06-final-base.mp4.",
+  "Headline no CENTRO exato da tela (centro y 960, x centralizado, Segoe UI Semibold 60 px branca com contorno escuro, emoji 💫 colorido), do início ao fim, em 1 linha = ficha. Na ref o texto fica na linha do meio do quadro cruzando o rosto do rapaz; aqui cruza o nariz da Livia (olhos e boca livres). Escolhido o centro literal pedido pelo EDITOR; alternativa seria acima da cabeça (teto livre até y ~550).",
+  "Retemporizados pela energia + whisper-janela (nada apagado): 'Eu sempre fui a falsa magra' (Whisper punha 'sempre fui a' na pausa 21,9-23,1 s; voz em 23,15 s), 'que é a creatina' (37,72 s), 'E como eu não posso acordar' (pausa 43,7-44,05 s; voz em 44,08 s), 'Vou deixar o link' (60,45 s); fins de 'gostei.', 'acordar', 'promoção.' para não sobrepor. O --relatorio lista essas pausas como 'cortes de tomada' por comparar com transcricao-orig.json: são só pausas.",
+  "Ângulo: ela gravou de baixo para cima como a ref pede (item 2 cumprido pela criadora).",
   "Produto: ela segura e mostra o pote da Creatina 3 em 1 Soufit (rótulo 'creatina 3em1' visível) de ~25 s até o fim do bruto -> sem B-roll (regra 4)."
  ],
  "_pendenciasUsuario": []
