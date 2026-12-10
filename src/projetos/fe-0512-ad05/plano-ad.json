@@ -1,0 +1,19 @@
+{
+ "_roteiro": "Fernanda: 05/12 AD05 - Mounjarin Psyllium (não mostra o produto: nenhum pote nos quadros do bruto, conferido a 1 q/s de 0 a 50 s -> B-roll do produto SEM FUNDO flutuando no canto de cima à direita, sem tela dividida, em 'porque eu comprei esse Mounjarin e eu acabei com o pote e já pedi outro... porque eu gostei demais' e do CTA 'É só apertar no link' até o fim); headline '💫 PAGUEI MINHA LÍNGUA 💫' em 1 linha, bem no centro da tela (y 960), do início ao fim, texto branco com contorno fino escuro e sombra leve como a ref ssstik.io_1796325227012 (sobreposta com alfa depois do render: out/fe-0512-ad05-sobrepor.py); legenda padrão vermelho (o roteiro não pede 'sem legenda'); seta do CTA até o fim.",
+ "_copy": "Sabe essas propagandas de TikTok Shop que aparecem toda hora?\u000b Pois é, aí você fala, nossa, deve ser mó golpe, porque toda hora alguém posta e isso não deve ser bom pro intestino, nem bom de engolir, nem bom de nada. Paguei minha língua, comprei esse MOUNJARIN e acabei com o pote e pedi outro porque eu gostei. Simplesmente estou fazendo a minha rotina de todo dia, que eu faço todo dia de manhã.\u000b Tomo as minhas cápsulas do MOUNJARIN, que é de psyllium, uma fibra de origem vegetal.\u000b E como eu não posso acordar e já tomar o café, que é esse meu cafezinho, então eu tomo primeiro o MOUNJARIN e depois eu tomo o café.\u000b E tava na promoção, eu comprei por uma fração do preço. Não sei se ainda tá nessa promoção.\u000b Só apertar aqui no link abaixo e pegar o seu.",
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "cortar": [],
+ "manter": [],
+ "fotos": [],
+ "produto": [],
+ "split": [],
+ "_avisos": [
+  "Repetições do ads-literal (2,88-8,46 s 'toda hora... toda hora'; 9,60-11,75 s 'nem bom pra engolir, nem bom pra nada'; 14,80-20,33 s, 29,91-36,73 s e 37,08-42,52 s, pares de palavras comuns 'porque eu', 'que é de', 'eu tomo') são da copy: transcrição contínua de uma tomada só, sem recomeço nem frase repetida; nada cortado.",
+  "Whisper: 'psílio' -> 'psyllium' no transcricao.json (original em transcricao-orig.json). Sugestão para o nomes.json: {re: \b[Pp]s[ií]lio\b, por: psyllium}.",
+  "Headline e produto sem fundo entram por sobreposição com alfa DEPOIS do render do montar-ads (PNG transparente com emoji colorido não passa pelo montar-ads; regra 04/12, precedentes lo-0212-7, fe-0412-ad07, v0512-ad05). Script: out/fe-0512-ad05-sobrepor.py; base em out/fe-0512-ad05-final-base.mp4.",
+  "Headline '💫 PAGUEI MINHA LÍNGUA 💫' em 1 linha (= ficha), do início ao fim, bem no centro da tela (centro em y 960, como na ref), Segoe UI Semibold 70 px branca com contorno fino escuro e sombra leve, emoji colorido. Como na ref (onde cai na testa/olhos do rapaz), no centro ela passa sobre o rosto da Fernanda: pedido literal do roteiro (mesma decisão do fe-0412-ad07, mesma criadora).",
+  "Produto 'sem fundo': ela NÃO mostra o produto. Pote do Mounjarin Psyllium etron (.painel/mcf/ref/mounjarin-psyllium.webp) recortado do fundo branco, flutuando no canto de cima à direita."
+ ],
+ "_pendenciasUsuario": []
+}
