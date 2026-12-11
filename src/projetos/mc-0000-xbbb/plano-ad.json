@@ -1,0 +1,16 @@
+{
+  "_roteiro": "Maria Clara: Serum PDRN e GHK-cu (Conta 01). Sem roteiro, story espontâneo, pedido do usuário 11/12: edição simples com legenda simples. A ficha ficha-mc-0000-xbbb.txt casou com o roteiro errado (AD 06 Creatina Soufit, casamento 0,01) e foi ignorada. Mostra os frascos (GHK-Cu 1-3 s, PDRN 30-38 s): sem B-roll. O vídeo é só música (ela dubla a letra), sem fala.",
+  "_copy": "",
+  "_avisos": [
+    "Sem fala: o áudio é só a música 'Essa menina solta / Vai ter que superar' (mono, exportado pelo editor do TikTok, TEEditor). whisper-janela no bruto 0-60 s ouve só a letra; no stem sem voz do demucs (no_vocals) ouve só alucinação ('A CIDADE NO BRASIL'). Sem legenda (semLegenda), _copy vazia.",
+    "Sem cortes: a música toca sem parar de 0 a 60 s e ela age o tempo todo (movimento médio 1,7-18,8 por 0,5 s, nenhum trecho parado); cortar picotaria a música. manter [[0, 60.014]] e semRegravacao (o refrão repetido da letra não é tomada errada).",
+    "Sem seta: ela não fala de link/carrinho/cupom (pedido do usuário: seta só nesse caso). seta = fim do bruto para o montar-ads não desenhar a seta; o portão acusa 'nenhum evento de seta' (reprova falsa, justificada).",
+    "Foto.jpg da pasta do Drive = foto dos dois frascos MS2 (PDRN Repair Serum e GHK-Cu Peptide Serum) na mão; não usada porque ela mostra os frascos no vídeo (regra 4)."
+  ],
+  "semRegravacao": true,
+  "manter": [[0, 60.014]],
+  "semLegenda": true,
+  "estiloLegenda": "vermelho",
+  "velocidade": 1.1,
+  "seta": 60.014
+}
