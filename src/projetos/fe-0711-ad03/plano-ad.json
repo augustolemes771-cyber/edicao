@@ -7,7 +7,9 @@
   "transcricao.json retemporizado (tempos, sem apagar palavra; original em transcricao-orig.json) em 32-34, 40,7-42,7, 48,7-50,2, 58-59,8 e 68,9-71,1 s pela energia + whisper-janela: o Whisper estava 0,3-0,6 s adiantado e o --so-cortes listava 7 'palavras mantidas sem áudio' (super, além, que, eu, que, o, e). O áudio nunca foi cortado (o corte de pausas segue o silencios.json); só a legenda (desligada) usava esses tempos.",
   "Sem B-roll: a coluna EDITOR não pede B-roll e ela mostra o copo do Blessy pronto o vídeo todo (mesma decisão do lo-0612-1 e do v0712-ad03, mesmo AD)."
  ],
- "_pendenciasUsuario": [],
+ "_pendenciasUsuario": [
+  {"tipo": "copy-nao-gravada", "pediu": "'...não dava para resolver com frutas e chia, você é assim também? Bom, isso mudou...'", "temos": "ela falou com outras palavras: 'E parece que nada resolvia, sabe? Assim, chia, fruta, não tava funcionando nada. Aí, isso mudou...'; a pergunta 'você é assim também?' e o 'Bom,' não foram gravados", "fez": "mantida a fala como gravada (o sentido da copy está lá)", "pergunta": "Pode ficar assim sem a pergunta 'você é assim também?'? [pode ficar] [pedir regravação à Fernanda]", "bloqueia": false}
+ ],
  "semLegenda": true,
  "headline": null,
  "cortar": [[0.0, 0.32]],
