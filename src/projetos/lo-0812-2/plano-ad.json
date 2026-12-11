@@ -1,8 +1,8 @@
 {
- "_roteiro": "Lorena: 08/12 AD 02 - Magnésio Active (Revita) (NÃO mostra o produto: B-roll em TELA DIVIDIDA, foto magnesio-active7.jpg modo topo, na frase 'O magnésio Active reúne sete formas...' e do CTA 'é só apertar o link' ao fim; reedição 08/12 com a foto enviada pelo usuário); legenda formato da ref tt 7658629602050411793 = estiloLegenda pop (uma palavra por vez, pombinha); 3 fotos (Capturas 223158, 223245, 223217, na ordem do roteiro) no tamanho/proporção original (2x exato, sem distorcer), modo canto centralizado na parte de cima, 3,0 s cada no final, nos 3 'assim' em que ela aponta pra cima (NÃO é tela dividida); seta laranja do CTA até o fim; sem headline",
+ "_roteiro": "Lorena: 08/12 AD 02 - Magnésio Active (Revita) (NÃO mostra o produto: B-roll em TELA DIVIDIDA, foto magnesio-active7.jpg modo topo, na frase 'O magnésio Active reúne sete formas...' e do CTA 'é só apertar o link' ao fim; reedição 08/12 com a foto enviada pelo usuário); legenda formato da ref tt 7658629602050411793 = estiloLegenda pop (uma palavra por vez, pombinha); 3 fotos (Capturas 223158, 223245, 223217, na ordem do roteiro) no tamanho/proporção original (2x exato, sem distorcer), modo canto centralizado na parte de cima, nos 3 'assim' em que ela aponta pra cima (NÃO é tela dividida); REEDIÇÃO 11/12 (pedido 'início muito lento', mesma solução do lo-0812-3 em 08/12): fotos dinâmicas, uma emendada na outra (cada uma entra no gesto/palavra e sai quando entra a próxima), 30% maiores, sem os 'manter' das pausas mudas; seta laranja do CTA até o fim; sem headline",
  "_copy": "Só fica nesse vídeo se Se você tá assim assim ou assim Você precisa saber da polêmica que a indústria prefere esconder.\u000b Tem uma fórmula de magnésio explodindo na gringa, mas aqui no Brasil quase ninguém fala sobre ela.\u000b Olha só essas 4 coisas que aconteceram comigo depois que eu comecei a usar. Primeiro, minha rotina começou a render diferente, tipo se o meu corpo tivesse subido de nível. Aquele cansaço que bate no meio da tarde e ninguém fala, foi ficando pra trás.\u000b Segundo, a sensação de fadiga no fim do dia foi diminuindo. Aquele corpo pesado que chega do nada, no trabalho, no trânsito, na hora de fazer o que precisa? Foi amenizando.\u000b Terceiro, minha disposição passou a aparecer de forma mais natural, meus músculos passaram a responder melhor ao esforço do dia a dia e até a cabeça foi ficando mais leve. Sabe aquele peso, aquele desânimo do nada? Foi diminuindo. E quarto, que é o último mas não menos importante: o Magnésio Active reúne 7 formas de magnésio numa fórmula só: dimalato, bisglicinato, citrato, taurato, treonato, quelato e óxido. É uma suplementação muito mais completa que um magnésio comum, com uma fórmula pensada pra ter alta absorção.\u000b E ainda tem o magnésio que contribui pro metabolismo energético, pro funcionamento do sistema nervoso e pra manutenção dos ossos e dentes.\u000b Ou seja, um apoio da cabeça aos pés. Olha só, se você fosse comprar cada forma de magnésio separada, dimalato, bisglicinato, citrato, taurato, treonato e quelato, ia sair bem mais caro. Eu não pago isso nunca. Eu sempre compro aqui na loja oficial. \u000bE atenção, só quem ficou até o final do vídeo vai aproveitar uma super campanha de desconto. É só apertar o link aqui abaixo, ó, que vai aparecer aqui embaixo.\u000b Se aparecer para você, hein, porque o estoque acaba super rápido.",
  "_avisos": [
-  "REPETIÇÃO SUSPEITA 3.25-11.94 s ('assim, ou assim, ou assim') é a anáfora da copy: o detector de regravação cortava o 2º 'ou assim' (6.50-11.42) mesmo com manter -> semRegravacao: true e tomadas cortadas à mão (a única tomada errada é a de 53.45-64.55); manter [3.2, 15.0] deixa as pausas em que ela aponta pra cima inteiras para as fotos ficarem 3 s.",
+  "REPETIÇÃO SUSPEITA 3.25-11.94 s ('assim, ou assim, ou assim') é a anáfora da copy: o detector de regravação cortava o 2º 'ou assim' (6.50-11.42) mesmo com manter -> semRegravacao: true e tomadas cortadas à mão (a única tomada errada é a de 53.45-64.55); (reedição 11/12: o antigo manter [3.2, 15.0], que deixava as pausas mudas inteiras para as fotos ficarem 3 s, foi tirado).",
   "Tomada errada cortada [53.45, 64.55]: 'Aquele corpo pesado que chega do nada no trabalho, no trânsito, na hora de fazer, sabe o que precisa? Vou fazer de novo.' Fica a última tomada (64.6 s).",
   "'Aproveita.' solto depois de 'super rápido.' (164.45-165.2 s) não está na copy: cortado [164.3, 166.25]; 'rápido' termina em ~163.75 (energia).",
   "Fotos: só a borda/sobra de captura de tela (tarja preta de 1-7 px e restos de legenda na borda) foi aparada com crop; a imagem inteira aparece, ampliada 2x exata na mesma proporção (box com a mesma proporção do crop).",
@@ -10,7 +10,8 @@
   "Transcrição retemporizada no gancho (3-21.7 s): o Whisper espalhou 'ou', 'assim', 'você', 'precisa' pelas pausas em que ela aponta pra cima (a legenda mostrava 'você/precisa' durante a 3ª foto); tempos pela energia (assim 3.45, ou 6.50, assim 7.10, ou assim 11.42-12.15) e pelo whisper-janela 15.5-23 (você 17.72 ...).",
   "Início retemporizado pela energia: a fala começa em 0,80 s do bruto (Whisper punha 'Só' em 0,03, dentro do silêncio 0-0,8): Só 0.82, fica 1.05, nesse 1.39, vídeo 1.75, se 2.22, você 2.40, tá 2.85, assim 3.48.",
   "Reedição 08/12: a única mudança é o B-roll do produto (foto .painel/mcf/ref/magnesio-active7.jpg enviada pelo usuário, copiada para public/projetos/lo-0812-2/). A criadora não mostra o produto (folha do bruto a cada 5 s e 1 fps em 92-101 s e 142-164 s). Tela dividida modo topo em 94.86-100.54 ('O magnésio Active reúne sete formas de magnésio numa fórmula só') e do CTA 'Olha, é só apertar o link' (153.60) até o fim; resto do plano igual ao final aprovado (cópia em out/lo-0812-2-final-sem-produto.mp4).",
-  "Correção 08/12 (verificador): produto[0].de 94.86 -> 94.90 (editado 74.883 s, entre o último quadro de 'IMPORTANTE' 74.867 e o 'O' 74.90): a tela dividida e o 'O' na linha da divisão entram no mesmo quadro; antes o split entrava 1-2 quadros com 'IMPORTANTE' na altura de baixo, sobre a boca (laudo legenda_tampa_rosto 68.0 s). Gancho: 'ASSIM' NÃO fica na tela durante as pausas (legenda some 3.5-5.2, 6.8-9.6, 10.8-13.0 s do final, conferido com a energia); a reprova legenda-sincronia é do Whisper do rev, que espalha 'ou/assim/você/precisa' pelo silêncio em que ela aponta pra cima."
+  "Correção 08/12 (verificador): produto[0].de 94.86 -> 94.90 (editado 74.883 s, entre o último quadro de 'IMPORTANTE' 74.867 e o 'O' 74.90): a tela dividida e o 'O' na linha da divisão entram no mesmo quadro; antes o split entrava 1-2 quadros com 'IMPORTANTE' na altura de baixo, sobre a boca (laudo legenda_tampa_rosto 68.0 s). Gancho: 'ASSIM' NÃO fica na tela durante as pausas (legenda some 3.5-5.2, 6.8-9.6, 10.8-13.0 s do final, conferido com a energia); a reprova legenda-sincronia é do Whisper do rev, que espalha 'ou/assim/você/precisa' pelo silêncio em que ela aponta pra cima.",
+  "REEDIÇÃO 11/12: pedido 'início muito lento'. Causa (energia do bruto + quadros do final): manter [3.2, 15.0] segurava 3 pausas mudas (4,1-6,45, 6,7-7,08, 7,8-11,35 e 12,2-15,0 s do bruto, -54 a -64 dB) só para cada foto ficar 3 s; o gancho 'Só fica ... esconder' durava ~15,9 s no final. Tirado o manter (as pausas saem pelo silêncio, ninguém fala nelas). Fotos encadeadas, troca no corte em que ela já aparece apontando (quadros 10/s do bruto): foto1 3,40 (dedo erguido, 'assim' 3,48) até 6,68 (fim do trecho 'ou' [6,45-6,683]; no 'ou' o dedo ainda é o do 1º gesto); foto2 6,68-7,812 (trecho 'assim' [7,083-7,817], dedo do outro lado já erguido em 7,0); foto3 7,812-12,27 (trecho 'ou assim' [11,35-12,283], dedo erguido desde 11,2). Boxes 1,3x das anteriores na mesma proporção (801x473, 785x460, 772x455), centradas, topo y 170. Plano anterior em src/projetos/lo-0812-2/plano-ad-antes-reed1112.json; final anterior em out/lo-0812-2-final-antes-reed1112.mp4."
  ],
  "_pendenciasUsuario": [],
  "headline": null,
@@ -35,41 +36,41 @@
  "fotos": [
   {
    "img": "public/projetos/lo-0812-2/foto1.png",
-   "de": 3.45,
-   "ate": 6.75,
+   "de": 3.4,
+   "ate": 6.68,
    "modo": "canto",
    "crop": "308:182:0:7",
    "box": [
-    232,
+    140,
     170,
-    616,
-    364
+    801,
+    473
    ]
   },
   {
    "img": "public/projetos/lo-0812-2/foto2.png",
-   "de": 7.1,
-   "ate": 10.4,
+   "de": 6.68,
+   "ate": 7.812,
    "modo": "canto",
    "crop": "302:177:0:0",
    "box": [
-    238,
+    148,
     170,
-    604,
-    354
+    785,
+    460
    ]
   },
   {
    "img": "public/projetos/lo-0812-2/foto3.png",
-   "de": 11.45,
-   "ate": 14.75,
+   "de": 7.812,
+   "ate": 12.27,
    "modo": "canto",
    "crop": "297:175:0:1",
    "box": [
-    243,
+    154,
     170,
-    594,
-    350
+    772,
+    455
    ]
   }
  ],
