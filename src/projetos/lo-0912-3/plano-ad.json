@@ -8,7 +8,7 @@
   "'Aproveita!' (123,1-124,35 s) depois de 'pegar o seu' é extra natural da criadora no CTA: mantido.",
   "Transcrição retemporizada (out/lo-0912-3-encaixar.py; original em transcricao-orig.json/transcricao-whisper.json): o Whisper adiantava o gancho até 2,4 s ('As suas camisetas' em 2,16 s com a voz em 4,55 s; 'Olha,' em 14,0 s com a voz em 16,33 s); gancho 0-19,6 s posto à mão pela energia e o resto encaixado nos trechos de fala do silencios.json. O Whisper com VAD também errava o gancho (descartado).",
   "'Gente,' (55,76-56,30 s, confiança 0,39) tirado da transcrição: alucinação na pausa 56,0-56,65 s (não está no literal.json, no Whisper com VAD nem no whisper-janela 52-58 s; energia a 1-6 dB do chão). Grafia: garcinha -> garcínia, fenogrego -> feno-grego, psyllium -> Psyllium.",
-  "Ronco: recorte da ref já validado em lo-0912-6 (2,1-3,8 s da ref, sem voz, repetido com cruzamentos até 3,3 s; cauda já mais baixa, ~-13 dB, por baixo de 'As suas camisetas'); volume 1 na pausa gravada.",
+  "Ronco: recorte da ref já validado em lo-0912-6 (2,1-3,8 s da ref, sem voz, repetido com cruzamentos até 3,3 s; cauda já mais baixa, ~-13 dB, por baixo de 'As suas camisetas'); volume 1 na pausa gravada; dur 3,3 s na linha editada antes do 1,1x = 3,0 s no final (o conferir-ad exige dur).,
   "Headline: caixa opaca (PNG RGB) gerada por out/lo-0912-3-headline.py, entra como foto modo canto; 0-4,1 s do bruto = 0-3,0 s do final.",
   "Produto sem fundo entra por sobreposição com alfa DEPOIS do render do montar-ads (o montar-ads achata PNG transparente; regra 04/12): out/lo-0912-3-sobrepor.py, base out/lo-0912-3-final-base.mp4."
  ],
@@ -21,10 +21,10 @@
  "fotos": [
   {"de": 0, "ate": 4.1, "img": "public/projetos/lo-0912-3/headline.png", "modo": "canto", "box": [72, 400, 935, 90]},
   {"de": 2.25, "ate": 5.55, "img": "public/projetos/lo-0912-3/foto1-intestino.png", "modo": "canto", "box": [50, 600, 340, 520]},
-  {"de": 5.6, "ate": 8.85, "img": "public/projetos/lo-0912-3/foto2-barriga.png", "modo": "canto", "box": [30, 560, 420, 514]}
+  {"de": 5.6, "ate": 8.85, "img": "public/projetos/lo-0912-3/foto2-barriga.png", "modo": "canto", "box": [20, 540, 460, 562]}
  ],
  "sons": [
-  {"de": 2.25, "ate": 5.55, "arquivo": "public/projetos/lo-0912-3/ronco-3s3.wav", "volume": 1.0}
+  {"de": 2.25, "dur": 3.3, "arquivo": "public/projetos/lo-0912-3/ronco-3s3.wav", "volume": 1.0}
  ],
  "manter": [[2.2, 4.6], [6.85, 8.9]],
  "cortar": []
