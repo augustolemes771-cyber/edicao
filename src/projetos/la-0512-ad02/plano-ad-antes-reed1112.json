@@ -1,0 +1,23 @@
+{
+ "_roteiro": "Larissa: 05/12 AD 02 - Complexo B Revita Beauty (NÃO mostra o produto: B-roll do produto SEM FUNDO .painel/mcf/ref/revita-complexo-b-sem-fundo.png sobreposto com alfa depois do montar-ads por out/la-0512-ad02-sobrepor.py, final-base -> final, canto de cima à direita, de 'esse produto aqui' (90,62 s do bruto) até o fim, como a ref ssstik.io_1796395335915 em que a apresentadora segura o pote dessa fala até o fim); legenda formato da captura (branca, borda preta, marcação vermelha = estiloLegenda vermelho); piii em 'perigoso'; seta do CTA até o fim; sem headline. Roupa: gancho com regata (roupa normal) e a partir de 'Bom, muita gente toma B12' jaleco branco (aspecto de especialista), como pedido para a criadora.",
+ "_copy": "Bom, hoje é meu quarto dia vitamina B12 e tome cuidado, ele é perigoso. Fica comigo que eu vou te explicar o que você precisa saber antes de começar a usar. Bom, muita gente toma B12 e fala que depois não vê efeito nenhum, e eu vou te explicar o porquê de uma forma bem direta. Como especialista, eu vejo que o problema não é tomar. A pessoa até vai na boa intenção, mas o problema é a absorção. A B12, a gente sabe, é essencial pra proteger os nossos nervos. Ela ajuda na memória, ajuda na disposição, na saúde do nosso cérebro. Por isso ela é tão procurada por quem sente aquele formigamento, aquele choquezinho nas mãos, aquela neuropatia. Só que o erro começa na forma da vitamina. Essas versões mais baratas normalmente estão na forma de cianocobalamina. Isso significa que o nosso corpo ainda precisa converter essa vitamina pra forma ativa. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. A B12 não trabalha sozinha. Ela depende de duas amigas, a B6 e a B9, pra funcionar de verdade no nosso corpo. E é exatamente por isso que muita gente toma, toma, toma e não sente diferença nenhuma. Mas agora vem a parte prática. Em vez de sair comprando tudo separado, que sai caríssimo, e virar um porta-comprimidos ambulante tomando várias cápsulas ao dia, esse produto aqui, o Complexo B Revita Beauty, me chamou muito a atenção. Esse aqui é um complexo B já completo. Ele tem a B12 na forma de metilcobalamina, a B9 na forma de metilfolato e a B6 junto. E ainda vem com as 8 vitaminas do complexo B numa cápsula só. Ou seja, você não precisa montar a fórmula sozinha. Já vem tudo junto, e as duas principais, a B12 e a B9, já vêm na forma ativa. Outra coisa que eu gosto na Revita Beauty é que a fórmula é bem estruturada e não contém glúten, diferente de muito produto genérico que a gente encontra por aí. É produto original, bem embalado e com pronta entrega. Já deixei o link aqui abaixo. É só apertar e pegar a sua.",
+ "_avisos": [
+  "ads-literal: 6 REPETIÇÕES SUSPEITAS. 5 são frases paralelas/anáfora da copy ('o problema... o problema', 'ajuda na memória, ajuda na', 'na forma da... na forma', 'Complexo B... Complexo B', 'na forma de... na forma'): ficam. A 6ª é tomada errada: 'Ou seja, você precisa...' (109,64-111,24 s do bruto, interrompida) e recomeço 'Ou seja, você não precisa montar a fórmula sozinha' em 112,90 s (energia + whisper-janela 112,6-116,5): cortar [109,30, 112,85].",
+  "Transcrição retemporizada (sem apagar palavras) de 'Ou seja, você não precisa montar a fórmula sozinha. Já vem tudo junto': o Whisper punha o recomeço em 111,36 s (dentro do silêncio depois da tomada errada); real 112,88-116,05 s pela energia e whisper-janela. Original em transcricao-orig.json.",
+  "piii: 'perigoso' medido pela energia do bruto ('cuidado,' até 4,90; pausa 4,92-5,22; 'ele é' 5,24-5,50; fechamento do 'p' 5,52-5,60; 'pe-ri-go-so' 5,62-6,18; silêncio 6,20-6,50; 'Fica' 6,52) e whisper-janela (5,18-6,40 = 'Ele é perigoso.', perigoso 5,49-6,20) = 5,53-6,21 s do bruto; mudosBruto + bipe 1 kHz 0,68 s (piii.wav do precedente fe-0512-ad02, mesmo roteiro). Legenda mantém a palavra escrita (o roteiro pede só o piii).",
+  "Produto: a criadora não mostra o Complexo B em nenhum quadro (folha a cada 3 s e folha a 2 fps de 90-98 s: em 'esse produto aqui, ó' só levanta o dedo): B-roll SEM FUNDO sobreposto depois do montar-ads (regra 04/12 do PNG transparente), de 'esse produto aqui' até o fim.",
+  "Render: montar-ads com --saida out/la-0512-ad02-final-base.mp4 e sobreposição do PNG por out/la-0512-ad02-sobrepor.py (pela fila) -> out/la-0512-ad02-final.mp4; remontar exige refazer a sobreposição."
+ ],
+ "_pendenciasUsuario": [],
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "cortar": [[109.30, 112.85]],
+ "manter": [[45.25, 45.70], [73.82, 74.18]],
+ "mudosBruto": [[5.53, 6.21]],
+ "sons": [
+  {"de": 5.53, "arquivo": "public/projetos/la-0512-ad02/piii.wav", "dur": 0.68, "volume": 1.0}
+ ],
+ "fotos": [],
+ "produto": []
+}
