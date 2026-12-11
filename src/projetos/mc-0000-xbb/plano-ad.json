@@ -16,6 +16,7 @@
  "seta": 61.12,
  "_avisos": [
   "Sem roteiro/copy: _copy = o próprio texto falado (transcrição das duas partes, sem 'Continuando.'), para o portão não acusar copy faltando.",
-  "Transcrição: 'O meu sabor favorito' retemporizado pela energia (voz volta em 34,35 s; o Whisper punha 'O meu' dentro da pausa 33,9-34,35 e a legenda perdia o 'meu'). 'Blessy' corrigido (Whisper escreve 'bless') em 8,15, 23,49 e 85,75 s."
+  "Transcrição: 'O meu sabor favorito' retemporizado pela energia (voz volta em 34,35 s; o Whisper punha 'O meu' dentro da pausa 33,9-34,35 e a legenda perdia o 'meu'). 'Blessy' corrigido (Whisper escreve 'bless') em 8,15, 23,49 e 85,75 s.",
+  "Transcrição retemporizada pela energia (banda de voz + razão >4,5 kHz, blocos de 25 ms) onde o Whisper estava atrasado para dentro da pausa e a legenda saía relâmpago: 'final. E aí,' (8,75-9,58 s) e 'desinchada ou sair, enfim, eu tomo.' (56,66-58,67 s; voz da parte 1 acaba em 58,67)."
  ]
 }
