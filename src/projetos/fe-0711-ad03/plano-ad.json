@@ -3,12 +3,14 @@
  "_copy": "É assim que eu vou ao banheiro todos os dias, tomando blessy pela manhã. Confesso que meu intestino sempre foi meio chatinho e que não dava para resolver com frutas e chia, você é assim também? Bom, isso mudou quando eu conheci esse Blessy aqui. Ela tem 23 ingredientes naturais, sem açúcar adicionado, é levinho, e conta até com fibras prebióticas pro seu intestino e antioxidantes pra cuidar de você por inteira, inclusive pele, cabelo e unha. É super leve e refrescante. Tem gosto daquele suco de abacaxi com hortelã geladinho que a gente ama. Além disso, quando eu acabo de sair de um treino pesado, toda suada, ou num dia de calorão, é ele que eu tomo. E o que eu gosto nesse é que ele não tem aquele gosto de mato que você imagina quando pensa em couve, gengibre, beterraba e matcha tudo junto. Fora que meu intestino ficou muito mais feliz depois que eu troquei shakes pelo blessy, porque ele auxilia a digestão e eu me sinto bem mais leve, sem aquela sensação de estufamento. E depois que famosas começaram a tomar também, ele começou a sair muito rápido das prateleiras tá saindo, e comprar pela internet está compensando muito mais do que comprar por fora. E ainda tá com desconto agora. Então, se você quiser pegar o seu, vou deixar o link aqui embaixo. Se eu fosse você, pegava enquanto ainda tá nessa promoção.",
  "_avisos": [
   "ads-literal: 1 REPETIÇÃO SUSPEITA 71,91-74,33 s ('muito mais rápido das prateleiras' / 'compensa muito mais'): whisper-janela 70-78 s confirma duas frases diferentes seguidas, sem regravação; nada cortado. 0 tomadas engolidas. Transcrição lida inteira: tomada única, nenhum corte de tomada.",
+  "Cortado 0-0,32 s do bruto: silêncio com um estalo de gelo (0,12 s); a voz começa em 0,35 s (energia). Sem isso o montar deixava um trecho de 0,27 s e um pulo logo no início.",
+  "transcricao.json retemporizado (tempos, sem apagar palavra; original em transcricao-orig.json) em 32-34, 40,7-42,7, 48,7-50,2, 58-59,8 e 68,9-71,1 s pela energia + whisper-janela: o Whisper estava 0,3-0,6 s adiantado e o --so-cortes listava 7 'palavras mantidas sem áudio' (super, além, que, eu, que, o, e). O áudio nunca foi cortado (o corte de pausas segue o silencios.json); só a legenda (desligada) usava esses tempos.",
   "Sem B-roll: a coluna EDITOR não pede B-roll e ela mostra o copo do Blessy pronto o vídeo todo (mesma decisão do lo-0612-1 e do v0712-ad03, mesmo AD)."
  ],
  "_pendenciasUsuario": [],
  "semLegenda": true,
  "headline": null,
- "cortar": [],
+ "cortar": [[0.0, 0.32]],
  "manter": [],
  "fotos": [],
  "produto": [],
