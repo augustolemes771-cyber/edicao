@@ -123,6 +123,14 @@ def probe(f, campos):
     return [kv.get(c, '') for c in campos.split(',')]
 
 
+def maior_buraco(f):
+    """Maior intervalo (s) entre quadros seguidos do vídeo, pelos tempos dos pacotes."""
+    r = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'packet=pts_time', '-of', 'csv=p=0', f],
+                       capture_output=True, text=True)
+    t = sorted(float(x.strip(',')) for x in r.stdout.split() if x.strip(',').replace('.', '', 1).isdigit())
+    return max((b - a for a, b in zip(t, t[1:])), default=0.0)
+
+
 def converter(p):
     d = f'public/projetos/{p}'; f = f'{d}/bruto.mov'
     if os.path.exists(f'{d}/.convertido'): return
@@ -136,6 +144,11 @@ def converter(p):
         # finais da Letícia e da Lívia (lotes 29/11). Aqui cada quadro ganha tempo igual (duração / nº de quadros) e nenhum se perde.
         n, dur = probe(f'{d}/bruto-original.mov', 'nb_frames,duration')[:2]
         passo = f'setpts=N*{float(dur) / int(n):.9f}/TB,' if n.isdigit() and int(n) > 0 and not ok else ''
+        # 11/12 (v0712-ad06, "áudio atrasado"): o celular parou a IMAGEM 5,7 s antes do fim e o som continuou. Espalhar os quadros
+        # pela duração atrasou a imagem até 4,6 s. Com buraco > 0,5 s entre quadros não é tempo tremido: fica o tempo real (fps=30).
+        if passo and maior_buraco(f'{d}/bruto-original.mov') > 0.5:
+            print(p, 'AVISO: buraco de imagem no original; convertido no tempo real (o trecho sem imagem fica parado)', flush=True)
+            passo = ''
         vf = passo + ('fps=30,zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p'
               if hdr else 'fps=30,format=yuv420p')
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{d}/bruto-original.mov', '-vf', vf, '-c:v', 'h264_nvenc', '-preset', 'p4', '-cq', '19',

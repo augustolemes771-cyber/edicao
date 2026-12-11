@@ -1,0 +1,5 @@
+# Pendências para o usuário — lote 1112
+
+- **Fernanda 07 11 AD03** (fe-0711-ad03) [copy-nao-gravada] pediu: '...não dava para resolver com frutas e chia, você é assim também? Bom, isso mudou...'; temos: ela falou com outras palavras: 'E parece que nada resolvia, sabe? Assim, chia, fruta, não tava funcionando nada. Aí, isso mudou...'; a pergunta 'você é assim também?' e o 'Bom,' não foram gravados; fez: mantida a fala como gravada (o sentido da copy está lá); PERGUNTA: Pode ficar assim sem a pergunta 'você é assim também?'? [pode ficar] [pedir regravação à Fernanda]
+- **Lorena 08.12 6** (lo-0812-6) [foto-criadora] pediu: Foto da creator com aspecto cansada (pode fazer na IA) por 3 segundos quando ela apontar pra cima; temos: nenhuma foto da Lorena na pasta dela no Drive; fez: foto tirada do próprio vídeo (quadro de 26 s) com aspecto cansado feito localmente (olheiras, pele opaca, lábios sem cor), sem IA para não trocar o rosto; PERGUNTA: A foto cansada tirada do próprio vídeo serve? [serve assim] [mandar uma foto dela para refazer]
+- **Maria Clara Blessy** (mc-0000-x) [nao-editado] PERGUNTA: não editado (sem plano-ad.json e sem final): ver o relatório do agente
