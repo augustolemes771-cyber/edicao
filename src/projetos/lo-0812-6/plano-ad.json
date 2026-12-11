@@ -1,0 +1,44 @@
+{
+ "_roteiro": "Lorena: 08/12 AD 06 - Rejuvex Ultra (NÃO mostra o produto em nenhum quadro: B-roll do pote em tela dividida, modo topo, em 'o meu potinho, o oitavo, já tá acabando', na 1ª menção 'Tudo mudou... Rejuvex Ultra... o primeiro que eu achei' e de 'Por isso que eu comprei o Rejuvex Ultra' até o fim); foto da Lorena 'cansada' pequena no canto de cima à direita por 3 s do final enquanto ela aponta pra cima no gancho, como na ref ssstik.io_1796739473610 (foto no alto à direita, sobre o dedo); piii em 'inflamado' (medido no bruto); sem headline (roteiro não pede); legenda vermelho; seta laranja do CTA até o fim",
+ "_copy": "Essa sou eu há uns 8 meses. Rosto, pescoço, colo, o tchauzinho do braço, as mãos, o bumbum, tudo despencou. Minha pele tava com aspecto de mexerica velha, o bigodinho chinês apareceu, o olho começou a cair e eu parecia mais velha do que eu sou. Entrei em desespero. Procurei uma médica e fiz uma bateria de exames. Vieram algumas constatações: meu corpo tava inflamado e a oxidação, o envelhecimento das células, tava em ritmo acelerado. Segundo ela, meu corpo tava querendo pular uns 28 anos pra frente, e eu ainda sou jovem O que a médica me sugeriu? Que eu começasse a tomar a tal da pílula que todo mundo tá falando, a pílula da beleza. Pois é, gente, comecei a usar. Claro que antes eu fiz minhas pesquisas, vi o que era fato, se funcionava mesmo, se não funcionava. E depois de 8 meses, o meu potinho, o oitavo, já tá acabando, o resultado tá aqui, ó, no meu rosto. Claro que eu continuo fazendo meu skincare, que eu sempre fiz, mas parecia que nem o meu skincare tava funcionando mais. Isso não é falta de cuidado, é falta de nutrição ultra concentrada, porque esses sinais não começam na superfície, começam de dentro das células. Tudo mudou depois que eu comecei a tomar o Rejuvex Ultra, que é a tal da pílula. E eu pesquisei, tá, gente? Não comprei o primeiro que eu achei. Ele vem com cinco ativos numa cápsula só: colágeno hidrolisado, ácido hialurônico, resveratrol, retinol e biotina. Se eu fosse comprar tudo separado, ia gastar muito mais e tomar cápsula o dia inteiro, por isso comprei esse Rejuvex Ultra. Eu vou deixar o link desse produto aqui no link abaixo. Foi assim que eu comprei. Aproveita que tá com preço especial e envio rápido. Link no carrinho.",
+ "_avisos": [
+  "ads-literal: REPETIÇÃO SUSPEITA 31,44-40,94 ('o meu corpo estava' x2), 71,15-75,01 ('meu skincare' x2), 77,68-79,32 ('é falta de' x2) e 112,91-120,64 ('eu comprei' x2) = frases paralelas da própria copy; gravação de uma tomada só (transcrição lida inteira, nenhuma frase dita 2x): nada cortado.",
+  "piii: 'inflamado' medido no bruto por energia em bandas (150-1500 / 1,5-4 / >4 kHz): '(es)ta' vogal 33,69-33,80, 'va' 33,80-33,87, 'in' nasal 33,88-33,98, 'f' fricativa 33,98-34,09, 'fla' 34,11-34,20, 'ma' 34,30-34,44, 'do' 34,52-34,62, vale 34,63-34,68, 'e a' 34,69-34,79, 'oxidação' 34,80+. mudosBruto 33,88-34,66 + piii.wav (1 kHz, 0,78 s, -19 dBFS). A transcricao.json do lote (inflamado 32,71-33,47) está ~1 s adiantada nesse trecho (silêncio medido 31,6-32,73): não foi usada para o mudo.",
+  "Foto 'cansada': não há foto da Lorena no Drive (ficha DIAGNÓSTICO: nenhuma imagem). Foto gerada do quadro real do bruto em 26 s (rosto de frente, boca fechada), crop 780x1040 (3:4 da caixa 330x440) e 'cansada' LOCAL sem IA (olheiras, pálpebra sombreada, lábios sem cor, saturação -20%, contraste -9%; receita de cansar-la-2611-ad06 adaptada em out/lo-0812-6-cansar.py, k=1,15): public/projetos/lo-0812-6/lorena-cansada.jpg. O roteiro diz 'pode fazer na IA', mas a regra de 03/12 proíbe SD (troca o rosto).",
+  "Foto no canto de CIMA à direita [710,120,330,440] e não no canto padrão da esquerda: na ref a foto fica no alto à direita, logo acima do dedo apontado, e a Lorena aponta para o alto à direita da tela.",
+  "Produto: a criadora não mostra o Rejuvex em nenhum quadro (folha do bruto a cada 3 s): B-roll .painel/mcf/ref/rejuvex-ultra.png (fundo branco) em tela dividida (roteiro: 'coloca um B-rol do produto aqui, tela dividida'). 3 entradas: 'o meu potinho, o oitavo' (onde a criadora da ref mostra o pote), 1ª menção do nome e CTA até o fim."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "foto-criadora",
+   "pediu": "Foto da creator com aspecto cansada (pode fazer na IA) por 3 segundos quando ela apontar pra cima",
+   "temos": "nenhuma foto da Lorena na pasta dela no Drive",
+   "fez": "foto tirada do próprio vídeo (quadro de 26 s) com aspecto cansado feito localmente (olheiras, pele opaca, lábios sem cor), sem IA para não trocar o rosto",
+   "pergunta": "A foto cansada tirada do próprio vídeo serve? [serve assim] [mandar uma foto dela para refazer]",
+   "bloqueia": false
+  }
+ ],
+ "fotos": [
+  {
+   "de": 0.0,
+   "ate": 5.3,
+   "img": "public/projetos/lo-0812-6/lorena-cansada.jpg",
+   "modo": "canto",
+   "box": [710, 120, 330, 440]
+  }
+ ],
+ "produto": [
+  {"de": 62.0, "ate": 67.1, "img": "public/projetos/lo-0812-6/rejuvex-ultra.png", "modo": "topo"},
+  {"de": 85.9, "ate": 95.6, "img": "public/projetos/lo-0812-6/rejuvex-ultra.png", "modo": "topo"},
+  {"de": 112.3, "ate": 128.76, "img": "public/projetos/lo-0812-6/rejuvex-ultra.png", "modo": "topo"}
+ ],
+ "split": [],
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "cortar": [],
+ "mudosBruto": [[33.88, 34.66]],
+ "sons": [
+  {"de": 33.88, "arquivo": "public/projetos/lo-0812-6/piii.wav", "dur": 0.78, "volume": 1.0}
+ ]
+}

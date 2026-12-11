@@ -1,0 +1,34 @@
+{
+ "_roteiro": "Fernanda: 07/11 (subiu 10/12) AD05 = AD 05 - Super Fibras Soufit (mostra: sem B-roll; o pote Super Fibras aparece desde 'Então essa é a Super Fibras da Soufit' e de novo no fim/CTA); headline 'P@nça de baiacu 🐡🐡🐡' / 'NUNCA MAIS' em 2 linhas, centralizada, logo abaixo do rosto (como na ref, que a põe no corpo abaixo do rosto), tipografia da captura (branca, contorno/sombra escura, estilo TikTok), do início ao fim; piii em 'inchada'; legenda padrão vermelho; seta do CTA até o fim.",
+ "_copy": "Copy: Eu não sei vocês, mas baiacu esse final de ano... Ahn, ahn, ahn, ahn! Não sei se você sofre disso também, amiga. Mas assim, eu até acordo com a barriguinha ok. Mas eu como uma coisa diferente, e aí já vira um baiacu. Eu fico muito inchada, principalmente com glúten. Então essa é a Super Fibras da Soufit, e ela é sem glúten, tá? Tem tudo quanto é tipo de fibra aqui dentro, minha filha. Tem psyllium, tem inulina e ainda vem com magnésio, L-glutamina e cúrcuma. Ela entra na minha rotina do dia a dia, e principalmente pra quem é constipado, ter a fibra do dia a dia faz toda a diferença. Então, meu amor, isso aqui, ó, nas viagens de fim de ano, como é prático, né, que você só mistura 1 dosador com água. Vai ser meu melhor amigo. E é difícil confiar nessas coisas da internet, então eu fiquei meio receosa quando eu peguei pra mim. Mas eles têm uma política de devolução que se você não tiver os resultados que você espera, enfim... Porque eles se garantem, entendeu? Você podia devolver. Mas óbvio que eu não quis devolver. Inclusive, eu tô aproveitando promoção que tá tendo agora pra repor o meu estoque daqui pro fim do ano, tá? E aproveita agora que ela tá com promoção, porque eu nunca vi por esse preço, sério. Essa aqui vai ser nossa melhor amiga nas viagens. Aperte no link abaixo e pegue o seu.",
+ "estiloLegenda": "vermelho",
+ "legendaY": 1620,
+ "headline": null,
+ "cortar": [],
+ "manter": [
+  [3.85, 5.45]
+ ],
+ "mudosBruto": [
+  [16.66, 17.30]
+ ],
+ "sons": [
+  {
+   "de": 16.66,
+   "arquivo": "public/projetos/fe-0711-ad05/piii.wav",
+   "dur": 0.64,
+   "volume": 1.0
+  }
+ ],
+ "produto": [],
+ "_avisos": [
+  "Sem tomada errada: as 4 REPETIÇÕES SUSPEITAS do ads-literal (0,48-5,13 'eu não sei... eu não sei'; 33,86-37,88 'dia a dia... dia a dia'; 40,27-47,76 'isso aqui... isso aqui'; 59,45-65,16 'você não tiver... você não vai') são frases da própria copy, conferidas com whisper-janela: nada cortado.",
+  "Gancho 'Ahn, ahn, ahn, ahn!' da copy: a Fernanda faz o 'não-não' com o dedo e murmúrios baixos (3,9-5,45 s, -32 a -36 dB contra -22 dB da fala); o corte de pausas tiraria o gesto, então manter [3,85, 5,45]. 'Amiga, eu não sei se você também sofre disso, mas assim, ó' estava com o tempo adiantado ~1,4 s (caía no gesto): retemporizado pelo whisper-janela 5,3-8,0 e pela energia.",
+  "piii: 'inchada' medido pela energia (150-1500 Hz + sibilante 4-8 kHz: 'muito' acaba em 16,60, 'in' 16,70, 'ch' 16,92-17,10, 'a' até 17,25) e whisper-janela (15,2-16,66 acaba em 'muito'; 17,30-19,0 começa em 'Assim') = 16,66-17,30 s do bruto; mudosBruto + bipe 1 kHz 0,64 s (piii.wav do lo-0612-3). Na legenda sai 'inch@da' (mesmo recurso do 'P@nça' da headline).",
+  "Produto: a Fernanda mostra o pote Super Fibras (folha out/fe-0711-ad05-folha.jpg, de ~21 s em diante e no fim): sem B-roll (regra 4).",
+  "Headline com emoji colorido entra por sobreposição com alfa DEPOIS do render (o montar-ads não desenha emoji colorido; precedentes lo-0612-3 com a mesma ref e headline, lo-0212-7): out/fe-0711-ad05-sobrepor.py, base out/fe-0711-ad05-final-base.mp4.",
+  "Altura da headline: 'no centro do vídeo' (y 960) cai na boca/queixo da Fernanda (queixo medido 805-1341); na ref a headline fica no corpo, abaixo do rosto. Centro horizontal, logo abaixo do queixo mais baixo (centro y 1440) e a legenda desce para y 1620 (legendaY) para não cruzar a headline.",
+  "CTA (de 'Então, aperta aqui no link' ao fim): a seta (x 150-330, y 1430-1690) cobriria a legenda a y 1620 e a headline; nesse trecho o final usa uma 2a base com a legenda na altura padrão (plano-cta.json = este plano sem legendaY; out/fe-0711-ad05-final-baseB.mp4) e a headline vai, menor (largura 700), para a direita da seta.",
+  "Transcrição: só retemporizados 'Amiga ... mas assim, ó, eu até' (gancho), 'fico muito inchada, assim, ó' (piii) e 'rebou' -> 'repor' (Whisper); nada apagado (original em transcricao-orig.json)."
+ ],
+ "_pendenciasUsuario": []
+}
