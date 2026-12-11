@@ -6,6 +6,10 @@
  "cortar": [],
  "manter": [
   [
+   0.55,
+   0.75
+  ],
+  [
    3.85,
    5.45
   ]
@@ -34,7 +38,8 @@
   "Headline com emoji colorido entra por sobreposição com alfa DEPOIS do render (o montar-ads não desenha emoji colorido; precedentes lo-0612-3 com a mesma ref e headline, lo-0212-7): out/fe-0711-ad05-sobrepor.py, base out/fe-0711-ad05-final-base.mp4.",
   "Altura da headline: 'no centro do vídeo' (y 960) cai na boca/queixo da Fernanda (queixo medido 805-1341); na ref a headline fica no corpo, abaixo do rosto. Centro horizontal, logo abaixo do queixo mais baixo (centro y 1440) e a legenda desce para y 1620 (legendaY) para não cruzar a headline.",
   "CTA (de 'Então, aperta aqui no link' ao fim): a seta (x 150-330, y 1430-1690) cobriria a legenda a y 1620 e a headline; nesse trecho o final usa uma 2a base com a legenda na altura padrão (plano-cta.json = este plano sem legendaY; out/fe-0711-ad05-final-baseB.mp4) e a headline vai, menor (largura 700), para a direita da seta.",
-  "Transcrição: só retemporizados 'Amiga ... mas assim, ó, eu até' (gancho), 'fico muito inchada, assim, ó' (piii) e 'rebou' -> 'repor' (Whisper); nada apagado (original em transcricao-orig.json)."
+  "Transcrição: só retemporizados pela energia/silencios.json + whisper-janela 'Eu não sei' (0,75 s), 'Amiga ... mas assim, ó, eu até' (gancho), 'fico muito inchada, assim, ó' (piii), 'Então,' (20,2 s, caía no silêncio), 'Gente eu sei que é muito difícil confiar nessas coisas de internet' (50,24 s, caía no silêncio), 'Ó, e aproveita agora' (73,48 s) e o CTA 'Então, aperta aqui no link aqui embaixo e já pega o seu' (82,02-84,35 s; voz acaba em 84,35); 'rebou' -> 'repor' (Whisper); vírgula de 'Gente,' (50,24) tirada para o grupo 'EU SEI QUE' não piscar 0,22 s. Nada apagado (original em transcricao-orig.json). Retemporização em lote pelo whisper-janela testada e descartada (o rev do portão discordou em 'é a super fibras da Soufit': voltou ao tempo original).",
+  "manter [0,55, 0,75]: o 'Eu' começa seco em 0,75 s; 0,2 s de respiro antes da 1a palavra (aviso 'inicio' do portão na 1a montagem)."
  ],
  "_pendenciasUsuario": []
 }
