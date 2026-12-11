@@ -1,0 +1,31 @@
+{
+ "_roteiro": "Lorena: 09/12 AD 02 - Mounjar Natural, arquivo '09.12 3' (MESMO bruto byte a byte de lo-0912-6, que ficou reprovado no lote 1012 e não foi entregue). Não mostra o produto (nenhum pote nos quadros, só mãos; 'esse Mounjar aqui, ó' em 67,2 s com a mão vazia) -> B-roll do pote SEM FUNDO, flutuando, sem tela dividida, por 5 s a partir de 'esse Mounjar aqui' e depois sai (sobreposição com alfa depois do render: out/lo-0912-3-sobrepor.py). Headline 'Gases que cheiram 🥚🥚 podres!' em 1 linha no formato da captura (caixa vermelha, texto branco negrito) acima da cabeça, só nos 3 primeiros segundos. 1ª foto da ref (intestino) pequena no canto + ronco do estômago da ref, 3 s, na pausa GRAVADA depois de 'intestino tá assim?' (ela aponta para cima). 2ª foto da ref (barriga marcando a camiseta) um pouco maior, sem tela dividida, ~3 s em 'camisetas marcam assim?' + pausa gravada em que aponta, depois sai. Legenda vermelho; seta do CTA até o fim.",
+ "_copy": "O seu intestino ronca assim? E as suas camisetas marcam assim? Você tem mau hálito e seus gases cheiram ovo podre? Olha, eu não posso te culpar por isso porque eu também já fui assim. Eu vivia estufada, cheia de gases, constipada. E não é só desconforto, junto vem a memória fraca, dificuldade de concentração, falta de energia. Isso sem contar que ficar com todo esse cocô preso aí dentro pode desencadear problemas mais sérios. Mas foi aí que eu vi um vídeo de um médico explicando a importância que as fibras têm para regular o intestino. Porque estudos mostram que 7 em cada 10 brasileiros não consomem a quantidade ideal de fibras diariamente. E os alimentos ultraprocessados, altos níveis de estresse e maus hábitos pioram ainda mais essa situação. E o que finalmente me ajudou de verdade foi esse Mounjar aqui. Ele me ajudou a colocar o intestino pra funcionar e a tirar tudo que tava preso dentro de mim. É um suplemento em cápsulas que tem Psyllium, uma fibra solúvel de origem vegetal, que forma um gel aqui dentro, ajuda no trânsito intestinal e traz o equilíbrio de volta pra sua rotina. E ainda vem com berberina, garcínia e feno-grego, ativos naturais que completam a fórmula e trabalham em conjunto com a fibra. O único problema é que um suplemento de fibras desse nível geralmente custa mais de R$100, mas a marca tá fazendo uma oferta de lançamento aqui. Então, se o link ainda tiver aparecendo em algum lugar aqui embaixo pra você, significa que ainda restam algumas unidades em estoque. Só clicar no link abaixo e pegar o seu.",
+ "_avisos": [
+  "Bruto idêntico (cmp) ao de lo-0912-6 (lote 1012, arquivo REC_D95130BC...mp4, reprovado por legenda-sincronia no gancho e não entregue): a equipe renomeou para '09.12 3'. Reaproveitados de lo-0912-6, conferidos na folha: fotos 1 e 2 da ref, ronco-3s3.wav, pote sem fundo e a captura da headline.",
+  "A criadora falou 'O seu intestino tá assim?' (whisper-janela 0-2,4 s: 'está assim?') em vez de 'ronca assim?': como gravado.",
+  "Sem tomada errada (ads-literal: 0 tomadas engolidas). Repetição suspeita 64,98-70,08 s ('me ajudou de verdade... ele me ajudou') é da copy: mantida.",
+  "'Aproveita!' (123,1-124,35 s) depois de 'pegar o seu' é extra natural da criadora no CTA: mantido.",
+  "Transcrição retemporizada (out/lo-0912-3-encaixar.py; original em transcricao-orig.json/transcricao-whisper.json): o Whisper adiantava o gancho até 2,4 s ('As suas camisetas' em 2,16 s com a voz em 4,55 s; 'Olha,' em 14,0 s com a voz em 16,33 s); gancho 0-19,6 s posto à mão pela energia e o resto encaixado nos trechos de fala do silencios.json. O Whisper com VAD também errava o gancho (descartado).",
+  "'Gente,' (55,76-56,30 s, confiança 0,39) tirado da transcrição: alucinação na pausa 56,0-56,65 s (não está no literal.json, no Whisper com VAD nem no whisper-janela 52-58 s; energia a 1-6 dB do chão). Grafia: garcinha -> garcínia, fenogrego -> feno-grego, psyllium -> Psyllium.",
+  "Ronco: recorte da ref já validado em lo-0912-6 (2,1-3,8 s da ref, sem voz, repetido com cruzamentos até 3,3 s; cauda já mais baixa, ~-13 dB, por baixo de 'As suas camisetas'); volume 1 na pausa gravada.",
+  "Headline: caixa opaca (PNG RGB) gerada por out/lo-0912-3-headline.py, entra como foto modo canto; 0-4,1 s do bruto = 0-3,0 s do final.",
+  "Produto sem fundo entra por sobreposição com alfa DEPOIS do render do montar-ads (o montar-ads achata PNG transparente; regra 04/12): out/lo-0912-3-sobrepor.py, base out/lo-0912-3-final-base.mp4."
+ ],
+ "_pendenciasUsuario": [],
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "headline": null,
+ "split": [],
+ "produto": [],
+ "fotos": [
+  {"de": 0, "ate": 4.1, "img": "public/projetos/lo-0912-3/headline.png", "modo": "canto", "box": [72, 400, 935, 90]},
+  {"de": 2.25, "ate": 5.55, "img": "public/projetos/lo-0912-3/foto1-intestino.png", "modo": "canto", "box": [50, 600, 340, 520]},
+  {"de": 5.6, "ate": 8.85, "img": "public/projetos/lo-0912-3/foto2-barriga.png", "modo": "canto", "box": [30, 560, 420, 514]}
+ ],
+ "sons": [
+  {"de": 2.25, "ate": 5.55, "arquivo": "public/projetos/lo-0912-3/ronco-3s3.wav", "volume": 1.0}
+ ],
+ "manter": [[2.2, 4.6], [6.85, 8.9]],
+ "cortar": []
+}
