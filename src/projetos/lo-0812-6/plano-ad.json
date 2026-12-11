@@ -24,21 +24,53 @@
    "ate": 5.2,
    "img": "public/projetos/lo-0812-6/lorena-cansada.jpg",
    "modo": "canto",
-   "box": [710, 120, 330, 440]
+   "box": [
+    710,
+    120,
+    330,
+    440
+   ]
   }
  ],
  "produto": [
-  {"de": 62.0, "ate": 67.1, "img": "public/projetos/lo-0812-6/rejuvex-ultra.png", "modo": "topo"},
-  {"de": 85.9, "ate": 95.6, "img": "public/projetos/lo-0812-6/rejuvex-ultra.png", "modo": "topo"},
-  {"de": 112.3, "ate": 128.76, "img": "public/projetos/lo-0812-6/rejuvex-ultra.png", "modo": "topo"}
+  {
+   "de": 62.0,
+   "ate": 67.1,
+   "img": "public/projetos/lo-0812-6/rejuvex-ultra.png",
+   "modo": "topo"
+  },
+  {
+   "de": 85.9,
+   "ate": 95.6,
+   "img": "public/projetos/lo-0812-6/rejuvex-ultra.png",
+   "modo": "topo"
+  },
+  {
+   "de": 112.3,
+   "ate": 128.76,
+   "img": "public/projetos/lo-0812-6/rejuvex-ultra.png",
+   "modo": "topo"
+  }
  ],
  "split": [],
  "headline": null,
  "legenda": "meio",
  "estiloLegenda": "vermelho",
  "cortar": [],
- "mudosBruto": [[33.88, 34.66]],
+ "mudosBruto": [
+  [
+   33.88,
+   34.66
+  ]
+ ],
  "sons": [
-  {"de": 33.88, "arquivo": "public/projetos/lo-0812-6/piii.wav", "dur": 0.78, "volume": 1.0}
- ]
+  {
+   "de": 33.88,
+   "arquivo": "public/projetos/lo-0812-6/piii.wav",
+   "dur": 0.78,
+   "volume": 1.0
+  }
+ ],
+ "rostoY": 867,
+ "olhosY": 811
 }
