@@ -1,0 +1,108 @@
+{
+ "_roteiro": "Lorena: 08/12 AD 01 - Composto Meno (não mostra o produto: B-roll em tela dividida na 1ª menção 'é exatamente isso que o Composto Meno entrega' e do CTA 'é só apertar o link' ao fim); headline 1 linha no formato da Captura de tela 2026-12-07 215912.png (tarja VERMELHA, texto branco, Montserrat Black) gerada com PIL (headline.png) via fotos modo canto box [20,276,1039,70], só no gancho; legenda estilo 'pop' (ref tt-7658629602050411793); 3 telas divididas de 3 s (clipe de cima das refs ZSqXcCwjW / ZSqX3r4UR / ZSqX36B4t, recortado sem a tarja de texto e sem o apresentador, pré-esticado 1,1x para tocar em velocidade natural no final) quando ela aponta para cima nos 3 'assim'; seta até o fim",
+ "_copy": "Só fica nesse vídeo se lá embaixo está seco igual um deserto do Saara, se não passa! Se você tá assim assim ou assim Você precisa saber da polêmica que a indústria prefere esconder. Esse composto tá explodindo na gringa, mas aqui no Brasil quase ninguém fala sobre ele. Olha só essas 4 coisas que aconteceram com a mãe da minha amiga depois que ela começou a usar. Primeiro, seu corpo começou a responder diferente, tipo se a imunidade tivesse subido de nível. Segundo, os sintomas da menopausa e da TPM começaram a diminuir. Aquele ressecamento que ninguém fala, foi ficando pra trás. Os fogachos que surgem do nada, de madrugada, no trabalho, no carro? Foram amenizando. Terceiro, a lubrificação íntima voltou a fluir naturalmente, a pele passou a hidratar de dentro pra fora e até o humor foi estabilizando. Sabe aquela irritação sem motivo, aquele nervoso do nada? Foi diminuindo. E quarto, que é o último mas não menos importante: o óleo de prímula e o óleo de borragem são riquíssimos em GLA, um tipo de ômega que atua como um apoio natural pro corpo. E ainda tem o óleo de linhaça com ômega-3 vegetal e a vitamina E, que ajuda a proteger suas células contra os radicais livres. Ou seja, um apoio da cabeça aos pés. Eu sei que parece bom demais pra ser verdade, mas é isso que o Composto Meno entrega: mais leveza no dia a dia, sem ter que gastar rios de dinheiro com tratamentos complicados. Só pra pensar: você já ouviu falar nele? Olha só, se você fosse comprar cada ativo separado, colágeno, ácido hialurônico, biotina, resveratrol e retinol, ia sair bem mais caro que R$150. Eu não pago isso nunca. Eu sempre compro aqui no TikTok Shop, na loja oficial. Já são milhares de avaliações 5 estrelas de pessoas que usaram e aprovaram, inclusive eu. E atenção, só quem ficou até o final do vídeo vai aproveitar uma super campanha de desconto. É só apertar o link aqui abaixo, ó, que vai aparecer aqui embaixo. Se aparecer para você, hein, porque o estoque acaba super rápido.",
+ "_avisos": [
+  "Tomada errada 33,88-39,98 s ('Olha só essas quatro coisas que aconteceram com a minha mãe.') cortada; fica a 2ª ('... com a mãe da minha amiga'), igual à copy.",
+  "Tomada errada 112,50-115,60 s ('Mas é exatamente isso.') cortada; fica 'Mas é exatamente isso que o Composto Meno entrega'.",
+  "Tomada errada 162,60-166,50 s ('Se aparecer pra você, aproveita porque o...') cortada; fica a 2ª, completa.",
+  "Gaguejada 125,12-125,36 s ('Só para pra pensar'): sai só o 1º 'para' (whisper em janelas curtas: Só 125,0 / para 125,17 / pra 125,4 / pensar 125,54), fica 'Só pra pensar' (copy). O estalo em 124,40 s não é fala.",
+  "Repetições do ads-literal mantidas por serem da copy: 'começou a ... começou a' (43-47 s) e 'o óleo de ... o óleo de' (87-97 s).",
+  "Clipe 3 (ZSqX36B4t): a tela dividida da ref dura só 2,85 s limpos (depois vem um fade com o apresentador); esticado 5% para fechar 3,0 s no final sem mostrar quadro do apresentador.",
+  "Transcrição retemporizada pela energia + whisper-janela (Whisper adiantado até 3 s nas pausas de apontar e nas tomadas repetidas); 'composto humano' -> 'Composto Meno' e 'levesa' -> 'leveza' (grafia). Original em transcricao-orig.json.",
+  "Áudio do bruto: pausas de apontar (9,55-12,35 / 13,2-18,6 / 19,35-22,6 s) atenuadas -18 dB (não mudas) porque o loudnorm subia o chiado/ruído de mão a ~-28 dB e o Whisper do portão espalhava 'assim/ou assim/você precisa' dentro delas; original guardado em public/projetos/lo-0812-1/bruto-orig.mov (vídeo copiado, áudio alinhado: correlação 0 amostras).",
+  "Emendas das telas divididas (08/12): split 2 começa em 11,75 e split 3 em 15,0 (por cima do fim do clipe anterior) e split 3 termina em 21,85, porque os clipes têm só 99-100 quadros e a tela sumia 1-2 quadros nas trocas.",
+  "Telas divididas casadas com o gesto de apontar: clipe 1 de 8,5 s (ela levanta o dedo no 1º 'assim') a 11,8 s (troca de mão), clipe 2 de 11,8 a 15,1 s (2º 'Assim'), corte da pausa parada 15,1-18,6 s, clipe 3 de 18,65 a 21,95 s ('ou assim'); 3,0 s cada no final, mudos de propósito (mudoOk): na ref o clipe de cima não tem som próprio (o som da ref é a voz do apresentador, que não pode entrar).",
+  "Whisper juntou 'cara, ia sair' em 'Carinha, sai' (135,6-136,5 s): grafia corrigida pela whisper-janela."
+ ],
+ "_pendenciasUsuario": [],
+ "estiloLegenda": "pop",
+ "cortar": [
+  [
+   33.88,
+   39.98
+  ],
+  [
+   112.5,
+   115.6
+  ],
+  [
+   125.12,
+   125.36
+  ],
+  [
+   162.6,
+   166.5
+  ]
+ ],
+ "manter": [
+  [
+   7.5,
+   7.8
+  ],
+  [
+   9.45,
+   12.45
+  ],
+  [
+   13.1,
+   15.1
+  ],
+  [
+   19.25,
+   21.95
+  ]
+ ],
+ "split": [
+  {
+   "de": 8.5,
+   "ate": 11.8,
+   "video": "public/projetos/lo-0812-1/ref-split1-7684417982751182098.mp4",
+   "inicio": 0,
+   "mudoOk": true
+  },
+  {
+   "de": 11.75,
+   "ate": 15.1,
+   "video": "public/projetos/lo-0812-1/ref-split2-7645299761201024274.mp4",
+   "inicio": 0,
+   "mudoOk": true
+  },
+  {
+   "de": 15.0,
+   "ate": 21.85,
+   "video": "public/projetos/lo-0812-1/ref-split3-7678448184955342081.mp4",
+   "inicio": 0,
+   "mudoOk": true
+  }
+ ],
+ "fotos": [
+  {
+   "img": "public/projetos/lo-0812-1/headline.png",
+   "de": 0,
+   "ate": 6.95,
+   "modo": "canto",
+   "box": [
+    20,
+    276,
+    1039,
+    70
+   ]
+  }
+ ],
+ "produto": [
+  {
+   "de": 115.62,
+   "ate": 124.05,
+   "img": "public/projetos/lo-0812-1/composto-meno.jpg",
+   "modo": "topo"
+  },
+  {
+   "de": 158.12,
+   "ate": 172.9,
+   "img": "public/projetos/lo-0812-1/composto-meno.jpg",
+   "modo": "topo"
+  }
+ ],
+ "rostoY": 923,
+ "olhosY": 850
+}
