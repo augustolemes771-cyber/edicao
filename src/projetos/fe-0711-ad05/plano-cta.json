@@ -3,7 +3,12 @@
  "_copy": "Copy: Eu não sei vocês, mas baiacu esse final de ano... Ahn, ahn, ahn, ahn! Não sei se você sofre disso também, amiga. Mas assim, eu até acordo com a barriguinha ok. Mas eu como uma coisa diferente, e aí já vira um baiacu. Eu fico muito inchada, principalmente com glúten. Então essa é a Super Fibras da Soufit, e ela é sem glúten, tá? Tem tudo quanto é tipo de fibra aqui dentro, minha filha. Tem psyllium, tem inulina e ainda vem com magnésio, L-glutamina e cúrcuma. Ela entra na minha rotina do dia a dia, e principalmente pra quem é constipado, ter a fibra do dia a dia faz toda a diferença. Então, meu amor, isso aqui, ó, nas viagens de fim de ano, como é prático, né, que você só mistura 1 dosador com água. Vai ser meu melhor amigo. E é difícil confiar nessas coisas da internet, então eu fiquei meio receosa quando eu peguei pra mim. Mas eles têm uma política de devolução que se você não tiver os resultados que você espera, enfim... Porque eles se garantem, entendeu? Você podia devolver. Mas óbvio que eu não quis devolver. Inclusive, eu tô aproveitando promoção que tá tendo agora pra repor o meu estoque daqui pro fim do ano, tá? E aproveita agora que ela tá com promoção, porque eu nunca vi por esse preço, sério. Essa aqui vai ser nossa melhor amiga nas viagens. Aperte no link abaixo e pegue o seu.",
  "estiloLegenda": "vermelho",
  "headline": null,
- "cortar": [],
+ "cortar": [
+  [
+   21.0,
+   21.55
+  ]
+ ],
  "manter": [
   [
    0.55,
@@ -38,7 +43,7 @@
   "Headline com emoji colorido entra por sobreposição com alfa DEPOIS do render (o montar-ads não desenha emoji colorido; precedentes lo-0612-3 com a mesma ref e headline, lo-0212-7): out/fe-0711-ad05-sobrepor.py, base out/fe-0711-ad05-final-base.mp4.",
   "Altura da headline: 'no centro do vídeo' (y 960) cai na boca/queixo da Fernanda (queixo medido 805-1341); na ref a headline fica no corpo, abaixo do rosto. Centro horizontal, logo abaixo do queixo mais baixo (centro y 1440) e a legenda desce para y 1620 (legendaY) para não cruzar a headline.",
   "CTA (de 'Então, aperta aqui no link' ao fim): a seta (x 150-330, y 1430-1690) cobriria a legenda a y 1620 e a headline; nesse trecho o final usa uma 2a base com a legenda na altura padrão (plano-cta.json = este plano sem legendaY; out/fe-0711-ad05-final-baseB.mp4) e a headline vai, menor (largura 700), para a direita da seta.",
-  "Transcrição: só retemporizados pela energia/silencios.json + whisper-janela 'Eu não sei' (0,75 s), 'Amiga ... mas assim, ó, eu até' (gancho), 'fico muito inchada, assim, ó' (piii), 'Então,' (20,2 s, caía no silêncio), 'Gente eu sei que é muito difícil confiar nessas coisas de internet' (50,24 s, caía no silêncio), 'Ó, e aproveita agora' (73,48 s) e o CTA 'Então, aperta aqui no link aqui embaixo e já pega o seu' (82,02-84,35 s; voz acaba em 84,35); 'rebou' -> 'repor' (Whisper); vírgula de 'Gente,' (50,24) tirada para o grupo 'EU SEI QUE' não piscar 0,22 s. Nada apagado (original em transcricao-orig.json). Retemporização em lote pelo whisper-janela testada e descartada (o rev do portão discordou em 'é a super fibras da Soufit': voltou ao tempo original).",
+  "Transcrição: só retemporizados pela energia/silencios.json + whisper-janela 'Eu não sei' (0,75 s), 'Amiga ... mas assim, ó, eu até' (gancho), 'fico muito inchada, assim, ó' (piii), 'Então,' (20,2 s, caía no silêncio), 'Gente eu sei que é muito difícil confiar nessas coisas de internet' (50,24 s, caía no silêncio), 'Ó, e aproveita agora' (73,48 s) e o CTA 'Então, aperta aqui no link aqui embaixo e já pega o seu' (82,02-84,35 s; voz acaba em 84,35); 'rebou' -> 'repor' (Whisper); vírgula de 'Gente,' (50,24) tirada para o grupo 'EU SEI QUE' não piscar 0,22 s. Nada apagado (original em transcricao-orig.json). 'Então, essa é a super fibras da Soufit' retemporizado pela energia + whisper-janela no final (verificador): essa 21,60, é 22,08, a 22,30, super 22,69, fibras 23,20, da 23,56, Soufit 23,77 (o rev do portão erra nesse trecho). Retemporização em lote testada e descartada.",
   "manter [0,55, 0,75]: o 'Eu' começa seco em 0,75 s; 0,2 s de respiro antes da 1a palavra (aviso 'inicio' do portão na 1a montagem)."
  ],
  "_pendenciasUsuario": []

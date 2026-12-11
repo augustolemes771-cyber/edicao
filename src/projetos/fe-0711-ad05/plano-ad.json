@@ -4,7 +4,12 @@
  "estiloLegenda": "vermelho",
  "legendaY": 1620,
  "headline": null,
- "cortar": [],
+ "cortar": [
+  [
+   21.0,
+   21.55
+  ]
+ ],
  "manter": [
   [
    0.55,
@@ -31,14 +36,14 @@
  ],
  "produto": [],
  "_avisos": [
-  "Sem tomada errada: as 4 REPETIÇÕES SUSPEITAS do ads-literal (0,48-5,13 'eu não sei... eu não sei'; 33,86-37,88 'dia a dia... dia a dia'; 40,27-47,76 'isso aqui... isso aqui'; 59,45-65,16 'você não tiver... você não vai') são frases da própria copy, conferidas com whisper-janela: nada cortado.",
+  "Tomada cortada (gaguejo, regra 3): 21,00-21,55 s do bruto, 1o 'essa' começado e abandonado ('Então, ess... essa é a Super Fibras'); medido pela energia (onset 21,025; voz até 21,30, sibilante até 21,45, silêncio 21,45-21,58; 2o 'essa' em 21,60). Fica o 2o. O 1o 'essa' não estava na transcrição: entrou como placeholder ' x' (21,025-21,45) para o cortar valer (o cortar do montar-ads tira palavras). As 4 REPETIÇÕES SUSPEITAS do ads-literal (0,48-5,13; 33,86-37,88; 40,27-47,76; 59,45-65,16) são frases da copy, conferidas com whisper-janela.",
   "Gancho 'Ahn, ahn, ahn, ahn!' da copy: a Fernanda faz o 'não-não' com o dedo e murmúrios baixos (3,9-5,45 s, -32 a -36 dB contra -22 dB da fala); o corte de pausas tiraria o gesto, então manter [3,85, 5,45]. 'Amiga, eu não sei se você também sofre disso, mas assim, ó' estava com o tempo adiantado ~1,4 s (caía no gesto): retemporizado pelo whisper-janela 5,3-8,0 e pela energia.",
   "piii: 'inchada' medido pela energia (150-1500 Hz + sibilante 4-8 kHz: 'muito' acaba em 16,60, 'in' 16,70, 'ch' 16,92-17,10, 'a' até 17,25) e whisper-janela (15,2-16,66 acaba em 'muito'; 17,30-19,0 começa em 'Assim') = 16,66-17,30 s do bruto; mudosBruto + bipe 1 kHz 0,64 s (piii.wav do lo-0612-3). Na legenda sai 'inch@da' (mesmo recurso do 'P@nça' da headline).",
   "Produto: a Fernanda mostra o pote Super Fibras (folha out/fe-0711-ad05-folha.jpg, de ~21 s em diante e no fim): sem B-roll (regra 4).",
   "Headline com emoji colorido entra por sobreposição com alfa DEPOIS do render (o montar-ads não desenha emoji colorido; precedentes lo-0612-3 com a mesma ref e headline, lo-0212-7): out/fe-0711-ad05-sobrepor.py, base out/fe-0711-ad05-final-base.mp4.",
   "Altura da headline: 'no centro do vídeo' (y 960) cai na boca/queixo da Fernanda (queixo medido 805-1341); na ref a headline fica no corpo, abaixo do rosto. Centro horizontal, logo abaixo do queixo mais baixo (centro y 1440) e a legenda desce para y 1620 (legendaY) para não cruzar a headline.",
   "CTA (de 'Então, aperta aqui no link' ao fim): a seta (x 150-330, y 1430-1690) cobriria a legenda a y 1620 e a headline; nesse trecho o final usa uma 2a base com a legenda na altura padrão (plano-cta.json = este plano sem legendaY; out/fe-0711-ad05-final-baseB.mp4) e a headline vai, menor (largura 700), para a direita da seta.",
-  "Transcrição: só retemporizados pela energia/silencios.json + whisper-janela 'Eu não sei' (0,75 s), 'Amiga ... mas assim, ó, eu até' (gancho), 'fico muito inchada, assim, ó' (piii), 'Então,' (20,2 s, caía no silêncio), 'Gente eu sei que é muito difícil confiar nessas coisas de internet' (50,24 s, caía no silêncio), 'Ó, e aproveita agora' (73,48 s) e o CTA 'Então, aperta aqui no link aqui embaixo e já pega o seu' (82,02-84,35 s; voz acaba em 84,35); 'rebou' -> 'repor' (Whisper); vírgula de 'Gente,' (50,24) tirada para o grupo 'EU SEI QUE' não piscar 0,22 s. Nada apagado (original em transcricao-orig.json). Retemporização em lote pelo whisper-janela testada e descartada (o rev do portão discordou em 'é a super fibras da Soufit': voltou ao tempo original).",
+  "Transcrição: só retemporizados pela energia/silencios.json + whisper-janela 'Eu não sei' (0,75 s), 'Amiga ... mas assim, ó, eu até' (gancho), 'fico muito inchada, assim, ó' (piii), 'Então,' (20,2 s, caía no silêncio), 'Gente eu sei que é muito difícil confiar nessas coisas de internet' (50,24 s, caía no silêncio), 'Ó, e aproveita agora' (73,48 s) e o CTA 'Então, aperta aqui no link aqui embaixo e já pega o seu' (82,02-84,35 s; voz acaba em 84,35); 'rebou' -> 'repor' (Whisper); vírgula de 'Gente,' (50,24) tirada para o grupo 'EU SEI QUE' não piscar 0,22 s. Nada apagado (original em transcricao-orig.json). 'Então, essa é a super fibras da Soufit' retemporizado pela energia + whisper-janela no final (verificador): essa 21,60, é 22,08, a 22,30, super 22,69, fibras 23,20, da 23,56, Soufit 23,77 (o rev do portão erra nesse trecho). Retemporização em lote testada e descartada.",
   "manter [0,55, 0,75]: o 'Eu' começa seco em 0,75 s; 0,2 s de respiro antes da 1a palavra (aviso 'inicio' do portão na 1a montagem)."
  ],
  "_pendenciasUsuario": []
