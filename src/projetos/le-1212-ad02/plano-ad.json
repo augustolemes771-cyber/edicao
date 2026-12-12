@@ -7,7 +7,7 @@
   "Tomada errada 'a B9, errei,' 113,24-114,66 s (energia: 'a B9' 113,15-113,85, 'errei' 114,25-114,55, pausa 114,6-115,85; whisper-janela 112-118 = 'a B9 errei a B9 na forma de metilfolato'): cortar [113,0, 115,9]; fica 'a B9 na forma de metilfolato' a partir de 115,97 s.",
   "Transcrição: o Whisper do bruto estava adiantado no vídeo inteiro (0,2-1,0 s; 'Bom' em 0,70 com a voz começando em 1,04; frases depois de pausa dentro do silêncio). Encaixe palavra a palavra por alinhamento forçado (torchaudio MMS_FA, receita lo-1012-1: out/le-1212-ad02-alinhar.py + out/le-1212-ad02-aplicar-alinhado.py), conferido pela energia em 79,4-81,3, 112,4-116,6 e 37,6-38,6 s. Nenhuma palavra apagada; original em transcricao-orig.json, base do encaixe em transcricao-antes-encaixe.json.",
   "piii em 'perigoso' (roteiro): palavra medida pela energia do bruto ('é' até 5,32; fechamento do 'p' 5,36-5,40; 'pe-ri-go-so' 5,42-5,92; /f/ de 'Fica' começa em 6,24): mudosBruto [5,35, 5,96] + piii.wav (1 kHz, -24 dBFS médio) com dur 0,567 s (= duração editada do mudo, a pausa depois de 'perigoso' é cortada a partir de 5,917). Legenda censurada 'perig@so.' (regra 11/12).",
-  "manter (protege consoantes que o corte de pausas comia, medido pela razão >4,5 kHz/150-1500 Hz em blocos de 20 ms): 6,18-6,42 /f/ de 'Fica' (6,24-6,38); 17,15-17,40 /ʃ/ de 'explicar' (17,24-17,30); 32,45-32,65 fim de 'nossos'; 37,85-38,12 /s/ de 'cérebro' (37,96-38,04); 50,95-51,12 /s/ de 'Só' (50,98-51,10); 56,95-57,25 'normalmente, elas' (voz 57,07-57,09); 64,15-64,40 /s/ de 'precisa' (64,24-64,31); 141,38-141,62 fim de 'genérico' (voz 141,47).",
+  "manter 0,90-1,00: folga antes de 'Bom' (pré-sonorização do /b/ começa em 0,98 s, explosão em 1,06; o 1º render começava em 0,983 e o portão avisava início 0,00 s). manter (protege consoantes que o corte de pausas comia, medido pela razão >4,5 kHz/150-1500 Hz em blocos de 20 ms): 6,18-6,42 /f/ de 'Fica' (6,24-6,38); 17,15-17,40 /ʃ/ de 'explicar' (17,24-17,30); 32,45-32,65 fim de 'nossos'; 37,85-38,12 /s/ de 'cérebro' (37,96-38,04); 50,95-51,12 /s/ de 'Só' (50,98-51,10); 56,95-57,25 'normalmente, elas' (voz 57,07-57,09); 64,15-64,40 /s/ de 'precisa' (64,24-64,31); 141,38-141,62 fim de 'genérico' (voz 141,47).",
   "Produto: a criadora NÃO mostra o Complexo B em nenhum quadro (folha do bruto a cada 3 s, folha a 2 fps de 97-111 s e de 138-152 s); em 'esse produto aqui' (100,63 s) ela só gesticula com a mão do lado direito do quadro (folha a 10 fps 100,4-102,0 s), não aponta. B-roll SEM FUNDO (PNG com alfa real) sobreposto depois do montar-ads (regra 04/12 do PNG transparente; overlay com shortest=1, regra 12/12), canto de cima à direita, de 'esse produto aqui' até o fim.",
   "Roupa: a criadora gravou o vídeo inteiro com a mesma regata cinza-clara (sem jaleco nem blusa social na parte de especialista; o gancho já está com roupa normal). É instrução para a criadora, a edição não muda.",
   "grafia do montar-ads: 'me chamou muita atenção' sai na legenda como 'muito a atenção' (texto da copy).",
@@ -28,6 +28,10 @@
   ]
  ],
  "manter": [
+  [
+   0.9,
+   1.0
+  ],
   [
    6.18,
    6.42
