@@ -1,0 +1,35 @@
+{
+ "_roteiro": "Lorena: 08/12 AD 05 - Rejuvex (REGRAVAÇÃO lote 1212; não mostra o produto: nenhum pote nos quadros do bruto -> B-roll do Rejuvex Ultra em tela dividida em 'Gente, esse aqui em específico, ó' até '...cápsula só' (51,10-59,84 s do bruto) e do CTA 'Olha, eu deixei o link' (88,45 s) até o fim); gancho com os riscos no rosto como gravado (a criadora riscou a testa, perto dos olhos e da boca, igual à ref); headline 'segredo do lifiting facial das famosas' em 1 linha, tipografia da captura/ref (texto branco minúsculo, sombra escura, estilo TikTok), ABAIXO DO QUEIXO, durante o gancho (0-26,7 s do bruto, como na ref, que só mostra a headline no gancho), sobreposta com alfa depois do render (out/lo-0812-7r-sobrepor.py); legenda padrão vermelho (abaixo da headline no gancho); seta do CTA até o fim. Render em 2 bases: base A (src/projetos/lo-0812-7r/plano-gancho.json = este plano + legendaY 1660, legenda abaixo da headline) só no gancho, até 'Menina' (28,45 s do bruto); base B (este plano, legenda na altura automática) do 'Menina' ao fim; emenda e headline em out/lo-0812-7r-sobrepor.py.",
+ "_copy": "Se você tem flacidez aqui, linha de expressão aqui e aqui, ou sua pele tá com aspecto de mexerica velha, eu vou te mostrar agora um segredinho que tá diretamente incluído na rotina de beleza de quem cuida da pele de dentro pra fora, e que vai te ajudar e muito. Menina, eu tava com um aspecto de cansada sabe? Eu até que dormia bem, mas o problema era outro. Porque a gente passa creme em tudo, só que esses sinais não começam na superfície, eles começam de dentro das células. Com o tempo, a produção de colágeno cai, o ácido hialurônico some e a pele perde sustentação. E esse daqui em específico, ó, ele apoia a firmeza e a elasticidade da pele de dentro pra fora, porque reúne 5 ativos em uma cápsula só. É um dos suplementos de beleza mais comentados desse TikTok. Eu tô usando o Rejuvex Ultra da Life In, que não leva esse nome em vão. Tem colágeno hidrolisado pra dar suporte à estrutura da pele, tem ácido hialurônico, que ajuda na retenção de água e na hidratação, tem resveratrol e retinol, antioxidantes que combatem os radicais livres, e ainda tem biotina, que também cuida do cabelo e das unhas. Deixei o link pra você testar aí, só clica pra garantir o seu. Porque o único defeito desse produto aqui é que zera rápido o estoque e demora muito pra voltar. E se eu fosse você, não corria o risco de ficar sem.",
+ "_avisos": [
+  "Tomada errada 93,34-101,18 s: 'Porque o único defeito desse produto aqui, gente, é que ele zera rápido demais. E o estoque...' (parada; pausa 98,75-101,15 s pela energia) cortada; fica a 2ª, 'porque o único defeito desse produto aqui, gente, é porque ele zera rápido demais o estoque'. As palavras da 2ª tomada estavam espremidas pelo Whisper dentro da pausa (98,4-103,7): retemporizadas pela energia (Porque 101,20 ... gente 103,35-103,70). Início do corte medido: whisper-janela 91,2-93,34 termina em 'seu' sem 'Porque' (o 'seu' vai até 93,33; o montar cortava a vogal com o corte em 92,93).",
+  "Gancho retemporizado pela energia (Whisper atrasava/espalhava nas pausas em que ela risca o rosto): fala começa em 0,55 s; 'ó' 2,60-3,90; 'linha de expressão aqui e' 4,80-6,60; 'aqui também' 9,30-10,55; 'ou se a sua pele...' 12,05 s (whisper-janela 11,9-16); 'eu vou te mostrar' 15,62 s. 'Gente' 51,10 e 'Olha' 88,45 (energia).",
+  "Transcrição: 'colágeno neutralizado' -> 'hidrolisado' (copy e rótulo do produto) e 'não corri o risco' -> 'corria' (grafia). Original em transcricao-orig.json.",
+  "'Aproveita!' (111,8-113,0 s) fora da copy, falado por ela no fim: mantido (CTA, não é tomada).",
+  "Headline em 1 linha (ficha: 'HEADLINE em 1 linha') apesar da captura da ref em 2 linhas; texto da ficha em minúsculas como a tipografia da ref."
+ ],
+ "_pendenciasUsuario": [],
+ "estiloLegenda": "vermelho",
+ "produto": [
+  {
+   "de": 51.1,
+   "ate": 59.84,
+   "img": "public/projetos/lo-0812-7r/rejuvex-ultra-drive.jpg",
+   "modo": "topo"
+  },
+  {
+   "de": 88.45,
+   "ate": 9999,
+   "img": "public/projetos/lo-0812-7r/rejuvex-ultra-drive.jpg",
+   "modo": "topo"
+  }
+ ],
+ "cortar": [
+  [
+   93.34,
+   101.18
+  ]
+ ],
+ "manter": [],
+ "legendaY": 1660
+}
