@@ -113,6 +113,7 @@ Checklist curto: brief + ficha → ads-literal → whisper-janela nas suspeitas 
 - whisper-cli ouvindo palavras no arquivo do efeito = tem voz do criador da ref dentro: refaça o recorte (02/12).
 - Som misturado com música/voz da ref: demucs (`~/.cache/edicao/venv-demucs`, `--two-stems=vocals`, use o no_vocals) (22/11).
 - Ao refazer bruto.mov a partir do original, o start_time do áudio se perde: meça o onset da voz pela energia e compense com adelay (02/12).
+- (12/12) (lote 1212, v0812-ad04) Voz IA (edge-tts) nas partes em azul: o ganho não se copia de outro projeto (lo-0712-1 -10,5 dB; aqui +8,5 dB): medir a fala da criadora e o TTS com ebur128, igualar e passar a voz IA por limitador. Se a criadora gravou o clipe calado do gancho no início do bruto, misturar a voz no lugar (sem deslocar o bruto) e acelerar o TTS (--rate) só o necessário para caber antes da 1ª fala dela.
 
 ## Com fotos e headline
 - B-roll do produto: `produto` [{de, ate, img, modo:"topo"}] na frase da 1ª menção (até ~9 s) e do CTA (link/carrinho/clica) ao fim (regra 4).
