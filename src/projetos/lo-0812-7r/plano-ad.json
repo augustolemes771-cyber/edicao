@@ -9,20 +9,20 @@
   "Headline em 1 linha (ficha: 'HEADLINE em 1 linha') apesar da captura da ref em 2 linhas; texto da ficha em minúsculas como a tipografia da ref.",
   "frase-repetida falsa do portão ('com um aspecto de' 2x): são duas frases DIFERENTES da copy ('sua pele tá com aspecto de mexerica velha' e 'eu tava com um aspecto de cansada'); a criadora acrescentou 'um' na 1ª. whisper-janela: 12,98-15,3 s 'tá com um aspecto de mexerica velha' e 29,2 s 'tava com um aspecto de cansada', cada uma segue para o seu complemento. Não é tomada (regra 11/12, la-0412-ad01/lo-0812-6). Pedir o verificador para o aceito_por_principal.",
   "'É um dos' retemporizado para 60,29-60,58 s (a legenda ficava 0,22 s na tela; o final transcrito mostra 'É' logo depois da emenda de 60,28 s).",
-  "Transcrição INTEIRA refeita por alinhamento forçado (torchaudio MMS_FA, receita lo-1012-1: out/lo-0812-7r-alinhar.py + out/lo-0812-7r-aplicar-alinhado.py; 'hidrolisado'/'corria' alinhados como falados 'neutralizado'/'corri'); 2ª tomada conferida (porque 101,13). produto.de 1 quadro antes da 1ª palavra (Gente 51,05 -> 51,02 = início do trecho; Olha 88,47 -> 88,43).",
+  "Transcrição INTEIRA refeita por alinhamento forçado (torchaudio MMS_FA, receita lo-1012-1: out/lo-0812-7r-alinhar.py + out/lo-0812-7r-aplicar-alinhado.py; 'hidrolisado'/'corria' alinhados como falados 'neutralizado'/'corri'); 2ª tomada conferida (porque 101,13). produto.de no quadro em que a legenda troca (lido quadro a quadro: com 51,02/88,43 a tela dividida entrava 1 quadro antes de GENTE/OLHA e da seta; agora 51,057/88,467).",
   "Texto: 'clique' -> 'clica' e 'Ele tem resveratrol' -> 'E tem' (fala dela). produto[0].ate = 60,36 ('É', regra 04/12). Troca das bases e saída da headline no 1º quadro da imagem nova."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
  "produto": [
   {
-   "de": 51.02,
+   "de": 51.057,
    "ate": 60.36,
    "img": "public/projetos/lo-0812-7r/rejuvex-ultra-drive.jpg",
    "modo": "topo"
   },
   {
-   "de": 88.43,
+   "de": 88.467,
    "ate": 9999,
    "img": "public/projetos/lo-0812-7r/rejuvex-ultra-drive.jpg",
    "modo": "topo"
