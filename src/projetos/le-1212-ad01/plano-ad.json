@@ -9,7 +9,7 @@
   "Render: montar-ads com --saida out/le-1212-ad01-final-base.mp4 e sobreposição do PNG por out/le-1212-ad01-sobrepor.py (pela fila) -> out/le-1212-ad01-final.mp4; remontar exige refazer a sobreposição.",
   "'amigas' em 'esse produto aqui, amigas, o Complexo B' e 'pra vocês aqui' no CTA foram falados pela criadora (fora da copy): ficam.",
   "Fim: 'sua' final medido pela energia 153,60-153,95 s (o 'ua' é fraco, 13-16 dB) e o montar pegava a voz só até 153,70 (rabo até 154,05, ~0,1 s depois da fala): manter [153,60, 154,45] para o rabo de ~0,5 s sem comer o fim da palavra (regra 02/12).",
-  "Sílabas fracas que o corte de pausas comia (energia 150-1500 Hz em blocos de 20 ms DENTRO dos pedaços cortados, out/le-1212-ad01-buracos.py): 'qui' de 'atenção aqui,' (70,30-70,38 s, 10-12 dB; whisper-janela 69,2-71,0: 'aqui' 70,14-70,50) e 'que' de 'separado, que sai' (93,21-93,32 s; whisper-janela 92,6-94,2) ficavam fora; finais fracos de 'saúde,' (42,88-42,95) e 'cianocobalamina.' (61,98-62,03) perdiam ~0,04 s. manter nesses quatro trechos."
+  "Sílabas fracas que o corte de pausas comia (energia 150-1500 Hz em blocos de 20 ms DENTRO dos pedaços cortados, out/le-1212-ad01-buracos.py): 'qui' de 'atenção aqui,' (70,30-70,38 s, 10-12 dB; whisper-janela 69,2-71,0: 'aqui' 70,14-70,50) e 'que' de 'separado, que sai' (93,21-93,32 s; whisper-janela 92,6-94,2) ficavam fora; finais fracos de 'saúde,' (42,88-42,95) e 'cianocobalamina.' (61,98-62,03) perdiam ~0,04 s. manter nesses quatro trechos; e manter [15,92, 16,05] para não perder o pré-vozeamento do 'B' de 'Bom' do recomeço (voz a partir de 15,96)."
  ],
  "_pendenciasUsuario": [],
  "legenda": "meio",
@@ -26,6 +26,10 @@
   ]
  ],
  "manter": [
+  [
+   15.92,
+   16.05
+  ],
   [
    42.7,
    43.0
