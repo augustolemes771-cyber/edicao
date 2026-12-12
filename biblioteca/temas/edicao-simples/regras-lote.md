@@ -76,6 +76,7 @@ Checklist curto: brief + ficha → ads-literal → whisper-janela nas suspeitas 
 - (12/12) (lote 1212b, le-1212-ad03) O rosto.json pode pegar a mão (gesto de OK) como queixo (valor > 1800) e a legenda pula para o pé da tela (pos(540,1700)). Antes do render, procurar pos(540,1700) no .ass; se houver, trocar esses valores no rosto.json pela mediana dos vizinhos (guardar rosto-orig.json).
 - (12/12) (lote 1212b, le-1212-ad02) O alinhamento forçado (MMS_FA) também acha tomada engolida pelo Whisper que o ads-literal não acusou: sinal = uma palavra com mais de 1,5 s e as seguintes deslocadas 2-4 s do Whisper. Confirmar com whisper-janela, inserir as palavras (_inserida) e só então cortar.
 - (12/12) (lote 1212b, le-1212-ad03) Mesmo com o silencios.json refeito, o detector de silêncio do montar-ads (-34 dB) ainda come o /s/ longo de início de palavra (0,1-0,2 s a ~-50 dB: 'Será', 'Só', 'Se ele'); nesses pontos pôr manter também.
+- (12/12) (lote 1212b, le-1212-ad01) Pedaço de 'pausa' com energia só acima de 4,5 kHz ou com vozeado fraco (-33 a -41 dB) pode ser fim de palavra ('barati-NHO') ou /s/ de começo de palavra: medir a banda 80-400 Hz antes de tratar como respiração. A grade de meio quadro atrasa o início de um manter em até 1/60 s: começar o manter 0,02-0,03 s antes do ataque.
 
 ## Formatos especiais (cada bullet entra no brief-<p>.md só quando o formato é detectado; copie a solução, não reinvente)
 - **2 personagens em TELA CHEIA, takes alternados** (CORREÇÃO DO USUÁRIO 01/12, Fernanda 23/11 AD 04, ref ssstik.io_1795524574041)
