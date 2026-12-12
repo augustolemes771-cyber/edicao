@@ -1,0 +1,18 @@
+{
+ "_roteiro": "Lorena: 10/12 AD 04 - Fit Hair (Always Fit) (mostra o pote nas mãos de ~110 s a ~140 s do bruto: sem B-roll); gancho com roupa normal (blusa preta, escova) e resto de blazer branco, como gravado; sem headline (roteiro não pede); legenda vermelho (branca, borda preta, marcação vermelha); seta laranja do CTA até o fim",
+ "_copy": "Compro biotina na farmácia pra o meu cabelo, pago 15 reais, bem baratinho, será que é a mesma coisa? Bom, muita gente toma biotina e fala que não vê efeito nenhum, e eu vou te explicar o porquê de uma forma bem direta. O que eu vejo é que o problema não é tomar. A pessoa vai na boa intenção, mas o problema é o que ela escolhe tomar. A gente sabe que a biotina é aquela vitamina que todo mundo conhece quando o assunto é cabelo. Só que o fio não depende só dela. Ele precisa de ferro, zinco, cobre, cisteína, B12... É um conjunto de nutrientes trabalhando junto. Por isso tanta gente vive nessa: usa ampola, passa máscara, usa shampoo antiqueda, e o cabelo continua indo pro ralo do mesmo jeito. Chega no fim do dia com o ralo cheio e aquela frustração de que tu faz tudo certo e parece que nada muda. Só que o erro começa na forma que tu compra. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. Os suplementos não são todos iguais. Tem biotina isolada, tem multivitamínico genérico, tem fórmula pensada pra pele, cabelo e unhas, e cada um leva uma coisa diferente pro teu corpo. Por isso não dá pra escolher só pelo preço, sem olhar o que tem dentro do pote. E tem a conta. Se tu for comprar ferro num pote, zinco em outro, cobre em outro, cisteína em outro e B12 em outro, tu gasta fácil mais de R$200 por mês. Faz a conta. Mas agora vem a parte prática. Em vez de montar esse arsenal de potes, esse Fit Hair aqui, da Always Fit, me chamou muito a atenção. Ele já vem tudo numa cápsula só. Ou seja, tu não precisa comprar um monte de pote separado. É só tomar 1 cápsula por dia, com um copo de água, de preferência depois de uma refeição principal, e seguir o dia. Já deixei o link aqui abaixo. Se ele estiver aparecendo pra você, deu sorte, viu? Se tiver aparecendo o link aqui embaixo, é porque ainda tem estoque. É só apertar, garantir o teu e começar a cuidar de você.",
+ "_avisos": [
+  "Tomada errada cortada: 23,72-25,78 s 'mas o problema é que ela escolhe' (fica a última: 'mas o problema é o que ela escolhe tomar'), confirmada com whisper-janela 22,5-28,5.",
+  "Frases paralelas da copy mantidas (não são regravação): 'cobre em outro, cisteína em outro e B12 em outro' (96,8-99,2 s) e 'se tiver aparecendo pra você... / se tiver aparecendo o link aqui embaixo' (129-137 s): as duas estão na copy.",
+  "Grafia corrigida no transcricao.json (whisper-janela 47,5-50,5): 'xampuante, quer, deu cabelo' -> 'shampoo antiqueda, e o cabelo'."
+ ],
+ "_pendenciasUsuario": [],
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "cortar": [[23.72, 25.78]],
+ "manter": [],
+ "produto": [],
+ "fotos": [],
+ "split": [],
+ "headline": null
+}
