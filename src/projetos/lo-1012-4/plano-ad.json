@@ -6,7 +6,9 @@
   "Recomeço cortado: 87,65-89,14 s 'Sem...' (parou, pausa de 0,9 s e recomeçou 'Sem olhar o que tem dentro do pote'); o Whisper tinha engolido uma das cópias: palavra inserida no transcricao.json com tempo pela energia (87,65-88,20) e whisper-janela 86,3-88,4 / 88,2-91.",
   "Frases paralelas da copy mantidas (não são regravação): 'cobre em outro, cisteína em outro e B12 em outro' (96,7-99,0 s) e 'se tiver aparecendo pra você... / se tiver aparecendo o link aqui embaixo' (130-137,5 s): as duas estão na copy.",
   "Transcrição do bruto estava adiantada 0,3-1,9 s em vários trechos (ex.: 'muita gente toma biotina' 10,1 -> 12,1 s; 'Em vez de você montar' 106,5 -> 108,0 s; 'esse Fit Hair' 110,6 -> 112,4 s; 'se tiver aparecendo o link' 134,5 -> 136,0 s): retemporizada por whisper-janela em janelas curtas entre pausas + energia 150-4000 Hz/ >4,5 kHz (original em transcricao-orig.json).",
-  "Grafia corrigida no transcricao.json (whisper-janela 47,5-50,5): 'xampuante, quer, deu cabelo' -> 'shampoo antiqueda, e o cabelo'."
+  "Grafia corrigida no transcricao.json (whisper-janela 47,5-50,5): 'xampuante, quer, deu cabelo' -> 'shampoo antiqueda, e o cabelo'.",
+  "Portão 1º render: REPROVA frase-repetida 'o link aqui embaixo' (~100 s e ~105 s do final) é alarme falso: as duas frases estão na copy ('Já deixei o link aqui abaixo' e 'Se tiver aparecendo o link aqui embaixo, é porque ainda tem estoque'); ela só trocou 'abaixo' por 'embaixo' na primeira, e cada ocorrência segue para o seu complemento (whisper-janela 127,95-132,2 e 135,78-139,7 do bruto). Pedir verificador para aceito_por_principal.",
+  "Portão 1º render: avisos legenda-sincronia 41,2-43,5 s e 85,9-88,1 s são do Whisper do rev (adiantado): energia do final mostra 'e aquela' em 43,0 s (legenda 42,98) e 'esse Fit Hair' em 85,90 s (legenda 85,92)."
  ],
  "_pendenciasUsuario": [],
  "legenda": "meio",
