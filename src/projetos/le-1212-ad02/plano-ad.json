@@ -11,7 +11,7 @@
   "Produto: a criadora NÃO mostra o Complexo B em nenhum quadro (folha do bruto a cada 3 s, folha a 2 fps de 97-111 s e de 138-152 s); em 'esse produto aqui' (100,63 s) ela só gesticula com a mão do lado direito do quadro (folha a 10 fps 100,4-102,0 s), não aponta. B-roll SEM FUNDO (PNG com alfa real) sobreposto depois do montar-ads (regra 04/12 do PNG transparente; overlay com shortest=1, regra 12/12), canto de cima à direita, de 'esse produto aqui' até o fim.",
   "Roupa: a criadora gravou o vídeo inteiro com a mesma regata cinza-clara (sem jaleco nem blusa social na parte de especialista; o gancho já está com roupa normal). É instrução para a criadora, a edição não muda.",
   "grafia do montar-ads: 'me chamou muita atenção' sai na legenda como 'muito a atenção' (texto da copy).",
-  "Correção do verificador (2º render reprovado por ele): o corte de pausas comia vogais finais depois da oclusão do /t/ (o /a/ de 'direta' 20,20-20,28 depois do fechamento 20,12-20,18; o /o/ de 'completo' 109,20-109,27 depois do fechamento 109,10-109,14, que eu tinha lido como ruído separado): manter 20,10-20,32 e 109,10-109,30; também a cauda de 'vitamina' (voz até 54,19; o trecho acabava em 54,117): manter 54,10-54,22; e a pré-sonorização do /b/ de 'bem' (começa em 144,84; o trecho começava em 144,85): manter 144,78-144,90.",
+  "Correção do verificador (2º render reprovado por ele): o corte de pausas comia vogais finais depois da oclusão do /t/ (o /a/ de 'direta' 20,20-20,28 depois do fechamento 20,12-20,18; o /o/ de 'completo' 109,20-109,27 depois do fechamento 109,10-109,14, que eu tinha lido como ruído separado): manter 20,10-20,32 e 109,10-109,30; também a cauda de 'vitamina' (voz até 54,19; o trecho acabava em 54,117): manter 54,10-54,22; e a pré-sonorização do /b/ de 'bem' (começa em 144,84; o trecho começava em 144,85): manter 144,78-144,90. E o /s/ longo de '(de) cianocobalamina' (agudo 58,81-59,09 s, o corte 58,95-59,05 tirava o meio): manter 58,80-59,10.",
   "Render: montar-ads com --saida out/le-1212-ad02-final-base.mp4 e sobreposição do PNG por out/le-1212-ad02-sobrepor.py (pela fila) -> out/le-1212-ad02-final.mp4; remontar exige refazer a sobreposição."
  ],
  "_pendenciasUsuario": [],
@@ -64,6 +64,10 @@
   [
    56.95,
    57.25
+  ],
+  [
+   58.8,
+   59.1
   ],
   [
    64.15,
