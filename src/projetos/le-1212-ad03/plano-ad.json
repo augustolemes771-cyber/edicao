@@ -6,9 +6,55 @@
   "headline": null,
   "split": [],
   "fotos": [],
-  "produto": [],
-  "cortar": [[87.30, 94.55]],
+  "produto": [
+    {
+      "de": 101.08,
+      "ate": 108.58,
+      "img": "public/projetos/le-1212-ad03/complexo-b-alwaysfit-1.png",
+      "modo": "canto",
+      "box": [
+        800,
+        40,
+        248,
+        330
+      ]
+    },
+    {
+      "de": 147.58,
+      "ate": 155.3,
+      "img": "public/projetos/le-1212-ad03/complexo-b-alwaysfit-2.png",
+      "modo": "canto",
+      "box": [
+        800,
+        40,
+        248,
+        330
+      ]
+    }
+  ],
+  "cortar": [
+    [
+      87.3,
+      94.55
+    ]
+  ],
   "manter": [],
-  "_avisos": [],
-  "_pendenciasUsuario": []
+  "_avisos": [
+    "Tomada errada cortada: 87,30-94,55 s do bruto ('que sai assim, gente, caríssimo, e virar um porta-comprimidos ambulante, tomando várias... Errei...'); fica a última tomada, 'Que sai caríssimo e virar um porta-comprimidos ambulante, tomando várias cápsulas o dia todo' (ataque do 'Que' em 94,61 s pela energia: /k/ em 94,60; o Whisper e o whisper-janela punham em 92,7-93,4, dentro do silêncio 92,65-94,58).",
+    "REPETIÇÃO SUSPEITA do ads-literal em 18,3-24,0 ('o problema'), 31,8-33,5 ('ajuda na'), 41,0-43,8 ('nas mãos'), 47,7-53,5 ('na forma'), 77,6-78,8 ('toma, toma, toma'), 102,7-107,2 ('o Complexo B') e 109,5-117,8 ('na forma de... forma ativa da') = anáforas/frases paralelas da própria copy, mantidas.",
+    "Transcrição retemporizada (Whisper adiantado 0,3 s na mediana, até 1,2 s depois do 'Errei'): alinhamento forçado palavra a palavra (torchaudio MMS_FA, venv-demucs; out/le-1212-ad03-alinhar.py + out/le-1212-ad03-aplicar-alinhado.py, receita lo-1012-1), conferido pela energia (out/le-1212-ad03-energia.py) em 3,4 ('quinze'), 13,3-13,6 ('te explicar'), 27,2 ('A B12'), 40,5 ('nos pés'), 52,3 ('estão'), 63,4-63,8 ('é aqui'), 94,6 ('Que'), 104,2 ('me chamou'), 122,6-123,2 ('em uma'), 145,7 ('um monte'). Ajustes à mão: 'que é a' (6,63-6,83, o alinhador deu 0,02 s ao 'é' e ele saía da legenda) e 'uma' em 123,20 s. Original em transcricao-orig.json; nenhuma palavra apagada.",
+    "Produto 'sem fundo': ela NÃO mostra o produto em nenhuma parte (folhas de quadros 0-155 s, 100-112 s e 144-155 s: só um ponteiro com coelhinho branco e as mãos; o pôster AlwaysFit no fundo não é o produto). B-roll do Complexo B Always Fit (.painel/mcf/ref/complexo-b-alwaysfit.jpg) recortado do fundo branco e composto sobre a mediana do próprio bruto (canto de cima à direita, box [800,40,248,330], sem tela dividida, mesma receita do lo-0412-1, que é a mesma copy): out/le-1212-ad03-produto.py. Janelas: 1ª menção 'Esse produto aqui, gente, o Complexo B da Always Fit... já completo' (101,08-108,58 s) e do CTA 'Eu já deixei o link' até o fim (147,58 s-fim). A região do box fica parada nessas janelas (diferença média 1,8 de 255 para a mediana; nada entra no box até 154,3 s, fim do final). Ela não aponta para nenhum lado em 'esse produto aqui' (folha 100,9-103,3 s).",
+    "Roupa: blazer preto com blusa clara o vídeo todo (sem a troca 'roupa normal' na dúvida -> jaleco/blusa branca na parte de especialista que o roteiro pedia à criadora): material gravado, não é coisa de edição.",
+    "Copy não gravada: o bruto acaba em 'Se ele estiver aparecendo pra você, você deu sorte.' (fim da voz 153,94 s; silêncio até 155,3 s, energia ~-16 dB). Falta 'viu? É só apertar, garantir o seu e começar a cuidar de você.' -> _pendenciasUsuario copy-nao-gravada (não bloqueia; o vídeo termina no CTA do link/carrinho com a seta)."
+  ],
+  "_pendenciasUsuario": [
+    {
+      "tipo": "copy-nao-gravada",
+      "pediu": "fim da copy: 'Se ele estiver aparecendo pra você, deu sorte, viu? É só apertar, garantir o seu e começar a cuidar de você.'",
+      "temos": "a criadora parou em 'você deu sorte.' (153,9 s do bruto); a última frase do CTA não foi gravada",
+      "fez": "o vídeo termina em 'você deu sorte' com o produto no canto e a seta do CTA até o fim",
+      "pergunta": "Entregar assim, terminando em 'você deu sorte'? [A] sim, fica assim [B] pedir à Letícia para gravar só a frase final e emendar",
+      "bloqueia": false
+    }
+  ]
 }
