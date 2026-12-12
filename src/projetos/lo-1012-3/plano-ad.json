@@ -5,7 +5,9 @@
   "Sem tomada errada: ads-literal 0 tomadas engolidas; as 2 REPETIÇÕES SUSPEITAS (16,81-21,63 s 'o problema não é tomar ... Mas o problema é a forma' e 45,74-52,48 s 'forma que você compra ... uma forma que') são frases paralelas da copy: mantidas.",
   "Transcrição retemporizada (out/lo-1012-3-encaixar.py; original em transcricao-orig.json / transcricao-whisper.json): o Whisper adiantava a fala inteira 0,3-0,8 s ('Olha,' em 0,00 s com a voz em 0,85 s pela energia; 'Gente,' 86,54 s com a voz em 86,90 s); deslocado +0,42 s e cada trecho de fala remapeado nos limites do silencios.json. Grafia: monjá -> Mounjar, natural -> Natural, bliscar -> beliscar, fenogrego -> feno-grego.",
   "Extras falados fora da copy mantidos (naturais): 'Olha,' no gancho, 'Gente,' (x4), 'né?', 'Aproveita!' no fim (125,0-125,95 s).",
-  "Produto sem fundo entra por sobreposição com alfa DEPOIS do render do montar-ads (o montar-ads achata PNG transparente; regra 04/12): out/lo-1012-3-sobrepor.py."
+  "Produto sem fundo entra por sobreposição com alfa DEPOIS do render do montar-ads (o montar-ads achata PNG transparente; regra 04/12): out/lo-1012-3-sobrepor.py.",
+  "Depois do 1º portão (aviso legenda-sincronia 83,2-85,3 s do final, 'GENTE VÊ MUITO EM QUEM'): 99,6-106,5 s do bruto com os tempos do whisper-janela (bate com a energia) e as palavras faladas 'tá?' (104,3) e 'né?' (106,2) acrescentadas (out/lo-1012-3-encaixar.py --janela).",
+  "Rabo: o 1º render cortava 0,07 s depois do fim de 'Aproveita!' (voz até ~126,0 s pela energia; portão: folga 0,02 s); manter [125,7-126,4] deixa ~0,35 s de silêncio no fim."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
@@ -15,6 +17,11 @@
  "produto": [],
  "fotos": [],
  "sons": [],
- "manter": [],
+ "manter": [
+  [
+   125.7,
+   126.4
+  ]
+ ],
  "cortar": []
 }
