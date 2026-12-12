@@ -7,11 +7,34 @@
  "legenda": "meio",
  "cortar": [],
  "manter": [
-  [0.0, 7.05],
-  [8.99, 10.65],
-  [27.07, 28.65],
-  [40.67, 42.35],
-  [52.41, 54.05]
+  [
+   0.0,
+   7.05
+  ],
+  [
+   8.99,
+   10.65
+  ],
+  [
+   27.07,
+   28.65
+  ],
+  [
+   40.67,
+   42.35
+  ],
+  [
+   52.41,
+   54.05
+  ],
+  [
+   37.66,
+   37.86
+  ],
+  [
+   117.84,
+   118.0
+  ]
  ],
  "_avisos": [
   "Tempos do bruto NÃO mudaram (deslocamento 0): o vídeo do bruto-orig.mov foi copiado sem recodificar e só o áudio ganhou a voz IA. bruto-orig.mov e src/projetos/v0812-ad03/orig/ guardados; transcricao-orig.json = transcrição do bruto sem a IA.",
@@ -19,7 +42,8 @@
   "transcricao.json retranscrito do bruto novo (Whisper pela fila) e retemporizado pela energia: gancho até 6,70 s, Opa 7,00, Vitamina B6/B9/B7/B12 no tempo exato da voz IA (9,19-10,45 / 27,27-28,45 / 40,87-42,15 / 52,61-53,85), Nota 4 10,74, Nota 3 28,74, Top 2 42,36, Top 1 54,00; fins de 'comigo', 'horas', 'eixo', 'fora' pela energia. 'Revitability' -> 'Revita Beauty'.",
   "manter no gancho IA (0-7,05) e nos nomes IA (±0,2 s) para o corte de pausas não comer a voz IA.",
   "Voz IA: edge-tts Francisca +9 dB com limitador 0,89 (o v0812-ad02 usou +5 dB e a IA ficou ~5 dB abaixo da Vanessa; aqui medido: IA -9,1 a -10,8 dB x fala dela -8,2 dB, nível ativo p50).",
-  "Ela fala algumas frases um pouco diferentes da copy ('E por isso eu peguei esse daqui, ó. Ele é o Complexo B da Revita Beauty', 'uma B9 no outro', 'kit que vem com dois, com três potes', 'Clica aqui embaixo que você já vai cair na página'): gravado assim, mantido."
+  "Ela fala algumas frases um pouco diferentes da copy ('E por isso eu peguei esse daqui, ó. Ele é o Complexo B da Revita Beauty', 'uma B9 no outro', 'kit que vem com dois, com três potes', 'Clica aqui embaixo que você já vai cair na página'): gravado assim, mantido.",
+  "manter 37,66-37,86 e 117,84-118,00: começo de 'E deu' e o /s/ de 'Se o link' (energia acima de 4,5 kHz -25 a -32 dB) que o corte de pausas pela banda de voz comia."
  ],
  "_pendenciasUsuario": [
   {
