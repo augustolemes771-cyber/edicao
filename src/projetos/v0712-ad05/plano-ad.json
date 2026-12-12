@@ -1,0 +1,29 @@
+{
+ "_roteiro": "Vanessa Aranha: 07/12 AD 05 - Super Fibras Soufit (mostra: sem B-roll; ela segura o pote Super Fibras de ~18 s até o fim); headline 'P@nça de baiacu 🐡🐡🐡' / 'NUNCA MAIS' em 2 linhas no centro (como na ref, sobre a barriga, abaixo da legenda), tipografia da captura (branca, contorno/sombra escura, estilo TikTok), do início ao fim; piii em 'inchada'; legenda padrão vermelho; seta do CTA até o fim.",
+ "_copy": "Copy: Eu não sei vocês, mas baiacu esse final de ano... Ahn, ahn, ahn, ahn! Não sei se você sofre disso também, amiga. Mas assim, eu até acordo com a barriguinha ok. Mas eu como uma coisa diferente, e aí já vira um baiacu. Eu fico muito inchada, principalmente com glúten. Então essa é a Super Fibras da Soufit, e ela é sem glúten, tá? Tem tudo quanto é tipo de fibra aqui dentro, minha filha. Tem psyllium, tem inulina e ainda vem com magnésio, L-glutamina e cúrcuma. Ela entra na minha rotina do dia a dia, e principalmente pra quem é constipado, ter a fibra do dia a dia faz toda a diferença. Então, meu amor, isso aqui, ó, nas viagens de fim de ano, como é prático, né, que você só mistura 1 dosador com água. Vai ser meu melhor amigo. E é difícil confiar nessas coisas da internet, então eu fiquei meio receosa quando eu peguei pra mim. Mas eles têm uma política de devolução que se você não tiver os resultados que você espera, enfim... Porque eles se garantem, entendeu? Você podia devolver. Mas óbvio que eu não quis devolver. Inclusive, eu tô aproveitando promoção que tá tendo agora pra repor o meu estoque daqui pro fim do ano, tá? E aproveita agora que ela tá com promoção, porque eu nunca vi por esse preço, sério. Essa aqui vai ser nossa melhor amiga nas viagens. Aperte no link abaixo e pegue o seu.",
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "headline": null,
+ "cortar": [],
+ "mudosBruto": [
+  [15.74, 16.36]
+ ],
+ "sons": [
+  {
+   "de": 15.74,
+   "arquivo": "public/projetos/v0712-ad05/piii.wav",
+   "dur": 0.62,
+   "volume": 1.0
+  }
+ ],
+ "produto": [],
+ "_avisos": [
+  "Sem tomada errada: as 2 REPETIÇÕES SUSPEITAS do ads-literal (0,18-4,44 'eu não sei vocês... eu não sei amiga' e 32,3-37,6 'dia a dia... dia a dia') são da copy ('Eu não sei vocês' / 'Não sei se você sofre'; 'rotina do dia a dia' / 'fibra do dia a dia'), conferidas com whisper-janela: mantidas.",
+  "Produto: ela segura o pote Super Fibras na mão de ~18 s até o fim (folha de quadros do bruto) -> sem B-roll (regra 4).",
+  "piii: 'inchada' medido pela energia (150-1500 Hz + >4,5 kHz em blocos de 20 ms: vale entre 'muito' e 'in' em 15,72-15,76; 'ch' 15,90-16,00; pausa 16,34-16,44; 'principalmente' começa 16,46) + whisper-janela em janelas curtas (14,9-15,75 acaba em 'muito'; 16,36-17,2 começa em 'principalmente'; 14,9-16,44 = '... muito inchada') = 15,74-16,36 s do bruto; mudosBruto + bipe piii.wav 0,62 s. Na legenda a palavra sai 'inch@da' (como 'P@nça' da headline).",
+  "Copy 'Ahn, ahn, ahn, ahn!' não foi gravada (ela não faz o som): copy-nao-gravada pequena, fica assim sem pedir regravação (regra 11/12).",
+  "Headline entra por sobreposição com alfa DEPOIS do render do montar-ads (o montar-ads não desenha emoji colorido; precedente lo-0612-3, o mesmo AD da Lorena). Script: out/v0712-ad05-sobrepor.py; base em out/v0712-ad05-final-base.mp4.",
+  "Transcrição: só retemporizado 'E eu fico muito inchada, principalmente com glúten' (14,96-17,65 s) pela energia (o Whisper adiantava ~0,4 s) e trocado 'inchada' por 'inch@da'; nada apagado (original em transcricao-orig.json)."
+ ],
+ "_pendenciasUsuario": []
+}
