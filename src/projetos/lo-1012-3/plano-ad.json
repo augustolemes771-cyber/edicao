@@ -7,7 +7,8 @@
   "Extras falados fora da copy mantidos (naturais): 'Olha,' no gancho, 'Gente,' (x4), 'né?', 'Aproveita!' no fim (125,0-125,95 s).",
   "Produto sem fundo entra por sobreposição com alfa DEPOIS do render do montar-ads (o montar-ads achata PNG transparente; regra 04/12): out/lo-1012-3-sobrepor.py.",
   "Depois do 1º portão (aviso legenda-sincronia 83,2-85,3 s do final, 'GENTE VÊ MUITO EM QUEM'): 99,6-106,5 s do bruto com os tempos do whisper-janela (bate com a energia) e as palavras faladas 'tá?' (104,3) e 'né?' (106,2) acrescentadas (out/lo-1012-3-encaixar.py --janela).",
-  "Rabo: o 1º render cortava 0,07 s depois do fim de 'Aproveita!' (voz até ~126,0 s pela energia; portão: folga 0,02 s); manter [125,7-126,4] deixa ~0,35 s de silêncio no fim."
+  "Rabo: o 1º render cortava 0,07 s depois do fim de 'Aproveita!' (voz até ~126,0 s pela energia; portão: folga 0,02 s); manter [125,7-126,4] deixa ~0,35 s de silêncio no fim.",
+  "Reprova do verificador (12/12, sincronia > 0,3 s): frases inteiras retemporizadas com os instantes do verificador + energia do final (out/lo-1012-3-verificador.py; antes em transcricao-antes-verificador.json): gancho 'Olha... pago 15 reais' (-0,33 s), 'Bom, muita gente toma ... nenhum' (+0,5 s), 'Aquele intestino preso', 'é aqui que quase todo mundo erra e ninguém explica direito' (+0,4-0,5 s), 'e feno-grego', 'ficar misturando nada' (-0,3 s), CTA 'e garantir o seu e começar a cuidar de você' (+0,3-0,7 s); 'viu?' da copy acrescentada depois de 'sorte.'."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
