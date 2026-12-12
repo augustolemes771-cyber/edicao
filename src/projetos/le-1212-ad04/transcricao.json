@@ -1715,7 +1715,7 @@
   "confidence": 0.99636
  },
  {
-  "text": " porta-comprimentos",
+  "text": " porta-comprimidos",
   "startMs": 96820,
   "endMs": 97980,
   "timestampMs": null,
@@ -1820,8 +1820,15 @@
   "confidence": 0.88913
  },
  {
-  "text": " Active 7",
+  "text": " Active",
   "startMs": 104430,
+  "endMs": 104795,
+  "timestampMs": null,
+  "confidence": 0.732942
+ },
+ {
+  "text": " 7",
+  "startMs": 104795,
   "endMs": 105160,
   "timestampMs": null,
   "confidence": 0.732942
@@ -2555,18 +2562,11 @@
   "confidence": 0.99725
  },
  {
-  "text": " dê",
+  "text": " deu",
   "startMs": 148050,
-  "endMs": 148260,
-  "timestampMs": null,
-  "confidence": 0.92414
- },
- {
-  "text": " o",
-  "startMs": 148260,
   "endMs": 148330,
   "timestampMs": null,
-  "confidence": 0.848139
+  "confidence": 0.92414
  },
  {
   "text": " sorte,",
