@@ -1,0 +1,34 @@
+{
+ "_roteiro": "Vanessa: 08/12 AD 03 - Complexo B (Revita Beauty) (mostra o pote a partir de 'E por isso eu peguei esse daqui, ó' ~80,6 s: sem B-roll); sem legenda, sem headline; partes em AZUL da copy (gancho '4 vitaminas ... B12 de farmácia.' e os nomes Vitamina B6/B9/B7/B12) na voz IA (edge-tts pt-BR-FranciscaNeural, mesma voz e mesmos arquivos do v0812-ad01/ad02), misturada no bruto: bruto.mov = bruto-orig com o vídeo intacto e a voz IA no áudio (ela deixou 6,9 s calados no começo: gancho IA 0,20-6,70 s; nomes IA nas pausas que ela deixou) (src/projetos/v0812-ad03/ia.json, ia-bruto.json; out/v0812-ad03-ia.py); lista 1./2./3./4. à esquerda com VITAMINA B6(4), VITAMINA B9(3), VITAMINA B7(2), VITAMINA B12(1) entrando na fala da IA, como a captura da ref, até o produto aparecer (src/projetos/v0812-ad03/lista.json; out/v0812-ad03-lista.py sobreposta ao final-base); seta até o fim",
+ "_copy": "Copy: 4 vitaminas que toda mulher que vive cansada precisa conhecer antes de comprar mais uma B12 de farmácia. Opa, vem comigo! Vitamina B6, nota 4. Contribuiu pro metabolismo de proteínas, carboidratos e gorduras e ajudou a imunidade. Mas sozinha ela não deu conta, e foi por isso que eu vivia frustrada: tomava vitamina solta e continuava acordando cansada mesmo dormindo 8 horas. Vitamina B9, nota 3. É o metilfolato, a forma ativa da B9. Ajuda na formação das células vermelhas do sangue e na síntese de aminoácidos, e deu aquela sensação de corpo mais no eixo. Vitamina B7, top 2. Atua na manutenção da pele, do cabelo e das mucosas. Foi a que fez eu sentir que meu corpo tava sendo cuidado por dentro, e não só por fora. Vitamina B12, top 1. É a metilcobalamina, a forma ativa da B12, a que o corpo consegue reconhecer e absorver. Contribui pro metabolismo energético reduzindo o cansaço e a fadiga. Foi a que mais pesou na minha rotina de quem vivia sem energia, sem ânimo pra nada. Só que comprar tudo isso separado, uma B6 num pote, B9 em outro, B12 em outro, sai mais de R$200 por mês. E você ainda vira um porta-comprimidos ambulante. Por isso eu peguei o Complexo B Revita Beauty. Com apenas 1 cápsula por dia, depois da refeição principal, ele junta todas as 8 vitaminas do complexo B no mesmo pote. A B9 e a B12 vêm na forma ativa. Cada pote tem 60 cápsulas e dura 2 meses. E ainda não tem glúten. Tá saindo bem mais em conta comprar por aqui do que em farmácia. E se você quiser ficar tranquila por mais tempo, tem o kit de 2 e de 3 potes. É produto original, pronta entrega e envio rápido. Clica no link aqui embaixo e cai direto na página do produto, com a ficha completa. Se o link tiver aparecendo aí no cantinho da tela, deu sorte, viu? Ainda tem estoque, e o estoque voa todo dia. Clica e garante o seu antes que acabe.",
+ "semLegenda": true,
+ "headline": null,
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "cortar": [],
+ "manter": [
+  [0.0, 7.05],
+  [8.99, 10.65],
+  [27.07, 28.65],
+  [40.67, 42.35],
+  [52.41, 54.05]
+ ],
+ "_avisos": [
+  "Tempos do bruto NÃO mudaram (deslocamento 0): o vídeo do bruto-orig.mov foi copiado sem recodificar e só o áudio ganhou a voz IA. bruto-orig.mov e src/projetos/v0812-ad03/orig/ guardados; transcricao-orig.json = transcrição do bruto sem a IA.",
+  "Sem tomada errada: a única repetição suspeita (82,69-91,51 'Complexo B da Revita Beauty ... oito vitaminas do Complexo B') é texto da copy (o nome do produto e 'vitaminas do complexo B' aparecem 2x na copy).",
+  "transcricao.json retranscrito do bruto novo (Whisper pela fila) e retemporizado pela energia: gancho até 6,70 s, Opa 7,00, Vitamina B6/B9/B7/B12 no tempo exato da voz IA (9,19-10,45 / 27,27-28,45 / 40,87-42,15 / 52,61-53,85), Nota 4 10,74, Nota 3 28,74, Top 2 42,36, Top 1 54,00; fins de 'comigo', 'horas', 'eixo', 'fora' pela energia. 'Revitability' -> 'Revita Beauty'.",
+  "manter no gancho IA (0-7,05) e nos nomes IA (±0,2 s) para o corte de pausas não comer a voz IA.",
+  "Voz IA: edge-tts Francisca +9 dB com limitador 0,89 (o v0812-ad02 usou +5 dB e a IA ficou ~5 dB abaixo da Vanessa; aqui medido: IA -9,1 a -10,8 dB x fala dela -8,2 dB, nível ativo p50).",
+  "Ela fala algumas frases um pouco diferentes da copy ('E por isso eu peguei esse daqui, ó. Ele é o Complexo B da Revita Beauty', 'uma B9 no outro', 'kit que vem com dois, com três potes', 'Clica aqui embaixo que você já vai cair na página'): gravado assim, mantido."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "Cria uma voz na IA que irá falar isso (partes em azul)",
+   "temos": "sem ElevenLabs (regra do lote)",
+   "fez": "voz neural grátis edge-tts pt-BR-FranciscaNeural (feminina), a mesma do v0812-ad01/ad02, no gancho e nos 4 nomes de vitamina",
+   "pergunta": "A voz IA feminina (Francisca) serve ou prefere outra? [manter Francisca] [trocar por voz masculina Antonio] [outra voz que você mandar]",
+   "bloqueia": false
+  }
+ ]
+}
