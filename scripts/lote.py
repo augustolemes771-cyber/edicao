@@ -622,6 +622,14 @@ def entregar():
         for m in msgs: print('  ', m)
         if not ok and not forcar: continue
         if not ok: print('   --forcar: entregando apesar do portão (registrado em out/conferir/entregas.jsonl; diga no relatório)')
+        # 12/12 (lo-0812-7r): vídeo novo com o mesmo nome de um já entregue sobrescreveu o final E o original antigos.
+        # Entrega nova nunca escreve por cima: outro vídeo com o mesmo nome vai para "<nome> (2)", "(3)"...
+        def ocupado(d): return os.path.exists(os.path.join(d, nome + '.mp4')) or any(os.path.exists(os.path.join(d, os.path.basename(o))) for o in origs)
+        if ocupado(dest):
+            n = 2
+            while ocupado(f'{dest} ({n})'): n += 1
+            dest = f'{dest} ({n})'; alvo = os.path.join(dest, nome + '.mp4')
+            print(f'   JÁ EXISTE entrega com esse nome: indo para {os.path.basename(dest)} (nada foi sobrescrito)')
         if seco: continue
         os.makedirs(dest, exist_ok=True)
         if not copia_conferida(final, alvo): continue
