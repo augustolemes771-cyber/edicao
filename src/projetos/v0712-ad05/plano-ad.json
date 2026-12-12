@@ -6,7 +6,10 @@
  "headline": null,
  "cortar": [],
  "mudosBruto": [
-  [15.74, 16.36]
+  [
+   15.74,
+   16.36
+  ]
  ],
  "sons": [
   {
@@ -21,9 +24,9 @@
   "Sem tomada errada: as 2 REPETIÇÕES SUSPEITAS do ads-literal (0,18-4,44 'eu não sei vocês... eu não sei amiga' e 32,3-37,6 'dia a dia... dia a dia') são da copy ('Eu não sei vocês' / 'Não sei se você sofre'; 'rotina do dia a dia' / 'fibra do dia a dia'), conferidas com whisper-janela: mantidas.",
   "Produto: ela segura o pote Super Fibras na mão de ~18 s até o fim (folha de quadros do bruto) -> sem B-roll (regra 4).",
   "piii: 'inchada' medido pela energia (150-1500 Hz + >4,5 kHz em blocos de 20 ms: vale entre 'muito' e 'in' em 15,72-15,76; 'ch' 15,90-16,00; pausa 16,34-16,44; 'principalmente' começa 16,46) + whisper-janela em janelas curtas (14,9-15,75 acaba em 'muito'; 16,36-17,2 começa em 'principalmente'; 14,9-16,44 = '... muito inchada') = 15,74-16,36 s do bruto; mudosBruto + bipe piii.wav 0,62 s. Na legenda a palavra sai 'inch@da' (como 'P@nça' da headline).",
-  "Copy 'Ahn, ahn, ahn, ahn!' não foi gravada (ela não faz o som): copy-nao-gravada pequena, fica assim sem pedir regravação (regra 11/12).",
   "Headline entra por sobreposição com alfa DEPOIS do render do montar-ads (o montar-ads não desenha emoji colorido; precedente lo-0612-3, o mesmo AD da Lorena). Script: out/v0712-ad05-sobrepor.py; base em out/v0712-ad05-final-base.mp4.",
-  "Transcrição: só retemporizado 'E eu fico muito inchada, principalmente com glúten' (14,96-17,65 s) pela energia (o Whisper adiantava ~0,4 s) e trocado 'inchada' por 'inch@da'; nada apagado (original em transcricao-orig.json)."
+  "'Ahn, ahn, ahn, ahn!' da copy ESTÁ gravado (bruto 3,60-4,45 s, 4 pulsos medidos pela energia; o Whisper não transcreveu e o portão o dava como copy não gravada): inserido no transcricao.json para sair na legenda.",
+  "Transcrição retemporizada pela energia (150-1500 Hz e sibilantes >4,5 kHz), whisper-janela começando no fim de pausa e whisper com DTW do bruto (out/v0712-ad05-dtw.json), depois conferida janela a janela no final (legenda x energia): toda a fala dentro de ~0,2 s. Trocado 'inchada' por 'inch@da'; nada apagado (original em transcricao-orig.json)."
  ],
  "_pendenciasUsuario": []
 }
