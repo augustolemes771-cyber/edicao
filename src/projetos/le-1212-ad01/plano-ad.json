@@ -7,7 +7,8 @@
   "ads-literal: 8 REPETIÇÕES SUSPEITAS. 2 são tomadas erradas com 'Errei.' falado: 'Bom, muita gente toma B12 e fala que depois não vê... Errei.' (9,51-14,05 s do bruto; recomeço em 16,04) e 'É produto original, bem embalado e com pronta entrega. Errei.' (139,35-143,6 s; recomeço em 145,17): cortar, fica a última. As outras 6 são anáfora/frases paralelas da copy ('o problema... o problema', 'ajuda na memória, ajuda na', 'na forma da... na forma', 'toma, toma, toma', 'Complexo B... Complexo B', 'na forma de... na forma de'): ficam.",
   "Produto: a criadora não mostra o Complexo B em nenhum quadro (folha a cada 3 s do bruto inteiro e folha a 2 fps de 99-111 s e 148-154,6 s: em 'esse produto aqui' só gesticula com a mão do lado direito do quadro): B-roll SEM FUNDO sobreposto depois do montar-ads (regra 04/12 do PNG transparente), de 'esse produto aqui' até o fim.",
   "Render: montar-ads com --saida out/le-1212-ad01-final-base.mp4 e sobreposição do PNG por out/le-1212-ad01-sobrepor.py (pela fila) -> out/le-1212-ad01-final.mp4; remontar exige refazer a sobreposição.",
-  "'amigas' em 'esse produto aqui, amigas, o Complexo B' e 'pra vocês aqui' no CTA foram falados pela criadora (fora da copy): ficam."
+  "'amigas' em 'esse produto aqui, amigas, o Complexo B' e 'pra vocês aqui' no CTA foram falados pela criadora (fora da copy): ficam.",
+  "Fim: 'sua' final medido pela energia 153,60-153,95 s (o 'ua' é fraco, 13-16 dB) e o montar pegava a voz só até 153,70 (rabo até 154,05, ~0,1 s depois da fala): manter [153,60, 154,45] para o rabo de ~0,5 s sem comer o fim da palavra (regra 02/12)."
  ],
  "_pendenciasUsuario": [],
  "legenda": "meio",
@@ -23,7 +24,12 @@
    145.1
   ]
  ],
- "manter": [],
+ "manter": [
+  [
+   153.6,
+   154.45
+  ]
+ ],
  "fotos": [],
  "produto": []
 }

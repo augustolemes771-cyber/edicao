@@ -7,11 +7,17 @@
   "Transcrição (grafia, conferida com whisper-janela): 'porta-comprimentos' -> 'porta-comprimidos' (96,6-101,8 s); 'dê o sorte' -> 'deu sorte' (148,3-154,6 s); 'Active 7' dividido em 2 entradas; 'O' falso antes de 'Magnésio não é tudo igual' (71 s; whisper-janela 70,6-74,0 ouve 'magnésio' em 71,08 sem 'O') retirado. 'o problema não vai tomar' ficou como ela fala (o Whisper ouve 'vai' nas duas passadas; a copy diz 'não é tomar'). Original em transcricao-orig.json; out/le-1212-ad04-texto.py.",
   "Sincronia: o Whisper do bruto estava adiantado no vídeo inteiro (mediana 0,34 s, até 0,9 s; regra 12/12). Transcrição inteira re-encaixada por ALINHAMENTO FORÇADO (torchaudio MMS_FA, venv-demucs, CPU; out/le-1212-ad04-alinhar.py + out/le-1212-ad04-aplicar-alinhado.py, receita lo-1012-1) sobre o texto corrigido (transcricao-antes-encaixe.json). Conferido pela energia (out/le-1212-ad04-ataques.py / energia.py): 'forma' 13,24 e 81,16 caem no /f/; 'Esse' 102,31 e 'Ele' 28,40 ~0,08 s depois da subida da voz; 'na' 33,62 0,12 s depois.",
   "Produto 'sem fundo': o montar-ads achata PNG transparente; render em out/le-1212-ad04-final-base.mp4 e sobreposição com alfa por out/le-1212-ad04-sobrepor.py -> out/le-1212-ad04-final.mp4 (receita lo-1012-1), pela fila da placa. Caixa [740,40,320,360] (canto de cima à direita, acima da cabeça; ela não aponta para um lado na frase do produto, só gesticula na frente do corpo).",
-  "Roupa (itens 3 e 4 do checklist, pedidos à CRIADORA): ela gravou tudo de blusa preta, no mesmo cenário (escritório com estante e cadeira gamer), sem jaleco nem blusa branca/clara na parte de especialista. Material gravado, não é coisa de edição."
+  "Roupa (itens 3 e 4 do checklist, pedidos à CRIADORA): ela gravou tudo de blusa preta, no mesmo cenário (escritório com estante e cadeira gamer), sem jaleco nem blusa branca/clara na parte de especialista. Material gravado, não é coisa de edição.",
+  "manter 0,22-0,45 s: o 1º trecho começava em 0,383 s, no meio do estalo/oclusão do /k/ de 'Compro' (energia 0,36-0,40 s, vogal 0,44 s); fica ~0,14 s de silêncio antes da 1ª fala."
  ],
  "_pendenciasUsuario": [],
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   0.22,
+   0.45
+  ]
+ ],
  "produto": [],
  "fotos": [],
  "split": [],
