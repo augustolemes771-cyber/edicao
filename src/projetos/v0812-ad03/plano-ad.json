@@ -34,6 +34,10 @@
   [
    117.84,
    118.0
+  ],
+  [
+   26.6,
+   26.82
   ]
  ],
  "_avisos": [
@@ -43,7 +47,7 @@
   "manter no gancho IA (0-7,05) e nos nomes IA (±0,2 s) para o corte de pausas não comer a voz IA.",
   "Voz IA: edge-tts Francisca +9 dB com limitador 0,89 (o v0812-ad02 usou +5 dB e a IA ficou ~5 dB abaixo da Vanessa; aqui medido: IA -9,1 a -10,8 dB x fala dela -8,2 dB, nível ativo p50).",
   "Ela fala algumas frases um pouco diferentes da copy ('E por isso eu peguei esse daqui, ó. Ele é o Complexo B da Revita Beauty', 'uma B9 no outro', 'kit que vem com dois, com três potes', 'Clica aqui embaixo que você já vai cair na página'): gravado assim, mantido.",
-  "manter 37,66-37,86 e 117,84-118,00: começo de 'E deu' e o /s/ de 'Se o link' (energia acima de 4,5 kHz -25 a -32 dB) que o corte de pausas pela banda de voz comia."
+  "manter 26,60-26,82, 37,66-37,86 e 117,84-118,00: o /s/ final de 'horas', começo de 'E deu' e o /s/ de 'Se o link' (energia acima de 4,5 kHz -25 a -32 dB) que o corte de pausas pela banda de voz comia."
  ],
  "_pendenciasUsuario": [
   {
