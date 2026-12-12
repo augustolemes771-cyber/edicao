@@ -6,7 +6,9 @@
   "Gancho retemporizado pela energia (Whisper atrasava/espalhava nas pausas em que ela risca o rosto): fala começa em 0,55 s; 'ó' 2,60-3,90; 'linha de expressão aqui e' 4,80-6,60; 'aqui também' 9,30-10,55; 'ou se a sua pele...' 12,05 s (whisper-janela 11,9-16); 'eu vou te mostrar' 15,62 s. 'Gente' 51,10 e 'Olha' 88,45 (energia).",
   "Transcrição: 'colágeno neutralizado' -> 'hidrolisado' (copy e rótulo do produto) e 'não corri o risco' -> 'corria' (grafia). Original em transcricao-orig.json.",
   "'Aproveita!' (111,8-113,0 s) fora da copy, falado por ela no fim: mantido (CTA, não é tomada).",
-  "Headline em 1 linha (ficha: 'HEADLINE em 1 linha') apesar da captura da ref em 2 linhas; texto da ficha em minúsculas como a tipografia da ref."
+  "Headline em 1 linha (ficha: 'HEADLINE em 1 linha') apesar da captura da ref em 2 linhas; texto da ficha em minúsculas como a tipografia da ref.",
+  "frase-repetida falsa do portão ('com um aspecto de' 2x): são duas frases DIFERENTES da copy ('sua pele tá com aspecto de mexerica velha' e 'eu tava com um aspecto de cansada'); a criadora acrescentou 'um' na 1ª. whisper-janela: 12,98-15,3 s 'tá com um aspecto de mexerica velha' e 29,2 s 'tava com um aspecto de cansada', cada uma segue para o seu complemento. Não é tomada (regra 11/12, la-0412-ad01/lo-0812-6). Pedir o verificador para o aceito_por_principal.",
+  "'É um dos' retemporizado para 60,29-60,58 s (a legenda ficava 0,22 s na tela; o final transcrito mostra 'É' logo depois da emenda de 60,28 s)."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",

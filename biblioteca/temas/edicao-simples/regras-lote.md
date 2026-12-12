@@ -129,6 +129,7 @@ Checklist curto: brief + ficha → ads-literal → whisper-janela nas suspeitas 
 - "Sem legenda" = `"semLegenda": true` (seta e B-roll continuam) (27/11).
 - (04/12) (lote 0412) PNG transparente (produto sem fundo, headline com emoji) não passa pelo montar-ads: render em -final-base.mp4 e sobrepor depois (out/<p>-sobrepor.py, lo-0212-7/lo-0212-5); remontar exige refazer a sobreposição. Fotos novas em .painel/mcf/ref: zencial-ghk*, nac-alwaysfit* (a antiga tinha sumido). Sem foto do Magnésio Active 7 da Revita Beauty.
 - (08/12) Foto de produto no Drive pode estar SEM extensão (PRODUTOS/'magnesio active 7' é um JPEG): listar a pasta PRODUTOS inteira, não só *.jpg/png, antes de dizer que não há foto. Magnésio Active 7 da Revita Beauty: .painel/mcf/ref/magnesio-active7.jpg (não usar a foto do Revita Complexo B).
+- (12/12) (lote 1212, lo-1012-2) Script de sobreposição de PNG transparente (cópia de out/lo-0512-4-sobrepor.py): o -shortest com a imagem em -loop 1 corta os últimos quadros do vídeo (97,83 s x 97,96 s de áudio, portão reprova audio-video). Usar overlay=...:shortest=1 e -t <duração da base> no lugar de -shortest.
 
 ## Entrega (só o principal)
 - Preparar o lote: `python scripts/lote.py tudo --lote <lote>` (listar, copiar, roteiros, preparar, casar, fotos, adiantar); o casar gera fichas, `brief-<p>.md`, `duplas.tsv` e avisa lição sem etiqueta no aprendizado.
