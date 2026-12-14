@@ -1,0 +1,29 @@
+{
+ "_roteiro": "Fernanda: 10/12 AD 05 - Rejuvex (não mostra o produto: nenhum pote nos quadros do bruto, só lenço -> B-roll do Rejuvex Ultra em tela dividida em 'E esse daqui, gente, em específico' até '...cápsula só' e do CTA 'Ó, eu deixei o link' até o fim); gancho com os riscos no rosto como gravado (a criadora riscou testa/entre as sobrancelhas, perto dos olhos e da boca, igual à ref); headline 'segredo do lifiting facial das famosas' em 1 linha, tipografia da captura/ref (texto branco minúsculo, sombra escura, estilo TikTok), ABAIXO DO QUEIXO, durante o gancho (até 'Menina', como na ref, que só mostra a headline no gancho), sobreposta depois do render (out/fe-1012-ad05-sobrepor.py, mesma receita aprovada de lo-0812-7r, que tem o mesmo roteiro); legenda padrão vermelho (abaixo da headline no gancho); seta do CTA até o fim. Render em 2 bases: base A (plano-gancho.json = este plano + legendaY 1420) só no gancho; base B (este plano) do 'Menina' ao fim.",
+ "_copy": "Se você tem flacidez aqui, linha de expressão aqui e aqui, ou sua pele tá com aspecto de mexerica velha, eu vou te mostrar agora um segredinho que tá diretamente incluído na rotina de beleza de quem cuida da pele de dentro pra fora, e que vai te ajudar e muito. Menina, eu tava com um aspecto de cansada sabe? Eu até que dormia bem, mas o problema era outro. Porque a gente passa creme em tudo, só que esses sinais não começam na superfície, eles começam de dentro das células. Com o tempo, a produção de colágeno cai, o ácido hialurônico some e a pele perde sustentação. E esse daqui em específico, ó, ele apoia a firmeza e a elasticidade da pele de dentro pra fora, porque reúne 5 ativos em uma cápsula só. É um dos suplementos de beleza mais comentados desse TikTok. Eu tô usando o Rejuvex Ultra da Life In, que não leva esse nome em vão. Tem colágeno hidrolisado pra dar suporte à estrutura da pele, tem ácido hialurônico, que ajuda na retenção de água e na hidratação, tem resveratrol e retinol, antioxidantes que combatem os radicais livres, e ainda tem biotina, que também cuida do cabelo e das unhas. Deixei o link pra você testar aí, só clica pra garantir o seu. Porque o único defeito desse produto aqui é que zera rápido o estoque e demora muito pra voltar. E se eu fosse você, não corria o risco de ficar sem.",
+ "_avisos": [
+  "Sem tomada errada: a única REPETIÇÃO SUSPEITA do ads-literal (82,52-84,47 'pra você testar aí, só pra você garantir') é a frase da copy ('Deixei o link pra você testar aí, só clica pra garantir o seu') dita por ela com 'pra você' no lugar de 'clica': mantida.",
+  "Transcrição INTEIRA encaixada por alinhamento forçado (torchaudio MMS_FA, receita lo-1012-1: out/fe-1012-ad05-alinhar.py + out/fe-1012-ad05-aplicar-alinhado.py): o Whisper do bruto estava adiantado 0,3-1,2 s no vídeo inteiro (pior em 60-64 s e 88-92 s). Original em transcricao-orig.json; versão antes do encaixe em transcricao-antes-encaixe.json.",
+  "Grafia: 'não corri o risco' -> 'corria' (copy).",
+  "'Pega logo o seu, amiga.' (96,7-97,6 s) fora da copy, falado por ela no fim: mantido (CTA, não é tomada).",
+  "Headline em 1 linha (ficha: 'HEADLINE em 1 linha') apesar da captura da ref em 2 linhas; texto da ficha em minúsculas como a tipografia da ref. 'Quero o formato da legenda com a mesma tipografia dessa imagem' = a captura é a headline da ref (texto branco TikTok); aplicado na headline e a legenda segue o padrão vermelho, como no lo-0812-7r aprovado (mesmo roteiro)."
+ ],
+ "_pendenciasUsuario": [],
+ "estiloLegenda": "vermelho",
+ "produto": [
+  {
+   "de": 44.619,
+   "ate": 53.787,
+   "img": "public/projetos/fe-1012-ad05/rejuvex-ultra-drive.jpg",
+   "modo": "topo"
+  },
+  {
+   "de": 81.672,
+   "ate": 9999,
+   "img": "public/projetos/fe-1012-ad05/rejuvex-ultra-drive.jpg",
+   "modo": "topo"
+  }
+ ],
+ "cortar": [],
+ "manter": []
+}

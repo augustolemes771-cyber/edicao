@@ -1,0 +1,29 @@
+{
+ "_roteiro": "Vanessa: 08/12 AD 06 - Super Fibras (Soufit) (mostra o pote a partir de 'esse daqui' e até o fim: sem B-roll); sem legenda, sem headline; partes em AZUL da copy (gancho '3 suplementos que toda pessoa precisa comprar para quem já passou dos 30.' e os nomes Psyllium/Magnésio/L-glutamina) na voz IA (edge-tts pt-BR-FranciscaNeural, a mesma do v0812-ad04/lo-0712-1 com a mesma ref), misturada NO LUGAR: o gancho sobre o clipe silencioso que ela gravou no início (0-4,8 s, velocidade normal) e cada nome na pausa que ela deixou (src/projetos/v0812-ad06/ia.json e ia-bruto.json; out/v0812-ad06-ia.py); lista 1./2./3. à esquerda com L-GLUTAMINA(1), MAGNÉSIO(2), PSYLLIUM(3) entrando na fala da IA, como a captura da ref (out/v0812-ad06-lista.py sobre o final-base); seta até o fim",
+ "_copy": "3 suplementos que toda pessoa precisa comprar para quem já passou dos 30. Opa, vem comigo! Psyllium, nota 3. Ajuda a completar a ingestão diária de fibras, que quase ninguém bate só com a comida. Mas sozinha ela não deu conta, e foi por isso que eu vivia frustrada: tomava fibra solta e continuava acordando cansada mesmo dormindo 8 horas. Magnésio, nota 2. Contribui pro funcionamento muscular e neuromuscular, e dá aquela sensação de corpo mais no eixo. L-glutamina, nota 1. Aminoácido muito usado em rotinas de alimentação equilibrada e hábitos saudáveis. Só que comprar tudo isso separado, um pote de fibra, um de magnésio, um de glutamina, sai caro. E você ainda vira um porta-comprimidos ambulante. Por isso eu peguei o Super Fibras aqui, da Soufit. Ele junta o mix de 4 fibras, o magnésio e a L-glutamina na mesma fórmula, e ainda vem com cúrcuma. Tudo no mesmo pote. Cada pote tem 300g, são 40 porções, e você só dilui 1 dosador em um copo de água. Tá saindo bem mais em conta comprar por aqui do que em farmácia. Pra não correr o risco de pegar um produto que não é o original, eu recomendo pegar da loja oficial aqui. Você clica no link aqui abaixo e cai direto na página do produto, com a ficha completa. Se o link tiver aparecendo aqui embaixo, deu sorte, viu? Ainda tem estoque, e o estoque voa todo dia. Clica e garante o seu antes que acabe.",
+ "semLegenda": true,
+ "headline": null,
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "cortar": [],
+ "manter": [[0.0, 4.8], [7.25, 8.1], [25.9, 27.0], [35.0, 36.25]],
+ "_avisos": [
+  "bruto.mov = bruto-orig.mov com a voz IA misturada no lugar (sem deslocamento: tempos iguais aos do original). bruto-orig.mov guardado; transcricao-pre-ia.json = transcrição antes da voz IA; transcricao.json = retranscrição do bruto novo (grafia Psyllium/Soufit corrigida e os nomes IA, 'Opa' e os 'Nota' retemporizados pela energia).",
+  "Voz IA medida no bruto novo: gancho 0,10-4,34 s (ela começa 'Opa' em ~4,86 s), Psyllium 7,43-7,92, Magnésio 26,08-26,82, L-glutamina 35,14-36,06 (pausas medidas pela energia 6,80-8,55 / 25,30-27,60 / 35,05-36,15).",
+  "Ganho da voz IA +9,5 dB com limitador (fala dela -9,4 LUFS; IA crua -19,0 LUFS).",
+  "manter: gancho inteiro e cada nome IA (o corte de pausas comeu começo de nome IA no lo-0712-1).",
+  "Repetição suspeita 45,10-46,83 'um pote de fibra, um pote de (magnésio)' = enumeração paralela da copy ('um pote de fibra, um de magnésio, um de glutamina'), não regravação.",
+  "Produto: ela mostra o pote Super Fibras de 'esse daqui' (~54 s) até o fim (folha do bruto lida): sem B-roll.",
+  "Criadora gravou de jaleco branco, em pé de frente para a câmera (roteiro pedia sentada): material da criadora."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "Cria uma voz na IA que irá falar isso (partes em azul: gancho e os 3 nomes)",
+   "temos": "sem ElevenLabs (sem créditos, regra 24/11)",
+   "fez": "voz neural grátis edge-tts pt-BR-FranciscaNeural (feminina), a mesma do v0812-ad04 e do lo-0712-1 (mesma ref)",
+   "pergunta": "A voz IA feminina (Francisca) serve ou prefere outra? [manter Francisca] [trocar por voz masculina Antonio] [outra voz que você mandar]",
+   "bloqueia": false
+  }
+ ]
+}
