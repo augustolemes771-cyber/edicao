@@ -4,12 +4,13 @@
  "semLegenda": true,
  "headline": null,
  "estiloLegenda": "vermelho",
- "manter": [[0.0, 5.95], [10.9, 12.3], [31.1, 32.6], [42.85, 44.4]],
+ "manter": [[0.0, 5.95], [7.55, 7.8], [10.9, 12.3], [31.1, 32.6], [42.85, 44.4]],
  "cortar": [],
  "_avisos": [
   "Transcrição retemporizada por alinhamento forçado (MMS_FA, out/la-0812-ad05-alinhar.py + aplicar-alinhado.py): o Whisper punha 'Opa!' em 0-7,32 s, 'Nota 3' 8,6-13,7, 'Nota 2' 30,0 e 'Top 1' 40,08 (falas reais 12,47 / 32,77 / 44,56).",
   "Palavras da voz IA inseridas no transcricao.json e no transcricao-orig.json (campo _ia, tempos de ia-bruto.json): o bruto passou a ter a voz IA.",
   "manter nas falas IA (gancho 0,30-5,78; Quelato 11,02-12,20; Treonato 31,22-32,50; Dimalato 42,98-44,30): o silencios.json é do bruto sem IA e marca esses trechos como pausa.",
+  "manter 7,55-7,80: começo vozeado do 'Vem' (energia 7,66-7,72 s dentro do corte).",
   "REPETIÇÃO SUSPEITA 100,00-107,11 ('aqui embaixo... Se o link tiver aparecendo aqui embaixo'): duas frases diferentes da copy, não é regravação.",
   "TOMADA ENGOLIDA 110-120 s: só 'Legenda por Sônia Ruberti' (alucinação do Whisper no fim) e um 'e'; nada a cortar.",
   "Ela não mostra o produto (só pasta e caneta, conferido na folha do bruto e nos quadros 70-116 s): B-roll do pote sem fundo (covitta-magnesio-sem-fundo.png) à direita, 71,0-86,2 s (1ª menção) e 91,3 s ao fim (loja oficial/CTA)."
