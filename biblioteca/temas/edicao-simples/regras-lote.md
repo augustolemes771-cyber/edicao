@@ -77,6 +77,9 @@ Checklist curto: brief + ficha → ads-literal → whisper-janela nas suspeitas 
 - (12/12) (lote 1212b, le-1212-ad02) O alinhamento forçado (MMS_FA) também acha tomada engolida pelo Whisper que o ads-literal não acusou: sinal = uma palavra com mais de 1,5 s e as seguintes deslocadas 2-4 s do Whisper. Confirmar com whisper-janela, inserir as palavras (_inserida) e só então cortar.
 - (12/12) (lote 1212b, le-1212-ad03) Mesmo com o silencios.json refeito, o detector de silêncio do montar-ads (-34 dB) ainda come o /s/ longo de início de palavra (0,1-0,2 s a ~-50 dB: 'Será', 'Só', 'Se ele'); nesses pontos pôr manter também.
 - (12/12) (lote 1212b, le-1212-ad01) Pedaço de 'pausa' com energia só acima de 4,5 kHz ou com vozeado fraco (-33 a -41 dB) pode ser fim de palavra ('barati-NHO') ou /s/ de começo de palavra: medir a banda 80-400 Hz antes de tratar como respiração. A grade de meio quadro atrasa o início de um manter em até 1/60 s: começar o manter 0,02-0,03 s antes do ataque.
+- (14/12) (lote 1412) Cortes de pausa comem o /s/ de início de palavra (sobra 30-50 ms) e fins de palavra fracos (vogal a -35/-45 dB, ex. 'eixo'): o verificador reprova. Antes do portão medir todas as bordas de corte (razão >4,5 kHz em blocos de 10 ms; 80-400 Hz + periodicidade nos fins) e pôr manter começando 0,05 s antes do ataque (a grade de meio quadro pode atrasar 1/60 s).
+- (14/12) (lote 1412) B-roll/tela dividida modo topo: plano sem olhosY/rostoY usa o recorte padrão, que corta o rosto no nariz, e o portão não acusa. Rodar scripts/rosto-topo.py <p> antes do render e LER um quadro (olhos ~300 px abaixo da emenda).
+- (14/12) (lote 1412) A seta do CTA pode cobrir a 1ª letra da legenda ('INK AQUI'): LER quadros do CTA; quebrar o grupo da legenda com vírgula de grafia resolve. Duas palavras bipadas (texto com @) sempre dão reprova transcricao-editada falsa.
 
 ## Formatos especiais (cada bullet entra no brief-<p>.md só quando o formato é detectado; copie a solução, não reinvente)
 - **2 personagens em TELA CHEIA, takes alternados** (CORREÇÃO DO USUÁRIO 01/12, Fernanda 23/11 AD 04, ref ssstik.io_1795524574041)
@@ -107,6 +110,7 @@ Checklist curto: brief + ficha → ads-literal → whisper-janela nas suspeitas 
   - Pausa gravada: `entrada/lote2711/ronco.py <p>` mede a pausa; som com `sons` + `manter` (27/11).
   - Sem pausa gravada: regra 10 e seção "Com efeito sonoro" (som misturado por baixo da fala; nada de pausa congelada) (02/12).
 - (04/12) (lote 0412, entrada/lote0412) Dupla/2 personagens gravada JUNTA no mesmo quadro (Larissa 23/11 AD 01-04, Lívia 23/11 AD 01/03/04): não há duplas-lado; editar como gravado com F5 justificado em _avisos; lados ou takes diferentes da ref viram _pendenciasUsuario desvio-ref (nunca espelhar). O portão reprova frase-repetida falsa quando as duas falam a mesma frase ('Eu tomo a creatina...') ou a criadora repete uma muleta em frases diferentes ('e olha que eu'): conferir pelos quadros/whisper-janela e entregar com --forcar.
+- (14/12) (lote 1412) Lorena grava ADs em 2 PARTES SEQUENCIAIS ('12.12 N parte 1/2'): emendar parte1+parte2 num bruto único, não é dupla. lote.py entregar agrupa errado essas partes (moveu a parte 1 de outro AD para a pasta errada): entregar com entrada/lote1412/entregar-partes.py (portão + cópia conferida + move os 2 originais).
 
 ## Com clipe da ref (tela dividida / "coloca esse vídeo")
 - Tela dividida com clipe: `split` [{de, ate, video, inicio, loop, audio?}], só quando o roteiro pede ou a ref mostra (01/12).
