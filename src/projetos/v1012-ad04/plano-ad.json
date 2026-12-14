@@ -8,7 +8,8 @@
   "REPETIÇÃO SUSPEITA 41,51-46,70 ('aquela vontade de ... Aquela vontade') e 68,43-71,45 ('psyllium, que ele traz na cápsula dele o psyllium') = anáfora/frase da copy, não regravação: mantidas.",
   "Produto mostrado pela criadora de ~66 s ('esse cara aqui, ó') até o fim (folha do bruto): sem B-roll (regra 4).",
   "Copy não gravada pequena: 'E o pior:' (ela fala 'Você pode estar aí tomando chá'); falas trocadas sem perda de sentido ('quase ninguém comenta', 'acabou', 'aproveita').",
-  "Portão (1º final): aviso 'inicio' = o /s/ de 'Só' começa em 0,42 s do bruto (energia >4,5 kHz) e o trecho começava em 0,45: manter [0,38-0,60]. Aviso foto-tampa-rosto (foto3, 26% em 4,2 s, ela se inclina para a frente): foto3 reduzida para 580x503 em y=30."
+  "Portão (1º final): aviso 'inicio' = o /s/ de 'Só' começa em 0,42 s do bruto (energia >4,5 kHz) e o trecho começava em 0,45: manter [0,38-0,60]. Aviso foto-tampa-rosto (foto3, 26% em 4,2 s, ela se inclina para a frente): foto3 reduzida para 580x503 em y=30.",
+  "Verificador (out/conferir/v1012-ad04-verificador.md): /s/ de início de palavra encurtado em 4 emendas -> manter [41,54-41,66] 'Segundo', [86,82-86,89] 'sem sabor', [108,66-108,79] 'Só quem', [117,48-117,59] 'Se ele'. Varredura dos inícios de trecho pela energia >4,5 kHz (out/v1012-ad04-fric2.py) achou mais um: /f/ de 'fome' desde 49,51 com trecho em 49,55 -> manter [49,48-49,58]."
  ],
  "_pendenciasUsuario": [],
  "headline": null,
@@ -30,6 +31,26 @@
   [
    6.275,
    6.65
+  ],
+  [
+   41.54,
+   41.66
+  ],
+  [
+   49.48,
+   49.58
+  ],
+  [
+   86.82,
+   86.89
+  ],
+  [
+   108.66,
+   108.79
+  ],
+  [
+   117.48,
+   117.59
   ]
  ],
  "split": [

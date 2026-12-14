@@ -1,14 +1,47 @@
 {
- "_roteiro": "",
+ "_roteiro": "Lorena: 12/12 AD 03 - NAC Nação Verde ('12.12 3', gravado em DUAS PARTES sequenciais emendadas num bruto só: parte 1 = '12.12 3 parte 1.mp4' (gancho no carro, roupa normal), parte 2 = '12.12 3 parte 2.mp4' (blazer branco = aspecto de especialista); bruto-orig.mov = parte 1 original; seção do roteiro AD 03 - Nac - Nação Verde de rot/lo.md (fala 'constância', 'desinflamar', 'NAC da Nação Verde'). NÃO mostra o produto em nenhuma parte: B-roll do pote SEM FUNDO flutuando no canto de cima à direita, sem tela dividida, sobreposto com alfa depois do montar-ads (out/lo-1212-1bb-sobrepor.py), na 1ª menção 'esse produto aqui, o NAC da Nação Verde ... super natural' e do CTA 'Então, eu já deixei o link' até o fim; piii em 'perigoso' e 'desinflamar' (medidos no bruto, texto censurado na legenda); legenda vermelho (letras brancas, borda preta, marcação vermelha = captura do roteiro); seta do CTA até o fim; sem headline (o roteiro não pede)",
  "_copy": "Bom, hoje é meu quarto dia tomando o NAC e tome cuidado, ele é perigoso. Fica comigo que eu vou te explicar o que você precisa saber antes de começar a usar. Bom, muita gente toma NAC e fala que depois não vê efeito nenhum, e eu vou te explicar o porquê de uma forma bem direta. Como especialista, eu vejo que o problema não é tomar. A pessoa até vai na boa intenção, mas o problema é a constância. O NAC, a gente sabe, é essencial pra estimular a produção de glutationa no nosso corpo, que é o melhor antioxidante que a gente tem. Ele ajuda a desinflamar o corpo, ajuda o fígado a funcionar direito, ajuda na retenção de líquido, cuida do sistema respiratório e fortalece a imunidade. Por isso ele é tão procurado por quem vive com pigarro na garganta que não some, aquele catarro que não sai, aquela sinusite que fica voltando. Só que o erro começa no jeito de tomar. Muita gente compra, toma uns dias, não vê nada e abandona. Ou toma uma cápsula quando lembra, sem regra nenhuma. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. O NAC é de constância: são 2 cápsulas por dia, de preferência depois das principais refeições, e o ideal é usar por pelo menos 90 dias. E é exatamente por isso que muita gente toma, toma e não sente diferença nenhuma: toma de qualquer jeito e para antes do tempo. Mas agora vem a parte prática. Em vez de ficar comprando pote de marca que você nem conhece, sem saber dose nem como tomar, esse produto aqui, o NAC da Nação Verde, me chamou muito a atenção. Outra coisa que eu gosto no NAC da Nação Verde é que é um suplemento natural, sem açúcar, sem glúten e sem lactose, e com registro na ANVISA. E tá na oferta relâmpago, só que esse valor o estoque não segura. Ou acaba, ou sobe. Já deixei o link aqui embaixo. É só clicar no link abaixo e pegar o seu.",
- "_avisos": [],
+ "_avisos": [
+  "Bruto = parte 1 (0-13,27 s) + parte 2 (13,27-136,77 s) emendadas (concat com o atraso de início do áudio de cada parte compensado: 28 ms e 62 ms); parte 1 original guardada em public/projetos/lo-1212-1bb/bruto-orig.mov; retranscrito pela fila; transcricao-orig.json = Whisper do bruto emendado.",
+  "Tomada: o fim da parte 1 (carro, silêncio 12,0-13,27) + o começo da parte 2 tem um falso começo 'Muita gente...' (14,8-15,9 s, whisper-janela + energia) antes do 'Bom, muita gente toma o NAC' (17,44 s): cortar [11,99-17,40].",
+  "ads-literal: REPETIÇÃO SUSPEITA 38,51-44,07 ('nosso corpo' x2: 'glutationa no nosso corpo' e 'desinflamar o nosso corpo'), 90,91-92,77 ('toma, toma, toma', anáfora da copy) e 103,70-105,68 ('sem saber dose, sem saber como tomar', paralelas da copy) = não são tomada; nada cortado.",
+  "Transcrição: o Whisper do bruto estava 0,3-1,4 s adiantado no vídeo inteiro; alinhamento forçado MMS_FA palavra a palavra (out/lo-1212-1bb-alinhar.py, receita lo-1012-1); grafia: 'maca'->'marca', 'lectose'->'lactose', 'Visa'->'Anvisa' (whisper-janela ouve 'Anvisa').",
+  "piii 'perigoso': medido no bruto por bandas de 20 ms (out/lo-1212-1bb-bandas.py): 'ele é' 5,48-5,63, oclusão 5,64-5,73, 'pe' 5,74, 'ri' 5,96, 'go' 6,12, 'so' até 6,30, silêncio 6,30+ -> mudo 5,72-6,32 + piii 1 kHz 0,60 s. 'desinflamar': 'a' 42,82-42,92, vale 42,96, 'de' 43,02, 's' 43,20, 'in' 43,26, 'fla' 43,36, 'mar' até 43,68, 'o' 43,70 -> mudo 43,00-43,69 + piii 0,69 s."
+ ],
  "_pendenciasUsuario": [],
  "headline": null,
  "legenda": "meio",
  "estiloLegenda": "vermelho",
- "cortar": [],
+ "cortar": [
+  [
+   11.99,
+   17.4
+  ]
+ ],
  "manter": [],
- "mudosBruto": [],
- "sons": [],
+ "mudosBruto": [
+  [
+   5.72,
+   6.32
+  ],
+  [
+   43.0,
+   43.69
+  ]
+ ],
+ "sons": [
+  {
+   "de": 5.72,
+   "arquivo": "public/projetos/lo-1212-1bb/piii-perigoso.wav",
+   "dur": 0.6,
+   "volume": 1.0
+  },
+  {
+   "de": 43.0,
+   "arquivo": "public/projetos/lo-1212-1bb/piii-desinflamar.wav",
+   "dur": 0.69,
+   "volume": 1.0
+  }
+ ],
  "produto": []
 }
