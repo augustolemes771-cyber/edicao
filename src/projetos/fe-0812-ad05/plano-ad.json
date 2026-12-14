@@ -1,0 +1,30 @@
+{
+ "_roteiro": "Fernanda: 08/12 AD 05 - Magnésio 3 em 1 da Covitta (não mostra o produto: B-roll do frasco SEM FUNDO sobreposto); sem legenda, sem headline; partes em AZUL da copy (gancho '3 formas de magnésio...farmácia.' e os nomes Magnésio Quelato/Treonato/Dimalato) na voz IA (edge-tts pt-BR-FranciscaNeural, a mesma do lo-0712-1 e fe-0812-ad03 com a mesma ref), misturada NO LUGAR: o gancho sobre os 6,4 s calados que ela gravou no início e cada nome na pausa que ela deixou antes de 'Nota 3'/'Nota 2'/'Top 1' (src/projetos/fe-0812-ad05/ia.json e ia-bruto.json; out/fe-0812-ad05-ia.py); lista 1./2./3. à esquerda com MAGNÉSIO QUELATO(3), MAGNÉSIO TREONATO(2), MAGNÉSIO DIMALATO(1) só escritos (sem imagem) entrando na fala da IA, como a captura da ref (out/fe-0812-ad05-lista.py sobre o final-base); frasco sem fundo no canto de cima à direita em 'Por isso que eu peguei o magnésio 3 em 1...' e do CTA 'Você clica nesse link' até o fim; seta até o fim",
+ "_copy": "3 formas de magnésio que toda mulher de mais de 30 precisa conhecer antes de ir à farmácia. Opa, vem comigo! Magnésio Quelato, nota 3. Contribui pro funcionamento muscular e neuromuscular. Mas sozinho ele não deu conta, e foi por isso que eu vivia frustrada: tomava magnésio solto e continuava acordando cansada mesmo dormindo 8 horas. Magnésio Treonato, nota 2. Auxilia no funcionamento do sistema nervoso, e dá aquela sensação de corpo mais no eixo. Magnésio Dimalato, top 1. Contribui pro metabolismo energético, reduzindo o cansaço e a fadiga. Foi o que mais pesou na minha rotina de quem vivia sem energia, sem ânimo pra nada. Só que comprar tudo isso separado, um quelato num pote, um treonato em outro, um dimalato em outro, sai caro. E você ainda vira um porta-comprimidos ambulante. Por isso eu peguei o Magnésio 3 em 1 aqui, da Covitta. Ele junta 3 formas de magnésio na mesma fórmula, essas 3 no mesmo frasco. Cada frasco tem 60 cápsulas. Tá saindo bem mais em conta comprar por aqui do que em farmácia. Pra não correr o risco de pegar um produto que não é o original, eu recomendo pegar da loja oficial aqui. Você clica no link aqui abaixo e cai direto na página do produto, com a ficha completa. Se o link tiver aparecendo aqui embaixo, deu sorte, viu? Ainda tem estoque, e o estoque voa todo dia. Clica e garante o seu antes que acabe.",
+ "semLegenda": true,
+ "headline": null,
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "cortar": [],
+ "manter": [[0.2, 5.95], [7.75, 9.02], [21.55, 23.1], [29.05, 30.62]],
+ "_avisos": [
+  "bruto.mov = bruto-orig.mov com a voz IA misturada no lugar (vídeo copiado, sem deslocamento: tempos iguais aos do original). bruto-orig.mov guardado; orig/ = transcricao/silencios/literal antes da voz IA; transcricao.json e silencios.json refeitos no bruto novo.",
+  "Voz IA no bruto novo: gancho 0,35-5,83 s (ela começa 'Opa' em 6,45 s), Quelato 7,86-8,90 (+15% de velocidade para caber na pausa de 1,2 s entre 'comigo' 7,78 e 'Nota' 9,00), Treonato 21,70-22,98 (pausa 21,25-23,10), Dimalato 29,18-30,50 (pausa 29,05-30,62).",
+  "Ganho da voz IA -8,5 dB (fala dela -27,3/-25,2 LUFS; IA crua -17,1 a -18,6 LUFS).",
+  "manter: gancho inteiro e cada nome IA (o corte de pausas comeu começo de nome IA no lo-0712-1).",
+  "Produto: ela NÃO mostra o frasco (folha do bruto a cada 3 s e quadros 51-55 s e 66-87 s lidos: só gestos). B-roll do Magnésio 3 em 1 Covitta SEM FUNDO (covitta-magnesio-sem-fundo.png, o recorte já usado em fe-0412-ad01) sobreposto por out/fe-0812-ad05-lista.py (PNG com alfa não passa pelo montar-ads), canto de cima à direita.",
+  "Repetições suspeitas do ads-literal: 45,68-47,54 'em outro, um dimalato em outro' = frase paralela da copy; 75,23-81,23 'aqui embaixo' aparece em duas frases da copy ('clica no link aqui abaixo' / 'link tiver aparecendo aqui embaixo'). Nenhuma tomada errada (whisper-janela 44-48,2 conferido).",
+  "Lista com 3 linhas (1., 2., 3.): a copy tem 3 formas de magnésio; a captura da ref tem 4 linhas porque a ref tinha 4 itens.",
+  "Criadora gravou de jaleco branco, sentada de frente, como pedido."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "Cria uma voz na IA que irá falar isso (partes em azul: gancho e os 3 nomes dos magnésios)",
+   "temos": "sem ElevenLabs (sem créditos, regra 24/11)",
+   "fez": "voz neural grátis edge-tts pt-BR-FranciscaNeural (feminina), a mesma dos ADs iguais lo-0712-1 e fe-0812-ad03; 'Magnésio Quelato' 15% mais rápido para caber na pausa de 1,2 s que ela deixou",
+   "pergunta": "A voz IA feminina (Francisca) serve ou prefere outra? [manter Francisca] [trocar por voz masculina Antonio] [outra voz que você mandar]",
+   "bloqueia": false
+  }
+ ]
+}

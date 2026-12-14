@@ -26,6 +26,10 @@
   [
    42.25,
    43.3
+  ],
+  [
+   70.98,
+   71.2
   ]
  ],
  "_avisos": [
@@ -33,7 +37,8 @@
   "Transcrição: Whisper do bruto adiantado até ~3 s (ex.: 'Top 1' em 39,96 no Whisper, fala real 43,35). Palavras da IA inseridas (_ia) e o texto inteiro realinhado por alinhamento forçado MMS_FA (out/fe-0812-ad01-alinhar.py + aplicar-alinhado.py); transcricao-orig.json = Whisper + palavras IA (mesmo texto).",
   "Sem tomada errada: REPETIÇÃO SUSPEITA 45,97-51,02 ('o cabelo, a matéria prima... e o cabelo') e 57,49-61,21 ('em outro ... em outro') são frases da copy (whisper-janela 38-56: fala contínua, sem recomeço). TOMADA ENGOLIDA 45-55 = só o deslocamento do Whisper (literal 33 x 26 palavras na mesma janela por causa do atraso de ~2 s), resolvido pelo realinhamento.",
   "manter no gancho IA (0-6,1) e nos nomes IA (Biotina 7,79-8,45, Zinco 21,08-21,62, Ferro 30,97-31,33, Cisteína 42,40-43,10) para o corte de pausas não comer a voz IA.",
-  "Ela fala algumas frases diferentes da copy ('vendo meu cabelo indo embora pelo ralo todos os dias', 'vai sair uns 200 reais por mês ou mais', 'Por isso que eu te indico esse daqui, o Fit Hair da Always Fit, porque', 'Ó, pra não correr o risco'): gravado assim, mantido."
+  "Ela fala algumas frases diferentes da copy ('vendo meu cabelo indo embora pelo ralo todos os dias', 'vai sair uns 200 reais por mês ou mais', 'Por isso que eu te indico esse daqui, o Fit Hair da Always Fit, porque', 'Ó, pra não correr o risco'): gravado assim, mantido.",
+  "manter 70,98-71,20: fim fraco de 'junta' antes de 'ferro' (voz +3,8 dB dentro do corte de 71,02-71,18, receita buracos)."
  ],
  "_pendenciasUsuario": [
   {

@@ -1,0 +1,29 @@
+{
+ "_roteiro": "Fernanda: 08/12 AD 04 - Magnésio Active 7 (Revita Beauty) (não mostra o produto: B-roll do pote SEM FUNDO sobreposto); sem legenda, sem headline; partes em AZUL da copy (gancho '4 formas de magnésio...farmácia.' e os nomes Magnésio Citrato/Taurato/Bisglicinato/Dimalato) na voz IA (edge-tts pt-BR-FranciscaNeural, a mesma de v0812-ad04/lo-0712-1 com a mesma ref), misturada NO LUGAR: o gancho sobre o clipe calado que ela gravou no início (0-4,95 s, +18% de velocidade) e cada nome na pausa que ela deixou (src/projetos/fe-0812-ad04/ia.json e ia-bruto.json; out/fe-0812-ad04-ia.py); lista 1./2./3./4. à esquerda com MAGNÉSIO CITRATO(4), TAURATO(3), BISGLICINATO(2), DIMALATO(1) entrando na fala da IA, como a captura da ref (out/v0812-ad04-lista.py sobre o final-base); pote sem fundo no canto de cima à direita em 'peguei o Magnésio Active 7 aqui, da Revita Beauty. Ele junta 7 formas...' e do CTA 'pegar da loja oficial aqui' até o fim; seta até o fim",
+ "_copy": "4 formas de magnésio que toda mulher de mais de 30 precisa conhecer antes de ir à farmácia. Opa, vem comigo! Magnésio Citrato, nota 4. Contribui pro funcionamento muscular e neuromuscular. Mas sozinho ele não deu conta, e foi por isso que eu vivia frustrada: tomava magnésio solto e continuava acordando cansada mesmo dormindo 8 horas. Magnésio Taurato, nota 3. Auxilia no funcionamento do sistema nervoso, e dá aquela sensação de corpo mais no eixo. Magnésio Bisglicinato, top 2. Auxilia na formação e na manutenção dos ossos e dos dentes. Foi o que fez eu sentir que meu corpo tava sendo cuidado por dentro, e não só por fora. Magnésio Dimalato, top 1. Contribui pro metabolismo energético, reduzindo o cansaço e a fadiga. Foi o que mais pesou na minha rotina de quem vivia sem energia, sem ânimo pra nada. Só que comprar tudo isso separado, um citrato num pote, um taurato em outro, um bisglicinato em outro, sai caro. E você ainda vira um porta-comprimidos ambulante. Por isso eu peguei o Magnésio Active 7 aqui, da Revita Beauty. Ele junta 7 formas de magnésio na mesma fórmula, essas 4 e mais 3, tudo no mesmo pote. Cada pote tem 60 cápsulas. Tá saindo bem mais em conta comprar por aqui do que em farmácia. Pra não correr o risco de pegar um produto que não é o original, eu recomendo pegar da loja oficial aqui. Você clica no link aqui abaixo e cai direto na página do produto, com a ficha completa. Se o link tiver aparecendo aqui embaixo, deu sorte, viu? Ainda tem estoque, e o estoque voa todo dia. Clica e garante o seu antes que acabe.",
+ "semLegenda": true,
+ "headline": null,
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "cortar": [],
+ "manter": [[0.0, 4.95], [6.42, 7.79], [20.50, 21.86], [28.10, 29.83], [40.72, 41.96]],
+ "_avisos": [
+  "bruto.mov NOVO = bruto-orig.mov com (1) a pausa calada do Citrato (orig 6,38-7,08, só 0,68 s, não cabe 'Magnésio Citrato' de 1,24 s) repetida logo depois dela (+0,70 s a partir de 7,08 s do original; vídeo e som ambiente, sem quadro parado nem câmera lenta) e (2) a voz IA misturada. bruto-orig.mov guardado; src/projetos/fe-0812-ad04/pre-ia/ e transcricao-pre-ia.json = arquivos do bruto antigo. transcricao.json/transcricao-orig.json, silencios, rosto e literal refeitos no bruto novo (Whisper pela fila).",
+  "Voz IA no bruto novo: gancho 0,10-4,80 s (ela começa 'Opa' em 4,97 s), Citrato 6,47-7,71, Taurato 20,57-21,81, Bisglicinato 28,16-29,78, Dimalato 40,76-41,92 (+15% de velocidade: pausa gravada de 1,28 s). Pausas medidas pela energia (150-4000 Hz).",
+  "Ganho da voz IA -7 dB com limitador: fala dela -24,9 LUFS, IA crua -17,9 LUFS (medido com ebur128; não copiado de outro projeto).",
+  "manter: gancho inteiro e cada nome IA (o corte de pausas comeu começo de nome IA no lo-0712-1).",
+  "Produto: ela NÃO mostra o pote (quadros lidos 60-72 s e 80-92 s do original, folha 1/3 s do vídeo todo). B-roll do Magnésio Active 7 SEM FUNDO (mesmo recorte de v0812-ad04, .painel/mcf/ref/magnesio-active7.jpg) sobreposto pela receita out/v0812-ad04-lista.py.",
+  "REPETIÇÃO SUSPEITA 55,48-57,66 ('um taurato em outro e um bisglicinato em outro') e 85,97-92,75 ('aqui embaixo') = frases paralelas da copy, não regravação. Uma tomada só.",
+  "Criadora gravou de jaleco branco, sentada de frente, como pedido; faz 4/3/2/1 com a mão."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "Cria uma voz na IA que irá falar isso (partes em azul: gancho e os 4 nomes de magnésio)",
+   "temos": "sem ElevenLabs (sem créditos, regra 24/11)",
+   "fez": "voz neural grátis edge-tts pt-BR-FranciscaNeural (feminina), a mesma dos ADs iguais da Lorena (lo-0712-1) e Vanessa (v0812-ad04); gancho 18% mais rápido para caber no clipe calado de 4,95 s; 0,7 s de pausa calada repetida para caber 'Magnésio Citrato'",
+   "pergunta": "A voz IA feminina (Francisca) serve ou prefere outra? [manter Francisca] [trocar por voz masculina Antonio] [outra voz que você mandar]",
+   "bloqueia": false
+  }
+ ]
+}

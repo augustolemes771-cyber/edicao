@@ -6,7 +6,36 @@
  "estiloLegenda": "vermelho",
  "legenda": "meio",
  "cortar": [],
- "manter": [[0.05, 4.2], [6.15, 6.8], [22.0, 22.9], [31.15, 32.2]],
+ "manter": [
+  [
+   0.05,
+   4.2
+  ],
+  [
+   6.15,
+   6.8
+  ],
+  [
+   22.0,
+   22.9
+  ],
+  [
+   31.15,
+   32.2
+  ],
+  [
+   38.86,
+   38.97
+  ],
+  [
+   45.2,
+   45.37
+  ],
+  [
+   86.73,
+   86.89
+  ]
+ ],
  "_avisos": [
   "bruto.mov = bruto-orig.mov com a voz IA misturada no lugar (sem deslocamento: tempos iguais aos do original). bruto-orig.mov guardado; transcricao-pre-ia.json = transcrição antes da voz IA; transcricao-whisper-ia.json = Whisper cru do bruto novo.",
   "Voz IA no bruto novo: gancho 0,15-4,09 s (ela começa 'Opa' em 4,40 s), Psyllium 6,24-6,72, Magnésio 22,09-22,83, L-glutamina 31,22-32,14 (pausas medidas pela energia 150-4000 Hz: 5,92-7,03 / 20,85-24,06 / 31,00-32,35).",
@@ -15,7 +44,8 @@
   "manter: gancho e cada nome IA (o corte de pausas comeu começo de nome IA no lo-0712-1).",
   "Produto: ela MOSTRA o pote do Super Fibras (~51-66 s) e o copo com a bebida (66-97 s): sem B-roll (regra 4).",
   "REPETIÇÃO SUSPEITA 82,53-88,64 do ads-literal = 'aqui embaixo' dito duas vezes em frases DIFERENTES da copy ('clica no link aqui abaixo' e 'Se o link tiver aparecendo aqui embaixo'): não é tomada.",
-  "Criadora gravou de jaleco branco, sentada de frente, como pedido; faz o 3 com a mão (~7 s) e o 2 (~24 s)."
+  "Criadora gravou de jaleco branco, sentada de frente, como pedido; faz o 3 com a mão (~7 s) e o 2 (~24 s).",
+  "manter 38,86-38,97 / 45,20-45,37 / 86,73-86,89: /s/ final de 'saudáveis' e /s/ inicial de 'sai' e 'Se' (energia >4,5 kHz -37 a -41 dB) caíam dentro do corte de pausa (out/fe-0812-ad06-buracos.py)."
  ],
  "_pendenciasUsuario": [
   {

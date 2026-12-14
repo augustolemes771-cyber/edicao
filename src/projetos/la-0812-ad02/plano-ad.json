@@ -6,7 +6,68 @@
  "estiloLegenda": "vermelho",
  "legenda": "meio",
  "cortar": [],
- "manter": [[0.2, 6.9], [9.0, 10.55], [28.5, 29.95], [44.88, 46.45], [58.65, 60.15]],
+ "manter": [
+  [
+   0.2,
+   6.9
+  ],
+  [
+   8.04,
+   8.2
+  ],
+  [
+   9.0,
+   10.55
+  ],
+  [
+   11.78,
+   11.97
+  ],
+  [
+   27.53,
+   27.77
+  ],
+  [
+   28.5,
+   29.95
+  ],
+  [
+   44.88,
+   46.45
+  ],
+  [
+   58.65,
+   60.15
+  ],
+  [
+   78.25,
+   78.42
+  ],
+  [
+   79.95,
+   80.06
+  ],
+  [
+   84.36,
+   84.48
+  ],
+  [
+   86.45,
+   86.72
+  ],
+  [
+   106.0,
+   106.27
+  ],
+  [
+   125.4,
+   125.52
+  ],
+  [
+   134.52,
+   134.62
+  ]
+ ],
  "_avisos": [
   "bruto.mov = bruto-orig.mov com a voz IA misturada no lugar (sem deslocamento). bruto-orig.mov guardado; transcricao-pre-ia.json e silencios-pre-ia.json = antes da voz IA; transcricao.json/transcricao-orig.json = Whisper do bruto novo (com as falas IA); silencios.json refeito (pausas-fala).",
   "Voz IA no bruto novo: gancho 0,30-6,80 s (ela começa 'Opa' em 7,30 s), B6 9,16-10,42, B9 28,64-29,82, B7 45,02-46,30, B12 58,78-60,02, centradas nas pausas medidas pela energia (8,92-10,66 / 27,48-30,94 / 43,86-47,44 / 57,62-61,16).",
@@ -14,7 +75,8 @@
   "manter: gancho e cada nome IA (o corte de pausas pode comer o começo suave da voz IA).",
   "Produto: ela MOSTRA o pote do Complexo B Always Fit de 'Por isso eu peguei' (~90 s) até o fim (folha out/la-0812-ad02-folha.jpg): sem B-roll.",
   "ads-literal: REPETIÇÃO SUSPEITA 90,78-98,38 'Complexo B' 2x = falsa (a copy tem 'Complexo B aqui' e 'do complexo B'; fala contínua pela energia). TOMADA ENGOLIDA 55-65 s (Whisper antigo) = falsa: deslocamento de tempos do Whisper; pela energia a fala é contínua 61,16-68,3 s sem recomeço; no bruto novo o ads-literal dá 0 tomadas engolidas.",
-  "Criadora gravou de jaleco branco, sentada de frente, como pedido; faz os números com a mão nas pausas."
+  "Criadora gravou de jaleco branco, sentada de frente, como pedido; faz os números com a mão nas pausas.",
+  "manter extra nas bordas de corte com sibilante/vozeado medido (out/la-0812-ad02-bordas.py, blocos 20 ms, >4,5 kHz e 150-1500 Hz): 'vem' 8,04-8,2, 'três' 11,78-11,97, 'horas' 27,53-27,77, 'Só' 78,25-78,42, 79,95-80,06, 'sai' 84,36-84,48, 'E você' 86,45-86,72 (E fraco), 'meses' 106,0-106,27, 'Se' 125,40-125,52, 134,52-134,62."
  ],
  "_pendenciasUsuario": [
   {
