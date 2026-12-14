@@ -10,7 +10,8 @@
   "Duração: a copy gravada inteira, só sem pausas e a 1,1x, dá ~24 s; o alvo de ~10 s do ref não cabe sem cortar copy (pedido: não cortar copy gravada).",
   "manter (bordas medidas em blocos de 20 ms, out/le-1312-ad07-bordas.py): /ʒ/ de 'Gente' começa em 0,90 s (trecho começava em 0,917) -> [0,84, 0,95]; /s/ longo e fraco de 'silicone' (HF -45 dB desde ~10,57, voz em 10,90; trecho começava em 10,883) -> [10,74, 10,92]; /m/ de 'muito' em 24,54 (trecho em 24,517) -> [24,46, 24,56].",
   "Legenda: a ref @funcionalis_ (ref-funcionalis.mp4, 10,08 s, lida a 2 fps e a cada 6 quadros em 1080x1920) não tem NENHUM texto queimado (nem legenda nem headline): provavelmente legenda automática do app, que não vem no arquivo. Sem formato para copiar, ficou o padrão do lote (regra 2: vermelho, Anton branca com contorno preto, palavra falada em caixa vermelha, 3 palavras), em y 620 (sem rosto no vídeo; o pote ocupa o meio e o pé da tela, e a seta fica no canto de baixo à esquerda).",
-  "Headline 'Entrou na mega liquidação' (do roteiro; a ref não tem headline): 1 linha, estilo TikTok do montar-ads (tarja amarela, texto preto) em y 330, do começo ao fim."
+  "Headline 'Entrou na mega liquidação' (do roteiro; a ref não tem headline): 1 linha, estilo TikTok do montar-ads (tarja amarela, texto preto) em y 330, do começo ao fim.",
+  "rosto.json: 2 detecções falsas de queixo (746/744 px em 20,5 e 21,5 s do bruto; não há rosto no vídeo, é o pote/porta-alho) baixavam a legenda 'essa oportunidade escapar' para y ~840, em cima da tampa do pote: zeradas (rosto-orig.json guardado), legenda fixa em y 620."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",

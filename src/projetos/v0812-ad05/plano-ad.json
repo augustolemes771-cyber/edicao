@@ -6,7 +6,40 @@
  "estiloLegenda": "vermelho",
  "legenda": "meio",
  "cortar": [],
- "manter": [[0.0, 5.75], [6.36, 6.5], [7.38, 8.87], [23.3, 24.88], [31.46, 31.7], [31.98, 33.6], [50.26, 50.56], [22.88, 23.12]],
+ "manter": [
+  [
+   0.0,
+   5.75
+  ],
+  [
+   6.36,
+   6.5
+  ],
+  [
+   7.38,
+   8.87
+  ],
+  [
+   23.3,
+   24.88
+  ],
+  [
+   31.46,
+   31.7
+  ],
+  [
+   31.98,
+   33.6
+  ],
+  [
+   50.26,
+   50.56
+  ],
+  [
+   22.88,
+   23.12
+  ]
+ ],
  "_avisos": [
   "bruto.mov = bruto-orig.mov com a voz IA misturada no lugar (sem deslocamento). bruto-orig.mov guardado; transcricao-pre-ia.json = transcrição antes da voz IA; transcricao.json retranscrito do bruto novo ('de malato' juntado em 'Dimalato', 'Covita' -> 'Covitta').",
   "Voz IA medida no bruto novo: gancho 0,05-5,29 s (ela começa 'Opa' em 5,70 s), Quelato 7,535-8,715, Treonato 23,45-24,73, Dimalato 32,13-33,45 (pausas medidas pela energia 7,30-8,95 / 22,90-25,28 / 31,70-33,88).",
@@ -15,7 +48,8 @@
   "Produto: ela MOSTRA o frasco do Magnésio 3 em 1 Covitta de 52,8 s até o fim (quadros 52,4-54,8 s e folha do bruto lidos): sem B-roll.",
   "REPETIÇÃO SUSPEITA 47,33-49,08 s ('um treonato em outro, um dimalato em outro') = anáfora da copy, fica (whisper-janela confirmou uma tomada só).",
   "Fim: o bruto termina em 'garante o seu...' (áudio acaba em 88,80 s); 'antes que acabe' da copy não foi gravado (copy-nao-gravada pequena, fica sem regravação).",
-  "Criadora gravou de jaleco branco, de frente para a câmera (em pé, não sentada)."
+  "Criadora gravou de jaleco branco, de frente para a câmera (em pé, não sentada).",
+  "Correção do verificador (14/12): manter 31,46-31,70 (vogal final de 'eixo', 31,52-31,66 s, vozeada -34/-45 dB, que o corte levava) e 22,88-23,12 (/s/ final de 'horas'). Varredura de todas as bordas de corte por energia 80-400 Hz + periodicidade (out/v0812-ad05-varrer.py, out/v0812-ad05-det.py): restos em 24,9-25,3, 33,6-33,9, 52,8-52,9, 62,08-62,12 e 82,86-82,88 são aperiódicos ou isolados depois de silêncio (-43 a -55 dB, periodicidade < 0,4 na maioria), respiração ou ruído do frasco, não fim de palavra."
  ],
  "_pendenciasUsuario": [
   {

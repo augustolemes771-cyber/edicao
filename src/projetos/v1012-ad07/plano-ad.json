@@ -7,12 +7,17 @@
   "ads-literal: 0 repetições suspeitas e 0 tomadas engolidas; vídeo gravado numa tomada só.",
   "Produto mostrado pela criadora de ~58 s até o fim (folha do bruto): sem B-roll (regra 4).",
   "Falas trocadas sem perda de sentido: 'já estive assim', 'estufada/cheia/constipada' (feminino), 'regularizar', 'mais de uns 100 reais', 'Só que a Etron', 'tem no estoque', 'Aproveita!' no fim (dita por ela, fica).",
-  "Sibilantes/fricativas encostadas em corte de pausa (razão >4,5 kHz, blocos de 20 ms; out/v1012-ad07-perfil.py): 'cheia' /ʃ/ ataque ~17,30, 'falta' ~24,88, fim do /s/ de 'ultraprocessados' ~50,70, 'Só' /s/ ~86,97, 'significa' /s/ ~95,32 (blocos de 10 ms): manter começando ~0,03 s antes do ataque (ou cobrindo o fim do /s/). Demais pedaços cortados = respiração (voz 150-1500 Hz <= 12 dB contra mediana 29 dB da fala, grave 80-400 Hz <= 3 dB)."
+  "Sibilantes/fricativas encostadas em corte de pausa (razão >4,5 kHz, blocos de 20 ms; out/v1012-ad07-perfil.py): 'cheia' /ʃ/ ataque ~17,30, 'falta' ~24,88, fim do /s/ de 'ultraprocessados' ~50,70, 'Só' /s/ ~86,97, 'significa' /s/ ~95,32 (blocos de 10 ms): manter começando ~0,03 s antes do ataque (ou cobrindo o fim do /s/). Demais pedaços cortados = respiração (voz 150-1500 Hz <= 12 dB contra mediana 29 dB da fala, grave 80-400 Hz <= 3 dB).",
+  "Início: o 'Ai' ataca em ~0,42 s (vogal, voz 150-1500 Hz de -12 dB em 0,40 para 14 dB em 0,42) e o 1º trecho começava em 0,417: manter [0,37-0,6] para não pegar o ataque no limite (portão: aviso 'inicio'). Legenda-sincronia do portão (4,7-8,4 / 14,5-17,2 / 42,7-47,1 s do final, até 0,7 s) = Whisper do final adiantado: no bruto os ataques medidos batem com o alinhamento ('pioram' oclusão 52,68-52,76 e explosão 52,78, alinhado 52,79; /s/ de 'situação' 53,78, alinhado 53,81; oclusão de 'constipada' 18,28-18,34, alinhado 18,34; 'precisando' explosão 10,36, alinhado 10,33). Audio-buraco do portão (31,48/32,18/45,42/54,05 s) = oclusões de /p/ /k/ ('importância', 'que', 'pioram', 'psyllium') que já existem no bruto (-55 dB por 60 ms), não emenda."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
  "cortar": [],
  "manter": [
+  [
+   0.37,
+   0.6
+  ],
   [
    17.24,
    17.36
