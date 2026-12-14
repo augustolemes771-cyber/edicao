@@ -26,6 +26,10 @@
   [
    68.34,
    69.98
+  ],
+  [
+   5.1,
+   6.95
   ]
  ],
  "_avisos": [
@@ -34,7 +38,9 @@
   "Sem tomada errada: a única repetição suspeita do ads-literal (101,90-111,96 'Complexo B da Revita Beauty ... vitaminas do complexo B') é texto da copy (o whisper-janela 99-116 s mostra uma passada só; 'complexo B' aparece 2x na copy).",
   "manter no gancho IA (0-5,10) e nos nomes IA (±0,2 s) para o corte de pausas não comer a voz IA.",
   "Ela fala algumas frases um pouco diferentes da copy ('sai mais ou menos R$ 200', 'E ainda vira', 'Clica aqui, ó, no link aqui embaixo, que cai direto na página oficial do produto', 'você deu sorte', 'ele voa todos os dias'): gravado assim, mantido.",
-  "Gancho IA acelerado (+32% no edge-tts, mais o 1,1x do padrão) porque o clipe calado que ela gravou tem só 5,1 s; regra de 12/12 (v0812-ad04): misturar no lugar e acelerar só o necessário."
+  "Gancho IA acelerado (+32% no edge-tts, mais o 1,1x do padrão) porque o clipe calado que ela gravou tem só 5,1 s; regra de 12/12 (v0812-ad04): misturar no lugar e acelerar só o necessário.",
+  "manter 5,10-6,95 ('Opa! Vem comigo!'): o corte de pausas tirava 5,75-5,95, onde já começa o /v/ de 'Vem' (banda de voz -15 a -21 dB em 5,85-5,97; out/la-0812-ad03-buracos.py). Os outros pedaços cortados (131,15-131,58 e 141,65-141,98) só têm respiração/ruído (voz < -42 dB total).",
+  "silencios.json e rosto.json regerados pelo montar-ads porque o bruto.mov ficou mais novo (só o áudio mudou; antigos guardados como *-anterior-1412-1217.json)."
  ],
  "_pendenciasUsuario": [
   {
