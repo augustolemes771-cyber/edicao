@@ -32,7 +32,16 @@
   ]
  ],
  "produto": [],
- "_avisos": [],
+ "_avisos": [
+  "checar-plano 'a ficha tem HEADLINE e o plano não tem headline': a headline existe, sobreposta depois do render (emoji colorido não passa pelo montar-ads, lição 04/12): out/le-1212-ad06-sobrepor.py, final-base -> final, centro y 960 como lo-0512-1 (aprovado pelo verificador): faixa 895-1025 no nariz, olhos e boca livres; legenda em y 1320-1440, sem colisão.",
+  "Produto: ela mostra o pote da Creatina 3 em 1 Soufit (folha do bruto a cada 3 s: 18-24 s, 45-63 s): sem B-roll.",
+  "Tomadas erradas cortadas (fica a última): 'que é creatina monohidratada com Gabi e ele... Errei.' (46,25-52,55 s do bruto) e 'e queria ver o meu... Errei.' (29,49-32,30 s), esta engolida pelo Whisper do bruto (whisper-janela 29,3-31,0 e 31,2-33,3 + energia): palavras inseridas (_inserida) por out/le-1212-ad06-inserir-tomada.py para o cortar valer. As outras repetições do ads-literal ('toda hora', 'nem bom de', 'cafezinho... cafezinho') são da copy/fala natural: ficam.",
+  "Transcrição do bruto adiantada 0,2-2,1 s: todas as palavras realinhadas por alinhamento forçado MMS_FA (out/le-1212-ad06-alinhar.py + aplicar-alinhado.py); conferido início de 40 trechos de voz pela energia: |dif| <= 0,12 s salvo 'Simplesmente' (ajustado ao /s/ 35,31). 'assim' ('o meu corpo assim, ganhando forma') estava falado e o Whisper pulou: inserido (out/le-1212-ad06-assim.py). Nada apagado; original em transcricao-orig.json.",
+  "Letícia termina baixo: silencios.json refeito sem quadros de voz (out/le-1212-ad06-pausas.py, receita le-1212-ad04) e perfil de energia em todas as bordas de corte (out/le-1212-ad06-bordas.py). manter: [0,20-0,40] ataque do 'A' de 'Amigas' (voz em 0,35; o trecho começava em 0,383); [2,45-2,66] o 'de' fraco de 'propagandas de TikTok' (2,53-2,55) caía num corte de 0,07 s; [35,27-35,56] /s/ longo de 'Simplesmente' (35,31-35,53, HF > voz) cortado ao meio; [71,85-72,01] /s/ final de 'demais' (71,89-71,98). O /s/ de 'amigas' (29,45-29,48) fica (corte da tomada começa em 29,49).",
+  "seta: 78,5 s do bruto ('mas é só apertar'): o automático punha em 'Não sei se ainda tá nessa promoção' (76,84).",
+  "Ângulo: o roteiro pede gravar de baixo para cima como a ref; ela gravou levemente de baixo, quase de frente (material dela).",
+  "'maior golpe' (copy: 'mó golpe'): Whisper do bruto, whisper-janela e rev ouvem 'maior'/'mais ou menos'; fica como falado."
+ ],
  "_pendenciasUsuario": [],
  "seta": 78.5
 }

@@ -5,7 +5,8 @@
   "Bruto = parte 1 (lo-1212-1bbb) + parte 2 (lo-1212-2bb) emendadas (concat, 30 fps, 48 kHz). Ficha 1bbb casou por engano com AD 01 Fit Hair (headline 'Cabelo ruim?'): ignorado, a fala é o NAC da Always Fit (AD 02), sem headline.",
   "Transcrição retemporizada por alinhamento forçado (MMS_FA): o Whisper adiantava 0,3-3,5 s (início da parte 2).",
   "Tomadas cortadas: 44,69-52,11 ('Por isso ... não desinflama. E errei.', fica a 2ª) e 92,51-94,42 ('Mas agora,' repetido, fica o 2º).",
-  "Mantidos por serem da copy: 'o problema ... o problema' e 'toma, toma, toma'."
+  "Mantidos por serem da copy: 'o problema ... o problema' e 'toma, toma, toma'.",
+  "manter nos ataques de /f/ /s/ /ʒ/ encostados em corte de pausa (Fica 5,69; Só 61,12; Sem 68,16; Gente 110,88; Já 117,68; super 136,42), começando 0,03 s antes (razão >4,5 kHz, blocos de 20 ms). AVISO 'ficha tem HEADLINE': a ficha do 1bbb casou com o AD 01 Fit Hair; o AD falado (AD 02 NAC Always Fit) não tem headline."
  ],
  "_pendenciasUsuario": [],
  "headline": null,
@@ -21,7 +22,32 @@
    94.42
   ]
  ],
- "manter": [],
+ "manter": [
+  [
+   5.66,
+   5.8
+  ],
+  [
+   61.09,
+   61.25
+  ],
+  [
+   68.13,
+   68.3
+  ],
+  [
+   110.85,
+   111.0
+  ],
+  [
+   117.65,
+   117.8
+  ],
+  [
+   136.39,
+   136.55
+  ]
+ ],
  "mudosBruto": [
   [
    4.43,
