@@ -1,0 +1,33 @@
+{
+ "_roteiro": "Letícia: 13/12 AD 09 - Potes de vidro herméticos com tampa de bambu, liquidação relâmpago (roteiro FISICO - LETICIA seção 13/12; a ficha casou outro roteiro). MOSTRA o produto o vídeo todo: sem B-roll. Headline 'Entrou na mega liquidação' do começo ao fim. Legenda vermelho padrão em y 620. Seta do CTA até o fim. 1,1x. Só pausas e apartes fora da copy saem.",
+ "_copy": "Abaixou o preço dos potes herméticos com tampa de bambu aqui no TikTok Shop. Esses potes herméticos com tampa de bambu têm silicone na tampa, o que aumenta a durabilidade dos temperos. Eu não deixaria essa oportunidade escapar, porque o estoque pode acabar rápido. Já clica aqui no carrinho laranja e pega o seu.",
+ "_avisos": [
+  "Ficha errada (casou outro roteiro): editado pelo roteiro FISICO - LETICIA, 13/12 AD 09 (entrada/lote1412/le-1312-roteiro.md), receita aprovada do ad07 (entrada/lote1412/le-1312-receita-liquidacao.md).",
+  "ads-literal: repetição 'potes (herméticos) com tampa de bambu' entre gancho e corpo é a própria copy: fica, não é tomada.",
+  "Transcrição realinhada por MMS_FA (out/le-1312-ad09-alinhar.py + aplicar-alinhado.py); original em transcricao-orig.json, nenhuma palavra apagada.",
+  "Pausas refeitas sem quadro de voz (out/le-1312-ad09-pausas.py; silencios-adiantar.json guardado).",
+  "Corte do aparte 'amigas.' (~11,90-12,30 s do bruto; fora da copy, que diz 'têm silicone na tampa, o que aumenta'): cortar [11,90, 12,71], emenda no fim de 'tampa' (alinhado 11,83) e no ataque de 'O' (12,72 pela energia).",
+  "Duração: a copy gravada inteira, só sem pausas e a 1,1x, passa de 20 s; o alvo de ~10 s do ref não cabe sem cortar copy gravada.",
+  "Legenda: a ref @funcionalis_ não tem texto queimado; padrão do lote (vermelho) em y 620 (sem rosto; o pote ocupa o meio/pé da tela).",
+  "Headline 'Entrou na mega liquidação' (do roteiro) em 1 linha, tarja amarela em y 330, do começo ao fim.",
+  "rosto.json: detecções falsas de queixo (pote/porta-alho; não há rosto no vídeo) zeradas, rosto-orig.json guardado; legenda fixa em y 620."
+ ],
+ "_pendenciasUsuario": [],
+ "estiloLegenda": "vermelho",
+ "legendaY": 620,
+ "headline": {
+  "linhas": [
+   "Entrou na mega liquidação"
+  ],
+  "de": 0,
+  "ate": 27.627,
+  "y": 330
+ },
+ "cortar": [
+  [
+   11.9,
+   12.71
+  ]
+ ],
+ "manter": []
+}
