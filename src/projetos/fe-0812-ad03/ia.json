@@ -1,7 +1,7 @@
 {
  "voz": "pt-BR-FranciscaNeural",
- "ganho_db": 0,
- "gancho": {"texto": "4 vitaminas que toda mulher que vive cansada precisa conhecer antes de comprar mais uma B12 de farmácia.", "em": 0.1},
+ "ganho_db": -5.3,
+ "gancho": {"texto": "4 vitaminas que toda mulher que vive cansada precisa conhecer antes de comprar mais uma B12 de farmácia.", "em": 0.1, "rate": "+10%"},
  "itens": [
   {"texto": "Vitamina B6.", "pausa": [7.72, 9.30]},
   {"texto": "Vitamina B9.", "pausa": [24.12, 26.12]},
