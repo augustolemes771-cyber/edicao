@@ -5,13 +5,20 @@
   "REPETIÇÃO SUSPEITA 76.08-86.05 s ('E ainda tem o óxido' / 'E ainda tem o magnésio'): conferida com whisper-janela 75-87; são duas frases diferentes, não é tomada. Nenhuma tomada errada no bruto.",
   "Transcrição retemporizada (sem apagar palavra) por alinhamento forçado MMS_FA (out/v1012-ad02-alinhar.py + aplicar-alinhado.py): o Whisper adiantava 0,4-1,7 s em vários trechos (gancho 'assim/ou assim/Você', 'Primeiro', 'Segundo', 'E quarto').",
   "Fotos do gancho: crop só da borda da captura (mesmo crop de lo-0812-2), caixa com a mesma proporção (~2x), em y 30-400, acima da cabeça (cabelo começa em ~360-400 px nesses quadros).",
-  "Alinhamento MMS_FA errou 'de forma mais natural' (~0,4 s atrasado): tempos pela energia e whisper-janela 50.75-52.6 (de 50.94, forma 51.04, mais 51.56, natural 51.94). manter [50.90, 51.06]: o corte de pausa comia o ataque de 'de' (voz desde 50.94, trecho começava em 50.98)."
+  "Alinhamento MMS_FA errou 'de forma mais natural' (~0,4 s atrasado): tempos pela energia e whisper-janela 50.75-52.6 (de 50.94, forma 51.04, mais 51.56, natural 51.94). manter [50.90, 51.06]: o corte de pausa comia o ataque de 'de' (voz desde 50.94, trecho começava em 50.98).",
+  "manter [0.57, 0.80]: o /s/ de 'Só' começa em 0,62 s (energia >4,5 kHz) e o 1º trecho começava em 0,68 (portão: 'fala começa em 0,01 s').",
+  "'está' -> 'tá' no transcricao.json (grafia; ela fala 'tá', como na copy; portão acusava legenda-falta 'tá assim').",
+  "REPROVA frase-repetida 'e ainda tem o' (~62 s e ~69 s do final) é ALARME FALSO: são duas frases diferentes, 'quelato. E ainda tem o óxido.' (76,5 s do bruto, ela troca o 'e óxido' da copy) e 'E ainda tem o magnésio que contribui...' (84,7 s do bruto, frase da copy). whisper-janela 75-87 mostra cada uma seguindo para o seu complemento, sem recomeço. Cortar qualquer uma tiraria copy. Pedir verificador para aceito_por_principal (lição 11/12)."
  ],
  "_pendenciasUsuario": [],
  "headline": null,
  "estiloLegenda": "pop",
  "cortar": [],
  "manter": [
+  [
+   0.57,
+   0.8
+  ],
   [
    50.9,
    51.06

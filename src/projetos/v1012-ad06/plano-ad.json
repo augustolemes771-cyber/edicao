@@ -1,0 +1,31 @@
+{
+ "_roteiro": "Vanessa: 10/12 AD 06 - Rejuvex Ultra (mostra o produto: segura o pote do Rejuvex de ~39 s do bruto até o fim, sem B-roll); foto da Vanessa CANSADA (foto real do Drive IMG_9057.HEIC tratada só nos olhos + tom, .painel/vanessa/ref/vanessa-cansada.jpg, aprovada pelo usuário em 02/12) pequena no canto de cima à esquerda, sobre o dedo, por ~3 s do final enquanto ela aponta pra cima no gancho, como na ref ssstik.io_1796739473610; piii em 'inflamado' (medido no bruto, legenda 'infl@mado'); sem headline (roteiro não pede); legenda vermelho; seta laranja do CTA até o fim",
+ "_copy": "Essa sou eu há uns 8 meses. Rosto, pescoço, colo, o tchauzinho do braço, as mãos, o bumbum, tudo despencou. Minha pele tava com aspecto de mexerica velha, o bigodinho chinês apareceu, o olho começou a cair e eu parecia mais velha do que eu sou. Entrei em desespero. Procurei uma médica e fiz uma bateria de exames. Vieram algumas constatações: meu corpo tava inflamado e a oxidação, o envelhecimento das células, tava em ritmo acelerado. Segundo ela, meu corpo tava querendo pular uns 28 anos pra frente, e eu ainda sou jovem O que a médica me sugeriu? Que eu começasse a tomar a tal da pílula que todo mundo tá falando, a pílula da beleza. Pois é, gente, comecei a usar. Claro que antes eu fiz minhas pesquisas, vi o que era fato, se funcionava mesmo, se não funcionava. E depois de 8 meses, o meu potinho, o oitavo, já tá acabando, o resultado tá aqui, ó, no meu rosto. Claro que eu continuo fazendo meu skincare, que eu sempre fiz, mas parecia que nem o meu skincare tava funcionando mais. Isso não é falta de cuidado, é falta de nutrição ultra concentrada, porque esses sinais não começam na superfície, começam de dentro das células. Tudo mudou depois que eu comecei a tomar o Rejuvex Ultra, que é a tal da pílula. E eu pesquisei, tá, gente? Não comprei o primeiro que eu achei. Ele vem com cinco ativos numa cápsula só: colágeno hidrolisado, ácido hialurônico, resveratrol, retinol e biotina. Se eu fosse comprar tudo separado, ia gastar muito mais e tomar cápsula o dia inteiro, por isso comprei esse Rejuvex Ultra. Eu vou deixar o link desse produto aqui no link abaixo. Foi assim que eu comprei. Aproveita que tá com preço especial e envio rápido. Link no carrinho.",
+ "_avisos": [
+  "ads-literal: REPETIÇÃO SUSPEITA 25,94-33,26 ('meu corpo tava' x2), 64,76-68,85 ('meu skincare' x2), 71,31-73,66 ('é falta de' x2), 86,98-88,89 ('Eu pesquisei, tá, gente? Eu pesquisei muito' = ênfase dela, segue direto, não é recomeço) e 106,77-113,68 ('eu comprei' x2) = frases paralelas da copy; gravação em uma tomada só (transcrição lida inteira, nenhuma frase dita 2x): nada cortado.",
+  "Transcrição retemporizada por alinhamento forçado MMS_FA (receita lo-1012-1: out/v1012-ad06-alinhar.py + aplicar-alinhado.py; original em transcricao-orig.json, nenhuma palavra apagada): o Whisper do lote estava 0,3-1,2 s adiantado em 156 palavras.",
+  "piii: 'inflamado' medido no bruto por energia (blocos de 20 ms): 'ta' 26,82-26,88, 'va'+'in' 26,90-27,02, 'f' (razão >4,5 kHz positiva) 27,04-27,12, 'fla' 27,14-27,22, 'ma' 27,24-27,36, 'do' 27,38-27,54, vale 27,56-27,62, 'e a' 27,64+. mudosBruto 26,98-27,58 + piii.wav (1 kHz) 0,60 s. Legenda 'infl@mado' (regra 11/12).",
+  "Foto da criadora: a ficha diz 'nenhuma imagem' na pasta, mas o lote.py fotos achou as fotos da Vanessa já tratadas em .painel/vanessa/ref: vanessa-cansada.jpg (= vanessa-cansada-leve-B.jpg, md5 igual) é a foto REAL do Drive (IMG_9057.HEIC) com a receita aprovada pelo usuário em 02/12 (só olhos + tom, mesma usada em v2611-ad04/ad06). A sugestão do Drive (193d7931...jpg, sorrindo, cabelo cacheado) não foi usada: é foto de 'depois', não cansada.",
+  "Foto no canto de CIMA à ESQUERDA [30,20,300,400], não no canto padrão: na ref a foto fica no alto, logo acima do dedo apontado, e a Vanessa aponta para o alto à esquerda da tela (quadros 0,25-2,4 s)."
+ ],
+ "fotos": [
+  {
+   "de": 0.0,
+   "ate": 4.3,
+   "img": ".painel/vanessa/ref/vanessa-cansada.jpg",
+   "modo": "canto",
+   "box": [30, 20, 300, 400],
+   "crop": "420:560:147:90"
+  }
+ ],
+ "produto": [],
+ "split": [],
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "cortar": [],
+ "mudosBruto": [[26.98, 27.58]],
+ "sons": [
+  {"de": 26.98, "arquivo": "public/projetos/v1012-ad06/piii.wav", "dur": 0.6, "volume": 1.0}
+ ]
+}

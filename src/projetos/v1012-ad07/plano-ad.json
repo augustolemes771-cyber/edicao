@@ -6,12 +6,34 @@
   "'Monjari em Psyllium' do Whisper juntado em 'Mounjarin' (uma entrada, 59,93-60,47 no Whisper) antes do alinhamento; nenhuma palavra da copy apagada.",
   "ads-literal: 0 repetições suspeitas e 0 tomadas engolidas; vídeo gravado numa tomada só.",
   "Produto mostrado pela criadora de ~58 s até o fim (folha do bruto): sem B-roll (regra 4).",
-  "Falas trocadas sem perda de sentido: 'já estive assim', 'estufada/cheia/constipada' (feminino), 'regularizar', 'mais de uns 100 reais', 'Só que a Etron', 'tem no estoque', 'Aproveita!' no fim (dita por ela, fica)."
+  "Falas trocadas sem perda de sentido: 'já estive assim', 'estufada/cheia/constipada' (feminino), 'regularizar', 'mais de uns 100 reais', 'Só que a Etron', 'tem no estoque', 'Aproveita!' no fim (dita por ela, fica).",
+  "Sibilantes/fricativas encostadas em corte de pausa (razão >4,5 kHz, blocos de 20 ms; out/v1012-ad07-perfil.py): 'cheia' /ʃ/ ataque ~17,30, 'falta' ~24,88, fim do /s/ de 'ultraprocessados' ~50,70, 'Só' /s/ ~86,97, 'significa' /s/ ~95,32 (blocos de 10 ms): manter começando ~0,03 s antes do ataque (ou cobrindo o fim do /s/). Demais pedaços cortados = respiração (voz 150-1500 Hz <= 12 dB contra mediana 29 dB da fala, grave 80-400 Hz <= 3 dB)."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   17.24,
+   17.36
+  ],
+  [
+   24.84,
+   25.0
+  ],
+  [
+   50.6,
+   50.72
+  ],
+  [
+   86.9,
+   87.05
+  ],
+  [
+   95.25,
+   95.42
+  ]
+ ],
  "produto": [],
  "fotos": [],
  "sons": []
