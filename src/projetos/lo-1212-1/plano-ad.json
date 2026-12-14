@@ -1,0 +1,38 @@
+{
+ "_roteiro": "Lorena: 12/12 1 = AD 04 - Complexo B Revita Beauty (NÃO mostra o produto: B-roll do pote SEM FUNDO .painel/mcf/ref/revita-complexo-b-sem-fundo.png sobreposto com alfa depois do montar-ads por out/lo-1212-1-sobrepor.py, final-base -> final, canto de cima à ESQUERDA (lado do dedo levantado em 'esse produto aqui', como se vê no vídeo), de 'Esse produto aqui' (96,69 s do bruto) até o fim, como os precedentes le-1212-ad01/fe-0512-ad02); legenda no formato da captura do EDITOR (letras brancas, borda preta, marcação AZUL, tipografia pesada sem serifa = estilo 'vermelho' com a caixa azul e Arial Black, render por out/lo-1212-1-montar-azul.py, que roda o scripts/montar-ads.py só trocando a cor e a fonte da legenda); piii em 'perigosa' (6,36-6,92 s do bruto, legenda 'PERIG@SA'); seta do CTA até o fim; sem headline. Ref ssstik.io_1797172578191 (especialista de jaleco falando, sem produto, sem efeitos).",
+ "_copy": "Tomem cuidado com a vitamina B12, ela é perigosa. Hoje é meu quarto dia tomando a B12 e fica comigo que eu vou te explicar o que você precisa saber antes de começar a usar. Bom, muita gente toma B12 e fala que depois não vê efeito nenhum, e eu vou te explicar o porquê de uma forma bem direta. Como especialista, eu vejo que o problema não é tomar. A pessoa até vai na boa intenção, mas o problema é a absorção. A B12, a gente sabe, é essencial pra proteger os nossos nervos. Ela ajuda na memória, ajuda na disposição, na saúde do nosso cérebro. Por isso ela é tão procurada por quem sente aquele formigamento, aquele choquezinho nas mãos, aquela neuropatia. Só que o erro começa na forma da vitamina. Essas versões mais baratas normalmente estão na forma de cianocobalamina. Isso significa que o nosso corpo ainda precisa converter essa vitamina pra forma ativa. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. A B12 não trabalha sozinha. Ela depende de duas amigas, a B6 e a B9, pra funcionar de verdade no nosso corpo. E é exatamente por isso que muita gente toma, toma, toma e não sente diferença nenhuma. Mas agora vem a parte prática. Em vez de sair comprando tudo separado, que sai caríssimo, e virar um porta-comprimidos ambulante tomando várias cápsulas ao dia, esse produto aqui, o Complexo B Revita Beauty, me chamou muito a atenção. Esse aqui é um complexo B já completo. Ele tem a B12 na forma de metilcobalamina, a B9 na forma de metilfolato e a B6 junto. E ainda vem com as 8 vitaminas do complexo B numa cápsula só. Ou seja, você não precisa montar a fórmula sozinha. Já vem tudo junto, e as duas principais, a B12 e a B9, já vêm na forma ativa. Outra coisa que eu gosto na Revita Beauty é que a fórmula é bem estruturada e não contém glúten, diferente de muito produto genérico que a gente encontra por aí. É produto original, bem embalado e com pronta entrega. Já deixei o link aqui abaixo. É só apertar e pegar a sua.",
+ "_avisos": [
+  "ads-literal: 5 REPETIÇÕES SUSPEITAS: 24,93-29,70 'o problema... o problema', 48,42-54,03 'na forma... na forma', 78,91-80,37 'toma, toma, toma', 96,12-102,54 'complexo B... complexo B', 104,98-107,95 'na forma... na forma' = frases paralelas/anáfora da copy (transcrição lida inteira). Única tomada errada: 'que é a B9 e a B9,' (120,76-121,74 s do bruto, energia + whisper-janela 117,5-126,3 e 120,5-122,4) recomeçada como 'que é a B12 e a B9' em 122,18 s -> cortar.",
+  "Whisper do bruto adiantado 0,3-0,8 s no vídeo inteiro (até 3,5 s em 'Bom, muita gente', posto dentro da pausa 11,78-15,23): transcrição encaixada por alinhamento forçado MMS_FA (out/lo-1212-1-alinhar.py + out/lo-1212-1-aplicar-alinhado.py; original em transcricao-orig.json, antes do encaixe em transcricao-antes-encaixe.json).",
+  "Correções de grafia do Whisper: 'leções' -> 'versões', 'cianocomalamina' -> 'cianocobalamina', 'pota' -> 'porta' (porta comprimidos).",
+  "Legenda azul: o montar-ads não tem estilo de marcação azul; out/lo-1212-1-montar-azul.py executa o scripts/montar-ads.py sem alterá-lo, trocando só a cor da caixa VermCaixa (vermelho -> azul ~#1E6FE0 da captura) e a fonte Anton -> Arial Black (a captura usa sans pesada larga). A conferência (conferir-ad) lê o .ass igual ao estilo 'vermelho'.",
+  "Roupa: no gancho (0-12 s) ela está de regata, de jaleco/blazer branco do 'Bom, muita gente' em diante; o roteiro pedia jaleco desde aqui: material gravado, não é coisa de edição.",
+  "Falas fora da copy mantidas (naturais, não são tomada): 'Olha que perfeição.' (141,3 s) e 'Aproveita.' (147,6 s) no fim."
+ ],
+ "_pendenciasUsuario": [],
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "cortar": [
+  [
+   120.75,
+   122.17
+  ]
+ ],
+ "manter": [],
+ "mudosBruto": [
+  [
+   6.34,
+   6.92
+  ]
+ ],
+ "sons": [
+  {
+   "de": 6.34,
+   "arquivo": "public/projetos/lo-1212-1/piii.wav",
+   "dur": 0.58,
+   "volume": 1.0
+  }
+ ],
+ "fotos": [],
+ "produto": []
+}
