@@ -6,7 +6,28 @@
  "estiloLegenda": "vermelho",
  "legenda": "meio",
  "cortar": [],
- "manter": [[0.0, 4.8], [7.25, 8.1], [25.9, 27.0], [35.0, 36.25]],
+ "manter": [
+  [
+   0.0,
+   4.45
+  ],
+  [
+   7.25,
+   8.1
+  ],
+  [
+   25.9,
+   27.0
+  ],
+  [
+   35.0,
+   36.25
+  ],
+  [
+   87.44,
+   87.62
+  ]
+ ],
  "_avisos": [
   "bruto.mov = bruto-orig.mov com a voz IA misturada no lugar (sem deslocamento: tempos iguais aos do original). bruto-orig.mov guardado; transcricao-pre-ia.json = transcrição antes da voz IA; transcricao.json = retranscrição do bruto novo (grafia Psyllium/Soufit corrigida e os nomes IA, 'Opa' e os 'Nota' retemporizados pela energia).",
   "Voz IA medida no bruto novo: gancho 0,10-4,34 s (ela começa 'Opa' em ~4,86 s), Psyllium 7,43-7,92, Magnésio 26,08-26,82, L-glutamina 35,14-36,06 (pausas medidas pela energia 6,80-8,55 / 25,30-27,60 / 35,05-36,15).",
@@ -14,7 +35,9 @@
   "manter: gancho inteiro e cada nome IA (o corte de pausas comeu começo de nome IA no lo-0712-1).",
   "Repetição suspeita 45,10-46,83 'um pote de fibra, um pote de (magnésio)' = enumeração paralela da copy ('um pote de fibra, um de magnésio, um de glutamina'), não regravação.",
   "Produto: ela mostra o pote Super Fibras de 'esse daqui' (~54 s) até o fim (folha do bruto lida): sem B-roll.",
-  "Criadora gravou de jaleco branco, em pé de frente para a câmera (roteiro pedia sentada): material da criadora."
+  "Criadora gravou de jaleco branco, em pé de frente para a câmera (roteiro pedia sentada): material da criadora.",
+  "manter 87,44-87,62: /s/ de 'Se o link' (energia > 4,5 kHz 87,48-87,60) que o corte de pausas comia; 'Se o link' retemporizado 87,14 -> 87,48 (whisper-janela 'Se' 87,61).",
+  "'Opa' retemporizado 4,86 -> 5,06 (4,76-5,00 é respiração 35 dB abaixo da fala; ataque do 'Opa' 5,06 pela energia); 'Nota' (3) 8,58 -> 8,98 (8,58 = respiração)."
  ],
  "_pendenciasUsuario": [
   {

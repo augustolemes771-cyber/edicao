@@ -12,15 +12,56 @@
  "cortar": [],
  "manter": [],
  "split": [
-  {"de": 6.11, "ate": 7.2, "video": "public/projetos/fe-1012-ad01/ref-split1-7684417982751182098.mp4", "inicio": 0, "mudoOk": true},
-  {"de": 7.2, "ate": 9.2, "video": "public/projetos/fe-1012-ad01/ref-split2-7645299761201024274.mp4", "inicio": 0, "mudoOk": true},
-  {"de": 9.2, "ate": 10.8, "video": "public/projetos/fe-1012-ad01/ref-split3-7678448184955342081.mp4", "inicio": 0, "mudoOk": true}
+  {
+   "de": 6.11,
+   "ate": 7.2,
+   "video": "public/projetos/fe-1012-ad01/ref-split1-7684417982751182098.mp4",
+   "inicio": 0,
+   "mudoOk": true
+  },
+  {
+   "de": 7.2,
+   "ate": 9.2,
+   "video": "public/projetos/fe-1012-ad01/ref-split2-7645299761201024274.mp4",
+   "inicio": 0,
+   "mudoOk": true
+  },
+  {
+   "de": 9.2,
+   "ate": 10.8,
+   "video": "public/projetos/fe-1012-ad01/ref-split3-7678448184955342081.mp4",
+   "inicio": 0,
+   "mudoOk": true
+  }
  ],
  "fotos": [
-  {"img": "public/projetos/fe-1012-ad01/headline.png", "de": 0, "ate": 5.3, "modo": "canto", "box": [20, 276, 1039, 70]}
+  {
+   "img": "public/projetos/fe-1012-ad01/headline.png",
+   "de": 0,
+   "ate": 5.3,
+   "modo": "canto",
+   "box": [
+    20,
+    276,
+    1039,
+    70
+   ]
+  }
  ],
  "produto": [
-  {"de": 83.0, "ate": 90.1, "img": "public/projetos/fe-1012-ad01/composto-meno.jpg", "modo": "topo"},
-  {"de": 118.2, "ate": 126.27, "img": "public/projetos/fe-1012-ad01/composto-meno.jpg", "modo": "topo"}
- ]
+  {
+   "de": 83.0,
+   "ate": 90.1,
+   "img": "public/projetos/fe-1012-ad01/composto-meno.jpg",
+   "modo": "topo"
+  },
+  {
+   "de": 118.2,
+   "ate": 126.27,
+   "img": "public/projetos/fe-1012-ad01/composto-meno.jpg",
+   "modo": "topo"
+  }
+ ],
+ "rostoY": 940,
+ "olhosY": 872
 }
