@@ -1,1 +1,37 @@
-[]
+[
+ {
+  "text": "Amém.",
+  "startMs": 0,
+  "endMs": 2000,
+  "timestampMs": null,
+  "confidence": 0.125761
+ },
+ {
+  "text": " Legenda",
+  "startMs": 30000,
+  "endMs": 30520,
+  "timestampMs": null,
+  "confidence": 0.0650809
+ },
+ {
+  "text": " por",
+  "startMs": 30520,
+  "endMs": 30740,
+  "timestampMs": null,
+  "confidence": 0.668298
+ },
+ {
+  "text": " Sônia",
+  "startMs": 30740,
+  "endMs": 31180,
+  "timestampMs": null,
+  "confidence": 0.940261
+ },
+ {
+  "text": " Ruberti",
+  "startMs": 31180,
+  "endMs": 31760,
+  "timestampMs": null,
+  "confidence": 0.997912
+ }
+]
