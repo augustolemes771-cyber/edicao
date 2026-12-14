@@ -4,7 +4,40 @@
  "semLegenda": true,
  "headline": null,
  "estiloLegenda": "vermelho",
- "manter": [[0.0, 5.95], [7.55, 7.8], [10.9, 12.3], [31.1, 32.6], [42.85, 44.4]],
+ "manter": [
+  [
+   0.0,
+   5.95
+  ],
+  [
+   7.55,
+   7.8
+  ],
+  [
+   10.9,
+   12.3
+  ],
+  [
+   31.1,
+   32.6
+  ],
+  [
+   42.85,
+   44.4
+  ],
+  [
+   56.49,
+   56.7
+  ],
+  [
+   64.95,
+   65.16
+  ],
+  [
+   104.97,
+   105.16
+  ]
+ ],
  "cortar": [],
  "_avisos": [
   "Transcrição retemporizada por alinhamento forçado (MMS_FA, out/la-0812-ad05-alinhar.py + aplicar-alinhado.py): o Whisper punha 'Opa!' em 0-7,32 s, 'Nota 3' 8,6-13,7, 'Nota 2' 30,0 e 'Top 1' 40,08 (falas reais 12,47 / 32,77 / 44,56).",
@@ -13,9 +46,17 @@
   "manter 7,55-7,80: começo vozeado do 'Vem' (energia 7,66-7,72 s dentro do corte).",
   "REPETIÇÃO SUSPEITA 100,00-107,11 ('aqui embaixo... Se o link tiver aparecendo aqui embaixo'): duas frases diferentes da copy, não é regravação.",
   "TOMADA ENGOLIDA 110-120 s: só 'Legenda por Sônia Ruberti' (alucinação do Whisper no fim) e um 'e'; nada a cortar.",
-  "Ela não mostra o produto (só pasta e caneta, conferido na folha do bruto e nos quadros 70-116 s): B-roll do pote sem fundo (covitta-magnesio-sem-fundo.png) à direita, 71,0-86,2 s (1ª menção) e 91,3 s ao fim (loja oficial/CTA)."
+  "Ela não mostra o produto (só pasta e caneta, conferido na folha do bruto e nos quadros 70-116 s): B-roll do pote sem fundo (covitta-magnesio-sem-fundo.png) à direita, 71,0-86,2 s (1ª menção) e 91,3 s ao fim (loja oficial/CTA).",
+  "manter nos /s/ iniciais (pedido do verificador; ataque pela razão >4,5 kHz/150-1500 Hz, manter 0,03 s antes): 'Só' /s/ 56,52 -> [56,49; 56,70]; 'sai' /s/ 64,98 -> [64,95; 65,16]; 'Se o link' /s/ 105,00 -> [104,97; 105,16]. Antes o corte começava em 56,62 / 65,08 / 105,08 e encurtava o /s/."
  ],
  "_pendenciasUsuario": [
-  {"tipo": "desvio-ref", "pediu": "Cria uma voz na IA que irá falar isso (partes em azul)", "temos": "sem ElevenLabs (sem créditos)", "fez": "voz neural grátis edge-tts pt-BR-FranciscaNeural (feminina, a mesma do lo-0712-1) no gancho e nos 3 nomes", "pergunta": "A voz IA feminina (Francisca) serve ou prefere outra? [manter Francisca] [trocar por voz masculina Antonio] [outra voz que você mandar]", "bloqueia": false}
+  {
+   "tipo": "desvio-ref",
+   "pediu": "Cria uma voz na IA que irá falar isso (partes em azul)",
+   "temos": "sem ElevenLabs (sem créditos)",
+   "fez": "voz neural grátis edge-tts pt-BR-FranciscaNeural (feminina, a mesma do lo-0712-1) no gancho e nos 3 nomes",
+   "pergunta": "A voz IA feminina (Francisca) serve ou prefere outra? [manter Francisca] [trocar por voz masculina Antonio] [outra voz que você mandar]",
+   "bloqueia": false
+  }
  ]
 }
