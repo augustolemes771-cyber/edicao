@@ -5,12 +5,34 @@
   "Gravação sem tomada errada: as 2 REPETIÇÕES SUSPEITAS do ads-literal são da copy ('começou a usar. Primeiro, seu corpo começou a', 23-26 s; 'o óleo de prímula e o óleo de', 61-63 s): mantidas.",
   "'Só para pra pensar' (90,4-91,4 s) mantido: é fala corrida e com sentido ('para pra pensar'), sem pausa nem recomeço (energia: Só 90,45 / para 90,7 / pra 91,0 / pensar 91,15); não é gaguejada.",
   "Transcrição alinhada por alinhamento forçado (MMS_FA, receita out/fe-1012-ad01-alinhar.py + aplicar-alinhado.py): o Whisper estava adiantado 0,3-1,0 s no vídeo inteiro. 'ó' (conf. 0) e 'que' colocados pela energia em 120,08/120,15 s. 'composto meno' -> 'Composto Meno' (grafia). Original em transcricao-orig.json.",
-  "Telas divididas: ela aponta para cima nos 3 'assim' (mão erguida 5,6-7,2 / 7,4-9,1 / 9,3-10,4 s) com pausas mudas de ~1,1 s entre eles, cortadas pelo silêncio (reedição lo-0812-1: 'muito lento no início'). Cada clipe entra no seu 'assim' e sai no corte da pausa seguinte, emendado no próximo; o 3º sai antes de 'você precisa'. Ficam ~0,6-0,9 s cada no final, não 3 s. Clipes mudos de propósito (mudoOk): na ref o clipe de cima não tem som próprio."
+  "Telas divididas: ela aponta para cima nos 3 'assim' (mão erguida 5,6-7,2 / 7,4-9,1 / 9,3-10,4 s) com pausas mudas de ~1,1 s entre eles, cortadas pelo silêncio (reedição lo-0812-1: 'muito lento no início'). Cada clipe entra no seu 'assim' e sai no corte da pausa seguinte, emendado no próximo; o 3º sai antes de 'você precisa'. Ficam ~0,6-0,9 s cada no final, não 3 s. Clipes mudos de propósito (mudoOk): na ref o clipe de cima não tem som próprio.",
+  "manter pela energia dentro dos cortes (receita out/fe-1012-ad01-buracos.py): 8,30-8,45 (fim do 2º 'assim'), 37,68-37,85 (ataque de 'Os fogachos'), 80,50-80,65 (ataque de 'Eu sei'), 83,50-83,70 ('que o Composto', o 'o' sumia), 121,45-121,80 (/s/ de 'Se aparecer')."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "pop",
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   8.3,
+   8.45
+  ],
+  [
+   37.68,
+   37.85
+  ],
+  [
+   80.5,
+   80.65
+  ],
+  [
+   83.5,
+   83.7
+  ],
+  [
+   121.45,
+   121.8
+  ]
+ ],
  "split": [
   {
    "de": 6.11,

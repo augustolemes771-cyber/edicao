@@ -1,0 +1,21 @@
+{
+ "_roteiro": "Fernanda: 10/12 AD 03 - Fit Hair (Always Fit) (MOSTRA o pote do Fit Hair na mão de ~69 a ~105 s do bruto, na fala do produto: sem B-roll); legenda formato da ref tiktok @compraslari 7658629602050411793 = estiloLegenda pop (o mesmo AD/roteiro em le-0812-ad03 e lo-0812-3); 3 fotos do roteiro (cozy corner, bathroom, vision board) na proporção original, na parte de cima (modo canto, NÃO tela dividida), nos 3 'assim' em que ela aponta pra cima, no formato da reedição aprovada do mesmo AD (lo-0812-3, 08/12): dinâmicas, uma emendada na outra (cada uma entra no seu 'assim' e sai quando entra a próxima), 30% maiores; seta laranja do CTA até o fim; sem headline (o roteiro não pede)",
+ "_copy": "Só fica nesse vídeo se Se você tá assim assim ou assim Você precisa saber da polêmica que a indústria prefere esconder. Tem uma fórmula pra cabelo explodindo na gringa, mas aqui no Brasil quase ninguém fala sobre ela. E o pior: tu pode estar tomando biotina sozinha há meses, passando ampola, máscara e shampoo antiqueda, e o cabelo continua indo pro ralo do mesmo jeito. Olha só essas 4 coisas que aconteceram comigo depois que eu comecei a usar. Primeiro, minha rotina de cuidado com o cabelo parou de ser uma batalha. Aquela sensação de fazer tudo certo e não ver diferença, que ninguém comenta, foi ficando pra trás. Segundo, aquele susto de olhar o ralo do banheiro e ver tanto fio foi diminuindo. Aquela frustração no banho, na hora de pentear, na hora de se arrumar pra sair? Foi amenizando. Terceiro, meu cabelo passou a ter um aspecto mais forte e mais cuidado, minhas unhas começaram a acompanhar e até a minha pele foi ficando com outra cara. Sabe aquela sensação de cabelo opaco, sem vida, sem força? Foi diminuindo. E quarto, que é o último mas não menos importante: o Fit Hair da Always Fit reúne numa cápsula só ferro, zinco, cobre, selênio, cisteína, biotina, B12 na forma ativa (metilcobalamina), vitamina C, vitamina E e o complexo B. É uma suplementação muito mais completa que uma biotina comum, porque o cabelo não depende de um nutriente só, depende de vários trabalhando juntos. Olha só, se tu fosse comprar o ferro num pote, o zinco em outro, o cobre em outro, a cisteína em outro e a B12 metilada em outro, ia sair bem mais caro. Eu não pago isso nunca. Eu sempre compro aqui na loja oficial, e o produto segue a regulamentação da Anvisa. E atenção, só quem ficou até o final do vídeo vai aproveitar uma super campanha de desconto. É só apertar o link aqui abaixo, ó, que vai aparecer aqui embaixo. Se aparecer pra ti, hein, porque o estoque acaba super rápido.",
+ "_avisos": [
+  "transcricao.json: Whisper do bruto deslocado no vídeo inteiro (gancho ~1 s; resto 0,3-0,9 s adiantado). Alinhamento forçado MMS_FA (out/fe-1012-ad03-alinhar.py + aplicar-alinhado.py), original em transcricao-orig.json/transcricao-antes-encaixe.json. Gancho conferido por energia e whisper-janela curtas: 'assim' 2,54-3,05; pausa 3,1-3,65; 'assim' 3,7-4,4; pausa 4,45-4,95; 'ou assim' 5,0-5,5; pausa 5,5-6,05; 'Você' 6,09.",
+  "Repetições suspeitas do ads-literal (47,7 'na hora de', 87,6 'depende de', 95,5-99,9 'em outro') são frases paralelas da copy: nada cortado. Sem tomada errada no bruto.",
+  "Produto: ela segura o pote do Fit Hair na mão na fala do produto (folha do bruto, quadros de ~69 a ~105 s): sem B-roll (regra 4).",
+  "Fotos: ela aponta pra cima de ~2,25 a ~6,3 s (quadros a 4/s), uma vez em cada 'assim'; cada foto entra no seu 'assim' e as trocas caem nas pausas cortadas (3,4 e 4,7 s do bruto)."
+ ],
+ "_pendenciasUsuario": [],
+ "estiloLegenda": "pop",
+ "cortar": [],
+ "manter": [],
+ "fotos": [
+  {"de": 2.5, "ate": 3.4, "img": "public/projetos/fe-1012-ad03/foto1-cozy-corner.jpg", "modo": "canto", "box": [310, 40, 460, 572]},
+  {"de": 3.4, "ate": 4.7, "img": "public/projetos/fe-1012-ad03/foto2-bathroom.jpg", "modo": "canto", "box": [311, 40, 458, 572]},
+  {"de": 4.7, "ate": 5.5, "img": "public/projetos/fe-1012-ad03/foto3-vision-board.jpg", "modo": "canto", "box": [325, 40, 429, 572]}
+ ],
+ "produto": [],
+ "split": []
+}
