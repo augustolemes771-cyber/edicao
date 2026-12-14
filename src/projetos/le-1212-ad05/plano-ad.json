@@ -6,7 +6,7 @@
  "cortar": [],
  "manter": [
   [
-   0.46,
+   0.4,
    0.6
   ],
   [
@@ -28,6 +28,22 @@
  ],
  "produto": [],
  "fotos": [],
- "_avisos": [],
- "_pendenciasUsuario": []
+ "_avisos": [
+  "Tomadas: o ads-literal acusou 'toda hora... toda hora' (3,86-11,52 s) e 'nem bom de... nem bom de' (12,54-14,04 s): as duas repetições são da copy (anáfora); uma tomada só, sem frase repetida. Nenhum corte de tomada.",
+  "Transcrição: o Whisper adiantava a fala 0,3-1,2 s em quase todo o vídeo. Alinhamento forçado MMS_FA (receita lo-1012-1; out/le-1212-ad05-alinhar.py + aplicar-alinhado.py; base transcricao-antes-encaixe.json, original intacto em transcricao-orig.json); início de cada frase depois de pausa confere com o fim da pausa (±0,05 s); 'Simplesmente' e 'Só' levados ao ataque do /s/ (23,54 e 50,86 s). Grafia: 'piscilho' -> 'psyllium' (o nomes.json não cobre 'piscilho': sugerir entrada).",
+  "Cortes de pausa (Letícia termina as palavras baixo): silencios.json refeito sem quadros de voz/sibilante (receita le-1212-ad04-pausas; padrão em silencios-adiantar.json) e energia medida dentro de cada pedaço cortado (out/le-1212-ad05-bordas.py): nenhum bloco de voz; sibilantes dentro dos cortes são respiração (razão +6..+11 dB a ~-40 dB). manter no ataque dos /s/ encostados em corte: 'Simplesmente' [23,51-23,70] (/s/ 23,54), 'depois' fim do /s/ [44,10-44,26], 'Só' [50,82-51,05] (/s/ 50,84), fim 'seu' [53,80-54,55], início 'Gente' [0,40-0,60] (G em 0,50).",
+  "Portão (aviso legenda-sincronia 'ACABEI COM O POTE TODO' e 'MINHAS CÁPSULAS DE MOUNJARIN QUE'): falso; o Whisper do final adianta como o do bruto. Energia no bruto: pausa digital 20,68-20,92, 'o' 20,96, 'po' 21,24 (oclusão do p em 21,20), 'te' africado 21,52-21,64, 'todo' 21,84; /s/ final de 'cápsulas' 30,52-30,72, 'de' (dʒi) 31,24-31,44, 'Moun' 31,48, 'ja' 31,72, 'que' 32,36: batem com a legenda (alinhamento), não com o Whisper (pote 20,16 / de 30,30).",
+  "Headline '💫 PAGUEI MINHA LÍNGUA 💫' em 1 linha (= ficha), do início ao fim, centralizada na horizontal, Segoe UI Semibold branca com contorno escuro, emoji colorido (PNG com alfa sobreposto depois do render: out/le-1212-ad05-sobrepor.py; base out/le-1212-ad05-final-base.mp4). ALTURA: o centro exato da tela (y 960) cai nos OLHOS da Letícia (medido nos quadros do final); na ref o texto fica no gorro/testa do rapaz. Pus no alto da cabeça/testa (centro y 620, faixa 555-685), acima das sobrancelhas (~855), sem tampar olhos nem a legenda (abaixo do queixo).",
+  "Produto: ela MOSTRA o pote Etron Mounjarin (≈18-22 s e ≈30-31 s do bruto) -> sem B-roll (regra 4). Ângulo: gravado de baixo para cima (teto e luminária aparecem), como pede o roteiro."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "copy-nao-gravada",
+   "pediu": "'acabei com o pote e pedi outro porque eu gostei'",
+   "temos": "ela diz 'acabei com o pote todo porque eu gostei' (sem 'e pedi outro'); também 'Gente,' no início, 'que ficam aparecendo', 'eu tô fazendo', 'aqui embaixo' e 'pegar já o seu' (variações pequenas)",
+   "fez": "mantido como gravado",
+   "pergunta": "Letícia 12 12 ad 05: falta só 'e pedi outro'; pode ficar assim? [fica assim] [pedir regravação]",
+   "bloqueia": false
+  }
+ ]
 }
