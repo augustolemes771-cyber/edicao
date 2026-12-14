@@ -1,0 +1,19 @@
+{
+ "_roteiro": "Lívia: 07/12 AD 02 - Mounjarin Psyllium (NÃO mostra o produto: B-roll do pote SEM FUNDO public/projetos/li-0712-02/mounjarin-psyllium-sem-fundo.png (recorte da foto .painel/mcf/ref/mounjarin-psyllium.webp, o mesmo do fe-0512-ad05) sobreposto com alfa depois do montar-ads por out/li-0712-02-sobrepor.py (final-base -> final), canto de cima à ESQUERDA (lado para onde ela aponta em 'esse aqui, ó', como se vê no vídeo), na frase 'a Etron lançou o Mounjarin Psyllium ... em cápsulas' e de 'eu super recomendo o Mounjarin Psyllium' até o fim); sem headline e sem legendas; piii em 'inchada' (medida pela energia 6,82-7,36 s do bruto); seta do CTA até o fim. Ref ssstik.io_1796430544985 (mulher com seringa e mesa cheia, sem efeitos de edição).",
+ "_copy": "Se você tá usando isso aqui toda semana e só tá indo ao banheiro uma vez ou outra, isso aqui tá saindo no ralo do chuveiro. Tá inchada aqui, aqui também. E você tá frustrada igual eu estava? Bom, escuta isso que eu vou te falar. Eu não sabia que o que faltava na minha rotina era fibra, e do tipo certo: o Psyllium. E em vez de ficar tentando encher o prato de coisa com fibra, ou tomar um monte de coisa diferente, a Etron lançou o Mounjarin Psyllium, que é só o Psyllium puro, em cápsula. O Psyllium é uma fibra que absorve água e forma um gel no estômago. Isso ajuda na saciedade e na regularidade do intestino. É sem glúten, sem lactose, sem corante artificial, e é cápsula, então não tem pó, não tem sabor ruim, não tem misturar nada. Tomou, pronto. Isso facilita demais eu manter minha rotina todo dia. Então, se você tá com dificuldade de ter fibra na rotina e tá percebendo essas coisas também, eu super recomendo o Mounjarin Psyllium. Vou deixar o link pra você ver com seus próprios olhos. Olha o preço e vê se tem desconto extra também.",
+ "semLegenda": true,
+ "headline": null,
+ "estiloLegenda": "vermelho",
+ "cortar": [[65.40, 65.79]],
+ "manter": [],
+ "mudosBruto": [[6.82, 7.36]],
+ "sons": [{"de": 6.82, "arquivo": "public/projetos/li-0712-02/piii.wav", "dur": 0.54, "volume": 1.0}],
+ "fotos": [],
+ "produto": [],
+ "_avisos": [
+  "ads-literal: REPETIÇÃO SUSPEITA 1,65-4,60 ('isso aqui ... isso aqui') e 20,31-22,88 ('de coisa ... de coisa') = frases da copy. 65,40-66,39 'pra vocês, pra vocês' = recomeço: 'embaixo pra vocês, | pra vocês verem' (energia: 1º 'pra vocês' 65,42-65,76, dip 65,75-65,79, 2º 'pra' 65,80; whisper-janela 64,5-65,78 termina em 'pra vocês.', 65,78-67,4 começa em 'vocês verem') -> cortar [65,40, 65,79]; palavras retemporizadas no transcricao.json (original em transcricao-orig.json).",
+  "'essas coisas essas coisas' (58,95-60,17) do transcricao.json é erro do Whisper: whisper-janela 58,0-60,6 ouve uma vez só ('percebendo essas 59,24 coisas 59,55 também'); nada a cortar.",
+  "piii em 'inchada': ataque do 'in' 6,83 (nasal forte 6,85-6,90), /ʃ/ 6,93-7,02, fim do 'da' 7,33 (vale 7,35 -51 dB). Prova: bruto com 6,83-7,34 mudo -> whisper-janela 5,0-8,6 ouve 'chuveiro tá aqui e aqui' (inchada some, 'tá' e 'aqui' ficam); com 6,68-6,83 mudo ouve 'está lixada aqui' (o 'tá' fica antes de 6,83)."
+ ],
+ "_pendenciasUsuario": []
+}
