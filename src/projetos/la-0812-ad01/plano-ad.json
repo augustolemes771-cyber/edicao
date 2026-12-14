@@ -1,0 +1,53 @@
+{
+ "_roteiro": "Larissa: 08/12 AD 01 - Fit Hair (Always Fit) (mostra o pote a partir de 'Por isso eu peguei o Fit Hair': sem B-roll); sem legenda, sem headline; partes em AZUL da copy (gancho '4 suplementos...ampola.' e os nomes Biotina/Zinco/Ferro/Cisteína) na voz IA (edge-tts pt-BR-FranciscaNeural, a mesma do lo-0712-1 e v0812-ad01, -4 dB medido por ebur128 p/ casar com a voz dela -23 LUFS), misturada no bruto: bruto.mov = 3,4 s de pingue-pongue do início calado dela (bruto-orig 0-1,7 s e de volta, mão no queixo como a ref) + bruto-orig inteiro; gancho IA 0,25-5,93 s; nomes IA nas pausas que ela deixou (src/projetos/la-0812-ad01/ia.json, ia-bruto.json; out/la-0812-ad01-ia.py); lista 1./2./3./4. à esquerda com BIOTINA(3), ZINCO(4), FERRO(2), CISTEÍNA(1) entrando na fala da IA, como a captura da ref, até o produto aparecer (src/projetos/la-0812-ad01/lista.json; out/la-0812-ad01-lista.py sobreposta ao final-base); seta até o fim",
+ "_copy": "Copy: 4 suplementos que toda mulher com queda de cabelo precisa conhecer antes de comprar mais uma ampola. Opa, vem comigo! Biotina, nota 3. Colaborou para o aspecto dos meus fios e das minhas unhas, mas sozinha ela não deu conta, e foi por isso que eu vivia frustrada, tomando biotina e vendo o cabelo no ralo do mesmo jeito. Zinco, nota 4. Contribuiu para manter os fios e as unhas mais resistentes e deu aquela sensação de que o cabelo parou de ficar tão quebradiço. Ferro, top 2. Auxiliou no transporte de oxigênio até a raiz e ajudou a tirar aquela sensação de cansaço que vinha junto com a queda. Cisteína, top 1. Esse é o aminoácido que forma o cabelo, a matéria-prima do fio. Colaborou para a estrutura da queratina, e o cabelo ficou com mais corpo e mais bonito. Só que tu comprar tudo isso separado, ferro num pote, zinco em outro, cisteína em outro e B12 metilada em outro, sai mais de R$200 por mês. Por isso eu peguei o Fit Hair aqui, da Always Fit. Com apenas 1 cápsula por dia, ele junta ferro, zinco, cobre, selênio, cisteína, biotina, B12 metilada (a forma ativa), vitamina C, vitamina E e o complexo B inteiro. Os minerais vêm na forma de bisglicinato, que é quelada, de alta absorção. Tá saindo bem mais em conta comprar por aqui do que em farmácia. Pra não correr o risco de pegar um produto que não é o original, eu recomendo pegar da loja oficial aqui. Se tiver aparecendo o link aqui embaixo, é porque ainda tem estoque, então clica e leva antes que acabe.",
+ "semLegenda": true,
+ "headline": null,
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "cortar": [
+  [
+   60.5,
+   63.84
+  ]
+ ],
+ "manter": [
+  [
+   0.0,
+   6.2
+  ],
+  [
+   8.95,
+   9.95
+  ],
+  [
+   24.2,
+   25.1
+  ],
+  [
+   37.2,
+   37.95
+  ],
+  [
+   48.5,
+   49.5
+  ]
+ ],
+ "_avisos": [
+  "Tempos no bruto NOVO (= bruto-orig + 3,4 s, por causa do clipe calado na frente para caber o gancho IA de 5,7 s; ela deixou só 2,85 s calada no começo). bruto-orig.mov e src/projetos/la-0812-ad01/orig/ guardados. Clipe da frente = pingue-pongue do próprio início (0-1,7 s e de volta), sem emenda visível.",
+  "cortar 60,5-63,84 s (orig 57,1-60,44): tomada errada 'Só que tu...' interrompida; fica a 2ª 'Só que se tu comprar tudo isso separado' (whisper-janela 63,6-68,5: 'Só 63,88 que se tu comprar').",
+  "Repetições suspeitas do ads-literal (aquela sensação / o cabelo / em outro / na forma) são frases da copy, não regravação.",
+  "transcricao.json = retranscrição do bruto novo (original em transcricao-orig.json), retemporizada por alinhamento forçado MMS_FA (out/la-0812-ad01-alinhar.py): o Whisper adiantava até 2,2 s em 61-73 s. 'Cerro.' -> 'Ferro.' (voz IA; o TTS isolado é transcrito 'Ferro.').",
+  "manter nos nomes IA (fala IA 9,09-9,75 / 24,36-24,90 / 37,39-37,75 / 48,65-49,35) para o corte de pausas não comer o começo (lição do lo-0712-1); manter 0-6,2 = gancho IA inteiro."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "Cria uma voz na IA que irá falar isso (partes em azul)",
+   "temos": "sem ElevenLabs (sem créditos, regra 24/11)",
+   "fez": "voz neural grátis edge-tts pt-BR-FranciscaNeural (feminina), a mesma dos ADs Fit Hair da Lorena 07/12 e Vanessa 08/12, no gancho e nos 4 nomes",
+   "pergunta": "A voz IA feminina (Francisca) serve ou prefere outra? [manter Francisca] [trocar por voz masculina Antonio] [outra voz que você mandar]",
+   "bloqueia": false
+  }
+ ]
+}
