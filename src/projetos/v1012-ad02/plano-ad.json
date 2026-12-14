@@ -4,22 +4,74 @@
  "_avisos": [
   "REPETIÇÃO SUSPEITA 76.08-86.05 s ('E ainda tem o óxido' / 'E ainda tem o magnésio'): conferida com whisper-janela 75-87; são duas frases diferentes, não é tomada. Nenhuma tomada errada no bruto.",
   "Transcrição retemporizada (sem apagar palavra) por alinhamento forçado MMS_FA (out/v1012-ad02-alinhar.py + aplicar-alinhado.py): o Whisper adiantava 0,4-1,7 s em vários trechos (gancho 'assim/ou assim/Você', 'Primeiro', 'Segundo', 'E quarto').",
-  "Fotos do gancho: crop só da borda da captura (mesmo crop de lo-0812-2), caixa com a mesma proporção (~2x), em y 30-400, acima da cabeça (cabelo começa em ~360-400 px nesses quadros)."
+  "Fotos do gancho: crop só da borda da captura (mesmo crop de lo-0812-2), caixa com a mesma proporção (~2x), em y 30-400, acima da cabeça (cabelo começa em ~360-400 px nesses quadros).",
+  "Alinhamento MMS_FA errou 'de forma mais natural' (~0,4 s atrasado): tempos pela energia e whisper-janela 50.75-52.6 (de 50.94, forma 51.04, mais 51.56, natural 51.94). manter [50.90, 51.06]: o corte de pausa comia o ataque de 'de' (voz desde 50.94, trecho começava em 50.98)."
  ],
  "_pendenciasUsuario": [],
  "headline": null,
  "estiloLegenda": "pop",
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   50.9,
+   51.06
+  ]
+ ],
  "split": [],
  "fotos": [
-  {"img": "public/projetos/v1012-ad02/foto1.png", "de": 1.9, "ate": 4.0, "modo": "canto", "crop": "308:182:0:7", "box": [227, 30, 626, 370]},
-  {"img": "public/projetos/v1012-ad02/foto2.png", "de": 4.0, "ate": 5.72, "modo": "canto", "crop": "302:177:0:0", "box": [225, 30, 631, 370]},
-  {"img": "public/projetos/v1012-ad02/foto3.png", "de": 5.72, "ate": 7.45, "modo": "canto", "crop": "297:175:0:1", "box": [226, 30, 628, 370]}
+  {
+   "img": "public/projetos/v1012-ad02/foto1.png",
+   "de": 1.9,
+   "ate": 4.0,
+   "modo": "canto",
+   "crop": "308:182:0:7",
+   "box": [
+    227,
+    30,
+    626,
+    370
+   ]
+  },
+  {
+   "img": "public/projetos/v1012-ad02/foto2.png",
+   "de": 4.0,
+   "ate": 5.72,
+   "modo": "canto",
+   "crop": "302:177:0:0",
+   "box": [
+    225,
+    30,
+    631,
+    370
+   ]
+  },
+  {
+   "img": "public/projetos/v1012-ad02/foto3.png",
+   "de": 5.72,
+   "ate": 7.45,
+   "modo": "canto",
+   "crop": "297:175:0:1",
+   "box": [
+    226,
+    30,
+    628,
+    370
+   ]
+  }
  ],
  "produto": [
-  {"de": 67.2, "ate": 72.0, "img": "public/projetos/v1012-ad02/magnesio-active7.jpg", "modo": "topo"},
-  {"de": 118.0, "ate": 125.5, "img": "public/projetos/v1012-ad02/magnesio-active7.jpg", "modo": "topo"}
+  {
+   "de": 67.2,
+   "ate": 72.0,
+   "img": "public/projetos/v1012-ad02/magnesio-active7.jpg",
+   "modo": "topo"
+  },
+  {
+   "de": 118.0,
+   "ate": 125.5,
+   "img": "public/projetos/v1012-ad02/magnesio-active7.jpg",
+   "modo": "topo"
+  }
  ],
  "sons": []
 }
