@@ -7,7 +7,8 @@
   "Correções de grafia do Whisper: 'leções' -> 'versões', 'cianocomalamina' -> 'cianocobalamina', 'pota' -> 'porta' (porta comprimidos).",
   "Legenda azul: o montar-ads não tem estilo de marcação azul; out/lo-1212-1-montar-azul.py executa o scripts/montar-ads.py sem alterá-lo, trocando só a cor da caixa VermCaixa (vermelho -> azul ~#1E6FE0 da captura) e a fonte Anton -> Arial Black (a captura usa sans pesada larga). A conferência (conferir-ad) lê o .ass igual ao estilo 'vermelho'.",
   "Roupa: no gancho (0-12 s) ela está de regata, de jaleco/blazer branco do 'Bom, muita gente' em diante; o roteiro pedia jaleco desde aqui: material gravado, não é coisa de edição.",
-  "Falas fora da copy mantidas (naturais, não são tomada): 'Olha que perfeição.' (141,3 s) e 'Aproveita.' (147,6 s) no fim."
+  "Falas fora da copy mantidas (naturais, não são tomada): 'Olha que perfeição.' (141,3 s) e 'Aproveita.' (147,6 s) no fim.",
+  "Regra 14/12 (sibilantes nas bordas dos cortes de pausa, razão >4,5 kHz/150-1500 Hz em blocos de 20 ms, out/lo-1212-1-sibilantes.py): manter no /k/ de 'Que' (57,60), no /s/ de 'amigas,' (até 72,62) e no /s/ de 'super' (ataque 138,47); as demais bordas com agudo são respiração (fora de palavra)."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
@@ -18,7 +19,20 @@
    122.17
   ]
  ],
- "manter": [],
+ "manter": [
+  [
+   57.57,
+   57.7
+  ],
+  [
+   72.4,
+   72.64
+  ],
+  [
+   138.43,
+   138.65
+  ]
+ ],
  "mudosBruto": [
   [
    6.34,
