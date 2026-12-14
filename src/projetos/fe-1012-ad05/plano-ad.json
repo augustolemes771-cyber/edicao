@@ -6,7 +6,8 @@
   "Transcrição INTEIRA encaixada por alinhamento forçado (torchaudio MMS_FA, receita lo-1012-1: out/fe-1012-ad05-alinhar.py + out/fe-1012-ad05-aplicar-alinhado.py): o Whisper do bruto estava adiantado 0,3-1,2 s no vídeo inteiro (pior em 60-64 s e 88-92 s). Original em transcricao-orig.json; versão antes do encaixe em transcricao-antes-encaixe.json.",
   "Grafia: 'não corri o risco' -> 'corria' (copy).",
   "'Pega logo o seu, amiga.' (96,7-97,6 s) fora da copy, falado por ela no fim: mantido (CTA, não é tomada).",
-  "Headline em 1 linha (ficha: 'HEADLINE em 1 linha') apesar da captura da ref em 2 linhas; texto da ficha em minúsculas como a tipografia da ref. 'Quero o formato da legenda com a mesma tipografia dessa imagem' = a captura é a headline da ref (texto branco TikTok); aplicado na headline e a legenda segue o padrão vermelho, como no lo-0812-7r aprovado (mesmo roteiro)."
+  "Headline em 1 linha (ficha: 'HEADLINE em 1 linha') apesar da captura da ref em 2 linhas; texto da ficha em minúsculas como a tipografia da ref. 'Quero o formato da legenda com a mesma tipografia dessa imagem' = a captura é a headline da ref (texto branco TikTok); aplicado na headline e a legenda segue o padrão vermelho, como no lo-0812-7r aprovado (mesmo roteiro).",
+  "manter 26,60-26,72: ataque do 'Porque' (voz em 26,64 pela energia 150-1500 Hz) ficava dentro do corte de pausa (receita buracos le-1212-ad01)."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
@@ -25,5 +26,10 @@
   }
  ],
  "cortar": [],
- "manter": []
+ "manter": [
+  [
+   26.6,
+   26.72
+  ]
+ ]
 }
