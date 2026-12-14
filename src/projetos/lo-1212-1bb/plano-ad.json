@@ -9,7 +9,8 @@
   "piii 'perigoso': medido no bruto por bandas de 20 ms (out/lo-1212-1bb-bandas.py): 'ele é' 5,48-5,63, oclusão 5,64-5,73, 'pe' 5,74, 'ri' 5,96, 'go' 6,12, 'so' até 6,30, silêncio 6,30+ -> mudo 5,72-6,32 + piii 1 kHz 0,60 s. 'desinflamar': 'a' 42,82-42,92, vale 42,96, 'de' 43,02, 's' 43,20, 'in' 43,26, 'fla' 43,36, 'mar' até 43,68, 'o' 43,70 -> mudo 43,00-43,69 + piii 0,69 s.",
   "manter [0,70-0,95] (o 'G' sonoro de 'Gente' começa em 0,74; o trecho começava em 0,78) e manter (14/12, regra do /s/): ataque medido pela razão >4,5 kHz / 150-1500 Hz em blocos de 20 ms (out/lo-1212-1bb-sibilantes.py) e manter 0,03 s antes: 'sabe' 58,02, 'só' 62,57, 'sem' 72,65, 'super' 116,00 (o corte de pausa tirava 0,1 s do meio do /s/), 'Sem' 117,41, 'só' 124,54, fim do 'dias' 88,43; e as oclusões de 'que' 26,70 / 39,56 / 60,44 (o corte tirava o [k]).",
   "Corte 31,45-32,05: 'né?' (31,57-31,81, whisper-janela) fora da copy, sai como fragmento órfão do montar-ads; 'o' de 'especialista, o que eu vejo' retemporizado para 26,30 (colado no 'ta', a fala não tem pausa entre eles; o alinhador tinha posto em 26,63, dentro da pausa).",
-  "AVISO do checar-plano 'a ficha tem HEADLINE': a ficha lida é a de lo-1212-1bb (casada com o AD 01 Fit Hair, ERRADO: a fala é a do NAC); o roteiro certo é o AD 03 Nac - Nação Verde (ficha-lo-1212-2.txt), que não pede headline."
+  "AVISO do checar-plano 'a ficha tem HEADLINE': a ficha lida é a de lo-1212-1bb (casada com o AD 01 Fit Hair, ERRADO: a fala é a do NAC); o roteiro certo é o AD 03 Nac - Nação Verde (ficha-lo-1212-2.txt), que não pede headline.",
+  "Volume do piii: no 1º render (arquivo a -20 dBFS) o bipe saiu a -34 dB contra fala -17,8 dB (mediana, janelas de 0,4 s): refeito a -7 dBFS (13 dB acima) para ficar perto do nível da fala; o de 'perigoso' vai 0,03 s além do mudo (6,35) para cobrir o buraco de 0,03 s do 1º laudo (depois dele só há pausa)."
  ],
  "_pendenciasUsuario": [],
  "headline": null,
@@ -81,7 +82,7 @@
   {
    "de": 5.72,
    "arquivo": "public/projetos/lo-1212-1bb/piii-perigoso.wav",
-   "dur": 0.6,
+   "dur": 0.63,
    "volume": 1.0
   },
   {
