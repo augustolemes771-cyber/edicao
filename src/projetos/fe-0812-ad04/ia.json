@@ -1,0 +1,13 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "ganho_db": -7.0,
+ "_insercao": "pausa do Citrato gravada com só 0,68 s (6,40-7,08): o trecho calado 6,38-7,08 é repetido logo depois de si (+0,70 s) para caber o nome IA; tempos abaixo no bruto NOVO",
+ "insercao": {"copia": [6.38, 7.08], "em": 7.08},
+ "gancho": {"texto": "4 formas de magnésio que toda mulher de mais de 30 precisa conhecer antes de ir à farmácia.", "em": 0.10, "rate": "+18%"},
+ "itens": [
+  {"texto": "Magnésio Citrato.", "pausa": [6.40, 7.78]},
+  {"texto": "Magnésio Taurato.", "pausa": [20.25, 22.13]},
+  {"texto": "Magnésio Bisglicinato.", "pausa": [27.70, 30.23]},
+  {"texto": "Magnésio Dimalato.", "pausa": [40.70, 41.98], "rate": "+15%"}
+ ]
+}
