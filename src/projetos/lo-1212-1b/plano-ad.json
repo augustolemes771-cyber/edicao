@@ -10,7 +10,9 @@
   "Roupa: a parte 1 (gancho) está de regata verde (roupa normal, como pede o roteiro); a parte 2 está de blazer preto com gola branca, não jaleco nem blusa branca/clara: item da criadora, não editável (não é pendência que bloqueia).",
   "Produto: a criadora não mostra o Tetra Magnésio em nenhum quadro (folha do bruto a cada 3 s, out/lo-1212-1b-folha.jpg). B-roll 'sem fundo' (roteiro): foto .painel/mcf/ref/tetramagnesio-quantum.webp recortada (fundo branco fora) e composta sobre a mediana do bruto no canto de cima à direita [780,90,270,400] (receita aprovada de le-1212-ad03, out/lo-1212-1b-produto.py), de 'Gente, esse produto aqui, o Tetra Magnésio' (134,5 s) até o fim: o resto é descrição do produto e CTA.",
   "checar-plano AVISO 'a ficha tem HEADLINE e o plano não tem': a ficha-lo-1212-1b.txt foi casada com o AD 01 Fit Hair (erro do casar); o AD 04 Tetra Magnésio (ficha-lo-1212-2b.txt) não tem headline.",
-  "manter nas bordas de corte com fricativa medida (razão >4,5 kHz, blocos de 20 ms; out/lo-1212-1b-bordas.py): /f/ de 'Fica' 7,72; /s/ de 'Só que' 70,36; 'pote' (-chi) até 75,38; 'geralmente | só' 80,02-80,34; /s/ de 'só com' 129,36; /ʒ/ de 'Gente' 134,52; /s/ de 'Só que' 164,80; /s/ final de 'ossos' até 49,45; /k/ de 'que' 64,05; /s/ de 'sem' 95,50; '-te' (tchi) de 'parte' 123,08-123,14; /s/ final de 'as' 140,24-140,36."
+  "manter nas bordas de corte com fricativa medida (razão >4,5 kHz, blocos de 20 ms; out/lo-1212-1b-bordas.py): /f/ de 'Fica' 7,72; /s/ de 'Só que' 70,36; 'pote' (-chi) até 75,38; 'geralmente | só' 80,02-80,34; /s/ de 'só com' 129,36; /ʒ/ de 'Gente' 134,52; /s/ de 'Só que' 164,80; /s/ final de 'ossos' até 49,45; /k/ de 'que' 64,05; /s/ de 'sem' 95,50; '-te' (tchi) de 'parte' 123,08-123,14; /s/ final de 'as' 140,24-140,36.",
+  "manter 0,66-0,90: o /ʒ/ de 'Gente' começa em 0,72 (HF); o 1º render começava em 0,72 e o portão avisou 'inicio' (fala em 0,01 s).",
+  "Portão 'transcricao-editada' ['cuidado', 'perigoso'] = ALARME FALSO, rebaixado com --aviso transcricao-editada: 'cuidado' de 46,6 s é o JUNTOU do lote_nomes (a fala é 'cuida do nosso coração', copy 'cuida do coração'), dividido em 'cuida'+'do' (nenhuma palavra apagada; o 'cuidado' do gancho, 5,65 s, continua); 'perigoso' virou 'perig@so' porque a palavra é bipada (regra 11/12: censurada também na legenda)."
  ],
  "_pendenciasUsuario": [],
  "legenda": "meio",
@@ -47,6 +49,10 @@
   ]
  ],
  "manter": [
+  [
+   0.66,
+   0.9
+  ],
   [
    7.69,
    7.8
