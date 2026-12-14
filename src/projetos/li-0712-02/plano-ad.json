@@ -107,7 +107,7 @@
    "de": 6.82,
    "arquivo": "public/projetos/li-0712-02/piii.wav",
    "dur": 0.54,
-   "volume": 1.0
+   "volume": 2.5
   }
  ],
  "fotos": [],
@@ -116,7 +116,8 @@
   "ads-literal: REPETIÇÃO SUSPEITA 1,65-4,60 ('isso aqui ... isso aqui') e 20,31-22,88 ('de coisa ... de coisa') = frases da copy. 65,40-66,39 'pra vocês, pra vocês' = recomeço: 'embaixo pra vocês, | pra vocês verem' (energia: 1º 'pra vocês' 65,42-65,76, dip 65,75-65,79, 2º 'pra' 65,80; whisper-janela 64,5-65,78 termina em 'pra vocês.', 65,78-67,4 começa em 'vocês verem') -> cortar [65,40, 65,79]; palavras retemporizadas no transcricao.json (original em transcricao-orig.json).",
   "'essas coisas essas coisas' (58,95-60,17) do transcricao.json é erro do Whisper: whisper-janela 58,0-60,6 ouve uma vez só ('percebendo essas 59,24 coisas 59,55 também'); nada a cortar.",
   "piii em 'inchada': ataque do 'in' 6,83 (nasal forte 6,85-6,90), /ʃ/ 6,93-7,02, fim do 'da' 7,33 (vale 7,35 -51 dB). Prova: bruto com 6,83-7,34 mudo -> whisper-janela 5,0-8,6 ouve 'chuveiro tá aqui e aqui' (inchada some, 'tá' e 'aqui' ficam); com 6,68-6,83 mudo ouve 'está lixada aqui' (o 'tá' fica antes de 6,83).",
-  "Regra 14/12 (bordas dos cortes de pausa medidas em blocos de 10-20 ms: voz 150-4000 Hz, 80-400 Hz e razão >4,5 kHz/150-1500 Hz; out/li-0712-02-bordas.py): manter começando ~0,05 s antes do ataque em 'Se' (/s/ 0,40), 'tá' (6,68), 'e aqui' (8,13), 'Eu' (13,06), 'e do tipo' (16,21), 'que' (/k/ 28,10), 'psyllium' (/p/ 31,15), 'Isso' (35,41), 'É sem' (39,61), 'cápsula' (43,22), 'Tomou' (/t/ 48,66; o corte comia o /t/), 'Então' (54,39), 'e tá' (58,32), 'Vou' (64,12); manter DENTRO de palavra onde o corte de pausas abria buraco: /f/ de 'fibra' (20,80-20,98), /s/ final de 'demais' (51,92-52,08), 'dias' (vogal até 54,02 e /s/ 54,03-54,13), fim surdo de 'diferente' (até 23,67), oclusão de 'do intestino' (37,94-38,10), fim de 'artificial' + chiado 42,44-42,74 e 43,02-43,18 (antes de 'cápsula'). cortar [0, 0,34]: estalo solto no 1º 0,1 s (o trecho 0,05-0,15 ficava como 0,1 s mudo no começo)."
+  "Regra 14/12 (bordas dos cortes de pausa medidas em blocos de 10-20 ms: voz 150-4000 Hz, 80-400 Hz e razão >4,5 kHz/150-1500 Hz; out/li-0712-02-bordas.py): manter começando ~0,05 s antes do ataque em 'Se' (/s/ 0,40), 'tá' (6,68), 'e aqui' (8,13), 'Eu' (13,06), 'e do tipo' (16,21), 'que' (/k/ 28,10), 'psyllium' (/p/ 31,15), 'Isso' (35,41), 'É sem' (39,61), 'cápsula' (43,22), 'Tomou' (/t/ 48,66; o corte comia o /t/), 'Então' (54,39), 'e tá' (58,32), 'Vou' (64,12); manter DENTRO de palavra onde o corte de pausas abria buraco: /f/ de 'fibra' (20,80-20,98), /s/ final de 'demais' (51,92-52,08), 'dias' (vogal até 54,02 e /s/ 54,03-54,13), fim surdo de 'diferente' (até 23,67), oclusão de 'do intestino' (37,94-38,10), fim de 'artificial' + chiado 42,44-42,74 e 43,02-43,18 (antes de 'cápsula'). cortar [0, 0,34]: estalo solto no 1º 0,1 s (o trecho 0,05-0,15 ficava como 0,1 s mudo no começo).",
+  "Bipe: com volume 1,0 o piii.wav (1 kHz) ficou -30,7 dB RMS contra a fala ativa mediana -21,4 dB no final; volume 2,5 (+8 dB) para ficar perto do nível da fala (lição 11/12)."
  ],
  "_pendenciasUsuario": []
 }
