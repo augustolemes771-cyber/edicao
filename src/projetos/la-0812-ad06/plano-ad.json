@@ -1,0 +1,29 @@
+{
+ "_roteiro": "Larissa: 08/12 AD 06 - Super Fibras (Soufit) (mostra: segura o pote de ~62 s ao fim, sem B-roll); sem legenda, sem headline; partes em AZUL da copy (gancho '3 suplementos...dos 30.' e os nomes Psyllium/Magnésio/L-glutamina) na voz IA (edge-tts pt-BR-FranciscaNeural, a mesma dos ADs iguais lo-0712-1 e v0812-ad04 com a mesma ref), misturada NO LUGAR: o gancho sobre o clipe silencioso que ela gravou no início (0-5,7 s, ela conta 3-2-1 com a mão) e cada nome na pausa que ela deixou (src/projetos/la-0812-ad06/ia.json e ia-bruto.json; out/la-0812-ad06-ia.py); lista 1./2./3. à esquerda com PSYLLIUM(3), MAGNÉSIO(2), L-GLUTAMINA(1) entrando na fala da IA, como a captura da ref (out/la-0812-ad06-lista.py sobre o final-base), do 'Opa' até 'Por isso eu peguei o Super Fibras'; seta até o fim",
+ "_copy": "3 suplementos que toda pessoa precisa comprar para quem já passou dos 30. Opa, vem comigo! Psyllium, nota 3. Ajuda a completar a ingestão diária de fibras, que quase ninguém bate só com a comida. Mas sozinha ela não deu conta, e foi por isso que eu vivia frustrada: tomava fibra solta e continuava acordando cansada mesmo dormindo 8 horas. Magnésio, nota 2. Contribui pro funcionamento muscular e neuromuscular, e dá aquela sensação de corpo mais no eixo. L-glutamina, nota 1. Aminoácido muito usado em rotinas de alimentação equilibrada e hábitos saudáveis. Só que comprar tudo isso separado, um pote de fibra, um de magnésio, um de glutamina, sai caro. E você ainda vira um porta-comprimidos ambulante. Por isso eu peguei o Super Fibras aqui, da Soufit. Ele junta o mix de 4 fibras, o magnésio e a L-glutamina na mesma fórmula, e ainda vem com cúrcuma. Tudo no mesmo pote. Cada pote tem 300g, são 40 porções, e você só dilui 1 dosador em um copo de água. Tá saindo bem mais em conta comprar por aqui do que em farmácia. Pra não correr o risco de pegar um produto que não é o original, eu recomendo pegar da loja oficial aqui. Você clica no link aqui abaixo e cai direto na página do produto, com a ficha completa. Se o link tiver aparecendo aqui embaixo, deu sorte, viu? Ainda tem estoque, e o estoque voa todo dia. Clica e garante o seu antes que acabe.",
+ "semLegenda": true,
+ "headline": null,
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "cortar": [],
+ "manter": [[0.2, 4.65], [8.1, 8.85], [28.5, 29.5], [39.6, 40.75]],
+ "_avisos": [
+  "bruto.mov = bruto-orig.mov com a voz IA misturada no lugar (sem deslocamento: tempos iguais aos do original). bruto-orig.mov guardado; transcricao-pre-ia.json = transcrição antes da voz IA; transcricao.json = Whisper do bruto novo com tempos do alinhamento forçado MMS_FA (out/la-0812-ad06-alinhar.py; transcricao-antes-encaixe.json = Whisper cru).",
+  "Voz IA no bruto novo: gancho 0,30-4,54 s (ela começa 'Opa' em 5,75 s), Psyllium 8,24-8,72, Magnésio 28,61-29,35, L-glutamina 39,72-40,64 (pausas medidas pela energia 7,4-9,5 / 27,75-30,15 / 38,75-41,55).",
+  "Ganho da voz IA -3,5 dB com limitador: fala dela -22,3 LUFS, IA crua -18,5 LUFS; no bruto novo gancho IA -22,4 LUFS (mesmo nível).",
+  "manter: gancho inteiro e cada nome IA (as pausas do silencios.json foram medidas antes da voz IA).",
+  "Produto: ela mostra o pote do Super Fibras de ~62 s até o fim (folha de quadros do bruto lida): sem B-roll.",
+  "REPETIÇÃO SUSPEITA do ads-literal 52,62-54,21 ('um pote de fibra, um pote de magnésio') e 94,17-102,37 ('link aqui embaixo... Se tiver aparecendo o link aqui embaixo') são frases da copy, não tomadas: nada cortado.",
+  "Criadora gravou de jaleco branco, sentada de frente, como pedido; faz 3-2-1 com a mão no gancho, 2 em 'nota 2' e 1 em 'nota 1'; em 'nota 3' segura a caneta (o 3 com a mão foi feito no gancho)."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "Cria uma voz na IA que irá falar isso (partes em azul: gancho e os 3 nomes)",
+   "temos": "sem ElevenLabs (sem créditos, regra 24/11)",
+   "fez": "voz neural grátis edge-tts pt-BR-FranciscaNeural (feminina), a mesma usada nos ADs iguais lo-0712-1 (Lorena) e v0812-ad04 (Vanessa)",
+   "pergunta": "A voz IA feminina (Francisca) serve ou prefere outra? [manter Francisca] [trocar por voz masculina Antonio] [outra voz que você mandar]",
+   "bloqueia": false
+  }
+ ]
+}
