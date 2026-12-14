@@ -10,7 +10,8 @@
   "Duração: a copy gravada inteira, só sem pausas e a 1,1x, passa de 20 s; o alvo de ~10 s do ref não cabe sem cortar copy gravada.",
   "Legenda: a ref @funcionalis_ não tem texto queimado; padrão do lote (vermelho) em y 620 (sem rosto; o pote ocupa o meio/pé da tela).",
   "Headline 'Entrou na mega liquidação' (do roteiro) em 1 linha, tarja amarela em y 330, do começo ao fim.",
-  "rosto.json: detecções falsas de queixo (pote/porta-alho; não há rosto no vídeo) zeradas, rosto-orig.json guardado; legenda fixa em y 620."
+  "rosto.json: detecções falsas de queixo (pote/porta-alho; não há rosto no vídeo) zeradas, rosto-orig.json guardado; legenda fixa em y 620.",
+  "manter (bordas em blocos de 20 ms): ataque de 'Abaixou' em 0,30 s e trecho em 0,317 -> [0,25, 0,33]; ataque de 'Esses' (6,92) a só 37 ms do trecho -> [6,86, 6,93]."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
@@ -33,6 +34,14 @@
   [
    11.7,
    11.91
+  ],
+  [
+   0.25,
+   0.33
+  ],
+  [
+   6.86,
+   6.93
   ]
  ]
 }

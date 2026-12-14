@@ -9,7 +9,8 @@
   "Duração: a copy gravada inteira, só sem pausas e a 1,1x, passa de 20 s; o alvo de ~10 s do ref não cabe sem cortar copy gravada.",
   "Legenda: a ref @funcionalis_ não tem texto queimado; padrão do lote (vermelho) em y 620 (sem rosto; o pote ocupa o meio/pé da tela).",
   "Headline 'Entrou na mega liquidação' (do roteiro) em 1 linha, tarja amarela em y 330, do começo ao fim.",
-  "Seta: a busca automática caiu no gatilho 'frase > 4 s' (21,52 s, em 'muito', porque 'rápido, então já clica' não tem ponto); seta fixada no início de 'então já clica' (22,60 s do bruto)."
+  "Seta: a busca automática caiu no gatilho 'frase > 4 s' (21,52 s, em 'muito', porque 'rápido, então já clica' não tem ponto); seta fixada no início de 'então já clica' (22,60 s do bruto).",
+  "manter (bordas em blocos de 20 ms): ataque de 'e' (já garante) em 25,07 com trecho em 25,05 -> [25,02, 25,08]. Demais bordas com >= 30 ms de folga."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
@@ -23,6 +24,11 @@
   "y": 330
  },
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   25.02,
+   25.08
+  ]
+ ],
  "seta": 22.6
 }

@@ -9,7 +9,8 @@
   "piii: 'perigoso' medido no bruto pela energia (closure do /p/ 6,70; vogal final termina 7,34; pausa 7,36-7,78) e whisper-janela (janela até 6,70 termina em 'ele é'; janela de 6,69 começa em 'perigoso'): mudosBruto 6,70-7,36 + piii.wav (1 kHz, cópia de lo-0812-6).",
   "Roupa: a parte 1 (gancho) está de regata verde (roupa normal, como pede o roteiro); a parte 2 está de blazer preto com gola branca, não jaleco nem blusa branca/clara: item da criadora, não editável (não é pendência que bloqueia).",
   "Produto: a criadora não mostra o Tetra Magnésio em nenhum quadro (folha do bruto a cada 3 s, out/lo-1212-1b-folha.jpg). B-roll 'sem fundo' (roteiro): foto .painel/mcf/ref/tetramagnesio-quantum.webp recortada (fundo branco fora) e composta sobre a mediana do bruto no canto de cima à direita [780,90,270,400] (receita aprovada de le-1212-ad03, out/lo-1212-1b-produto.py), de 'Gente, esse produto aqui, o Tetra Magnésio' (134,5 s) até o fim: o resto é descrição do produto e CTA.",
-  "checar-plano AVISO 'a ficha tem HEADLINE e o plano não tem': a ficha-lo-1212-1b.txt foi casada com o AD 01 Fit Hair (erro do casar); o AD 04 Tetra Magnésio (ficha-lo-1212-2b.txt) não tem headline."
+  "checar-plano AVISO 'a ficha tem HEADLINE e o plano não tem': a ficha-lo-1212-1b.txt foi casada com o AD 01 Fit Hair (erro do casar); o AD 04 Tetra Magnésio (ficha-lo-1212-2b.txt) não tem headline.",
+  "manter nas bordas de corte com fricativa medida (razão >4,5 kHz, blocos de 20 ms; out/lo-1212-1b-bordas.py): /f/ de 'Fica' 7,72; /s/ de 'Só que' 70,36; 'pote' (-chi) até 75,38; 'geralmente | só' 80,02-80,34; /s/ de 'só com' 129,36; /ʒ/ de 'Gente' 134,52; /s/ de 'Só que' 164,80."
  ],
  "_pendenciasUsuario": [],
  "legenda": "meio",
@@ -47,8 +48,32 @@
  ],
  "manter": [
   [
+   7.69,
+   7.8
+  ],
+  [
+   70.33,
+   70.5
+  ],
+  [
+   75.15,
+   75.42
+  ],
+  [
+   80.0,
+   80.4
+  ],
+  [
    129.32,
    129.62
+  ],
+  [
+   134.49,
+   134.6
+  ],
+  [
+   164.77,
+   164.9
   ]
  ],
  "mudosBruto": [
