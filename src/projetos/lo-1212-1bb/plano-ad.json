@@ -6,7 +6,10 @@
   "Tomada: o fim da parte 1 (carro, silêncio 12,0-13,27) + o começo da parte 2 tem um falso começo 'Muita gente...' (14,8-15,9 s, whisper-janela + energia) antes do 'Bom, muita gente toma o NAC' (17,44 s): cortar [11,99-17,40].",
   "ads-literal: REPETIÇÃO SUSPEITA 38,51-44,07 ('nosso corpo' x2: 'glutationa no nosso corpo' e 'desinflamar o nosso corpo'), 90,91-92,77 ('toma, toma, toma', anáfora da copy) e 103,70-105,68 ('sem saber dose, sem saber como tomar', paralelas da copy) = não são tomada; nada cortado.",
   "Transcrição: o Whisper do bruto estava 0,3-1,4 s adiantado no vídeo inteiro; alinhamento forçado MMS_FA palavra a palavra (out/lo-1212-1bb-alinhar.py, receita lo-1012-1); grafia: 'maca'->'marca', 'lectose'->'lactose', 'Visa'->'Anvisa' (whisper-janela ouve 'Anvisa').",
-  "piii 'perigoso': medido no bruto por bandas de 20 ms (out/lo-1212-1bb-bandas.py): 'ele é' 5,48-5,63, oclusão 5,64-5,73, 'pe' 5,74, 'ri' 5,96, 'go' 6,12, 'so' até 6,30, silêncio 6,30+ -> mudo 5,72-6,32 + piii 1 kHz 0,60 s. 'desinflamar': 'a' 42,82-42,92, vale 42,96, 'de' 43,02, 's' 43,20, 'in' 43,26, 'fla' 43,36, 'mar' até 43,68, 'o' 43,70 -> mudo 43,00-43,69 + piii 0,69 s."
+  "piii 'perigoso': medido no bruto por bandas de 20 ms (out/lo-1212-1bb-bandas.py): 'ele é' 5,48-5,63, oclusão 5,64-5,73, 'pe' 5,74, 'ri' 5,96, 'go' 6,12, 'so' até 6,30, silêncio 6,30+ -> mudo 5,72-6,32 + piii 1 kHz 0,60 s. 'desinflamar': 'a' 42,82-42,92, vale 42,96, 'de' 43,02, 's' 43,20, 'in' 43,26, 'fla' 43,36, 'mar' até 43,68, 'o' 43,70 -> mudo 43,00-43,69 + piii 0,69 s.",
+  "manter (14/12, regra do /s/): ataque medido pela razão >4,5 kHz / 150-1500 Hz em blocos de 20 ms (out/lo-1212-1bb-sibilantes.py) e manter 0,03 s antes: 'sabe' 58,02, 'só' 62,57, 'sem' 72,65, 'super' 116,00 (o corte de pausa tirava 0,1 s do meio do /s/), 'Sem' 117,41, 'só' 124,54, fim do 'dias' 88,43; e as oclusões de 'que' 26,70 / 39,56 / 60,44 (o corte tirava o [k]).",
+  "Corte 31,45-32,05: 'né?' (31,57-31,81, whisper-janela) fora da copy, sai como fragmento órfão do montar-ads; 'o' de 'especialista, o que eu vejo' retemporizado para 26,30 (colado no 'ta', a fala não tem pausa entre eles; o alinhador tinha posto em 26,63, dentro da pausa).",
+  "AVISO do checar-plano 'a ficha tem HEADLINE': a ficha lida é a de lo-1212-1bb (casada com o AD 01 Fit Hair, ERRADO: a fala é a do NAC); o roteiro certo é o AD 03 Nac - Nação Verde (ficha-lo-1212-2.txt), que não pede headline."
  ],
  "_pendenciasUsuario": [],
  "headline": null,
@@ -18,7 +21,48 @@
    17.4
   ]
  ],
- "manter": [],
+ "manter": [
+  [
+   26.67,
+   26.9
+  ],
+  [
+   39.53,
+   39.7
+  ],
+  [
+   57.99,
+   58.15
+  ],
+  [
+   60.4,
+   60.6
+  ],
+  [
+   62.54,
+   62.75
+  ],
+  [
+   72.62,
+   72.85
+  ],
+  [
+   88.3,
+   88.5
+  ],
+  [
+   115.95,
+   116.25
+  ],
+  [
+   117.38,
+   117.6
+  ],
+  [
+   124.51,
+   124.7
+  ]
+ ],
  "mudosBruto": [
   [
    5.72,
