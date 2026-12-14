@@ -4,10 +4,37 @@
  "_avisos": [
   "Sem tomada errada: a única REPETIÇÃO SUSPEITA do ads-literal (42,87-46,46 'E esse daqui, ó, em específico, ó, esse daqui, ele apoia') é ênfase dentro da mesma frase, sem parada nem recomeço (whisper-janela 42,5-47,5 e 43,2-45,0): mantida. 'Eu tava assim, eu até dormia bem' (24,6-26,3) também é fala corrida (whisper-janela 24,45-25,35 + energia sem pausa): mantida.",
   "Transcrição: 'It Talk' -> 'estoque' (whisper-janela 88,8-91,4 ouve 'e o estoque demora muito'); original em transcricao-orig.json.",
-  "Whisper do bruto adiantado 0,3-1,7 s no vídeo inteiro (gancho com pausas em que ela risca o rosto: 'e aqui' 4,76 -> 6,47; 'ou a sua pele' 7,27 -> 9,01): transcrição inteira refeita por alinhamento forçado (torchaudio MMS_FA, receita lo-1012-1/lo-0812-7r: out/v1012-ad05-alinhar.py + out/v1012-ad05-aplicar-alinhado.py; antes em transcricao-antes-encaixe.json). Palavras de score baixo (e/o/ó curtos, 'E esse daqui' 43,35) conferidas com whisper-janela e silencios.json."
+  "Whisper do bruto adiantado 0,3-1,7 s no vídeo inteiro (gancho com pausas em que ela risca o rosto: 'e aqui' 4,76 -> 6,47; 'ou a sua pele' 7,27 -> 9,01): transcrição inteira refeita por alinhamento forçado (torchaudio MMS_FA, receita lo-1012-1/lo-0812-7r: out/v1012-ad05-alinhar.py + out/v1012-ad05-aplicar-alinhado.py; antes em transcricao-antes-encaixe.json). Palavras de score baixo (e/o/ó curtos, 'E esse daqui' 43,35) conferidas com whisper-janela e silencios.json.",
+  "manter nos /s/ que o corte de pausas comia (razão >4,5 kHz sobre 150-1500 Hz, out/v1012-ad05-buracos2.py): fim de 'células' 36,00-36,18, início de 'some' 40,26-40,40, fim de 'livres' 76,03-76,13, fim de 'unhas' 80,33-80,47, início de 'Só' 82,88-82,95, início de 'super' 88,02-88,22. Os outros pedaços com energia são respiração/rabo 17-30 dB abaixo da fala (mediana 30 dB).",
+  "AVISO 'a ficha tem HEADLINE e o plano não tem headline': a headline é sobreposta depois do render (PNG com alfa e sombra, tipografia da captura, abaixo do queixo), por out/v1012-ad05-sobrepor.py, receita aprovada de lo-0812-7r."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
  "cortar": [],
- "manter": []
+ "manter": [
+  [
+   35.99,
+   36.19
+  ],
+  [
+   40.24,
+   40.41
+  ],
+  [
+   76.02,
+   76.14
+  ],
+  [
+   80.32,
+   80.48
+  ],
+  [
+   82.85,
+   82.96
+  ],
+  [
+   87.99,
+   88.23
+  ]
+ ]
 }

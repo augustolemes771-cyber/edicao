@@ -7,13 +7,18 @@
   "Item 2 = SEGUNDO vídeo dentro da ref ssstik.io_1796697068521 (o 1º é a imagem do homem no vaso, a mesma da Captura 233047): recorte crop 396:220:90:576 (só o desenho), inicio 3,0 s, sem som (na ref roda com a fala do apresentador por cima): mudoOk. Mesmo recorte do lo-0812-4/le-0812-ad04.",
   "REPETIÇÃO SUSPEITA 41,51-46,70 ('aquela vontade de ... Aquela vontade') e 68,43-71,45 ('psyllium, que ele traz na cápsula dele o psyllium') = anáfora/frase da copy, não regravação: mantidas.",
   "Produto mostrado pela criadora de ~66 s ('esse cara aqui, ó') até o fim (folha do bruto): sem B-roll (regra 4).",
-  "Copy não gravada pequena: 'E o pior:' (ela fala 'Você pode estar aí tomando chá'); falas trocadas sem perda de sentido ('quase ninguém comenta', 'acabou', 'aproveita')."
+  "Copy não gravada pequena: 'E o pior:' (ela fala 'Você pode estar aí tomando chá'); falas trocadas sem perda de sentido ('quase ninguém comenta', 'acabou', 'aproveita').",
+  "Portão (1º final): aviso 'inicio' = o /s/ de 'Só' começa em 0,42 s do bruto (energia >4,5 kHz) e o trecho começava em 0,45: manter [0,38-0,60]. Aviso foto-tampa-rosto (foto3, 26% em 4,2 s, ela se inclina para a frente): foto3 reduzida para 580x503 em y=30."
  ],
  "_pendenciasUsuario": [],
  "headline": null,
  "estiloLegenda": "pop",
  "cortar": [],
  "manter": [
+  [
+   0.38,
+   0.6
+  ],
   [
    2.5,
    3.05
@@ -63,10 +68,10 @@
    "img": "public/projetos/v1012-ad04/foto3-captura-000002.png",
    "modo": "canto",
    "box": [
-    218,
-    40,
-    644,
-    559
+    250,
+    30,
+    580,
+    503
    ]
   }
  ],
