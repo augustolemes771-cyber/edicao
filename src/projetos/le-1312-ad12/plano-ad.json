@@ -1,0 +1,13 @@
+{
+  "_formato": "antes-depois texto + música (sem fala): montado por out/le-1312-ad12-antes-depois.py (variante de 2 trechos da receita entrada/lote1412/le-1312-receita-texto-musica.md), NÃO pelo montar-ads",
+  "_roteiro": "FISICO - LETICIA, seção 13/12, AD 12 (potes de vidro, antes e depois). A ficha do casar casou o roteiro errado: ignorada.",
+  "_copy": "Meu armário de temperos antes / depois",
+  "trechos": [[2.85, 7.1167], [18.40, 27.10]],
+  "corte": "seco em 4,267 s do final (quadro 128) = batida do som-lumaburle em 4,28 s (pico de fluxo 393, grade ~1,9 s)",
+  "musica": "public/projetos/le-1312-musicas/som-lumaburle.mp3 de 0,0 s (som da ref @lumaburle)",
+  "headline": {"fonte": "Segoe UI Bold 50 px, branco, sem caixa, sombra dupla, centro y=495", "antes": "Meu armário de temperos antes", "depois": "depois"},
+  "semLegenda": true,
+  "_pendenciasUsuario": [
+    "musicas-nao-baixadas: 'Self Aware' não baixou; usa o som da ref @lumaburle (aviso, não bloqueia)"
+  ]
+}
