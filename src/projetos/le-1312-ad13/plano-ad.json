@@ -11,7 +11,9 @@
   "Áudio do original: só a voz (sem música nem efeito; pausas a -47 dB); pico 0,0 dB em 20,52 s é a própria voz em 'maravilhosa' (fala alta perto do microfone), o montar-ads normaliza.",
   "Seta em 22,15 s do bruto (início de 'Já clica'): o montar-ads punha em 'é maravilhosa' (20,27) porque a transcrição não tem ponto entre 'maravilhosa' e 'já'.",
   "AVISO 'headline 1 linha no plano e 2 na ficha': a ficha é de outro AD (Rejuvex); a headline do roteiro certo 'Esse pote é hermético mesmo?' é 1 linha.",
-  "manter (bordas em blocos de 20 ms, out/le-1312-ad13-bordas.py): ataque de 'Esses' em 0,60 s (trecho começava em 0,617) -> [0,55, 0,65]; /ʒ/ de 'Já' em 22,04 s (trecho começava em 22,083) -> [22,00, 22,10]. Demais bordas com >= 0,04 s antes do ataque; finais com /tʃi/ desvozeado de 'gente' (8,08-8,26 e 19,45-19,61, HF -30..-48 dB) ficam dentro do trecho."
+  "manter (bordas em blocos de 20 ms, out/le-1312-ad13-bordas.py): ataque de 'Esses' em 0,60 s (trecho começava em 0,617) -> [0,55, 0,65]; /ʒ/ de 'Já' em 22,04 s (trecho começava em 22,083) -> [22,00, 22,10]. Demais bordas com >= 0,04 s antes do ataque; finais com /tʃi/ desvozeado de 'gente' (8,08-8,26 e 19,45-19,61, HF -30..-48 dB) ficam dentro do trecho.",
+  "Portão: REPROVA audio-mudo 3,46-4,54 s do final = a virada muda do pote pedida pelo roteiro (manter [4,35, 6,20]); o bruto já é silêncio de ambiente ali (4,45-5,65 s: média -61,7 dB, máx -40,5; final -67,6/-40,6). Não é clipe da ref nem mutar: alarme falso.",
+  "Portão: REPROVA legenda-sincronia 2,6-3,8 e 5,2-6,6 s = o Whisper do final estica 'Olha aí, gente, nada' para dentro da virada muda (rev: Olha 3,24, aí 3,83, gente 4,56, nada 5,60). Energia do final (150-4000 Hz, 50 ms): fala some em 3,40 e volta em 5,20; legenda 'OLHA' entra em 5,23 (ass 5,75/1,1). whisper-janela no bruto 7,2-10,0: olha 7,34, nada 8,20 (MMS_FA: 7,37 e 8,63) = 'OLHA' em 5,23 e 'NADA' 6,2 no final, onde a energia volta. Alarme falso (padrão da lição de 11/12, lo-0912-3)."
  ],
  "_pendenciasUsuario": [
   {
