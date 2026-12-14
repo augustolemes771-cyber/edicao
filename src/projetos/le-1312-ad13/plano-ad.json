@@ -10,7 +10,8 @@
   "Pausas refeitas sem quadro de voz (out/le-1312-ad13-pausas.py; silencios-adiantar.json guardado).",
   "Áudio do original: só a voz (sem música nem efeito; pausas a -47 dB); pico 0,0 dB em 20,52 s é a própria voz em 'maravilhosa' (fala alta perto do microfone), o montar-ads normaliza.",
   "Seta em 22,15 s do bruto (início de 'Já clica'): o montar-ads punha em 'é maravilhosa' (20,27) porque a transcrição não tem ponto entre 'maravilhosa' e 'já'.",
-  "AVISO 'headline 1 linha no plano e 2 na ficha': a ficha é de outro AD (Rejuvex); a headline do roteiro certo 'Esse pote é hermético mesmo?' é 1 linha."
+  "AVISO 'headline 1 linha no plano e 2 na ficha': a ficha é de outro AD (Rejuvex); a headline do roteiro certo 'Esse pote é hermético mesmo?' é 1 linha.",
+  "manter (bordas em blocos de 20 ms, out/le-1312-ad13-bordas.py): ataque de 'Esses' em 0,60 s (trecho começava em 0,617) -> [0,55, 0,65]; /ʒ/ de 'Já' em 22,04 s (trecho começava em 22,083) -> [22,00, 22,10]. Demais bordas com >= 0,04 s antes do ataque; finais com /tʃi/ desvozeado de 'gente' (8,08-8,26 e 19,45-19,61, HF -30..-48 dB) ficam dentro do trecho."
  ],
  "_pendenciasUsuario": [
   {
@@ -35,8 +36,16 @@
  "cortar": [],
  "manter": [
   [
+   0.55,
+   0.65
+  ],
+  [
    4.35,
    6.2
+  ],
+  [
+   22.0,
+   22.1
   ]
  ],
  "seta": 22.15
