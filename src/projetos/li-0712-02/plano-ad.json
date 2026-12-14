@@ -100,6 +100,10 @@
   [
    6.82,
    7.36
+  ],
+  [
+   65.355,
+   65.815
   ]
  ],
  "sons": [
@@ -117,7 +121,8 @@
   "'essas coisas essas coisas' (58,95-60,17) do transcricao.json é erro do Whisper: whisper-janela 58,0-60,6 ouve uma vez só ('percebendo essas 59,24 coisas 59,55 também'); nada a cortar.",
   "piii em 'inchada': ataque do 'in' 6,83 (nasal forte 6,85-6,90), /ʃ/ 6,93-7,02, fim do 'da' 7,33 (vale 7,35 -51 dB). Prova: bruto com 6,83-7,34 mudo -> whisper-janela 5,0-8,6 ouve 'chuveiro tá aqui e aqui' (inchada some, 'tá' e 'aqui' ficam); com 6,68-6,83 mudo ouve 'está lixada aqui' (o 'tá' fica antes de 6,83).",
   "Regra 14/12 (bordas dos cortes de pausa medidas em blocos de 10-20 ms: voz 150-4000 Hz, 80-400 Hz e razão >4,5 kHz/150-1500 Hz; out/li-0712-02-bordas.py): manter começando ~0,05 s antes do ataque em 'Se' (/s/ 0,40), 'tá' (6,68), 'e aqui' (8,13), 'Eu' (13,06), 'e do tipo' (16,21), 'que' (/k/ 28,10), 'psyllium' (/p/ 31,15), 'Isso' (35,41), 'É sem' (39,61), 'cápsula' (43,22), 'Tomou' (/t/ 48,66; o corte comia o /t/), 'Então' (54,39), 'e tá' (58,32), 'Vou' (64,12); manter DENTRO de palavra onde o corte de pausas abria buraco: /f/ de 'fibra' (20,80-20,98), /s/ final de 'demais' (51,92-52,08), 'dias' (vogal até 54,02 e /s/ 54,03-54,13), fim surdo de 'diferente' (até 23,67), oclusão de 'do intestino' (37,94-38,10), fim de 'artificial' + chiado 42,44-42,74 e 43,02-43,18 (antes de 'cápsula'). cortar [0, 0,34]: estalo solto no 1º 0,1 s (o trecho 0,05-0,15 ficava como 0,1 s mudo no começo).",
-  "Bipe: com volume 1,0 o piii.wav (1 kHz) ficou -30,7 dB RMS contra a fala ativa mediana -21,4 dB no final; volume 2,5 (+8 dB) para ficar perto do nível da fala (lição 11/12)."
+  "Bipe: com volume 1,0 o piii.wav (1 kHz) ficou -30,7 dB RMS contra a fala ativa mediana -21,4 dB no final; volume 2,5 (+8 dB) para ficar perto do nível da fala (lição 11/12).",
+  "1º render: na emenda do cortar [65,40, 65,79] sobravam o sopro depois de 'embaixo' (65,35-65,45, agudo forte) e a cauda do /s/ do 'vocês' cortado (65,77-65,80; o montar recua o início para voz-0,07 s), e o Whisper do final ouvia 'embaixo fez, pra vocês'. mudosBruto [65,355, 65,815] zera só esses restos (o 'embaixo' termina em 65,34 e o 'pra' bom começa na voz em 65,84); o portão só avisa audio-buraco curto."
  ],
  "_pendenciasUsuario": []
 }
