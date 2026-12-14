@@ -5,17 +5,80 @@
   "Transcrição: o Whisper estava adiantado 0,4-1,7 s (gancho: 'Você' 6,50 x voz 8,20). Alinhamento forçado MMS_FA (out/v1012-ad03-alinhar.py + aplicar-alinhado.py, receita lo-1012-1) sobre transcricao-antes-encaixe.json; 'formativa' dividida em 'forma' 'ativa'. Original em transcricao-orig.json.",
   "Repetições suspeitas do ads-literal (2,8-6,5 'ou assim, ou assim'; 51,6-52,9 'na hora de'; 84,1-85,7 'a vitamina'; 92,6-94,7 'depende de'; 100,4-105,1 'em outro') são anáfora/frases paralelas da copy, não regravação: nada cortado.",
   "Gancho (quadros 4/s do bruto): pose 1 dedo pra cima à esquerda 0-3,1 s ('assim, ó' 2,02-2,58), pose 2 dedo à direita 3,5-5,2 s ('ou assim' 3,86-4,56), pose 3 dedo à esquerda 5,5-7,2 s ('ou assim' 5,97-6,60). Fotos encadeadas (cada uma entra no gesto/palavra e sai no corte da pausa, quando entra a próxima), do lado do dedo, no alto (y 30-530: cobre só o topo do cabelo), box na proporção da imagem (402x500, 401x500, 375x500).",
-  "Produto: ela segura o pote do Fit Hair de ~74 s até o fim (folha a cada 3 s): sem B-roll."
+  "Produto: ela segura o pote do Fit Hair de ~74 s até o fim (folha a cada 3 s): sem B-roll.",
+  "Reedição 14/12 (observações do verificador): manter no ataque medido (razão >4,5 kHz, blocos de 10 ms, início 0,03 s antes) de 'Só' 0,41, 'se' 19,57, 'Segundo' 43,47, 'foi' 48,92, 'ferro' 78,11, 'só' 114,74; manter 59,15-59,35 protege 'forte' (o corte de pausa 59,22-59,28 comia o 'te'); foto3 'ate' 6,55 (antes do corte 6,617) para sair no corte sem sobrar quadro no plano novo."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "pop",
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   0.38,
+   0.6
+  ],
+  [
+   19.54,
+   19.7
+  ],
+  [
+   43.44,
+   43.65
+  ],
+  [
+   48.89,
+   49.05
+  ],
+  [
+   59.15,
+   59.35
+  ],
+  [
+   78.08,
+   78.25
+  ],
+  [
+   114.71,
+   114.85
+  ]
+ ],
  "semRegravacao": true,
  "fotos": [
-  {"de": 1.85, "ate": 3.2, "img": "public/projetos/v1012-ad03/foto1-cozy-corner.jpg", "modo": "canto", "box": [40, 30, 402, 500]},
-  {"de": 3.2, "ate": 5.2, "img": "public/projetos/v1012-ad03/foto2-bathroom.jpg", "modo": "canto", "box": [639, 30, 401, 500]},
-  {"de": 5.2, "ate": 7.0, "img": "public/projetos/v1012-ad03/foto3-vision-board.jpg", "modo": "canto", "box": [40, 30, 375, 500]}
+  {
+   "de": 1.85,
+   "ate": 3.2,
+   "img": "public/projetos/v1012-ad03/foto1-cozy-corner.jpg",
+   "modo": "canto",
+   "box": [
+    40,
+    30,
+    402,
+    500
+   ]
+  },
+  {
+   "de": 3.2,
+   "ate": 5.2,
+   "img": "public/projetos/v1012-ad03/foto2-bathroom.jpg",
+   "modo": "canto",
+   "box": [
+    639,
+    30,
+    401,
+    500
+   ]
+  },
+  {
+   "de": 5.2,
+   "ate": 6.55,
+   "img": "public/projetos/v1012-ad03/foto3-vision-board.jpg",
+   "modo": "canto",
+   "box": [
+    40,
+    30,
+    375,
+    500
+   ]
+  }
  ],
  "produto": [],
  "split": [],

@@ -11,7 +11,8 @@
   "Legenda: a ref @funcionalis_ não tem texto queimado; padrão do lote (vermelho) em y 620 (sem rosto; o pote ocupa o meio/pé da tela).",
   "Headline 'Entrou na mega liquidação' (do roteiro) em 1 linha, tarja amarela em y 330, do começo ao fim.",
   "rosto.json: detecções falsas de queixo (pote/porta-alho; não há rosto no vídeo) zeradas, rosto-orig.json guardado; legenda fixa em y 620.",
-  "manter (bordas em blocos de 20 ms, out/le-1312-ad08-bordas2.py): /s/ final de 'potes' (HF -34..-40 dB até 4,31) caía no corte 4,283-4,35 -> [4,10, 4,36]; /ʒ/ de 'Já' com ataque em 24,27 e trecho em 24,25 -> [24,21, 24,30]."
+  "manter (bordas em blocos de 20 ms, out/le-1312-ad08-bordas2.py): /s/ final de 'potes' (HF -34..-40 dB até 4,31) caía no corte 4,283-4,35 -> [4,10, 4,36]; /ʒ/ de 'Já' com ataque em 24,27 e trecho em 24,25 -> [24,21, 24,30].",
+  "Legenda: o Whisper escreveu 'para' onde ela fala (e a copy diz) 'pra': texto trocado no transcricao.json (mesmos tempos, nenhuma palavra apagada)."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",

@@ -10,7 +10,8 @@
   "Legenda: a ref @funcionalis_ não tem texto queimado; padrão do lote (vermelho) em y 620 (sem rosto; o pote ocupa o meio/pé da tela).",
   "Headline 'Entrou na mega liquidação' (do roteiro) em 1 linha, tarja amarela em y 330, do começo ao fim.",
   "Seta: a busca automática caiu no gatilho 'frase > 4 s' (21,52 s, em 'muito', porque 'rápido, então já clica' não tem ponto); seta fixada no início de 'então já clica' (22,60 s do bruto).",
-  "manter (bordas em blocos de 20 ms): ataque de 'e' (já garante) em 25,07 com trecho em 25,05 -> [25,02, 25,08]. Demais bordas com >= 30 ms de folga."
+  "manter (bordas em blocos de 20 ms): ataque de 'e' (já garante) em 25,07 com trecho em 25,05 -> [25,02, 25,08]. Demais bordas com >= 30 ms de folga.",
+  "Legenda: o Whisper escreveu 'estava', 'para' onde ela fala (e a copy diz) 'tava', 'pra': texto trocado no transcricao.json (mesmos tempos, nenhuma palavra apagada)."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
