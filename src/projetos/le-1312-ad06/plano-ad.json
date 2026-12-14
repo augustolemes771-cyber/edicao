@@ -1,0 +1,17 @@
+{
+ "_roteiro": "Letícia: 13/12 AD 06 - Potes de vidro com tampa de bambu, 'Parece organizador caro' (roteiro FISICO - LETICIA, entrada/lote1412/le-1312-roteiro.md; a ficha casou o roteiro de suplementos por engano: ignorada). Mostra o produto o vídeo inteiro (voz em off sobre os potes): sem B-roll. Headline 'Parece organizador caro de cozinha' e legenda no formato da ref @economizemaisoficial (public/projetos/le-1312-musicas/ref-economizemais.mp4): headline amarela com contorno preto e emojis no topo durante a 1ª frase; legenda pequena branca com contorno, minúscula, a palavra falada em verde, até 2 linhas. Feitas por cima do final do montar-ads (out/le-1312-ad06-sobrepor.py): o montar-ads não tem esse estilo nem emoji colorido. Música LUXURY baixinha embaixo da voz o vídeo inteiro; seta para o carrinho laranja do CTA até o fim.",
+ "_copy": "Parece organizador caro, mas hoje ele está numa super promoção. Olha como esses potes ficam bonitos depois que você coloca os temperos. Pra mim parece aqueles organizadores caros de cozinha, só que eu achei por um valor completamente diferente. Foi aquele tipo de achadinho que eu não consegui deixar passar. Clica no carrinho laranja e garante o seu.",
+ "_avisos": [
+  "Transcrição retemporizada por alinhamento forçado MMS_FA (out/le-1312-ad06-alinhar.py): o Whisper do bruto estava adiantado até 0,9 s (ex.: 'aqueles' 13,12 -> 14,01). Original em transcricao-orig.json.",
+  "Legenda e headline no estilo da ref desenhadas por out/le-1312-ad06-sobrepor.py sobre out/le-1312-ad06-final-base.mp4 (montar-ads com semLegenda pela variante out/le-1312-ad06-plano-base.json). O out/ass/le-1312-ad06.ass recebe os mesmos eventos da legenda (estilo Leg, palavra falada marcada) para o portão conferir.",
+  "Duração: o roteiro pede ~15 s como a ref, mas a criadora gravou ~30 s de fala; regra roteiro à risca: só pausas cortadas, nenhuma frase da copy tirada."
+ ],
+ "_pendenciasUsuario": [
+  {"tipo": "copy-nao-gravada", "pediu": "fim do CTA 'Clica no carrinho laranja e garante o seu.'", "temos": "ela gravou 'Clica no carrinho laranja aqui embaixo.'", "fez": "ficou como ela gravou", "pergunta": "Pode ficar 'aqui embaixo' no lugar de 'e garante o seu'? [sim, fica] [regravar o CTA]", "bloqueia": false}
+ ],
+ "semLegenda": false,
+ "seta": 28.1,
+ "sons": [
+  {"de": 0.0, "arquivo": "public/projetos/le-1312-musicas/luxury.mp3", "inicio": 0.0, "dur": 30.0, "volume": 0.06, "modo": "mistura"}
+ ]
+}
