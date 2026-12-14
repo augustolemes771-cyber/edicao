@@ -6,12 +6,62 @@
  "estiloLegenda": "vermelho",
  "legenda": "meio",
  "cortar": [],
- "manter": [[0.0, 4.95], [6.42, 7.79], [20.50, 21.86], [28.10, 29.83], [40.72, 41.96]],
+ "manter": [
+  [
+   0.0,
+   4.95
+  ],
+  [
+   6.42,
+   7.79
+  ],
+  [
+   20.16,
+   21.86
+  ],
+  [
+   22.8,
+   23.0
+  ],
+  [
+   28.1,
+   29.83
+  ],
+  [
+   30.74,
+   30.88
+  ],
+  [
+   34.68,
+   34.86
+  ],
+  [
+   40.72,
+   41.96
+  ],
+  [
+   51.76,
+   51.95
+  ],
+  [
+   57.75,
+   57.93
+  ],
+  [
+   71.1,
+   71.2
+  ],
+  [
+   90.92,
+   91.1
+  ]
+ ],
  "_avisos": [
   "bruto.mov NOVO = bruto-orig.mov com (1) a pausa calada do Citrato (orig 6,38-7,08, só 0,68 s, não cabe 'Magnésio Citrato' de 1,24 s) repetida logo depois dela (+0,70 s a partir de 7,08 s do original; vídeo e som ambiente, sem quadro parado nem câmera lenta) e (2) a voz IA misturada. bruto-orig.mov guardado; src/projetos/fe-0812-ad04/pre-ia/ e transcricao-pre-ia.json = arquivos do bruto antigo. transcricao.json/transcricao-orig.json, silencios, rosto e literal refeitos no bruto novo (Whisper pela fila).",
   "Voz IA no bruto novo: gancho 0,10-4,80 s (ela começa 'Opa' em 4,97 s), Citrato 6,47-7,71, Taurato 20,57-21,81, Bisglicinato 28,16-29,78, Dimalato 40,76-41,92 (+15% de velocidade: pausa gravada de 1,28 s). Pausas medidas pela energia (150-4000 Hz).",
   "Ganho da voz IA -7 dB com limitador: fala dela -24,9 LUFS, IA crua -17,9 LUFS (medido com ebur128; não copiado de outro projeto).",
   "manter: gancho inteiro e cada nome IA (o corte de pausas comeu começo de nome IA no lo-0712-1).",
+  "manter de consoantes (medidas pela razão >4,5 kHz x 150-1500 Hz, blocos de 20 ms; o detector de pausas comia): /s/ final de 'horas' 20,16-20,40 (junto do Taurato), 'três' 22,80-23,00 e 71,10-71,20, 'dois' 30,74-30,88, 'dentes' 34,68-34,86; /s/ inicial de 'Só' 51,76-51,95, 'sai' 57,75-57,93, 'Se' 90,92-91,10.",
   "Produto: ela NÃO mostra o pote (quadros lidos 60-72 s e 80-92 s do original, folha 1/3 s do vídeo todo). B-roll do Magnésio Active 7 SEM FUNDO (mesmo recorte de v0812-ad04, .painel/mcf/ref/magnesio-active7.jpg) sobreposto pela receita out/v0812-ad04-lista.py.",
   "REPETIÇÃO SUSPEITA 55,48-57,66 ('um taurato em outro e um bisglicinato em outro') e 85,97-92,75 ('aqui embaixo') = frases paralelas da copy, não regravação. Uma tomada só.",
   "Criadora gravou de jaleco branco, sentada de frente, como pedido; faz 4/3/2/1 com a mão."

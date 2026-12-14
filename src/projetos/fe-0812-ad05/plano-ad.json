@@ -6,7 +6,32 @@
  "estiloLegenda": "vermelho",
  "legenda": "meio",
  "cortar": [],
- "manter": [[0.2, 5.95], [7.75, 9.02], [21.55, 23.1], [29.05, 30.62]],
+ "manter": [
+  [
+   0.0,
+   5.95
+  ],
+  [
+   7.75,
+   9.02
+  ],
+  [
+   21.55,
+   23.1
+  ],
+  [
+   29.05,
+   30.62
+  ],
+  [
+   41.31,
+   41.5
+  ],
+  [
+   79.53,
+   79.7
+  ]
+ ],
  "_avisos": [
   "bruto.mov = bruto-orig.mov com a voz IA misturada no lugar (vídeo copiado, sem deslocamento: tempos iguais aos do original). bruto-orig.mov guardado; orig/ = transcricao/silencios/literal antes da voz IA; transcricao.json e silencios.json refeitos no bruto novo.",
   "Voz IA no bruto novo: gancho 0,35-5,83 s (ela começa 'Opa' em 6,45 s), Quelato 7,86-8,90 (+15% de velocidade para caber na pausa de 1,2 s entre 'comigo' 7,78 e 'Nota' 9,00), Treonato 21,70-22,98 (pausa 21,25-23,10), Dimalato 29,18-30,50 (pausa 29,05-30,62).",
@@ -15,7 +40,8 @@
   "Produto: ela NÃO mostra o frasco (folha do bruto a cada 3 s e quadros 51-55 s e 66-87 s lidos: só gestos). B-roll do Magnésio 3 em 1 Covitta SEM FUNDO (covitta-magnesio-sem-fundo.png, o recorte já usado em fe-0412-ad01) sobreposto por out/fe-0812-ad05-lista.py (PNG com alfa não passa pelo montar-ads), canto de cima à direita.",
   "Repetições suspeitas do ads-literal: 45,68-47,54 'em outro, um dimalato em outro' = frase paralela da copy; 75,23-81,23 'aqui embaixo' aparece em duas frases da copy ('clica no link aqui abaixo' / 'link tiver aparecendo aqui embaixo'). Nenhuma tomada errada (whisper-janela 44-48,2 conferido).",
   "Lista com 3 linhas (1., 2., 3.): a copy tem 3 formas de magnésio; a captura da ref tem 4 linhas porque a ref tinha 4 itens.",
-  "Criadora gravou de jaleco branco, sentada de frente, como pedido."
+  "Criadora gravou de jaleco branco, sentada de frente, como pedido.",
+  "manter 41,31-41,50 e 79,53-79,70: /s/ de 'Só que se você' (41,34) e 'Se o link' (79,56) medidos pela razão >4,5 kHz; o corte de pausas começava em cima do ataque. 'Palavras mantidas sem áudio' do --so-cortes (que/se/você 40,8-41,0; o/link 79,3-79,6; pra 67,09) = Whisper adiantado para dentro da pausa: whisper-janela e energia mostram a fala depois do corte, nada da copy sai (sem legenda neste AD)."
  ],
  "_pendenciasUsuario": [
   {
