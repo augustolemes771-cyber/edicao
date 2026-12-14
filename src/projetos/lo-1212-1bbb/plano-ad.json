@@ -6,7 +6,9 @@
   "Transcrição retemporizada por alinhamento forçado (MMS_FA): o Whisper adiantava 0,3-3,5 s (início da parte 2).",
   "Tomadas cortadas: 44,69-52,11 ('Por isso ... não desinflama. E errei.', fica a 2ª) e 92,51-94,42 ('Mas agora,' repetido, fica o 2º).",
   "Mantidos por serem da copy: 'o problema ... o problema' e 'toma, toma, toma'.",
-  "manter nos ataques de /f/ /s/ /ʒ/ encostados em corte de pausa (Fica 5,69; Só 61,12; Sem 68,16; Gente 110,88; Já 117,68; super 136,42), começando 0,03 s antes (razão >4,5 kHz, blocos de 20 ms). AVISO 'ficha tem HEADLINE': a ficha do 1bbb casou com o AD 01 Fit Hair; o AD falado (AD 02 NAC Always Fit) não tem headline."
+  "manter nos ataques de /f/ /s/ /ʒ/ encostados em corte de pausa (Fica 5,69; Só 61,12; Sem 68,16; Gente 110,88; Já 117,68; super 136,42), começando 0,03 s antes (razão >4,5 kHz, blocos de 20 ms). AVISO 'ficha tem HEADLINE': a ficha do 1bbb casou com o AD 01 Fit Hair; o AD falado (AD 02 NAC Always Fit) não tem headline.",
+  "manter [0,30-0,60]: o 1º trecho começava em 0,383 s, colado no ataque do /b/ de 'Bom' (vozeamento desde 0,38 s); agora começa 0,07 s antes.",
+  "legenda-sincronia do portão em 77,7-82,2 s do final ('O DIA ESSE PRODUTO AQUI', até 1,1 s) é ALARME FALSO: o Whisper do rev adianta 0,5-1,1 s depois dos cortes (põe 'NAC' em 78,94, dentro do silêncio 78,95-79,00 do final). Energia do final: voz 77,70-78,05 (o dia), pausa 78,10-78,25, 78,30-78,65 (esse produto), 79,05-79,55 (aqui, ó), 79,75-80,05 (o NAC), pausa 80,10-80,30, 80,35+ (da Always Fit); a legenda entra em 77,70/78,35/79,11/79,78/80,39. whisper-janela no bruto 105,9-110,6: Esse 106,02, Always 108,48, Fit 108,93, ele 109,24 = alinhamento forçado (106,07/108,69/108,99/109,25). Pedir verificador para aceito_por_principal."
  ],
  "_pendenciasUsuario": [],
  "headline": null,
@@ -23,6 +25,10 @@
   ]
  ],
  "manter": [
+  [
+   0.3,
+   0.6
+  ],
   [
    5.63,
    5.8
