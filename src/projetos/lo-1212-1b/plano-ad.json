@@ -7,7 +7,9 @@
   "Transcrição retemporizada por alinhamento forçado MMS_FA (out/lo-1212-1b-alinhar.py + aplicar-alinhado.py; nenhuma palavra apagada); 'cuidado' (46,6 s, JUNTOU) dividido em 'cuida do'; 'Quanto' -> 'Quantum'; 'com só,' (128,20-128,88, tomada gaguejada medida pela energia, que o Whisper engoliu) inserido para o cortar valer.",
   "Tomadas cortadas: 75,89-79,42 'geralmente pó com óxido de magnésio,' (fica 'geralmente só com óxido de magnésio'); 128,18-129,36 'com só,' (fica 'só com óxido'); 160,55-162,71 'com parceria no TikTok.' (fica 'Com parceria no TikTok Shop'). Mantidas por serem da copy: 'o problema ... o problema' (28-33 s), 'toma, toma, toma' (113 s), 'numa forma só ... cloreto de magnésio' (140-147 s), 'link aqui embaixo ... no link aqui embaixo' (170-174 s).",
   "piii: 'perigoso' medido no bruto pela energia (closure do /p/ 6,70; vogal final termina 7,34; pausa 7,36-7,78) e whisper-janela (janela até 6,70 termina em 'ele é'; janela de 6,69 começa em 'perigoso'): mudosBruto 6,70-7,36 + piii.wav (1 kHz, cópia de lo-0812-6).",
-  "Roupa: a parte 1 (gancho) está de regata verde (roupa normal, como pede o roteiro); a parte 2 está de blazer preto com gola branca, não jaleco nem blusa branca/clara: item da criadora, não editável (não é pendência que bloqueia)."
+  "Roupa: a parte 1 (gancho) está de regata verde (roupa normal, como pede o roteiro); a parte 2 está de blazer preto com gola branca, não jaleco nem blusa branca/clara: item da criadora, não editável (não é pendência que bloqueia).",
+  "Produto: a criadora não mostra o Tetra Magnésio em nenhum quadro (folha do bruto a cada 3 s, out/lo-1212-1b-folha.jpg). B-roll 'sem fundo' (roteiro): foto .painel/mcf/ref/tetramagnesio-quantum.webp recortada (fundo branco fora) e composta sobre a mediana do bruto no canto de cima à direita [780,90,270,400] (receita aprovada de le-1212-ad03, out/lo-1212-1b-produto.py), de 'Gente, esse produto aqui, o Tetra Magnésio' (134,5 s) até o fim: o resto é descrição do produto e CTA.",
+  "checar-plano AVISO 'a ficha tem HEADLINE e o plano não tem': a ficha-lo-1212-1b.txt foi casada com o AD 01 Fit Hair (erro do casar); o AD 04 Tetra Magnésio (ficha-lo-1212-2b.txt) não tem headline."
  ],
  "_pendenciasUsuario": [],
  "legenda": "meio",
@@ -15,9 +17,52 @@
  "headline": null,
  "split": [],
  "fotos": [],
- "produto": [],
- "cortar": [[75.89, 79.42], [128.18, 129.36], [160.55, 162.71]],
- "manter": [[129.32, 129.62]],
- "mudosBruto": [[6.70, 7.36]],
- "sons": [{"de": 6.70, "arquivo": "public/projetos/lo-1212-1b/piii.wav", "dur": 0.66, "volume": 0.5}]
+ "produto": [
+  {
+   "de": 134.5,
+   "ate": 178.6,
+   "img": "public/projetos/lo-1212-1b/tetramagnesio-quantum-1.png",
+   "modo": "canto",
+   "box": [
+    780,
+    90,
+    270,
+    400
+   ]
+  }
+ ],
+ "cortar": [
+  [
+   75.89,
+   79.42
+  ],
+  [
+   128.18,
+   129.36
+  ],
+  [
+   160.55,
+   162.71
+  ]
+ ],
+ "manter": [
+  [
+   129.32,
+   129.62
+  ]
+ ],
+ "mudosBruto": [
+  [
+   6.7,
+   7.36
+  ]
+ ],
+ "sons": [
+  {
+   "de": 6.7,
+   "arquivo": "public/projetos/lo-1212-1b/piii.wav",
+   "dur": 0.66,
+   "volume": 0.5
+  }
+ ]
 }
