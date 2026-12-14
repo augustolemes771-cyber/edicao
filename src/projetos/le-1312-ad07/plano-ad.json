@@ -1,11 +1,46 @@
 {
  "_roteiro": "Letícia: 13/12 AD 07 - Potes de vidro herméticos com tampa de bambu, liquidação relâmpago (roteiro FISICO - LETICIA seção 13/12, entrada/lote1412/le-1312-roteiro.md; a ficha casou o Mounjar Natural por engano). MOSTRA o produto o vídeo todo (pote de vidro com cúrcuma e tampa de bambu): sem B-roll. Headline do roteiro 'Entrou na mega liquidação' do começo ao fim, no topo. Legenda: a ref @funcionalis_ (public/projetos/le-1312-musicas/ref-funcionalis.mp4, 10 s) NÃO tem texto queimado em nenhum quadro (lida a 2 fps e a cada 6 quadros): sem formato para copiar, fica o padrão do lote (estiloLegenda vermelho), subida para y 620 porque não há rosto e o pote ocupa o meio/baixo da tela. Seta do CTA até o fim. 1,1x. Duração alvo ~10 s do ref não cabe sem cortar copy gravada: só pausas e o aparte 'tá, amigas?' saem.",
  "_copy": "Gente, entrou na mega liquidação esses potes herméticos com tampa de bambu. Esses potes herméticos com tampa de bambu têm silicone na tampa, o que aumenta a durabilidade dos temperos. Eu não deixaria essa oportunidade escapar, porque o estoque pode acabar rápido. Já clica aqui no carrinho laranja e pega o seu.",
- "_avisos": [],
+ "_avisos": [
+  "Ficha errada (casamento 0,00 com Mounjar Natural): editado pelo roteiro FISICO - LETICIA, 13/12 AD 07 (entrada/lote1412/le-1312-roteiro.md). A fala bate com a copy do AD 07 (gancho 'Gente, entrou na mega liquidação').",
+  "ads-literal: REPETIÇÃO SUSPEITA 2,96-10,15 s ('esses potes herméticos com tampa de bambu' 2x) é a própria copy (gancho + corpo repetem a frase): fica, não é tomada.",
+  "Transcrição do bruto adiantada 0,2-1,0 s (ex.: 'entrou' 0,67 no Whisper x 1,62 alinhado; 'Esses' do corpo 6,52 x 7,23 com a voz começando em 7,14 pela energia): todas as palavras realinhadas por alinhamento forçado MMS_FA (out/le-1312-ad07-alinhar.py + aplicar-alinhado.py, receita lo-1012-1/le-1212-ad01); original em transcricao-orig.json, nenhuma palavra apagada.",
+  "Pausas refeitas sem quadro de voz (receita le-1212-ad04, out/le-1312-ad07-pausas.py; silencios-adiantar.json guardado): o padrão marcava fim de 'herméticos' (8,375-8,8), 'tampa' (11,8-12,05) e '-dade escapar' (20,8-21,2) como pausa. Buracos (out/le-1312-ad07-buracos.py): só o corte pedido tem voz.",
+  "Corte do aparte 'tá, amigas?' (13,40-14,22 s do bruto; fora da copy, que diz 'têm silicone na tampa, o que aumenta'): aproxima da duração alvo de ~10 s do ref sem tirar copy. Emenda: fim de 'tampa' 13,04 s, início de 'O' 14,17 s (energia).",
+  "Duração: a copy gravada inteira, só sem pausas e a 1,1x, dá ~24 s; o alvo de ~10 s do ref não cabe sem cortar copy (pedido: não cortar copy gravada).",
+  "manter (bordas medidas em blocos de 20 ms, out/le-1312-ad07-bordas.py): /ʒ/ de 'Gente' começa em 0,90 s (trecho começava em 0,917) -> [0,84, 0,95]; /s/ longo e fraco de 'silicone' (HF -45 dB desde ~10,57, voz em 10,90; trecho começava em 10,883) -> [10,74, 10,92]; /m/ de 'muito' em 24,54 (trecho em 24,517) -> [24,46, 24,56].",
+  "Legenda: a ref @funcionalis_ (ref-funcionalis.mp4, 10,08 s, lida a 2 fps e a cada 6 quadros em 1080x1920) não tem NENHUM texto queimado (nem legenda nem headline): provavelmente legenda automática do app, que não vem no arquivo. Sem formato para copiar, ficou o padrão do lote (regra 2: vermelho, Anton branca com contorno preto, palavra falada em caixa vermelha, 3 palavras), em y 620 (sem rosto no vídeo; o pote ocupa o meio e o pé da tela, e a seta fica no canto de baixo à esquerda).",
+  "Headline 'Entrou na mega liquidação' (do roteiro; a ref não tem headline): 1 linha, estilo TikTok do montar-ads (tarja amarela, texto preto) em y 330, do começo ao fim."
+ ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
  "legendaY": 620,
- "headline": {"linhas": ["Entrou na mega liquidação"], "de": 0, "ate": 30.4, "y": 330},
- "cortar": [[13.40, 14.22]],
- "manter": []
+ "headline": {
+  "linhas": [
+   "Entrou na mega liquidação"
+  ],
+  "de": 0,
+  "ate": 30.4,
+  "y": 330
+ },
+ "cortar": [
+  [
+   13.4,
+   14.22
+  ]
+ ],
+ "manter": [
+  [
+   0.84,
+   0.95
+  ],
+  [
+   10.74,
+   10.92
+  ],
+  [
+   24.46,
+   24.56
+  ]
+ ]
 }
