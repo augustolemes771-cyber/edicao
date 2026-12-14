@@ -1,0 +1,30 @@
+{
+ "_roteiro": "Fernanda: 08/12 AD 06 - Super Fibras (Soufit) (mostra o pote ~51-66 s e o copo com a bebida: sem B-roll); sem legenda, sem headline; partes em AZUL da copy (gancho '3 suplementos que toda pessoa precisa comprar para quem já passou dos 30.' e os nomes Psyllium/Magnésio/L-glutamina) na voz IA (edge-tts pt-BR-FranciscaNeural, a mesma dos ADs iguais lo-0712-1 e v0812-ad04 com a mesma ref), misturada NO LUGAR: o gancho sobre o clipe silencioso que ela gravou no início (0-4,40 s, +8% de velocidade) e cada nome na pausa que ela deixou (src/projetos/fe-0812-ad06/ia.json e ia-bruto.json; out/fe-0812-ad06-ia.py); lista 1./2./3. à esquerda com PSYLLIUM(3), MAGNÉSIO(2), L-GLUTAMINA(1) entrando na fala da IA, como a captura da ref (out/fe-0812-ad06-lista.py sobre o final-base); seta até o fim",
+ "_copy": "3 suplementos que toda pessoa precisa comprar para quem já passou dos 30. Opa, vem comigo! Psyllium, nota 3. Ajuda a completar a ingestão diária de fibras, que quase ninguém bate só com a comida. Mas sozinha ela não deu conta, e foi por isso que eu vivia frustrada: tomava fibra solta e continuava acordando cansada mesmo dormindo 8 horas. Magnésio, nota 2. Contribui pro funcionamento muscular e neuromuscular, e dá aquela sensação de corpo mais no eixo. L-glutamina, nota 1. Aminoácido muito usado em rotinas de alimentação equilibrada e hábitos saudáveis. Só que comprar tudo isso separado, um pote de fibra, um de magnésio, um de glutamina, sai caro. E você ainda vira um porta-comprimidos ambulante. Por isso eu peguei o Super Fibras aqui, da Soufit. Ele junta o mix de 4 fibras, o magnésio e a L-glutamina na mesma fórmula, e ainda vem com cúrcuma. Tudo no mesmo pote. Cada pote tem 300g, são 40 porções, e você só dilui 1 dosador em um copo de água. Tá saindo bem mais em conta comprar por aqui do que em farmácia. Pra não correr o risco de pegar um produto que não é o original, eu recomendo pegar da loja oficial aqui. Você clica no link aqui abaixo e cai direto na página do produto, com a ficha completa. Se o link tiver aparecendo aqui embaixo, deu sorte, viu? Ainda tem estoque, e o estoque voa todo dia. Clica e garante o seu antes que acabe.",
+ "semLegenda": true,
+ "headline": null,
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "cortar": [],
+ "manter": [[0.05, 4.2], [6.15, 6.8], [22.0, 22.9], [31.15, 32.2]],
+ "_avisos": [
+  "bruto.mov = bruto-orig.mov com a voz IA misturada no lugar (sem deslocamento: tempos iguais aos do original). bruto-orig.mov guardado; transcricao-pre-ia.json = transcrição antes da voz IA; transcricao-whisper-ia.json = Whisper cru do bruto novo.",
+  "Voz IA no bruto novo: gancho 0,15-4,09 s (ela começa 'Opa' em 4,40 s), Psyllium 6,24-6,72, Magnésio 22,09-22,83, L-glutamina 31,22-32,14 (pausas medidas pela energia 150-4000 Hz: 5,92-7,03 / 20,85-24,06 / 31,00-32,35).",
+  "Ganho da voz IA -5,5 dB com limitador: fala dela -24,8 LUFS, TTS cru -18,9 LUFS; gancho medido no bruto novo -24,6 LUFS (mesmo nível).",
+  "transcricao.json: 'L-glutamina.' inserida (31,215-32,135, _inserida): o Whisper do bruto inteiro e o whisper-janela 30,9-33,5 ouvem só 'Nota 1', mas o mesmo arquivo TTS isolado transcreve 'L-glutamina' (provado com whisper-cli pela fila); a energia mostra a voz IA em 31,22-32,10. 'Ok?' final (96,36-97,78) era alucinação no silêncio (energia -54 dB depois de 'acabe' em 96,4) e saiu. Tempos de Opa/Psyllium/Nota 3/Magnésio/Nota 2/Nota 1 acertados pela energia (sem legenda, servem só para os cortes e a lista).",
+  "manter: gancho e cada nome IA (o corte de pausas comeu começo de nome IA no lo-0712-1).",
+  "Produto: ela MOSTRA o pote do Super Fibras (~51-66 s) e o copo com a bebida (66-97 s): sem B-roll (regra 4).",
+  "REPETIÇÃO SUSPEITA 82,53-88,64 do ads-literal = 'aqui embaixo' dito duas vezes em frases DIFERENTES da copy ('clica no link aqui abaixo' e 'Se o link tiver aparecendo aqui embaixo'): não é tomada.",
+  "Criadora gravou de jaleco branco, sentada de frente, como pedido; faz o 3 com a mão (~7 s) e o 2 (~24 s)."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "Cria uma voz na IA que irá falar isso (partes em azul: gancho e os 3 nomes)",
+   "temos": "sem ElevenLabs (sem créditos, regra 24/11)",
+   "fez": "voz neural grátis edge-tts pt-BR-FranciscaNeural (feminina), a mesma usada nos ADs iguais (lo-0712-1, v0812-ad04); gancho 8% mais rápido para caber no clipe silencioso de 4,4 s que ela gravou",
+   "pergunta": "A voz IA feminina (Francisca) serve ou prefere outra? [manter Francisca] [trocar por voz masculina Antonio] [outra voz que você mandar]",
+   "bloqueia": false
+  }
+ ]
+}
