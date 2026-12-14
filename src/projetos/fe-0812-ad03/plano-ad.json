@@ -1,0 +1,30 @@
+{
+ "_roteiro": "Fernanda: 08/12 AD 03 - Complexo B (Revita Beauty) (não mostra o produto: B-roll do pote SEM FUNDO sobreposto); sem legenda, sem headline; partes em AZUL da copy (gancho '4 vitaminas...farmácia.' e os nomes Vitamina B6/B9/B7/B12) na voz IA (edge-tts pt-BR-FranciscaNeural, a mesma do lo-0712-1 e v0812-ad04 com a mesma ref), misturada NO LUGAR: o gancho sobre o clipe silencioso que ela gravou no início (0-6,18 s, +10% de velocidade para caber) e cada nome na pausa que ela deixou (src/projetos/fe-0812-ad03/ia.json e ia-bruto.json; out/fe-0812-ad03-ia.py); lista 1./2./3./4. à esquerda com VITAMINA B6(4), VITAMINA B9(3), VITAMINA B7(2), VITAMINA B12(1) entrando na fala da IA, como a captura da ref (out/fe-0812-ad03-lista.py sobre o final-base); pote sem fundo no canto de cima à direita em 'Por isso eu peguei o complexo B...' e do CTA 'Clica no link' até o fim; seta até o fim",
+ "_copy": "4 vitaminas que toda mulher que vive cansada precisa conhecer antes de comprar mais uma B12 de farmácia. Opa, vem comigo! Vitamina B6, nota 4. Contribuiu pro metabolismo de proteínas, carboidratos e gorduras e ajudou a imunidade. Mas sozinha ela não deu conta, e foi por isso que eu vivia frustrada: tomava vitamina solta e continuava acordando cansada mesmo dormindo 8 horas. Vitamina B9, nota 3. É o metilfolato, a forma ativa da B9. Ajuda na formação das células vermelhas do sangue e na síntese de aminoácidos, e deu aquela sensação de corpo mais no eixo. Vitamina B7, top 2. Atua na manutenção da pele, do cabelo e das mucosas. Foi a que fez eu sentir que meu corpo tava sendo cuidado por dentro, e não só por fora. Vitamina B12, top 1. É a metilcobalamina, a forma ativa da B12, a que o corpo consegue reconhecer e absorver. Contribui pro metabolismo energético reduzindo o cansaço e a fadiga. Foi a que mais pesou na minha rotina de quem vivia sem energia, sem ânimo pra nada. Só que comprar tudo isso separado, uma B6 num pote, B9 em outro, B12 em outro, sai mais de R$200 por mês. E você ainda vira um porta-comprimidos ambulante. Por isso eu peguei o Complexo B Revita Beauty. Com apenas 1 cápsula por dia, depois da refeição principal, ele junta todas as 8 vitaminas do complexo B no mesmo pote. A B9 e a B12 vêm na forma ativa. Cada pote tem 60 cápsulas e dura 2 meses. E ainda não tem glúten. Tá saindo bem mais em conta comprar por aqui do que em farmácia. E se você quiser ficar tranquila por mais tempo, tem o kit de 2 e de 3 potes. É produto original, pronta entrega e envio rápido. Clica no link aqui embaixo e cai direto na página do produto, com a ficha completa. Se o link tiver aparecendo aí no cantinho da tela, deu sorte, viu? Ainda tem estoque, e o estoque voa todo dia. Clica e garante o seu antes que acabe.",
+ "semLegenda": true,
+ "headline": null,
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "cortar": [],
+ "manter": [[0.0, 6.15], [7.75, 9.3], [24.4, 25.85], [37.25, 38.8], [49.15, 50.65]],
+ "_avisos": [
+  "bruto.mov = bruto-orig.mov com a voz IA misturada no lugar (sem deslocamento: tempos iguais aos do original). bruto-orig.mov guardado; transcricao-pre-ia.json e silencios-pre-ia.json = antes da voz IA; transcricao.json e silencios.json refeitos no bruto novo.",
+  "Voz IA medida no bruto novo: gancho 0,10-5,98 s (ela começa 'Opa' em 6,20 s), B6 7,88-9,14, B9 24,53-25,71, B7 37,39-38,67, B12 49,28-50,52 (pausas medidas pela energia 7,72-9,30 / 24,12-26,12 / 37,02-39,03 / 49,02-50,77).",
+  "Ganho da voz IA -5,3 dB com limitador (fala dela -23,6 LUFS; IA crua ~-18,3 LUFS): medido no bruto novo, gancho -24,1 LUFS, B6 -23,4, fala dela -24,8/-22,7.",
+  "manter: gancho inteiro e cada nome IA (o corte de pausas comeu começo de nome IA no lo-0712-1).",
+  "Produto: ela NÃO mostra o pote (folha do bruto a cada 3 s lida; em ~111 s segura uma cápsula, não o pote). B-roll do Complexo B Revita SEM FUNDO (.painel/mcf/ref/revita-complexo-b-sem-fundo.png) sobreposto por out/fe-0812-ad03-lista.py (PNG com alfa não passa pelo montar-ads), canto de cima à direita.",
+  "'Tchau. Obrigada.' (123,30-125 s) da retranscrição é alucinação do Whisper no silêncio final (energia < -52 dB): tirado do transcricao.json (fica no transcricao-orig.json).",
+  "Repetições suspeitas do ads-literal: 70,19-72,10 'em outro, B12 em outro' = frase paralela da copy; 78,10-86,99 'complexo B' aparece 2x na mesma frase da copy ('complexo B da Revita' / 'vitaminas do complexo B'). Nenhuma tomada errada.",
+  "Criadora gravou de jaleco branco, sentada de frente, como pedido."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "Cria uma voz na IA que irá falar isso (partes em azul: gancho e os 4 nomes das vitaminas)",
+   "temos": "sem ElevenLabs (sem créditos, regra 24/11)",
+   "fez": "voz neural grátis edge-tts pt-BR-FranciscaNeural (feminina), a mesma dos ADs iguais lo-0712-1 e v0812-ad04; gancho 10% mais rápido para caber no clipe silencioso de 6,2 s que ela gravou",
+   "pergunta": "A voz IA feminina (Francisca) serve ou prefere outra? [manter Francisca] [trocar por voz masculina Antonio] [outra voz que você mandar]",
+   "bloqueia": false
+  }
+ ]
+}
