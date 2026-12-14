@@ -5,7 +5,8 @@
   "Transcrição retemporizada por alinhamento forçado MMS_FA (out/le-1312-ad06-alinhar.py): o Whisper do bruto estava adiantado até 0,9 s (ex.: 'aqueles' 13,12 -> 14,01). Original em transcricao-orig.json.",
   "Legenda e headline no estilo da ref desenhadas por out/le-1312-ad06-sobrepor.py sobre out/le-1312-ad06-final-base.mp4 (montar-ads com semLegenda pela variante out/le-1312-ad06-plano-base.json). O out/ass/le-1312-ad06.ass recebe os mesmos eventos da legenda (estilo Leg, palavra falada marcada) para o portão conferir.",
   "Duração: o roteiro pede ~15 s como a ref, mas a criadora gravou ~30 s de fala; regra roteiro à risca: só pausas cortadas, nenhuma frase da copy tirada.",
-  "manter nos finais fracos e sibilantes medidos pela energia (out/le-1312-ad06-buracos.txt, razão >4,5 kHz e 150-1500 Hz em blocos de 20 ms): /s/ de 'super' (4,12-4,28), 'bonitoS' (8,43-8,67), 'genTCHI' (11,74-11,98), 'organizadoreS' (15,15-15,25), 'de' (15,83-15,97), /s/ de 'Só' (17,71), 'completamenTCHI' (21,10-21,26), 'Diferente' (21,74), 'Que' (24,92), 'genTCHI' (27,68-27,78), 'Clica' (28,14)."
+  "manter nos finais fracos e sibilantes medidos pela energia (out/le-1312-ad06-buracos.txt, razão >4,5 kHz e 150-1500 Hz em blocos de 20 ms): /s/ de 'super' (4,12-4,28), 'bonitoS' (8,43-8,67), 'genTCHI' (11,74-11,98), 'organizadoreS' (15,15-15,25), 'de' (15,83-15,97), /s/ de 'Só' (17,71), 'completamenTCHI' (21,10-21,26), 'Diferente' (21,74), 'Que' (24,92), 'genTCHI' (27,68-27,78), 'Clica' (28,14).",
+  "Início: manter [0,61, 0,70] para a emenda não encostar no ataque de 'Amigas' (vogal em 0,66). O som de 0,48-0,60 é estalo/ar sem vozeado (80-400 Hz < -18 dB), fica fora. Música: fade de 0,3 s no fim do arquivo (out/le-1312-ad06-sobrepor.py), depois do rabo da voz."
  ],
  "_pendenciasUsuario": [
   {
@@ -30,6 +31,10 @@
   }
  ],
  "manter": [
+  [
+   0.61,
+   0.7
+  ],
   [
    4.09,
    4.38
