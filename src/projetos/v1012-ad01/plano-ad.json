@@ -7,7 +7,8 @@
   "Mostra o produto (frasco conta-gotas rosa na mão de ~96 s ao fim, inclusive na 1ª menção 'Composto Meno' e no CTA): sem B-roll (regra 4).",
   "Repetições do ads-literal mantidas (fala corrida, sem regravação, iguais à copy): 'começou a ... começou a' (30-33 s), 'o óleo de ... o óleo de' (73-82 s), 'aparecer pra você. Se ele aparecer pra você' (124-126 s).",
   "Buracos dos cortes medidos pela energia (out/v1012-ad01-buracos.py): o que sobra nos cortes é respiração (sem periodicidade, autocorrelação < 0,25; 5,5-5,75 / 37,6 / 53,9 / 113,7 s), nenhuma sílaba comida.",
-  "'composto meno' -> 'Composto Meno' (grafia)."
+  "'composto meno' -> 'Composto Meno' (grafia).",
+  "Headline subida de y=276 (lo-0812-1) para y=180: na 1ª montagem a tarja cobria a testa/óculos (foto-tampa-rosto 10-13% em 0,2-3,8 s); 180-250 fica acima do rosto."
  ],
  "_pendenciasUsuario": [
   {
@@ -53,7 +54,7 @@
    "modo": "canto",
    "box": [
     20,
-    276,
+    180,
     1039,
     70
    ]
