@@ -8,12 +8,17 @@
   "Legenda azul: o montar-ads não tem estilo de marcação azul; out/lo-1212-1-montar-azul.py executa o scripts/montar-ads.py sem alterá-lo, trocando só a cor da caixa VermCaixa (vermelho -> azul ~#1E6FE0 da captura) e a fonte Anton -> Arial Black (a captura usa sans pesada larga). A conferência (conferir-ad) lê o .ass igual ao estilo 'vermelho'.",
   "Roupa: no gancho (0-12 s) ela está de regata, de jaleco/blazer branco do 'Bom, muita gente' em diante; o roteiro pedia jaleco desde aqui: material gravado, não é coisa de edição.",
   "Falas fora da copy mantidas (naturais, não são tomada): 'Olha que perfeição.' (141,3 s) e 'Aproveita.' (147,6 s) no fim.",
-  "Regra 14/12 (sibilantes nas bordas dos cortes de pausa, razão >4,5 kHz/150-1500 Hz em blocos de 20 ms, out/lo-1212-1-sibilantes.py): manter no /k/ de 'Que' (57,60), no /s/ de 'amigas,' (até 72,62) e no /s/ de 'super' (ataque 138,47); as demais bordas com agudo são respiração (fora de palavra)."
+  "Regra 14/12 (sibilantes nas bordas dos cortes de pausa, razão >4,5 kHz/150-1500 Hz em blocos de 20 ms, out/lo-1212-1-sibilantes.py): manter no /k/ de 'Que' (57,60), no /s/ de 'amigas,' (até 72,62) e no /s/ de 'super' (ataque 138,47); as demais bordas com agudo são respiração (fora de palavra).",
+  "Tomada falsa engolida pelo Whisper (achada pelo verificador): 'Ela ajuda...' 34,97-35,42 s do bruto, pausa 35,44-35,58, recomeço 'Ela ajuda na memória' 35,60 (energia + whisper-janela 34,7-36,6). Palavras inseridas no transcricao.json (_inserida) e cortar [34,92, 35,58]; /s/ de 'nervos' acaba em 34,66."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
  "headline": null,
  "cortar": [
+  [
+   34.92,
+   35.58
+  ],
   [
    120.75,
    122.17
