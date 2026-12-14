@@ -6,7 +6,9 @@
   "Transcrição retemporizada por alinhamento forçado MMS_FA (receita lo-1012-1: out/v1012-ad06-alinhar.py + aplicar-alinhado.py; original em transcricao-orig.json, nenhuma palavra apagada): o Whisper do lote estava 0,3-1,2 s adiantado em 156 palavras.",
   "piii: 'inflamado' medido no bruto por energia (blocos de 20 ms): 'ta' 26,82-26,88, 'va'+'in' 26,90-27,02, 'f' (razão >4,5 kHz positiva) 27,04-27,12, 'fla' 27,14-27,22, 'ma' 27,24-27,36, 'do' 27,38-27,54, vale 27,56-27,62, 'e a' 27,64+. mudosBruto 26,98-27,58 + piii.wav (1 kHz) 0,60 s. Legenda 'infl@mado' (regra 11/12).",
   "Foto da criadora: a ficha diz 'nenhuma imagem' na pasta, mas o lote.py fotos achou as fotos da Vanessa já tratadas em .painel/vanessa/ref: vanessa-cansada.jpg (= vanessa-cansada-leve-B.jpg, md5 igual) é a foto REAL do Drive (IMG_9057.HEIC) com a receita aprovada pelo usuário em 02/12 (só olhos + tom, mesma usada em v2611-ad04/ad06). A sugestão do Drive (193d7931...jpg, sorrindo, cabelo cacheado) não foi usada: é foto de 'depois', não cansada.",
-  "Foto no canto de CIMA à ESQUERDA [30,20,300,400], não no canto padrão: na ref a foto fica no alto, logo acima do dedo apontado, e a Vanessa aponta para o alto à esquerda da tela (quadros 0,25-2,4 s)."
+  "Foto no canto de CIMA à ESQUERDA [30,20,300,400], não no canto padrão: na ref a foto fica no alto, logo acima do dedo apontado, e a Vanessa aponta para o alto à esquerda da tela (quadros 0,25-2,4 s).",
+  "Energia medida DENTRO de cada pedaço cortado (out/v1012-ad06-buracos.py / -pontas.py, voz 150-1500 Hz e HF >4,5 kHz em blocos de 20 ms): manter em 19,28-19,46 (fim de 'era'), 23,95-24,09 (/s/ final de 'exames'), 32,18-32,30 (/s/ inicial de 'Segundo', ataque 32,21), 52,51-53,12 ('se não funcionava' dito baixo, o corte de pausa comia 'se não fu-'), 79,40-79,66 (última sílaba de 'superfície') e 119,68-120,05 (rabo contínuo depois de 'carrinho'). Os outros pedaços cortados são respiração (HF -5 a -10 dB sem voz).",
+  "'Tá?' final (119,86) apagado do transcricao.json: alucinação do Whisper em silêncio medido (-45 dB de 119,74 a 120,2; 'carrinho' termina em 119,70); não é palavra da copy."
  ],
  "fotos": [
   {
@@ -14,7 +16,12 @@
    "ate": 4.3,
    "img": ".painel/vanessa/ref/vanessa-cansada.jpg",
    "modo": "canto",
-   "box": [30, 20, 300, 400],
+   "box": [
+    30,
+    20,
+    300,
+    400
+   ],
    "crop": "420:560:147:90"
   }
  ],
@@ -24,8 +31,44 @@
  "legenda": "meio",
  "estiloLegenda": "vermelho",
  "cortar": [],
- "mudosBruto": [[26.98, 27.58]],
+ "mudosBruto": [
+  [
+   26.98,
+   27.58
+  ]
+ ],
  "sons": [
-  {"de": 26.98, "arquivo": "public/projetos/v1012-ad06/piii.wav", "dur": 0.6, "volume": 1.0}
+  {
+   "de": 26.98,
+   "arquivo": "public/projetos/v1012-ad06/piii.wav",
+   "dur": 0.6,
+   "volume": 1.0
+  }
+ ],
+ "manter": [
+  [
+   19.28,
+   19.46
+  ],
+  [
+   23.95,
+   24.09
+  ],
+  [
+   32.18,
+   32.3
+  ],
+  [
+   52.51,
+   53.12
+  ],
+  [
+   79.4,
+   79.66
+  ],
+  [
+   119.68,
+   120.05
+  ]
  ]
 }
