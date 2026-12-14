@@ -1,0 +1,55 @@
+{
+ "_roteiro": "Fernanda: 10/12 AD 06 - Rejuvex Ultra (NÃO mostra o produto em nenhum quadro: B-roll do pote em tela dividida, modo topo, em 'E aí, depois de oito meses, o meu potinho ... acabando', na 1ª menção 'Tudo mudou ... Rejuvex Ultra ... o primeiro que eu achei, não' e de 'Por isso que eu comprei o Rejuvex Ultra' até o fim); foto da Fernanda 'cansada' por 3 s no canto de cima à direita enquanto ela aponta pra cima no gancho (0-2,7 s): PENDENTE, sem foto real dela no Drive (bloqueia); piii em 'inflamado' (medido no bruto); sem headline (roteiro não pede); legenda vermelho; seta laranja do CTA até o fim",
+ "_copy": "Essa sou eu há uns 8 meses. Rosto, pescoço, colo, o tchauzinho do braço, as mãos, o bumbum, tudo despencou. Minha pele tava com aspecto de mexerica velha, o bigodinho chinês apareceu, o olho começou a cair e eu parecia mais velha do que eu sou. Entrei em desespero. Procurei uma médica e fiz uma bateria de exames. Vieram algumas constatações: meu corpo tava inflamado e a oxidação, o envelhecimento das células, tava em ritmo acelerado. Segundo ela, meu corpo tava querendo pular uns 28 anos pra frente, e eu ainda sou jovem O que a médica me sugeriu? Que eu começasse a tomar a tal da pílula que todo mundo tá falando, a pílula da beleza. Pois é, gente, comecei a usar. Claro que antes eu fiz minhas pesquisas, vi o que era fato, se funcionava mesmo, se não funcionava. E depois de 8 meses, o meu potinho, o oitavo, já tá acabando, o resultado tá aqui, ó, no meu rosto. Claro que eu continuo fazendo meu skincare, que eu sempre fiz, mas parecia que nem o meu skincare tava funcionando mais. Isso não é falta de cuidado, é falta de nutrição ultra concentrada, porque esses sinais não começam na superfície, começam de dentro das células. Tudo mudou depois que eu comecei a tomar o Rejuvex Ultra, que é a tal da pílula. E eu pesquisei, tá, gente? Não comprei o primeiro que eu achei. Ele vem com cinco ativos numa cápsula só: colágeno hidrolisado, ácido hialurônico, resveratrol, retinol e biotina. Se eu fosse comprar tudo separado, ia gastar muito mais e tomar cápsula o dia inteiro, por isso comprei esse Rejuvex Ultra. Eu vou deixar o link desse produto aqui no link abaixo. Foi assim que eu comprei. Aproveita que tá com preço especial e envio rápido. Link no carrinho.",
+ "_avisos": [],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "foto-criadora",
+   "pediu": "Foto da creator com aspecto cansada (pode fazer na IA) por 3 segundos quando ela apontar pra cima (gancho, 0-2,7 s do bruto)",
+   "temos": "nenhuma foto REAL da Fernanda na pasta dela no Drive (só .painel/fernanda/ref/fernanda-original.jpg e fernanda-envelhecida.jpg, imagens feitas por agentes, que não valem pela regra de 11/12)",
+   "fez": "vídeo editado inteiro SEM a foto (gancho sem foto). Com a foto real: cansar localmente sem IA (receita entrada/reeditar0212/cansar-la-2611-ad06.py), pôr em fotos [{de:0.0, ate:3.0 do final (~0-3,3 s do bruto), modo:canto, box:[710,120,330,440]}] e remontar + portão",
+   "pergunta": "Não há foto real da Fernanda no Drive. [mandar uma foto dela para a pasta Fernanda no Drive] [entregar sem a foto cansada]",
+   "bloqueia": true
+  }
+ ],
+ "fotos": [],
+ "produto": [
+  {
+   "de": 47.18,
+   "ate": 52.1,
+   "img": "public/projetos/fe-1012-ad06/rejuvex-ultra.png",
+   "modo": "topo"
+  },
+  {
+   "de": 71.56,
+   "ate": 78.85,
+   "img": "public/projetos/fe-1012-ad06/rejuvex-ultra.png",
+   "modo": "topo"
+  },
+  {
+   "de": 93.5,
+   "ate": 104.5,
+   "img": "public/projetos/fe-1012-ad06/rejuvex-ultra.png",
+   "modo": "topo"
+  }
+ ],
+ "split": [],
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "cortar": [],
+ "mudosBruto": [
+  [
+   21.93,
+   22.61
+  ]
+ ],
+ "sons": [
+  {
+   "de": 21.93,
+   "arquivo": "public/projetos/fe-1012-ad06/piii.wav",
+   "dur": 0.68,
+   "volume": 1.0
+  }
+ ]
+}
