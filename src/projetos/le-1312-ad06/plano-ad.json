@@ -4,14 +4,75 @@
  "_avisos": [
   "Transcrição retemporizada por alinhamento forçado MMS_FA (out/le-1312-ad06-alinhar.py): o Whisper do bruto estava adiantado até 0,9 s (ex.: 'aqueles' 13,12 -> 14,01). Original em transcricao-orig.json.",
   "Legenda e headline no estilo da ref desenhadas por out/le-1312-ad06-sobrepor.py sobre out/le-1312-ad06-final-base.mp4 (montar-ads com semLegenda pela variante out/le-1312-ad06-plano-base.json). O out/ass/le-1312-ad06.ass recebe os mesmos eventos da legenda (estilo Leg, palavra falada marcada) para o portão conferir.",
-  "Duração: o roteiro pede ~15 s como a ref, mas a criadora gravou ~30 s de fala; regra roteiro à risca: só pausas cortadas, nenhuma frase da copy tirada."
+  "Duração: o roteiro pede ~15 s como a ref, mas a criadora gravou ~30 s de fala; regra roteiro à risca: só pausas cortadas, nenhuma frase da copy tirada.",
+  "manter nos finais fracos e sibilantes medidos pela energia (out/le-1312-ad06-buracos.txt, razão >4,5 kHz e 150-1500 Hz em blocos de 20 ms): /s/ de 'super' (4,12-4,28), 'bonitoS' (8,43-8,67), 'genTCHI' (11,74-11,98), 'organizadoreS' (15,15-15,25), 'de' (15,83-15,97), /s/ de 'Só' (17,71), 'completamenTCHI' (21,10-21,26), 'Diferente' (21,74), 'Que' (24,92), 'genTCHI' (27,68-27,78), 'Clica' (28,14)."
  ],
  "_pendenciasUsuario": [
-  {"tipo": "copy-nao-gravada", "pediu": "fim do CTA 'Clica no carrinho laranja e garante o seu.'", "temos": "ela gravou 'Clica no carrinho laranja aqui embaixo.'", "fez": "ficou como ela gravou", "pergunta": "Pode ficar 'aqui embaixo' no lugar de 'e garante o seu'? [sim, fica] [regravar o CTA]", "bloqueia": false}
+  {
+   "tipo": "copy-nao-gravada",
+   "pediu": "fim do CTA 'Clica no carrinho laranja e garante o seu.'",
+   "temos": "ela gravou 'Clica no carrinho laranja aqui embaixo.'",
+   "fez": "ficou como ela gravou",
+   "pergunta": "Pode ficar 'aqui embaixo' no lugar de 'e garante o seu'? [sim, fica] [regravar o CTA]",
+   "bloqueia": false
+  }
  ],
  "semLegenda": false,
- "seta": 28.1,
+ "seta": 28.12,
  "sons": [
-  {"de": 0.0, "arquivo": "public/projetos/le-1312-musicas/luxury.mp3", "inicio": 0.0, "dur": 30.0, "volume": 0.06, "modo": "mistura"}
+  {
+   "de": 0.0,
+   "arquivo": "public/projetos/le-1312-musicas/luxury.mp3",
+   "inicio": 0.0,
+   "dur": 30.0,
+   "volume": 0.06,
+   "modo": "mistura"
+  }
+ ],
+ "manter": [
+  [
+   4.09,
+   4.38
+  ],
+  [
+   8.53,
+   8.83
+  ],
+  [
+   11.7,
+   12.0
+  ],
+  [
+   15.22,
+   15.4
+  ],
+  [
+   15.93,
+   16.08
+  ],
+  [
+   17.68,
+   17.8
+  ],
+  [
+   21.08,
+   21.3
+  ],
+  [
+   21.71,
+   21.79
+  ],
+  [
+   24.89,
+   24.95
+  ],
+  [
+   27.66,
+   27.8
+  ],
+  [
+   28.11,
+   28.16
+  ]
  ]
 }
