@@ -7,7 +7,9 @@
   "Itens no topo centralizados, proporção original, 1,3x como na reedição do lo-0812-4 (foto1 936x625, vídeo 1014x563, foto3 728x632), y=30 para não cobrir o cabelo.",
   "REPETIÇÃO SUSPEITA 44,51-49,12 s ('aquela vontade de beliscar ... Gente, aquela vontade de chegar') = anáfora da copy, não regravação: mantida.",
   "Whisper do bruto adiantado no vídeo inteiro (mediana 0,23 s, 152 palavras > 0,3 s): transcrição encaixada por alinhamento forçado MMS_FA (receita lo-1012-1; out/fe-1012-ad04-alinhar.py + aplicar-alinhado.py; cópia em transcricao-antes-encaixe.json).",
-  "Falas a mais da criadora mantidas (não são tomada errada): 'Ó', 'sabe?', 'Gente', 'Pois é, né?', 'Se aparecer, né?', 'gente'."
+  "Falas a mais da criadora mantidas (não são tomada errada): 'Ó', 'sabe?', 'Gente', 'Pois é, né?', 'Se aparecer, né?', 'gente'.",
+  "Cortes de pausa que comiam fricativa (energia > 4,5 kHz no pedaço cortado): /s/ de 'Sabe' (58,58-58,65), /s/ de 'Se aparecer' (114,98-115,08) e 98,05-98,12: protegidos com manter. Nenhum pedaço cortado tem voz na banda 150-1500 Hz (receita out/le-1212-ad01-buracos.py).",
+  "Trocas dos itens 1 dentro do fim de cada trecho antes do corte (3,03 / 4,30 s; trechos 0,75-3,05 / 3,22-4,32 / 4,42-5,48) para a troca não cair 1-2 quadros depois do corte (lição do lo-0812-4). Item 3 vai até 6,3 s (sobre o início de 'Você precisa', ~1,2 s no final)."
  ],
  "_pendenciasUsuario": [],
  "headline": null,
@@ -23,14 +25,26 @@
    4.75
   ],
   [
+   58.53,
+   58.72
+  ],
+  [
+   97.98,
+   98.16
+  ],
+  [
+   114.93,
+   115.1
+  ],
+  [
    118.0,
    119.2
   ]
  ],
  "split": [
   {
-   "de": 3.2,
-   "ate": 4.4,
+   "de": 3.03,
+   "ate": 4.3,
    "video": "public/projetos/fe-1012-ad04/ref-1796697068521.mp4",
    "inicio": 3.0,
    "crop": "396:220:90:576",
@@ -47,7 +61,7 @@
  "fotos": [
   {
    "de": 1.86,
-   "ate": 3.2,
+   "ate": 3.03,
    "img": "public/projetos/fe-1012-ad04/foto1-captura-233047.png",
    "modo": "canto",
    "box": [
@@ -58,8 +72,8 @@
    ]
   },
   {
-   "de": 4.4,
-   "ate": 5.6,
+   "de": 4.3,
+   "ate": 6.3,
    "img": "public/projetos/fe-1012-ad04/foto3-captura-000002.png",
    "modo": "canto",
    "box": [
