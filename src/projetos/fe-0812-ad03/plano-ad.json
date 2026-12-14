@@ -6,7 +6,48 @@
  "estiloLegenda": "vermelho",
  "legenda": "meio",
  "cortar": [],
- "manter": [[0.0, 6.15], [7.75, 9.3], [24.4, 25.85], [37.25, 38.8], [49.15, 50.65]],
+ "manter": [
+  [
+   0.0,
+   6.15
+  ],
+  [
+   7.75,
+   9.3
+  ],
+  [
+   24.4,
+   25.85
+  ],
+  [
+   37.25,
+   38.8
+  ],
+  [
+   49.15,
+   50.65
+  ],
+  [
+   26.86,
+   27.02
+  ],
+  [
+   39.55,
+   39.74
+  ],
+  [
+   65.42,
+   65.57
+  ],
+  [
+   72.42,
+   72.62
+  ],
+  [
+   112.78,
+   112.91
+  ]
+ ],
  "_avisos": [
   "bruto.mov = bruto-orig.mov com a voz IA misturada no lugar (sem deslocamento: tempos iguais aos do original). bruto-orig.mov guardado; transcricao-pre-ia.json e silencios-pre-ia.json = antes da voz IA; transcricao.json e silencios.json refeitos no bruto novo.",
   "Voz IA medida no bruto novo: gancho 0,10-5,98 s (ela começa 'Opa' em 6,20 s), B6 7,88-9,14, B9 24,53-25,71, B7 37,39-38,67, B12 49,28-50,52 (pausas medidas pela energia 7,72-9,30 / 24,12-26,12 / 37,02-39,03 / 49,02-50,77).",
@@ -15,7 +56,8 @@
   "Produto: ela NÃO mostra o pote (folha do bruto a cada 3 s lida; em ~111 s segura uma cápsula, não o pote). B-roll do Complexo B Revita SEM FUNDO (.painel/mcf/ref/revita-complexo-b-sem-fundo.png) sobreposto por out/fe-0812-ad03-lista.py (PNG com alfa não passa pelo montar-ads), canto de cima à direita.",
   "'Tchau. Obrigada.' (123,30-125 s) da retranscrição é alucinação do Whisper no silêncio final (energia < -52 dB): tirado do transcricao.json (fica no transcricao-orig.json).",
   "Repetições suspeitas do ads-literal: 70,19-72,10 'em outro, B12 em outro' = frase paralela da copy; 78,10-86,99 'complexo B' aparece 2x na mesma frase da copy ('complexo B da Revita' / 'vitaminas do complexo B'). Nenhuma tomada errada.",
-  "Criadora gravou de jaleco branco, sentada de frente, como pedido."
+  "Criadora gravou de jaleco branco, sentada de frente, como pedido.",
+  "manter em 5 sons /s/ que o corte de pausas comia (energia >4,5 kHz medida em blocos de 20 ms, out/fe-0812-ad03-buracos.py e -fino.py): fim de 'três' 26,86-27,02, fim de 'dois' 39,55-39,74, /s/ antes de 'ânimo' 65,42-65,57, 'Sai' 72,42-72,62, 'Se o link' 112,78-112,91. Os outros pedaços cortados ficam 14-20 dB abaixo da mediana da voz (decaimento/respiração)."
  ],
  "_pendenciasUsuario": [
   {

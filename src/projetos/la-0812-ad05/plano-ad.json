@@ -1,0 +1,20 @@
+{
+ "_roteiro": "Larissa: 08/12 AD 05 - Magnésio 3 em 1 da Covitta (não mostra o produto: B-roll sem fundo); sem legenda, sem headline; partes em AZUL da copy (gancho '3 formas de magnésio...farmácia.' e os nomes Magnésio Quelato/Treonato/Dimalato) na voz IA (edge-tts pt-BR-FranciscaNeural, -6,1 dB p/ casar com a voz dela, medido por ebur128) misturada no próprio bruto (ela gravou o gancho calado 0-6,9 s e as pausas dos nomes; out/la-0812-ad05-ia.py, src/projetos/la-0812-ad05/ia.json e ia-bruto.json; bruto-orig.mov guardado); lista 1./2./3. à esquerda com MAGNÉSIO QUELATO(3), TREONATO(2), DIMALATO(1) entrando na fala da IA, como a captura da ref (out/la-0812-ad05-lista.py, sobreposta ao final-base) + pote sem fundo à direita na 1ª menção e do CTA ao fim; seta até o fim",
+ "_copy": "Copy: 3 formas de magnésio que toda mulher de mais de 30 precisa conhecer antes de ir à farmácia. Opa, vem comigo! Magnésio Quelato, nota 3.Contribui pro funcionamento muscular e neuromuscular. Mas sozinho ele não deu conta, e foi por isso que eu vivia frustrada: tomava magnésio solto e continuava acordando cansada mesmo dormindo 8 horas. Magnésio Treonato , nota 2. Auxilia no funcionamento do sistema nervoso, e dá aquela sensação de corpo mais no eixo. Magnésio Dimalato , top 1. Contribui pro metabolismo energético, reduzindo o cansaço e a fadiga. Foi o que mais pesou na minha rotina de quem vivia sem energia, sem ânimo pra nada. Só que comprar tudo isso separado, um quelato num pote, um treonato em outro, um dimalato em outro, sai caro. E você ainda vira um porta-comprimidos ambulante. Por isso eu peguei o Magnésio 3 em 1 aqui, da Covitta. Ele junta 3 formas de magnésio na mesma fórmula, essas 3 no mesmo frasco. Cada frasco tem 60 cápsulas. Tá saindo bem mais em conta comprar por aqui do que em farmácia. Pra não correr o risco de pegar um produto que não é o original, eu recomendo pegar da loja oficial aqui. Você clica no link aqui abaixo e cai direto na página do produto, com a ficha completa. Se o link tiver aparecendo aqui embaixo, deu sorte, viu? Ainda tem estoque, e o estoque voa todo dia. Clica e garante o seu antes que acabe.",
+ "semLegenda": true,
+ "headline": null,
+ "estiloLegenda": "vermelho",
+ "manter": [[0.0, 5.95], [10.9, 12.3], [31.1, 32.6], [42.85, 44.4]],
+ "cortar": [],
+ "_avisos": [
+  "Transcrição retemporizada por alinhamento forçado (MMS_FA, out/la-0812-ad05-alinhar.py + aplicar-alinhado.py): o Whisper punha 'Opa!' em 0-7,32 s, 'Nota 3' 8,6-13,7, 'Nota 2' 30,0 e 'Top 1' 40,08 (falas reais 12,47 / 32,77 / 44,56).",
+  "Palavras da voz IA inseridas no transcricao.json e no transcricao-orig.json (campo _ia, tempos de ia-bruto.json): o bruto passou a ter a voz IA.",
+  "manter nas falas IA (gancho 0,30-5,78; Quelato 11,02-12,20; Treonato 31,22-32,50; Dimalato 42,98-44,30): o silencios.json é do bruto sem IA e marca esses trechos como pausa.",
+  "REPETIÇÃO SUSPEITA 100,00-107,11 ('aqui embaixo... Se o link tiver aparecendo aqui embaixo'): duas frases diferentes da copy, não é regravação.",
+  "TOMADA ENGOLIDA 110-120 s: só 'Legenda por Sônia Ruberti' (alucinação do Whisper no fim) e um 'e'; nada a cortar.",
+  "Ela não mostra o produto (só pasta e caneta, conferido na folha do bruto e nos quadros 70-116 s): B-roll do pote sem fundo (covitta-magnesio-sem-fundo.png) à direita, 71,0-86,2 s (1ª menção) e 91,3 s ao fim (loja oficial/CTA)."
+ ],
+ "_pendenciasUsuario": [
+  {"tipo": "desvio-ref", "pediu": "Cria uma voz na IA que irá falar isso (partes em azul)", "temos": "sem ElevenLabs (sem créditos)", "fez": "voz neural grátis edge-tts pt-BR-FranciscaNeural (feminina, a mesma do lo-0712-1) no gancho e nos 3 nomes", "pergunta": "A voz IA feminina (Francisca) serve ou prefere outra? [manter Francisca] [trocar por voz masculina Antonio] [outra voz que você mandar]", "bloqueia": false}
+ ]
+}

@@ -5,8 +5,38 @@
  "headline": null,
  "estiloLegenda": "vermelho",
  "legenda": "meio",
- "cortar": [[39.9, 43.2]],
- "manter": [[0.0, 6.1], [9.45, 11.0], [30.33, 31.87], [43.09, 45.01], [59.09, 60.71]],
+ "cortar": [
+  [
+   39.9,
+   43.2
+  ]
+ ],
+ "manter": [
+  [
+   0.0,
+   6.1
+  ],
+  [
+   6.85,
+   6.98
+  ],
+  [
+   9.45,
+   11.0
+  ],
+  [
+   30.33,
+   31.87
+  ],
+  [
+   43.09,
+   45.01
+  ],
+  [
+   59.09,
+   60.71
+  ]
+ ],
  "_avisos": [
   "bruto.mov = bruto-orig.mov com a voz IA misturada no lugar (sem deslocamento). bruto-orig.mov guardado; transcricao-pre-ia.json = transcrição antes da voz IA; transcricao-orig.json = Whisper do bruto com IA; transcricao.json retemporizada pela energia (out/la-0812-ad04-retempo.py: o Whisper estava até 2,7 s adiantado em 30-52 s).",
   "Voz IA no bruto novo: gancho 0,10-5,64 s (ela começa 'Opa' em 6,05 s), Citrato 9,61-10,85, Taurato 30,48-31,72, Bisglicinato 43,24-44,86, Dimalato 59,24-60,56 (centrada nas pausas medidas pela energia 7,85-12,60 / 29,20-33,00 / 40,80-47,30 / 58,20-61,60).",
@@ -14,7 +44,8 @@
   "Tomada errada cortada: 40,10-40,75 s 'Magné...' (ela começou a falar o nome do Bisglicinato, que é da IA, e parou); palavra inserida no transcricao.json (_inserida) para o cortar valer.",
   "REPETIÇÃO SUSPEITA 111,37-119,32 do ads-literal = falsa: 'clica no link aqui embaixo' e 'Se o link estiver aparecendo aqui embaixo' são duas frases da copy.",
   "Produto: ela NÃO mostra o pote (quadros 84-90 s e 106-113 s lidos: só aponta o indicador para cima à direita). B-roll do Magnésio Active 7 SEM FUNDO (o mesmo recorte de v0812-ad04) sobreposto por out/la-0812-ad04-lista.py, no canto de cima à direita.",
-  "Criadora gravou de jaleco branco, sentada de frente, como pedido; faz os números com a mão."
+  "Criadora gravou de jaleco branco, sentada de frente, como pedido; faz os números com a mão.",
+  "manter [6,85, 6,98]: início vozeado de 'vem' (-35 dB) que o corte de pausas comia (out/la-0812-ad04-buracos.py: nenhum outro pedaço cortado com energia acima de -40 dB, fora o 'Magné' cortado de propósito)."
  ],
  "_pendenciasUsuario": [
   {
