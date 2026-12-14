@@ -1,0 +1,40 @@
+{
+ "_roteiro": "Lorena: 12/12 AD 02 - Nac - Always Fit (mostra o produto no carro a partir de ~105 s: sem B-roll); gravado em DUAS PARTES SEQUENCIAIS emendadas num bruto único (parte 1 = '12.12 2 parte 1.mp4', 0-11,87 s; parte 2 = '12.12 2 parte 2.mp4', 11,87-147,63 s; original da parte 1 em bruto-orig.mov); piii em 'perigoso'; legenda branca/borda preta/marcação vermelha; seta laranja até o fim.",
+ "_copy": "Bom, hoje é meu quarto dia tomando o NAC e tome cuidado, ele é perigoso. Fica comigo que eu vou te explicar o que você precisa saber antes de começar a usar. Bom, muita gente toma NAC e fala que depois não vê efeito nenhum, e eu vou te explicar o porquê de uma forma bem direta. Como especialista, eu vejo que o problema não é tomar. A pessoa até vai na boa intenção, mas o problema é a absorção. O NAC, a gente sabe, é essencial pra estimular a produção de glutationa no nosso corpo, que é o maior antioxidante que a gente tem. Ele ajuda o fígado a funcionar direito, limpa o sistema respiratório e fortalece a imunidade. Por isso ele é tão procurado por quem vive com pigarro na garganta que não desinfla, aquele catarro que não sai, aquela sinusite que fica voltando. Só que o erro começa na fórmula. Essas versões mais baratas normalmente vêm só com o NAC isolado, sem os cofatores que ele precisa pra trabalhar de verdade no organismo. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. O NAC não trabalha sozinho. Ele depende de dois minerais, o selênio e o molibdênio, pra funcionar de verdade no nosso corpo. E é exatamente por isso que muita gente toma, toma, toma e não sente diferença nenhuma. Mas agora vem a parte prática. Em vez de sair comprando tudo separado, que sai caríssimo, e virar um porta-comprimidos ambulante tomando várias cápsulas ao dia, esse produto aqui, o NAC da Always Fit, me chamou muito a atenção. Esse aqui já vem com a fórmula completa. Numa cápsula só. Ou seja, você não precisa montar a fórmula sozinha. Já vem tudo junto, e os minerais que o NAC precisa pra agir já estão na dose certa. Outra coisa que eu gosto no NAC da Always Fit é que a fórmula é vegana, cápsula vegetal, e não contém glúten, diferente de muito produto genérico que a gente encontra por aí. É produto original, bem embalado e com pronta entrega. Já deixei o link aqui abaixo.\u000bÉ só apertar e pegar o seu.",
+ "_avisos": [
+  "Bruto = parte 1 (lo-1212-1bbb) + parte 2 (lo-1212-2bb) emendadas (concat, 30 fps, 48 kHz). Ficha 1bbb casou por engano com AD 01 Fit Hair (headline 'Cabelo ruim?'): ignorado, a fala é o NAC da Always Fit (AD 02), sem headline.",
+  "Transcrição retemporizada por alinhamento forçado (MMS_FA): o Whisper adiantava 0,3-3,5 s (início da parte 2).",
+  "Tomadas cortadas: 44,69-52,11 ('Por isso ... não desinflama. E errei.', fica a 2ª) e 92,51-94,42 ('Mas agora,' repetido, fica o 2º).",
+  "Mantidos por serem da copy: 'o problema ... o problema' e 'toma, toma, toma'."
+ ],
+ "_pendenciasUsuario": [],
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "cortar": [
+  [
+   44.69,
+   52.11
+  ],
+  [
+   92.51,
+   94.42
+  ]
+ ],
+ "manter": [],
+ "mudosBruto": [
+  [
+   4.43,
+   5.08
+  ]
+ ],
+ "sons": [
+  {
+   "de": 4.43,
+   "arquivo": "public/projetos/lo-1212-1bbb/piii.wav",
+   "dur": 0.65,
+   "volume": 1.0
+  }
+ ],
+ "produto": []
+}
