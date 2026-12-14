@@ -3,7 +3,7 @@
  "_copy": "Só fica nesse vídeo se Se você tá assim assim ou assim Você precisa saber de uma coisa que a indústria quase nunca comenta. Tem uma fibra que está sendo muito falada na gringa, mas aqui no Brasil quase ninguém fala sobre ela. E o pior: tu pode estar tomando chá, comendo mamão tentando se segurar na força de vontade há meses, e o intestino continua travado do mesmo jeito. Olha só essas 4 coisas que aconteceram comigo depois que eu comecei a usar. Primeiro, minha rotina de alimentação parou de ser uma batalha. Aquela sensação de se esforçar o dia inteiro e terminar a noite abrindo a geladeira, que ninguém comenta, foi ficando pra trás. Segundo, aquela vontade de beliscar entre as refeições foi diminuindo. Aquela vontade de chegar em casa e atacar o armário, aquela fome que não deixa você nem 1 minuto, foi amenizando. Terceiro, meu intestino passou a ter um ritmo mais regular. Sabe aquela sensação de estufamento, de estar sempre parada, de desconforto no fim do dia? Foi diminuindo. E quarto, que é o último mas não menos importante: o Mounjarin Psyllium que traz na cápsula o Psyllium, uma fibra de origem vegetal que absorve água e forma um gel no estômago. É isso que ajuda na saciedade e na regularidade intestinal. É uma forma muito mais prática que ficar misturando fibra em pó no copo, porque você toma em cápsula, sem sabor, sem textura, sem bagunça, e leva na bolsa pra onde for. E ainda é livre de glúten, lactose e corantes artificiais. Olha só, se tu fosse comprar fibra em pó, medir, misturar e ainda lidar com aquela textura toda dia, ia dar muito mais trabalho e sair muito mais caro, ia gastar uma grana. E atenção, só quem ficou até o final do vídeo vai aproveitar uma super campanha de desconto. É só apertar o link aqui abaixo, ó, que vai aparecer aqui embaixo. Se aparecer pra ti, hein, porque o estoque acaba super rápido.",
  "_avisos": [
   "Transcrição do Whisper adiantada 0,3-1,8 s no vídeo inteiro (ex.: 'assim' 2,92 -> 3,96; 'ou assim' 4,04 -> 5,77; 'Você precisa' 6,30 -> 7,35): retemporizada por alinhamento forçado MMS_FA (out/v1012-ad04-alinhar.py + aplicar-alinhado.py) ANTES do 1º montar; original em transcricao-orig.json. Os tempos do gancho batem com os gestos (quadros 4/s): dedo direito erguido 1,5-3,25 ('assim, ó' 2,00-2,36), mão esquerda erguida 3,5-5,0 ('assim' 3,96-4,36), dedo direito erguido 5,5-7,0 ('ou assim' 5,77-6,27).",
-  "Itens do gancho (bruto): foto1 2,00-3,00, vídeo 3,00-4,80, foto3 4,80-7,30 (sai no corte antes de 'Você precisa'); manter curto com o gesto ainda erguido ([2,5-3,05] [4,45-4,85] [6,275-6,65]) para cada item durar ~1 s; o resto das pausas sai.",
+  "Itens do gancho (bruto): foto1 2,00-3,07, vídeo 3,07-4,87, foto3 4,87-6,67 (trocas 1 quadro antes de cada corte 3,083/4,883/6,683, pois o 1º render com troca 3,00/4,80 entrava ~2 quadros antes do corte sobre o gesto anterior); manter curto com o gesto ainda erguido ([2,5-3,05] [4,45-4,85] [6,275-6,65]) para cada item durar ~1 s (~0,85-0,95 s no final); o resto das pausas sai. Boxes centradas em y=40, ~1,15x as do le-0812-ad04 (foto1 828x553, vídeo 897x498, foto3 644x559): maiores tampariam a testa (rosto da Vanessa mais alto que o da Lorena).",
   "Item 2 = SEGUNDO vídeo dentro da ref ssstik.io_1796697068521 (o 1º é a imagem do homem no vaso, a mesma da Captura 233047): recorte crop 396:220:90:576 (só o desenho), inicio 3,0 s, sem som (na ref roda com a fala do apresentador por cima): mudoOk. Mesmo recorte do lo-0812-4/le-0812-ad04.",
   "REPETIÇÃO SUSPEITA 41,51-46,70 ('aquela vontade de ... Aquela vontade') e 68,43-71,45 ('psyllium, que ele traz na cápsula dele o psyllium') = anáfora/frase da copy, não regravação: mantidas.",
   "Produto mostrado pela criadora de ~66 s ('esse cara aqui, ó') até o fim (folha do bruto): sem B-roll (regra 4).",
@@ -14,36 +14,60 @@
  "estiloLegenda": "pop",
  "cortar": [],
  "manter": [
-  [2.5, 3.05],
-  [4.45, 4.85],
-  [6.275, 6.65]
+  [
+   2.5,
+   3.05
+  ],
+  [
+   4.45,
+   4.85
+  ],
+  [
+   6.275,
+   6.65
+  ]
  ],
  "split": [
   {
-   "de": 3.0,
-   "ate": 4.8,
+   "de": 3.07,
+   "ate": 4.87,
    "video": "public/projetos/v1012-ad04/ref-1796697068521.mp4",
    "inicio": 3.0,
    "crop": "396:220:90:576",
    "modo": "canto",
-   "box": [92, 40, 897, 498],
+   "box": [
+    92,
+    40,
+    897,
+    498
+   ],
    "mudoOk": true
   }
  ],
  "fotos": [
   {
    "de": 2.0,
-   "ate": 3.0,
+   "ate": 3.07,
    "img": "public/projetos/v1012-ad04/foto1-captura-233047.png",
    "modo": "canto",
-   "box": [126, 40, 828, 553]
+   "box": [
+    126,
+    40,
+    828,
+    553
+   ]
   },
   {
-   "de": 4.8,
-   "ate": 7.3,
+   "de": 4.87,
+   "ate": 6.67,
    "img": "public/projetos/v1012-ad04/foto3-captura-000002.png",
    "modo": "canto",
-   "box": [218, 40, 644, 559]
+   "box": [
+    218,
+    40,
+    644,
+    559
+   ]
   }
  ],
  "produto": [],
