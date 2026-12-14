@@ -8,10 +8,19 @@
   "Pausa muda de 4,25-7,32 s (ela pega o pote e vira de cabeça pra baixo, sem falar) é a demonstração pedida: manter [4,35, 6,20] (pega o pote, gira, fica de cabeça pra baixo); o resto (pote parado de cabeça pra baixo 6,2-7,3) sai como pausa.",
   "Transcrição realinhada por MMS_FA (out/le-1312-ad13-alinhar.py + aplicar-alinhado.py): o Whisper punha 'olha aí gente' em 4,22-8,47 (dentro da pausa muda); a voz é 7,37-8,27. Original em transcricao-orig.json, nenhuma palavra apagada.",
   "Pausas refeitas sem quadro de voz (out/le-1312-ad13-pausas.py; silencios-adiantar.json guardado).",
-  "Áudio do original: só a voz (sem música nem efeito; pausas a -47 dB); pico 0,0 dB em 20,52 s é a própria voz em 'maravilhosa' (fala alta perto do microfone), o montar-ads normaliza."
+  "Áudio do original: só a voz (sem música nem efeito; pausas a -47 dB); pico 0,0 dB em 20,52 s é a própria voz em 'maravilhosa' (fala alta perto do microfone), o montar-ads normaliza.",
+  "Seta em 22,15 s do bruto (início de 'Já clica'): o montar-ads punha em 'é maravilhosa' (20,27) porque a transcrição não tem ponto entre 'maravilhosa' e 'já'.",
+  "AVISO 'headline 1 linha no plano e 2 na ficha': a ficha é de outro AD (Rejuvex); a headline do roteiro certo 'Esse pote é hermético mesmo?' é 1 linha."
  ],
  "_pendenciasUsuario": [
-  {"tipo": "copy-nao-gravada", "pediu": "'Esse pote é hermético mesmo? Vamos testar. Enche de tempero, fecha... e vira de cabeça pra baixo. Olha, nada cai.' e 'essa vedação é uma maravilha'", "temos": "'Esses potes são herméticos mesmo? Vamos testar. Olha aí, gente, nada cai' e 'essa vedação, gente, é maravilhosa'; sem 'enche de tempero, fecha... e vira de cabeça pra baixo' (ela vira o pote em silêncio, sem encher na tela)", "fez": "editado com a fala gravada; a virada muda fica com close e o ✓ verde em 'nada cai'", "pergunta": "Serve assim ou ela regrava a parte 'enche de tempero, fecha e vira'? [serve] [regravar]", "bloqueia": false}
+  {
+   "tipo": "copy-nao-gravada",
+   "pediu": "'Esse pote é hermético mesmo? Vamos testar. Enche de tempero, fecha... e vira de cabeça pra baixo. Olha, nada cai.' e 'essa vedação é uma maravilha'",
+   "temos": "'Esses potes são herméticos mesmo? Vamos testar. Olha aí, gente, nada cai' e 'essa vedação, gente, é maravilhosa'; sem 'enche de tempero, fecha... e vira de cabeça pra baixo' (ela vira o pote em silêncio, sem encher na tela)",
+   "fez": "editado com a fala gravada; a virada muda fica com close e o ✓ verde em 'nada cai'",
+   "pergunta": "Serve assim ou ela regrava a parte 'enche de tempero, fecha e vira'? [serve] [regravar]",
+   "bloqueia": false
+  }
  ],
  "estiloLegenda": "vermelho",
  "legendaY": 620,
@@ -25,6 +34,10 @@
  },
  "cortar": [],
  "manter": [
-  [4.35, 6.2]
- ]
+  [
+   4.35,
+   6.2
+  ]
+ ],
+ "seta": 22.15
 }
