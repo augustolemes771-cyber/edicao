@@ -1,0 +1,30 @@
+{
+ "_roteiro": "Letícia: 13/12 AD 13 - Potes de vidro com tampa de bambu, teste da vedação (roteiro FISICO - LETICIA seção 13/12, entrada/lote1412/le-1312-roteiro.md; a ficha casou o Rejuvex AD 05 por engano). Demonstração falada: ela MOSTRA o pote o vídeo todo (sem B-roll). Headline do roteiro 'Esse pote é hermético mesmo?' do começo ao fim, no topo. EDITOR: close (zoom 1,4x) no momento de virar o pote e '✓' verde (PNG transparente) quando nada cai, os dois aplicados no bruto (out/le-1312-ad13-zoom.py; bruto-sem-zoom.mov guardado) porque o montar-ads não tem zoom nem PNG com alfa. Seta do CTA até o fim. Legenda: a ref @funcionalis_ não tem texto queimado (lida a 2 fps): padrão do lote (vermelho) em y 620, como ad07-11. 1,1x.",
+ "_copy": "Esses potes são herméticos mesmo? Vamos testar. Olha aí, gente, nada cai, o tempero fica sequinho e cheiroso por muito mais tempo. Tampa de bambu, pote de vidro e essa vedação, gente, é maravilhosa. Já clica para garantir o seu, porque da última vez esgotou rapidão.",
+ "_copyRoteiro": "Esse pote é hermético mesmo? Vamos testar. Enche de tempero, fecha... e vira de cabeça pra baixo. Olha, nada cai. O tempero fica sequinho e cheiroso por muito mais tempo. Tampa de bambu, pote de vidro, e essa vedação é uma maravilha. Já clica pra garantir o seu, porque da última vez esgotou rapidão.",
+ "_avisos": [
+  "Ficha errada (casou Rejuvex AD 05, 0,05): editado pelo roteiro FISICO - LETICIA, 13/12 AD 13 (entrada/lote1412/le-1312-roteiro.md), por ordem do principal.",
+  "Ela gravou com outra fala ('Esses potes são herméticos mesmo? ... Olha aí, gente, ... essa vedação, gente, é maravilhosa'): _copy = o que ela gravou (roteiro à risca: só pausa/tomada saem); _copyRoteiro guarda a copy do doc. Não gravou 'Enche de tempero, fecha... e vira de cabeça pra baixo' (e não enche o pote na tela: pega um pote já cheio e vira em silêncio).",
+  "Pausa muda de 4,25-7,32 s (ela pega o pote e vira de cabeça pra baixo, sem falar) é a demonstração pedida: manter [4,35, 6,20] (pega o pote, gira, fica de cabeça pra baixo); o resto (pote parado de cabeça pra baixo 6,2-7,3) sai como pausa.",
+  "Transcrição realinhada por MMS_FA (out/le-1312-ad13-alinhar.py + aplicar-alinhado.py): o Whisper punha 'olha aí gente' em 4,22-8,47 (dentro da pausa muda); a voz é 7,37-8,27. Original em transcricao-orig.json, nenhuma palavra apagada.",
+  "Pausas refeitas sem quadro de voz (out/le-1312-ad13-pausas.py; silencios-adiantar.json guardado).",
+  "Áudio do original: só a voz (sem música nem efeito; pausas a -47 dB); pico 0,0 dB em 20,52 s é a própria voz em 'maravilhosa' (fala alta perto do microfone), o montar-ads normaliza."
+ ],
+ "_pendenciasUsuario": [
+  {"tipo": "copy-nao-gravada", "pediu": "'Esse pote é hermético mesmo? Vamos testar. Enche de tempero, fecha... e vira de cabeça pra baixo. Olha, nada cai.' e 'essa vedação é uma maravilha'", "temos": "'Esses potes são herméticos mesmo? Vamos testar. Olha aí, gente, nada cai' e 'essa vedação, gente, é maravilhosa'; sem 'enche de tempero, fecha... e vira de cabeça pra baixo' (ela vira o pote em silêncio, sem encher na tela)", "fez": "editado com a fala gravada; a virada muda fica com close e o ✓ verde em 'nada cai'", "pergunta": "Serve assim ou ela regrava a parte 'enche de tempero, fecha e vira'? [serve] [regravar]", "bloqueia": false}
+ ],
+ "estiloLegenda": "vermelho",
+ "legendaY": 620,
+ "headline": {
+  "linhas": [
+   "Esse pote é hermético mesmo?"
+  ],
+  "de": 0,
+  "ate": 27.75,
+  "y": 330
+ },
+ "cortar": [],
+ "manter": [
+  [4.35, 6.2]
+ ]
+}
