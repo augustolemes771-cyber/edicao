@@ -1,0 +1,38 @@
+{
+ "_roteiro": "Vanessa: 08/12 AD 05 - Magnésio 3 em 1 (Covitta) (mostra o frasco a partir de 'esse daqui, ó' 53 s até o fim: sem B-roll); sem legenda, sem headline; partes em AZUL da copy (gancho '3 formas de magnésio...farmácia.' e os nomes Magnésio Quelato/Treonato/Dimalato) na voz IA (edge-tts pt-BR-FranciscaNeural, a mesma do v0812-ad04 e do lo-0712-1 com a mesma ref), misturada NO LUGAR: o gancho sobre o clipe calado que ela gravou no início (0-5,70 s, +5% de velocidade) e cada nome na pausa que ela deixou (src/projetos/v0812-ad05/ia.json e ia-bruto.json; out/v0812-ad05-ia.py); lista 1./2./3. à esquerda com MAGNÉSIO QUELATO(3), TREONATO(2), DIMALATO(1) entrando na fala da IA, como a captura da ref, do 'Opa' até ela pegar o frasco (out/v0812-ad05-lista.py sobre o final-base); seta até o fim",
+ "_copy": "3 formas de magnésio que toda mulher de mais de 30 precisa conhecer antes de ir à farmácia. Opa, vem comigo! Magnésio Quelato, nota 3. Contribui pro funcionamento muscular e neuromuscular. Mas sozinho ele não deu conta, e foi por isso que eu vivia frustrada: tomava magnésio solto e continuava acordando cansada mesmo dormindo 8 horas. Magnésio Treonato, nota 2. Auxilia no funcionamento do sistema nervoso, e dá aquela sensação de corpo mais no eixo. Magnésio Dimalato, top 1. Contribui pro metabolismo energético, reduzindo o cansaço e a fadiga. Foi o que mais pesou na minha rotina de quem vivia sem energia, sem ânimo pra nada. Só que comprar tudo isso separado, um quelato num pote, um treonato em outro, um dimalato em outro, sai caro. E você ainda vira um porta-comprimidos ambulante. Por isso eu peguei o Magnésio 3 em 1 aqui, da Covitta. Ele junta 3 formas de magnésio na mesma fórmula, essas 3 no mesmo frasco. Cada frasco tem 60 cápsulas. Tá saindo bem mais em conta comprar por aqui do que em farmácia. Pra não correr o risco de pegar um produto que não é o original, eu recomendo pegar da loja oficial aqui. Você clica no link aqui abaixo e cai direto na página do produto, com a ficha completa. Se o link tiver aparecendo aqui embaixo, deu sorte, viu? Ainda tem estoque, e o estoque voa todo dia. Clica e garante o seu antes que acabe.",
+ "semLegenda": true,
+ "headline": null,
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "cortar": [],
+ "manter": [[0.0, 5.75], [7.38, 8.87], [23.3, 24.88], [31.98, 33.6]],
+ "_avisos": [
+  "bruto.mov = bruto-orig.mov com a voz IA misturada no lugar (sem deslocamento). bruto-orig.mov guardado; transcricao-pre-ia.json = transcrição antes da voz IA; transcricao.json retranscrito do bruto novo ('de malato' juntado em 'Dimalato', 'Covita' -> 'Covitta').",
+  "Voz IA medida no bruto novo: gancho 0,05-5,29 s (ela começa 'Opa' em 5,70 s), Quelato 7,535-8,715, Treonato 23,45-24,73, Dimalato 32,13-33,45 (pausas medidas pela energia 7,30-8,95 / 22,90-25,28 / 31,70-33,88).",
+  "Ganho da voz IA -1,3 dB (a fala dela está em -19,8 LUFS; IA crua -18,5 LUFS). Medido no bruto novo: gancho -19,9, nomes -18,3/-19,0/-19,1 LUFS, ela -19,8 LUFS.",
+  "manter: gancho inteiro e cada nome IA (o corte de pausas comeu começo de nome IA no lo-0712-1).",
+  "Produto: ela MOSTRA o frasco do Magnésio 3 em 1 Covitta de 52,8 s até o fim (quadros 52,4-54,8 s e folha do bruto lidos): sem B-roll.",
+  "REPETIÇÃO SUSPEITA 47,33-49,08 s ('um treonato em outro, um dimalato em outro') = anáfora da copy, fica (whisper-janela confirmou uma tomada só).",
+  "Fim: o bruto termina em 'garante o seu...' (áudio acaba em 88,80 s); 'antes que acabe' da copy não foi gravado (copy-nao-gravada pequena, fica sem regravação).",
+  "Criadora gravou de jaleco branco, de frente para a câmera (em pé, não sentada)."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "Cria uma voz na IA que irá falar isso (partes em azul: gancho e os 3 nomes de magnésio)",
+   "temos": "sem ElevenLabs (sem créditos, regra 24/11)",
+   "fez": "voz neural grátis edge-tts pt-BR-FranciscaNeural (feminina), a mesma do v0812-ad04 e do lo-0712-1 (mesma ref); gancho 5% mais rápido para caber no clipe calado de 5,7 s que ela gravou",
+   "pergunta": "A voz IA feminina (Francisca) serve ou prefere outra? [manter Francisca] [trocar por voz masculina Antonio] [outra voz que você mandar]",
+   "bloqueia": false
+  },
+  {
+   "tipo": "copy-nao-gravada",
+   "pediu": "Clica e garante o seu antes que acabe.",
+   "temos": "a gravação termina em 'Então, clica aqui e já garante o seu...' (o arquivo acaba logo depois de 'seu')",
+   "fez": "final termina em 'garante o seu', com a seta até o fim",
+   "pergunta": "Pode ficar assim? [fica assim] [ela regrava o final]",
+   "bloqueia": false
+  }
+ ]
+}
