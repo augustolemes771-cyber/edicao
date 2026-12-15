@@ -7,7 +7,8 @@
   "'aparecer pra você. Se aparecer pra você, né?' (145-148 s) é da copy ('que vai aparecer... Se aparecer para você, hein'): mantida.",
   "Transcrição alinhada por alinhamento forçado MMS_FA (out/li-1012-01-alinhar.py + aplicar-alinhado.py); o Whisper estava adiantado até 4 s no 'você precisa'. Grafia: fogajos->fogachos, Shopping->Shop, Composto Meno, 'ó' falado em 107,6 s inserido. Original em transcricao-orig.json.",
   "Telas divididas: clipes dinâmicos emendados, pausas mudas de 2-4 s entre os 'assim' cortadas (reedição aprovada de lo-0812-1: 'muito lento no início'). Clipes mudos de propósito (mudoOk).",
-  "Mostra o produto (frasco conta-gotas rosa, 105 s em diante, inclusive na 1ª menção e no CTA): sem B-roll (regra 4)."
+  "Mostra o produto (frasco conta-gotas rosa, 105 s em diante, inclusive na 1ª menção e no CTA): sem B-roll (regra 4).",
+  "Saída do 3º clipe: ate 15,13 + manter até 15,15 e 'Você' em 19,05, para clipe, legenda 'ASSIM' e corte trocarem no mesmo quadro (o verificador achou 1 quadro sujo)."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "pop",
@@ -29,6 +30,10 @@
   [
    6.35,
    6.6
+  ],
+  [
+   15.05,
+   15.15
   ],
   [
    19.04,
@@ -99,24 +104,20 @@
    90.74
   ],
   [
-   101.1,
-   101.27
-  ],
-  [
-   109.24,
-   109.4
-  ],
-  [
-   145.36,
-   145.5
-  ],
-  [
    94.97,
    95.2
   ],
   [
    98.5,
    98.7
+  ],
+  [
+   101.1,
+   101.27
+  ],
+  [
+   109.24,
+   109.4
   ],
   [
    111.57,
@@ -137,6 +138,10 @@
   [
    135.5,
    135.6
+  ],
+  [
+   145.36,
+   145.5
   ],
   [
    146.8,
@@ -160,7 +165,7 @@
   },
   {
    "de": 12.5,
-   "ate": 15.07,
+   "ate": 15.13,
    "video": "public/projetos/li-1012-01/ref-split3-7678448184955342081.mp4",
    "inicio": 0,
    "mudoOk": true
