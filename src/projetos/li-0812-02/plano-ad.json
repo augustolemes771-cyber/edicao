@@ -1,0 +1,54 @@
+{
+ "_roteiro": "Lívia: 08/12 AD 02 - Complexo B da Always Fit (mostra o pote de ~101 s ao fim: sem B-roll); sem legenda, sem headline; partes em AZUL da copy (gancho e nomes Vitamina B6/B9/B7/B12) na voz IA (edge-tts pt-BR-FranciscaNeural, a mesma do fe-0812-ad02 e la-0812-ad02), misturada no bruto (out/li-0812-02-ia.py, ia.json, ia-bruto.json); lista 1./2./3./4. à esquerda com VITAMINA B6(3), B9(4), B7(2), B12(1) entrando na fala da IA (out/li-0812-02-lista.py sobre o final-base); seta até o fim",
+ "_copy": "Copy: 4 vitaminas que toda mulher que vive cansada precisa conhecer antes de comprar mais uma B12 de farmácia. Opa, vem comigo! Vitamina B6, nota 3. Contribuiu pro metabolismo de proteínas, carboidratos e gorduras e ajudou a imunidade. Mas sozinha ela não deu conta, e foi por isso que eu vivia frustrada: tomava vitamina solta e continuava acordando cansada mesmo dormindo 8 horas. Vitamina B9, nota 4. É o metilfolato, a forma ativa da B9. Ajuda na formação das células vermelhas do sangue e na síntese de aminoácidos, e deu aquela sensação de corpo mais no eixo. Vitamina B7, top 2. Atua na manutenção da pele, do cabelo e das mucosas. Foi a que fez eu sentir que meu corpo tava sendo cuidado por dentro, e não só por fora. Vitamina B12, top 1. É a metilcobalamina, a forma ativa da B12, a que o corpo consegue reconhecer e absorver. Contribui pro metabolismo energético reduzindo o cansaço e a fadiga. Foi a que mais pesou na minha rotina de quem vivia sem energia, sem ânimo pra nada. Só que comprar tudo isso separado, uma B6 num pote, B9 em outro, B12 em outro, sai mais de R$200 por mês. E você ainda vira um porta-comprimidos ambulante. Por isso eu peguei o Complexo B aqui, da Always Fit. Com apenas 1 cápsula por dia, ele junta todas as 8 vitaminas do complexo B no mesmo pote. A B9 e a B12 vêm na forma ativa. Cada pote tem 60 cápsulas e dura 2 meses. Tá saindo bem mais em conta comprar por aqui do que em farmácia. Pra não correr o risco de pegar um produto que não é o original, eu recomendo pegar da loja oficial aqui. Você clica no link aqui abaixo e cai direto na página do produto, com a ficha completa. Se o link tiver aparecendo aqui embaixo, deu sorte, viu? Ainda tem estoque, e o estoque voa todo dia. Clica e garante o seu antes que acabe.",
+ "_produtoFisico": true,
+ "semLegenda": true,
+ "headline": null,
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "cortar": [
+  [
+   95.98,
+   99.47
+  ]
+ ],
+ "manter": [
+  [
+   0.1,
+   6.1
+  ],
+  [
+   7.5,
+   8.95
+  ],
+  [
+   23.36,
+   24.66
+  ],
+  [
+   36.28,
+   37.68
+  ],
+  [
+   48.28,
+   49.6
+  ]
+ ],
+ "_avisos": [
+  "bruto.mov = bruto-orig.mov + 5,40 s antes do 'Opa', +1,07 s antes do 'Nota 3' e +0,40 s antes do 'Nota 4' de trechos calados DELA no próprio bruto (vai e volta, em movimento, nunca quadro parado): ela não deixou clipe calado para o gancho nem pausa para B6/B9.",
+  "O 'hummm' de boca fechada que ela faz com a mão no queixo (17,26-17,80 do bruto original) foi mudo: é onde entra a voz IA 'Vitamina B9'.",
+  "Tomada errada cortada: 95,98-99,47 (89,1-92,6 no original) 'Tá saindo bem mais em conta do que comprar...' parada e recomeçada; o Whisper do bruto novo a engoliu, palavras inseridas pela energia e whisper-janela.",
+  "Voz IA +2,2 dB com limitador: fala dela -16,2/-16,9 LUFS, TTS cru -18,9 LUFS (ebur128).",
+  "Repetições 'B12 em outro', 'complexo B' e 'aqui embaixo' são da copy."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "Cria uma voz na IA que irá falar isso (partes em azul)",
+   "temos": "sem ElevenLabs (regra do lote)",
+   "fez": "voz neural grátis edge-tts pt-BR-FranciscaNeural (feminina), a mesma usada nos ADs iguais da Vanessa/Lorena, no gancho e nos 4 nomes de vitamina",
+   "pergunta": "A voz IA feminina (Francisca) serve ou prefere outra? [manter Francisca] [trocar por voz masculina Antonio] [outra voz que você mandar]",
+   "bloqueia": false
+  }
+ ]
+}
