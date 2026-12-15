@@ -1,0 +1,14 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "ganho_db": 1.9,
+ "_clipes": "a Lívia quase não deixou clipe calado (só 0-0,5 s; 'Opa' em 0,93 s): gancho sobre 3 pausas caladas dela mesma no bruto do AD li-0812-05 (mesma camisa, óculos e cenário) + o 0-0,93 s deste bruto. Quadros a 30 fps.",
+ "clipes": [["li-0812-05", 1119, 1165], ["li-0812-05", 1807, 1832], ["li-0812-05", 2281, 2305]],
+ "_vaivem": "pausas curtas demais para o nome IA (0,28 / 0,40 / 0,90 s): trecho calado [a,b) da pausa vai e volta uma vez (movimento real, sem quadro parado nem câmera lenta)",
+ "vaivem": [[68, 75], [460, 468], [699, 707]],
+ "gancho": {"texto": "3 suplementos que toda pessoa precisa comprar para quem já passou dos 30.", "em": 0.07, "rate": "+8%"},
+ "itens": [
+  {"texto": "Psyllium.", "pausa_orig": [2.22, 2.53]},
+  {"texto": "Magnésio.", "pausa_orig": [15.2, 15.62]},
+  {"texto": "L-glutamina.", "pausa_orig": [23.22, 24.12]}
+ ]
+}

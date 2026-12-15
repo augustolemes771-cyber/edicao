@@ -1,0 +1,85 @@
+{
+ "_roteiro": "Lívia: 10/12 AD 04 - Mounjarin Psyllium (não mostra o produto: B-roll topo, tela dividida, na 1ª menção e do CTA ao fim); legenda formato da ref tiktok @compraslari 7658629602050411793 (estiloLegenda pop, como em fe-1012-ad04/v1012-ad04, mesmo roteiro); 3 itens flutuantes no topo, proporção original, NÃO tela dividida, nos 3 'assim' em que ela aponta pra cima, um emendado no outro, ~1 s cada: 1) Captura de tela 2026-12-07 233047.png, 2) o SEGUNDO vídeo da ref ssstik.io_1796697068521 (homem com nuvem verde, recortado só ele), 3) Captura de tela 2026-12-08 000002.png; seta laranja do CTA até o fim",
+ "_copy": "Só fica nesse vídeo se Se você tá assim assim ou assim Você precisa saber de uma coisa que a indústria quase nunca comenta. Tem uma fibra que está sendo muito falada na gringa, mas aqui no Brasil quase ninguém fala sobre ela. E o pior: tu pode estar tomando chá, comendo mamão tentando se segurar na força de vontade há meses, e o intestino continua travado do mesmo jeito. Olha só essas 4 coisas que aconteceram comigo depois que eu comecei a usar. Primeiro, minha rotina de alimentação parou de ser uma batalha. Aquela sensação de se esforçar o dia inteiro e terminar a noite abrindo a geladeira, que ninguém comenta, foi ficando pra trás. Segundo, aquela vontade de beliscar entre as refeições foi diminuindo. Aquela vontade de chegar em casa e atacar o armário, aquela fome que não deixa você nem 1 minuto, foi amenizando. Terceiro, meu intestino passou a ter um ritmo mais regular. Sabe aquela sensação de estufamento, de estar sempre parada, de desconforto no fim do dia? Foi diminuindo. E quarto, que é o último mas não menos importante: o Mounjarin Psyllium que traz na cápsula o Psyllium, uma fibra de origem vegetal que absorve água e forma um gel no estômago. É isso que ajuda na saciedade e na regularidade intestinal. É uma forma muito mais prática que ficar misturando fibra em pó no copo, porque você toma em cápsula, sem sabor, sem textura, sem bagunça, e leva na bolsa pra onde for. E ainda é livre de glúten, lactose e corantes artificiais. Olha só, se tu fosse comprar fibra em pó, medir, misturar e ainda lidar com aquela textura toda dia, ia dar muito mais trabalho e sair muito mais caro, ia gastar uma grana. E atenção, só quem ficou até o final do vídeo vai aproveitar uma super campanha de desconto. É só apertar o link aqui abaixo, ó, que vai aparecer aqui embaixo. Se aparecer pra ti, hein, porque o estoque acaba super rápido.",
+ "_produtoFisico": true,
+ "_avisos": [
+  "Tomada errada: 'É uma forma muito mais prática, que...' (89,11-91,40 s do bruto) parada e recomeçada em 91,90 ('é uma forma muito mais prática do que ficar misturando'): fica a última.",
+  "REPETIÇÃO SUSPEITA 48,30-54,18 ('aquela vontade de beliscar / Aquela vontade de chegar') e 123,90-127,94 ('link aqui embaixo, ó, que vai aparecer pra você aqui embaixo') = frases da copy, gravadas uma vez só (whisper-janela 48,6-53,4 e 123-127,3): mantidas.",
+  "Transcrição retemporizada por alinhamento forçado MMS_FA (out/li-1012-04-alinhar.py + aplicar-alinhado.py) antes do 1º montar; original em transcricao-orig.json.",
+  "Item 2 = SEGUNDO vídeo da ref ssstik.io_1796697068521 (mesmo recorte dos modelos: crop 396:220:90:576, inicio 3,0 s), sem som (na ref roda sob a fala do apresentador): mudoOk.",
+  "Gesto pelos quadros 10/s do bruto: dedo erguido à esquerda 1,8-3,1 ('você tá assim' 2,04-3,45), mão apontando à direita 3,3-4,6 ('assim' 3,85-4,78), dedo à esquerda 4,8-5,5 ('ou assim' 5,20-5,86)."
+ ],
+ "_pendenciasUsuario": [],
+ "headline": null,
+ "estiloLegenda": "pop",
+ "cortar": [
+  [
+   89.1,
+   91.88
+  ]
+ ],
+ "manter": [
+  [
+   0.09,
+   0.4
+  ]
+ ],
+ "split": [
+  {
+   "de": 3.44,
+   "ate": 4.84,
+   "video": "public/projetos/li-1012-04/ref-1796697068521.mp4",
+   "inicio": 3.0,
+   "crop": "396:220:90:576",
+   "modo": "canto",
+   "box": [
+    33,
+    70,
+    1014,
+    563
+   ],
+   "mudoOk": true
+  }
+ ],
+ "fotos": [
+  {
+   "de": 2.2,
+   "ate": 3.44,
+   "img": "public/projetos/li-1012-04/foto1-captura-233047.png",
+   "modo": "canto",
+   "box": [
+    72,
+    50,
+    936,
+    625
+   ]
+  },
+  {
+   "de": 4.84,
+   "ate": 6.62,
+   "img": "public/projetos/li-1012-04/foto3-captura-000002.png",
+   "modo": "canto",
+   "box": [
+    176,
+    50,
+    728,
+    632
+   ]
+  }
+ ],
+ "produto": [
+  {
+   "de": 76.34,
+   "ate": 84.45,
+   "img": "public/projetos/li-1012-04/mounjarin-psyllium.webp",
+   "modo": "topo"
+  },
+  {
+   "de": 123.12,
+   "ate": 132.86,
+   "img": "public/projetos/li-1012-04/mounjarin-psyllium.webp",
+   "modo": "topo"
+  }
+ ],
+ "sons": []
+}
