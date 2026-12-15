@@ -1,0 +1,9 @@
+{"voz": "pt-BR-FranciscaNeural", "ganho_db": 1.0, "ambiente": [39.36, 40.1],
+ "_": "quadros do bruto-orig (30 fps); partes = [de, ate, fusao com a parte anterior], de > ate = de trás para a frente; sai/volta = quadro em que o original para/recomeça; folga = pausa do original encostada no vão",
+ "gancho": {"texto": "4 suplementos que toda mulher com queda de cabelo precisa conhecer antes de comprar mais uma ampola.", "rate": "+15%", "sai": 0, "volta": 0, "folga_depois": 0.6,
+   "partes": [[1181,1203,0],[1201,1180,0],[1182,1203,0],[2599,2619,0],[2617,2598,0],[2600,2619,0],[2617,2598,0]]},
+ "itens": [
+  {"texto": "Biotina.", "rate": "+15%", "sai": 62, "volta": 64, "partes": [[62,64,0],[63,53,0],[54,64,0]]},
+  {"texto": "Zinco.", "rate": "+15%", "sai": 393, "volta": 410, "partes": [[393,410,0]]},
+  {"texto": "Ferro.", "rate": "", "arquivo": "public/projetos/la-0812-ad01/tts/item2.mp3", "sai": 684, "volta": 700, "partes": [[684,700,0]]},
+  {"texto": "Cisteína.", "rate": "+15%", "sai": 923, "volta": 936, "partes": [[923,931,0],[930,923,0],[924,936,0]]}]}

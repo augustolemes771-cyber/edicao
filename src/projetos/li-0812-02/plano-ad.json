@@ -22,7 +22,7 @@
    8.95
   ],
   [
-   23.36,
+   23.1,
    24.66
   ],
   [
@@ -30,8 +30,24 @@
    37.68
   ],
   [
+   43.04,
+   43.3
+  ],
+  [
    48.28,
    49.6
+  ],
+  [
+   61.73,
+   62.0
+  ],
+  [
+   65.75,
+   66.0
+  ],
+  [
+   116.03,
+   116.3
   ]
  ],
  "_avisos": [
@@ -39,7 +55,8 @@
   "O 'hummm' de boca fechada que ela faz com a mão no queixo (17,26-17,80 do bruto original) foi mudo: é onde entra a voz IA 'Vitamina B9'.",
   "Tomada errada cortada: 95,98-99,47 (89,1-92,6 no original) 'Tá saindo bem mais em conta do que comprar...' parada e recomeçada; o Whisper do bruto novo a engoliu, palavras inseridas pela energia e whisper-janela.",
   "Voz IA +2,2 dB com limitador: fala dela -16,2/-16,9 LUFS, TTS cru -18,9 LUFS (ebur128).",
-  "Repetições 'B12 em outro', 'complexo B' e 'aqui embaixo' são da copy."
+  "Repetições 'B12 em outro', 'complexo B' e 'aqui embaixo' são da copy.",
+  "manter extra: /s/ final de 'horas' (23,10-23,28), /f/ de 'Foi' (43,06 e 61,76), 'sem ânimo' (65,78) e 'Se' (116,06), medidos em >4,5 kHz."
  ],
  "_pendenciasUsuario": [
   {
@@ -48,6 +65,14 @@
    "temos": "sem ElevenLabs (regra do lote)",
    "fez": "voz neural grátis edge-tts pt-BR-FranciscaNeural (feminina), a mesma usada nos ADs iguais da Vanessa/Lorena, no gancho e nos 4 nomes de vitamina",
    "pergunta": "A voz IA feminina (Francisca) serve ou prefere outra? [manter Francisca] [trocar por voz masculina Antonio] [outra voz que você mandar]",
+   "bloqueia": false
+  },
+  {
+   "tipo": "musica",
+   "pediu": "produto físico: nome da música no arquivo (regra 13)",
+   "temos": "nem o roteiro nem a ref indicam música",
+   "fez": "vídeo sem música; nome do arquivo sem música",
+   "pergunta": "Qual música usar ao postar? [você informa o nome] [deixar sem]",
    "bloqueia": false
   }
  ]
