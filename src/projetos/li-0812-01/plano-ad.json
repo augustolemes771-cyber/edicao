@@ -1,0 +1,56 @@
+{
+ "_roteiro": "Lívia: 08/12 AD 01 - Fit Hair (Always Fit) (NÃO mostra o produto: B-roll do pote SEM FUNDO sobreposto pelo out/li-0812-01-lista.py); sem legenda, sem headline; partes em AZUL da copy (gancho '4 suplementos...ampola.' e os nomes Biotina/Zinco/Ferro/Cisteína) na voz IA (edge-tts pt-BR-FranciscaNeural), misturada no bruto novo (src/projetos/li-0812-01/ia.json, ia-bruto.json; out/li-0812-01-ia.py); lista 1./2./3./4. à esquerda com BIOTINA(3), ZINCO(4), FERRO(2), CISTEÍNA(1) entrando na fala da IA (lista.json); pote em 'Por isso eu peguei o Fit Hair' até 'alta absorção' e de 'eu recomendo pegar na loja oficial' até o fim; seta até o fim",
+ "_copy": "Copy: 4 suplementos que toda mulher com queda de cabelo precisa conhecer antes de comprar mais uma ampola. Opa, vem comigo! Biotina, nota 3. Colaborou para o aspecto dos meus fios e das minhas unhas, mas sozinha ela não deu conta, e foi por isso que eu vivia frustrada, tomando biotina e vendo o cabelo no ralo do mesmo jeito. Zinco, nota 4. Contribuiu para manter os fios e as unhas mais resistentes e deu aquela sensação de que o cabelo parou de ficar tão quebradiço. Ferro, top 2. Auxiliou no transporte de oxigênio até a raiz e ajudou a tirar aquela sensação de cansaço que vinha junto com a queda. Cisteína, top 1. Esse é o aminoácido que forma o cabelo, a matéria-prima do fio. Colaborou para a estrutura da queratina, e o cabelo ficou com mais corpo e mais bonito. Só que tu comprar tudo isso separado, ferro num pote, zinco em outro, cisteína em outro e B12 metilada em outro, sai mais de R$200 por mês. Por isso eu peguei o Fit Hair aqui, da Always Fit. Com apenas 1 cápsula por dia, ele junta ferro, zinco, cobre, selênio, cisteína, biotina, B12 metilada (a forma ativa), vitamina C, vitamina E e o complexo B inteiro. Os minerais vêm na forma de bisglicinato, que é quelada, de alta absorção. Tá saindo bem mais em conta comprar por aqui do que em farmácia. Pra não correr o risco de pegar um produto que não é o original, eu recomendo pegar da loja oficial aqui. Se tiver aparecendo o link aqui embaixo, é porque ainda tem estoque, então clica e leva antes que acabe.",
+ "_produtoFisico": true,
+ "semLegenda": true,
+ "headline": null,
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "cortar": [],
+ "manter": [
+  [
+   0.0,
+   5.12
+  ],
+  [
+   6.8,
+   7.5
+  ],
+  [
+   18.46,
+   19.05
+  ],
+  [
+   28.18,
+   28.72
+  ],
+  [
+   36.24,
+   36.96
+  ]
+ ],
+ "_avisos": [
+  "bruto.mov = bruto-orig.mov + trechos calados dela (boca fechada, mesmo vídeo, vai e volta, velocidade normal, som ambiente por baixo): +4,700 s no gancho (orig 39,37-40,10 e 86,63-87,30), +0,667 s antes de 'Nota 3' (orig 1,77-2,13), +0,467 s antes de 'Top 1' (orig 30,77-31,20); Zinco e Ferro cabem na pausa gravada. Conversão: orig 0-2,07 = +4,700; 2,13-30,77 = +5,367; 31,20-fim = +5,833. Arquivos do bruto antigo em src/projetos/li-0812-01/pre-ia e transcricao-pre-ia.json.",
+  "Voz IA no bruto novo: gancho 0,10-5,04 s, Biotina 6,84-7,42, Zinco 18,51-18,99, Ferro 28,22-28,64 (tomada corrigida do la-0812-ad01, com /f/ reforçado), Cisteína 36,28-36,88. Ganho +1 dB: IA -17,9 LUFS, fala dela -17,0 LUFS.",
+  "transcricao.json = Whisper do bruto antigo deslocado + palavras da IA, tempos por alinhamento forçado MMS_FA (out/li-0812-01-alinhar.py); transcricao-orig.json tem o mesmo texto. Grafia: 'sistema' -> 'cisteína', 'formativa' -> 'forma ativa'.",
+  "REPETIÇÃO SUSPEITA 33,84-38,53 ('o cabelo, a matéria-prima... e o cabelo') e 46,83-48,32 ('em outro e B12 metilado em outro') do bruto antigo = frases da copy, não tomadas."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "Cria uma voz na IA que irá falar isso (partes em azul)",
+   "temos": "sem ElevenLabs (sem créditos, regra 24/11)",
+   "fez": "voz neural grátis edge-tts pt-BR-FranciscaNeural (feminina), a mesma dos ADs iguais das outras criadoras, no gancho e nos 4 nomes; 15% mais rápida no gancho e em 3 nomes",
+   "pergunta": "A voz IA feminina (Francisca) serve ou prefere outra? [manter Francisca] [trocar por voz masculina Antonio] [outra voz que você mandar]",
+   "bloqueia": false
+  },
+  {
+   "tipo": "desvio-ref",
+   "pediu": "gancho na voz IA sobre a criadora calada (ref: mão no queixo)",
+   "temos": "a Lívia gravou só 0,6 s calada antes do 'Opa'",
+   "fez": "4,7 s de trechos calados dela no próprio vídeo (39,4-40,1 s e 86,6-87,3 s do bruto), em vai e volta, sem quadro parado",
+   "pergunta": "Serve assim ou prefere pedir para a Lívia gravar 5 s calada? [manter] [pedir regravação]",
+   "bloqueia": false
+  }
+ ]
+}
