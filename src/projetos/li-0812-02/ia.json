@@ -1,0 +1,10 @@
+{"voz": "pt-BR-FranciscaNeural", "ganho_db": 2.2, "rate_gancho": "+12%",
+ "_insercoes": "a Lívia NÃO deixou clipe calado para o gancho nem pausa para B6/B9. Inserções = trechos calados (boca fechada) dela no próprio bruto, em vai e volta, sempre em movimento; tempos em s do bruto-orig",
+ "insercoes": [
+  {"em": 0.0, "clipes": [[118.40,118.93],[118.93,118.40],[70.93,71.27],[71.27,70.93],[70.93,71.73],[71.73,70.93],[29.40,30.43],[30.43,29.40]]},
+  {"em": 2.10, "clipes": [[41.97,41.43],[41.43,41.97]]},
+  {"em": 17.60, "clipes": [[17.60,17.40],[17.40,17.60]]}],
+ "mudo_orig": [[17.26, 17.80]],
+ "gancho": {"texto": "4 vitaminas que toda mulher que vive cansada precisa conhecer antes de comprar mais uma B12 de farmácia.", "em_novo": 0.12},
+ "itens": [{"texto": "Vitamina B6.", "pausa_orig": [2.099, 2.47]}, {"texto": "Vitamina B9.", "pausa_orig": [16.84, 17.81]},
+           {"texto": "Vitamina B7.", "pausa_orig": [29.32, 30.86]}, {"texto": "Vitamina B12.", "pausa_orig": [41.40, 42.77]}]}
