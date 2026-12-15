@@ -7,7 +7,8 @@
   "REPETIÇÃO SUSPEITA 48,30-54,18 ('aquela vontade de beliscar / Aquela vontade de chegar') e 123,90-127,94 ('link aqui embaixo, ó, que vai aparecer pra você aqui embaixo') = frases da copy, gravadas uma vez só (whisper-janela 48,6-53,4 e 123-127,3): mantidas.",
   "Transcrição retemporizada por alinhamento forçado MMS_FA (out/li-1012-04-alinhar.py + aplicar-alinhado.py) antes do 1º montar; original em transcricao-orig.json.",
   "Item 2 = SEGUNDO vídeo da ref ssstik.io_1796697068521 (mesmo recorte dos modelos: crop 396:220:90:576, inicio 3,0 s), sem som (na ref roda sob a fala do apresentador): mudoOk.",
-  "Gesto pelos quadros 10/s do bruto: dedo erguido à esquerda 1,8-3,1 ('você tá assim' 2,04-3,45), mão apontando à direita 3,3-4,6 ('assim' 3,85-4,78), dedo à esquerda 4,8-5,5 ('ou assim' 5,20-5,86)."
+  "Gesto pelos quadros 10/s do bruto: dedo erguido à esquerda 1,8-3,1 ('você tá assim' 2,04-3,45), mão apontando à direita 3,3-4,6 ('assim' 3,85-4,78), dedo à esquerda 4,8-5,5 ('ou assim' 5,20-5,86).",
+  "Bordas dos 44 cortes medidas (80-400, 150-1500 e >4500 Hz, out/li-1012-04-bordas.py): protegidos com manter o /s/ final de 'trás' e 'artificiais', o /f/ de 'foi amenizando' e 'Foi diminuindo', o /k/ de 'que' (45,04 e 125,26) e o /s/ de 'Se aparecer'. O resto dentro dos cortes é respiração (sem vozeado)."
  ],
  "_pendenciasUsuario": [],
  "headline": null,
@@ -22,6 +23,38 @@
   [
    0.09,
    0.4
+  ],
+  [
+   30.1,
+   30.28
+  ],
+  [
+   45.0,
+   45.15
+  ],
+  [
+   47.4,
+   47.73
+  ],
+  [
+   59.83,
+   60.0
+  ],
+  [
+   71.46,
+   71.7
+  ],
+  [
+   106.5,
+   106.76
+  ],
+  [
+   125.22,
+   125.35
+  ],
+  [
+   127.32,
+   127.5
   ]
  ],
  "split": [

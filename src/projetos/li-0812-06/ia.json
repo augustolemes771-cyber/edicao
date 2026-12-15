@@ -6,6 +6,7 @@
  "_vaivem": "pausas curtas demais para o nome IA (0,28 / 0,40 / 0,90 s): trecho calado [a,b) da pausa vai e volta uma vez (movimento real, sem quadro parado nem câmera lenta)",
  "vaivem": [[68, 75], [460, 468], [699, 707]],
  "gancho": {"texto": "3 suplementos que toda pessoa precisa comprar para quem já passou dos 30.", "em": 0.07, "rate": "+8%"},
+ "_ganho_itens": "nomes isolados mediam 1,5-2,5 LU acima do gancho com 1,9 dB", "ganho_itens_db": 0.0,
  "itens": [
   {"texto": "Psyllium.", "pausa_orig": [2.22, 2.53]},
   {"texto": "Magnésio.", "pausa_orig": [15.2, 15.62]},
