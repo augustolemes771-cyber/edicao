@@ -1,13 +1,124 @@
 {
  "_roteiro": "Lívia: 10/12 AD 02 - Magnésio Active 7 (Revita) (NÃO mostra o produto: B-roll em TELA DIVIDIDA modo topo, foto magnesio-active7.jpg, na frase 'o magnésio active reúne sete formas de magnésio numa fórmula só' e do CTA 'É só apertar o link' ao fim); legenda formato da ref tiktok @compraslari 7658629602050411793 = estiloLegenda pop (como fe-1012-ad02 e v1012-ad02, mesmo roteiro); 3 fotos (Capturas 223158, 223245, 223217, na ordem do roteiro) na proporção original, modo canto centralizado na parte de cima (NÃO é tela dividida), nos 3 'assim' em que ela aponta pra cima, encadeadas, sem pausa muda; seta laranja do CTA até o fim; sem headline; sem música",
  "_copy": "Só fica nesse vídeo se Se você tá assim assim ou assim Você precisa saber da polêmica que a indústria prefere esconder. Tem uma fórmula de magnésio explodindo na gringa, mas aqui no Brasil quase ninguém fala sobre ela. Olha só essas 4 coisas que aconteceram comigo depois que eu comecei a usar. Primeiro, minha rotina começou a render diferente, tipo se o meu corpo tivesse subido de nível. Aquele cansaço que bate no meio da tarde e ninguém fala, foi ficando pra trás. Segundo, a sensação de fadiga no fim do dia foi diminuindo. Aquele corpo pesado que chega do nada, no trabalho, no trânsito, na hora de fazer o que precisa? Foi amenizando. Terceiro, minha disposição passou a aparecer de forma mais natural, meus músculos passaram a responder melhor ao esforço do dia a dia e até a cabeça foi ficando mais leve. Sabe aquele peso, aquele desânimo do nada? Foi diminuindo. E quarto, que é o último mas não menos importante: o Magnésio Active reúne 7 formas de magnésio numa fórmula só: dimalato, bisglicinato, citrato, taurato, treonato, quelato e óxido. É uma suplementação muito mais completa que um magnésio comum, com uma fórmula pensada pra ter alta absorção. E ainda tem o magnésio que contribui pro metabolismo energético, pro funcionamento do sistema nervoso e pra manutenção dos ossos e dentes. Ou seja, um apoio da cabeça aos pés. Olha só, se você fosse comprar cada forma de magnésio separada, dimalato, bisglicinato, citrato, taurato, treonato e quelato, ia sair bem mais caro. Eu não pago isso nunca. Eu sempre compro aqui na loja oficial. E atenção, só quem ficou até o final do vídeo vai aproveitar uma super campanha de desconto. É só apertar o link aqui abaixo, ó, que vai aparecer aqui embaixo. Se aparecer para você, hein, porque o estoque acaba super rápido.",
- "_avisos": [],
+ "_avisos": [
+  "O Whisper do bruto alucinou 66,3-93,5 s ('O magnésio, o magnésio... O magnésio que contribui' 3x). Fala real, medida com whisper-janela (64-72, 69-78, 77-85, 83-92, 90-100) e igual ao literal.json: 'Sabe aquele peso, aquele desânimo do nada? Foi diminuindo. E quarto, que é o último, mas não menos importante, o magnésio active reúne sete formas de magnésio numa fórmula só. Dimalato, bisglicinato, citrato, taurato, treonato, quelato e óxido. É uma suplementação muito mais completa que o magnésio comum, com uma fórmula pensada para ter alta absorção. E ainda tem o magnésio que contribui para o'. Trecho refeito no transcricao.json (palavras marcadas _inserida); o original do Whisper está em transcricao-orig.json.",
+  "Transcrição inteira retemporizada por alinhamento forçado MMS_FA (out/li-1012-02-alinhar.py + aplicar-alinhado.py): o Whisper adiantava até 3 s ('Você precisa saber', 'Segundo').",
+  "REPETIÇÕES SUSPEITAS 86,24-92,78 ('o magnésio comum' / 'E ainda tem o magnésio') e 130,01-132,74 ('aqui embaixo, ó, que vai aparecer aqui embaixo') são a própria copy; nenhuma tomada errada no bruto.",
+  "manter pela energia (80-400 / 150-1500 / >4,5 kHz, blocos de 20 ms; out/li-1012-02-bordas.py): ataques de /s/ /f/ /v/ e fins de palavra que o corte de pausas comia.",
+  "Ela fala a mais que a copy 'É só você clicar. Aproveite.' e troca 'cabeça' por 'minha cabecinha', 'bate' por 'baixa' (grafia do Whisper), 'mais natural' por 'natural': fica como gravado."
+ ],
  "_pendenciasUsuario": [],
  "_produtoFisico": true,
  "headline": null,
  "estiloLegenda": "pop",
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   0.03,
+   0.26
+  ],
+  [
+   10.17,
+   10.34
+  ],
+  [
+   11.19,
+   11.32
+  ],
+  [
+   18.72,
+   18.9
+  ],
+  [
+   26.4,
+   26.52
+  ],
+  [
+   27.27,
+   27.36
+  ],
+  [
+   31.28,
+   31.42
+  ],
+  [
+   36.18,
+   36.27
+  ],
+  [
+   39.1,
+   39.26
+  ],
+  [
+   40.34,
+   40.58
+  ],
+  [
+   42.29,
+   42.62
+  ],
+  [
+   53.21,
+   53.4
+  ],
+  [
+   66.45,
+   66.52
+  ],
+  [
+   68.85,
+   68.99
+  ],
+  [
+   75.95,
+   76.25
+  ],
+  [
+   93.09,
+   93.22
+  ],
+  [
+   100.18,
+   100.35
+  ],
+  [
+   100.98,
+   101.15
+  ],
+  [
+   106.48,
+   106.66
+  ],
+  [
+   110.12,
+   110.25
+  ],
+  [
+   111.0,
+   111.18
+  ],
+  [
+   112.82,
+   113.12
+  ],
+  [
+   114.69,
+   114.81
+  ],
+  [
+   120.89,
+   121.02
+  ],
+  [
+   125.39,
+   125.48
+  ],
+  [
+   136.13,
+   136.26
+  ]
+ ],
  "split": [],
  "fotos": [
   {
