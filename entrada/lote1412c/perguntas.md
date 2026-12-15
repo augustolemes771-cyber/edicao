@@ -1,0 +1,4 @@
+# Pendências para o usuário — lote 1412c
+
+- **Letícia 13 12 ad 12 IMG_9935** (le-1312-ad12) [outro (tipo fora da lista)] PERGUNTA: musicas-nao-baixadas: 'Self Aware' não baixou; usa o som da ref @lumaburle (aviso, não bloqueia)
+- **Letícia 13 12 ad 13** (le-1312-ad13) [copy-nao-gravada] pediu: 'Esse pote é hermético mesmo? Vamos testar. Enche de tempero, fecha... e vira de cabeça pra baixo. Olha, nada cai.' e 'essa vedação é uma maravilha'; temos: 'Esses potes são herméticos mesmo? Vamos testar. Olha aí, gente, nada cai' e 'essa vedação, gente, é maravilhosa'; sem 'enche de tempero, fecha... e vira de cabeça pra baixo' (ela vira o pote em silêncio, sem encher na tela); fez: editado com a fala gravada; a virada muda fica com close e o ✓ verde em 'nada cai'; PERGUNTA: Serve assim ou ela regrava a parte 'enche de tempero, fecha e vira'? [serve] [regravar]

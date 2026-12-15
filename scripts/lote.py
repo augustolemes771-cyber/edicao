@@ -478,6 +478,25 @@ def nome_final(cr, rel):
     return f'{CRIADORAS[cr][1]} {base}'
 
 
+# Trello jVr48Aps (15/12/2026): produto FÍSICO sai SEM música; o nome da música sugerida vai no fim do nome do arquivo
+# ("<Criadora> <data> <ad> - <música>"). No plano-ad.json: "_produtoFisico": true e "_musica": "Nome - Artista".
+def planos_de(itens):
+    out = []
+    for p, _ in itens:
+        try: out.append(json.load(open(f'src/projetos/{p}/plano-ad.json', encoding='utf8')))
+        except (OSError, ValueError): pass
+    return out
+
+
+def musica_no_nome(nome, itens):
+    """-> (nome com a música, é produto físico, música)"""
+    pl = planos_de(itens)
+    fisico = any(x.get('_produtoFisico') for x in pl)
+    mus = next((str(x['_musica']) for x in pl if x.get('_musica')), '')
+    mus = re.sub(r'\s+', ' ', re.sub(r'[<>:"/\\|?*\x00-\x1f]', ' ', mus)).strip(' .')[:80]
+    return (f'{nome} - {mus}' if fisico and mus else nome), fisico, mus
+
+
 def grupos():
     """Partes (-1, -2, b) do mesmo AD vão juntas, com o final do projeto da última parte."""
     gs = {}
@@ -599,10 +618,12 @@ def entregar():
         cr = itens[0][1].split('/')[0]
         final = next((f'out/{q}-final.mp4' for q in [chave] + [p for p, _ in reversed(itens)] if os.path.exists(f'out/{q}-final.mp4')), None)
         nome = re.sub(r'\s*-\s*\d$', '', nome_final(cr, itens[0][1]))
+        nome, fisico, mus = musica_no_nome(nome, itens)
         origs = [os.path.join(ORIGEM, rel) for _, rel in itens]
         dest = pasta_final(cr, nome, criar=False)
         print(f'{chave:16} -> {dest}')
         for y in pend.get(chave, []): print(f"   PENDÊNCIA [{y.get('tipo')}]: {y.get('pergunta') or y.get('fez') or ''}"[:220])
+        if fisico and not mus: print('   AVISO: produto físico sem "_musica" no plano: o nome da música não vai no arquivo')
         if not final: print('   FALTA o final'); continue
         falta = [o for o in origs if not os.path.exists(o)]
         alvo = os.path.join(dest, nome + '.mp4')
