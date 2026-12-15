@@ -6,7 +6,9 @@
   "Transcrição inteira retemporizada por alinhamento forçado MMS_FA (out/li-1012-02-alinhar.py + aplicar-alinhado.py): o Whisper adiantava até 3 s ('Você precisa saber', 'Segundo').",
   "REPETIÇÕES SUSPEITAS 86,24-92,78 ('o magnésio comum' / 'E ainda tem o magnésio') e 130,01-132,74 ('aqui embaixo, ó, que vai aparecer aqui embaixo') são a própria copy; nenhuma tomada errada no bruto.",
   "manter pela energia (80-400 / 150-1500 / >4,5 kHz, blocos de 20 ms; out/li-1012-02-bordas.py): ataques de /s/ /f/ /v/ e fins de palavra que o corte de pausas comia.",
-  "Ela fala a mais que a copy 'É só você clicar. Aproveite.' e troca 'cabeça' por 'minha cabecinha', 'bate' por 'baixa' (grafia do Whisper), 'mais natural' por 'natural': fica como gravado."
+  "Ela fala a mais que a copy 'É só você clicar. Aproveite.' e troca 'cabeça' por 'minha cabecinha', 'bate' por 'baixa' (grafia do Whisper), 'mais natural' por 'natural': fica como gravado.",
+  "produto.de do CTA em 129,36 (início do grupo de legenda 'É'): em 129,30 a legenda 'DESCONTO' sobrava 1-2 quadros sobre a boca na entrada da tela dividida.",
+  "REPROVA transcricao-editada ('magnesio','contribui') é ALARME FALSO: a contagem do transcricao-orig.json é inflada pela alucinação do Whisper (repetições que ela não fala). legenda-sincronia 6,0-9,5 s: a legenda segue a energia do bruto ('pre' 10,92, /s/ de 'saber' 11,64, /p/ de 'polêmica' 12,36); o Whisper do final adianta. Pedir verificador para aceito_por_principal."
  ],
  "_pendenciasUsuario": [],
  "_produtoFisico": true,
@@ -169,7 +171,7 @@
    "modo": "topo"
   },
   {
-   "de": 129.3,
+   "de": 129.36,
    "ate": 140.4,
    "img": "public/projetos/li-1012-02/magnesio-active7.jpg",
    "modo": "topo"
