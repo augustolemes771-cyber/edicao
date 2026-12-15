@@ -21,19 +21,36 @@
    19.05
   ],
   [
+   26.7,
+   26.86
+  ],
+  [
    28.18,
    28.72
   ],
   [
    36.24,
    36.96
+  ],
+  [
+   50.6,
+   50.76
+  ],
+  [
+   59.24,
+   59.4
+  ],
+  [
+   67.71,
+   67.9
   ]
  ],
  "_avisos": [
   "bruto.mov = bruto-orig.mov + trechos calados dela (boca fechada, mesmo vídeo, vai e volta, velocidade normal, som ambiente por baixo): +4,700 s no gancho (orig 39,37-40,10 e 86,63-87,30), +0,667 s antes de 'Nota 3' (orig 1,77-2,13), +0,467 s antes de 'Top 1' (orig 30,77-31,20); Zinco e Ferro cabem na pausa gravada. Conversão: orig 0-2,07 = +4,700; 2,13-30,77 = +5,367; 31,20-fim = +5,833. Arquivos do bruto antigo em src/projetos/li-0812-01/pre-ia e transcricao-pre-ia.json.",
   "Voz IA no bruto novo: gancho 0,10-5,04 s, Biotina 6,84-7,42, Zinco 18,51-18,99, Ferro 28,22-28,64 (tomada corrigida do la-0812-ad01, com /f/ reforçado), Cisteína 36,28-36,88. Ganho +1 dB: IA -17,9 LUFS, fala dela -17,0 LUFS.",
   "transcricao.json = Whisper do bruto antigo deslocado + palavras da IA, tempos por alinhamento forçado MMS_FA (out/li-0812-01-alinhar.py); transcricao-orig.json tem o mesmo texto. Grafia: 'sistema' -> 'cisteína', 'formativa' -> 'forma ativa'.",
-  "REPETIÇÃO SUSPEITA 33,84-38,53 ('o cabelo, a matéria-prima... e o cabelo') e 46,83-48,32 ('em outro e B12 metilado em outro') do bruto antigo = frases da copy, não tomadas."
+  "REPETIÇÃO SUSPEITA 33,84-38,53 ('o cabelo, a matéria-prima... e o cabelo') e 46,83-48,32 ('em outro e B12 metilado em outro') do bruto antigo = frases da copy, não tomadas.",
+  "manter 26,70-26,86 (/r/ final de 'ficar'), 50,60-50,76 (/f/ de 'ferro'), 59,24-59,40 ('da') e 67,71-67,90 (/v/ de 'vitamina'): bordas medidas em blocos de 20 ms (out/li-0812-01-bordas.py); o resto dentro dos cortes é respiração."
  ],
  "_pendenciasUsuario": [
   {
