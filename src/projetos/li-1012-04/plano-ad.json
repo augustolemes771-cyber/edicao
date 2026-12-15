@@ -8,7 +8,9 @@
   "Transcrição retemporizada por alinhamento forçado MMS_FA (out/li-1012-04-alinhar.py + aplicar-alinhado.py) antes do 1º montar; original em transcricao-orig.json.",
   "Item 2 = SEGUNDO vídeo da ref ssstik.io_1796697068521 (mesmo recorte dos modelos: crop 396:220:90:576, inicio 3,0 s), sem som (na ref roda sob a fala do apresentador): mudoOk.",
   "Gesto pelos quadros 10/s do bruto: dedo erguido à esquerda 1,8-3,1 ('você tá assim' 2,04-3,45), mão apontando à direita 3,3-4,6 ('assim' 3,85-4,78), dedo à esquerda 4,8-5,5 ('ou assim' 5,20-5,86).",
-  "Bordas dos 44 cortes medidas (80-400, 150-1500 e >4500 Hz, out/li-1012-04-bordas.py): protegidos com manter o /s/ final de 'trás' e 'artificiais', o /f/ de 'foi amenizando' e 'Foi diminuindo', o /k/ de 'que' (45,04 e 125,26) e o /s/ de 'Se aparecer'. O resto dentro dos cortes é respiração (sem vozeado)."
+  "Bordas dos 44 cortes medidas (80-400, 150-1500 e >4500 Hz, out/li-1012-04-bordas.py): protegidos com manter o /s/ final de 'trás' e 'artificiais', o /f/ de 'foi amenizando' e 'Foi diminuindo', o /k/ de 'que' (45,04 e 125,26) e o /s/ de 'Se aparecer'. O resto dentro dos cortes é respiração (sem vozeado).",
+  "B-roll entra e sai no início exato do grupo de legenda (76,37 / 84,68 / 123,18): no 1º render a legenda anterior ficava 1-2 quadros na posição errada em cada troca.",
+  "Tempos de legenda: o Whisper do final fica em média 0,3 s adiantado (até 0,6 em 'Segundo, aquela vontade de beliscar'); conferido que o alinhamento bate com o whisper-janela do bruto (48,6-53,4: aquela 49,64/49,69, vontade 50,06/50,13, beliscar 50,75/50,79) e que o áudio do final bate com o mapa de cortes (desvio até 30 ms nos 44 trechos)."
  ],
  "_pendenciasUsuario": [],
  "headline": null,
@@ -102,13 +104,13 @@
  ],
  "produto": [
   {
-   "de": 76.34,
-   "ate": 84.45,
+   "de": 76.374,
+   "ate": 84.682,
    "img": "public/projetos/li-1012-04/mounjarin-psyllium.webp",
    "modo": "topo"
   },
   {
-   "de": 123.12,
+   "de": 123.179,
    "ate": 132.86,
    "img": "public/projetos/li-1012-04/mounjarin-psyllium.webp",
    "modo": "topo"
