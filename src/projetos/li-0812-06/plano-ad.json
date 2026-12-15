@@ -17,12 +17,20 @@
    6.1
   ],
   [
-   18.88,
+   18.55,
    19.75
+  ],
+  [
+   21.28,
+   21.45
   ],
   [
    27.58,
    28.64
+  ],
+  [
+   77.69,
+   77.85
   ]
  ],
  "_avisos": [
@@ -30,7 +38,8 @@
   "Voz IA no bruto novo: gancho 0,07-4,01 s ('Opa' em 4,10 s), Psyllium 5,54-6,02, Magnésio 18,94-19,68, L-glutamina 27,64-28,56. Ganho: gancho +1,9 dB, nomes 0 dB (fala dela -17,0 LUFS; IA -16,2 a -17,4 LUFS medidos no bruto novo).",
   "REPETIÇÃO SUSPEITA 'um pote de fibra, um pote de magnésio, um pote de' e 'aqui embaixo ... aqui embaixo' = frases da copy, não tomadas: nada cortado.",
   "transcricao.json = Whisper do bruto novo com tempos do alinhamento forçado MMS_FA; 'Aqui, ó' (72,60-73,54) inserido: falado no original (transcricao-pre-ia.json) e omitido pelo Whisper na 2ª passada.",
-  "_musica em branco: roteiro e ref não pedem música e o brief do lote manda sem música."
+  "_musica em branco: roteiro e ref não pedem música e o brief do lote manda sem música.",
+  "manter 18,55-19,75: /s/ final de 'horas' (18,62-18,80, >4,5 kHz -28 dB x -50 dB na voz) caía no corte; 21,28 e 77,69: estalo do /k/ de 'Contribui' e 'com' encostado no corte. Nos outros cortes só há respiração (faixa larga, sem vozeado 80-400 Hz)."
  ],
  "_pendenciasUsuario": [
   {
