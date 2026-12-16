@@ -1,5 +1,5 @@
 {
- "_roteiro": "Livia: 08/12 AD 06 - Super Fibras (Soufit) (mostra o pote verde a partir de 'Por isso eu peguei' até o fim: sem B-roll); sem legenda, sem headline; partes em AZUL da copy (gancho e os nomes Psyllium/Magnésio/L-glutamina) na voz IA edge-tts pt-BR-FranciscaNeural (ia.json, ia-bruto.json, out/li-0812-06-ia.py); lista 1./2./3. à esquerda entrando na fala da IA (lista.json, out/li-0812-06-lista.py sobre o final-base); seta até o fim",
+ "_roteiro": "Livia: 08/12 AD 06 - Super Fibras (Soufit) (mostra o pote verde a partir de 'Por isso eu peguei' até o fim: sem B-roll); sem legenda, sem headline; partes em AZUL da copy (gancho e os nomes Psyllium/Magnésio/L-glutamina) na voz IA edge-tts pt-BR-FranciscaNeural (ia.json, ia-bruto.json, out/li-0812-06-ia2.py, SEM vai e volta); lista 1./2./3. à esquerda entrando na fala da IA (lista.json, out/li-0812-06-lista.py sobre o final-base); seta até o fim",
  "_copy": "3 suplementos que toda pessoa precisa comprar para quem já passou dos 30. Opa, vem comigo! Psyllium, nota 3. Ajuda a completar a ingestão diária de fibras, que quase ninguém bate só com a comida. Mas sozinha ela não deu conta, e foi por isso que eu vivia frustrada: tomava fibra solta e continuava acordando cansada mesmo dormindo 8 horas. Magnésio, nota 2. Contribui pro funcionamento muscular e neuromuscular, e dá aquela sensação de corpo mais no eixo. L-glutamina, nota 1. Aminoácido muito usado em rotinas de alimentação equilibrada e hábitos saudáveis. Só que comprar tudo isso separado, um pote de fibra, um de magnésio, um de glutamina, sai caro. E você ainda vira um porta-comprimidos ambulante. Por isso eu peguei o Super Fibras aqui, da Soufit. Ele junta o mix de 4 fibras, o magnésio e a L-glutamina na mesma fórmula, e ainda vem com cúrcuma. Tudo no mesmo pote. Cada pote tem 300g, são 40 porções, e você só dilui 1 dosador em um copo de água. Tá saindo bem mais em conta comprar por aqui do que em farmácia. Pra não correr o risco de pegar um produto que não é o original, eu recomendo pegar da loja oficial aqui. Você clica no link aqui abaixo e cai direto na página do produto, com a ficha completa. Se o link tiver aparecendo aqui embaixo, deu sorte, viu? Ainda tem estoque, e o estoque voa todo dia. Clica e garante o seu antes que acabe.",
  "_produtoFisico": true,
  "semLegenda": true,
@@ -10,36 +10,38 @@
  "manter": [
   [
    0.0,
-   4.1
+   4.14
   ],
   [
-   5.45,
-   6.1
+   6.0,
+   6.75
   ],
   [
-   18.55,
-   19.75
+   19.06,
+   20.16
   ],
   [
-   21.28,
-   21.45
+   21.62,
+   21.82
   ],
   [
-   27.58,
-   28.64
+   27.7,
+   28.83
   ],
   [
-   77.69,
-   77.85
+   77.63,
+   77.82
   ]
  ],
  "_avisos": [
-  "bruto.mov = bruto-orig.mov + clipes calados no início (+3,167 s) + 3 pausas alongadas em vaivém (+0,467 / +0,533 / +0,533 s) + voz IA. Ela quase não deixou clipe calado (só 0-0,5 s; 'Opa' em 0,93 s): o gancho IA (3,94 s) roda sobre 3 pausas caladas da PRÓPRIA Lívia no bruto do AD 05 (mesma camisa, óculos e cenário; li-0812-05 37,30-38,83 / 60,23-61,07 / 76,03-76,83 s; cópias em public/projetos/li-0812-06/calados) e sobre o 0-0,93 s deste bruto. Sem quadro parado nem câmera lenta.",
-  "Voz IA no bruto novo: gancho 0,07-4,01 s ('Opa' em 4,10 s), Psyllium 5,54-6,02, Magnésio 18,94-19,68, L-glutamina 27,64-28,56. Ganho: gancho +1,9 dB, nomes 0 dB (fala dela -17,0 LUFS; IA -16,2 a -17,4 LUFS medidos no bruto novo).",
+  "REFEITO em 16/12 (lote1612) por causa da regra de 15/12 (vai e volta reprovado pelo usuário em li-0812-01/02): a versão de 15/12 alongava as pausas dos nomes IA com vai e volta. Agora bruto.mov = trechos só para a frente, sem quadro repetido (out/li-0812-06-ia2.py, src/projetos/li-0812-06/ia.json); a versão antiga ficou em public/projetos/li-0812-06/bruto-1512-vaivem.mov e src/projetos/li-0812-06/v1512/.",
+  "Gancho IA (0,12-4,04 s do bruto novo) sobre 4 pausas caladas da própria Lívia no bruto-orig do AD li-0812-05 (37,70-39,07 / 60,33-61,70 / 76,20-77,10 / 68,63-69,30 s; voz < -15 dB e boca fechada nos quadros; mesma camisa, óculos, cabelo preso e cenário; ali ela está sem o fone de ouvido branco). Ela só deixou ~0,45 s calada antes do 'Opa' (boca já abre em 0,55 s).",
+  "Nomes IA: cada um na pausa dela antes do 'Nota N' + miolos calados de pausas do próprio bruto que o corte de pausas tira do final (Psyllium: 0,00-0,33 + pausa 2,23-2,53; Magnésio: 7,57-7,77 + 11,30-11,47 + pausa 15,17-15,60; L-glutamina: 17,00-17,13 + pausa 23,23-24,13; s do bruto-orig). Corte seco (jump cut), só para a frente. Voz IA dos nomes com rate +5/+10/+12% para caber sem esticar a imagem.",
+  "Ganho: gancho +1,9 dB, nomes 0 dB (mesmos valores de 15/12; conferido no final com ebur128).",
   "REPETIÇÃO SUSPEITA 'um pote de fibra, um pote de magnésio, um pote de' e 'aqui embaixo ... aqui embaixo' = frases da copy, não tomadas: nada cortado.",
-  "transcricao.json = Whisper do bruto novo com tempos do alinhamento forçado MMS_FA; 'Aqui, ó' (72,60-73,54) inserido: falado no original (transcricao-pre-ia.json) e omitido pelo Whisper na 2ª passada.",
-  "_musica em branco: roteiro e ref não pedem música e o brief do lote manda sem música.",
-  "manter 18,55-19,75: /s/ final de 'horas' (18,62-18,80, >4,5 kHz -28 dB x -50 dB na voz) caía no corte; 21,28 e 77,69: estalo do /k/ de 'Contribui' e 'com' encostado no corte. Nos outros cortes só há respiração (faixa larga, sem vozeado 80-400 Hz)."
+  "transcricao.json = a de 15/12 (Whisper + alinhamento forçado MMS_FA) levada para o bruto novo pelo mapa do ia-bruto.json (out/li-0812-06-remapear.py); 'Aqui, ó' inserido em 15/12 (falado e omitido pelo Whisper).",
+  "_musica: produto físico, sem trilha no vídeo (regra 13); nome no arquivo = a mesma música em alta usada nos outros ADs do lote.",
+  "manter 19,06-20,16 inclui o /s/ final de 'horas'; 21,62 e 77,63: estalo do /k/ de 'Contribui' e 'com' encostado no corte (medidos em 15/12)."
  ],
  "_pendenciasUsuario": [
   {
@@ -52,11 +54,12 @@
   },
   {
    "tipo": "desvio-ref",
-   "pediu": "gancho na voz IA sobre a criadora calada",
-   "temos": "a Lívia gravou só 0,5 s calada antes do 'Opa'",
-   "fez": "usei 3,2 s de pausas caladas dela do vídeo do AD 05 (mesma camisa, óculos e cenário; o cabelo está solto atrás da orelha em vez de preso)",
-   "pergunta": "Serve assim ou prefere pedir para a Lívia gravar 5 s calada? [manter] [pedir regravação]",
+   "pediu": "gancho na voz IA sobre a criadora calada (e os 3 nomes IA)",
+   "temos": "a Lívia gravou só ~0,45 s calada antes do 'Opa' e pausas de 0,3-0,9 s antes de cada 'Nota N'",
+   "fez": "sem vai e volta (regra 15/12): gancho sobre 4,3 s de pausas caladas dela no vídeo do AD 05 (mesma camisa, óculos, cabelo preso e cenário; lá ela está sem o fone de ouvido branco); nomes nas pausas dela com cortes secos para miolos calados do próprio vídeo",
+   "pergunta": "Serve assim ou prefere pedir para a Lívia gravar 5 s calada para o gancho? [manter] [pedir regravação]",
    "bloqueia": false
   }
- ]
+ ],
+ "_musica": "Espresso - Sabrina Carpenter"
 }

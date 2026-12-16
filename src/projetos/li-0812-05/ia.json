@@ -1,7 +1,7 @@
 {"voz": "pt-BR-FranciscaNeural", "ganho_db": 0.8,
- "_nota": "ela não deixou clipe calado para o gancho nem pausas para os nomes: 'insercao' = pedaços calados dela no PRÓPRIO bruto (bruto-orig, s; boca fechada), com fusão de 0,1 s entre os do gancho; nada parado nem em câmera lenta",
- "gancho": {"texto": "3 formas de magnésio que toda mulher de mais de 30 precisa conhecer antes de ir à farmácia.", "rate": "+21%", "lead": 0.05,
-            "insercao": [[88.5, 89.2], [76.1, 76.766667], [60.2, 61.033333], [60.333333, 61.033333], [37.633333, 38.933333]], "fade": 0.1},
- "itens": [{"texto": "Magnésio Quelato.", "rate": "+15%", "calado_de": 2.70, "corte": 2.90, "insercao": [37.633333, 38.333333], "volta": 2.633333, "calado_ate": 2.96},
-           {"texto": "Magnésio Treonato.", "rate": "+15%", "calado_de": 14.17, "corte": 14.633333, "insercao": [20.133333, 20.5], "volta": 14.233333, "calado_ate": 14.68},
-           {"texto": "Magnésio Dimalato.", "rate": "+15%", "calado_de": 20.27, "corte": 20.5, "insercao": [37.766667, 38.466667], "volta": 20.233333, "calado_ate": 20.53}]}
+ "_nota": "16/12: refeito SEM repetir quadro (regra 15/12: nada de vai e volta). A Lívia não gravou clipe calado para o gancho nem pausas para os nomes: entram pausas caladas dela (boca fechada, bruto-orig, s) que o corte de pausas tira do lugar original; cada quadro aparece uma vez só, sempre para a frente, corte seco. Gancho: 37,60-38,967 + 68,50-69,70 + 60,20-61,333 e depois o bruto desde 0 (boca fechada até 0,43 s).",
+ "gancho": {"texto": "3 formas de magnésio que toda mulher de mais de 30 precisa conhecer antes de ir à farmácia.", "rate": "+35%", "lead": 0.04,
+            "clipes": [[37.6, 38.966667], [68.5, 69.7], [60.2, 61.333333]], "calar_inicio": 0.93},
+ "itens": [{"texto": "Magnésio Quelato.", "rate": "+45%", "calar": [2.60, 2.97], "corte": 2.766667, "insercoes": [[88.833333, 89.2], [55.133333, 55.366667]]},
+           {"texto": "Magnésio Treonato.", "rate": "+45%", "calar": [14.14, 14.69], "corte": 14.4, "insercoes": [[46.466667, 46.866667]]},
+           {"texto": "Magnésio Dimalato.", "rate": "+45%", "calar": [20.26, 20.55], "corte": 20.4, "insercoes": [[76.1, 77.0]]}]}
