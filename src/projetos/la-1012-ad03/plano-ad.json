@@ -15,6 +15,7 @@
   "Legenda: formato da ref tiktok @compraslari 7658629602050411793 = estiloLegenda pop, como nos outros vídeos do mesmo roteiro (fe-1012-ad03, v1012-ad03, li-1012-03).",
   "Correção 16/12 (reprova do verificador): foto 1 'ate' 7,2 -> 4,79 (sai no último quadro da 1ª tomada, 3,93 s do final, sem dividir quadro com a foto 2); foto 3 'ate' 10,9 -> 10,765 (último quadro 5,567 s, fora em 5,60 na tomada 'Você precisa saber'); foto 3 box [630,30,420,560] -> [682,16,378,504] (90%, sem encostar nos óculos/cabelo em 4,80-4,97 s).",
   "Correção 16/12 (2ª reprova): foto 1 box [630,30,420,523] -> [682,16,378,471] (90%, proporção mantida): a armação dos óculos (3,13-3,27 s) e o cabelo/têmpora (3,67-3,93 s) entravam na caixa.",
+  "Correção 16/12 (3ª reprova): foto 2 box [30,30,420,524] -> [30,16,312,389] (proporção mantida, base em y 405): o dedo indicador esticado (ponta em y 430-455 no bruto, 3,97-4,77 s do final) ficava sob a caixa; agora sobra 25 px de folga.",
   "Produto físico (regra 13): _produtoFisico true, sem música no criativo; o roteiro e a ref não pedem música: ver _pendenciasUsuario."
  ],
  "_pendenciasUsuario": [
@@ -79,9 +80,9 @@
    "modo": "canto",
    "box": [
     30,
-    30,
-    420,
-    524
+    16,
+    312,
+    389
    ]
   },
   {
