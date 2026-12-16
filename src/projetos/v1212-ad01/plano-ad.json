@@ -31,7 +31,7 @@
   },
   {
    "de": 5.8,
-   "ate": 7.9,
+   "ate": 8.9,
    "img": "public/projetos/v1212-ad01/foto2-barriga.png",
    "modo": "canto",
    "box": [
@@ -72,7 +72,7 @@
   ],
   [
    5.8,
-   7.35
+   6.45
   ],
   [
    21.76,
@@ -102,7 +102,7 @@
  "_avisos": [
   "Uma tomada só, sem regravação: o ads-literal acusou 'me ajudou de verdade foi esse Mounjarinho aqui. Ele me ajudou' (53,7-57,5 s), que são duas frases da copy (paralelas), não regravação.",
   "Assets do mesmo AD já aprovado (lo-0912-1, mesma ref ssstik.io_1796772710815 e mesma captura de tela): headline.png, foto1-intestino.png, foto2-barriga.png e ronco-estomago.wav (recorte da ref 1,5-4,6 s no stem no_vocals do demucs, sem voz).",
-  "Pausas gravadas mantidas (ela aponta pra cima, pedido do roteiro): 1,95-3,80 s (fim de 'assim?' com o /s/ inteiro + pausa da foto 1 e do ronco) e 5,80-7,35 s (foto 2); o resto da 2ª pausa (7,35-7,8) sai.",
+  "Pausas gravadas: 1,95-3,80 s mantida (fim de 'assim?' com o /s/ inteiro + pausa em que ela aponta pra cima, com foto 1 e ronco); da 2ª pausa (5,8-7,8 s, muda, ela aponta) ficam só 0,65 s (5,80-6,45) com a foto 2, que segue por cima de 'Você tem mau hálito' até 8,9 s (~1,7 s no final, máximo pedido 3 s). Manter a pausa muda inteira deu REPROVA audio-mudo (1,3 s sem som) e deixaria o início lento (regra de 11/12).",
   "Ronco: voz da Vanessa no bruto -10,1 LUFS e o recorte -11,4 LUFS; volume 0,7 na pausa (ronco ~3 dB abaixo da voz) e 0,3 por baixo de 'E as suas camisetas marcam assim?' (regra 10); 3,3 s editados = 3,0 s no final (o arquivo tem 2,8 s de som: o 2º item repete a partir de 1,2 s do recorte).",
   "Transcrição: 'monjarinho' -> 'Mounjarinho' (ela fala assim) e 'piscínio' -> 'psyllium' (Whisper). Tempos encaixados por alinhamento forçado MMS_FA (out/v1212-ad01-alinhar.py + aplicar-alinhado.py): o Whisper adiantava as frases até 2 s no gancho e ~0,8-1 s no resto.",
   "Produto físico (regra 13): sem música; _musica = 'Espresso - Sabrina Carpenter' (sem pedido no roteiro/ref; a mesma dos outros ADs do lote).",
