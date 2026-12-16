@@ -25,7 +25,8 @@
   "Bordas de corte (out/fe-1212-ad08-bordas.py/buracos.py): o corte de pausas comia o /z/ de 'zinco' (79,88-79,95, vozeado 80-400 Hz) -> manter [79,84, 79,99]. Nenhuma outra borda com /s/ ou vozeado comido.",
   "Roupa (itens 3 e 4, pedidos à criadora): gancho 'Eu compro biotina... mesma coisa?' de blusa preta em outro cenário (roupa normal); o resto de jaleco branco. Cumprido pela gravação.",
   "Música: produto físico (cápsulas) -> sem música no criativo (regra 13); roteiro e ref não pedem música: _musica = 'Espresso - Sabrina Carpenter', a mesma dos outros ADs do lote 1612; só vai no nome do arquivo.",
-  "Sem headline: a seção do AD 08 no roteiro não tem linha Headline (mesma decisão do v1212-ad08, mesmo roteiro)."
+  "Sem headline: a seção do AD 08 no roteiro não tem linha Headline (mesma decisão do v1212-ad08, mesmo roteiro).",
+  "Correção do verificador (16/12): 'reais' começa em 85,89 do bruto (fim do /s/ de 'duzentos' em 85,84-85,88, vogal em 85,92); antes 86,25 deixava o destaque em '200' 0,33 s a mais. 'por'/'mês' e 'que é a' (4,6-4,8) ficaram como estavam."
  ],
  "_pendenciasUsuario": [],
  "semGrafia": true
