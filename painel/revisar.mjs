@@ -7,6 +7,8 @@
 //               mais no Drive). Só consulta: não dá para aprovar nem reprovar. "aprovados" não conta como postado.
 // Pendente (16/12): gravação na origem CONTAS(FELIPE EDITAR) esperando edição, com os mesmos critérios do `lote.py listar`
 //               (criadoras e pastas puladas são lidas de lá). Só consulta.
+// Duplicado (16/12): gravação que ainda está na origem mas já foi editada: tamanho idêntico ao de um arquivo das pastas da criadora em
+//               CONTAS A POSTAR ou ao bruto guardado neste PC de um projeto já entregue. Não conta como pendente. Só consulta.
 // Vídeo SOLTO em reeditar (09/12: o usuário move só o arquivo, renomeado com o erro, sem a pasta): é identificado pelo
 // tamanho igual ao out/<p>-final.mp4 deste PC (a entrega copia byte a byte); o original vem da cópia local do projeto
 // (public/projetos/<p>/bruto-orig.mov ou bruto.mov) e, ao aprovar/reprovar, o vídeo ganha a pasta <nome>/ certa.
@@ -137,7 +139,7 @@ export const criarRevisar = ({raiz}) => {
 		if (existsSync(f)) for (const l of readFileSync(f, 'utf8').split('\n')) { try { const j = JSON.parse(l); if (j.projeto && j.alvo) r.set(j.projeto, j.alvo.replace(/\\/g, '/')); } catch {} }
 		return r;
 	};
-	let cachePost = {em: 0, itens: [], arqs: new Map(), tamanhos: new Set()};
+	let cachePost = {em: 0, itens: [], arqs: new Map(), tamanhos: new Map()};
 	const postados = (forcar) => {
 		if (!forcar && Date.now() - cachePost.em < 25000) return cachePost;
 		const base = destino();
@@ -145,21 +147,22 @@ export const criarRevisar = ({raiz}) => {
 		const porTam = finais();
 		const porNome = new Map([...ent].map(([p, a]) => [norm(path.parse(a).name), p]));
 		const itens = [], arqs = new Map();
-		const tamanhos = new Set(); // tudo o que já foi entregue (editados e originais): gravação igual na origem não é pendente
+		const tamanhos = new Map(); // tamanho -> onde está: tudo o que já foi entregue (editados e originais)
+		const ondeProj = new Map(); // projeto -> onde está o final dele no Drive
 		const nomes = new Set(), projetos = new Set(); // tudo o que ainda está em algum lugar do Drive
 		const nomeCriadora = (c) => c.replace(/[\s(-]*(postar|p\))?[\s)-]*$/i, '').trim() || c;
 		const tamanho = (f) => { try { return statSync(f).size; } catch { return -1; } };
 		const marcar = (f) => {
 			const ach = porTam.get(tamanho(f));
 			nomes.add(norm(path.parse(f).name));
-			if (ach) projetos.add(ach.projeto);
+			if (ach) { projetos.add(ach.projeto); ondeProj.set(ach.projeto, path.relative(base, f).split(path.sep).join('/')); }
 			return ach;
 		};
 		const por = (it, f, dir) => { itens.push(it); arqs.set(it.id, {f, dir, projeto: it.projeto, originais: it.originais, editado: it.editado}); };
 		const andar = (dir, criadora, conta, nivel) => {
 			const filhos = ls(dir);
 			const vs = filhos.filter((n) => VIDEO.test(n));
-			for (const n of filhos) if (VIDEO.test(n) || !n.includes('.')) { const f = path.join(dir, n); if (!ehDir(f)) tamanhos.add(tamanho(f)); }
+			for (const n of filhos) if (VIDEO.test(n) || !n.includes('.')) { const f = path.join(dir, n); if (!ehDir(f)) tamanhos.set(tamanho(f), path.relative(base, f).split(path.sep).join('/')); }
 			const local = path.relative(base, dir).split(path.sep).slice(1);
 			// Pasta de UM vídeo (o editado tem o nome da pasta): os outros vídeos dela são os originais.
 			const ed = vs.find((n) => norm(path.parse(n).name) === norm(path.basename(dir)));
@@ -201,6 +204,14 @@ export const criarRevisar = ({raiz}) => {
 				editado: tem ? `${p}-final.mp4` : '', originais: originalLocal(p) ? [LOCAL] : [], nota: '', onde: '', quando: tem ? mtime(f) : 0,
 			}, tem ? f : null, null);
 		}
+		// Gravações guardadas neste PC dos projetos já entregues (a criadora pode reenviar a mesma depois de o original sair do Drive).
+		for (const p of new Set([...projetos, ...ent.keys()])) {
+			if (!/^[\w.-]+$/.test(p)) continue;
+			for (const n of ['bruto-original.mov', 'bruto-orig.mov', 'bruto.mov']) {
+				const t = tamanho(path.join(raiz, 'public/projetos', p, n));
+				if (t > 0 && !tamanhos.has(t)) tamanhos.set(t, ondeProj.get(p) ?? ent.get(p)?.split('CONTAS A POSTAR(ttk)/')[1] ?? p);
+			}
+		}
 		cachePost = {em: Date.now(), itens: itens.sort((a, b) => b.quando - a.quando), arqs, tamanhos};
 		return cachePost;
 	};
@@ -240,12 +251,13 @@ export const criarRevisar = ({raiz}) => {
 					if (pular.test(rel) || !ehGravacao(f, n)) continue;
 					const quando = mtime(f);
 					if (Date.now() - quando < 120000) continue; // ainda subindo
-					try { if (jaFeitos.has(statSync(f).size)) continue; } catch { continue; } // já editado e entregue: só falta sair da origem
+					let feito;
+					try { feito = jaFeitos.get(statSync(f).size); } catch { continue; }
 					const projeto = proj.get(rel) ?? null;
 					const id = `__origem__/${rel}`;
 					itens.push({
-						id, criadora, estado: 'pendente', nome: VIDEO.test(n) ? path.parse(n).name.trim() : n, projeto, editado: n, originais: [], quando,
-						nota: projeto && ent.has(projeto) ? 'Já existe uma entrega deste vídeo, mas a gravação está de novo na pasta de origem.' : '',
+						id, criadora, estado: feito ? 'duplicado' : 'pendente', nome: VIDEO.test(n) ? path.parse(n).name.trim() : n, projeto, editado: n, originais: [], quando,
+						nota: feito ? `Já foi editado. O vídeo pronto está em: ${feito.split('/').slice(0, -1).join(' / ')}${/\/(facebook|postados?)$/i.test(feito.split('/').slice(0, -1).join('/')) ? ` / ${feito.split('/').pop()}` : ''}` : projeto && ent.has(projeto) ? 'Já existe uma entrega deste vídeo, mas a gravação está de novo na pasta de origem.' : '',
 						onde: rel.split('/').slice(0, -1).join('/'),
 					});
 					arqs.set(id, {f, projeto, originais: [], editado: n, dir: null});

@@ -20,6 +20,7 @@
 .motivo{background:var(--card);border:1px solid var(--linha-2);border-radius:var(--r-2);padding:8px 12px;font-size:13px}
 .motivo summary{cursor:pointer;font-weight:500}
 .motivo p{white-space:pre-wrap;max-height:180px;overflow:auto;margin:8px 0 0;color:var(--txt-2)}
+.selo.duplicado{background:#c08bff22;color:#c9a2ff}
 .selo.pendente{background:#5aa9ff22;color:#7dbbff}
 #verOriginal[hidden]{display:none}
 .selo.postado{background:var(--cor-fundo);color:var(--cor)}
