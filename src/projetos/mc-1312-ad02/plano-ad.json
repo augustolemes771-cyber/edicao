@@ -25,6 +25,10 @@
   [
    175.4,
    176.05
+  ],
+  [
+   169.3,
+   169.62
   ]
  ],
  "mudosBruto": [
@@ -50,7 +54,9 @@
   "Repetições suspeitas do ads-literal conferidas e mantidas (frases diferentes, uma tomada só): 21,46-28,76 'o problema não é a pessoa tomar ... Só que o problema é a absorção' (é a copy); 118,78-123,18 'porta comprimidos ambulante. É isso mesmo, porque você vai ter que ficar tomando'; 127,39-133,28 'NAC da Always Fit. Por que que ele me chamou muita atenção? Esse aqui, ele já vem'.",
   "Produto: ela NÃO mostra o pote em nenhum quadro (folha 1/3 s out/mc-1312-ad02-folha.jpg; 126,5-130 s aponta com o indicador da mão direita do quadro para a esquerda/cima, sem pote). Não há foto limpa do NAC Always Fit (Drive PRODUTOS só tem 'kit always fit.webp'); recorte local do pote da foto .painel/mcf/ref/nac-alwaysfit.jpg (out/mc-1312-ad02-recorte.py: contorno medido + GrabCut). Canto de cima à ESQUERDA, lado para onde o dedo aponta (regra 33). O montar-ads achata PNG transparente: render em -final-base.mp4 e sobreposição por out/mc-1312-ad02-sobrepor.py.",
   "Música: produto físico (cápsulas) -> sem trilha no criativo (regra 13); roteiro não pede música e a ref não foi analisada por ouvido (earshot sem modelos): _musica = 'Espresso - Sabrina Carpenter', a mesma dos outros ADs do lote 1612; só vai no nome do arquivo.",
-  "Roupa: a criadora gravou tudo com blusa de alça rosada ao ar livre (sem jaleco/blusa branca para a parte de especialista): é material da criadora, não pendência de edição."
+  "Roupa: a criadora gravou tudo com blusa de alça rosada ao ar livre (sem jaleco/blusa branca para a parte de especialista): é material da criadora, não pendência de edição.",
+  "Pausas refeitas (regra 12/12, receita out/le-1212-ad04-pausas.py -> out/mc-1312-ad02-pausas.py; base silencios-adiantar.json): o pausas-fala padrão marcava fins de palavra fracos como pausa e o corte comia sílabas (ex.: 'sozi-NHA' 141,34-141,47 a -26/-29 dB). Tirado das pausas todo quadro de 10 ms com voz (150-4000 Hz > -41 dB e HF/voz < -22 dB) ou sibilante perto de voz: 64 -> 48 pausas, 29,8 -> 19,9 s.",
+  "manter 169,30-169,62: o 'e' de 'embalado e com pronta entrega' é curto e fraco (169,44-169,48, -27 dB) e ficava sem áudio no corte de pausa."
  ],
  "_pendenciasUsuario": []
 }
