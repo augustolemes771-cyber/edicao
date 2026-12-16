@@ -12,10 +12,12 @@
   "Produto: ela segura o pote do Fit Hair a partir de ~78 s do bruto ('esse Fit Hair aqui') e de novo em ~102 s e no CTA: sem B-roll (regra 4).",
   "Produto físico: sem música no criativo; _musica 'Espresso - Sabrina Carpenter' (sem pedido no roteiro/ref; a mesma usada nos outros ADs de produto físico deste lote).",
   "Aviso do portão 'inicio' (fala começa em 0,02 s): o ataque do 'O' está em 0,40 s do bruto e o trecho começa em 0,35 s (50 ms antes, medido pela energia 80-1500 Hz): nada cortado.",
-  "Aviso do portão 'legenda-relampago' ('QUE É A' 0,18 s, 2x): fala rápida dela ('que é a matéria-prima', 'que é a forma ativa'); o grupo tem 3 palavras curtas e o karaokê continua no grupo seguinte."
+  "Aviso do portão 'legenda-relampago' ('QUE É A' 0,18 s, 2x): fala rápida dela ('que é a matéria-prima', 'que é a forma ativa'); o grupo tem 3 palavras curtas e o karaokê continua no grupo seguinte.",
+  "Correção 16/12 (verificador): na tela dividida a metade de baixo cortava o rosto no nariz (recorte padrão cy=200, boca fora do quadro de 0 a ~1,5 s). olhosY 780 (recorte cy=480, escolhido pelo queixo do rosto.json: até 1348 px nos primeiros 3 s, fica a ~90 px da borda de baixo): boca e queixo inteiros em todo o gancho."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
+ "olhosY": 780,
  "cortar": [],
  "manter": [
   [

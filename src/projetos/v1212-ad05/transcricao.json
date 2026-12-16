@@ -1806,7 +1806,7 @@
   "confidence": 0.771137
  },
  {
-  "text": " amulante,",
+  "text": " ambulante,",
   "startMs": 83570,
   "endMs": 84080,
   "timestampMs": null,
@@ -1890,15 +1890,22 @@
   "confidence": 0.688361
  },
  {
-  "text": " magnésio",
+  "text": " Magnésio",
   "startMs": 87530,
   "endMs": 88200,
   "timestampMs": null,
   "confidence": 0.975316
  },
  {
-  "text": " Active 7",
+  "text": " Active",
   "startMs": 88200,
+  "endMs": 88655,
+  "timestampMs": null,
+  "confidence": 0.525721
+ },
+ {
+  "text": " 7",
+  "startMs": 88655,
   "endMs": 88900,
   "timestampMs": null,
   "confidence": 0.525721
