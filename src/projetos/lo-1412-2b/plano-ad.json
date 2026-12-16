@@ -1,0 +1,37 @@
+{
+ "_roteiro": "Lorena: 14/12 2 = AD 02 - Complexo B Revita Beauty (NÃO mostra o produto em nenhum quadro, folha out/lo-1412-2b-folha.jpg: B-roll do pote SEM FUNDO public/projetos/lo-1412-2b/revita-complexo-b-sem-fundo.png sobreposto com alfa depois do montar-ads por out/lo-1412-2b-sobrepor.py, final-base -> final, canto de cima à ESQUERDA (lado da mão aberta em 'Esse produto aqui', como se vê no vídeo), de 'Esse produto aqui' (106,22 s do bruto) até o fim, como lo-1212-1); legenda no formato da captura do EDITOR (letras brancas, borda preta, marcação AZUL = estilo 'vermelho' com a caixa azul e Arial Black, render por out/lo-1412-2b-montar-azul.py, que roda o scripts/montar-ads.py sem alterá-lo, só trocando cor e fonte da legenda); piii em 'perigosa' (11,34-11,91 s do bruto, legenda 'PERIG@SA'); seta do CTA até o fim; sem headline; produto físico: sem música no vídeo.",
+ "_copy": "Você não tá velha, será que só tá faltando isso no seu corpo? Bom, hoje é meu quarto dia tomando vitamina B12 e tome cuidado, ele é perigoso. Fica comigo que eu vou te explicar o que você precisa saber antes de começar a usar. Bom, muita gente toma B12 e fala que depois não vê efeito nenhum, e eu vou te explicar o porquê de uma forma bem direta. Como especialista, eu vejo que o problema não é tomar. A pessoa até vai na boa intenção, mas o problema é a absorção. A B12, a gente sabe, é essencial pra proteger os nossos nervos. Ela ajuda na memória, ajuda na disposição, na saúde do nosso cérebro. Por isso ela é tão procurada por quem sente aquele formigamento, aquele choquezinho nas mãos, aquela neuropatia. Só que o erro começa na forma da vitamina. Essas versões mais baratas normalmente estão na forma de cianocobalamina. Isso significa que o nosso corpo ainda precisa converter essa vitamina pra forma ativa. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. A B12 não trabalha sozinha. Ela depende de duas amigas, a B6 e a B9, pra funcionar de verdade no nosso corpo. E é exatamente por isso que muita gente toma, toma, toma e não sente diferença nenhuma. Mas agora vem a parte prática. Em vez de sair comprando tudo separado, que sai caríssimo, e virar um porta-comprimidos ambulante tomando várias cápsulas ao dia, esse produto aqui, o Complexo B Revita Beauty, me chamou muito a atenção. Esse aqui é um complexo B já completo. Ele tem a B12 na forma de metilcobalamina, a B9 na forma de metilfolato e a B6 junto. E ainda vem com as 8 vitaminas do complexo B numa cápsula só. Ou seja, você não precisa montar a fórmula sozinha. Já vem tudo junto, e as duas principais, a B12 e a B9, já vêm na forma ativa. Outra coisa que eu gosto na Revita Beauty é que a fórmula é bem estruturada e não contém glúten, diferente de muito produto genérico que a gente encontra por aí. É produto original, bem embalado e com pronta entrega. Já deixei o link aqui abaixo. É só apertar e pegar a sua.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "_avisos": [
+  "Música: produto físico (regra 13, 15/12) = sem trilha no vídeo; o roteiro não pede música, então _musica = a padrão do lote ('Espresso - Sabrina Carpenter'), só no nome do arquivo.",
+  "Tomada errada: 'Bom, muita gente toma B12 e fala que não vê efeito nenhum, né? Vou começar de novo.' (19,33-25,40 s do bruto; ela mesma diz 'vou começar de novo') -> cortar [17,17, 26,86] (pausa + tomada + pausa); fica a última ('Bom, muita gente...' em 26,93 s).",
+  "ads-literal: demais REPETIÇÕES SUSPEITAS são frases paralelas da copy (o problema... o problema; na forma... na forma; toma, toma, toma; Complexo B... Complexo B; na forma de... na forma de), não tomadas.",
+  "Transcrição: Whisper do bruto com tempos tortos (até ~0,8 s) e um 'elas' a mais ('elas normalmente, elas estão': whisper-janela 62,3-68,5 e a energia mostram um 'elas' só); encaixada por alinhamento forçado MMS_FA (out/lo-1412-2b-alinhar.py + out/lo-1412-2b-aplicar-alinhado.py; original em transcricao-orig.json, corrigida antes do encaixe em transcricao-antes-encaixe.json).",
+  "Grafia do Whisper corrigida: 'fumigamento' -> 'formigamento' (whisper-janela 52,5-58,5 ouve 'formigamento'), 'ciano ou cobalamina' -> 'cianocobalamina' (whisper-janela), 'metilcombalamina' -> 'metilcobalamina', 'Revita Beauty' em duas entradas.",
+  "Legenda segue a fala, não a copy: 'Olha, hoje é o meu quarto dia', 'toma muito cuidado, porque ela é PERIG@SA, viu?', 'baratinhas', 'por dia', 'super completo', 'muito limpa' etc. ficam como gravados.",
+  "Legenda azul: o montar-ads não tem estilo de marcação azul; out/lo-1412-2b-montar-azul.py (cópia de out/lo-1212-1-montar-azul.py) executa o scripts/montar-ads.py sem alterá-lo, trocando só a cor da caixa VermCaixa (vermelho -> azul RGB 24,96,198 da captura) e a fonte Anton -> Arial Black.",
+  "Roupa: gancho (0-17 s) com blusa listrada (roupa normal, como pede o item 3) e o resto de blazer claro (aspecto de especialista, item 5): como gravado.",
+  "Trecho 134,2-138,2 s do bruto entre 'forma ativa.' e 'Outra coisa': só ruído/mexida sem voz (energia ~15-20 dB abaixo da fala, sem banda 80-400 Hz; whisper-janela não ouve nada) -> sai no corte de pausas."
+ ],
+ "_pendenciasUsuario": [],
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "cortar": [
+  [17.17, 26.86]
+ ],
+ "manter": [],
+ "mudosBruto": [
+  [11.34, 11.91]
+ ],
+ "sons": [
+  {
+   "de": 11.34,
+   "arquivo": "public/projetos/lo-1412-2b/piii.wav",
+   "dur": 0.57,
+   "volume": 1.0
+  }
+ ],
+ "fotos": [],
+ "produto": []
+}
