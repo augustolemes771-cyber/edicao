@@ -10,7 +10,8 @@
   "'Revita Beauty' (uma entrada do nomes.json) dividido em 'Revita' + 'Beauty' (duas entradas, regra 12/12 v0812-ad03; out/lo-1412-3-grafia.py).",
   "Legenda azul: o montar-ads não tem estilo de marcação azul; out/lo-1412-3-montar-azul.py executa o scripts/montar-ads.py sem alterá-lo, trocando só a cor da caixa VermCaixa (vermelho -> azul RGB 24,96,198 da captura) e a fonte Anton -> Arial Black.",
   "Falas fora da copy mantidas (naturais, não são tomada): 'O que isso significa?', 'olha', 'gente', 'né?', 'Aproveita!' no fim; a legenda segue a fala ('toma cuidado, ela é perigosa', 'amiguinhas', 'muita atenção').",
-  "Regra 14/12 (bordas dos cortes de pausa, razão >4,5 kHz/150-1500 Hz em blocos de 20 ms, out/lo-1412-3-sibilantes.py e out/lo-1412-3-buracos.py): manter no /f/ de 'Fica' (ataque 11,30), no /ʃ/ de 'choquezinho' (50,21) e no /s/ de 'Só' (53,28); as demais bordas com agudo são respiração (energia 0-6 dB contra ~30 dB da fala, sem 80-400 Hz)."
+  "Regra 14/12 (bordas dos cortes de pausa, razão >4,5 kHz/150-1500 Hz em blocos de 20 ms, out/lo-1412-3-sibilantes.py e out/lo-1412-3-buracos.py): manter no /f/ de 'Fica' (ataque 11,30), no /ʃ/ de 'choquezinho' (50,21) e no /s/ de 'Só' (53,28); as demais bordas com agudo são respiração (energia 0-6 dB contra ~30 dB da fala, sem 80-400 Hz).",
+  "Início: o corte do silêncio inicial começava em 0,85 s e o 'E' de 'Esse' começa em 0,84 s (energia): manter [0,76, 1,0] para não comer o ataque (aviso 'inicio' do portão)."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
@@ -22,6 +23,10 @@
   ]
  ],
  "manter": [
+  [
+   0.76,
+   1.0
+  ],
   [
    11.24,
    11.45
