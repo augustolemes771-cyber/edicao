@@ -22,6 +22,38 @@
   [
    5.95,
    6.6
+  ],
+  [
+   24.72,
+   24.86
+  ],
+  [
+   68.27,
+   68.45
+  ],
+  [
+   83.98,
+   84.12
+  ],
+  [
+   105.28,
+   105.7
+  ],
+  [
+   107.97,
+   108.12
+  ],
+  [
+   115.05,
+   115.18
+  ],
+  [
+   130.2,
+   130.4
+  ],
+  [
+   134.12,
+   134.3
   ]
  ],
  "_avisos": [
@@ -30,7 +62,8 @@
   "Produto: ela mostra o pote do Rejuvex Ultra de ~81 s até o fim do bruto (folha out/v1212-ad04-folha.jpg): sem B-roll (regra 4).",
   "Tela dividida: só a ilustração de cima do ssstik.io_1796776329279 (mesmo recorte 400x352 de lo-0912-4, mesmo AD), sem o áudio dele, ~8 s no início.",
   "Headline entra por sobreposição depois do render (tarja vermelha arredondada, texto branco, centro do vídeo, 0-3 s), script out/v1212-ad04-sobrepor.py sobre out/v1212-ad04-final-base.mp4, como em lo-0912-4.",
-  "manter [[2.3,2.95],[5.95,6.6]]: ~0,65 s de cada pausa gravada em que ela aponta pra cima para o vídeo de cima (pedido 'Criadora: Aponta pra cima'); o resto da pausa sai pelo padrão."
+  "manter [[2.3,2.95],[5.95,6.6]]: ~0,65 s de cada pausa gravada em que ela aponta pra cima para o vídeo de cima (pedido 'Criadora: Aponta pra cima'); o resto da pausa sai pelo padrão.",
+  "Bordas de corte medidas (out/v1212-ad04-bordas.py e buracos.py, energia >4,5 kHz e 80-400 Hz em blocos de 10-20 ms): manter para não comer /s/ de início ('sem' 24,78, 'São' 115,10, 'se' 130,25, 'significa' 134,17), o 'ço' de 'viço' (105,32-105,60), o /k/ de 'que' (108,02), o /ks/ de 'Rejuvex' (84,0) e o /s/ final de 'juntos' (68,3)."
  ],
  "_pendenciasUsuario": [],
  "rostoY": 652,
