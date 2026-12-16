@@ -1514,70 +1514,190 @@
  {
   "text": " É",
   "startMs": 95840,
-  "endMs": 96400,
+  "endMs": 95990,
+  "timestampMs": null,
+  "confidence": 0.5,
+  "_inserida": "tomada errada engolida pelo Whisper (whisper-janela 97,3-101,9)"
+ },
+ {
+  "text": " um",
+  "startMs": 95980,
+  "endMs": 96130,
+  "timestampMs": null,
+  "confidence": 0.5,
+  "_inserida": "tomada errada engolida pelo Whisper (whisper-janela 97,3-101,9)"
+ },
+ {
+  "text": " suplemento",
+  "startMs": 96140,
+  "endMs": 96290,
+  "timestampMs": null,
+  "confidence": 0.5,
+  "_inserida": "tomada errada engolida pelo Whisper (whisper-janela 97,3-101,9)"
+ },
+ {
+  "text": " em",
+  "startMs": 96900,
+  "endMs": 97050,
+  "timestampMs": null,
+  "confidence": 0.5,
+  "_inserida": "tomada errada engolida pelo Whisper (whisper-janela 97,3-101,9)"
+ },
+ {
+  "text": " cápsulas",
+  "startMs": 97080,
+  "endMs": 97230,
+  "timestampMs": null,
+  "confidence": 0.5,
+  "_inserida": "tomada errada engolida pelo Whisper (whisper-janela 97,3-101,9)"
+ },
+ {
+  "text": " que",
+  "startMs": 97320,
+  "endMs": 97470,
+  "timestampMs": null,
+  "confidence": 0.5,
+  "_inserida": "tomada errada engolida pelo Whisper (whisper-janela 97,3-101,9)"
+ },
+ {
+  "text": " tem",
+  "startMs": 97730,
+  "endMs": 97880,
+  "timestampMs": null,
+  "confidence": 0.5,
+  "_inserida": "tomada errada engolida pelo Whisper (whisper-janela 97,3-101,9)"
+ },
+ {
+  "text": " cisteína,",
+  "startMs": 98100,
+  "endMs": 98250,
+  "timestampMs": null,
+  "confidence": 0.5,
+  "_inserida": "tomada errada engolida pelo Whisper (whisper-janela 97,3-101,9)"
+ },
+ {
+  "text": " o",
+  "startMs": 99070,
+  "endMs": 99220,
+  "timestampMs": null,
+  "confidence": 0.5,
+  "_inserida": "tomada errada engolida pelo Whisper (whisper-janela 97,3-101,9)"
+ },
+ {
+  "text": " aminoácido,",
+  "startMs": 99110,
+  "endMs": 99260,
+  "timestampMs": null,
+  "confidence": 0.5,
+  "_inserida": "tomada errada engolida pelo Whisper (whisper-janela 97,3-101,9)"
+ },
+ {
+  "text": " que",
+  "startMs": 99920,
+  "endMs": 100070,
+  "timestampMs": null,
+  "confidence": 0.5,
+  "_inserida": "tomada errada engolida pelo Whisper (whisper-janela 97,3-101,9)"
+ },
+ {
+  "text": " é",
+  "startMs": 100190,
+  "endMs": 100340,
+  "timestampMs": null,
+  "confidence": 0.5,
+  "_inserida": "tomada errada engolida pelo Whisper (whisper-janela 97,3-101,9)"
+ },
+ {
+  "text": " a",
+  "startMs": 100370,
+  "endMs": 100520,
+  "timestampMs": null,
+  "confidence": 0.5,
+  "_inserida": "tomada errada engolida pelo Whisper (whisper-janela 97,3-101,9)"
+ },
+ {
+  "text": " matéria",
+  "startMs": 100460,
+  "endMs": 100610,
+  "timestampMs": null,
+  "confidence": 0.5,
+  "_inserida": "tomada errada engolida pelo Whisper (whisper-janela 97,3-101,9)"
+ },
+ {
+  "text": " pré-",
+  "startMs": 101160,
+  "endMs": 101310,
+  "timestampMs": null,
+  "confidence": 0.5,
+  "_inserida": "tomada errada engolida pelo Whisper (whisper-janela 97,3-101,9)"
+ },
+ {
+  "text": " É",
+  "startMs": 103630,
+  "endMs": 103730,
   "timestampMs": null,
   "confidence": 0.790351
  },
  {
   "text": " um",
-  "startMs": 96400,
-  "endMs": 96460,
+  "startMs": 103670,
+  "endMs": 103770,
   "timestampMs": null,
   "confidence": 0.997493
  },
  {
   "text": " suplemento",
-  "startMs": 96460,
-  "endMs": 98150,
+  "startMs": 103760,
+  "endMs": 103860,
   "timestampMs": null,
   "confidence": 0.998513
  },
  {
   "text": " em",
-  "startMs": 98150,
-  "endMs": 98730,
+  "startMs": 104470,
+  "endMs": 104570,
   "timestampMs": null,
   "confidence": 0.988084
  },
  {
   "text": " cápsulas",
-  "startMs": 98730,
-  "endMs": 99550,
+  "startMs": 104560,
+  "endMs": 104660,
   "timestampMs": null,
   "confidence": 0.981439
  },
  {
   "text": " que",
-  "startMs": 99550,
-  "endMs": 100790,
+  "startMs": 105240,
+  "endMs": 105340,
   "timestampMs": null,
   "confidence": 0.95417
  },
  {
   "text": " tem",
-  "startMs": 100790,
-  "endMs": 101050,
+  "startMs": 105460,
+  "endMs": 105560,
   "timestampMs": null,
   "confidence": 0.947748
  },
  {
   "text": " cisteína,",
-  "startMs": 101050,
-  "endMs": 102920,
+  "startMs": 105750,
+  "endMs": 105850,
   "timestampMs": null,
   "confidence": 0.907423
  },
  {
   "text": " o",
-  "startMs": 102920,
-  "endMs": 103080,
+  "startMs": 106530,
+  "endMs": 106630,
   "timestampMs": null,
   "confidence": 0.96916
  },
  {
   "text": " aminoácido",
-  "startMs": 103080,
-  "endMs": 104940,
+  "startMs": 106610,
+  "endMs": 106710,
   "timestampMs": null,
   "confidence": 0.976153
  },
