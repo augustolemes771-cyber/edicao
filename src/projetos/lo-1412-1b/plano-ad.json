@@ -10,7 +10,8 @@
   "cortar [118.62, 120.74]: tomada falsa 'Mas elas' (parou e recomeçou 'Mas elas não duram muito'; whisper-janela 117-120,6 e energia 118,67-119,17)",
   "transcrição: gancho = duplas-gancho.json + 'igual' (falado: 'sem ânimo igual pra absolutamente nada'), corpo = transcrição da parte 2 +29,94 s; tudo retemporizado por alinhamento forçado MMS_FA (out/lo-1412-1b-alinhar.py / aplicar-alinhado.py); 'Tá?' final era alucinação do Whisper (whisper-janela só ouve 'Corre, aproveita') e saiu; 'Revita Beauty' dividido em duas palavras",
   "copy x gravado: a criadora disse 'fico doente' (copy 'já fico mal'), 'sem ânimo igual pra absolutamente nada', 'Gente, sai caríssimo. Além disso', 'Olha, e tudo isso ... aqui, gente', 'paguei o preço cheio' (sem 'Eu comprei e'), 'Então corre, aproveita': legenda segue a fala",
-  "música: produto físico sem trilha no vídeo; roteiro/ref não pedem música -> 'Espresso - Sabrina Carpenter' (a em alta usada no lote) só no nome do arquivo"
+  "música: produto físico sem trilha no vídeo; roteiro/ref não pedem música -> 'Espresso - Sabrina Carpenter' (a em alta usada no lote) só no nome do arquivo",
+  "manter [40.38,40.70] /s/ final de 'comprimidos', [41.60,41.85] fim de 'ambulante'/ataque de 'tomando', [115.20,115.50] /s/ de 'significa' (bordas de corte medidas com out/lo-1412-1b-bordas.py, regra 14/12)"
  ],
  "_pendenciasUsuario": [],
  "split": [],
@@ -37,6 +38,18 @@
   [
    0,
    29.94
+  ],
+  [
+   40.38,
+   40.7
+  ],
+  [
+   41.6,
+   41.85
+  ],
+  [
+   115.2,
+   115.5
   ]
  ],
  "semRegravacao": true,
