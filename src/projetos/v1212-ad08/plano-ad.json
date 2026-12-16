@@ -48,14 +48,14 @@
   "Whisper do bruto adiantado ~0,24 s (mediana) no vídeo inteiro, até 0,85 s: transcrição encaixada por alinhamento forçado MMS_FA (out/v1212-ad08-alinhar.py + aplicar-alinhado.py, base transcricao-antes-encaixe.json); conferido pela energia em 52-56 s, 84 s, 91,4-93,6 s ('montar' que o Whisper punha em 92,69 começa em 92,18) e 111,9 s.",
   "Música: produto físico (cápsulas) -> sem trilha no criativo (regra 13); roteiro e ref não pedem música: _musica = 'Espresso - Sabrina Carpenter', a mesma dos outros ADs do lote 1612; só vai no nome do arquivo.",
   "Bordas de corte medidas (out/v1212-ad08-bordas.py/buracos.py, regra 14/12): o corte de pausas comia 40-80 ms do /s/ de início de 'Só' (25,94 e 50,84), 'cisteína' (31,00), 'sem' (73,90) e 'Se' (78,12) e o fim fraco de 'certo e' (49,05) e 'embaixo' (119,05): manter começando ~0,05 s antes do ataque. Os demais pedaços com energia (12,75; 61,1; 94,6...) são respiração (banda >4,5 kHz alta, sem vozeado) e saem.",
-  "Correção 16/12 (reprova do verificador): 71,02-71,11 NÃO é respiração, é o '-po' de 'corpo' (80-400 Hz forte, hi<0,1, f0 ~137 Hz como o 'cor'); o corte em 71,017 comia a sílaba -> manter [70,99, 71,13] (acaba no buraco digital 71,11-71,13 da emenda da criadora). A emenda estende o fim até 71,20 e o trecho encosta no seguinte (71,217): fica contínuo 68,18-76,48; o estalo de boca de 10 ms em 71,185-71,195 (pico -15,5 dB numa pausa de -45 dB) passa a entrar e vai mudo por mudosBruto [71,17, 71,205].",
+  "Correção 16/12 (reprova do verificador): 71,02-71,11 NÃO é respiração, é o '-po' de 'corpo' (80-400 Hz forte, hi<0,1, f0 ~137 Hz como o 'cor'); o corte em 71,017 comia a sílaba -> manter [70,99, 71,13] (acaba no buraco digital 71,11-71,13 da emenda da criadora). A emenda estende o fim até 71,20 e o trecho encosta no seguinte (71,217): fica contínuo 68,18-76,48; o estalo de boca de 10 ms em 71,185-71,195 (pico -15,5 dB numa pausa de -45 dB) passa a entrar e vai mudo por mudosBruto [71,135, 71,195] (o mudo sai ~0,03 s depois no final medido: cobre o conteúdo ~71,165-71,225).",
   "semGrafia (16/12): as duas únicas trocas da grafia eram da copy contra a fala: 'pro' -> 'pra o' (1,56; fala 'pro', vogal [o]/[u]) e 'muita' -> 'muito a' (99,22; whisper-janela 97,5-101,5 e 98,9-100,3 ouvem 'muita atenção', vogal [a] depois do /t/). Regra de fala, não de copy; o nomes.json não trocava nada neste projeto."
  ],
  "semGrafia": true,
  "mudosBruto": [
   [
-   71.17,
-   71.205
+   71.135,
+   71.195
   ]
  ],
  "_pendenciasUsuario": []
