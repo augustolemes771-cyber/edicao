@@ -264,7 +264,6 @@ import {v1911Ad01} from './v1911-ad01/edit';
 import {v1911Ad02} from './v1911-ad02/edit';
 import {v1911Ad03} from './v1911-ad03/edit';
 import {v2011Ad01} from './v2011-ad01/edit';
-import {v2011X} from './v2011-x/edit';
 import {v2011Ad02} from './v2011-ad02/edit';
 import {edicaoSimples23110542} from './edicao-simples-2311-0542/edit';
 import {la1811Ad01r} from './la-1811-ad01r/edit';
@@ -679,7 +678,6 @@ export const projetos: Record<string, Edit> = {
 	'v1911-ad02': v1911Ad02,
 	'v1911-ad03': v1911Ad03,
 	'v2011-ad01': v2011Ad01,
-	'v2011-x': v2011X,
 	'v2011-ad02': v2011Ad02,
 	'edicao-simples-2311-0542': edicaoSimples23110542,
 	'la-1811-ad01r': la1811Ad01r,
