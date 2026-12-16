@@ -203,9 +203,9 @@
   "confidence": 0.99999
  },
  {
-  "text": " perigosa.",
-  "startMs": 10460,
-  "endMs": 11240,
+  "text": " perig@sa.",
+  "startMs": 10280,
+  "endMs": 11330,
   "timestampMs": null,
   "confidence": 0.999964
  },
@@ -2366,8 +2366,15 @@
   "confidence": 0.99987
  },
  {
-  "text": " formativa.",
+  "text": " forma",
   "startMs": 132520,
+  "endMs": 132970,
+  "timestampMs": null,
+  "confidence": 0.810237
+ },
+ {
+  "text": " ativa.",
+  "startMs": 132970,
   "endMs": 133560,
   "timestampMs": null,
   "confidence": 0.810237
