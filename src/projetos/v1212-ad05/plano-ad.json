@@ -84,6 +84,25 @@
  "split": [],
  "sons": [],
  "headline": null,
- "_avisos": [],
- "_pendenciasUsuario": []
+ "_avisos": [
+  "Tomadas: ads-literal acusou 3 REPETIÇÕES SUSPEITAS (13,86-18,27 'o problema ... o problema'; 109,53-116,85 'num pote só ... num pote'; 124,55-126,77 'pra você ... pra você'): todas são frases DIFERENTES da copy com o mesmo pedaço, não regravação; 0 TOMADA ENGOLIDA; montar-ads --so-cortes: 0 regravações. Nenhum cortar.",
+  "Transcrição: transcricao-orig.json salvo antes das edições; grafia 'amulante' -> 'ambulante' (whisper-janela 81,3-86,3 ouve 'ambulante'); 'magnésio Active 7' -> 'Magnésio Active 7'; nenhuma palavra apagada. Tempos de todas as palavras pelo alinhamento forçado MMS_FA (out/v1212-ad05-alinhar.py + aplicar-alinhado.py): o Whisper adiantava até 0,9 s (gancho 0,4-0,6 s). 'Esse' de 'Esse produto aqui' começa no início do trecho (86,55; ataque alinhado 86,62).",
+  "Produto: ela NÃO mostra o pote em nenhum quadro (folha 1/3 s do bruto inteiro out/v1212-ad05-folha.jpg; 2 qps em 86,4-92,4 s out/v1212-ad05-aponta.jpg; 1 qps em 122,5-132 s out/v1212-ad05-cta.jpg; no gancho segura só uma cápsula). B-roll SEM FUNDO (magnesio-active-7-sem-fundo.png, o mesmo do fe-1212-ad05, mesmo AD) no canto de cima à ESQUERDA (caixa [20,40,320,360], pote 194x360 em x=83): em 'Esse produto aqui' ela levanta o indicador do lado esquerdo do quadro (regra 33). O montar-ads achata PNG transparente: render em out/v1212-ad05-final-base.mp4 e sobreposição com alfa por out/v1212-ad05-sobrepor.py, pela fila da placa. Entra no quadro 2298 (76,60 s do final), o mesmo em que a legenda troca para ESSE PRODUTO AQUI (a legenda troca 1 quadro depois do corte), e fica até o fim, passando pelo CTA.",
+  "manter (bordas medidas por out/v1212-ad05-buracos.py/bordas.py, energia 150-4000 Hz e >4,5 kHz em blocos de 20 ms): /s/ de início de 'sabe' (22,13-22,30), 'Só' (41,82), 'Sem' (72,76), 'São' (101,40), 'Se ele' (125,30-125,47, junto com o fim de 'você'); fim de 'dentes' (32,80-32,96), 'preço' (72,50-72,62), 'magnésio' (44,40-44,48), 'pouco' (52,40-52,50), 'tomar' (15,56); /v/ de 'Vem' (114,86); micro-cortes de 30-70 ms com voz no meio da frase (27,46/37,20/62,40/63,40/65,60/92,06/113,50) desfeitos.",
+  "rosto.json: em 105,25 s do bruto o queixo valia 1905 (mão) e a legenda 'OU SEJA' ia para pos(540,1700); trocado pela mediana dos vizinhos (757); original em rosto-orig.json. Conferido: 0 pos(540,1700) no .ass final.",
+  "Portão APROVADO com 4 avisos conferidos: (1) audio-video 0,08 s: ffprobe dá vídeo 117,567 x áudio 117,564 s (diferença de 3 ms; o resto é o fim decodificado). (2) audio-buraco 13,28 s (= 15,69 do bruto, pausa entre 'tomar.' e 'A pessoa', sem zero digital no bruto nem no final > 1 ms) e 38,92 s (= 44,46 do bruto: queda a zero digital de 19 ms que já existe no bruto, no fim de 'magnésio.'). (3) legenda-relampago: 3 grupos de 0,24 s (limite 0,25) na fala rápida do gancho. (4) legenda-sincronia 103,9-106,0 'POTE SÓ E TEM UM': falso, o Whisper do portão estica; whisper-janela 116,2-119,7 do bruto dá 'e' 117,50/'tem' 117,94/'um' 118,06/'ótimo' 118,26 e o alinhado tem 117,83/117,93/118,13/118,31; out/v1212-ad05-sinc.py: 16 retomadas de voz no final, 0 com diferença > 0,15 s.",
+  "Copy não gravada (só aviso): 'Bom,' do início da 2ª frase (whisper-janela 3,8-8,5: 'farsa. Muita gente'). Ela fala com outras palavras em alguns pontos ('Ao invés de você sair comprando', 'me chamou muita atenção', 'num pote só'), mantido como gravado.",
+  "Sem headline: a ficha deste AD não traz linha de headline (só Ref e EDITOR); nada inventado. Ver _pendenciasUsuario.",
+  "Música: produto físico = sem trilha no vídeo; _musica 'Espresso - Sabrina Carpenter' (o roteiro não pede música; a mesma escolhida para o mesmo AD da Fernanda, fe-1212-ad05)."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "(headline) a ficha do AD 05 - Magnésio Revita não traz nenhuma linha de headline; só a Ref ssstik.io_1796395335915",
+   "temos": "nenhum texto de headline na ficha/roteiro (seção [342] de entrada/lote1612/rot/v.md)",
+   "fez": "vídeo sem headline, igual ao fe-1212-ad05 (mesmo AD)",
+   "pergunta": "Este AD leva headline? [sem headline, como está] [mandar o texto exato da headline]",
+   "bloqueia": false
+  }
+ ]
 }
