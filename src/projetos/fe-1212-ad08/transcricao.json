@@ -1883,8 +1883,15 @@
   "confidence": 0.998129
  },
  {
-  "text": " AB12",
+  "text": " a",
   "startMs": 82380,
+  "endMs": 82500,
+  "timestampMs": null,
+  "confidence": 0.7623
+ },
+ {
+  "text": " B12",
+  "startMs": 82500,
   "endMs": 82900,
   "timestampMs": null,
   "confidence": 0.7623
