@@ -773,7 +773,7 @@ for gi, g in enumerate(grupos):
             pos_ = POS(a, b)
             y_ = int(re.search(r',(\d+)\)', pos_).group(1))
             ev.append(f'Dialogue: 0,{ts(a)},{ts(b)},Pombo,,0,0,0,,{{\pos(478,{y_ - 4})}}{POMBO}')
-            ev.append(f'Dialogue: 1,{ts(a)},{ts(b)},Pop,,0,0,0,,{pos_[:-1]}\fscx35\fscy35\t(0,90,\fscx100\fscy100)}}{lim(w)}')
+            ev.append(f'Dialogue: 1,{ts(a)},{ts(b)},Pop,,0,0,0,,{pos_[:-1]}\\fscx35\\fscy35\\t(0,90,\\fscx100\\fscy100)}}{lim(w)}')
             continue
         if verm:
             caixa_ = ' '.join((r'{\alpha&H00&}' if x is w else r'{\alpha&HFF&}') + lim(x) for x in g)  # contorno grosso só na palavra falada = caixa

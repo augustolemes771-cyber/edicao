@@ -1,0 +1,49 @@
+{
+ "projeto": "lo-1512-1",
+ "fonteQ": "public/projetos/lo-1512-1/orig.mov",
+ "fonteR": "public/projetos/lo-1512-1/orig.mov",
+ "mascara": "public/projetos/mk-lo-1512-1/mascara.mp4",
+ "pares": [
+  {
+   "q": [
+    1.3,
+    7.48
+   ],
+   "falaQ": [
+    1.4,
+    7.33
+   ],
+   "pergunta": "",
+   "r": [
+    66.88,
+    68.18
+   ],
+   "falaR": [
+    67.08,
+    68.03
+   ],
+   "resposta": "",
+   "idleR": [
+    [
+     63.68,
+     66.88
+    ]
+   ],
+   "idleQ": [
+    [
+     7.48,
+     14.75
+    ]
+   ]
+  }
+ ],
+ "resto": 68.18,
+ "_nota": "RASCUNHO do duplas-medir.py: confira cada fala com a copy (pergunta/resposta = TEXTO DA COPY), o lado (x por par), se ela fica no lugar e calada nas esperas (folha/--stills), \"resto\"/\"restoFonte\"/\"restoTrechos\" e, se a mão passa por cima de quem responde, \"mascaraR\". Depois: duplas-lado.py <config> --checar e --mascaras.",
+ "_avisos": [
+  "tomada com 5 falas (usei a 1ª, 1.40-7.33; outras: 14.90-18.32, 24.38-28.60): confira",
+  "tomada com 4 falas (usei a 1ª, 67.08-68.03; outras: 78.58-80.10, 91.68-92.80): confira",
+  "tomada com 11 falas (usei a 1ª, 116.73-127.33; outras: 130.28-154.05, 154.98-159.08): confira",
+  "a ficha pede 4 pares e a energia achou 1",
+  "AVISAR O USUÁRIO: par 1, quem responde (idleR) em câmera lenta 1.93x: a criadora não gravou a espera (3.20 s de 6.18 s)"
+ ]
+}

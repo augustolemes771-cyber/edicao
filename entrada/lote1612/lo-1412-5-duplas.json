@@ -1,0 +1,21 @@
+{
+ "projeto": "lo-1412-5",
+ "fonteQ": "public/projetos/lo-1412-5/orig.mov",
+ "fonteR": "public/projetos/lo-1412-5/orig.mov",
+ "mascara": "public/projetos/mk-lo-1412-5/mascara.mp4",
+ "mascaraR": "public/projetos/mk-lo-1412-5r/mascara.mp4",
+ "recorte": {"espelhar": false, "x": 0, "y": 0, "escala": 1.0},
+ "saiEntra": {"dur": 0.35},
+ "pares": [
+  {"q": [0.7, 4.4], "falaQ": [0.8, 4.25], "pergunta": "Eu acordo cansada mesmo dormindo oito horas por dia.",
+   "r": [47.88, 51.0], "falaR": [48.08, 49.75], "resposta": "Vitamina B12.", "idleR": [[46.1, 47.88]], "idleQ": [[4.4, 6.0]]},
+  {"q": [10.6, 14.0], "falaQ": [10.72, 13.83], "pergunta": "Eu tô sem energia e sem ânimo pra nada.",
+   "r": [63.35, 66.2], "falaR": [63.55, 65.4], "resposta": "Vitamina B3.", "idleR": [[60.0, 63.35]], "idleQ": [[14.0, 16.0]]},
+  {"q": [25.35, 30.5], "falaQ": [25.45, 30.35], "pergunta": "O meu cabelo e a minha unha estão tão fracos, quebrando por qualquer coisinha.",
+   "r": [74.6, 77.0], "falaR": [74.8, 76.62], "resposta": "Vitamina B7.", "idleR": [[71.2, 74.6]], "idleQ": [[30.5, 32.0]]},
+  {"q": [36.5, 41.7], "falaQ": [36.6, 41.52], "pergunta": "Minha imunidade tá lá embaixo. Qualquer ventinho, ó, já fica doente.",
+   "r": [87.1, 89.8], "falaR": [87.28, 89.18], "resposta": "Vitamina B6.", "idleR": [[83.8, 87.1]], "idleQ": [[41.7, 43.0]]}
+ ],
+ "resto": 94.3,
+ "_nota": "16/12: 1 arquivo (14.12 5; bruto copiado para orig.mov). Quem pergunta = Lorena de top azul-marinho, à esquerda, de perfil (voz do lado, 0-45 s); quem responde = Lorena de camisa branca com o copo de vidro, fala 'Vitamina Bx' e joga o comprimido no copo (46-90 s), como a ref ssstik.io_1795281074632 e os precedentes le-2911-ad05 e lo-1412-1b. r de cada par vai até o comprimido cair no copo (medido a 4 q/s). idleR começa depois que ela termina de voltar para o lugar (entre as respostas ela vira para a esquerda e anda). saiEntra como pedido do usuário de 03/12. Corpo a partir de 94,3 s."
+}
