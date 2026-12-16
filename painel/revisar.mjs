@@ -93,6 +93,29 @@ export const criarRevisar = ({raiz}) => {
 	};
 	// Pasta sem o original (a equipe moveu só o editado): usa a cópia guardada neste PC, achada pelo nome entregue.
 	const semOrig = (origs, nome) => (origs.length || !originalLocal(projetoDoFinal(nome)) ? origs : [LOCAL]);
+	// Pedidos de reedição guardados (16/12): a pasta de reeditar é apagada na entrega, então o painel anota o pedido enquanto o vídeo está
+	// lá e mostra junto do roteiro quando ele volta em reeditados. O .txt que veio com o vídeo vale mais que a anotação.
+	const arqPedidos = path.join(raiz, '.painel', 'pedidos.json');
+	const lerPedidos = () => { try { return JSON.parse(readFileSync(arqPedidos, 'utf8')); } catch { return {}; } };
+	const chavePedido = (criadora, nome) => `${norm(criadora)}|${norm(nome)}`;
+	const anotarPedidos = (itens) => {
+		const p = lerPedidos();
+		let mudou = false;
+		for (const i of itens) {
+			if (i.estado !== 'reeditar' || !i.nota || norm(i.nota) === norm(i.nome)) continue;
+			const k = chavePedido(i.criadora, i.nome);
+			if (p[k]?.texto !== i.nota) { p[k] = {texto: i.nota, em: Date.now()}; mudou = true; }
+		}
+		if (!mudou) return;
+		mkdirSync(path.dirname(arqPedidos), {recursive: true});
+		writeFileSync(`${arqPedidos}.tmp`, JSON.stringify(p, null, 1), 'utf8');
+		renameSync(`${arqPedidos}.tmp`, arqPedidos);
+	};
+	const pedidoFeito = (dir, criadora, nome) => {
+		const f = path.join(dir, ARQ_PEDIDO);
+		try { if (existsSync(f)) { const t = readFileSync(f, 'utf8').replace(/^﻿/, '').trim(); if (t) return t; } } catch {}
+		return lerPedidos()[chavePedido(criadora, nome)]?.texto ?? '';
+	};
 	const item = (base, dir, criadora, estado) => {
 		const nome = path.basename(dir);
 		const vs = videos(dir);
@@ -108,6 +131,7 @@ export const criarRevisar = ({raiz}) => {
 			originais: semOrig(vs.filter((v) => v !== editado), nome),
 			nota: estado === 'reeditar' ? pedido(dir, editado, nome) : '',
 			motivo: estado === 'pronto' ? '' : motivo(dir),
+			...(estado === 'reeditado' ? {pedido: pedidoFeito(dir, criadora, nome)} : {}),
 			quando: mtime(path.join(dir, editado)),
 		};
 	};
@@ -135,7 +159,9 @@ export const criarRevisar = ({raiz}) => {
 				} else itens.push(item(base, f, criadora, 'pronto'));
 			}
 		}
-		return itens.filter(Boolean).sort((a, b) => b.quando - a.quando);
+		const r = itens.filter(Boolean).sort((a, b) => b.quando - a.quando);
+		try { anotarPedidos(r); } catch {}
+		return r;
 	};
 	// ---------- Postados ----------
 	const entregas = () => {

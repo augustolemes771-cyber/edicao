@@ -66,7 +66,7 @@ const desenharPaineis = () => {
 	} else if (!S.verOriginal && !comPronto && vo.src) { vo.pause(); }
 	if (S.verRoteiro && $('#roteiro').dataset.id !== it.id) carregarRoteiro(it);
 };
-const mostrarMotivo = (it) => { $('#motivo').hidden = !it.motivo; $('#motivoTexto').textContent = it.motivo || ''; };
+const mostrarMotivo = (it) => { $('#pedido').hidden = it.estado !== 'reeditado'; $('#pedidoTexto').textContent = it.pedido || 'O pedido não ficou guardado para este vídeo.'; $('#motivo').hidden = !it.motivo; $('#motivoTexto').textContent = it.motivo || ''; };
 const abrir = (it) => {
 	S.atual = it;
 	$('#vazio').hidden = !!it;
