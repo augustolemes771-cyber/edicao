@@ -139,8 +139,30 @@
    168.95
   ]
  ],
- "_avisos": [],
- "_pendenciasUsuario": [],
+ "_avisos": [
+  "Bruto convertido para 30 fps CFR pela sessão principal às 13:14 (original em bruto-original.mov); silencios/rosto refeitos depois; nenhum render foi feito com o bruto antigo.",
+  "ads-literal: REPETIÇÃO SUSPEITA 35,59-42,39 = tomada errada 'Fica aquela sensação de que... Errei.' -> cortar [[36.58, 40.68]] (do /f/ do 1º 'Fica' 36,62 ao /f/ do recomeço 40,70, medidos pela energia >4,5 kHz). 97,23-103,37 ('me ajudou ... Ele me ajudou'), 115,76-123,21 ('que ajuda ... que ajuda') e 163,08-173,72 ('aqui embaixo' 2x) = frases paralelas da própria copy, ficam.",
+  "Transcrição: original do Whisper salvo em transcricao-orig.json; correções em transcricao-antes-encaixe.json: 'polagem' -> 'colágeno', 'vício' -> 'viço'; 2º 'cabelo' (140,28 s) apagado: alucinação do Whisper (whisper-janela 138,2-141,8 ouve um 'cabelo' só e a energia mostra uma palavra contínua 140,20-140,95) -> aviso transcricao-editada ['cabelo'] justificado.",
+  "'o link' em 165,2 s (antes de 'significa') é alucinação do Whisper: energia = silêncio 165,05-165,55 entre o 'cê' de 'você' (164,80-165,00) e o /s/ de 'significa' (165,60); whisper-janela 163,0-167,6 e o literal não ouvem. As 2 palavras ficam no transcricao.json (o portão compara com o orig), postas no silêncio 165,15-165,45, e saem pelo cortar [[165.10, 165.50]] (só silêncio).",
+  "Tempos da legenda: alinhamento forçado MMS_FA (out/le-1312-sup04-alinhar.py + aplicar-alinhado.py, receita fe-1212-ad04). O Whisper estava até 1,7 s adiantado (ex.: 'Ou seus' em 3,33 dentro da pausa 3,23-4,97). Conferido: a 1ª palavra depois de 20 pausas do silencios.json cai a <= 0,08 s do fim da pausa (Ou 5,03/4,97; Olha 13,27/13,18; Fica 40,76/40,83; Mas 54,41/54,42; Pra 78,04/78,08; Quando 90,55/90,60; São 142,86/142,90; Então 160,26/160,25; É 170,89/170,85; e 174,03/173,97).",
+  "manter: [0.66,0.80] (ataque do 'Amiga' em ~0,70; com 0,55 o Whisper do portão alucinou o gancho inteiro, 0,66 resolve) e 26 pontos em que o corte de pausas comia sílaba fraca ou /s/ (medidos por out/le-1312-sup04-buracos.py e -bordas.py: 'Ou' 4,77, final de 'olhos' 6,15, 'caídos' 8,21, 'assim' 16,69, 'Junto' 25,78, 'sem' 27,53, 'no' 34,25, /f/ de 'Fica' 40,70, 'saúde' 57,85, 'só' 61,15, 'eles' 66,25, 'cai' 71,45, 'sustentação' 76,60, 'nutrientes' 107,91, 'só' 109,70, 'livres' 136,63, 'unhas' 142,28, 'São' 142,8, 'separados' 156,51, 'significa' 165,60, 'unidades' 168,85 ...). Depois disso out/le-1312-sup04-buracos.py só acusa voz dentro de 2 cortes: a tomada errada e 'tá?' em 170,22-170,44 (muleta fora da copy, entre 'estoque' e 'É só você', cortada de propósito).",
+  "Tela dividida: só a ilustração de cima do ssstik.io_1796776329279 (crop 400x352 a partir de x 88, mesmo recorte de fe-1212-ad04/lo-0912-4), sem o áudio dele (mudoOk), de 0 a 12,55 s do bruto = 0-9,0 s do final; termina no fim da frase 'acabando com a sua beleza?', no corte da pausa antes de 'Olha' (8 s exatos cairia no meio da frase). rostoY 968/olhosY 886 (rosto-topo.py).",
+  "Headline e B-roll entram por sobreposição com alfa DEPOIS do render (out/le-1312-sup04-sobrepor.py sobre out/le-1312-sup04-final-base.mp4): tarja vermelha arredondada, texto branco em 1 linha (Arial Bold 48 px para caber em 1 linha), centro y 960 = na emenda da tela dividida como na captura 2026-12-08 211520, de 0 a 3,0 s; pote Rejuvex Ultra sem fundo flutuando (sobe e desce 14 px, sombra) 5 s a partir de 'Rejuvex' (99,36 s do bruto = 1:18,9-1:23,9 do final), no canto de cima à direita sobre a estante (embaixo ficam a legenda e a mão dela), sem tela dividida. A Letícia não mostra o produto em nenhum quadro (folha out/le-1312-sup04-folha.jpg, quadros 99-101,5 s).",
+  "Legenda corrigida antes do render por out/le-1312-sup04-montar.py (montar-ads sem alteração): grupos de 0-3,8 s descem de y 960 para 1080 (a tarja da headline ocupa 923-997); o grupo 'BELEZA' termina no fim do split (ia 0,16 s além, sobre a testa em tela cheia); no CTA, grupos que encostavam na seta (x 150-330) andam para a direita com espaços duros \\h e \\q2 com quebra manual, mantendo \\pos(540,y) (com outro x o portão supõe y 1200 e acusou legenda-tampa-rosto falsa na 1ª montagem).",
+  "Música: produto físico (regra 13) -> sem trilha no criativo; roteiro e ref não pedem música: _musica = 'Espresso - Sabrina Carpenter', a mesma dos outros ADs Rejuvex do lote (fe-1212-ad04, fe-1012-ad06); só vai no nome do arquivo.",
+  "PORTÃO: REPROVA legenda-sincronia 90,1-96,0 s do final ('CÁPSULAS QUE TEM COLÁGENO HIDROLISADO', até 1,1 s) = falso: é o Whisper do final (rev) que está adiantado nesse trecho contínuo (sem pausa de 111,45 a 115,92 s do bruto). Prova no bruto: whisper-janela 112,95-116,0 = em 113,02 / cápsulas 113,13 / que 114,02 / tem 114,21 / colágeno 114,43 / hidrolisado 115,09; whisper-janela 116,25-120,6 = que 116,27 / ajuda 116,59 / manter 117,24 / firmeza 118,02 / sustentação 118,97; energia (blocos de 50 ms): /k/ de 'cápsulas' 113,20-113,30, /s/ 113,60-113,70, 'que' 114,10, 'firmeza' 118,22, /s/ de 'sustentação' 119,06; a legenda (alinhamento: em 113,07, cápsulas 113,27, que 114,01, tem 114,19, colágeno 114,41, hidrolisado 114,93, firmeza 118,20, sustentação 119,12) fica a <= 0,18 s desses ataques; o rev põe 'em' 0,36 s e 'sustentação' 1,0 s antes. Na 1ª montagem o mesmo trecho deu 'até 1,0 s'. Avisos legenda-sincronia 62,0-64,7 ('E HIDRATADA ELA PRECISA DE') e 84,2-87,1 ('MINHAS UNHAS OS NUTRIENTES QUE') também falsos: 'ficar' /f/ 78,35-78,40, 'firme' 78,68, 'ela' 80,18, 'precisa' /p/ 80,45 batem com o alinhamento; 'que' depois da pausa 107,78-108,42 cai em 108,39.",
+  "Outros avisos do portão: audio-buraco (silêncio digital de 0,03-0,08 s nas emendas do corte de pausas, padrão do montar-ads); cabeca-cortada 3-5,2 s (gancho gravado em close com o celular na mão: o alto da cabeça encosta na emenda da tela dividida; sem zoom, regra 1); audio-video 0,07 s (o AAC da base do montar-ads já termina assim; contêiner 141,466 x 141,462 s)."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "música (regra 13: só no nome do arquivo); roteiro e ref não pedem nenhuma",
+   "temos": "sem trilha no criativo",
+   "fez": "_musica = 'Espresso - Sabrina Carpenter' (a mesma dos outros ADs Rejuvex do lote)",
+   "pergunta": "Confirma a música do nome do arquivo? [Espresso - Sabrina Carpenter] [outra]",
+   "bloqueia": false
+  }
+ ],
  "rostoY": 968,
  "olhosY": 886
 }
