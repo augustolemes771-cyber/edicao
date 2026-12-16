@@ -25,6 +25,7 @@
 	<aside class="rev-lista">
 		<div class="filtros" id="filtros" role="tablist">
 			<button data-f="todos" aria-selected="true">Todos</button>
+			<button data-f="pendente" title="Gravações novas que esperam edição + vídeos para reeditar">Pendentes</button>
 			<button data-f="pronto">Prontos</button>
 			<button data-f="reeditado">Reeditados</button>
 			<button data-f="reeditar">Reeditar</button>
@@ -48,7 +49,7 @@
 			<details class="motivo" id="motivo" hidden><summary>Por que o erro aconteceu</summary><p id="motivoTexto"></p></details>
 			<div class="paineis" id="paineis">
 				<figure class="painel">
-					<figcaption>Editado</figcaption>
+					<figcaption id="rotEditado">Editado</figcaption>
 					<video id="vEditado" controls preload="metadata" playsinline></video>
 				</figure>
 				<figure class="painel" id="pOriginal" hidden>

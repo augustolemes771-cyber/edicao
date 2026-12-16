@@ -5,10 +5,12 @@
 //               nome original (08/12). Pastas antigas de reeditar podem ter o pedido no nome do arquivo (jeito manual).
 // Postado (16/12): vídeo que saiu de "videos prontos" (está em facebook/ ou outra pasta da criadora, ou foi entregue e não está
 //               mais no Drive). Só consulta: não dá para aprovar nem reprovar. "aprovados" não conta como postado.
+// Pendente (16/12): gravação na origem CONTAS(FELIPE EDITAR) esperando edição, com os mesmos critérios do `lote.py listar`
+//               (criadoras e pastas puladas são lidas de lá). Só consulta.
 // Vídeo SOLTO em reeditar (09/12: o usuário move só o arquivo, renomeado com o erro, sem a pasta): é identificado pelo
 // tamanho igual ao out/<p>-final.mp4 deste PC (a entrega copia byte a byte); o original vem da cópia local do projeto
 // (public/projetos/<p>/bruto-orig.mov ou bruto.mov) e, ao aprovar/reprovar, o vídeo ganha a pasta <nome>/ certa.
-import {copyFileSync, existsSync, readFileSync, readdirSync, renameSync, statSync, mkdirSync, writeFileSync} from 'node:fs';
+import {closeSync, copyFileSync, openSync, readSync, existsSync, readFileSync, readdirSync, renameSync, statSync, mkdirSync, writeFileSync} from 'node:fs';
 import path from 'node:path';
 
 const VIDEO = /\.(mp4|mov|m4v|webm)$/i;
@@ -135,7 +137,7 @@ export const criarRevisar = ({raiz}) => {
 		if (existsSync(f)) for (const l of readFileSync(f, 'utf8').split('\n')) { try { const j = JSON.parse(l); if (j.projeto && j.alvo) r.set(j.projeto, j.alvo.replace(/\\/g, '/')); } catch {} }
 		return r;
 	};
-	let cachePost = {em: 0, itens: [], arqs: new Map()};
+	let cachePost = {em: 0, itens: [], arqs: new Map(), tamanhos: new Set()};
 	const postados = (forcar) => {
 		if (!forcar && Date.now() - cachePost.em < 25000) return cachePost;
 		const base = destino();
@@ -143,6 +145,7 @@ export const criarRevisar = ({raiz}) => {
 		const porTam = finais();
 		const porNome = new Map([...ent].map(([p, a]) => [norm(path.parse(a).name), p]));
 		const itens = [], arqs = new Map();
+		const tamanhos = new Set(); // tudo o que já foi entregue (editados e originais): gravação igual na origem não é pendente
 		const nomes = new Set(), projetos = new Set(); // tudo o que ainda está em algum lugar do Drive
 		const nomeCriadora = (c) => c.replace(/[\s(-]*(postar|p\))?[\s)-]*$/i, '').trim() || c;
 		const tamanho = (f) => { try { return statSync(f).size; } catch { return -1; } };
@@ -156,6 +159,7 @@ export const criarRevisar = ({raiz}) => {
 		const andar = (dir, criadora, conta, nivel) => {
 			const filhos = ls(dir);
 			const vs = filhos.filter((n) => VIDEO.test(n));
+			for (const n of filhos) if (VIDEO.test(n) || !n.includes('.')) { const f = path.join(dir, n); if (!ehDir(f)) tamanhos.add(tamanho(f)); }
 			const local = path.relative(base, dir).split(path.sep).slice(1);
 			// Pasta de UM vídeo (o editado tem o nome da pasta): os outros vídeos dela são os originais.
 			const ed = vs.find((n) => norm(path.parse(n).name) === norm(path.basename(dir)));
@@ -197,10 +201,62 @@ export const criarRevisar = ({raiz}) => {
 				editado: tem ? `${p}-final.mp4` : '', originais: originalLocal(p) ? [LOCAL] : [], nota: '', onde: '', quando: tem ? mtime(f) : 0,
 			}, tem ? f : null, null);
 		}
-		cachePost = {em: Date.now(), itens: itens.sort((a, b) => b.quando - a.quando), arqs};
+		cachePost = {em: Date.now(), itens: itens.sort((a, b) => b.quando - a.quando), arqs, tamanhos};
 		return cachePost;
 	};
-	const acharPostado = (id) => postados().arqs.get(id);
+	// ---------- Pendentes (ainda na origem, sem edição) ----------
+	let cachePend = {em: 0, itens: [], arqs: new Map()};
+	const ehGravacao = (f, n) => { // igual ao eh_video do lote.py: extensão ou, sem extensão, cabeçalho MP4/MOV
+		if (/\.(mp4|mov|m4v)$/i.test(n)) return true;
+		if (n.includes('.')) return false;
+		try {
+			const h = openSync(f, 'r'), b = Buffer.alloc(8);
+			try { readSync(h, b, 0, 8, 0); } finally { closeSync(h); }
+			return ['ftyp', 'moov', 'mdat', 'wide'].includes(b.toString('latin1', 4, 8));
+		} catch { return false; }
+	};
+	const pendentes = (conhecidas = []) => {
+		if (Date.now() - cachePend.em < 5000) return cachePend;
+		const origem = /^ORIGEM\s*=\s*'([^']+)'/m.exec(readFileSync(path.join(raiz, 'scripts/entrega.py'), 'utf8'))?.[1];
+		const itens = [], arqs = new Map();
+		if (!origem || !existsSync(origem)) return (cachePend = {em: Date.now(), itens, arqs});
+		const lote = readFileSync(path.join(raiz, 'scripts/lote.py'), 'utf8');
+		const pular = new RegExp(/^PULAR\s*=\s*re\.compile\(r'(.+)', re\.I\)/m.exec(lote)[1], 'i');
+		// Projeto de cada gravação já listada num lote (dá o roteiro); a lista mais nova vale.
+		const proj = new Map();
+		const dirL = path.join(raiz, 'entrada');
+		const listas = ls(dirL).filter((n) => n.startsWith('lote')).map((n) => path.join(dirL, n, 'lista.tsv')).filter((f) => existsSync(f)).sort((a, b) => mtime(a) - mtime(b));
+		for (const f of listas) for (const l of readFileSync(f, 'utf8').split(/\r?\n/)) { const [p, rel] = l.split('\t'); if (rel) proj.set(rel, p); }
+		const ent = entregas();
+		const jaFeitos = postados().tamanhos;
+		for (const m of lote.matchAll(/^ {4}'([^']+)': \('[^']*', '([^']+)'/gm)) {
+			const pasta = m[1];
+			const criadora = conhecidas.find((c) => [norm(pasta), norm(m[2])].includes(norm(c))) ?? pasta;
+			const andar = (dir, nivel) => {
+				for (const n of ls(dir)) {
+					const f = path.join(dir, n);
+					if (ehDir(f)) { if (nivel < 8) andar(f, nivel + 1); continue; }
+					const rel = path.relative(origem, f).split(path.sep).join('/');
+					if (pular.test(rel) || !ehGravacao(f, n)) continue;
+					const quando = mtime(f);
+					if (Date.now() - quando < 120000) continue; // ainda subindo
+					try { if (jaFeitos.has(statSync(f).size)) continue; } catch { continue; } // já editado e entregue: só falta sair da origem
+					const projeto = proj.get(rel) ?? null;
+					const id = `__origem__/${rel}`;
+					itens.push({
+						id, criadora, estado: 'pendente', nome: VIDEO.test(n) ? path.parse(n).name.trim() : n, projeto, editado: n, originais: [], quando,
+						nota: projeto && ent.has(projeto) ? 'Já existe uma entrega deste vídeo, mas a gravação está de novo na pasta de origem.' : '',
+						onde: rel.split('/').slice(0, -1).join('/'),
+					});
+					arqs.set(id, {f, projeto, originais: [], editado: n, dir: null});
+				}
+			};
+			andar(path.join(origem, pasta), 1);
+		}
+		return (cachePend = {em: Date.now(), itens: itens.sort((a, b) => b.quando - a.quando), arqs});
+	};
+	// Itens só de consulta (postado ou pendente).
+	const acharPostado = (id) => (String(id).startsWith('__origem__/') ? pendentes().arqs.get(id) : postados().arqs.get(id));
 	// Caminho seguro dentro de CONTAS A POSTAR(ttk) (nada fora dele é lido ou movido).
 	const resolver = (rel) => {
 		const base = destino();
@@ -367,5 +423,9 @@ export const criarRevisar = ({raiz}) => {
 		if (!achou) return {achou: false};
 		return {achou: true, projeto: achou.projeto, ...lerFicha(readFileSync(achou.f, 'utf8'))};
 	};
-	return {listar: () => [...listar(), ...postados().itens], aprovar, reprovar, caminhoVideo, roteiro};
+	const tudo = () => {
+		const a = [...listar(), ...postados().itens];
+		return [...a, ...pendentes([...new Set(a.map((i) => i.criadora))]).itens];
+	};
+	return {listar: tudo, aprovar, reprovar, caminhoVideo, roteiro};
 };
