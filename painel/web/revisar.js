@@ -15,23 +15,26 @@ let toastT;
 const toast = (msg) => { const el = $('#toast'); el.textContent = msg; el.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => el.classList.remove('on'), 4200); };
 const lembrar = (k, v) => { try { if (v === undefined) return localStorage.getItem(`revisar:${k}`); localStorage.setItem(`revisar:${k}`, v); } catch {} };
 
-const NOMES = {pronto: 'Pronto', reeditado: 'Reeditado', reeditar: 'Reeditar'};
+const NOMES = {pronto: 'Pronto', reeditado: 'Reeditado', reeditar: 'Reeditar', postado: 'Postado'};
 const S = {itens: [], filtro: 'todos', criadora: '', atual: null, verOriginal: lembrar('original') === '1', verRoteiro: lembrar('roteiro') === '1'};
 const video = (it, arq) => `/api/revisar/video?id=${enc(it.id)}&arq=${enc(arq)}&t=${enc(T)}`;
-const visiveis = () => S.itens.filter((i) => (S.filtro === 'todos' || i.estado === S.filtro) && (!S.criadora || i.criadora === S.criadora));
+// "Todos" = o que falta revisar; os postados ficam só na aba deles.
+const noFiltro = (i, f) => (f === 'todos' ? i.estado !== 'postado' : i.estado === f);
+const visiveis = () => S.itens.filter((i) => noFiltro(i, S.filtro) && (!S.criadora || i.criadora === S.criadora));
 
 const desenharLista = () => {
 	const vs = visiveis();
 	for (const b of document.querySelectorAll('#filtros button')) {
 		const f = b.dataset.f;
-		const n = S.itens.filter((i) => (f === 'todos' || i.estado === f) && (!S.criadora || i.criadora === S.criadora)).length;
-		b.innerHTML = `${{todos: 'Todos', pronto: 'Prontos', reeditado: 'Reeditados', reeditar: 'Reeditar'}[f]} <small>${n}</small>`;
+		const n = S.itens.filter((i) => noFiltro(i, f) && (!S.criadora || i.criadora === S.criadora)).length;
+		b.innerHTML = `${{todos: 'Todos', pronto: 'Prontos', reeditado: 'Reeditados', reeditar: 'Reeditar', postado: 'Postados'}[f]} <small>${n}</small>`;
 		b.setAttribute('aria-selected', String(f === S.filtro));
 	}
 	$('#lista').innerHTML = vs.length
 		? vs.map((i) => `<li data-id="${esc(i.id)}" aria-current="${S.atual?.id === i.id}"><b>${esc(i.nome)}</b><span><i class="selo ${i.estado}">${NOMES[i.estado]}</i>${esc(i.criadora)}</span>${i.nota ? `<em title="${esc(i.nota)}">${esc(i.nota)}</em>` : ''}</li>`).join('')
 		: '<li class="carregando">Nenhum vídeo aqui.</li>';
-	$('#resumo').textContent = `${S.itens.length} vídeo${S.itens.length === 1 ? '' : 's'} para revisar`;
+	const post = S.itens.filter((i) => i.estado === 'postado').length, rev = S.itens.length - post;
+	$('#resumo').textContent = `${rev} vídeo${rev === 1 ? '' : 's'} para revisar · ${post} postado${post === 1 ? '' : 's'}`;
 };
 const desenharPaineis = () => {
 	$('#verOriginal').setAttribute('aria-pressed', String(S.verOriginal));
@@ -48,6 +51,7 @@ const desenharPaineis = () => {
 	} else if (!S.verOriginal && vo.src) { vo.pause(); }
 	if (S.verRoteiro && $('#roteiro').dataset.id !== it.id) carregarRoteiro(it);
 };
+const mostrarMotivo = (it) => { $('#motivo').hidden = !it.motivo; $('#motivoTexto').textContent = it.motivo || ''; };
 const abrir = (it) => {
 	S.atual = it;
 	$('#vazio').hidden = !!it;
@@ -55,11 +59,13 @@ const abrir = (it) => {
 	desenharLista();
 	if (!it) return;
 	$('#titulo').textContent = it.nome;
-	$('#sub').textContent = `${it.criadora} · ${NOMES[it.estado]}${it.solto ? ' · arquivo solto em reeditar (ganha a pasta certa ao aprovar ou reprovar)' : ''}${it.originais.length ? '' : ' · sem original'}`;
+	$('#sub').textContent = `${it.criadora} · ${NOMES[it.estado]}${it.solto ? ' · arquivo solto em reeditar (ganha a pasta certa ao aprovar ou reprovar)' : ''}${it.estado === 'postado' ? (it.onde ? ` em ${it.onde}` : ' · não está mais no Drive') : ''}${it.originais.length ? '' : ' · sem original'}`;
+	$('.decidir').hidden = it.estado === 'postado';
 	$('#nota').hidden = !it.nota;
-	$('#nota').textContent = it.nota ? `Pedido de reedição: ${it.nota}` : '';
+	$('#nota').textContent = it.nota ? `Pedido de reedição: ${it.nota}` : ''; mostrarMotivo(it);
 	const ve = $('#vEditado');
-	ve.src = video(it, it.editado);
+	if (it.editado) ve.src = video(it, it.editado);
+	else { ve.removeAttribute('src'); ve.load(); }
 	const vo = $('#vOriginal');
 	vo.removeAttribute('src'); vo.dataset.src = ''; vo.load();
 	const q = $('#qualOriginal');
@@ -166,13 +172,14 @@ const carregar = async (saiu) => {
 		// Continua lá: só troca os dados (pedido, originais) sem reiniciar o vídeo que está tocando.
 		S.atual = mesmo;
 		$('#nota').hidden = !mesmo.nota;
-		$('#nota').textContent = mesmo.nota ? `Pedido de reedição: ${mesmo.nota}` : '';
+		$('#nota').textContent = mesmo.nota ? `Pedido de reedição: ${mesmo.nota}` : ''; mostrarMotivo(mesmo);
 		desenharLista();
 	} else if (!$('#caixaReprovar').hidden && $('#texto').value.trim()) {
 		desenharLista(); // está escrevendo o pedido: não troca de vídeo no meio
 		toast('Este vídeo foi movido no Drive. O pedido não será enviado.');
 	} else {
-		toast(`${S.atual.nome} foi movido direto no Drive e saiu da lista.`);
+		const postou = S.itens.some((x) => x.estado === 'postado' && x.nome === S.atual.nome);
+		toast(postou ? `${S.atual.nome} saiu de videos prontos: agora está em Postados.` : `${S.atual.nome} foi movido direto no Drive e saiu da lista.`);
 		abrir(vs[Math.min(Math.max(pos, 0), vs.length - 1)] ?? null);
 	}
 };

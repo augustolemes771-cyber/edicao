@@ -3,6 +3,8 @@
 //   Aprovar  -> move a pasta do vídeo para <Criadora>/aprovados/<nome>/ (fora de videos prontos).
 //   Reprovar -> move para videos prontos/reeditar/<nome>/ com o pedido completo em "o que refazer.txt" e o editado com o
 //               nome original (08/12). Pastas antigas de reeditar podem ter o pedido no nome do arquivo (jeito manual).
+// Postado (16/12): vídeo que saiu de "videos prontos" (está em facebook/ ou outra pasta da criadora, ou foi entregue e não está
+//               mais no Drive). Só consulta: não dá para aprovar nem reprovar. "aprovados" não conta como postado.
 // Vídeo SOLTO em reeditar (09/12: o usuário move só o arquivo, renomeado com o erro, sem a pasta): é identificado pelo
 // tamanho igual ao out/<p>-final.mp4 deste PC (a entrega copia byte a byte); o original vem da cópia local do projeto
 // (public/projetos/<p>/bruto-orig.mov ou bruto.mov) e, ao aprovar/reprovar, o vídeo ganha a pasta <nome>/ certa.
@@ -11,6 +13,7 @@ import path from 'node:path';
 
 const VIDEO = /\.(mp4|mov|m4v|webm)$/i;
 export const ARQ_PEDIDO = 'o que refazer.txt';
+export const ARQ_MOTIVO = 'por que aconteceu.txt'; // causa do erro, escrita por quem reedita (16/12)
 const LOCAL = '__local__'; // "arquivo" do original guardado neste PC
 const IGNORAR = new Set(['desktop.ini', '.ds_store', 'thumbs.db']);
 const NAO_EDITAR = ['denner'];
@@ -44,6 +47,7 @@ export const criarRevisar = ({raiz}) => {
 		if (existsSync(f)) { try { return readFileSync(f, 'utf8').trim(); } catch {} }
 		return norm(path.parse(editado).name) !== norm(nome) ? path.parse(editado).name : '';
 	};
+	const motivo = (dir) => { const f = path.join(dir, ARQ_MOTIVO); try { return existsSync(f) ? readFileSync(f, 'utf8').replace(/^\uFEFF/, '').trim() : ''; } catch { return ''; } };
 	// Finais montados neste PC: tamanho -> projeto e nome entregue (out/conferir/entregas.jsonl).
 	const finais = () => {
 		const entregue = {};
@@ -94,6 +98,7 @@ export const criarRevisar = ({raiz}) => {
 			editado,
 			originais: semOrig(vs.filter((v) => v !== editado), nome),
 			nota: estado === 'reeditar' ? pedido(dir, editado, nome) : '',
+			motivo: estado === 'pronto' ? '' : motivo(dir),
 			quando: mtime(path.join(dir, editado)),
 		};
 	};
@@ -123,6 +128,79 @@ export const criarRevisar = ({raiz}) => {
 		}
 		return itens.filter(Boolean).sort((a, b) => b.quando - a.quando);
 	};
+	// ---------- Postados ----------
+	const entregas = () => {
+		const r = new Map(); // projeto -> último destino entregue
+		const f = path.join(raiz, 'out/conferir/entregas.jsonl');
+		if (existsSync(f)) for (const l of readFileSync(f, 'utf8').split('\n')) { try { const j = JSON.parse(l); if (j.projeto && j.alvo) r.set(j.projeto, j.alvo.replace(/\\/g, '/')); } catch {} }
+		return r;
+	};
+	let cachePost = {em: 0, itens: [], arqs: new Map()};
+	const postados = (forcar) => {
+		if (!forcar && Date.now() - cachePost.em < 25000) return cachePost;
+		const base = destino();
+		const ent = entregas();
+		const porTam = finais();
+		const porNome = new Map([...ent].map(([p, a]) => [norm(path.parse(a).name), p]));
+		const itens = [], arqs = new Map();
+		const nomes = new Set(), projetos = new Set(); // tudo o que ainda está em algum lugar do Drive
+		const nomeCriadora = (c) => c.replace(/[\s(-]*(postar|p\))?[\s)-]*$/i, '').trim() || c;
+		const tamanho = (f) => { try { return statSync(f).size; } catch { return -1; } };
+		const marcar = (f) => {
+			const ach = porTam.get(tamanho(f));
+			nomes.add(norm(path.parse(f).name));
+			if (ach) projetos.add(ach.projeto);
+			return ach;
+		};
+		const por = (it, f, dir) => { itens.push(it); arqs.set(it.id, {f, dir, projeto: it.projeto, originais: it.originais, editado: it.editado}); };
+		const andar = (dir, criadora, conta, nivel) => {
+			const filhos = ls(dir);
+			const vs = filhos.filter((n) => VIDEO.test(n));
+			const local = path.relative(base, dir).split(path.sep).slice(1);
+			// Pasta de UM vídeo (o editado tem o nome da pasta): os outros vídeos dela são os originais.
+			const ed = vs.find((n) => norm(path.parse(n).name) === norm(path.basename(dir)));
+			for (const n of ed ? [ed] : vs) {
+				const f = path.join(dir, n);
+				const ach = marcar(f);
+				if (!conta) continue;
+				const nome = path.parse(n).name;
+				const projeto = ach?.projeto ?? porNome.get(norm(nome)) ?? null;
+				const outros = ed ? videos(dir).filter((v) => v !== ed) : [];
+				por({
+					id: path.relative(base, f).split(path.sep).join('/'), criadora, estado: 'postado', nome: ach?.nome ?? nome, projeto,
+					editado: n, originais: outros.length ? outros : originalLocal(projeto) ? [LOCAL] : [], nota: '',
+					onde: (ed ? local.slice(0, -1) : local).join('/'), quando: mtime(f),
+				}, f, dir);
+			}
+			if (!ed && nivel < 6) for (const n of filhos) { const f = path.join(dir, n); if (!VIDEO.test(n) && ehDir(f)) andar(f, criadora, conta, nivel + 1); }
+		};
+		for (const c of ls(base)) {
+			const pc = path.join(base, c);
+			if (!ehDir(pc) || NAO_EDITAR.some((x) => norm(c).startsWith(x)) || !sub(pc, 'videos prontos')) continue;
+			for (const d of ls(pc)) {
+				const f = path.join(pc, d);
+				if (ehDir(f)) andar(f, nomeCriadora(c), !['videos prontos', 'aprovados'].includes(norm(d)), 1);
+			}
+		}
+		// Entregue e não está mais em pasta nenhuma: também saiu de "videos prontos" (assiste pelo final guardado neste PC).
+		for (const [p, a] of ent) {
+			const nome = path.parse(a).name;
+			if (projetos.has(p) || nomes.has(norm(nome))) continue;
+			const partes = a.split('/');
+			const i = partes.findIndex((x) => x.startsWith('CONTAS A POSTAR'));
+			if (i < 0 || !/^[\w.-]+$/.test(p)) continue;
+			const f = path.join(raiz, 'out', `${p}-final.mp4`);
+			const tem = existsSync(f);
+			nomes.add(norm(nome)); // o mesmo vídeo entregue por dois projetos aparece uma vez só
+			por({
+				id: `__fora__/${p}`, criadora: nomeCriadora(partes[i + 1]), estado: 'postado', nome, projeto: p,
+				editado: tem ? `${p}-final.mp4` : '', originais: originalLocal(p) ? [LOCAL] : [], nota: '', onde: '', quando: tem ? mtime(f) : 0,
+			}, tem ? f : null, null);
+		}
+		cachePost = {em: Date.now(), itens: itens.sort((a, b) => b.quando - a.quando), arqs};
+		return cachePost;
+	};
+	const acharPostado = (id) => postados().arqs.get(id);
 	// Caminho seguro dentro de CONTAS A POSTAR(ttk) (nada fora dele é lido ou movido).
 	const resolver = (rel) => {
 		const base = destino();
@@ -190,6 +268,12 @@ export const criarRevisar = ({raiz}) => {
 		return {ok: true, para: path.relative(v.base, para).split(path.sep).join('/')};
 	};
 	const caminhoVideo = (id, arq) => {
+		const post = acharPostado(id); // só serve o que a própria lista de postados achou
+		if (post) {
+			const f = arq === LOCAL ? originalLocal(post.projeto) : arq === post.editado ? post.f : post.originais.includes(arq) && post.dir ? path.join(post.dir, arq) : null;
+			if (!f) throw Object.assign(new Error('Arquivo inválido'), {codigo: 400});
+			return f;
+		}
 		const v = pastaDoVideo(id);
 		if (v.solto) {
 			if (arq === LOCAL) { const o = originalLocal(v.solto.projeto); if (o) return o; }
@@ -267,6 +351,11 @@ export const criarRevisar = ({raiz}) => {
 		return m ? path.basename(m[1].trim()).replace(/[\\/:*?"<>|]/g, ' ') : null;
 	};
 	const roteiro = ({id}) => {
+		const post = acharPostado(id);
+		if (post) {
+			const f = post.projeto && fichas().find((x) => path.basename(x) === `ficha-${post.projeto}.txt`);
+			return f ? {achou: true, projeto: post.projeto, ...lerFicha(readFileSync(f, 'utf8'))} : {achou: false};
+		}
 		const v = pastaDoVideo(id);
 		if (v.solto) {
 			const f = v.solto.projeto && fichas().find((x) => path.basename(x) === `ficha-${v.solto.projeto}.txt`);
@@ -278,5 +367,5 @@ export const criarRevisar = ({raiz}) => {
 		if (!achou) return {achou: false};
 		return {achou: true, projeto: achou.projeto, ...lerFicha(readFileSync(achou.f, 'utf8'))};
 	};
-	return {listar, aprovar, reprovar, caminhoVideo, roteiro};
+	return {listar: () => [...listar(), ...postados().itens], aprovar, reprovar, caminhoVideo, roteiro};
 };
