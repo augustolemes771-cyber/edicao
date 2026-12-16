@@ -121,7 +121,7 @@
   },
   {
    "de": 123.3,
-   "ate": 133.4,
+   "ate": 9999,
    "img": "public/projetos/li-1012-03/fit-hair.jpg",
    "modo": "topo",
    "crop": "540:480:80:110"
@@ -129,5 +129,7 @@
  ],
  "split": [],
  "headline": null,
- "_musica": "Espresso - Sabrina Carpenter"
+ "_musica": "Espresso - Sabrina Carpenter",
+ "rostoY": 1020,
+ "olhosY": 951
 }
