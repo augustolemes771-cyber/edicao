@@ -1,7 +1,7 @@
 {
  "voz": "pt-BR-FranciscaNeural",
  "ganho_db": 0.8,
- "_nota": "16/12: refeito SEM repetir quadro (regra 15/12: nada de vai e volta). A Lívia não gravou clipe calado para o gancho nem pausas para os nomes: entram pausas caladas dela (boca fechada, bruto-orig, s), cada uma uma vez só, para a frente, corte seco. O início de cada clipe fica depois da sobra que o corte de pausas mantém no lugar original (0,14 s depois da voz), e o rabo do fim para antes do clipe 88,633 (cortar no plano): nenhum quadro aparece duas vezes no final (out/li-0812-05-repetidos.py). Gancho (+45%): 37,70-38,967 + 68,65-69,70 + 60,267-61,333 e depois o bruto desde 0 (boca fechada até 0,43 s). Nomes +45%.",
+ "_nota": "16/12: refeito SEM repetir quadro (regra 15/12: nada de vai e volta). A Lívia não gravou clipe calado para o gancho nem pausas para os nomes: entram pausas caladas dela (boca fechada, bruto-orig, s), cada uma uma vez só, para a frente, corte seco. O início de cada clipe fica depois da sobra que o corte de pausas mantém no lugar original (0,14 s depois da voz), e o rabo do fim para antes do clipe 88,633 (cortar no plano): nenhum quadro aparece duas vezes no final (out/li-0812-05-repetidos.py). Gancho (+45%): 37,70-38,967 + 68,65-69,70 + 60,267-61,333 e depois o bruto desde 0 (boca fechada até 0,43 s). Nomes +45%. Treonato: 46,567-46,867 + 76,90-77,00; Dimalato: 76,20-76,90 (o 55,25 saiu: o /s/ de 'cápsulas' vai até 55,29 e o corte ali precisa ficar).",
  "gancho": {
   "texto": "3 formas de magnésio que toda mulher de mais de 30 precisa conhecer antes de ir à farmácia.",
   "rate": "+45%",
@@ -52,8 +52,8 @@
      46.866667
     ],
     [
-     55.25,
-     55.366667
+     76.9,
+     77.0
     ]
    ]
   },
@@ -68,7 +68,7 @@
    "insercoes": [
     [
      76.2,
-     77.0
+     76.9
     ]
    ]
   }
