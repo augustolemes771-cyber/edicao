@@ -43,6 +43,23 @@
  "fotos": [],
  "produto": [],
  "split": [],
- "_avisos": [],
- "_pendenciasUsuario": []
+ "_avisos": [
+  "piii: ela fala 'ela é perigosa' (copy: 'ele é perigoso'); mudo 6,12-7,03 s do bruto medido pela energia ('é' termina 6,09; 'perigosa' 6,10-6,98; /f/ de 'Fica' 7,01). Final: janela de whisper até o bipe ouve só 'Ela é'; bipe a -19 dB (banda 150-4000) contra fala -10..-14 dB. Legenda 'PERIG@SA'.",
+  "cortar 51,05-51,83: tropeço 'que a gente fica, que sente' -> final 'esse choquezinho que sente dando nas mãos' (whisper no final confirma).",
+  "cortar 66,6-67,5: 'É isso.' repetido antes de 'Isso significa' -> final 'cianocobalamina. Isso significa' (whisper no final confirma).",
+  "'Então presta atenção' aparece 2x (21,2 s, fala extra dela, e 77 s, lugar da copy): falas em lugares diferentes, não é tomada; mantidas. 'Exatamente.' (38 s) e 'Ele é perfeito, amiga.' (138 s) são falas extras dela, mantidas.",
+  "Transcrição retemporizada por alinhamento forçado (out/mc-1312-ad01-alinhar.py); conferida pela energia em 12,8-16,1 s e 76,8-79,6 s do bruto (ataques a <= 0,05 s): os avisos legenda-sincronia do portão nesses trechos são do Whisper do rev.",
+  "Produto: ela NÃO mostra o pote (folha do bruto a cada 3 s e quadros de 'esse produto aqui'); B-roll sem fundo do Complexo B Revita no canto de cima à esquerda (lado do dedo dela e posição do pote na ref) de 'ESSE PRODUTO AQUI' até o fim, sobreposto por out/mc-1312-ad01-sobrepor.py.",
+  "Sem headline: o roteiro não pede. Produto físico: sem música (regra 13)."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "roteiro: roupa normal no gancho e jaleco/blusa branca social na parte de especialista, como a ref",
+   "temos": "gravado inteiro ao ar livre, de regata, sem troca de roupa",
+   "fez": "editado como gravado (não há como corrigir na edição)",
+   "pergunta": "Aceita assim? [aceitar como está] [pedir regravação à Maria Clara]",
+   "bloqueia": false
+  }
+ ]
 }

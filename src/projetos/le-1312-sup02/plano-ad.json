@@ -1,0 +1,39 @@
+{
+ "_roteiro": "Letícia: 13/12 AD 02 (suplementos) - Mounjar Natural (Uni Ervas) (NÃO mostra o produto: B-roll mockup do pote SEM FUNDO flutuando, 5 s a partir de 'esse Mounjar aqui', sobreposto com alfa depois do montar-ads por out/le-1312-sup02-sobrepor.py, final-base -> final, à DIREITA, lado da mão que gesticula). Headline 'Gases que cheiram 🥚🥚 podres!' no formato da captura (tarja vermelha, texto branco negrito, 1 linha) só nos 3 primeiros segundos, acima da cabeça. Foto 1 da ref ssstik 1796772710815 (intestino) com o ronco de estômago da ref por 3 s a partir de 'ronca'; foto 2 da ref (barriga na camiseta) em 'camisetas marcam assim' (2,5 s, máx. 3 s), maior que a 1, sem tela dividida, no lado em que ela aponta para cima. Seta do CTA até o fim. Produto físico: sem música no criativo (regra 13).",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "_copy": "O seu intestino ronca assim? E as suas camisetas marcam assim? Você tem mau hálito e seus gases cheiram ovo podre? Olha, eu não posso te culpar por isso porque eu também já fui assim. Eu vivia estufada, cheia de gases, constipada. E não é só desconforto, junto vem a memória fraca, dificuldade de concentração, falta de energia. Isso sem contar que ficar com todo esse cocô preso aí dentro pode desencadear problemas mais sérios. Mas foi aí que eu vi um vídeo de um médico explicando a importância que as fibras têm para regular o intestino. Porque estudos mostram que 7 em cada 10 brasileiros não consomem a quantidade ideal de fibras diariamente. E os alimentos ultraprocessados, altos níveis de estresse e maus hábitos pioram ainda mais essa situação. E o que finalmente me ajudou de verdade foi esse Mounjar aqui. Ele me ajudou a colocar o intestino pra funcionar e a tirar tudo que tava preso dentro de mim. É um suplemento em cápsulas que tem Psyllium, uma fibra solúvel de origem vegetal, que forma um gel aqui dentro, ajuda no trânsito intestinal e traz o equilíbrio de volta pra sua rotina. E ainda vem com berberina, garcínia e feno-grego, ativos naturais que completam a fórmula e trabalham em conjunto com a fibra. O único problema é que um suplemento de fibras desse nível geralmente custa mais de R$100, mas a marca tá fazendo uma oferta de lançamento aqui. Então, se o link ainda tiver aparecendo em algum lugar aqui embaixo pra você, significa que ainda restam algumas unidades em estoque. Só clicar no link abaixo e pegar o seu.",
+ "_avisos": [
+  "Bruto convertido para 30 fps pelo principal (lote.py converter, original em bruto-original.mov); literal/silencios/rosto gerados depois da conversão.",
+  "ads-literal: TOMADA ENGOLIDA 90-115 s: o Whisper juntou 'que forma um gel aqui dentro, ajuda no trânsito intestinal e traz o equilíbrio... Errei.' com a retomada. Corrigido ANTES do 1º montar com as palavras do literal.json (out/le-1312-sup02-corrigir.py; nada apagado, original em transcricao-orig.json). Grafia: piscílio -> Psyllium, garcinia -> garcínia, fenogrego -> feno-grego.",
+  "Transcrição do Whisper adiantada até 2,2 s (ex.: 'e as suas' 3,74 no Whisper x 5,99 pela fala): todas as palavras realinhadas por alinhamento forçado CTC (torchaudio MMS_FA, out/le-1312-sup02-alinhar.py + aplicar-alinhado.py, receita le-1212-ad04).",
+  "Tomadas erradas com 'Errei.' falado: 'Olha, eu não posso te culpar. Errei.' (18,18-21,64 s; recomeço em 22,57) e 'que forma um gel aqui dentro, ajuda no trânsito intestinal e traz o equilíbrio... Errei.' (93,06-100,03 s; recomeço 'Que forma' em 101,39): cortar, fica a última. As outras repetições suspeitas do ads-literal ('me ajudou ... Ele me ajudou', 'aqui embaixo ... aqui embaixo') são frases diferentes da copy: ficam.",
+  "Pausa gravada depois de 'ronca assim' (3,72-5,95 s, ela aponta para cima): mantidos 3,70-4,85 para o ronco de estômago soar sozinho (~1 s no final), como na ref (ronco sem fala de 1,6 a 3,8 s); o resto da pausa sai.",
+  "Ronco: recortado da ref 1,58-3,82 s (trecho em que o criador da ref está calado), separado da voz com demucs (no_vocals; stem de voz a -70 dB no trecho), esticado para 3,3 s (3,0 s no final a 1,1x): public/projetos/le-1312-sup02/ronco-estomago.wav. Mais alto na pausa e baixo por baixo da fala (regra 10).",
+  "Produto: a criadora não mostra o pote em nenhum quadro (folha a cada 3 s do bruto e folha a 2 fps de 74-90 s): B-roll do pote SEM FUNDO (PNG com alfa já usado em lo-1012-3, foto oficial .painel/mcf/ref/mounjar-natural.png) sobreposto depois do montar-ads (regra 04/12), 5 s, 'flutuando' = pote sem fundo com leve balanço vertical (mockup flutuando, como pede o EDITOR).",
+  "Render: montar-ads com --saida out/le-1312-sup02-final-base.mp4 e sobreposição do PNG por out/le-1312-sup02-sobrepor.py -> out/le-1312-sup02-final.mp4; remontar exige refazer a sobreposição.",
+  "'amigas', 'gente' e 'nosso' falados pela criadora fora da copy: ficam. Na copy é 'Eu vivia'; ela fala 'Eu vivi': fica como falado."
+ ],
+ "_pendenciasUsuario": [],
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "cortar": [
+  [18.1, 22.5],
+  [93.0, 101.35]
+ ],
+ "manter": [
+  [3.7, 4.85]
+ ],
+ "fotos": [
+  {"de": 0, "ate": 3.9, "img": "public/projetos/le-1312-sup02/headline.png", "modo": "canto", "box": [40, 200, 1000, 109]},
+  {"de": 2.62, "ate": 6.79, "img": "public/projetos/le-1312-sup02/foto1-intestino.png", "modo": "canto", "box": [40, 330, 330, 440]},
+  {"de": 6.79, "ate": 9.45, "img": "public/projetos/le-1312-sup02/foto2-barriga.png", "modo": "canto", "box": [30, 290, 380, 470]}
+ ],
+ "sons": [
+  {"de": 2.62, "arquivo": "public/projetos/le-1312-sup02/ronco-estomago.wav", "inicio": 0, "dur": 1.08, "volume": 0.15, "modo": "mistura"},
+  {"de": 3.7, "arquivo": "public/projetos/le-1312-sup02/ronco-estomago.wav", "inicio": 1.08, "dur": 1.15, "volume": 0.4, "modo": "mistura"},
+  {"de": 5.95, "arquivo": "public/projetos/le-1312-sup02/ronco-estomago.wav", "inicio": 2.23, "dur": 1.07, "volume": 0.12, "modo": "mistura"}
+ ],
+ "produto": []
+}
