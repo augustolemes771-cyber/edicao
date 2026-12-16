@@ -1,0 +1,40 @@
+{
+ "_roteiro": "Larissa: 10/12 AD 06 - Rejuvex Ultra (mostra o pote de 'comecei a tomar esse aqui, ó, o Rejuvex Ultra' (~84 s) até o fim: sem B-roll); foto REAL da Larissa 'cansada' (Drive/painel, edição local sem IA) pequena no canto de cima à direita por ~3 s enquanto ela aponta pra cima no gancho, como na ref ssstik.io_1796739473610; piii em 'inflamado' (medido no bruto); sem headline (roteiro não pede); legenda vermelho; seta laranja do CTA até o fim; produto físico: sem música",
+ "_copy": "Essa sou eu há uns 8 meses. Rosto, pescoço, colo, o tchauzinho do braço, as mãos, o bumbum, tudo despencou. Minha pele tava com aspecto de mexerica velha, o bigodinho chinês apareceu, o olho começou a cair e eu parecia mais velha do que eu sou. Entrei em desespero. Procurei uma médica e fiz uma bateria de exames. Vieram algumas constatações: meu corpo tava inflamado e a oxidação, o envelhecimento das células, tava em ritmo acelerado. Segundo ela, meu corpo tava querendo pular uns 28 anos pra frente, e eu ainda sou jovem O que a médica me sugeriu? Que eu começasse a tomar a tal da pílula que todo mundo tá falando, a pílula da beleza. Pois é, gente, comecei a usar. Claro que antes eu fiz minhas pesquisas, vi o que era fato, se funcionava mesmo, se não funcionava. E depois de 8 meses, o meu potinho, o oitavo, já tá acabando, o resultado tá aqui, ó, no meu rosto. Claro que eu continuo fazendo meu skincare, que eu sempre fiz, mas parecia que nem o meu skincare tava funcionando mais. Isso não é falta de cuidado, é falta de nutrição ultra concentrada, porque esses sinais não começam na superfície, começam de dentro das células. Tudo mudou depois que eu comecei a tomar o Rejuvex Ultra, que é a tal da pílula. E eu pesquisei, tá, gente? Não comprei o primeiro que eu achei. Ele vem com cinco ativos numa cápsula só: colágeno hidrolisado, ácido hialurônico, resveratrol, retinol e biotina. Se eu fosse comprar tudo separado, ia gastar muito mais e tomar cápsula o dia inteiro, por isso comprei esse Rejuvex Ultra. Eu vou deixar o link desse produto aqui no link abaixo. Foi assim que eu comprei. Aproveita que tá com preço especial e envio rápido. Link no carrinho.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "_avisos": [
+  "ads-literal: REPETIÇÃO SUSPEITA 25,52-34,14 ('meu corpo tava' x2), 70,60-72,58 ('é falta de' x2) e 106,89-114,40 ('eu comprei' x2) = frases paralelas da própria copy; gravação de uma tomada só (transcrição lida inteira, nenhuma frase dita 2x): nada cortado.",
+  "Transcrição: o Whisper do lote estava ~0,37 s adiantado no vídeo inteiro (mediana; 'esse aqui' 0,9 s). Retemporizada por alinhamento forçado MMS_FA palavra a palavra (out/la-1012-ad06-alinhar.py + aplicar-alinhado.py; original em transcricao-orig.json, antes do encaixe em transcricao-antes-encaixe.json); conferido pela energia em 'esse aqui' (silêncio 83,2-84,1, ataque 84,15) e 'inflamado'. Nenhuma palavra apagada. 'Resuvex' -> 'Rejuvex' (2x; grafia nova do Whisper, não está no nomes.json).",
+  "piii: 'inflamado' medido no bruto por energia em bandas (150-1500 / >4,5 kHz, blocos de 20 ms): 'estava' termina 26,80, silêncio 26,82-26,90, 'in' 26,92-27,04, 'f' 27,06-27,10, 'fla-ma' 27,16-27,46, 'do' 27,54-27,70, vale 27,72-27,84, 'e a' 27,86+. mudosBruto 26,90-27,74 + piii.wav (1 kHz, 0,84 s, gerado para este projeto). Legenda 'infl@mado'.",
+  "Foto 'cansada': foto REAL da Larissa (.painel/larissa/ref/larissa-cansada.jpg, edição local sem IA de larissa-original.jpg, a selfie dela do Drive), recortada 3:4 em public/projetos/la-1012-ad06/larissa-cansada.jpg. O roteiro diz 'pode fazer na IA', mas a regra de 03/12 proíbe SD (troca o rosto).",
+  "Foto no canto de CIMA à direita [710,120,330,440] e não no canto padrão da esquerda: na ref a foto fica no alto à direita, sobre o dedo; a Larissa aponta com o dedo do lado direito da tela (quadros 0,5-3,5 s do bruto) e o rosto fica à esquerda, sem sobreposição.",
+  "Produto: a criadora mostra o pote do Rejuvex Ultra de ~84 s ('esse aqui, ó') até o fim (folha do bruto a cada 3 s): sem B-roll nem tela dividida (regra 4).",
+  "Regra 13 (15/12): Rejuvex Ultra é produto físico (cápsulas) -> sem música no criativo; roteiro e ref não pedem música: _musica = a mesma sugestão usada no mesmo AD da Fernanda (fe-1012-ad06), 'Espresso - Sabrina Carpenter'; só vai no nome do arquivo. O piii.wav é efeito sonoro, não música."
+ ],
+ "_pendenciasUsuario": [],
+ "fotos": [
+  {
+   "de": 0.85,
+   "ate": 4.7,
+   "img": "public/projetos/la-1012-ad06/larissa-cansada.jpg",
+   "modo": "canto",
+   "box": [710, 120, 330, 440]
+  }
+ ],
+ "produto": [],
+ "split": [],
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "cortar": [],
+ "mudosBruto": [[26.90, 27.74]],
+ "sons": [
+  {
+   "de": 26.90,
+   "arquivo": "public/projetos/la-1012-ad06/piii.wav",
+   "dur": 0.84,
+   "volume": 1.0
+  }
+ ]
+}
