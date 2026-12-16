@@ -12,7 +12,7 @@
   "copy x gravado (legenda segue a fala): 'igual no celular, sabe? 1%', 'Eu tô com meu corpo pesado, sabe? A musculatura é cansada', 'A minha cabeça não desliga, eu vivo no piloto automático', 'Olha, eu tô sem ânimo, tá? Sabe? E sem vontade de nada', 'Gente, sai caríssimo', 'descobri, gente, existe', 'se a fórmula, ela traz', 'Gente, o magnésio, ele contribui... também para o funcionamento... dos nossos músculos', 'Gente, tudo isso... aqui, ó', 'Só não comete o mesmo erro que eu cometi, tá?', 'um, dois ou até três potes', 'Então, presta atenção. Se o link', 'por muito tempo. Então, corre e garante o seu. Aproveita!'",
   "marca: a ficha diz Revita Complexo B (pasta/título), mas a criadora fala 'Magnésio Active 7 da Revita Beauty' (regra 8): B-roll com .painel/mcf/ref/magnesio-active7.jpg (regra de 08/12)",
   "música: produto físico sem trilha no vídeo; roteiro/ref não pedem música -> 'Espresso - Sabrina Carpenter' (a em alta usada no lote) só no nome do arquivo",
-  "manter de borda (regra 14/12, bordas medidas com out/lo-1512-2-bordas.py, razão >4,5 kHz): [5.74,6.02] /s/ de 'sem', [11.42,11.7] 'Eu' fraco do início da queixa 2, [18.25,18.55] /s/ final de 'costas', [36.85,37.05] /s/ de 'sem', [95.7,95.95] /s/ de 'músculos', [112.35,112.65] /s/ de 'Só', [137.8,138.02] /s/ de 'Significa', [144.32,144.55] fim de 'tempo'"
+  "manter de borda (regra 14/12, bordas medidas com out/lo-1512-2-bordas.py, razão >4,5 kHz): [5.74,6.02] /s/ de 'sem', [11.42,11.7] 'Eu' fraco do início da queixa 2, [18.25,18.55] /s/ final de 'costas', [36.85,37.05] /s/ de 'sem', [95.7,95.95] /s/ de 'músculos', [112.35,112.65] /s/ de 'Só', [137.8,138.02] /s/ de 'Significa', [144.32,144.55] fim de 'tempo'; e [5.35,5.6] fim de '1%' ('por cento'), [28.38,28.7] /s/ de 'paciência', [70.0,70.2] 'só, em', [122.1,122.4] /s/ final de 'potes'"
  ],
  "_pendenciasUsuario": [],
  "split": [],
@@ -37,6 +37,10 @@
  "estiloLegenda": "vermelho",
  "manter": [
   [
+   5.35,
+   5.6
+  ],
+  [
    5.74,
    6.02
   ],
@@ -57,6 +61,10 @@
    21.8
   ],
   [
+   28.38,
+   28.7
+  ],
+  [
    30.0,
    33.2
   ],
@@ -69,12 +77,20 @@
    46.05
   ],
   [
+   70.0,
+   70.2
+  ],
+  [
    95.7,
    95.95
   ],
   [
    112.35,
    112.65
+  ],
+  [
+   122.1,
+   122.4
   ],
   [
    137.8,
