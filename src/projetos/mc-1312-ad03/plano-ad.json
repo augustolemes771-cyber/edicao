@@ -3,8 +3,24 @@
  "_copy": "Bom, hoje é meu quarto dia tomando o NAC e tome cuidado, ele é perigoso. Fica comigo que eu vou te explicar o que você precisa saber antes de começar a usar. Bom, muita gente toma NAC e fala que depois não vê efeito nenhum, e eu vou te explicar o porquê de uma forma bem direta. Como especialista, eu vejo que o problema não é tomar. A pessoa até vai na boa intenção, mas o problema é a constância. O NAC, a gente sabe, é essencial pra estimular a produção de glutationa no nosso corpo, que é o melhor antioxidante que a gente tem. Ele ajuda a desinflamar o corpo, ajuda o fígado a funcionar direito, ajuda na retenção de líquido, cuida do sistema respiratório e fortalece a imunidade. Por isso ele é tão procurado por quem vive com pigarro na garganta que não some, aquele catarro que não sai, aquela sinusite que fica voltando. Só que o erro começa no jeito de tomar. Muita gente compra, toma uns dias, não vê nada e abandona. Ou toma uma cápsula quando lembra, sem regra nenhuma. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. O NAC é de constância: são 2 cápsulas por dia, de preferência depois das principais refeições, e o ideal é usar por pelo menos 90 dias. E é exatamente por isso que muita gente toma, toma e não sente diferença nenhuma: toma de qualquer jeito e para antes do tempo. Mas agora vem a parte prática. Em vez de ficar comprando pote de marca que você nem conhece, sem saber dose nem como tomar, esse produto aqui, o NAC da Nação Verde, me chamou muito a atenção. Outra coisa que eu gosto no NAC da Nação Verde é que é um suplemento natural, sem açúcar, sem glúten e sem lactose, e com registro na ANVISA. E tá na oferta relâmpago, só que esse valor o estoque não segura. Ou acaba, ou sobe. Já deixei o link aqui embaixo. É só clicar no link abaixo e pegar o seu.",
  "_produtoFisico": true,
  "_musica": "Espresso - Sabrina Carpenter",
- "_avisos": [],
- "_pendenciasUsuario": [],
+ "_avisos": [
+  "frase-repetida 'da nacao verde e' (final ~113 s e ~118 s) é ALARME FALSO (regra 11/12 la-0412-ad01): são duas frases DIFERENTES da copy ('esse produto aqui, ó, ele é o NAC da Nação Verde. E por que que ele me chamou muito a atenção?' e 'Outra coisa que eu gosto do NAC da Nação Verde é que, amiga, ele é um suplemento natural'); o 'E' que ela acrescentou depois do 1º 'Verde' casa com o 'é' do 2º. whisper-janela do bruto 133-146 s: uma tomada só, contínua, sem recomeço. Pedir verificador para aceito_por_principal.",
+  "cortes_tomada do relatório (Muita gente 10,68; Ou seja 38,98; no seu 74,25; Outra coisa 139,62) usam tempos do transcricao-orig.json (Whisper adiantado para dentro da pausa, regra 11/12 fe-0711): todas as palavras estão no final (cobertura dos trechos >= 0,62 em todas as 451 palavras; 'Outra' começa em 140,54 s do bruto pela energia).",
+  "transcricao-editada 'perigoso': a palavra foi censurada na legenda ('PERIG@SO', regra 11/12 lo-0812-6), não apagada.",
+  "legenda-relampago 'QUE EU VOU' (0,22 s, final 5,1 s): fala rápida dela, aviso só.",
+  "Bipes medidos no bruto pela energia: 'perigoso' 5,10-5,56 (o 'é' 4,90-5,02 fica audível), 'desinflamando' 44,92-45,95; no final o bipe fica ~6 dB abaixo da fala vizinha (-25 a -26 dB RMS x -17 a -20 dB).",
+  "Música: roteiro não pede música e a ref (ref-1797069799386.mp4, baixada) não traz nome de música; _musica = uma em alta (Espresso - Sabrina Carpenter), sem mixar (produto físico)."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "copy-nao-gravada",
+   "pediu": "Muita gente compra, toma uns dias, não vê nada e abandona.",
+   "temos": "'Porque muita gente compra uns e, tipo assim, já abandona, tá?' (bruto ~77 s; final ~63-67 s)",
+   "fez": "mantido como gravado (frase pequena, sentido preservado)",
+   "pergunta": "Pode ficar assim? [sim, entregar] [pedir regravação]",
+   "bloqueia": false
+  }
+ ],
  "headline": null,
  "legenda": "meio",
  "estiloLegenda": "vermelho",

@@ -15,11 +15,45 @@
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
- "cortar": [[95.80, 103.64]],
+ "cortar": [
+  [
+   95.8,
+   103.64
+  ]
+ ],
  "manter": [],
  "fotos": [
-  {"img": "public/projetos/le-1312-sup03/topo-colagem.png", "de": 0, "ate": 5.71, "modo": "topo"},
-  {"img": "public/projetos/le-1312-sup03/headline.png", "de": 0, "ate": 5.71, "modo": "canto", "box": [68, 795, 943, 102]},
-  {"img": "public/projetos/le-1312-sup03/foto-mao-cabelo-211310.png", "de": 5.71, "ate": 8.93, "modo": "canto", "box": [20, 30, 500, 465]}
- ]
+  {
+   "img": "public/projetos/le-1312-sup03/topo-colagem.png",
+   "de": 0,
+   "ate": 5.71,
+   "modo": "topo"
+  },
+  {
+   "img": "public/projetos/le-1312-sup03/headline.png",
+   "de": 0,
+   "ate": 5.71,
+   "modo": "canto",
+   "box": [
+    68,
+    795,
+    943,
+    102
+   ]
+  },
+  {
+   "img": "public/projetos/le-1312-sup03/foto-mao-cabelo-211310.png",
+   "de": 5.71,
+   "ate": 8.93,
+   "modo": "canto",
+   "box": [
+    20,
+    30,
+    500,
+    465
+   ]
+  }
+ ],
+ "rostoY": 964,
+ "olhosY": 910
 }
