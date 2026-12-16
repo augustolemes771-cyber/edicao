@@ -17,6 +17,16 @@ const lembrar = (k, v) => { try { if (v === undefined) return localStorage.getIt
 
 const NOMES = {pronto: 'Pronto', reeditado: 'Reeditado', reeditar: 'Reeditar', postado: 'Postado', pendente: 'Novo', duplicado: 'Duplicado'};
 const naOrigem = (i) => i?.estado === 'pendente' || i?.estado === 'duplicado';
+const dataHora = (ms) => { const d = new Date(ms), z = (n) => String(n).padStart(2, '0'); return `${z(d.getDate())}/${z(d.getMonth() + 1)}/${d.getFullYear()} às ${z(d.getHours())}:${z(d.getMinutes())}`; };
+// Duplicado: quando a gravação entrou na pasta a editar e quando o vídeo pronto saiu de "videos prontos" (postado).
+const observacao = (i) => {
+	if (i.estado !== 'duplicado') return [];
+	const p = i.postagem ?? {};
+	const saiu = p.aPostar ? 'ainda não, continua em videos prontos'
+		: p.de && p.ate ? (p.ate - p.de < 180000 ? dataHora(p.ate) : `entre ${dataHora(p.de)} e ${dataHora(p.ate)}`)
+		: p.ate ? `antes de ${dataHora(p.ate)}` : 'data não registrada';
+	return [`Enviado para editar: ${dataHora(i.enviado)}`, `Postado: ${saiu}`];
+};
 const soConsulta = (i) => i.estado === 'postado' || naOrigem(i);
 const S = {itens: [], filtro: 'todos', criadora: '', atual: null, verOriginal: lembrar('original') === '1', verRoteiro: lembrar('roteiro') === '1'};
 const video = (it, arq) => `/api/revisar/video?id=${enc(it.id)}&arq=${enc(arq)}&t=${enc(T)}`;
@@ -34,7 +44,7 @@ const desenharLista = () => {
 		b.setAttribute('aria-selected', String(f === S.filtro));
 	}
 	$('#lista').innerHTML = vs.length
-		? vs.map((i) => `<li data-id="${esc(i.id)}" aria-current="${S.atual?.id === i.id}"><b>${esc(i.nome)}</b><span><i class="selo ${i.estado}">${NOMES[i.estado]}</i>${esc(i.criadora)}</span>${i.nota ? `<em title="${esc(i.nota)}">${esc(i.nota)}</em>` : ''}</li>`).join('')
+		? vs.map((i) => `<li data-id="${esc(i.id)}" aria-current="${S.atual?.id === i.id}"><b>${esc(i.nome)}</b><span><i class="selo ${i.estado}">${NOMES[i.estado]}</i>${esc(i.criadora)}</span>${i.estado === 'duplicado' ? observacao(i).map((o) => `<em class="obs">${esc(o)}</em>`).join('') : i.nota ? `<em title="${esc(i.nota)}">${esc(i.nota)}</em>` : ''}</li>`).join('')
 		: '<li class="carregando">Nenhum vídeo aqui.</li>';
 	const conta = (e) => S.itens.filter((i) => i.estado === e).length;
 	const post = conta('postado'), novos = conta('pendente'), re = conta('reeditar'), dup = conta('duplicado'), rev = S.itens.length - post - novos - dup;
@@ -68,7 +78,7 @@ const abrir = (it) => {
 	$('#verOriginal').hidden = naOrigem(it);
 	$('#rotEditado').textContent = it.estado === 'pendente' ? 'Gravação (ainda sem edição)' : it.estado === 'duplicado' ? 'Gravação (já editada)' : 'Editado';
 	$('#nota').hidden = !it.nota;
-	$('#nota').textContent = it.nota ? (naOrigem(it) ? it.nota : `Pedido de reedição: ${it.nota}`) : ''; mostrarMotivo(it);
+	$('#nota').textContent = it.nota ? (naOrigem(it) ? [it.nota, ...observacao(it)].join('\n') : `Pedido de reedição: ${it.nota}`) : ''; mostrarMotivo(it);
 	const ve = $('#vEditado');
 	if (it.editado) ve.src = video(it, it.editado);
 	else { ve.removeAttribute('src'); ve.load(); }
@@ -178,7 +188,7 @@ const carregar = async (saiu) => {
 		// Continua lá: só troca os dados (pedido, originais) sem reiniciar o vídeo que está tocando.
 		S.atual = mesmo;
 		$('#nota').hidden = !mesmo.nota;
-		$('#nota').textContent = mesmo.nota ? (naOrigem(mesmo) ? mesmo.nota : `Pedido de reedição: ${mesmo.nota}`) : ''; mostrarMotivo(mesmo);
+		$('#nota').textContent = mesmo.nota ? (naOrigem(mesmo) ? [mesmo.nota, ...observacao(mesmo)].join('\n') : `Pedido de reedição: ${mesmo.nota}`) : ''; mostrarMotivo(mesmo);
 		desenharLista();
 	} else if (!$('#caixaReprovar').hidden && $('#texto').value.trim()) {
 		desenharLista(); // está escrevendo o pedido: não troca de vídeo no meio

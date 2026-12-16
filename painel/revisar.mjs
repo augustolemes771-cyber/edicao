@@ -9,6 +9,8 @@
 //               (criadoras e pastas puladas são lidas de lá). Só consulta.
 // Duplicado (16/12): gravação que ainda está na origem mas já foi editada: tamanho idêntico ao de um arquivo das pastas da criadora em
 //               CONTAS A POSTAR ou ao bruto guardado neste PC de um projeto já entregue. Não conta como pendente. Só consulta.
+// Saída de "videos prontos" = postado (16/12): o Drive não guarda quando um arquivo mudou de pasta, então o painel observa a cada minuto
+//               (vigiarSaidas) e anota em .painel/saidas.json entre quais horários o vídeo saiu.
 // Vídeo SOLTO em reeditar (09/12: o usuário move só o arquivo, renomeado com o erro, sem a pasta): é identificado pelo
 // tamanho igual ao out/<p>-final.mp4 deste PC (a entrega copia byte a byte); o original vem da cópia local do projeto
 // (public/projetos/<p>/bruto-orig.mov ou bruto.mov) e, ao aprovar/reprovar, o vídeo ganha a pasta <nome>/ certa.
@@ -240,6 +242,7 @@ export const criarRevisar = ({raiz}) => {
 		for (const f of listas) for (const l of readFileSync(f, 'utf8').split(/\r?\n/)) { const [p, rel] = l.split('\t'); if (rel) proj.set(rel, p); }
 		const ent = entregas();
 		const jaFeitos = postados().tamanhos;
+		const reg = lerSaidas();
 		for (const m of lote.matchAll(/^ {4}'([^']+)': \('[^']*', '([^']+)'/gm)) {
 			const pasta = m[1];
 			const criadora = conhecidas.find((c) => [norm(pasta), norm(m[2])].includes(norm(c))) ?? pasta;
@@ -251,12 +254,13 @@ export const criarRevisar = ({raiz}) => {
 					if (pular.test(rel) || !ehGravacao(f, n)) continue;
 					const quando = mtime(f);
 					if (Date.now() - quando < 120000) continue; // ainda subindo
-					let feito;
-					try { feito = jaFeitos.get(statSync(f).size); } catch { continue; }
+					let feito, enviado;
+					try { const st = statSync(f); feito = jaFeitos.get(st.size); enviado = st.birthtimeMs || st.mtimeMs; } catch { continue; }
 					const projeto = proj.get(rel) ?? null;
 					const id = `__origem__/${rel}`;
 					itens.push({
-						id, criadora, estado: feito ? 'duplicado' : 'pendente', nome: VIDEO.test(n) ? path.parse(n).name.trim() : n, projeto, editado: n, originais: [], quando,
+						id, criadora, estado: feito ? 'duplicado' : 'pendente', nome: VIDEO.test(n) ? path.parse(n).name.trim() : n, projeto, editado: n, originais: [], quando, enviado,
+						...(feito ? {postagem: postagem(feito, reg)} : {}),
 						nota: feito ? `Já foi editado. O vídeo pronto está em: ${feito.split('/').slice(0, -1).join(' / ')}${/\/(facebook|postados?)$/i.test(feito.split('/').slice(0, -1).join('/')) ? ` / ${feito.split('/').pop()}` : ''}` : projeto && ent.has(projeto) ? 'Já existe uma entrega deste vídeo, mas a gravação está de novo na pasta de origem.' : '',
 						onde: rel.split('/').slice(0, -1).join('/'),
 					});
@@ -266,6 +270,52 @@ export const criarRevisar = ({raiz}) => {
 			andar(path.join(origem, pasta), 1);
 		}
 		return (cachePend = {em: Date.now(), itens: itens.sort((a, b) => b.quando - a.quando), arqs});
+	};
+	// ---------- Quando cada vídeo saiu de "videos prontos" ----------
+	const arqSaidas = path.join(raiz, '.painel', 'saidas.json');
+	const lerSaidas = () => { try { return JSON.parse(readFileSync(arqSaidas, 'utf8')); } catch { return {inicio: null, ultima: null, presentes: [], saidas: {}}; } };
+	const vigiarSaidas = () => {
+		const agora = Date.now(), vistos = new Set(), retidos = new Set();
+		// Leitura estrita: se o Drive falhar em qualquer pasta, desiste da rodada (senão tudo pareceria ter saído).
+		const ler = (d) => readdirSync(d, {withFileTypes: true}).filter((x) => !IGNORAR.has(x.name.toLowerCase()));
+		try {
+			const base = destino();
+			for (const c of ler(base)) {
+				if (!c.isDirectory() || NAO_EDITAR.some((x) => norm(c.name).startsWith(x))) continue;
+				const chave = (n) => `${c.name}|${norm(VIDEO.test(n) ? path.parse(n).name : n)}`;
+				for (const d of ler(path.join(base, c.name))) {
+					const k = norm(d.name);
+					if (!d.isDirectory() || !['videos prontos', 'aprovados'].includes(k)) continue;
+					const dp = path.join(base, c.name, d.name);
+					for (const n of ler(dp)) {
+						const s = n.name.toLowerCase();
+						if (k === 'videos prontos' && n.isDirectory() && (s === 'reeditar' || s === 'reeditados')) for (const m of ler(path.join(dp, n.name))) (s === 'reeditar' ? retidos : vistos).add(chave(m.name));
+						else vistos.add(chave(n.name));
+					}
+				}
+			}
+		} catch { return false; }
+		const r = lerSaidas();
+		if (!vistos.size && !retidos.size && r.presentes.length) return false;
+		r.inicio ??= agora;
+		for (const k of r.presentes) if (!vistos.has(k) && !retidos.has(k)) r.saidas[k] = {de: r.ultima, ate: agora};
+		for (const k of [...vistos, ...retidos]) delete r.saidas[k]; // voltou (ou foi para reeditar): não está postado
+		r.presentes = [...new Set([...vistos, ...retidos])];
+		r.ultima = agora;
+		mkdirSync(path.dirname(arqSaidas), {recursive: true});
+		writeFileSync(`${arqSaidas}.tmp`, JSON.stringify(r), 'utf8');
+		renameSync(`${arqSaidas}.tmp`, arqSaidas);
+		return true;
+	};
+	// Vídeo pronto (caminho em CONTAS A POSTAR) -> {aPostar} se ainda está lá; senão {de, ate} da saída. Sem anotação (saiu antes de o
+	// painel observar): entre a entrega no Drive (criação do arquivo) e o começo da observação.
+	const postagem = (rel, reg) => {
+		const partes = rel.split('/');
+		if (['videos prontos', 'aprovados'].includes(norm(partes[1] ?? ''))) return {aPostar: true};
+		for (const n of [partes.at(-1), partes.at(-2)]) { const s = reg.saidas[`${partes[0]}|${norm(VIDEO.test(n) ? path.parse(n).name : n)}`]; if (s) return s; }
+		let de = null;
+		try { de = statSync(path.join(destino(), rel)).birthtimeMs; } catch {}
+		return {de, ate: reg.inicio};
 	};
 	// Itens só de consulta (postado ou pendente).
 	const acharPostado = (id) => (String(id).startsWith('__origem__/') ? pendentes().arqs.get(id) : postados().arqs.get(id));
@@ -439,5 +489,5 @@ export const criarRevisar = ({raiz}) => {
 		const a = [...listar(), ...postados().itens];
 		return [...a, ...pendentes([...new Set(a.map((i) => i.criadora))]).itens];
 	};
-	return {listar: tudo, aprovar, reprovar, caminhoVideo, roteiro};
+	return {vigiarSaidas, listar: tudo, aprovar, reprovar, caminhoVideo, roteiro};
 };
