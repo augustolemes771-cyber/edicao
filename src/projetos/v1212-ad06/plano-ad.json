@@ -38,7 +38,10 @@
   "Produto: ela mostra o pote do Mounjarin Psyllium de ~84 s até o fim do bruto (folha out/v1212-ad06-folha.jpg): sem B-roll (regra 4).",
   "Música: produto físico (cápsulas) -> sem trilha no criativo (regra 13); roteiro e ref não pedem música: _musica = 'Espresso - Sabrina Carpenter', a mesma dos outros ADs do lote 1612; só vai no nome do arquivo.",
   "Headline: a ficha não tem linha de headline (LINHAS DO AD só traz a Ref); nada foi inventado.",
-  "Bordas de corte medidas (energia 80-400/150-1500 Hz e >4,5 kHz em blocos de 10-20 ms): manter para não comer o /f/ de 'forma' (28,24), o fim de 'leve' (43,08-43,21), o /s/ de 'Só' (43,63), o fim de 'preço' (74,40-74,60), o /s/ de 'sem' (74,76) e o /s/ de 'Se ele' (101,50)."
+  "Bordas de corte medidas (energia 80-400/150-1500 Hz e >4,5 kHz em blocos de 10-20 ms): manter para não comer o /f/ de 'forma' (28,24), o fim de 'leve' (43,08-43,21), o /s/ de 'Só' (43,63), o fim de 'preço' (74,40-74,60), o /s/ de 'sem' (74,76) e o /s/ de 'Se ele' (101,50).",
+  "Portão 1 APROVADO com 6 avisos, todos conferidos: (1) audio-video 0,10 s: só o fim do AAC, sem fala. (2) audio-buraco 53,31 s = zero digital de 21 ms que já existe no bruto (62,36 s, na pausa antes de 'psyllium'); 5,11 s = emenda 'Bom,' -> 'muita' entre dois trechos já quietos (-31/-36 dB). (3) legenda-relampago 'E EU VOU' 0,24 s: fala real rápida (11,75-12,01 s do bruto pelo alinhamento e pela energia, onset 11,72). (4) legenda-sincronia 6,1-8,6 s: o Whisper do rev adianta como o do bruto adiantava ('muita' em 6,26 x voz em 7,15 s pela energia); varredura de todos os 22 ataques depois de pausa no bruto: a legenda cai a <= 0,15 s do ataque (3 'onsets' a 0,2-0,33 s eram respiração/clique antes da palavra). (5/6) legenda-falta/sobra em 0,3-0,4 s: é o nome 'Mounjarin Psyllium' que o rev ouve como 'Monjara em Piscílio'.",
+  "'CORTES DE TOMADA' do --relatorio (14,6-14,9 'que eu' e 43,2-43,6 'Só que') são falsos: tempos do transcricao-orig.json (Whisper) caindo nas pausas; o rev do final tem 'O que eu vejo' e 'Só que o erro'. Nenhuma tomada cortada (sem regravação no bruto).",
+  "transcricao-orig.json = transcrição do Whisper antes de qualquer edição (com 'Monjaren'), refeita a partir de transcricao-antes-encaixe.json porque o preparar não tinha salvo o original."
  ],
  "_pendenciasUsuario": []
 }
