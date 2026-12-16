@@ -15,7 +15,32 @@
   }
  ],
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   18.7,
+   18.95
+  ],
+  [
+   53.85,
+   54.12
+  ],
+  [
+   65.9,
+   66.16
+  ],
+  [
+   126.56,
+   126.75
+  ],
+  [
+   134.78,
+   134.95
+  ],
+  [
+   157.57,
+   157.7
+  ]
+ ],
  "produto": [],
  "_avisos": [
   "Repetições suspeitas do ads-literal conferidas: são da copy, não tomadas (70,2-84,4 'ácido hialurônico' aparece 2x na copy; 93,9-100,7 'me ajudou' aparece 2x na copy). Nenhuma tomada errada no bruto (fala corrida, uma tomada só).",
@@ -23,7 +48,8 @@
   "Tela dividida: só a ilustração de cima do ssstik.io_1796776329279 (o mesmo recorte do mesmo AD da Lorena, lo-0912-4: crop 400x352 a partir de x 88, sem a tarja 'TOMEM CUIDADO...' e sem a apresentadora), sem o áudio dele (o pedido é só o vídeo), do início até o começo de 'Olha' (~8,5 s do final), enquanto ela aponta pra cima.",
   "Pausas do gancho em que ela aponta pra cima (6,1-8,7 e 12,9-16,0 s do bruto) cortadas pelo padrão: ela já aponta pra cima enquanto fala, e segurar a pausa deixaria o início lento (lição lo-0812-2) e a tela dividida passaria muito dos 8 s pedidos.",
   "Headline e B-roll do produto entram por sobreposição com alfa DEPOIS do render (out/ma-1212-ad04-sobrepor.py, base out/ma-1212-ad04-final-base.mp4): tarja vermelha arredondada, texto branco, 1 linha, centro horizontal, logo abaixo da emenda da tela dividida (como na captura 2026-12-08 211520), sem cobrir a legenda que fica na emenda; produto PNG sem fundo (recorte já usado em lo-0912-4) flutuando com sobe-e-desce e sombra, 5 s a partir de 'foi esse Rejuvex Ultra aqui'.",
-  "Produto físico (cápsulas): sem música no criativo (regra 13); roteiro e ref não pedem música: _musica 'Espresso - Sabrina Carpenter', a mesma dos outros ADs do lote 1612; só vai no nome do arquivo."
+  "Produto físico (cápsulas): sem música no criativo (regra 13); roteiro e ref não pedem música: _musica 'Espresso - Sabrina Carpenter', a mesma dos outros ADs do lote 1612; só vai no nome do arquivo.",
+  "manter nas bordas de corte que comiam som (medido em blocos de 20 ms, bandas 80-400/150-1500/>4,5 kHz, out/ma-1212-ad04-buracos.py e -bordas.py): 18,70-18,95 ('porque eu', vozeado no meio da pausa curta), 53,85-54,12 (fim de 'vídeo'), 65,90-66,16 (/s/ final de 'células'), 126,56-126,75 (/k/ de 'que'), 134,78-134,95 (/s/ de 'São'), 157,57-157,70 (/s/ de 'significa')."
  ],
  "_pendenciasUsuario": [],
  "rostoY": 899,
