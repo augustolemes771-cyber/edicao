@@ -12,28 +12,168 @@
   "Ronco: recortado da ref 1,58-3,82 s (trecho em que o criador da ref está calado), separado da voz com demucs (no_vocals; stem de voz a -70 dB no trecho), esticado para 3,3 s (3,0 s no final a 1,1x): public/projetos/le-1312-sup02/ronco-estomago.wav. Mais alto na pausa e baixo por baixo da fala (regra 10).",
   "Produto: a criadora não mostra o pote em nenhum quadro (folha a cada 3 s do bruto e folha a 2 fps de 74-90 s): B-roll do pote SEM FUNDO (PNG com alfa já usado em lo-1012-3, foto oficial .painel/mcf/ref/mounjar-natural.png) sobreposto depois do montar-ads (regra 04/12), 5 s, 'flutuando' = pote sem fundo com leve balanço vertical (mockup flutuando, como pede o EDITOR).",
   "Render: montar-ads com --saida out/le-1312-sup02-final-base.mp4 e sobreposição do PNG por out/le-1312-sup02-sobrepor.py -> out/le-1312-sup02-final.mp4; remontar exige refazer a sobreposição.",
-  "'amigas', 'gente' e 'nosso' falados pela criadora fora da copy: ficam. Na copy é 'Eu vivia'; ela fala 'Eu vivi': fica como falado."
+  "'amigas', 'gente' e 'nosso' falados pela criadora fora da copy: ficam. Na copy é 'Eu vivia'; ela fala 'Eu vivi': fica como falado.",
+  "Bordas de corte medidas (out/le-1312-sup02-buracos.py, blocos de 20 ms: voz 150-1500 Hz, vozeado 80-400 Hz e razão >4,5 kHz, regras 12/12 e 14/12): o corte de pausas comia o /s/ final de 'camisetas' (7,82), 'gases' (14,12), 'isso' (24,02-24,19), 'assim' (25,82), 'sérios' (47,28), 'fibras' (62,78), 'reais' (125,42), 'vocês' (134,72), o fim de 'amigas', 'concentração', 'dentro', 'vegetal', 'gente.' (129,65-129,80), pedaços DENTRO de 'funcionar' (81,52) e 'unidades' (138,08) e o ataque pré-vozeado de 'e as suas' (5,66), 'Junto' (32,28), 'a importância' (51,14) e 'Mas' (125,74): manter nesses trechos. Sobram como respiração (som só acima de 4,5 kHz, sem vozeado): 29,78-30,18; 34,58-34,85; 82,22-82,48; 89,72-90,02; 108,75-109,12; 118,22-118,65."
  ],
  "_pendenciasUsuario": [],
  "legenda": "meio",
  "estiloLegenda": "vermelho",
  "headline": null,
  "cortar": [
-  [18.1, 22.5],
-  [93.0, 101.35]
+  [
+   18.1,
+   22.5
+  ],
+  [
+   93.0,
+   101.35
+  ]
  ],
  "manter": [
-  [3.7, 4.85]
+  [
+   3.7,
+   4.85
+  ],
+  [
+   5.64,
+   5.9
+  ],
+  [
+   7.8,
+   7.96
+  ],
+  [
+   14.1,
+   14.45
+  ],
+  [
+   24.0,
+   24.25
+  ],
+  [
+   25.8,
+   26.02
+  ],
+  [
+   32.1,
+   32.2
+  ],
+  [
+   32.26,
+   32.4
+  ],
+  [
+   36.93,
+   37.03
+  ],
+  [
+   44.1,
+   44.34
+  ],
+  [
+   47.26,
+   47.4
+  ],
+  [
+   51.12,
+   51.26
+  ],
+  [
+   62.76,
+   62.95
+  ],
+  [
+   81.5,
+   81.64
+  ],
+  [
+   92.8,
+   92.95
+  ],
+  [
+   125.4,
+   125.62
+  ],
+  [
+   125.72,
+   125.86
+  ],
+  [
+   129.6,
+   129.98
+  ],
+  [
+   134.7,
+   134.98
+  ],
+  [
+   138.06,
+   138.2
+  ]
  ],
  "fotos": [
-  {"de": 0, "ate": 3.9, "img": "public/projetos/le-1312-sup02/headline.png", "modo": "canto", "box": [40, 200, 1000, 109]},
-  {"de": 2.62, "ate": 6.79, "img": "public/projetos/le-1312-sup02/foto1-intestino.png", "modo": "canto", "box": [40, 330, 330, 440]},
-  {"de": 6.79, "ate": 9.45, "img": "public/projetos/le-1312-sup02/foto2-barriga.png", "modo": "canto", "box": [30, 290, 380, 470]}
+  {
+   "de": 0,
+   "ate": 3.9,
+   "img": "public/projetos/le-1312-sup02/headline.png",
+   "modo": "canto",
+   "box": [
+    40,
+    200,
+    1000,
+    109
+   ]
+  },
+  {
+   "de": 2.62,
+   "ate": 6.79,
+   "img": "public/projetos/le-1312-sup02/foto1-intestino.png",
+   "modo": "canto",
+   "box": [
+    40,
+    330,
+    330,
+    440
+   ]
+  },
+  {
+   "de": 6.79,
+   "ate": 9.45,
+   "img": "public/projetos/le-1312-sup02/foto2-barriga.png",
+   "modo": "canto",
+   "box": [
+    30,
+    290,
+    380,
+    470
+   ]
+  }
  ],
  "sons": [
-  {"de": 2.62, "arquivo": "public/projetos/le-1312-sup02/ronco-estomago.wav", "inicio": 0, "dur": 1.08, "volume": 0.15, "modo": "mistura"},
-  {"de": 3.7, "arquivo": "public/projetos/le-1312-sup02/ronco-estomago.wav", "inicio": 1.08, "dur": 1.15, "volume": 0.4, "modo": "mistura"},
-  {"de": 5.95, "arquivo": "public/projetos/le-1312-sup02/ronco-estomago.wav", "inicio": 2.23, "dur": 1.07, "volume": 0.12, "modo": "mistura"}
+  {
+   "de": 2.62,
+   "arquivo": "public/projetos/le-1312-sup02/ronco-estomago.wav",
+   "inicio": 0,
+   "dur": 1.08,
+   "volume": 0.15,
+   "modo": "mistura"
+  },
+  {
+   "de": 3.7,
+   "arquivo": "public/projetos/le-1312-sup02/ronco-estomago.wav",
+   "inicio": 1.08,
+   "dur": 1.15,
+   "volume": 0.4,
+   "modo": "mistura"
+  },
+  {
+   "de": 5.95,
+   "arquivo": "public/projetos/le-1312-sup02/ronco-estomago.wav",
+   "inicio": 2.23,
+   "dur": 1.07,
+   "volume": 0.12,
+   "modo": "mistura"
+  }
  ],
  "produto": []
 }

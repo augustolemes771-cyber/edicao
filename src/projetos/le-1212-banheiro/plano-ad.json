@@ -26,5 +26,18 @@
     "Música: regra 13 (produto físico = sem música no criativo, 15/12). O usuário decidiu (15/12): sem música; a música entra na plataforma.",
     "Seta: padrão do montar-ads (x 150, laranja, pulsa 1430/1470) do 0 ao fim, à esquerda (decisão do usuário, 15/12)."
   ],
-  "_pendenciasUsuario": []
+  "_pendenciasUsuario": [],
+  "_aprovacao": {
+    "por": "usuario",
+    "data": "2026-12-16",
+    "texto": "Aprovado pelo usuário (16/12) apesar do veredito REPROVADO do verificador (2ª rodada).",
+    "defeitos_aceitos": [
+      "Sem troca de tons: o trecho 14,93-29,93 é quente do começo ao fim (a troca fria/neutra está fora da janela).",
+      "A mão que toca a luminária não aparece no trecho.",
+      "A seta encosta na base da luminária em alguns trechos (0,9-1,2 s e 6,0 s).",
+      "Transientes isolados no áudio em 3,76 s e 4,62 s (origem não identificada)."
+    ],
+    "musica": "sem música (regra 13; a música entra na plataforma)",
+    "seta": "esquerda (decisão do usuário)"
+  }
 }
