@@ -3,7 +3,17 @@
  "_produtoFisico": true,
  "_musica": "Espresso - Sabrina Carpenter",
  "_copy": "O seu cabelo tá assim? Ou ele tá ficando assim na sua mão? Já tomou biotina, ampola, máscara, shampoo antiqueda e o cabelo continua indo pro ralo do mesmo jeito? Olha, eu não posso te culpar por isso porque eu também já fui assim. Eu vivia gastando com produto novo e olhando o ralo cheio depois de cada banho. E não é só a frustração. Junto vem o fio fraco, sem vida, quebradiço, a unha fraca, aquela sensação de que você faz tudo certo e nada muda. Isso sem contar o dinheiro que a gente joga fora toda vez que compra uma coisa nova na esperança de resolver. Mas foi aí que eu vi um vídeo de um profissional de saúde explicando que cabelo não depende só de biotina. Porque o fio precisa de vários nutrientes trabalhando juntos: ferro, zinco, cobre, cisteína, biotina e B12. Quando falta algum deles, a biotina sozinha não dá conta. E a rotina corrida, a alimentação pobre em nutrientes, o estresse e as dietas restritivas pioram ainda mais essa situação. E o que finalmente me ajudou de verdade foi esse Fit Hair aqui, da Always Fit. Ele me ajudou a dar pro meu cabelo, minha pele e minhas unhas os nutrientes que eu não estava conseguindo só com a alimentação. É um suplemento em cápsulas que tem cisteína, o aminoácido que é a matéria-prima do fio, colágeno hidrolisado e metilcobalamina, a forma ativa da B12, que contribui pro metabolismo dos nutrientes e traz o equilíbrio de volta pra sua rotina. E ainda vem com ferro, zinco, cobre, selênio, biotina, vitamina C, vitamina E e o complexo B, nutrientes que completam a fórmula e trabalham em conjunto com a cisteína. O único problema é que comprar ferro, zinco, cobre, cisteína e B12 metilada separados geralmente custa muito caro. Então, se o link ainda tiver aparecendo em algum lugar aqui embaixo pra você, significa que ainda restam algumas unidades em estoque. Só clicar no link abaixo e pegar o seu.",
- "_avisos": [],
+ "_avisos": [
+  "Gravação sem tomada errada: as 3 REPETIÇÕES SUSPEITAS do ads-literal são da copy ('que você ... que você' 32,6-40,7 s; 'me ajudou ... me ajudou' 75,7-81,5 s; 'que é a ... que é a' 91,6-96,3 s): mantidas, nada cortado por tomada.",
+  "'Legenda Adriana Zanotto' (133,0-162,6 s, depois do fim do bruto de 132,87 s) é alucinação do Whisper: tirada do transcricao.json (não são palavras da copy; original em transcricao-orig.json).",
+  "Transcrição alinhada por alinhamento forçado (MMS_FA, receita out/fe-1212-ad03-alinhar.py + aplicar-alinhado.py, de fe-1012-ad01): o Whisper estava adiantado 0,3-1,2 s em vários trechos (mediana 0,36 s). 'Você' (conf. 0,25, posto em 3,92 dentro da pausa) colocado pela energia no ataque do /v/ em 4,20 s. Conferido pela energia em 54-58,5 s ('ferro, zinco, cobre, cisteína, biotina e a B12'), onde o rev do portão fica 0,4-0,6 s adiantado: o alinhamento bate com os ataques medidos.",
+  "manter pela energia nas bordas de corte (receitas out/fe-1212-ad03-sibil.py e -buracos.py, razão >4,5 kHz em blocos de 10 ms e voz 150-1500 Hz dentro dos cortes): /v/ de 'Você' 4,17; /v/ de 'Vivia' 16,53; /s/ de 'sem' 28,20; /s/ de 'certo' 33,77; /s/ final de 'juntos' 53,45; /f/ de 'Ferro' 54,19; /s/ final de 'nutrientes' 67,95; fim de 'Fit' 80,70; /f/ de 'ferro' 116,99; /z/ de 'zinco' 117,70; /s/ de 'separado' 120,42; /s/ de 'significa' 126,48.",
+  "Tela dividida (colagem da ref ssstik.io_1796775078797) + headline no centro (logo acima da emenda, como na Captura 211520) de 0 a 2,9 s do final, cobrindo o gancho inteiro 'O seu cabelo tá assim? Ou ele tá ficando assim na sua mão?' enquanto ela aponta pra cima (as duas frases duram ~2,9 s no final; mesma montagem aprovada de lo-0912-214). A foto da mão com cabelo (Captura 211310) entra quando a tela dividida sai e fica ~2,9 s (máx. 3 s), um pouco grande (500 px de largura) no canto de cima à esquerda, sem cobrir o rosto.",
+  "Produto: ela segura o pote do Fit Hair a partir de ~78 s do bruto ('esse Fit Hair aqui') e de novo em ~102 s e no CTA: sem B-roll (regra 4).",
+  "Produto físico: sem música no criativo; _musica 'Espresso - Sabrina Carpenter' (sem pedido no roteiro/ref; a mesma usada nos outros ADs de produto físico deste lote).",
+  "Aviso do portão 'inicio' (fala começa em 0,02 s): o ataque do 'O' está em 0,40 s do bruto e o trecho começa em 0,35 s (50 ms antes, medido pela energia 80-1500 Hz): nada cortado.",
+  "Aviso do portão 'legenda-relampago' ('QUE É A' 0,18 s, 2x): fala rápida dela ('que é a matéria-prima', 'que é a forma ativa'); o grupo tem 3 palavras curtas e o karaokê continua no grupo seguinte."
+ ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
  "cortar": [],
@@ -82,10 +92,10 @@
    "ate": 7.5,
    "modo": "canto",
    "box": [
+    20,
     30,
-    60,
-    440,
-    409
+    500,
+    465
    ]
   }
  ]
