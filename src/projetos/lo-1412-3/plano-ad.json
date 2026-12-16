@@ -1,0 +1,41 @@
+{
+ "_roteiro": "Lorena: 14/12 3 = AD 03 - Complexo B Revita Beauty (NÃO mostra o produto: regata no gancho e camisa clara do 'Bom, muita gente' em diante, sem pote em nenhum quadro -> B-roll do pote SEM FUNDO .painel/mcf/ref/revita-complexo-b-sem-fundo.png sobreposto com alfa depois do montar-ads por out/lo-1412-3-sobrepor.py, final-base -> final, canto de cima à ESQUERDA (lado para onde o dedo aponta em 'esse produto aqui', como se vê no vídeo), de 'Esse produto aqui' até o fim, como os precedentes lo-1212-1/lo-1412-1); legenda no formato da captura do EDITOR (letras brancas, borda preta, marcação AZUL, Arial Black = estilo 'vermelho' com caixa azul, render por out/lo-1412-3-montar-azul.py, que roda o scripts/montar-ads.py sem alterá-lo); piii em 'perigosa' (10,09-10,70 s do bruto, legenda 'PERIG@SA'); seta do CTA até o fim; sem headline; produto físico: sem música no vídeo.",
+ "_copy": "Esse é o jeito correto de tomar a vitamina B12? Bom, hoje é meu quarto dia tomando vitamina B12 e tome cuidado, ele é perigoso. Fica comigo que eu vou te explicar o que você precisa saber antes de começar a usar. Bom, muita gente toma B12 e fala que depois não vê efeito nenhum, e eu vou te explicar o porquê de uma forma bem direta. Como especialista, eu vejo que o problema não é tomar. A pessoa até vai na boa intenção, mas o problema é a absorção. A B12, a gente sabe, é essencial pra proteger os nossos nervos. Ela ajuda na memória, ajuda na disposição, na saúde do nosso cérebro. Por isso ela é tão procurada por quem sente aquele formigamento, aquele choquezinho nas mãos, aquela neuropatia. Só que o erro começa na forma da vitamina. Essas versões mais baratas normalmente estão na forma de cianocobalamina. Isso significa que o nosso corpo ainda precisa converter essa vitamina pra forma ativa. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. A B12 não trabalha sozinha. Ela depende de duas amigas, a B6 e a B9, pra funcionar de verdade no nosso corpo. E é exatamente por isso que muita gente toma, toma, toma e não sente diferença nenhuma. Mas agora vem a parte prática. Em vez de sair comprando tudo separado, que sai caríssimo, e virar um porta-comprimidos ambulante tomando várias cápsulas ao dia, esse produto aqui, o Complexo B Revita Beauty, me chamou muito a atenção. Esse aqui é um complexo B já completo. Ele tem a B12 na forma de metilcobalamina, a B9 na forma de metilfolato e a B6 junto. E ainda vem com as 8 vitaminas do complexo B numa cápsula só. Ou seja, você não precisa montar a fórmula sozinha. Já vem tudo junto, e as duas principais, a B12 e a B9, já vêm na forma ativa. Outra coisa que eu gosto na Revita Beauty é que a fórmula é bem estruturada e não contém glúten, diferente de muito produto genérico que a gente encontra por aí. É produto original, bem embalado e com pronta entrega. Já deixei o link aqui abaixo. É só apertar e pegar a sua.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "_avisos": [
+  "Produto físico (regra 13, 15/12): sem trilha no vídeo; música sem pedido no roteiro/ref -> 'Espresso - Sabrina Carpenter' (a mesma dos outros ADs do lote 1612), só no nome do arquivo.",
+  "ads-literal: 8 REPETIÇÕES SUSPEITAS; 7 são frases paralelas/anáfora da copy ('vitamina B12... vitamina', 'o problema... o problema', 'ajuda na... ajuda na', 'na forma... na forma' 2x, 'toma, toma, toma', 'Complexo B... Complexo B'). Única tomada errada: 'E com as duas principais, que é a B12 e a B9.' (125,14-128,25 s do bruto) recomeçada como 'E com as duas principais, a B12 e a B9, já na forma ativa' em 129,93 s -> cortar [125,10, 129,92].",
+  "Whisper do bruto adiantado 0,3-0,9 s no vídeo inteiro (1,4-1,7 s em 'Bom, muita gente' e na 2ª tomada de 'E com as duas principais', postos dentro das pausas 16,73-18,08 e 128,3-129,9): transcrição encaixada por alinhamento forçado MMS_FA (out/lo-1412-3-alinhar.py + out/lo-1412-3-aplicar-alinhado.py; original em transcricao-orig.json, antes do encaixe em transcricao-antes-encaixe.json).",
+  "'Revita Beauty' (uma entrada do nomes.json) dividido em 'Revita' + 'Beauty' (duas entradas, regra 12/12 v0812-ad03; out/lo-1412-3-grafia.py).",
+  "Legenda azul: o montar-ads não tem estilo de marcação azul; out/lo-1412-3-montar-azul.py executa o scripts/montar-ads.py sem alterá-lo, trocando só a cor da caixa VermCaixa (vermelho -> azul RGB 24,96,198 da captura) e a fonte Anton -> Arial Black.",
+  "Falas fora da copy mantidas (naturais, não são tomada): 'O que isso significa?', 'olha', 'gente', 'né?', 'Aproveita!' no fim; a legenda segue a fala ('toma cuidado, ela é perigosa', 'amiguinhas', 'muita atenção')."
+ ],
+ "_pendenciasUsuario": [],
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "cortar": [
+  [
+   125.1,
+   129.92
+  ]
+ ],
+ "manter": [],
+ "mudosBruto": [
+  [
+   10.08,
+   10.71
+  ]
+ ],
+ "sons": [
+  {
+   "de": 10.08,
+   "arquivo": "public/projetos/lo-1412-3/piii.wav",
+   "dur": 0.63,
+   "volume": 1.0
+  }
+ ],
+ "fotos": [],
+ "produto": [],
+ "semGrafia": true
+}
