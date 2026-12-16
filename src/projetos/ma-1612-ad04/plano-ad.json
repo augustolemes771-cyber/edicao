@@ -11,16 +11,43 @@
   "Marca: Whisper ouviu 'Revita Build' (2x); a criadora fala Revita Beauty -> grafia corrigida no transcricao.json.",
   "Legenda azul: o montar-ads não tem estilo de marcação azul; out/ma-1612-ad04-montar-azul.py executa o scripts/montar-ads.py sem alterá-lo, trocando só a cor da caixa VermCaixa (vermelho -> azul RGB 24,96,198 da captura) e a fonte Anton -> Arial Black (captura usa sans pesada larga). A conferência (conferir-ad) lê o .ass igual ao estilo 'vermelho'.",
   "Roupa: ela está de blazer cinza claro o vídeo todo (o roteiro pedia jaleco 'veja a ref'): material gravado, não é coisa de edição.",
-  "piii: tom de 1 kHz gerado (public/projetos/ma-1612-ad04/piii.wav, 1,08 s) no lugar de 'perigosa' medida pela energia (ataque 3,40, /s/ 4,26-4,30, 'a' até 4,44)."
+  "piii: tom de 1 kHz gerado (public/projetos/ma-1612-ad04/piii.wav, 1,08 s) no lugar de 'perigosa' medida pela energia (ataque 3,40, /s/ 4,26-4,30, 'a' até 4,44).",
+  "semGrafia: a correção automática de grafia pela copy trocava 'muita atenção' (falado) por 'muito a atenção' (palavra 'a' que ela não fala); legenda segue a fala (regra 16/12). Sem ela, 'porta comprimidos' fica em duas palavras, como falado."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
  "velocidade": 1.1,
  "headline": null,
- "cortar": [[19.30, 27.00], [101.30, 102.50], [154.10, 155.35]],
+ "cortar": [
+  [
+   19.3,
+   27.0
+  ],
+  [
+   101.3,
+   102.5
+  ],
+  [
+   154.1,
+   155.35
+  ]
+ ],
  "manter": [],
- "mudosBruto": [[3.38, 4.46]],
- "sons": [{"de": 3.38, "arquivo": "public/projetos/ma-1612-ad04/piii.wav", "dur": 1.08, "volume": 0.25}],
+ "mudosBruto": [
+  [
+   3.38,
+   4.46
+  ]
+ ],
+ "sons": [
+  {
+   "de": 3.38,
+   "arquivo": "public/projetos/ma-1612-ad04/piii.wav",
+   "dur": 1.08,
+   "volume": 0.25
+  }
+ ],
  "fotos": [],
- "produto": []
+ "produto": [],
+ "semGrafia": true
 }
