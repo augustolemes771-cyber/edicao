@@ -12,17 +12,24 @@
   "Legenda segue a fala, não a copy: 'Olha, hoje é o meu quarto dia', 'toma muito cuidado, porque ela é PERIG@SA, viu?', 'baratinhas', 'por dia', 'super completo', 'muito limpa' etc. ficam como gravados.",
   "Legenda azul: o montar-ads não tem estilo de marcação azul; out/lo-1412-2b-montar-azul.py (cópia de out/lo-1212-1-montar-azul.py) executa o scripts/montar-ads.py sem alterá-lo, trocando só a cor da caixa VermCaixa (vermelho -> azul RGB 24,96,198 da captura) e a fonte Anton -> Arial Black.",
   "Roupa: gancho (0-17 s) com blusa listrada (roupa normal, como pede o item 3) e o resto de blazer claro (aspecto de especialista, item 5): como gravado.",
-  "Trecho 134,2-138,2 s do bruto entre 'forma ativa.' e 'Outra coisa': só ruído/mexida sem voz (energia ~15-20 dB abaixo da fala, sem banda 80-400 Hz; whisper-janela não ouve nada) -> sai no corte de pausas."
+  "Trecho 134,2-138,2 s do bruto entre 'forma ativa.' e 'Outra coisa': só ruído/mexida sem voz (energia ~15-20 dB abaixo da fala, sem banda 80-400 Hz; whisper-janela não ouve nada) -> sai no corte de pausas.",
+  "semGrafia: a grafia pela copy trocava 'muita atenção' (falado) por 'muito a atenção' (copy); legenda segue a fala (regra do usuário 16/12). Nomes já corrigidos à mão na transcrição."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
  "headline": null,
  "cortar": [
-  [17.17, 26.86]
+  [
+   17.17,
+   26.86
+  ]
  ],
  "manter": [],
  "mudosBruto": [
-  [11.34, 11.91]
+  [
+   11.34,
+   11.91
+  ]
  ],
  "sons": [
   {
@@ -33,5 +40,6 @@
   }
  ],
  "fotos": [],
- "produto": []
+ "produto": [],
+ "semGrafia": true
 }
