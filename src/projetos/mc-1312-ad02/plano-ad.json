@@ -29,6 +29,14 @@
   [
    169.3,
    169.62
+  ],
+  [
+   75.44,
+   75.56
+  ],
+  [
+   95.85,
+   96.22
   ]
  ],
  "mudosBruto": [
@@ -56,7 +64,8 @@
   "Música: produto físico (cápsulas) -> sem trilha no criativo (regra 13); roteiro não pede música e a ref não foi analisada por ouvido (earshot sem modelos): _musica = 'Espresso - Sabrina Carpenter', a mesma dos outros ADs do lote 1612; só vai no nome do arquivo.",
   "Roupa: a criadora gravou tudo com blusa de alça rosada ao ar livre (sem jaleco/blusa branca para a parte de especialista): é material da criadora, não pendência de edição.",
   "Pausas refeitas (regra 12/12, receita out/le-1212-ad04-pausas.py -> out/mc-1312-ad02-pausas.py; base silencios-adiantar.json): o pausas-fala padrão marcava fins de palavra fracos como pausa e o corte comia sílabas (ex.: 'sozi-NHA' 141,34-141,47 a -26/-29 dB). Tirado das pausas todo quadro de 10 ms com voz (150-4000 Hz > -41 dB e HF/voz < -22 dB) ou sibilante perto de voz: 64 -> 48 pausas, 29,8 -> 19,9 s.",
-  "manter 169,30-169,62: o 'e' de 'embalado e com pronta entrega' é curto e fraco (169,44-169,48, -27 dB) e ficava sem áudio no corte de pausa."
+  "manter 169,30-169,62: o 'e' de 'embalado e com pronta entrega' é curto e fraco (169,44-169,48, -27 dB) e ficava sem áudio no corte de pausa.",
+  "Bordas de corte medidas (out/mc-1312-ad02-buracos.py: vozeado por autocorrelação 80-400 Hz, porque o vento da gravação externa tem energia grave sem periodicidade; sibilante pela razão >4,5 kHz): o corte comia o /s/ final de 'minerais,' (95,96-96,18) e 40 ms do /v/ de 'vêm' (75,48): manter [95,85, 96,22] e [75,44, 75,56]. Os outros pedaços cortados com energia alta (27,6-27,86; 44,46-44,54; 83,9-84,1; 141,7; 150,45; 171,26...) são respiração (razão >4,5 kHz ~0 dB, sem vozeado) e saem."
  ],
  "_pendenciasUsuario": []
 }
