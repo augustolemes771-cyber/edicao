@@ -77,6 +77,7 @@ const abrir = (it) => {
 	$('#sub').textContent = `${it.criadora} · ${NOMES[it.estado]}${it.solto ? ' · arquivo solto em reeditar (ganha a pasta certa ao aprovar ou reprovar)' : ''}${it.estado === 'postado' ? (it.onde ? ` em ${it.onde}` : ' · não está mais no Drive') : ''}${it.estado === 'pendente' ? ` · esperando edição em ${it.onde}` : it.estado === 'duplicado' ? ` · ainda na pasta a editar: ${it.onde}` : it.originais.length ? '' : ' · sem original'}`;
 	$('#decidir').hidden = soConsulta(it);
 	$('#decidirDup').hidden = it.estado !== 'duplicado';
+	$('#cancelarVideo').hidden = it.estado !== 'reeditar';
 	$('#rotOriginal').textContent = it.estado === 'duplicado' ? 'Já editado' : 'Original';
 	$('#semOriginal').textContent = it.estado === 'duplicado' ? 'Não achei a cópia do original que foi editado.' : 'Esta pasta não tem o vídeo original.';
 	$('#verOriginal').hidden = naOrigem(it);
@@ -156,6 +157,73 @@ const decidirDup = async (decisao) => {
 };
 $('#dupSim').onclick = () => decidirDup('duplicado');
 $('#dupNao').onclick = () => decidirDup('aprovado');
+// ---------- Cancelar vídeo e avisar a criadora (só em reeditar) ----------
+// Nada sai das pastas até o botão vermelho da caixa. O texto pode ser editado; ao cancelar ele é copiado e continua na tela.
+const CX = {it: null, pedido: 0, feito: false, ocupado: false};
+const copiar = async (t) => {
+	try { await navigator.clipboard.writeText(t); return true; } catch {}
+	try { const a = $('#cxTexto'); a.focus(); a.select(); return document.execCommand('copy'); } catch { return false; }
+};
+const gerarTexto = async () => {
+	const it = CX.it, n = ++CX.pedido;
+	const bs = [$('#cxGerar'), $('#cxConfirmar'), $('#cxCopiar')];
+	for (const b of bs) b.disabled = true;
+	$('#cxTexto').value = ''; $('#cxTexto').placeholder = 'Escrevendo o texto…'; $('#cxTexto').readOnly = true;
+	let aviso = '';
+	try {
+		const r = await api('/api/revisar/cancelar/texto', {id: it.id, obs: $('#cxObs').value.trim()});
+		if (n === CX.pedido) $('#cxTexto').value = r.texto;
+	} catch (e) { aviso = `Não consegui gerar (${e.message}). Escreva aqui o texto ou clique em Gerar de novo.`; }
+	if (n !== CX.pedido) return;
+	$('#cxTexto').placeholder = aviso; $('#cxTexto').readOnly = false;
+	for (const b of bs) b.disabled = false;
+};
+$('#cancelarVideo').onclick = async () => {
+	const it = S.atual;
+	if (it?.estado !== 'reeditar') return;
+	Object.assign(CX, {it, feito: false, ocupado: false});
+	$('#cxTitulo').textContent = `Cancelar ${it.nome}`;
+	$('#cxSub').textContent = `${it.criadora} vai gravar de novo. Confira o texto antes de cancelar.`;
+	$('#cxObs').value = ''; $('#cxObsBloco').hidden = false; $('#cxConfirmar').hidden = false; $('#cxVoltar').textContent = 'Voltar';
+	$('#cxPlano').textContent = 'Vendo o que vai sair das pastas…';
+	$('#cxCancelar').showModal();
+	gerarTexto();
+	try {
+		const p = await api(`/api/revisar/cancelar/plano?id=${enc(it.id)}`);
+		if (CX.it !== it || CX.feito) return;
+		$('#cxPlano').innerHTML = `<b>Vai sair do Drive:</b><ul><li>${esc(p.pasta)}</li>${p.origem.map((o) => `<li>pasta a editar: ${esc(o)}</li>`).join('')}</ul>${p.copiaNoPC ? 'A gravação continua guardada neste PC.' : '<span class="atencao">Não há cópia da gravação neste PC.</span>'}`;
+	} catch (e) { if (CX.it === it) $('#cxPlano').textContent = e.message; }
+};
+$('#cxGerar').onclick = gerarTexto;
+$('#cxObs').onkeydown = (e) => { if (e.key === 'Enter' && !$('#cxGerar').disabled) { e.preventDefault(); gerarTexto(); } };
+$('#cxCopiar').onclick = async () => toast((await copiar($('#cxTexto').value)) ? 'Texto copiado.' : 'Não consegui copiar: selecione o texto e use Ctrl+C.');
+$('#cxVoltar').onclick = () => $('#cxCancelar').close();
+$('#cxCancelar').oncancel = (e) => { if (CX.ocupado) e.preventDefault(); };
+$('#cxCancelar').onclose = () => { CX.pedido++; };
+$('#cxConfirmar').onclick = async () => {
+	const it = CX.it, texto = $('#cxTexto').value.trim();
+	if (texto.length < 10) { toast('Escreva o texto para o supervisor antes de cancelar.'); $('#cxTexto').focus(); return; }
+	const falta = $('#cxTexto').value.toLowerCase().indexOf('[completar]');
+	if (falta >= 0) { toast('Preencha ou apague o trecho [completar] antes de cancelar.'); $('#cxTexto').focus(); $('#cxTexto').setSelectionRange(falta, falta + 11); return; }
+	const copiou = await copiar(texto);
+	CX.ocupado = true;
+	const bs = [$('#cxConfirmar'), $('#cxVoltar'), $('#cxGerar')];
+	for (const b of bs) b.disabled = true;
+	$('#cxConfirmar').textContent = 'Cancelando…';
+	for (const v of [$('#vEditado'), $('#vOriginal')]) { v.pause(); v.removeAttribute('src'); v.load(); } // solta os arquivos
+	$('#vOriginal').dataset.src = '';
+	try {
+		const r = await api('/api/revisar/cancelar', {id: it.id, texto});
+		CX.feito = true;
+		$('#cxTitulo').textContent = `${it.nome} foi cancelado`;
+		$('#cxSub').textContent = copiou ? 'O texto já está copiado: é só colar na conversa com o supervisor.' : 'Copie o texto e mande para o supervisor.';
+		$('#cxObsBloco').hidden = true; $('#cxConfirmar').hidden = true; $('#cxVoltar').textContent = 'Fechar';
+		$('#cxPlano').innerHTML = `<b>Saiu do Drive:</b><ul>${r.removidos.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>${r.ficou.length ? `<span class="atencao">Continua na pasta a editar, tire à mão: ${esc(r.ficou.join(', '))}</span>` : ''}`;
+		if (S.atual?.id === it.id) proximo(it.id);
+		carregar();
+	} catch (e) { toast(e.message); $('#cxPlano').innerHTML = `<span class="atencao">${esc(e.message)}</span>`; if (S.atual?.id === it.id) $('#vEditado').src = video(it, it.editado); }
+	finally { CX.ocupado = false; for (const b of bs) b.disabled = false; $('#cxConfirmar').textContent = 'Cancelar vídeo e tirar das pastas'; }
+};
 const fecharReprovar = () => { $('#caixaReprovar').hidden = true; $('#botoesDecidir').hidden = false; $('#texto').value = ''; };
 $('#reprovar').onclick = () => { $('#caixaReprovar').hidden = false; $('#botoesDecidir').hidden = true; $('#texto').focus(); };
 $('#cancelar').onclick = fecharReprovar;

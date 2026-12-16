@@ -81,6 +81,7 @@
 					</div>
 				</div>
 				<div class="botoes" id="botoesDecidir">
+					<button class="btn perigo-contorno grande" id="cancelarVideo" hidden title="A criadora vai gravar de novo: o vídeo sai das pastas e não é mais editado">Cancelar vídeo e avisar criadora</button>
 					<button class="btn perigo-contorno grande" id="reprovar">Reprovar</button>
 					<button class="btn aprovar grande" id="aprovar">Aprovar</button>
 				</div>
@@ -88,6 +89,23 @@
 		</div>
 	</section>
 </main>
+
+<dialog id="cxCancelar" class="cancelar" aria-labelledby="cxTitulo">
+	<b id="cxTitulo"></b>
+	<p id="cxSub"></p>
+	<div id="cxObsBloco">
+		<label for="cxObs">Quer acrescentar algo? (opcional)</label>
+		<div class="linha"><input id="cxObs" placeholder="Ex.: faltou mostrar o produto na mão"><button class="btn" id="cxGerar">Gerar de novo</button></div>
+	</div>
+	<label for="cxTexto">Texto para o supervisor</label>
+	<textarea id="cxTexto" rows="10"></textarea>
+	<div id="cxPlano" class="plano"></div>
+	<div class="botoes">
+		<button class="btn fantasma" id="cxVoltar">Voltar</button>
+		<button class="btn" id="cxCopiar">Copiar texto</button>
+		<button class="btn perigo" id="cxConfirmar">Cancelar vídeo e tirar das pastas</button>
+	</div>
+</dialog>
 
 <div id="toast" role="status" aria-live="polite"></div>
 <script src="revisar.js"></script>

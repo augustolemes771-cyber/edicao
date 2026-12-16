@@ -24,6 +24,7 @@ import {criarTarefas} from './tarefas.mjs';
 import {criarPendencias, textoPendencias} from './pendencias.mjs';
 import {criarPlayer} from './player.mjs';
 import {criarRevisar} from './revisar.mjs';
+import {gerarAviso} from './aviso.mjs';
 
 const raiz = path.resolve(import.meta.dirname, '..');
 const porta = Number(process.env.PORTA ?? 4000);
@@ -785,6 +786,9 @@ createServer(async (req, res) => {
 				if (p === '/api/revisar/roteiro') return json(res, revisao.roteiro({id: url.searchParams.get('id')}));
 				if (p === '/api/revisar/aprovar' && req.method === 'POST') return json(res, revisao.aprovar(await corpo(req)));
 				if (p === '/api/revisar/duplicado' && req.method === 'POST') return json(res, await revisao.decidirDuplicado(await corpo(req)));
+				if (p === '/api/revisar/cancelar/plano') return json(res, revisao.planoCancelar({id: url.searchParams.get('id')}));
+				if (p === '/api/revisar/cancelar/texto' && req.method === 'POST') { const c = await corpo(req); return json(res, {texto: await gerarAviso({...revisao.materialAviso(c), obs: c.obs})}); }
+				if (p === '/api/revisar/cancelar' && req.method === 'POST') return json(res, await revisao.cancelar(await corpo(req)));
 				if (p === '/api/revisar/reprovar' && req.method === 'POST') return json(res, revisao.reprovar(await corpo(req)));
 			} catch (e) { return json(res, {erro: e.message}, e.codigo ?? 500); }
 			return json(res, {erro: 'Rota desconhecida'}, 404);

@@ -86,8 +86,15 @@ def duplicados():
     return d.get('aguardando', {}), d.get('aprovados', {})
 
 
+def cancelados():
+    """Vídeos cancelados no painel (16/12; a criadora grava de novo): ({projetos}, {tamanhos das gravações antigas})."""
+    if not os.path.exists('.painel/cancelados.json'): return set(), set()
+    d = json.load(open('.painel/cancelados.json', encoding='utf8'))
+    return {p for c in d for p in c['projetos']}, {t for c in d for t in c['tamanhos']}
+
+
 def listar():
-    out, vistos = [], set(); aguarda, aprov = duplicados()
+    out, vistos = [], set(); aguarda, aprov = duplicados(); canc, canc_tam = cancelados()
     for cr in CRIADORAS:
         base = os.path.join(ORIGEM, cr)
         for dp, _, fs in os.walk(base):
@@ -98,7 +105,11 @@ def listar():
                 if time.time() - os.path.getmtime(full) < 120: continue  # ainda subindo
                 tam = os.path.getsize(full)
                 if aguarda.get(rel) == tam: print(f'DUPLICADO, fora do lote (já foi editado; o usuário decide na aba Duplicados): {rel}'); continue
+                if tam in canc_tam: print(f'CANCELADO pelo usuário, fora do lote (a criadora vai gravar de novo): {rel}'); continue
                 p = nome_projeto(cr, rel)
+                if p in canc:  # gravação nova de um vídeo cancelado: projeto novo, senão o lote reaproveitaria a gravação antiga deste PC
+                    while p in canc: p += 'n'
+                    print(f'REGRAVADO depois de cancelado: editar como {p}: {rel}')
                 if aprov.get(rel) == tam: p += 'r'; print(f'APROVADO PELO USUÁRIO: editar de novo como {p}, mesmo já existindo um vídeo entregue: {rel}')
                 while p in vistos: p += 'b'
                 vistos.add(p); out.append((p, rel))
