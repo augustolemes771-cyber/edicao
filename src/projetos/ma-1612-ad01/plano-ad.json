@@ -46,6 +46,26 @@
  "fotos": [],
  "produto": [],
  "split": [],
- "_avisos": [],
- "_pendenciasUsuario": []
+ "_avisos": [
+  "piii: ela fala 'porque ela é perigosa' (copy: 'ele é perigoso'); mudo 6,13-7,16 s do bruto medido pela energia ('é' termina ~6,10; 'perigosa' 6,16-7,12 com /s/ em 6,96; /f/ de 'Fica' 7,44). Bipe 1 kHz de 1,03 s gerado (public/projetos/ma-1612-ad01/piii.wav), volume 1,8: no final -22,8 dB (banda 150-4000) contra a fala -22,4/-21,5 dB; dentro do bipe só o tom (nenhuma voz). Legenda 'PERIG@SA'.",
+  "cortar 107,0-114,5: tomada errada 'Ele tem a B12 na forma metilcobalamina, a B9 na forma metilfolato, de novo.' (ela erra 'betilfolato' e diz 'de novo') -> fica a 2ª tomada (Ele 114,55 pela energia).",
+  "Transcrição: Whisper do bruto adiantado até 2,5 s ('Bom' 11,40 x ataque 13,92) -> alinhamento forçado MMS_FA (out/ma-1612-ad01-alinhar.py + aplicar-alinhado.py; base transcricao-antes-encaixe.json), conferido pela energia em 13,9, 114,5, 133,4 e 136,6 s. Textos: 'Revita Build' -> 'Revita Beauty' (2x), 'Bnose' -> 'B9' (tomada cortada), 'clube' -> 'corpo' (77,7 s; Whisper e whisper-janela ouvem 'nosso clube', confiança 0,52; a copy diz 'nosso corpo' e 'clube' não faz sentido).",
+  "manter: 1,02-1,20 (ataque do 'Bom' em 1,14), 40,86-41,00 ('sente aquele' emendado, o corte tirava 0,1 s de voz), 42,25-42,41 (fim vozeado de 'formigamento'), 64,22-64,31 (fim de 'atenção'). Bordas de corte medidas por out/ma-1612-ad01-bordas.py e -manter.py.",
+  "Legenda: o roteiro pede letras brancas, borda preta e marcação AZUL como a captura (public/projetos/ma-1612-ad01/Captura de tela 2026-12-13 105041.png). O montar-ads não tem caixa azul: base renderizada sem legenda (out/ma-1612-ad01-plano-base.json = este plano + semLegenda) e a legenda do out/ass/ma-1612-ad01.ass (estrutura estiloLegenda vermelho, caixa só na palavra falada) queimada por out/ma-1612-ad01-sobrepor.py com Montserrat Black 60, caixa azul RGB(26,115,232), tempos / 1,1.",
+  "Produto: ela NÃO mostra o pote (folha do bruto a cada 3 s, quadros de 'esse produto aqui, ó' 97,2-98,8 s e do CTA). B-roll SEM FUNDO do Complexo B Revita (.painel/mcf/ref/revita-complexo-b-sem-fundo.png) no canto de cima à esquerda (lado para onde ela aponta o dedo, como se vê no vídeo), de 'ESSE PRODUTO AQUI' (76,66 s do final) até o fim, como a ref '7 - 1.7 M' (o apresentador segura o pote dessa fala até o fim).",
+  "Portão: REPROVA legenda-sincronia 100,7-104,3 s é falsa: o Whisper do rev não ouviu 'Facilita demais' e esticou as vizinhas. whisper-janela no FINAL (99,9-104,4 e 101,3-102,6): Facilita 101,28/101,30, demais 101,80-101,92, Outra 102,42; energia do final: /f/ de Facilita 101,00-101,10 + vogal 101,15, /s/ de demais 102,45, ataque de 'Outra' 102,70. Legenda: FACILITA 101,40, DEMAIS 101,87, OUTRA 102,80 (<= 0,12 s).",
+  "legenda-relampago 'EU VOU TE' (6,0 e 12,8 s): ela fala 'que eu vou te' em ~0,25 s (whisper-janela 8,17-8,42 s do bruto); grupo curto pela velocidade real da fala.",
+  "Sem headline (o roteiro não pede). Produto físico: sem música (regra 13); _musica vazio como no mc-1312-ad01 (pedido do usuário 16/12: a música entra na plataforma).",
+  "Fala extra dela mantida: 'sabe?' (44 s), 'viu?' (69 s), 'Facilita demais.' (135 s), 'ó' (98 e 147 s)."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "roteiro: gravar como story, ANDANDO e falando (como a ref); roupa normal no gancho e jaleco/blusa clara social na parte de especialista",
+   "temos": "gravado sentada à mesa, parada; troca de roupa feita (regata preta no gancho, blazer claro social depois de 'usar.')",
+   "fez": "editado como gravado (andar não se corrige na edição)",
+   "pergunta": "Aceita sentada? [aceitar como está] [pedir regravação andando à Mariana]",
+   "bloqueia": false
+  }
+ ]
 }
