@@ -12,7 +12,8 @@
   "Produto: ela NÃO mostra o pote em nenhum quadro (folha a cada 3 s, folha 1 fps de 77-97 s e 150-160 s): B-roll mockup do Fit Hair sem fundo (public/projetos/li-0812-01/fit-hair-sem-fundo.png, o mesmo recorte de li-0812-01/li-0412-03), flutuando (sobe e desce suave, sombra), 5 s a partir de 'esse Fit Hair aqui' (82,00 s do bruto), sem tela dividida e sem fundo branco, no canto de cima à direita (parede/teto, fora do rosto). Sobreposto depois do render (out/le-1312-sup03-sobrepor.py) porque o montar-ads achata PNG transparente.",
   "Produto físico (suplemento): sem música no criativo (regra 13). O roteiro e a ref não pedem música; _musica 'Espresso - Sabrina Carpenter', a mesma do mesmo AD em fe-1212-ad03.",
   "Copy não gravada (pequena, sem pedir regravação): 'indo pro ralo' (ela diz 'o cabelo continua do mesmo jeito?', whisper-janela 13,0-19,6).",
-  "manter nas bordas de corte medidas pela energia (out/le-1312-sup03-bordas.py: voz 150-1500 Hz/80-400 Hz e fricativa >4,5 kHz em blocos de 10 ms; regras 12/12 e 14/12 da Letícia): fins de palavra fracos e /s/ /f/ /v/ /ʒ/ de começo que o detector de pausa comia (ex.: '-lo' de 'cabelo' 2,32-2,63; 'nutrientes' 72,75-72,98; 'situação' 78,92-79,13; 'Só' 155,54; 'significa' 150,70; 'ferro' 137,51) e pedaços de 30-170 ms no meio da fala."
+  "manter nas bordas de corte medidas pela energia (out/le-1312-sup03-bordas.py: voz 150-1500 Hz/80-400 Hz e fricativa >4,5 kHz em blocos de 10 ms; regras 12/12 e 14/12 da Letícia): fins de palavra fracos e /s/ /f/ /v/ /ʒ/ de começo que o detector de pausa comia (ex.: '-lo' de 'cabelo' 2,32-2,63; 'nutrientes' 72,75-72,98; 'situação' 78,92-79,13; 'Só' 155,54; 'significa' 150,70; 'ferro' 137,51) e pedaços de 30-170 ms no meio da fala.",
+  "manter [0,56-0,72]: o ataque do 'A' de 'Amiga' está em 0,62 s do bruto (80-1500 Hz sobe de -39 para +20 dB); no 1o render o trecho começava em 0,65 (30 ms do ataque comidos, aviso 'inicio' do portão)."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
@@ -23,6 +24,10 @@
   ]
  ],
  "manter": [
+  [
+   0.56,
+   0.72
+  ],
   [
    1.6,
    1.7
