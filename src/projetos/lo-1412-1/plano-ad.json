@@ -1,0 +1,30 @@
+{
+ "_roteiro": "Lorena: 14/12 1 = AD 01 - Complexo B Revita Beauty (NÃO mostra o produto: regata o vídeo todo, sem pote em nenhum quadro -> B-roll do pote SEM FUNDO .painel/mcf/ref/revita-complexo-b-sem-fundo.png sobreposto com alfa depois do montar-ads por out/lo-1412-1-sobrepor.py, final-base -> final, canto de cima à ESQUERDA (lado da mão levantada em 'esse produto aqui', como se vê no vídeo), de 'Esse produto aqui' até o fim, como o precedente lo-1212-1, mesma copy); legenda no formato da captura do EDITOR (letras brancas, borda preta, marcação AZUL, tipografia pesada sem serifa = estilo 'vermelho' com a caixa azul e Arial Black, render por out/lo-1412-1-montar-azul.py, que roda o scripts/montar-ads.py sem alterá-lo, só trocando cor e fonte da legenda); piii em 'perigosa' (6,12-6,68 s do bruto, legenda 'PERIG@SA'); seta do CTA até o fim; sem headline; produto físico: sem música no vídeo.",
+ "_copy": "Bom, hoje é meu sétimo dia tomando vitamina B12 e tome cuidado, ele é perigoso. Fica comigo que eu vou te explicar o que você precisa saber antes de começar a usar. Bom, muita gente toma B12 e fala que depois não vê efeito nenhum, e eu vou te explicar o porquê de uma forma bem direta. Como especialista, eu vejo que o problema não é tomar. A pessoa até vai na boa intenção, mas o problema é a absorção. A B12, a gente sabe, é essencial pra proteger os nossos nervos. Ela ajuda na memória, ajuda na disposição, na saúde do nosso cérebro. Por isso ela é tão procurada por quem sente aquele formigamento, aquele choquezinho nas mãos, aquela neuropatia. Só que o erro começa na forma da vitamina. Essas versões mais baratas normalmente estão na forma de cianocobalamina. Isso significa que o nosso corpo ainda precisa converter essa vitamina pra forma ativa. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. A B12 não trabalha sozinha. Ela depende de duas amigas, a B6 e a B9, pra funcionar de verdade no nosso corpo. E é exatamente por isso que muita gente toma, toma, toma e não sente diferença nenhuma. Mas agora vem a parte prática. Em vez de sair comprando tudo separado, que sai caríssimo, e virar um porta-comprimidos ambulante tomando várias cápsulas ao dia, esse produto aqui, o Complexo B Revita Beauty, me chamou muito a atenção. Esse aqui é um complexo B já completo. Ele tem a B12 na forma de metilcobalamina, a B9 na forma de metilfolato e a B6 junto. E ainda vem com as 8 vitaminas do complexo B numa cápsula só. Ou seja, você não precisa montar a fórmula sozinha. Já vem tudo junto, e as duas principais, a B12 e a B9, já vêm na forma ativa. Outra coisa que eu gosto na Revita Beauty é que a fórmula é bem estruturada e não contém glúten, diferente de muito produto genérico que a gente encontra por aí. Já deixei o link aqui abaixo. É só apertar e pegar a sua.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "_avisos": [
+  "Produto físico (regra 13, 15/12): sem trilha no vídeo; música sem pedido no roteiro/ref -> 'Espresso - Sabrina Carpenter' (a mesma escolhida nos outros ADs do lote 1612), só no nome do arquivo.",
+  "ads-literal: 5 REPETIÇÕES SUSPEITAS (25,47-30,37 'o problema... o problema', 35,56-37,21 'ela ajuda... ela ajuda', 49,29-54,93 'na forma... na forma', 79,56-80,72 'toma, toma, toma', 101,66-104,40 'na forma... na forma') = frases paralelas/anáfora da copy (transcrição lida inteira); 0 tomadas engolidas; nenhuma tomada errada.",
+  "Whisper do bruto adiantado 0,3-0,9 s no vídeo inteiro (4 s em 'Bom, muita gente', posto dentro da pausa 12,35-15,95): transcrição encaixada por alinhamento forçado MMS_FA (out/lo-1412-1-alinhar.py + out/lo-1412-1-aplicar-alinhado.py; original em transcricao-orig.json, antes do encaixe em transcricao-antes-encaixe.json). 'Ou seja, você' retemporizado pela energia.",
+  "Correções de grafia do Whisper (out/lo-1412-1-grafia.py): 'cianocomalamina' -> 'cianocobalamina', 'porta-comprimido desambulante' -> 'porta-comprimidos ambulante', 'Revitabury' -> 'Revita Beauty' (duas entradas).",
+  "Legenda azul: o montar-ads não tem estilo de marcação azul; out/lo-1412-1-montar-azul.py executa o scripts/montar-ads.py sem alterá-lo, trocando só a cor da caixa VermCaixa (vermelho -> azul RGB 24,96,198 da captura) e a fonte Anton -> Arial Black. A conferência (conferir-ad) lê o .ass igual ao estilo 'vermelho'.",
+  "Roupa: o roteiro pedia jaleco/blusa clara social a partir de 'Como especialista'; ela gravou de regata azul-marinho o vídeo inteiro: material gravado, não é coisa de edição (pendência informativa, não bloqueia).",
+  "Falas fora da copy mantidas (naturais, não são tomada): 'O que isso significa?', 'tá?', 'gente', 'Corre e garante a sua.' no fim."
+ ],
+ "_pendenciasUsuario": [
+  {"tipo": "desvio-ref", "pediu": "jaleco ou blusa branca/clara social a partir de 'Como especialista'", "temos": "regata azul-marinho o vídeo todo", "fez": "editado como gravado", "pergunta": "A roupa ficou como gravada (regata). Entregar assim? [sim, entregar] [pedir regravação de jaleco]", "bloqueia": false}
+ ],
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "cortar": [],
+ "manter": [],
+ "mudosBruto": [
+  [6.11, 6.70]
+ ],
+ "sons": [
+  {"de": 6.11, "arquivo": "public/projetos/lo-1412-1/piii.wav", "dur": 0.59, "volume": 1.0}
+ ],
+ "fotos": [],
+ "produto": []
+}
