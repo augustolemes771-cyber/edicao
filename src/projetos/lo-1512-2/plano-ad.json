@@ -7,12 +7,12 @@
   "formato: o brief detectou 'duplas', mas o principal decidiu que este AD NÃO é dupla: as 2 personagens (blusa azul à esquerda = queixas; blazer branco com o copo à direita = 'Magnésio X' + comprimido no copo) foram gravadas em takes separados no mesmo cenário; montei como '2 personagens em TELA CHEIA, takes alternados' (regras-lote, seção Formatos especiais), cada fala em tela cheia, sem recorte, sem espera e sem espelho",
   "bruto.mov novo = 9 trims do bruto-orig.mov (out/lo-1512-2-trims.py): [0.70-8.80] queixa 1, [80.15-83.25] dimalato, [17.00-24.35] queixa 2, [96.55-99.80] citrato, [32.60-40.45] queixa 3, [111.65-115.20] bisglicinato, [46.95-55.95] queixa 4, [131.45-135.30] treonato, [146.20-250.05] corpo; ficaram de fora 'E aí' (12,4/27,4/66,5 s, deixas fora da copy) e 'Tchau, tchau' (136,3 s); originais da Whisper/literal/silêncios/rosto do bruto-orig guardados com sufixo -bruto-orig",
   "manter nos 4 trechos do magnésio ([8.25,11.2], [18.85,21.8], [30.0,33.2], [42.55,46.05]): o comprimido cai no copo logo depois da fala (quadros lidos em out/lo-1512-2-c*.jpg); sem o manter o corte de pausas tiraria a ação pedida no roteiro ('Joga o comprimido no copo de vidro, igual ao da ref')",
-  "transcrição: texto pelo whisper-janela/literal do bruto-orig, tempos por alinhamento forçado MMS_FA por trim no bruto novo (out/lo-1512-2-alinhar.py); 'de malato' -> 'dimalato', 'Set' -> '7', 'Reptabury' -> 'Revita Beauty' (2 palavras), 'ó.' inserido depois de 'aqui,'",
+  "transcrição: texto pelo whisper-janela/literal do bruto-orig, tempos por alinhamento forçado MMS_FA por trim no bruto novo (out/lo-1512-2-alinhar.py); 'de malato' -> 'dimalato', 'Set' -> '7', 'Reptabury' -> 'Revita Beauty' (2 palavras), 'ó.' inserido depois de 'aqui,' e 'Olha,' depois de 'estoque.' (o literal não tinha; whisper-janela 140,8-142,6 do bruto novo e energia 141,35-141,6 s)",
   "cortar [99.7, 101.84]: tomada errada 'o Magnésio Active.' (recomeço 'O Magnésio Active 7 da Revita Beauty'); cortar [110.6, 112.36]: tomada falsa 'Só não comete o mesmo que...' engolida pelo Whisper (whisper-janela 109,0-112,3 e energia 110,68-112,14; recomeço em 112,40), palavras inseridas na transcrição para o cortar valer; cortar [125.75, 128.72]: 'Olha, gente, isso é uma oferta...' (recomeço 'Gente, isso é uma oferta relâmpago')",
   "copy x gravado (legenda segue a fala): 'igual no celular, sabe? 1%', 'Eu tô com meu corpo pesado, sabe? A musculatura é cansada', 'A minha cabeça não desliga, eu vivo no piloto automático', 'Olha, eu tô sem ânimo, tá? Sabe? E sem vontade de nada', 'Gente, sai caríssimo', 'descobri, gente, existe', 'se a fórmula, ela traz', 'Gente, o magnésio, ele contribui... também para o funcionamento... dos nossos músculos', 'Gente, tudo isso... aqui, ó', 'Só não comete o mesmo erro que eu cometi, tá?', 'um, dois ou até três potes', 'Então, presta atenção. Se o link', 'por muito tempo. Então, corre e garante o seu. Aproveita!'",
   "marca: a ficha diz Revita Complexo B (pasta/título), mas a criadora fala 'Magnésio Active 7 da Revita Beauty' (regra 8): B-roll com .painel/mcf/ref/magnesio-active7.jpg (regra de 08/12)",
   "música: produto físico sem trilha no vídeo; roteiro/ref não pedem música -> 'Espresso - Sabrina Carpenter' (a em alta usada no lote) só no nome do arquivo",
-  "manter de borda (regra 14/12, bordas medidas com out/lo-1512-2-bordas.py, razão >4,5 kHz): [5.74,6.02] /s/ de 'sem', [11.42,11.7] 'Eu' fraco do início da queixa 2, [18.25,18.55] /s/ final de 'costas', [36.85,37.05] /s/ de 'sem', [95.7,95.95] /s/ de 'músculos', [112.35,112.65] /s/ de 'Só', [137.8,138.02] /s/ de 'Significa', [144.32,144.55] fim de 'tempo'; e [5.35,5.6] fim de '1%' ('por cento'), [28.38,28.7] /s/ de 'paciência', [70.0,70.2] 'só, em', [122.1,122.4] /s/ final de 'potes'"
+  "manter de borda (regra 14/12, bordas medidas com out/lo-1512-2-bordas.py, razão >4,5 kHz): [5.74,6.02] /s/ de 'sem', [11.42,11.7] 'Eu' fraco do início da queixa 2, [18.25,18.55] /s/ final de 'costas', [36.85,37.05] /s/ de 'sem', [95.7,95.95] /s/ de 'músculos', [112.35,112.65] /s/ de 'Só', [137.8,138.02] /s/ de 'Significa', [144.32,144.55] fim de 'tempo'; e [5.35,5.6] fim de '1%' ('por cento'), [28.38,28.7] /s/ de 'paciência', [70.0,70.2] 'só, em', [122.1,122.4] /s/ final de 'potes'; [0.36,0.6] ataque do 'Eu' inicial (voz a partir de 0,45 s do bruto)"
  ],
  "_pendenciasUsuario": [],
  "split": [],
@@ -36,6 +36,10 @@
  "legenda": "meio",
  "estiloLegenda": "vermelho",
  "manter": [
+  [
+   0.36,
+   0.6
+  ],
   [
    5.35,
    5.6
