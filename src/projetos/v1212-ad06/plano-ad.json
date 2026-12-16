@@ -1,0 +1,18 @@
+{
+ "_roteiro": "Vanessa: 12/12 AD 06 - Mounjarin Psyllium (mostra o pote de ~84 s ao fim: sem B-roll); gancho no carro com roupa normal, resto de jaleco (como gravado); legenda vermelha padrão (captura = letras brancas, borda preta, marcação vermelha); seta do CTA até o fim; sem headline (a ficha não tem linha de headline).",
+ "_copy": "Tomei o mounjarin psyllium por 30 dias pra te provar que é uma verdadeira farsa. Bom, muita gente toma psyllium e fala que depois não vê efeito nenhum, e eu vou te explicar o porquê de uma forma bem direta. O que eu vejo é que o problema não é tomar. A pessoa até vai na boa intenção, mas o problema é a forma de psyllium que ela escolhe. O psyllium, a gente sabe, é uma fibra solúvel. Ele absorve água, forma um gel no estômago e ajuda na saciedade e na regularidade do intestino. Por isso ele é tão procurado por quem vive naquela vontade de beliscar o dia todo, aquele intestino preso, que chega no fim do dia estufada sem se sentir leve. Só que o erro começa na forma do psyllium. Muitas dessas versões mais baratas vêm só em pó. E essa é uma forma que a gente costuma largar rápido, porque vira uma gosma no copo que ninguém aguenta tomar todo dia. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. Psyllium não é tudo igual. Existe em pó, em casca, em cápsula, e cada um é uma forma diferente de levar a fibra pro nosso corpo. E é por isso que não dá pra escolher só pelo preço, sem olhar o que tem dentro do pote. Mas agora vem a parte prática. Em vez de ficar misturando pó no copo e virar refém daquela textura, esse produto aqui, o Mounjarin Psyllium, me chamou muito a atenção. Esse aqui é um psyllium já pronto pra tomar. Ou seja, você não precisa misturar nada, nem sofrer com a gosma. É só tomar a cápsula com bastante água e seguir o dia. Já deixei o link aqui abaixo. Se ele estiver aparecendo pra você, deu sorte, viu? É só apertar, garantir o seu e começar a cuidar de você.",
+ "estiloLegenda": "vermelho",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "produto": [],
+ "cortar": [],
+ "manter": [],
+ "_avisos": [
+  "Repetições suspeitas do ads-literal conferidas e mantidas (são da copy, não tomadas): 15,55-20,41 'o problema não é tomar ... mas o problema é a forma' (anáfora da copy) e 100,30-103,09 'pra você, tá? Se ele estiver aparecendo aqui pra você' (duas frases diferentes do CTA). Sem regravação no bruto.",
+  "Transcrição: grafia 'Monjaren' -> 'Mounjarin' (o nomes.json não cobre 'Monjaren': o principal pode acrescentar {re: \\\\b[Mm]onjaren\\\\b, por: Mounjarin}); nenhuma palavra apagada. Tempos de todas as palavras pelo alinhamento forçado MMS_FA (out/v1212-ad06-alinhar.py + aplicar-alinhado.py); o Whisper adiantava 0,7-1,15 s o trecho 5,8-11 s ('Bom, muita gente toma psyllium...'), conferido pela energia (voz em 6,50 e 7,15 s) e por whisper-janela 5,4-11,6.",
+  "Produto: ela mostra o pote do Mounjarin Psyllium de ~84 s até o fim do bruto (folha out/v1212-ad06-folha.jpg): sem B-roll (regra 4).",
+  "Música: produto físico (cápsulas) -> sem trilha no criativo (regra 13); roteiro e ref não pedem música: _musica = 'Espresso - Sabrina Carpenter', a mesma dos outros ADs do lote 1612; só vai no nome do arquivo.",
+  "Headline: a ficha não tem linha de headline (LINHAS DO AD só traz a Ref); nada foi inventado."
+ ],
+ "_pendenciasUsuario": []
+}
