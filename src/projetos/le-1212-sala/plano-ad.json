@@ -1,0 +1,24 @@
+{
+  "_formato": "texto na tela (sem fala, sem música): montado por out/le-1212-sala-texto.py (variante da receita entrada/lote1412/le-1312-receita-texto-musica.md), NÃO pelo montar-ads",
+  "_roteiro": "Letícia: 12/12 AD 01 - luminária 3 tons, sala (mostra o produto: sem B-roll); texto na tela do começo ao fim + música; corte em 15 s; seta para o carrinho laranja até o fim",
+  "_copy": "você mudou a energia da sua sala com uma única luminária 💫",
+  "_produtoFisico": true,
+  "_musica": "Self Aware - Temper City",
+  "trechos": [[0.4, 6.0], [13.0, 22.4]],
+  "velocidade": 1.0,
+  "semLegenda": true,
+  "semGrafia": true,
+  "seta": 0.0,
+  "headline": {"linhas": ["você mudou a energia da sua sala", "com uma única luminária 💫"], "de": 0.0, "ate": 15.0, "y": 760, "_estilo": "ref-lumaburle (le-1312): branca, Segoe UI Bold 54 px, sem caixa, emoji colorido seguiemj"},
+  "_avisos": [
+    "Sem fala: o conferir-ad (Whisper x copy) não se aplica; conferência própria da receita texto+música (ffprobe, ebur128, freeze/black, folhas).",
+    "Velocidade 1,0x: AD sem fala (a receita texto+música não acelera); 15,0 s de bruto = 15,0 s de final.",
+    "Dois trechos: o roteiro pede 4 momentos (acende ~3,3 s, 3 tons 13,8-17,6 s, close 18-19,3 s, plano aberto 19,5-22,4 s) que não cabem numa janela contínua de 15 s.",
+    "Headline em y=760 (não 495 da ref): a 495 cobria o anel de luz durante a troca de tons.",
+    "Som: ambiente original no nível natural (-47,8 LUFS, sem loudnorm), sem música (regra 13, produto físico)."
+  ],
+  "_pendenciasUsuario": [
+    {"tipo": "desvio-ref", "pediu": "som do vídeo de referência ou Self Aware - Temper City / Silver Spoon - Marcus Quilley / som original - SAMORIM", "temos": "nenhuma das faixas no repositório; regra 13 (produto físico) proíbe música no criativo", "fez": "sem música; _musica = Self Aware - Temper City (1ª opção de teste) só para o nome do arquivo", "pergunta": "Qual música vai no nome do arquivo? [Self Aware - Temper City] [Silver Spoon - Marcus Quilley] [som original - SAMORIM] [som da ref]", "bloqueia": false},
+    {"tipo": "desvio-ref", "pediu": "seta apontando para o carrinho laranja até o final", "temos": "a sessão principal pediu canto inferior direito; o padrão do lote (montar-ads, le-1312 aprovados) é a seta laranja à esquerda, x 150, y 1430-1470, apontando para baixo, onde o TikTok mostra a âncora laranja do produto", "fez": "seta padrão (esquerda) de 0:00 a 0:15; trocar = rodar out/le-1212-sala-texto.py --seta-lado direita", "pergunta": "Seta no lugar padrão (esquerda) ou no canto direito? [esquerda] [direita]", "bloqueia": false}
+  ]
+}
