@@ -16,7 +16,8 @@
   "Bordas de corte medidas (out/le-1312-sup02-buracos.py, blocos de 20 ms: voz 150-1500 Hz, vozeado 80-400 Hz e razão >4,5 kHz, regras 12/12 e 14/12): o corte de pausas comia o /s/ final de 'camisetas' (7,82), 'gases' (14,12), 'isso' (24,02-24,19), 'assim' (25,82), 'sérios' (47,28), 'fibras' (62,78), 'reais' (125,42), 'vocês' (134,72), o fim de 'amigas', 'concentração', 'dentro', 'vegetal', 'gente.' (129,65-129,80), /s/ final de 'hábitos' (70,78), o fim de 'funcionar' (82,22) e de 'estoque.' (139,15), pedaços DENTRO de 'funcionar' (81,52) e 'unidades' (138,08) e o ataque pré-vozeado de 'Junto' (32,28), 'a importância' (51,14) e 'Mas' (125,74): manter nesses trechos. Sobram como respiração (som só acima de 4,5 kHz, sem vozeado): 29,78-30,18; 34,58-34,85; 82,22-82,48; 89,72-90,02; 108,75-109,12; 118,22-118,65.",
   "Início: o 1º trecho começava em 0,65 s e a voz de 'Amiga' começa em 0,62 s (portão: aviso 'fala começa em 0,00 s'): manter [0,45, 0,66] dá ~0,17 s de respiro sem comer o ataque.",
   "Seta do CTA cobria a 1ª letra das legendas longas ('QUI EMBAIXO PARA', 'GNIFICA QUE AINDA'): vírgulas de grafia no transcricao.json do CTA (out/le-1312-sup02-virgulas.py, regra 14/12) deixam os grupos curtos; quadros conferidos. 'ronca assim?' e 'marcam assim?' com '?' (copy) para a legenda não juntar o 'E' seguinte na pausa do ronco.",
-  "Portão APROVADO com avisos: legenda-sincronia 1,9-5,0 s (o Whisper do final estica 'E as suas' para dentro do ronco; no bruto a voz volta em 5,95 s), 52,0-54,8 s e 87,1-89,6 s (legenda no ataque medido pela energia do bruto: 'pioram' 71,15 s, 'é' 119,90, 'que' 120,30, 'um' 121,15; o rev comprime 'é que um'); audio-buraco = pausas curtas naturais e emendas (ex.: 0,76 s entre 'Amiga,' e 'o seu')."
+  "Portão APROVADO com avisos: legenda-sincronia 1,9-5,0 s (o Whisper do final estica 'E as suas' para dentro do ronco; no bruto a voz volta em 5,95 s), 52,0-54,8 s e 87,1-89,6 s (legenda no ataque medido pela energia do bruto: 'pioram' 71,15 s, 'é' 119,90, 'que' 120,30, 'um' 121,15; o rev comprime 'é que um'); audio-buraco = pausas curtas naturais e emendas (ex.: 0,76 s entre 'Amiga,' e 'o seu').",
+  "Verificador (16/12): o bruto tem 77 ms de amostras ZERADAS em 120,543-120,620 s (queda do áudio do celular logo depois de 'é que', antes de 'um suplemento'), dentro de um trecho mantido (1:27,58 no final). Preenchido com 0,1 s do tom de sala do próprio bruto (120,625-120,735 s, fades de 8-10 ms) em 'sons' (tom-sala-120.wav). Os outros buracos de zeros do bruto (0,00; 17,35; 21,61; 100,50; 143,66 s) caem em trechos cortados. Foto 1 passa a entrar em 'intestino' (2,20 s do bruto) para durar 3,0 s no final (0:01,56-0:04,58 no final), sem mudar o ronco."
  ],
  "_pendenciasUsuario": [],
  "legenda": "meio",
@@ -140,7 +141,7 @@
    ]
   },
   {
-   "de": 2.62,
+   "de": 2.2,
    "ate": 6.79,
    "img": "public/projetos/le-1312-sup02/foto1-intestino.png",
    "modo": "canto",
@@ -187,6 +188,14 @@
    "inicio": 1.98,
    "dur": 1.32,
    "volume": 0.12,
+   "modo": "mistura"
+  },
+  {
+   "de": 120.535,
+   "arquivo": "public/projetos/le-1312-sup02/tom-sala-120.wav",
+   "inicio": 0,
+   "dur": 0.1,
+   "volume": 1.0,
    "modo": "mistura"
   }
  ],
