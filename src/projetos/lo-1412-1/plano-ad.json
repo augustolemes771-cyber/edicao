@@ -10,21 +10,38 @@
   "Correções de grafia do Whisper (out/lo-1412-1-grafia.py): 'cianocomalamina' -> 'cianocobalamina', 'porta-comprimido desambulante' -> 'porta-comprimidos ambulante', 'Revitabury' -> 'Revita Beauty' (duas entradas).",
   "Legenda azul: o montar-ads não tem estilo de marcação azul; out/lo-1412-1-montar-azul.py executa o scripts/montar-ads.py sem alterá-lo, trocando só a cor da caixa VermCaixa (vermelho -> azul RGB 24,96,198 da captura) e a fonte Anton -> Arial Black. A conferência (conferir-ad) lê o .ass igual ao estilo 'vermelho'.",
   "Roupa: o roteiro pedia jaleco/blusa clara social a partir de 'Como especialista'; ela gravou de regata azul-marinho o vídeo inteiro: material gravado, não é coisa de edição (pendência informativa, não bloqueia).",
-  "Falas fora da copy mantidas (naturais, não são tomada): 'O que isso significa?', 'tá?', 'gente', 'Corre e garante a sua.' no fim."
+  "Falas fora da copy mantidas (naturais, não são tomada): 'O que isso significa?', 'tá?', 'gente', 'Corre e garante a sua.' no fim.",
+  "semGrafia (reprova do verificador): a única troca da grafia era da copy contra a fala ('muita' -> 'muito a' em 97,07 s do bruto; ela diz 'muita atenção'): a legenda segue a fala."
  ],
  "_pendenciasUsuario": [
-  {"tipo": "desvio-ref", "pediu": "jaleco ou blusa branca/clara social a partir de 'Como especialista'", "temos": "regata azul-marinho o vídeo todo", "fez": "editado como gravado", "pergunta": "A roupa ficou como gravada (regata). Entregar assim? [sim, entregar] [pedir regravação de jaleco]", "bloqueia": false}
+  {
+   "tipo": "desvio-ref",
+   "pediu": "jaleco ou blusa branca/clara social a partir de 'Como especialista'",
+   "temos": "regata azul-marinho o vídeo todo",
+   "fez": "editado como gravado",
+   "pergunta": "A roupa ficou como gravada (regata). Entregar assim? [sim, entregar] [pedir regravação de jaleco]",
+   "bloqueia": false
+  }
  ],
  "estiloLegenda": "vermelho",
  "headline": null,
  "cortar": [],
  "manter": [],
  "mudosBruto": [
-  [6.11, 6.70]
+  [
+   6.11,
+   6.7
+  ]
  ],
  "sons": [
-  {"de": 6.11, "arquivo": "public/projetos/lo-1412-1/piii.wav", "dur": 0.59, "volume": 1.0}
+  {
+   "de": 6.11,
+   "arquivo": "public/projetos/lo-1412-1/piii.wav",
+   "dur": 0.59,
+   "volume": 1.0
+  }
  ],
  "fotos": [],
- "produto": []
+ "produto": [],
+ "semGrafia": true
 }
