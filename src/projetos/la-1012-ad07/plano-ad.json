@@ -13,6 +13,10 @@
  ],
  "manter": [
   [
+   0.38,
+   0.6
+  ],
+  [
    3.5,
    3.64
   ],
@@ -76,7 +80,7 @@
   "Transcrição INTEIRA encaixada por alinhamento forçado (torchaudio MMS_FA, receita lo-1012-1: out/la-1012-ad07-alinhar.py + out/la-1012-ad07-aplicar-alinhado.py): o Whisper do bruto estava adiantado 0,4-1,6 s no vídeo inteiro ('Ai' 0,08 -> 0,50; 'Olha' 64,94 -> 66,48, conferido pela energia: ataque em 66,48 depois de pausa 64,9-66,46). Whisper original em transcricao-whisper.json. 'Aetron' -> 'Etron' (grafia da copy).",
   "Copy x fala: 'geralmente custa mais de R$100' foi gravado 'custa mais ou menos 100 reais'; 'a Etron tá fazendo uma oferta aqui e somente hoje' foi gravado 'está fazendo uma oferta somente hoje'; ela termina com 'Aproveita!' (fora da copy, mantido). Pequeno, sem pedido de regravação.",
   "Produto físico (suplemento em cápsula): sem música no criativo (regra 13). O roteiro não pede música; nome sugerido para o arquivo: 'Espresso - Sabrina Carpenter' (a mesma usada no lote, la-1012-ad05/fe-1012-ad06).",
-  "manter (bordas de corte medidas em blocos de 10-20 ms: voz 150-1500 Hz e razão >4,5 kHz; out/la-1012-ad07-buracos.py e out/la-1012-ad07-bordas.py): 3,50-3,64 cauda de 'intestino'; 6,38-6,62 /s/ final de 'dois' (6,40-6,60); 11,70-11,82 cauda de 'ajuda'; 41,74-41,90 'aí que' (vozeado fraco, evita emenda de 0,07 s no meio da frase); 59,36-59,52 /s/ final de 'hábitos'; 77,28-77,68 'no' final de 'intestino' (vozeado fraco 77,50-77,64, a emenda achava voz só até 77,39); 90,24-90,42 /s/ final de 'artificiais'; 95,20-95,40 /ʒ/ de 'geralmente'; 97,70-97,88 /s/ final de 'reais'; 99,12-99,32 'es' de 'está' (/s/ 99,20-99,27); 100,42-100,76 /s/ de 'somente' (100,44-100,72; o corte de pausa tirava 100,58-100,68)."
+  "manter 0,38-0,60: folga antes de 'Ai' (ataque em 0,44-0,46; o 1º render começava em 0,45 e o portão avisava início 0,00 s). manter (bordas de corte medidas em blocos de 10-20 ms: voz 150-1500 Hz e razão >4,5 kHz; out/la-1012-ad07-buracos.py e out/la-1012-ad07-bordas.py): 3,50-3,64 cauda de 'intestino'; 6,38-6,62 /s/ final de 'dois' (6,40-6,60); 11,70-11,82 cauda de 'ajuda'; 41,74-41,90 'aí que' (vozeado fraco, evita emenda de 0,07 s no meio da frase); 59,36-59,52 /s/ final de 'hábitos'; 77,28-77,68 'no' final de 'intestino' (vozeado fraco 77,50-77,64, a emenda achava voz só até 77,39); 90,24-90,42 /s/ final de 'artificiais'; 95,20-95,40 /ʒ/ de 'geralmente'; 97,70-97,88 /s/ final de 'reais'; 99,12-99,32 'es' de 'está' (/s/ 99,20-99,27); 100,42-100,76 /s/ de 'somente' (100,44-100,72; o corte de pausa tirava 100,58-100,68)."
  ],
  "_pendenciasUsuario": [],
  "rostoY": 738,
