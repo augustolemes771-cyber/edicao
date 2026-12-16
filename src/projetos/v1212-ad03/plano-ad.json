@@ -1,0 +1,38 @@
+{
+ "_roteiro": "Vanessa: 12/12 AD 03 - Fit Hair (Always Fit) (mostra: sem B-roll, segura o pote a partir de ~66 s do bruto); headline 1 linha caixa vermelha/texto branco no centro nos 3 primeiros s; tela dividida com a 1a foto (colagem) da ref ssstik.io_1796775078797 por 3 s; foto da mão com cabelo (Captura 211310) um pouco grande, sem dividir, por até 3 s; seta até o fim; legenda vermelha.",
+ "_copy": "O seu cabelo tá assim? Ou ele tá ficando assim na sua mão? Já tomou biotina, ampola, máscara, shampoo antiqueda e o cabelo continua indo pro ralo do mesmo jeito? Olha, eu não posso te culpar por isso porque eu também já fui assim. Eu vivia gastando com produto novo e olhando o ralo cheio depois de cada banho. E não é só a frustração. Junto vem o fio fraco, sem vida, quebradiço, a unha fraca, aquela sensação de que você faz tudo certo e nada muda. Isso sem contar o dinheiro que a gente joga fora toda vez que compra uma coisa nova na esperança de resolver. Mas foi aí que eu vi um vídeo de um profissional de saúde explicando que cabelo não depende só de biotina. Porque o fio precisa de vários nutrientes trabalhando juntos: ferro, zinco, cobre, cisteína, biotina e B12. Quando falta algum deles, a biotina sozinha não dá conta. E a rotina corrida, a alimentação pobre em nutrientes, o estresse e as dietas restritivas pioram ainda mais essa situação. E o que finalmente me ajudou de verdade foi esse Fit Hair aqui, da Always Fit. Ele me ajudou a dar pro meu cabelo, minha pele e minhas unhas os nutrientes que eu não estava conseguindo só com a alimentação. É um suplemento em cápsulas que tem cisteína, o aminoácido que é a matéria-prima do fio, colágeno hidrolisado e metilcobalamina, a forma ativa da B12, que contribui pro metabolismo dos nutrientes e traz o equilíbrio de volta pra sua rotina. E ainda vem com ferro, zinco, cobre, selênio, biotina, vitamina C, vitamina E e o complexo B, nutrientes que completam a fórmula e trabalham em conjunto com a cisteína. O único problema é que comprar ferro, zinco, cobre, cisteína e B12 metilada separados geralmente custa muito caro. Então, se o link ainda tiver aparecendo em algum lugar aqui embaixo pra você, significa que ainda restam algumas unidades em estoque. Só clicar no link abaixo e pegar o seu.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "_avisos": [
+  "Produto físico (regra 13): sem música no criativo; roteiro e ref não pedem música: _musica = 'Espresso - Sabrina Carpenter', a mesma dos outros ADs do lote; só vai no nome do arquivo.",
+  "Imagens do gancho iguais às do mesmo AD da Lorena já entregue (lo-0912-214): topo-colagem.png = 1a foto (colagem) da ref ssstik.io_1796775078797 sem a tarja de texto; headline.png = caixa vermelha/Arial Bold branco, 1 linha (formato da Captura 215912).",
+  "Sem tomada errada: a repetição suspeita 68,2-73,2 s ('esse cara aqui. Ele é o Fit Hair da Always Fit. Ele me ajudou') é paráfrase da copy falada uma vez só, mantida. 'pro ralo do banho do mesmo jeito' é fala corrida, sem recomeço.",
+  "Transcrição encaixada por alinhamento forçado (MMS_FA, out/v1212-ad03-alinhar.py + aplicar-alinhado.py; o Whisper adiantava até 2,5 s no gancho); 'formativa' do Whisper dividida em 'forma' + 'ativa' (uma palavra por entrada)."
+ ],
+ "_pendenciasUsuario": [],
+ "estiloLegenda": "vermelho",
+ "cortar": [],
+ "manter": [],
+ "fotos": [
+  {
+   "img": "public/projetos/v1212-ad03/topo-colagem.png",
+   "de": 0,
+   "ate": 4.85,
+   "modo": "topo"
+  },
+  {
+   "img": "public/projetos/v1212-ad03/headline.png",
+   "de": 0,
+   "ate": 4.85,
+   "modo": "canto",
+   "box": [68, 795, 943, 102]
+  },
+  {
+   "img": "public/projetos/v1212-ad03/Captura de tela 2026-12-08 211310.png",
+   "de": 4.85,
+   "ate": 9.8,
+   "modo": "canto",
+   "box": [30, 60, 440, 409]
+  }
+ ]
+}
