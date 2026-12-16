@@ -1,0 +1,38 @@
+{
+ "_roteiro": "Larissa: 10/12 AD 07 - Mounjarin Psyllium (NÃO mostra o produto: nenhum pote nos quadros do bruto, folha a cada 3 s out/la-1012-ad07-folha.jpg e 65,5-71,5 s a 2 q/s out/la-1012-ad07-folha-produto.jpg; em 'Olha só esse suplemento aqui, ó' ela só aponta para cima com o dedo -> B-roll do produto em TELA DIVIDIDA (modo topo, o EDITOR pede 'coloca um B-rol do produto aqui, tela dividida') na 1ª menção 'Olha só esse suplemento aqui, ó. É o Mounjarin Psyllium ... forma um gel no intestino' (66,48-77,75 s do bruto) e do CTA 'Então, se o link ainda estiver aparecendo' (102,40 s) até o fim; legenda vermelho padrão; seta laranja do CTA até o fim; sem headline (o roteiro não pede). Mesmo roteiro e mesma solução de fe-1012-ad07.",
+ "_copy": "Ai, amiga, mas eu tô sofrendo com o meu intestino, eu não vou ao banheiro, não faço o número 2. Olha, esse pode ser um sinal que o intestino está precisando de ajuda. E eu só tô te falando tudo isso porque eu também tava assim. Eu vivia estufado, cheio de gases, constipado. E não é só desconforto, né? Junto vem a memória fraca, dificuldade de concentração, falta de energia. E isso sem contar que ficar com todo esse cocô preso aí dentro pode desencadear problemas mais sérios. Mas foi aí que eu vi um vídeo de um médico explicando a importância que as fibras têm pra poder regular o intestino. Estudos mostram que 7 em cada 10 brasileiros não consomem a quantidade suficiente de fibras diariamente. E os alimentos ultraprocessados, estresse e maus hábitos pioram ainda mais a situação. É justamente por isso que eu tô suplementando fibras. Olha só, esse suplemento aqui é o Mounjarin Psyllium, em cápsula, feito de psyllium, uma fibra solúvel de origem vegetal que absorve água e forma um gel no intestino. Então ele ajuda o intestino e a melhorar o trânsito intestinal. E ainda por cima é prático, é só tomar a cápsula, e é livre de glúten, lactose e corantes artificiais. O único problema é que um suplemento de fibras desse nível aqui geralmente custa mais de R$100, mas a Etron tá fazendo uma oferta aqui e somente hoje. Então se o link ainda tiver aparecendo em algum lugar aqui embaixo pra você, significa que ainda tem estoque.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "cortar": [
+  [
+   26.9,
+   33.42
+  ]
+ ],
+ "manter": [],
+ "produto": [
+  {
+   "de": 66.46,
+   "ate": 77.75,
+   "img": "public/projetos/la-1012-ad07/mounjarin-psyllium.webp",
+   "modo": "topo"
+  },
+  {
+   "de": 102.38,
+   "ate": 111.2,
+   "img": "public/projetos/la-1012-ad07/mounjarin-psyllium.webp",
+   "modo": "topo"
+  }
+ ],
+ "_avisos": [
+  "Tomada errada ENGOLIDA pelo Whisper (o ads-literal não acusou; achada pelo alinhamento forçado, que pôs 'E isso sem contar...' 7 s depois do Whisper): 1ª tomada 'E isso sem contar que ficar com todo esse cocô aí dentro pode desen-' 26,93-31,50 s do bruto (whisper-janela 25,5-33,45 = '... pode desaz...', parada no meio de 'desencadear'), pausa 31,50-33,44, recomeço 'E isso sem contar que ficar com todo esse cocô preso aí dentro pode desencadear problemas mais sérios.' 33,46-40,36 (whisper-janela 33,3-41,5). As 14 palavras da 1ª tomada foram INSERIDAS no transcricao.json (_inserida 'tomada engolida') para o cortar valer: cortar [26,90, 33,42]. 'preso' (da copy) inserido na tomada boa (36,88-37,28; o Whisper não tinha transcrito).",
+  "Transcrição INTEIRA encaixada por alinhamento forçado (torchaudio MMS_FA, receita lo-1012-1: out/la-1012-ad07-alinhar.py + out/la-1012-ad07-aplicar-alinhado.py): o Whisper do bruto estava adiantado 0,4-1,6 s no vídeo inteiro ('Ai' 0,08 -> 0,50; 'Olha' 64,94 -> 66,48, conferido pela energia: ataque em 66,48 depois de pausa 64,9-66,46). Whisper original em transcricao-whisper.json. 'Aetron' -> 'Etron' (grafia da copy).",
+  "Copy x fala: 'geralmente custa mais de R$100' foi gravado 'custa mais ou menos 100 reais'; 'a Etron tá fazendo uma oferta aqui e somente hoje' foi gravado 'está fazendo uma oferta somente hoje'; ela termina com 'Aproveita!' (fora da copy, mantido). Pequeno, sem pedido de regravação.",
+  "Produto físico (suplemento em cápsula): sem música no criativo (regra 13). O roteiro não pede música; nome sugerido para o arquivo: 'Espresso - Sabrina Carpenter' (a mesma usada no lote, la-1012-ad05/fe-1012-ad06)."
+ ],
+ "_pendenciasUsuario": [],
+ "rostoY": 738,
+ "olhosY": 653
+}

@@ -10,6 +10,7 @@
   "Foto 'cansada': foto REAL da Larissa (.painel/larissa/ref/larissa-cansada.jpg, edição local sem IA de larissa-original.jpg, a selfie dela do Drive), recortada 3:4 em public/projetos/la-1012-ad06/larissa-cansada.jpg. O roteiro diz 'pode fazer na IA', mas a regra de 03/12 proíbe SD (troca o rosto).",
   "Foto no canto de CIMA à direita [710,120,330,440] e não no canto padrão da esquerda: na ref a foto fica no alto à direita, sobre o dedo; a Larissa aponta com o dedo do lado direito da tela (quadros 0,5-3,5 s do bruto) e o rosto fica à esquerda, sem sobreposição.",
   "Produto: a criadora mostra o pote do Rejuvex Ultra de ~84 s ('esse aqui, ó') até o fim (folha do bruto a cada 3 s): sem B-roll nem tela dividida (regra 4).",
+  "semRegravacao: o --so-cortes marcou 'Foi por isso que eu comprei esse o Rejuvex Ultra aqui, ó. Eu vou deixar esse link do produto aqui embaixo no vídeo.' (106,37-113,12) como regravação de 'Foi assim que eu comprei' e cortaria o CTA inteiro; são frases diferentes da copy, gravação de tomada única: regravação automática desligada (não há tomada errada para cortar à mão).",
   "Regra 13 (15/12): Rejuvex Ultra é produto físico (cápsulas) -> sem música no criativo; roteiro e ref não pedem música: _musica = a mesma sugestão usada no mesmo AD da Fernanda (fe-1012-ad06), 'Espresso - Sabrina Carpenter'; só vai no nome do arquivo. O piii.wav é efeito sonoro, não música."
  ],
  "_pendenciasUsuario": [],
@@ -28,6 +29,7 @@
  "legenda": "meio",
  "estiloLegenda": "vermelho",
  "cortar": [],
+ "semRegravacao": true,
  "mudosBruto": [[26.90, 27.74]],
  "sons": [
   {
