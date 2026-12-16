@@ -68,7 +68,45 @@ def apagar_origem_vazia(arq_original, seco=False):
     return apagadas
 
 
-if __name__ == '__main__':
+def fechar_manual(projeto, pasta, originais, seco=True, registro='out/conferir/entregas.jsonl'):
+    """Regra do usuário de 16/12: entrega feita por cópia manual também tira a gravação da origem (depois de provar, byte a byte,
+    que a cópia está na pasta entregue) e entra no registro. Devolve True se tudo fechou."""
+    import datetime, filecmp, json
+    dentro = lambda f, base: os.path.normcase(os.path.abspath(f)).startswith(os.path.normcase(os.path.abspath(base)) + os.sep)
+    if not dentro(pasta, DESTINO): raise SystemExit(f'ERRO: a pasta entregue não fica em CONTAS A POSTAR(ttk): {pasta}')
+    alvo = os.path.join(pasta, os.path.basename(os.path.normpath(pasta)) + '.mp4')
+    if not os.path.isfile(alvo): raise SystemExit(f'ERRO: falta o vídeo editado {alvo}')
+    final = f'out/{projeto}-final.mp4'
+    if not os.path.isfile(final) or not filecmp.cmp(final, alvo, shallow=False): raise SystemExit(f'ERRO: o vídeo entregue não é igual a {final}')
+    for o in originais:  # confere TODOS antes de tirar qualquer um
+        if not dentro(o, ORIGEM): raise SystemExit(f'ERRO: a gravação não fica na origem: {o}')
+        c = os.path.join(pasta, os.path.basename(o))
+        if not os.path.isfile(o): raise SystemExit(f'ERRO: não achei a gravação {o}')
+        if not os.path.isfile(c) or not filecmp.cmp(o, c, shallow=False): raise SystemExit(f'ERRO: a cópia entregue não é igual à gravação; nada foi tirado: {c}')
+        print('cópia conferida:', os.path.basename(o))
+    if seco:
+        print('SIMULAÇÃO: nada foi tirado nem registrado (repita com --ok)'); return True
+    ok = True
+    for o in originais:
+        try: os.remove(o)
+        except OSError as e: ok = False; print(f'AVISO: não consegui tirar da origem ({e}): {o}'); continue
+        print('tirado da origem:', o)
+        for pv in apagar_origem_vazia(o): print('pasta de origem apagada:', os.path.relpath(pv, ORIGEM))
+    os.makedirs(os.path.dirname(registro), exist_ok=True)
+    with open(registro, 'a', encoding='utf8') as h:
+        h.write(json.dumps(dict(hora=datetime.datetime.now().isoformat(timespec='seconds'), lote='manual', projeto=projeto, alvo=alvo, manual=True), ensure_ascii=False) + '\n')
+    print('entrega registrada')
+    return ok
+
+
+if __name__ == '__main__' and len(__import__('sys').argv) > 1:
+    # python scripts/entrega.py fechar <projeto> "<pasta entregue>" "<gravação na origem>" [outra gravação ...] [--ok]
+    import sys
+    v = [x for x in sys.argv[1:] if x != '--ok']
+    if v[0] != 'fechar' or len(v) < 4 or any(x.startswith('-') for x in v):
+        raise SystemExit('Uso: python scripts/entrega.py fechar <projeto> "<pasta entregue>" "<gravação na origem>" [...] [--ok]  (sem --ok só simula)')
+    sys.exit(0 if fechar_manual(v[1], v[2], v[3:], seco='--ok' not in sys.argv) else 1)
+elif __name__ == '__main__':
     # python scripts/entrega.py  -> mostra para onde vai cada criadora (sem criar nada)
     for c in ['Fernanda', 'Lorena', 'Vanessa Aranha', 'Karol Palhares', 'Aline', 'LARISSA', 'LIVIA', 'MARIANA',
               'Maria Clara', 'Letícia', 'Bruna', 'Danilow']:
