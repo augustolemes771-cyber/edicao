@@ -5,7 +5,7 @@
     "Repetições 0.46-9.94 s ('isso é cortisol alto' x4) e 12.90-25.30 s ('acordando às 3' / 'acorda às 3') são da copy (anáfora), conferidas com whisper-janela 0-14 s e a transcrição inteira: gravação de uma tomada só, nenhuma tomada errada, nada cortado.",
     "Transcrição retemporizada pela energia de 0 a 12,2 s (Whisper com 'Isso' em 0,00 s e 'Sua' em 9,94 s dentro da pausa; voz real começa em 0,40 s e o sopro de 'Sua' em 10,85 s). Original guardado em transcricao-whisper.json. Só tempos, nenhuma palavra apagada.",
     "Fotos (reedição 11/12, decisão do usuário): 4ª foto = o OMBRO do link (Captura 170054, o mesmo arquivo da 3ª), como o roteiro pedia; antes era a barriga da ref. Mesmo arquivo da 3ª (foto3-ombro.png), mesmo tamanho da 3ª (446x351, ref x1,875) e na posição da ref para a 4ª frase (canto de baixo à esquerda, [128,1095]), para a 4ª frase ter a sua aparição como as outras. Imagens = recortes da ref do le-0212-ad01 (mesmo conteúdo das capturas do Drive, guardadas em public/projetos/la-0412-ad01/drv/, que têm resolução menor).",
-    "Caixas = tamanho da ref escalado x1,875. Fotos 3 (ombro) e 4 (ombro de novo, tamanho da 3ª) na posição exata da ref. Foto 1 (calcinha) subida/encostada à direita de [474,83] para [497,10] porque na posição da ref tampava a testa/cabelo da Larissa (ela está de corpo inteiro e com o rosto no alto do quadro no gancho); foto 2 (olheira) descida de [71,285] para [10,1300] (canto de baixo à esquerda, junto das fotos 3 e 4), mesmo tamanho: em cima à esquerda o portão acusou foto-tampa-rosto 25-34% (o detector pegou o braço dela como rosto, mas o rosto real fica logo ao lado).",
+    "Fotos (reedição 16/12, aviso do usuário 'onde ela apontar'): as 4 fotos ficam onde a Larissa aponta com a caneta azul (F1 calcinha para a direita, F2 olho para cima à esquerda, F3 ombro para baixo à direita, F4 para cima à esquerda), tamanho padrão 280x210, nenhuma tampando o rosto nem saindo da tela. Ver out/conferir/la-0412-ad01.json e out/la-0412-ad01-q2/. Antes (11/12) o tamanho era 446x351 e a F4 tampava o olho aos 4,8 s.",
     "'ficar por 3 segundos': cada foto fica a frase dela (a 1,1x ~2,0/1,9/2,3/2,3 s no final), como na ref e como o usuário decidiu em 05/12 (li-0412-01: 'fotos do gancho ficam junto de cada frase, como na ref, não 3 s cada').",
     "Produto 'sem fundo': ela não mostra o frasco em nenhum quadro (folha do bruto e quadros 34-40 s e 92-99 s). O montar-ads achata PNG transparente, então o final do montar vai para out/la-0412-ad01-final-base.mp4 e o frasco recortado (covitta-magnesio-sem-fundo.png do le-0212-ad01, da foto .painel/mcf/ref/covitta-magnesio.jpg) é sobreposto com alfa por out/la-0412-ad01-sobrepor.py em 'isso aqui, ó, o Magnésio 3 em 1 da Covitta ... rotina' e do CTA ao fim, caixa no canto de cima à direita.",
     "Ela aponta (caneta azul no gancho e dedo depois), apesar do pedido 'não é para apontar': gravação, sem como corrigir na edição.",
@@ -67,10 +67,10 @@
       "img": "public/projetos/la-0412-ad01/foto1-calcinha.png",
       "modo": "canto",
       "box": [
-        690,
+        780,
         420,
-        380,
-        285
+        280,
+        210
       ]
     },
     {
@@ -81,8 +81,8 @@
       "box": [
         20,
         330,
-        380,
-        285
+        280,
+        210
       ]
     },
     {
@@ -91,10 +91,10 @@
       "img": "public/projetos/la-0412-ad01/foto3-ombro.png",
       "modo": "canto",
       "box": [
-        690,
+        780,
         1150,
-        380,
-        285
+        280,
+        210
       ]
     },
     {
@@ -103,10 +103,10 @@
       "img": "public/projetos/la-0412-ad01/foto3-ombro.png",
       "modo": "canto",
       "box": [
-        20,
+        10,
         480,
-        380,
-        285
+        280,
+        210
       ]
     }
   ],
