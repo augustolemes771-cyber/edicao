@@ -6,11 +6,30 @@
  "legenda": "meio",
  "estiloLegenda": "vermelho",
  "headline": null,
- "cortar": [[51.35, 51.83], [66.66, 67.5]],
+ "cortar": [
+  [
+   51.05,
+   51.83
+  ],
+  [
+   66.66,
+   67.5
+  ]
+ ],
  "manter": [],
- "mudosBruto": [[6.12, 7.02]],
+ "mudosBruto": [
+  [
+   6.12,
+   6.68
+  ]
+ ],
  "sons": [
-  {"de": 6.12, "arquivo": "public/projetos/mc-1312-ad01/piii.wav", "dur": 0.9, "volume": 1.0}
+  {
+   "de": 6.12,
+   "arquivo": "public/projetos/mc-1312-ad01/piii.wav",
+   "dur": 0.53,
+   "volume": 1.0
+  }
  ],
  "fotos": [],
  "produto": [],

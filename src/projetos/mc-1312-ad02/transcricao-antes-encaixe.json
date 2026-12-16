@@ -1008,11 +1008,35 @@
   "confidence": 0.999983
  },
  {
-  "text": " imunidade.",
+  "text": " imunidade,",
   "startMs": 51560,
   "endMs": 52920,
   "timestampMs": null,
   "confidence": 0.999857
+ },
+ {
+  "text": " é",
+  "startMs": 53120,
+  "endMs": 53170,
+  "timestampMs": null,
+  "confidence": 0.9,
+  "_inserida": true
+ },
+ {
+  "text": " isso",
+  "startMs": 53170,
+  "endMs": 53470,
+  "timestampMs": null,
+  "confidence": 0.9,
+  "_inserida": true
+ },
+ {
+  "text": " mesmo.",
+  "startMs": 53470,
+  "endMs": 53900,
+  "timestampMs": null,
+  "confidence": 0.9,
+  "_inserida": true
  },
  {
   "text": " E",
