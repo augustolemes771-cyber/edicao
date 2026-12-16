@@ -13,7 +13,12 @@
   "Legenda azul: o montar-ads não tem estilo de marcação azul; out/ma-1612-ad03-montar-azul.py executa o scripts/montar-ads.py sem alterá-lo, trocando só a cor da caixa VermCaixa (vermelho -> azul da captura) e a fonte Anton -> Arial Black; a conferência lê o .ass igual ao estilo 'vermelho'.",
   "Bordas de corte medidas (out/ma-1612-ad03-buracos.py + energia 150-4000 Hz, razão >4,5 kHz e 80-400 Hz em blocos de 20 ms): manter no fim de 'Bom,' (4,28-4,50), cauda de 'absorção' (33,95-34,40), /s/ entre 'formigamento, aquele' (46,76-46,95), fim de 'corpo.' (79,90-80,06), fim de 'atenção.' (105,70-105,92) e o /b/ pré-vozeado de 'B9' (112,49-112,70); os demais pedaços cortados com agudo são respiração (sem 80-400 Hz).",
   "piii: tom de 1 kHz gerado (public/projetos/ma-1612-ad03/piii.wav, 1,2 s) cobrindo 'perigosa' inteira (8,72-9,88 do bruto = 1,05 s no final); com volume 1,0 ficou -30 dB (17 dB abaixo da fala, -12,9 dB): volume 5,0 para ficar perto do nível da fala (medido no final).",
-  "Início: a voz de 'Esse' começa em 0,82 s do bruto e o 1º trecho começava em 0,85 (portão: onset pode estar cortado) -> manter [0,76, 1,0]."
+  "Início: a voz de 'Esse' começa em 0,82 s do bruto e o 1º trecho começava em 0,85 (portão: onset pode estar cortado) -> manter [0,76, 1,0].",
+  "Portão (aviso legenda-sincronia 86,8-89,4 s, 'FORMA METILCOBALAMINA B9 NA FORMA', até 0,6 s): o Whisper do final (rev) põe 'B9' 0,6 s cedo, em cima de uma respiração (112,24-112,42 do bruto: razão >4,5 kHz 5-19, 80-400 Hz fraco). Energia do bruto: 'forma' /f/ 110,76, /tʃ/ de 'metil' 111,24, voz contínua até 112,12, pausa, /b/ pré-vozeado de 'B9' 112,54 e vogal 112,70 = a legenda (forma 110,82, metil 111,06, B9 112,68) bate com o ataque medido; whisper-janela 111,5-113,7 também dá 'balamina' até 112,24.",
+  "Portão (aviso legenda-relampago 'EU VOU TE' 0,25 s): fala rápida ('que eu vou te explicar' em 0,33 s do bruto, ataques medidos pela energia); grupo de 3 palavras do padrão.",
+  "Portão (aviso inicio 0,02 s): a voz de 'Esse' começa 0,04 s depois do 1º quadro (manter desde 0,76 s; ataque em 0,82 s): onset inteiro.",
+  "Portão (aviso audio-buraco): só buracos curtos (0,03-0,12 s) nas pausas, nenhum forte; aviso conhecido do montar-ads (P5).",
+  "piii medido no final: 6,68-7,65 s a -16 dB RMS (fala -12,9 dB); silêncio dos dois lados (6,56-6,66 e 7,66-7,72), sem voz vazando; rev do final ouve 'p***'."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
