@@ -1,7 +1,7 @@
 {
  "_versao": "16/12 (lote1612): refeito SEM vai e volta (regra 15/12). Cada trecho calado roda só para a frente e nenhum quadro se repete no final.",
  "voz": "pt-BR-FranciscaNeural",
- "_segmentos": "[fonte, de, ate, audio] em s do bruto-orig de cada fonte; audio 'orig' = som da Lívia, 'tom' = ruído de sala (0,05-0,45 s deste bruto) por baixo da voz IA. Gancho: 4 pausas caladas da própria Lívia no bruto-orig do AD li-0812-05 (mesma camisa, óculos, cabelo preso e cenário; sem o fone de ouvido) medidas pela energia (voz < -15 dB) e pelos quadros (boca fechada). Nomes: a pausa dela antes de cada 'Nota N' + miolos calados de pausas deste bruto que o corte de pausas tira do final (0,00-0,33 e 0,33-0,47 do começo; 7,63-7,77; 11,33-11,47; 17,00-17,10; conferido no out/ass/li-0812-06-trechos.json que nenhum desses quadros fica no final no lugar original).",
+ "_segmentos": "[fonte, de, ate, audio] em s do bruto-orig de cada fonte; audio 'orig' = som da Lívia, 'tom' = ruído de sala (0,05-0,45 s deste bruto) por baixo da voz IA. Gancho: 5 pausas caladas da própria Lívia no bruto-orig do AD li-0812-05 (mesma camisa, óculos, cabelo preso e cenário; sem o fone de ouvido) medidas pela energia (voz < -15 dB) e pelos quadros a cada 0,15 s (boca fechada; tirados os quadros de riso/boca aberta 61,2-61,7 e 76,9-77,1). Nomes: a pausa dela antes de cada 'Nota N' + miolos calados de pausas deste bruto que o corte de pausas tira do final (0,00-0,33 e 0,33-0,47 do começo; 7,63-7,77; 11,33-11,47; 17,00-17,10; conferido no out/ass/li-0812-06-trechos.json que nenhum desses quadros fica no final no lugar original).",
  "segmentos": [
   [
    "li-0812-05",
@@ -13,21 +13,28 @@
   [
    "li-0812-05",
    60.33,
-   61.7,
+   61.15,
+   "tom",
+   "gancho"
+  ],
+  [
+   "li-0812-05",
+   14.05,
+   14.6,
    "tom",
    "gancho"
   ],
   [
    "li-0812-05",
    76.2,
-   77.1,
+   76.88,
    "tom",
    "gancho"
   ],
   [
    "li-0812-05",
    68.63,
-   69.3,
+   69.43,
    "tom",
    "gancho"
   ],
