@@ -7,27 +7,82 @@
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   4.17,
+   4.3
+  ],
+  [
+   28.2,
+   28.45
+  ],
+  [
+   33.77,
+   33.9
+  ],
+  [
+   53.45,
+   53.58
+  ],
+  [
+   54.19,
+   54.3
+  ],
+  [
+   67.95,
+   68.04
+  ],
+  [
+   80.7,
+   80.85
+  ],
+  [
+   116.99,
+   117.1
+  ],
+  [
+   117.7,
+   117.85
+  ],
+  [
+   120.42,
+   120.58
+  ],
+  [
+   126.48,
+   126.7
+  ]
+ ],
  "fotos": [
   {
    "img": "public/projetos/fe-1212-ad03/topo-colagem.png",
    "de": 0,
-   "ate": 3.75,
+   "ate": 4.1,
    "modo": "topo"
   },
   {
    "img": "public/projetos/fe-1212-ad03/headline.png",
    "de": 0,
-   "ate": 3.75,
+   "ate": 4.1,
    "modo": "canto",
-   "box": [68, 795, 943, 102]
+   "box": [
+    68,
+    795,
+    943,
+    102
+   ]
   },
   {
    "img": "public/projetos/fe-1212-ad03/Captura de tela 2026-12-08 211310.png",
-   "de": 3.75,
+   "de": 4.1,
    "ate": 7.5,
    "modo": "canto",
-   "box": [30, 60, 440, 409]
+   "box": [
+    30,
+    60,
+    440,
+    409
+   ]
   }
  ]
 }

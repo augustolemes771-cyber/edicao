@@ -7,7 +7,8 @@
   "Produto físico (regra 13): sem música no criativo; roteiro e ref não pedem música: _musica = 'Espresso - Sabrina Carpenter', a mesma dos outros ADs do lote; só vai no nome do arquivo.",
   "Imagens do gancho iguais às do mesmo AD da Lorena já entregue (lo-0912-214): topo-colagem.png = 1a foto (colagem) da ref ssstik.io_1796775078797 sem a tarja de texto; headline.png = caixa vermelha/Arial Bold branco, 1 linha (formato da Captura 215912).",
   "Sem tomada errada: a repetição suspeita 68,2-73,2 s ('esse cara aqui. Ele é o Fit Hair da Always Fit. Ele me ajudou') é paráfrase da copy falada uma vez só, mantida. 'pro ralo do banho do mesmo jeito' é fala corrida, sem recomeço.",
-  "Transcrição encaixada por alinhamento forçado (MMS_FA, out/v1212-ad03-alinhar.py + aplicar-alinhado.py; o Whisper adiantava até 2,5 s no gancho); 'formativa' do Whisper dividida em 'forma' + 'ativa' (uma palavra por entrada)."
+  "Transcrição encaixada por alinhamento forçado (MMS_FA, out/v1212-ad03-alinhar.py + aplicar-alinhado.py; o Whisper adiantava até 2,5 s no gancho); 'formativa' do Whisper dividida em 'forma' + 'ativa' (uma palavra por entrada).",
+  "Gancho: tela dividida (colagem) e headline de 0 a 3,0 s do final (bruto 0-6,68, até o fim de 'Ou ele tá ficando assim na sua mão?'); a foto da mão (Captura 211310, canto de cima à esquerda, 440x409, sem dividir) entra em 3,0 s e fica ~2,9 s, enquanto ela ainda aponta para cima (bruto 6,7-7,6). As duas frases do gancho duram 3,15 s no final, então 3 s de tela dividida cobrem as duas; a foto da mão vem logo depois (mesma solução do lo-0912-214 entregue). Sem manter nas pausas para segurar foto (regra 68)."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
@@ -17,22 +18,32 @@
   {
    "img": "public/projetos/v1212-ad03/topo-colagem.png",
    "de": 0,
-   "ate": 4.85,
+   "ate": 6.68,
    "modo": "topo"
   },
   {
    "img": "public/projetos/v1212-ad03/headline.png",
    "de": 0,
-   "ate": 4.85,
+   "ate": 6.68,
    "modo": "canto",
-   "box": [68, 795, 943, 102]
+   "box": [
+    68,
+    795,
+    943,
+    102
+   ]
   },
   {
    "img": "public/projetos/v1212-ad03/Captura de tela 2026-12-08 211310.png",
-   "de": 4.85,
-   "ate": 9.8,
+   "de": 6.68,
+   "ate": 10.9,
    "modo": "canto",
-   "box": [30, 60, 440, 409]
+   "box": [
+    30,
+    60,
+    440,
+    409
+   ]
   }
  ]
 }
