@@ -1,0 +1,35 @@
+{
+ "_roteiro": "Mariana: 16/12 AD 03 - Complexo B Revita Beauty (NÃO mostra o produto: segura uma caneta/pincel; B-roll do pote SEM FUNDO .painel/mcf/ref/revita-complexo-b-sem-fundo.png sobreposto com alfa depois do montar-ads por out/ma-1612-ad03-sobrepor.py, final-base -> final, canto de cima à ESQUERDA (lado para onde ela levanta a caneta em 'esse produto aqui', como se vê no vídeo), de 'esse produto aqui' (100,17 s do bruto) até o fim, como o precedente lo-1212-1 da mesma copy); legenda no formato da captura do EDITOR (letras brancas, borda preta, marcação AZUL, sans pesada = estilo 'vermelho' com caixa azul e Arial Black, render por out/ma-1612-ad03-montar-azul.py, cópia de out/lo-1212-1-montar-azul.py, que roda o scripts/montar-ads.py só trocando cor e fonte da legenda); piii em 'perigosa' (8,73-9,88 s do bruto, legenda 'PERIG@SA'); seta do CTA até o fim; sem headline; produto físico, sem música. Ref ssstik.io_1797172578191 (especialista de jaleco falando, sem produto, sem efeitos).",
+ "_copy": "Esse é o jeito correto de tomar a vitamina B12? Bom, hoje é meu quarto dia tomando vitamina B12 e tome cuidado, ele é perigoso. Fica comigo que eu vou te explicar o que você precisa saber antes de começar a usar. Bom, muita gente toma B12 e fala que depois não vê efeito nenhum, e eu vou te explicar o porquê de uma forma bem direta. Como especialista, eu vejo que o problema não é tomar. A pessoa até vai na boa intenção, mas o problema é a absorção. A B12, a gente sabe, é essencial pra proteger os nossos nervos. Ela ajuda na memória, ajuda na disposição, na saúde do nosso cérebro. Por isso ela é tão procurada por quem sente aquele formigamento, aquele choquezinho nas mãos, aquela neuropatia. Só que o erro começa na forma da vitamina. Essas versões mais baratas normalmente estão na forma de cianocobalamina. Isso significa que o nosso corpo ainda precisa converter essa vitamina pra forma ativa. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. A B12 não trabalha sozinha. Ela depende de duas amigas, a B6 e a B9, pra funcionar de verdade no nosso corpo. E é exatamente por isso que muita gente toma, toma, toma e não sente diferença nenhuma. Mas agora vem a parte prática. Em vez de sair comprando tudo separado, que sai caríssimo, e virar um porta-comprimidos ambulante tomando várias cápsulas ao dia, esse produto aqui, o Complexo B Revita Beauty, me chamou muito a atenção. Esse aqui é um complexo B já completo. Ele tem a B12 na forma de metilcobalamina, a B9 na forma de metilfolato e a B6 junto. E ainda vem com as 8 vitaminas do complexo B numa cápsula só. Ou seja, você não precisa montar a fórmula sozinha. Já vem tudo junto, e as duas principais, a B12 e a B9, já vêm na forma ativa. Outra coisa que eu gosto na Revita Beauty é que a fórmula é bem estruturada e não contém glúten, diferente de muito produto genérico que a gente encontra por aí. É produto original, bem embalado e com pronta entrega. Já deixei o link aqui abaixo. É só apertar e pegar a sua.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "_avisos": [
+  "ads-literal: 6 REPETIÇÕES SUSPEITAS (27,38-32,85 'o problema... o problema', 38,33-40,25 'ajuda na... ajuda na', 51,06-56,34 'na forma... na forma', 82,84-84,26 'toma, toma, toma', 101,85-107,67 'Complexo B... Complexo B', 109,93-113,17 'na forma... na forma') = frases paralelas/anáfora da copy (transcrição lida inteira), não são tomada; 0 tomadas engolidas.",
+  "Única regravação: fim 'Ó, eu vou deixar o link aqui embaixo.' (148,16-150,40 s do bruto) seguido de 'Eu até deixei o link, ó.' (150,80) = a mesma frase do CTA dita 2 vezes (regra 3: fica a última, que é a da copy 'Já deixei o link') -> cortar [148,10, 150,78].",
+  "Whisper do bruto adiantado ~0,5 s no vídeo inteiro (até 2,9 s em 'Muita gente', posto dentro da pausa 15,25-18,17): transcrição encaixada por alinhamento forçado MMS_FA (out/ma-1612-ad03-alinhar.py + out/ma-1612-ad03-aplicar-alinhado.py; original em transcricao-orig.json = transcricao-antes-encaixe.json); 'Muita gente toma B12' (confiança 0) e 'perigosa' pela energia (out/ma-1612-ad03-energia.py).",
+  "Grafia: 'porto comprimido' -> 'porta comprimidos' (copy).",
+  "Copy não gravada (pequena, sem pedir regravação): 'Bom,' antes de 'muita gente' e 'que' em 'fala que depois' (ela diz 'fala, depois').",
+  "Roupa: gancho (0-15 s) de regata preta, depois blazer/jaleco claro, como o roteiro pede (roupa normal na dúvida, aspecto de especialista no resto).",
+  "Legenda azul: o montar-ads não tem estilo de marcação azul; out/ma-1612-ad03-montar-azul.py executa o scripts/montar-ads.py sem alterá-lo, trocando só a cor da caixa VermCaixa (vermelho -> azul da captura) e a fonte Anton -> Arial Black; a conferência lê o .ass igual ao estilo 'vermelho'."
+ ],
+ "_pendenciasUsuario": [],
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "cortar": [
+  [148.1, 150.78]
+ ],
+ "manter": [],
+ "mudosBruto": [
+  [8.72, 9.88]
+ ],
+ "sons": [
+  {
+   "de": 8.72,
+   "arquivo": "public/projetos/ma-1612-ad03/piii.wav",
+   "dur": 1.05,
+   "volume": 1.0
+  }
+ ],
+ "fotos": [],
+ "produto": []
+}

@@ -29,8 +29,24 @@
    66.16
   ],
   [
+   75.6,
+   75.9
+  ],
+  [
+   92.0,
+   92.55
+  ],
+  [
+   107.85,
+   108.03
+  ],
+  [
    126.56,
    126.75
+  ],
+  [
+   130.0,
+   130.24
   ],
   [
    134.78,
@@ -49,7 +65,7 @@
   "Pausas do gancho em que ela aponta pra cima (6,1-8,7 e 12,9-16,0 s do bruto) cortadas pelo padrão: ela já aponta pra cima enquanto fala, e segurar a pausa deixaria o início lento (lição lo-0812-2) e a tela dividida passaria muito dos 8 s pedidos.",
   "Headline e B-roll do produto entram por sobreposição com alfa DEPOIS do render (out/ma-1212-ad04-sobrepor.py, base out/ma-1212-ad04-final-base.mp4): tarja vermelha arredondada, texto branco, 1 linha, centro horizontal, logo abaixo da emenda da tela dividida (como na captura 2026-12-08 211520), sem cobrir a legenda que fica na emenda; produto PNG sem fundo (recorte já usado em lo-0912-4) flutuando com sobe-e-desce e sombra, 5 s a partir de 'foi esse Rejuvex Ultra aqui'.",
   "Produto físico (cápsulas): sem música no criativo (regra 13); roteiro e ref não pedem música: _musica 'Espresso - Sabrina Carpenter', a mesma dos outros ADs do lote 1612; só vai no nome do arquivo.",
-  "manter nas bordas de corte que comiam som (medido em blocos de 20 ms, bandas 80-400/150-1500/>4,5 kHz, out/ma-1212-ad04-buracos.py e -bordas.py): 18,70-18,95 ('porque eu', vozeado no meio da pausa curta), 53,85-54,12 (fim de 'vídeo'), 65,90-66,16 (/s/ final de 'células'), 126,56-126,75 (/k/ de 'que'), 134,78-134,95 (/s/ de 'São'), 157,57-157,70 (/s/ de 'significa')."
+  "manter nas bordas de corte que comiam som (medido em blocos de 20 ms, bandas 80-400/150-1500/>4,5 kHz, out/ma-1212-ad04-buracos.py e -bordas.py): 18,70-18,95 ('porque eu', vozeado no meio da pausa curta), 53,85-54,12 (fim de 'vídeo'), 65,90-66,16 (/s/ final de 'células'), 126,56-126,75 (/k/ de 'que'), 134,78-134,95 (/s/ de 'São'), 157,57-157,70 (/s/ de 'significa'); e pela 2ª medida (out/ma-1212-ad04-bordas2.py, blocos de 10 ms): 75,60-75,90 ('ão' final de 'sustentação'), 92,00-92,55 ('ta' de 'conta', depois da oclusão do /t/), 107,85-108,03 (fim de 'alimentação'), 130,00-130,24 (/s/ final de 'livres')."
  ],
  "_pendenciasUsuario": [],
  "rostoY": 899,
