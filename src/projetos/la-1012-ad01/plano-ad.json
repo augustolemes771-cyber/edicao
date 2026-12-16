@@ -5,13 +5,14 @@
  "_avisos": [
   "Gancho falado 'Só fica nesse vídeo se lá embaixo está seco igual um deserto do Saara, se não passa!' NÃO foi gravado: o bruto começa em 'Se você tá assim' (0,8 s). A headline (mesmo texto, 1 linha) cobre o gancho; fica de 0 a 13,7 s do bruto, por cima do clipe da tela dividida (não some antes do pedido). Pendência copy-nao-gravada (não bloqueia).",
   "Transcrição do Whisper adiantada no vídeo inteiro (0,4-1,3 s; 1,9-2,7 s nos 'assim, assim ou assim'): encaixada palavra a palavra por alinhamento forçado MMS_FA (out/la-1012-ad01-alinhar.py + aplicar-alinhado.py; original em transcricao-antes-encaixe.json). Conferido com o silencios.json: 'Se você tá assim' 0,82-2,9 / 'assim' 5,43-5,9 / 'ou assim' 8,51-9,37 / 'você precisa' 11,3.",
-  "Telas divididas: ela aponta para cima nos 3 'assim' (quadros a 2 fps: mão direita 2,0-4,5 s, esquerda 5,0-7,5 s, direita 8,5-10,5 s) com pausas mudas de 1,7-2,3 s entre eles, cortadas pelo silêncio (correção do usuário na reedição de lo-0812-1, 11/12: 'muito lento no início'; mesmo roteiro). Clipe 1 entra no 1º 'assim' (2,38 s) e as trocas caem dentro das pausas cortadas (4,0 / 7,0 / 10,5 s do bruto = ponto de corte); ficam ~0,7-1,2 s cada, não 3 s. Clipes mudos de propósito (mudoOk): na ref o clipe de cima não tem som próprio. 'Você' (de 'você precisa') 11,33 -> 11,25 s = início do trecho, para a legenda 'ASSIM' não ficar no meio da tela cheia.",
+  "Telas divididas: ela aponta para cima nos 3 'assim' (quadros a 2 fps: mão direita 2,0-4,5 s, esquerda 5,0-7,5 s, direita 8,5-10,5 s) com pausas mudas de 1,7-2,3 s entre eles, cortadas pelo silêncio (correção do usuário na reedição de lo-0812-1, 11/12: 'muito lento no início'; mesmo roteiro). Clipe 1 entra no 1º 'assim' (2,38 s) e as trocas caem dentro das pausas cortadas (4,0 / 7,0 s do bruto = ponto de corte); o 3º sai em 9,532 s (último quadro do trecho 8,317-9,55: com 'ate' dentro do corte o clipe ficava 1 quadro sobre o 'Você precisa'); ficam ~0,7-1,2 s cada, não 3 s. Clipes mudos de propósito (mudoOk): na ref o clipe de cima não tem som próprio. 'Você' (de 'você precisa') 11,33 -> 11,22 s (antes do início do trecho 11,25, cai no ponto de corte), para a legenda 'ASSIM' não ficar no meio da tela cheia.",
   "Mostra o produto (frasco conta-gotas rosa na mão de ~98 s ao fim, inclusive na 1ª menção 'Composto Meno' 97,9 s e no CTA): sem B-roll (regra 4, folha out/la-1012-ad01-folha.jpg).",
   "Gaguejada cortada: 'Só para, pra pensar' (106,62-106,95 s): sai o 'para', fica 'Só pra pensar' (copy). Fim: 'Beijo!' (149,85 s) não está na copy: cortado [149,75-150,63]; o silêncio depois de 'rápido' fica como rabo (manter 149,2-149,74).",
   "'com a minha mãe, a minha amiga, depois que elas começaram a usar' (25,3-28,5 s; copy: 'com a mãe da minha amiga') é fala corrida, sem pausa nem recomeço (whisper-janela 24,0-28,5 e 25,1-27,4 confirmam): mantida como gravada.",
   "Repetições do ads-literal mantidas (são da copy): 'o óleo de ... o óleo de' (72-82 s) e 'aparecer pra você. Se aparecer pra você' (143,8-146,8 s).",
   "Bordas de corte medidas pela energia (out/la-1012-ad01-bordas.py e buracos.py, blocos de 10-20 ms, >4,5 kHz e 150-1500 Hz): manter nos /s/ de início ('Se', 'Segundo', 'são', 'sem', 'Só', 'só quem', 'Se aparecer') e fim ('trás', 'livres', 'pés', 'complicados', 'reais'), nos finais fracos ('assim', 'amenizando', 'diminuindo', 'nele') e na palavra 'e' (117,9 s, 'ômega 3 e borragem') que o corte de pausa comia.",
-  "Grafia: 'composto meno' -> 'Composto Meno'; 'ômega 3' -> 'ômega-3' (montar-ads)."
+  "Grafia: 'composto meno' -> 'Composto Meno'; 'ômega 3' -> 'ômega-3' (montar-ads).",
+  "'sem' (de 'sem ter que gastar') 102,54 -> 102,44 s: /s/ medido pela energia (>4,5 kHz de 102,42). O aviso legenda-sincronia do portão em 78-81 s do final ('A DIA SEM TER QUE') é do Whisper do portão: pela energia o 'dʒ' de cada 'dia' está em 101,64 e 101,96 s, 'ter' 102,80, 'gastar' 103,10 (alinhamento certo)."
  ],
  "_pendenciasUsuario": [
   {
@@ -173,7 +174,7 @@
   },
   {
    "de": 7.0,
-   "ate": 10.5,
+   "ate": 9.532,
    "video": "public/projetos/la-1012-ad01/ref-split3-7678448184955342081.mp4",
    "inicio": 0,
    "mudoOk": true
