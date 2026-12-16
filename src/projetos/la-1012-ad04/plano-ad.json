@@ -10,7 +10,8 @@
   "Gesto pelos quadros 4/s do bruto: dedo erguido 3,75-6,0 ('assim,' 3,70-4,16), dedo erguido 6,25-8,0 ('assim' 6,57-7,07), dedo erguido 8,25-11,25 ('ou assim' 8,55-9,35). Itens emendados (cada um entra no 'assim' e sai quando entra o próximo, ~1 s cada no final); pausas mudas cortadas, só um trecho curto de cada pausa em que ela ainda aponta fica (manter [4,10-4,80], [7,00-7,55], [9,30-9,75]).",
   "Item 2 = SEGUNDO vídeo da ref ssstik.io_1796697068521 (mesmo recorte dos modelos fe-1012-ad04/li-1012-04: crop 396:220:90:576, inicio 3,0 s), sem som (na ref roda sob a fala do apresentador): mudoOk.",
   "Itens no topo centralizados, proporção original, ~1,1x do tamanho do le-0812-ad04 (menores que a reedição 1,3x do lo-0812-4 porque aqui os olhos dela ficam a ~650 px do topo e o item a 1,3x cobriria os olhos): foto1 792x529, vídeo 858x476, foto3 580x504, y=20.",
-  "Falas a mais da criadora mantidas (não são tomada errada): 'ó' (Foi, ó, diminuindo), 'aqui' (só quem ficou aqui), 'Aproveita!' no fim."
+  "Falas a mais da criadora mantidas (não são tomada errada): 'ó' (Foi, ó, diminuindo), 'aqui' (só quem ficou aqui), 'Aproveita!' no fim.",
+  "Bordas dos cortes medidas (80-400/150-1500/>4500 Hz, out/la-1012-ad04-bordas.py e -buracos.py): protegidos com manter o /s/ de 'sem' (3x), 'só', 'Se aparecer', 'Segundo', 'Sabe', o /s/ final de 'trás' e 'artificiais', o /f/ de 'foi' (52,2/57,7/65,5) e 'formando', o ataque de 'Você' (11,84) e de 'Ia', e finais fracos de 'amenizando', 'casa', 'dias', 'cápsula'. O resto dentro dos cortes é respiração/ruído (sem vozeado)."
  ],
  "_pendenciasUsuario": [],
  "headline": null,
@@ -28,6 +29,78 @@
   [
    9.3,
    9.75
+  ],
+  [
+   11.78,
+   11.92
+  ],
+  [
+   52.15,
+   52.24
+  ],
+  [
+   53.35,
+   53.52
+  ],
+  [
+   54.03,
+   54.2
+  ],
+  [
+   57.56,
+   57.8
+  ],
+  [
+   60.75,
+   60.87
+  ],
+  [
+   65.45,
+   65.6
+  ],
+  [
+   66.53,
+   66.68
+  ],
+  [
+   71.12,
+   71.25
+  ],
+  [
+   90.15,
+   90.27
+  ],
+  [
+   104.38,
+   104.68
+  ],
+  [
+   105.45,
+   105.6
+  ],
+  [
+   106.43,
+   106.6
+  ],
+  [
+   114.6,
+   114.72
+  ],
+  [
+   122.2,
+   122.4
+  ],
+  [
+   125.2,
+   125.3
+  ],
+  [
+   128.45,
+   128.7
+  ],
+  [
+   136.95,
+   137.2
   ]
  ],
  "split": [
