@@ -19,7 +19,7 @@
   },
   {
    "de": 2.3,
-   "ate": 5.45,
+   "ate": 3.85,
    "img": "public/projetos/v1212-ad02/foto1-intestino.png",
    "modo": "canto",
    "box": [
@@ -30,15 +30,27 @@
    ]
   },
   {
+   "de": 3.85,
+   "ate": 5.45,
+   "img": "public/projetos/v1212-ad02/foto1-intestino.png",
+   "modo": "canto",
+   "box": [
+    710,
+    120,
+    330,
+    440
+   ]
+  },
+  {
    "de": 5.45,
    "ate": 8.4,
    "img": "public/projetos/v1212-ad02/foto2-barriga.png",
    "modo": "canto",
    "box": [
-    30,
-    420,
-    440,
-    538
+    640,
+    20,
+    400,
+    488
    ]
   }
  ],
@@ -66,6 +78,10 @@
  "estiloLegenda": "vermelho",
  "cortar": [],
  "manter": [
+  [
+   0.5,
+   0.7
+  ],
   [
    2.3,
    3.5
@@ -101,7 +117,10 @@
   "Pausas gravadas mantidas (ela aponta pra cima, pedido do roteiro): 2,30-3,50 s (foto 1 + ronco) e 5,42-6,70 s (foto 2).",
   "manter nas bordas de corte que comiam som (medido em blocos de 20 ms, out/v1212-ad02-buracos.py e bordas): /s/ final de 'gases' + /k/ de 'constipada' (16,80-17,06), /f/ de 'falta' (23,98-24,12), /ʒ/ de 'geralmente' (85,83-85,92), /s/ de 'significa' (95,24-95,45), /s/ de 'Só' (98,65-98,80); os outros pedaços cortados são respiração (periodicidade 0,1-0,3, banda 80-400 Hz < -30 dB da fala).",
   "Headline, fotos e ronco são os mesmos do lo-0912-1 (mesma ref ssstik 1796772710815 e mesma captura de tela da headline, AD aprovado e entregue em 10/12). Headline 0-3,85 s do bruto = 0-2,97 s no final, box acima da cabeça (topo da cabeça ~350 px); foto 1 = 1,56-4,42 s do final (2,9 s), foto 2 maior = 4,42-7,11 s (2,7 s); ronco 1,56-4,56 s (3,0 s), volume 1,2 na pausa e 0,5 por baixo de 'E as suas camisetas' (a voz da Vanessa no bruto mede -9,7 LUFS, 14 LU acima da Lorena; ronco a -12,2 LUFS no volume 1).",
-  "Produto físico (Mounjar Natural aparece na mão dela de ~51 s ao fim): sem B-roll e sem música; _musica para o nome do arquivo."
+  "Produto físico (Mounjar Natural aparece na mão dela de ~51 s ao fim): sem B-roll e sem música; _musica para o nome do arquivo.",
+  "Fotos fora do rosto (YuNet no bruto, 5 q/s): ela vai da direita (rosto x 458-836 até 3,6 s) para a esquerda (x 200-600 de 4,0 a 6,4 s) e volta; foto 1 fica no canto esquerdo [40,420,340,478] até o fim da headline (3,85 s do bruto) e passa para o canto de cima à direita [710,120,330,440] (regra 109), onde ela aponta; foto 2 (maior, 400x488) no alto à direita [640,20,400,488], acima da testa (rosto começa em y >= 450), cobertura do rosto < 5%.",
+  "legenda-sincronia do portão (0,8-6,5 s, 34-37,5 s, 72,9-75,7 s) = Whisper do portão esticando palavras na pausa com ronco e em fala corrida; a legenda vem do alinhamento forçado palavra a palavra, conferido pela energia do bruto (ataques de 'E' 3,45, 'Você' 6,65, 'Olha' 10,70, 'em' 40,39, 'geralmente' 85,90 batem com a subida de energia).",
+  "manter [0,5, 0,7] no começo: o 'O' começa em 0,60 s do bruto; sem isso o trecho começava 17 ms antes do ataque (aviso 'inicio' do portão)."
  ],
  "_pendenciasUsuario": []
 }
