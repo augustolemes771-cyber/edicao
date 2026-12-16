@@ -70,7 +70,8 @@
   "manter 169,30-169,62: o 'e' de 'embalado e com pronta entrega' é curto e fraco (169,44-169,48, -27 dB) e ficava sem áudio no corte de pausa.",
   "Bordas de corte medidas (out/mc-1312-ad02-buracos.py: vozeado por autocorrelação 80-400 Hz, porque o vento da gravação externa tem energia grave sem periodicidade; sibilante pela razão >4,5 kHz): o corte comia o /s/ final de 'minerais,' (95,96-96,18) e 40 ms do /v/ de 'vêm' (75,48): manter [95,85, 96,22] e [75,44, 75,56]. Os outros pedaços cortados com energia alta (27,6-27,86; 44,46-44,54; 83,9-84,1; 141,7; 150,45; 171,26...) são respiração (razão >4,5 kHz ~0 dB, sem vozeado) e saem.",
   "Música (pedido do usuário 16/12): produto físico, sem música no criativo e _musica vazio; a música entra na plataforma.",
-  "Pote trocado pela foto oficial (public/projetos/mc-1312-ad02/nac-alwaysfit-oficial.png, pedido 16/12); selo BIGVU do bruto coberto por retângulo preto (drawbox 925,1785,155x135) no vídeo inteiro, no sobrepor."
+  "Pote trocado pela foto oficial (public/projetos/mc-1312-ad02/nac-alwaysfit-oficial.png, pedido 16/12); selo BIGVU do bruto coberto por retângulo preto (drawbox 925,1785,155x135) no vídeo inteiro, no sobrepor.",
+  "Verificador 16/12: (1) faixa clara sob a base do pote = sombra/fundo branco opaco do PNG oficial; limpo por out/mc-1312-ad02-limpar-pote.py -> nac-alwaysfit-oficial-limpo.png (por coluna, tudo abaixo do fim da base preta sai). (2) seta cobria o 'A' de 'APERTAR E PEGAR' (149,5-150,2 s): grupo quebrado com vírgula de grafia em 'apertar,' no transcricao.json (lição 14/12) -> 'APERTAR' / 'E PEGAR O' / 'SEU'; conferido nos quadros 4405-4515, seta não encosta em nenhum grupo do CTA."
  ],
  "_pendenciasUsuario": []
 }
