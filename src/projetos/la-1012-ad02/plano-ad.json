@@ -8,7 +8,8 @@
   "Transcrição retemporizada por alinhamento forçado MMS_FA (receita out/lo-1012-1-alinhar.py -> out/la-1012-ad02-alinhar.py/aplicar-alinhado.py): o Whisper do bruto estava adiantado em todo o vídeo (mediana 0,45 s, até 2,7 s no gancho). Nenhuma palavra apagada (transcricao-orig.json e transcricao-antes-encaixe.json guardados). Palavras de baixa confiança conferidas contra o silencios.json (início de 'Primeiro' 33,37, 'Segundo' 45,8, 'Terceiro' 58,52, 'Ou seja' 108,78, 'Você' 12,07 = fim do silêncio medido).",
   "Grafia: 'quelacto' (90,1 s) -> 'quelato' e 'critato' (117,8 s) -> 'citrato' (copy) no transcricao.json.",
   "Gestos pelos quadros 5/s do bruto (out/la-1012-ad02-gancho.jpg): dedo erguido 3,9-5,7 s (lado direito do quadro), 6,5-8,5 s (esquerdo), 9,3-10,6 s (direito). Fotos 1-3 entram no 'assim' e ficam ~1 s (1,1 s do bruto a 1,1x); das pausas mudas só fica o trecho do dedo erguido necessário para 1 s (manter), o resto sai.",
-  "Música: produto físico, sem trilha no criativo (regra 13); roteiro e ref não pedem música: _musica = 'Espresso - Sabrina Carpenter', a mesma dos outros ADs deste lote (la-1012-ad05/ad06, fe-1012-ad06)."
+  "Música: produto físico, sem trilha no criativo (regra 13); roteiro e ref não pedem música: _musica = 'Espresso - Sabrina Carpenter', a mesma dos outros ADs deste lote (la-1012-ad05/ad06, fe-1012-ad06).",
+  "manter pela energia das bordas de corte (receitas out/la-1012-ad02-buracos.py e -bordas.py; banda 80-400/150-1500/>4,5 kHz, blocos de 10-20 ms; lições 76/81/83): 'e óxido' 91,06-91,66 (o silêncio do montar comia 'xido' e o 'e'; manter 90,55-91,92 emendado aos vizinhos porque o filtro de órfão tirava o trecho isolado); 'e' entre treonato e quelato 120,19-120,29; /s/ de início de 'Só' 0,54, 'Segundo' 45,69, 'sete' 80,54, 'se' 112,38, 'só' 129,91; meio de 'desconto' 134,15-134,25 (corte de 0,1 s dentro da palavra); fins fracos de 'usar' 31,77-31,92, 'amenizando' 58,08-58,16, 'diminuindo' 74,55-74,67, 'dentes' 107,46-107,56, 'magnésio' 115,1, 'taurato' 119,35, 'quelato' 121,17, 'rápido' 143,28-143,34 e ataque nasal de 'Então' 143,60-143,70; última palavra 'tempo' (manter até o fim do bruto). Ficam fora (respiração/ruído < 5 dB sem vozeado 80-400 Hz): 39,85-40,11, 49,62, 50,62, 140,91-140,97, 33,0-33,3 (inspiração antes de 'Primeiro')."
  ],
  "_pendenciasUsuario": [],
  "headline": null,
@@ -21,6 +22,10 @@
  ],
  "manter": [
   [
+   0.48,
+   0.66
+  ],
+  [
    4.45,
    5.05
   ],
@@ -31,6 +36,74 @@
   [
    9.95,
    10.32
+  ],
+  [
+   11.95,
+   12.06
+  ],
+  [
+   31.7,
+   31.95
+  ],
+  [
+   45.62,
+   45.8
+  ],
+  [
+   57.95,
+   58.2
+  ],
+  [
+   74.45,
+   74.7
+  ],
+  [
+   80.48,
+   80.65
+  ],
+  [
+   90.55,
+   91.92
+  ],
+  [
+   107.35,
+   107.6
+  ],
+  [
+   112.3,
+   112.42
+  ],
+  [
+   115.05,
+   115.22
+  ],
+  [
+   119.33,
+   119.47
+  ],
+  [
+   120.12,
+   120.42
+  ],
+  [
+   121.12,
+   121.27
+  ],
+  [
+   129.82,
+   129.97
+  ],
+  [
+   134.1,
+   134.3
+  ],
+  [
+   143.2,
+   143.76
+  ],
+  [
+   144.5,
+   144.97
   ]
  ],
  "split": [],
