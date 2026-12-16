@@ -18,7 +18,7 @@
  "legenda": "meio",
  "estiloLegenda": "vermelho",
  "cortar": [[91.255, 91.97]],
- "manter": [[2.6, 3.42]],
+ "manter": [[2.6, 3.42], [9.31, 9.4], [52.58, 52.71], [52.85, 52.97], [86.55, 86.72], [89.43, 89.58]],
  "_avisos": [],
  "_pendenciasUsuario": [
   {"tipo": "audio-bruto", "pediu": "CTA final 'Só clicar no link abaixo e pegar o seu.'", "temos": "a gravação acaba no meio da frase: 'Se eu fosse você, eu clicava aqui no link já pra garantir o...' (bruto de 91,97 s termina falando)", "fez": "o vídeo termina em '...eu clicava aqui no link' (corte em 91,27 s, antes de 'já pra garantir o...'); seta do CTA até o fim", "pergunta": "A gravação do AD01 de 12/12 da Fernanda acaba cortada no CTA. Entrego assim, terminando em 'clicava aqui no link'? [sim, entregar assim] [pedir à Fernanda o final regravado]", "bloqueia": false}

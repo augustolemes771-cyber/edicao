@@ -8,7 +8,7 @@
  "fotos": [
   {
    "de": 0,
-   "ate": 4.3,
+   "ate": 3.88,
    "img": "public/projetos/fe-1212-ad02/headline.png",
    "modo": "canto",
    "box": [
@@ -105,6 +105,16 @@
   ]
  ],
  "cortar": [],
- "_avisos": [],
+ "_avisos": [
+  "Sem tomada errada: o ads-literal acusou só 54,63-57,72 s ('me ajudou de verdade foi o Mounjar aqui, gente, ele me ajudou'), que são duas frases paralelas da copy ('o que finalmente me ajudou de verdade...' / 'Ele me ajudou a colocar o intestino...'), não regravação; mantidas. 0 cortes de tomada.",
+  "Fala fora da copy mantida (é dela, não é tomada): 'Você sabia disso? Pois é,' (51,8-53,4 s) e muletas ('gente', 'assim', 'sabe?').",
+  "Transcrição: Whisper adiantava 0,3-1,0 s (mediana 0,3 s, 153 palavras > 0,3 s): alinhamento forçado MMS_FA palavra a palavra (out/fe-1212-ad02-alinhar.py + aplicar-alinhado.py, receita lo-1012-1); base guardada em transcricao-antes-encaixe.json; grafia 'garcinia' -> 'garcínia' (sem apagar palavras).",
+  "Gancho: ela gravou as duas perguntas quase sem pausa ('ronca assim?' 0,60-1,85 s; pausa 1,85-2,50 s apontando pra cima; 'camisetas marcam assim?' 2,50-4,75 s). Foto 1 (intestino) + ronco entram JUNTOS no fim de 'ronca assim?' (1,80 s do bruto = 1,1 s do final), com a pausa curta em que ela aponta mantida (0,65 s) para o ronco soar sozinho; a foto 1 fica até 'marcam' (1,9 s no final, não 3 s) porque a foto 2 (barriga/camiseta) tem de entrar em 'marcam assim?', no 2º 'aponta pra cima' (com 3 s a foto 1 cobriria a frase inteira das camisetas). O ronco fica os 3 s pedidos (1,1-4,1 s do final): volume 0,25 na pausa e 0,12 por baixo da fala (regra 10; mesmo recorte e ganho do lo-0912-1, mesmo roteiro/ref, demucs sem voz).",
+  "Foto 2 (barriga) um pouco maior (440x538), canto de cima à esquerda, de 'marcam assim?' (3,0 s do final) a 'mau hálito' (~5,1 s): 2,1 s, dentro do máximo de 3 s. Nenhuma das fotos é tela dividida.",
+  "Headline 'Gases que cheiram 🥚🥚 podres!' em 1 linha (formato da Captura de tela 2026-12-07 215912: caixa vermelha, texto branco), a mesma imagem do lo-0912-1 (mesmo roteiro), acima da cabeça (y 170-260), de 0 a 3,0 s do final (0-3,88 s do bruto).",
+  "Produto: nenhum pote nos quadros do bruto (folha a 1 q/3 s e 1 q/s em 52-64 s; fim 96-101 s) -> B-roll do Mounjar Natural (.painel/mcf/ref/mounjar-natural.png, sem fundo) flutuando no canto de cima à direita (lado da mão dela em 'esse Mounjar aqui'), sem tela dividida, 5,0 s a partir de 'o Mounjar aqui' (55,9 s do bruto); PNG transparente sobreposto depois do render (out/fe-1212-ad02-sobrepor.py, regra 120/122).",
+  "Cortes de pausa: medida a energia dentro de cada pedaço cortado (out/fe-1212-ad02-buracos.py); 'manter' onde o corte comia som de fala: 'te culpar' fraco 9,55-10,20, 'ex' de 'explicando' 32,50-32,76, fim de 'mostram' 38,30-38,54, 'aqui, gente' 56,40-56,70, fim de 'mim' 62,20-62,42, /s/ de 'que são' 77,18-77,40, /s/ de 'são' 78,98-79,10, /s/ de 'custa' 87,40-87,65, /s/ de 'significa' 95,74-95,95. Os buracos que sobram são respiração (voz <= -42 dB).",
+  "Música: produto físico, sem trilha no criativo (regra 13); roteiro e ref não pedem música: _musica = 'Espresso - Sabrina Carpenter' (a mesma dos outros ADs da Fernanda/Larissa destes lotes); só vai no nome do arquivo. O ronco é efeito sonoro, não música."
+ ],
  "_pendenciasUsuario": []
 }
