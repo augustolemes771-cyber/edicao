@@ -8,12 +8,13 @@
   "ads-literal: TOMADA ENGOLIDA 90-115 s: o Whisper juntou 'que forma um gel aqui dentro, ajuda no trânsito intestinal e traz o equilíbrio... Errei.' com a retomada. Corrigido ANTES do 1º montar com as palavras do literal.json (out/le-1312-sup02-corrigir.py; nada apagado, original em transcricao-orig.json). Grafia: piscílio -> Psyllium, garcinia -> garcínia, fenogrego -> feno-grego.",
   "Transcrição do Whisper adiantada até 2,2 s (ex.: 'e as suas' 3,74 no Whisper x 5,99 pela fala): todas as palavras realinhadas por alinhamento forçado CTC (torchaudio MMS_FA, out/le-1312-sup02-alinhar.py + aplicar-alinhado.py, receita le-1212-ad04).",
   "Tomadas erradas com 'Errei.' falado: 'Olha, eu não posso te culpar. Errei.' (18,18-21,64 s; recomeço em 22,57) e 'que forma um gel aqui dentro, ajuda no trânsito intestinal e traz o equilíbrio... Errei.' (93,06-100,03 s; recomeço 'Que forma' em 101,39): cortar, fica a última. As outras repetições suspeitas do ads-literal ('me ajudou ... Ele me ajudou', 'aqui embaixo ... aqui embaixo') são frases diferentes da copy: ficam.",
-  "Pausa gravada depois de 'ronca assim' (3,72-5,95 s, ela aponta para cima): mantidos 3,70-4,85 para o ronco de estômago soar sozinho (~1 s no final), como na ref (ronco sem fala de 1,6 a 3,8 s); o resto da pausa sai.",
+  "Pausa gravada depois de 'ronca assim' (voz até 3,85 s, 'E as suas' em 5,95 s do bruto; ela aponta para cima): mantidos 3,70-4,60 para o ronco de estômago soar sozinho (~0,8 s no final), como na ref; o resto da pausa (silêncio e respiração 5,3-5,9) sai. 1ª versão mantinha 3,70-4,85 + respiração 5,64-5,90 e o portão reprovou legenda-sincronia 1,8-5,9 s: o Whisper do final esticou 'E as suas' para dentro do ronco (rev: 'E' 2,78 s; energia do bruto 150-1500 Hz: -25 a -31 dB de 3,90 a 5,25 s contra +25/+40 dB na fala, voz volta em 5,95 s; regra 11/12 do ronco na pausa).",
   "Ronco: recortado da ref 1,58-3,82 s (trecho em que o criador da ref está calado), separado da voz com demucs (no_vocals; stem de voz a -70 dB no trecho), esticado para 3,3 s (3,0 s no final a 1,1x): public/projetos/le-1312-sup02/ronco-estomago.wav. Mais alto na pausa e baixo por baixo da fala (regra 10).",
   "Produto: a criadora não mostra o pote em nenhum quadro (folha a cada 3 s do bruto e folha a 2 fps de 74-90 s): B-roll do pote SEM FUNDO (PNG com alfa já usado em lo-1012-3, foto oficial .painel/mcf/ref/mounjar-natural.png) sobreposto depois do montar-ads (regra 04/12), 5 s, 'flutuando' = pote sem fundo com leve balanço vertical (mockup flutuando, como pede o EDITOR).",
   "Render: montar-ads com --saida out/le-1312-sup02-final-base.mp4 e sobreposição do PNG por out/le-1312-sup02-sobrepor.py -> out/le-1312-sup02-final.mp4; remontar exige refazer a sobreposição.",
   "'amigas', 'gente' e 'nosso' falados pela criadora fora da copy: ficam. Na copy é 'Eu vivia'; ela fala 'Eu vivi': fica como falado.",
-  "Bordas de corte medidas (out/le-1312-sup02-buracos.py, blocos de 20 ms: voz 150-1500 Hz, vozeado 80-400 Hz e razão >4,5 kHz, regras 12/12 e 14/12): o corte de pausas comia o /s/ final de 'camisetas' (7,82), 'gases' (14,12), 'isso' (24,02-24,19), 'assim' (25,82), 'sérios' (47,28), 'fibras' (62,78), 'reais' (125,42), 'vocês' (134,72), o fim de 'amigas', 'concentração', 'dentro', 'vegetal', 'gente.' (129,65-129,80), /s/ final de 'hábitos' (70,78), o fim de 'funcionar' (82,22) e de 'estoque.' (139,15), pedaços DENTRO de 'funcionar' (81,52) e 'unidades' (138,08) e o ataque pré-vozeado de 'e as suas' (5,66), 'Junto' (32,28), 'a importância' (51,14) e 'Mas' (125,74): manter nesses trechos. Sobram como respiração (som só acima de 4,5 kHz, sem vozeado): 29,78-30,18; 34,58-34,85; 82,22-82,48; 89,72-90,02; 108,75-109,12; 118,22-118,65."
+  "Bordas de corte medidas (out/le-1312-sup02-buracos.py, blocos de 20 ms: voz 150-1500 Hz, vozeado 80-400 Hz e razão >4,5 kHz, regras 12/12 e 14/12): o corte de pausas comia o /s/ final de 'camisetas' (7,82), 'gases' (14,12), 'isso' (24,02-24,19), 'assim' (25,82), 'sérios' (47,28), 'fibras' (62,78), 'reais' (125,42), 'vocês' (134,72), o fim de 'amigas', 'concentração', 'dentro', 'vegetal', 'gente.' (129,65-129,80), /s/ final de 'hábitos' (70,78), o fim de 'funcionar' (82,22) e de 'estoque.' (139,15), pedaços DENTRO de 'funcionar' (81,52) e 'unidades' (138,08) e o ataque pré-vozeado de 'Junto' (32,28), 'a importância' (51,14) e 'Mas' (125,74): manter nesses trechos. Sobram como respiração (som só acima de 4,5 kHz, sem vozeado): 29,78-30,18; 34,58-34,85; 82,22-82,48; 89,72-90,02; 108,75-109,12; 118,22-118,65.",
+  "Início: o 1º trecho começava em 0,65 s e a voz de 'Amiga' começa em 0,62 s (portão: aviso 'fala começa em 0,00 s'): manter [0,45, 0,66] dá ~0,17 s de respiro sem comer o ataque."
  ],
  "_pendenciasUsuario": [],
  "legenda": "meio",
@@ -31,12 +32,12 @@
  ],
  "manter": [
   [
-   3.7,
-   4.85
+   0.45,
+   0.66
   ],
   [
-   5.64,
-   5.9
+   3.7,
+   4.6
   ],
   [
    7.8,
@@ -174,15 +175,15 @@
    "de": 3.7,
    "arquivo": "public/projetos/le-1312-sup02/ronco-estomago.wav",
    "inicio": 1.08,
-   "dur": 1.15,
+   "dur": 0.9,
    "volume": 0.4,
    "modo": "mistura"
   },
   {
    "de": 5.95,
    "arquivo": "public/projetos/le-1312-sup02/ronco-estomago.wav",
-   "inicio": 2.23,
-   "dur": 1.07,
+   "inicio": 1.98,
+   "dur": 1.32,
    "volume": 0.12,
    "modo": "mistura"
   }
