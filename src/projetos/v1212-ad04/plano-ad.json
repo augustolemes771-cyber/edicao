@@ -1,0 +1,38 @@
+{
+ "_roteiro": "Vanessa: 12/12 AD 04 - Rejuvex Ultra (mostra o produto de ~81 s ao fim: sem B-roll); headline 'Rosto de m£x£rica velha? Veja isso agora' em 1 linha, tarja vermelha com texto branco (captura 2026-12-07 215912), no centro do vídeo (captura 2026-12-08 211520), só nos primeiros 3 s; tela dividida com o vídeo de cima do ssstik.io_1796776329279 (ilustração do rosto envelhecendo) por ~8 s no início, enquanto ela aponta pra cima; legenda vermelha padrão; seta do CTA até o fim.",
+ "_copy": "A sua pele tá assim? Ou os seus olhos estão ficando caídos? O rosto tá derretendo e acabando com a sua beleza? Olha, eu não posso te culpar por isso porque eu também já fui assim. Eu vivia gastando com creme novo e olhando pro espelho achando que a pele ia melhorar. E não é só a frustração. Junto vem a pele mole, sem firmeza, aquele aspecto de mexerica velha, o tchauzinho do braço, a flacidez no colo e no pescoço. Fica aquela sensação de que você faz tudo certo e nada muda. Isso sem contar o dinheiro que a gente joga fora toda vez que compra uma coisa nova na esperança de resolver. Mas foi aí que eu vi um vídeo de um profissional de saúde explicando que a pele não depende só do que você passa por fora. Os sinais não começam na superfície, eles começam de dentro das células. Com o passar do tempo, a produção de colágeno cai, o ácido hialurônico diminui e a pele vai perdendo sustentação. Pra ela ficar firme e hidratada, ela precisa de vários nutrientes trabalhando juntos: colágeno hidrolisado, ácido hialurônico, resveratrol, retinol e biotina. Quando falta algum deles, o creme sozinho não dá conta. E o que finalmente me ajudou de verdade foi esse Rejuvex Ultra aqui, da Life In. Ele me ajudou a dar pra minha pele, meu cabelo e minhas unhas os nutrientes que eu não estava conseguindo só com a alimentação. É um suplemento em cápsulas que tem colágeno hidrolisado, que ajuda a manter a firmeza e a sustentação da pele, e ácido hialurônico, que ajuda na retenção de água e contribui pra hidratação e pro viço. E ainda vem com resveratrol e retinol, antioxidantes que ajudam a combater os radicais livres, e a biotina, que também atua no cabelo e nas unhas. São os 5 ativos juntos, trabalhando em conjunto, em uma só cápsula. O único problema é que comprar colágeno, ácido hialurônico, resveratrol, retinol e biotina separados geralmente custa muito caro. Então, se o link ainda tiver aparecendo em algum lugar aqui embaixo pra você, significa que ainda restam algumas unidades em estoque. Só clicar no link abaixo e pegar o seu.",
+ "estiloLegenda": "vermelho",
+ "split": [
+  {
+   "de": 0,
+   "ate": 18.6,
+   "video": "public/projetos/v1212-ad04/ssstik.io_1796776329279.mp4",
+   "inicio": 0,
+   "crop": "400:352:88:0",
+   "mudoOk": true
+  }
+ ],
+ "produto": [],
+ "cortar": [],
+ "manter": [
+  [
+   2.3,
+   2.95
+  ],
+  [
+   5.95,
+   6.6
+  ]
+ ],
+ "_avisos": [
+  "Repetições suspeitas do ads-literal conferidas e mantidas (são da copy, não tomadas erradas): 80,3-86,2 'me ajudou de verdade ... Ele me ajudou' e 96,4-101,4 'que ajuda a manter ... que ajuda na retenção'.",
+  "Transcrição: grafia 'vício' -> 'viço' (nenhuma palavra apagada). Tempos de todas as palavras pelo alinhamento forçado MMS_FA (out/v1212-ad04-alinhar.py + aplicar-alinhado.py); o Whisper adiantava o gancho até 1,5 s.",
+  "Produto: ela mostra o pote do Rejuvex Ultra de ~81 s até o fim do bruto (folha out/v1212-ad04-folha.jpg): sem B-roll (regra 4).",
+  "Tela dividida: só a ilustração de cima do ssstik.io_1796776329279 (mesmo recorte 400x352 de lo-0912-4, mesmo AD), sem o áudio dele, ~8 s no início.",
+  "Headline entra por sobreposição depois do render (tarja vermelha arredondada, texto branco, centro do vídeo, 0-3 s), script out/v1212-ad04-sobrepor.py sobre out/v1212-ad04-final-base.mp4, como em lo-0912-4.",
+  "manter [[2.3,2.95],[5.95,6.6]]: ~0,65 s de cada pausa gravada em que ela aponta pra cima para o vídeo de cima (pedido 'Criadora: Aponta pra cima'); o resto da pausa sai pelo padrão."
+ ],
+ "_pendenciasUsuario": [],
+ "rostoY": 652,
+ "olhosY": 599
+}
