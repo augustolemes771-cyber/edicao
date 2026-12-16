@@ -13,7 +13,7 @@
   "Produto: a criadora não mostra o pote em nenhum quadro (folha a cada 3 s do bruto e folha a 2 fps de 74-90 s): B-roll do pote SEM FUNDO (PNG com alfa já usado em lo-1012-3, foto oficial .painel/mcf/ref/mounjar-natural.png) sobreposto depois do montar-ads (regra 04/12), 5 s, 'flutuando' = pote sem fundo com leve balanço vertical (mockup flutuando, como pede o EDITOR).",
   "Render: montar-ads com --saida out/le-1312-sup02-final-base.mp4 e sobreposição do PNG por out/le-1312-sup02-sobrepor.py -> out/le-1312-sup02-final.mp4; remontar exige refazer a sobreposição.",
   "'amigas', 'gente' e 'nosso' falados pela criadora fora da copy: ficam. Na copy é 'Eu vivia'; ela fala 'Eu vivi': fica como falado.",
-  "Bordas de corte medidas (out/le-1312-sup02-buracos.py, blocos de 20 ms: voz 150-1500 Hz, vozeado 80-400 Hz e razão >4,5 kHz, regras 12/12 e 14/12): o corte de pausas comia o /s/ final de 'camisetas' (7,82), 'gases' (14,12), 'isso' (24,02-24,19), 'assim' (25,82), 'sérios' (47,28), 'fibras' (62,78), 'reais' (125,42), 'vocês' (134,72), o fim de 'amigas', 'concentração', 'dentro', 'vegetal', 'gente.' (129,65-129,80), pedaços DENTRO de 'funcionar' (81,52) e 'unidades' (138,08) e o ataque pré-vozeado de 'e as suas' (5,66), 'Junto' (32,28), 'a importância' (51,14) e 'Mas' (125,74): manter nesses trechos. Sobram como respiração (som só acima de 4,5 kHz, sem vozeado): 29,78-30,18; 34,58-34,85; 82,22-82,48; 89,72-90,02; 108,75-109,12; 118,22-118,65."
+  "Bordas de corte medidas (out/le-1312-sup02-buracos.py, blocos de 20 ms: voz 150-1500 Hz, vozeado 80-400 Hz e razão >4,5 kHz, regras 12/12 e 14/12): o corte de pausas comia o /s/ final de 'camisetas' (7,82), 'gases' (14,12), 'isso' (24,02-24,19), 'assim' (25,82), 'sérios' (47,28), 'fibras' (62,78), 'reais' (125,42), 'vocês' (134,72), o fim de 'amigas', 'concentração', 'dentro', 'vegetal', 'gente.' (129,65-129,80), /s/ final de 'hábitos' (70,78), o fim de 'funcionar' (82,22) e de 'estoque.' (139,15), pedaços DENTRO de 'funcionar' (81,52) e 'unidades' (138,08) e o ataque pré-vozeado de 'e as suas' (5,66), 'Junto' (32,28), 'a importância' (51,14) e 'Mas' (125,74): manter nesses trechos. Sobram como respiração (som só acima de 4,5 kHz, sem vozeado): 29,78-30,18; 34,58-34,85; 82,22-82,48; 89,72-90,02; 108,75-109,12; 118,22-118,65."
  ],
  "_pendenciasUsuario": [],
  "legenda": "meio",
@@ -83,8 +83,16 @@
    62.95
   ],
   [
+   70.76,
+   70.9
+  ],
+  [
    81.5,
    81.64
+  ],
+  [
+   82.2,
+   82.36
   ],
   [
    92.8,
@@ -109,6 +117,10 @@
   [
    138.06,
    138.2
+  ],
+  [
+   139.13,
+   139.27
   ]
  ],
  "fotos": [
