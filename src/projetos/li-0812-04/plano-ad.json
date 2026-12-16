@@ -94,6 +94,42 @@
    28.4
   ]
  ],
- "_avisos": [],
- "_pendenciasUsuario": []
+ "_avisos": [
+  "REFEITO EM 16/12 SEM VAI E VOLTA (regra de 15/12, li-0812-01/02 reprovados): o bruto.mov da preparação de 15/12 usava trechos calados de trás para a frente; cópia da config antiga em ia-vaivem-1512.json / ia-bruto-vaivem-1512.json. Agora bruto.mov = bruto-orig.mov + trechos calados DELA, todos só para a frente, cada quadro usado uma vez, velocidade normal, sem quadro parado.",
+  "A Lívia não deixou clipe calado (fala 'Opa' em 0,54 s) e as pausas antes de 'Nota 4/Nota 3/Top 2/Top 1' têm 0,27/0,72/0,81/0,75 s. Trechos usados (s do bruto-orig): gancho = 54,00-55,47 (boca fechada) + 48,83-49,37 + 40,57-41,00 + 66,17-66,40 + 72,27-72,70 + 61,70-62,03 + 96,17-96,63 (sorrisos calados) + 99,53-99,77 (boca fechada) e emenda no 0-0,54 s original (mão no queixo, como a ref); Citrato = 30,27-30,60 + 92,37-92,77 + 94,03-94,33; Taurato = 26,87-27,23; Bisglicinato = 88,83-89,27 + 86,47-86,63; Dimalato = 76,33-76,70; cada nome termina na pausa gravada dela antes do 'Nota/Top'. Esses trechos saem do lugar original pelo corte de pausas (só sobram as bordas de emenda de até 0,14 s).",
+  "Voz IA edge-tts pt-BR-FranciscaNeural: gancho +30% (4,26 s) em 0,10-4,36 s do bruto novo; nomes +28%: Citrato 6,26-7,22, Taurato 19,20-20,16, Bisglicinato 26,62-27,88, Dimalato 37,93-38,95. Ganho +1 dB: IA -15,5 a -17,6 LUFS, fala dela -17,0 a -17,3 LUFS.",
+  "transcricao.json = Whisper do bruto novo (scripts/transcrever.mjs, pela fila); 'de malato' juntado em 'Dimalato.'; 'Foi por isso que eu peguei o Magnésio Active aqui, da Revita Beauty. Ele junta sete' retemporizado por whisper-janela (o Whisper pôs a frase 1,4 s cedo, dentro da pausa 60,6-62,5). transcricao-orig.json = mesma versão.",
+  "REPETIÇÃO SUSPEITA 53,88-55,48 ('em outro, um bisglicinato em outro') e 90,48-97,16 ('aqui embaixo... aqui embaixo') = frases da copy, não tomadas: nada cortado.",
+  "manter nas bordas de pausa medidas (out/li-0812-04-buracos.py, blocos de 10-20 ms): /s/ de 'sai' 55,72, 'Só' 49,67, 'Essas' 73,36, 'Top' 28,38, voz fraca 'E o' 100,6, 'não' 83,0, 'Clique' 102,9, 'o' 33,2; pausas curtas (< 0,35 s) com voz dentro ficaram inteiras. Cortadas só respirações/silêncio: 28,02-28,32, 40,48-40,65, 60,75-62,45, 73,08-73,32, 75,42-75,62, 76,95-77,02, 79,02-79,15, 88,72-88,82, 93,22-93,38, 95,48-95,65, 99,02-99,22.",
+  "Sem tomada errada: a criadora gravou uma vez só; nenhum corte de tomada.",
+  "Copy: ela fala 'Magnésio Active aqui' sem o '7' (whisper-janela 63,5-67 s) e acrescenta 'hein?' depois de 'ambulante'; pequeno, sem pedir regravação (regra de 11/12).",
+  "B-roll: ela NÃO mostra o produto (segura uma caneta, folha out/li-0812-04-folha-orig.jpg): pote Magnésio Active 7 sem fundo (magnesio-active7-sem-fundo.png, a foto certa do produto que ela fala, não a do Revita Complexo B da ficha) no canto de cima à direita, de 'Foi por isso que eu peguei' até '60 cápsulas' e de 'eu recomendo pegar aqui da loja oficial' até o fim; PNG com alfa sobreposto por out/li-0812-04-lista.py sobre out/li-0812-04-final-base.mp4.",
+  "audio-buraco do portão (39 buracos curtos de silêncio digital): são os trechos calados que entram no gancho e nos nomes sem o som original (só a voz IA); o chão de sala dela é ~-82 dB, a diferença não se ouve."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "Cria uma voz na IA que irá falar isso (partes em azul: gancho e os 4 nomes)",
+   "temos": "sem ElevenLabs (sem créditos, regra 24/11)",
+   "fez": "voz neural grátis edge-tts pt-BR-FranciscaNeural (feminina), a mesma dos ADs iguais das outras criadoras",
+   "pergunta": "A voz IA feminina (Francisca) serve ou prefere outra? [manter Francisca] [trocar por voz masculina Antonio] [outra voz que você mandar]",
+   "bloqueia": false
+  },
+  {
+   "tipo": "desvio-ref",
+   "pediu": "gancho na voz IA sobre a criadora calada (ref: mão no queixo) e pausa calada para cada nome dito pela IA",
+   "temos": "a Lívia não gravou clipe calado (fala o 'Opa' em 0,5 s) e as pausas antes de cada nota têm 0,3-0,8 s",
+   "fez": "sem vai e volta: juntei 8 trechos calados dela (boca fechada ou sorrindo calada) só para a frente no gancho e 1-3 trechos em cada nome; ficam cortes secos a cada ~0,5 s no gancho e ela aparece sorrindo enquanto a IA fala",
+   "pergunta": "Serve assim ou prefere pedir para a Lívia gravar 5 s calada (mão no queixo) e 1,5 s calada antes de cada 'nota'? [manter] [pedir regravação]",
+   "bloqueia": false
+  },
+  {
+   "tipo": "desvio-ref",
+   "pediu": "produto físico: sem música no criativo, com o nome da música em _musica (regra 13, 15/12)",
+   "temos": "roteiro e ref não pedem música",
+   "fez": "vídeo sem música; _musica em branco",
+   "pergunta": "Qual música vai no nome do arquivo? [deixar sem música no nome] [me diga a música]",
+   "bloqueia": false
+  }
+ ]
 }
