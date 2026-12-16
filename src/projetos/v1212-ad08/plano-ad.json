@@ -1,0 +1,19 @@
+{
+ "_roteiro": "Vanessa: 12/12 AD 08 - Fit Hair da Always Fit (mostra o pote de ~95 s ao fim: sem B-roll); gancho de blusa amarela no carro (roupa normal) e o resto de jaleco, como gravado; legenda vermelha padrão (letras brancas, borda preta, marcação vermelha = captura 2026-12-04 114837); seta laranja do CTA até o fim; sem headline (a seção do AD 08 no roteiro não tem linha Headline); produto físico: sem música.",
+ "_copy": "Compro biotina na farmácia pra o meu cabelo, pago 15 reais, bem baratinho, será que é a mesma coisa? Bom, muita gente toma biotina e fala que não vê efeito nenhum, e eu vou te explicar o porquê de uma forma bem direta. O que eu vejo é que o problema não é tomar. A pessoa vai na boa intenção, mas o problema é o que ela escolhe tomar. A gente sabe que a biotina é aquela vitamina que todo mundo conhece quando o assunto é cabelo. Só que o fio não depende só dela. Ele precisa de ferro, zinco, cobre, cisteína, B12... É um conjunto de nutrientes trabalhando junto. Por isso tanta gente vive nessa: usa ampola, passa máscara, usa shampoo antiqueda, e o cabelo continua indo pro ralo do mesmo jeito. Chega no fim do dia com o ralo cheio e aquela frustração de que tu faz tudo certo e parece que nada muda. Só que o erro começa na forma que tu compra. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. Os suplementos não são todos iguais. Tem biotina isolada, tem multivitamínico genérico, tem fórmula pensada pra pele, cabelo e unhas, e cada um leva uma coisa diferente pro teu corpo. Por isso não dá pra escolher só pelo preço, sem olhar o que tem dentro do pote. E tem a conta. Se tu for comprar ferro num pote, zinco em outro, cobre em outro, cisteína em outro e B12 em outro, tu gasta fácil mais de R$200 por mês. Faz a conta. Mas agora vem a parte prática. Em vez de montar esse arsenal de potes, esse Fit Hair aqui, da Always Fit, me chamou muito a atenção. Ele já vem tudo numa cápsula só. Ou seja, tu não precisa comprar um monte de pote separado. É só tomar 1 cápsula por dia, com um copo de água, de preferência depois de uma refeição principal, e seguir o dia. Já deixei o link aqui abaixo. Se ele estiver aparecendo pra você, deu sorte, viu? Se tiver aparecendo o link aqui embaixo, é porque ainda tem estoque. É só apertar, garantir o teu e começar a cuidar de você.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "estiloLegenda": "vermelho",
+ "produto": [],
+ "fotos": [],
+ "split": [],
+ "cortar": [],
+ "manter": [],
+ "_avisos": [
+  "Repetições suspeitas do ads-literal conferidas e mantidas (são da copy, uma tomada só, sem regravação): 13,7-18,3 'o problema não é tomar ... mas o problema é'; 47,3-52,7 'que você fez tudo certo ... na forma que você'; 80,3-84,4 'zinco em outro, cobre em outro, cisteína em outro e B12 em outro' (anáfora da copy); 113,4-118,7 'link aqui abaixo ... o link aqui embaixo' (as duas frases do CTA estão na copy).",
+  "TOMADA ENGOLIDA 50-60 s: o Whisper engoliu 'Então presta atenção aqui, porque é aqui' (53,4-55,3 s; whisper-janela 52,4-58,4 e energia confirmam que está gravada, uma vez só). As 7 palavras foram inseridas no transcricao.json (_inserida) e o 'E' falso de 55,66 virou o início certo de 'que' (55,54); não é tomada errada, fica.",
+  "Whisper do bruto adiantado ~0,24 s (mediana) no vídeo inteiro, até 0,85 s: transcrição encaixada por alinhamento forçado MMS_FA (out/v1212-ad08-alinhar.py + aplicar-alinhado.py, base transcricao-antes-encaixe.json); conferido pela energia em 52-56 s, 84 s, 91,4-93,6 s ('montar' que o Whisper punha em 92,69 começa em 92,18) e 111,9 s.",
+  "Música: produto físico (cápsulas) -> sem trilha no criativo (regra 13); roteiro e ref não pedem música: _musica = 'Espresso - Sabrina Carpenter', a mesma dos outros ADs do lote 1612; só vai no nome do arquivo."
+ ],
+ "_pendenciasUsuario": []
+}

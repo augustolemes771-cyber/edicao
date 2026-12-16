@@ -6,13 +6,39 @@
  "_musica": "Espresso - Sabrina Carpenter",
  "produto": [],
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   28.2,
+   28.36
+  ],
+  [
+   43.08,
+   43.22
+  ],
+  [
+   43.58,
+   43.7
+  ],
+  [
+   74.4,
+   74.62
+  ],
+  [
+   74.7,
+   74.86
+  ],
+  [
+   101.46,
+   101.66
+  ]
+ ],
  "_avisos": [
   "Repetições suspeitas do ads-literal conferidas e mantidas (são da copy, não tomadas): 15,55-20,41 'o problema não é tomar ... mas o problema é a forma' (anáfora da copy) e 100,30-103,09 'pra você, tá? Se ele estiver aparecendo aqui pra você' (duas frases diferentes do CTA). Sem regravação no bruto.",
   "Transcrição: grafia 'Monjaren' -> 'Mounjarin' (o nomes.json não cobre 'Monjaren': o principal pode acrescentar {re: \\\\b[Mm]onjaren\\\\b, por: Mounjarin}); nenhuma palavra apagada. Tempos de todas as palavras pelo alinhamento forçado MMS_FA (out/v1212-ad06-alinhar.py + aplicar-alinhado.py); o Whisper adiantava 0,7-1,15 s o trecho 5,8-11 s ('Bom, muita gente toma psyllium...'), conferido pela energia (voz em 6,50 e 7,15 s) e por whisper-janela 5,4-11,6.",
   "Produto: ela mostra o pote do Mounjarin Psyllium de ~84 s até o fim do bruto (folha out/v1212-ad06-folha.jpg): sem B-roll (regra 4).",
   "Música: produto físico (cápsulas) -> sem trilha no criativo (regra 13); roteiro e ref não pedem música: _musica = 'Espresso - Sabrina Carpenter', a mesma dos outros ADs do lote 1612; só vai no nome do arquivo.",
-  "Headline: a ficha não tem linha de headline (LINHAS DO AD só traz a Ref); nada foi inventado."
+  "Headline: a ficha não tem linha de headline (LINHAS DO AD só traz a Ref); nada foi inventado.",
+  "Bordas de corte medidas (energia 80-400/150-1500 Hz e >4,5 kHz em blocos de 10-20 ms): manter para não comer o /f/ de 'forma' (28,24), o fim de 'leve' (43,08-43,21), o /s/ de 'Só' (43,63), o fim de 'preço' (74,40-74,60), o /s/ de 'sem' (74,76) e o /s/ de 'Se ele' (101,50)."
  ],
  "_pendenciasUsuario": []
 }
