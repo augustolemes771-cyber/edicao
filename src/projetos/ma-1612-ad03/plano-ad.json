@@ -10,17 +10,49 @@
   "Grafia: 'porto comprimido' -> 'porta comprimidos' (copy).",
   "Copy não gravada (pequena, sem pedir regravação): 'Bom,' antes de 'muita gente' e 'que' em 'fala que depois' (ela diz 'fala, depois').",
   "Roupa: gancho (0-15 s) de regata preta, depois blazer/jaleco claro, como o roteiro pede (roupa normal na dúvida, aspecto de especialista no resto).",
-  "Legenda azul: o montar-ads não tem estilo de marcação azul; out/ma-1612-ad03-montar-azul.py executa o scripts/montar-ads.py sem alterá-lo, trocando só a cor da caixa VermCaixa (vermelho -> azul da captura) e a fonte Anton -> Arial Black; a conferência lê o .ass igual ao estilo 'vermelho'."
+  "Legenda azul: o montar-ads não tem estilo de marcação azul; out/ma-1612-ad03-montar-azul.py executa o scripts/montar-ads.py sem alterá-lo, trocando só a cor da caixa VermCaixa (vermelho -> azul da captura) e a fonte Anton -> Arial Black; a conferência lê o .ass igual ao estilo 'vermelho'.",
+  "Bordas de corte medidas (out/ma-1612-ad03-buracos.py + energia 150-4000 Hz, razão >4,5 kHz e 80-400 Hz em blocos de 20 ms): manter no fim de 'Bom,' (4,28-4,50), cauda de 'absorção' (33,95-34,40), /s/ entre 'formigamento, aquele' (46,76-46,95), fim de 'corpo.' (79,90-80,06), fim de 'atenção.' (105,70-105,92) e o /b/ pré-vozeado de 'B9' (112,49-112,70); os demais pedaços cortados com agudo são respiração (sem 80-400 Hz)."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
  "headline": null,
  "cortar": [
-  [148.1, 150.78]
+  [
+   148.1,
+   150.78
+  ]
  ],
- "manter": [],
+ "manter": [
+  [
+   4.28,
+   4.5
+  ],
+  [
+   33.95,
+   34.4
+  ],
+  [
+   46.76,
+   46.95
+  ],
+  [
+   79.9,
+   80.06
+  ],
+  [
+   105.7,
+   105.92
+  ],
+  [
+   112.49,
+   112.7
+  ]
+ ],
  "mudosBruto": [
-  [8.72, 9.88]
+  [
+   8.72,
+   9.88
+  ]
  ],
  "sons": [
   {
