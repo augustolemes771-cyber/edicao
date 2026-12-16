@@ -51,6 +51,37 @@
    82.353
   ]
  ],
- "_avisos": [],
- "_pendenciasUsuario": []
+ "_avisos": [
+  "16/12: refeito do zero sobre o bruto-orig.mov (a montagem de 15/12, ia-1512.json, repetia quadros: 60,33-61,03 duas vezes no gancho e 37,6-38,5 no gancho e de novo nos nomes, o que a regra de 15/12 proíbe). bruto.mov = bruto-orig + voz IA (out/li-0812-05-ia2.py, ia.json, ia-bruto.json); arquivos antigos em *-1512.json.",
+  "Gancho IA (+45%, 0,02-3,80 s do bruto novo) sobre 3 pausas caladas DELA (boca fechada) do próprio vídeo, cada uma uma vez só, para a frente, corte seco: orig 37,70-38,97 + 68,65-69,70 + 60,27-61,33, e depois o bruto desde 0 (boca fechada até 0,43 s; o 'Opa' vem em seguida). Nomes IA (+45%) nas pausas dela antes de 'Esse, nota 3' / 'Nota 2' / 'Top 1', alongadas com pausas caladas inseridas (Quelato: orig 88,63-89,20; Treonato: 46,57-46,87 + 76,90-77,00; Dimalato: 76,20-76,90). No lugar original esses quadros caem nos cortes de pausa e o rabo do fim para antes de 88,61 (cortar): out/li-0812-05-repetidos.py dá 0 s repetidos no final.",
+  "Folga entre a fala dela e o nome IA: Quelato 0,06 s, Treonato 0,035 s, Dimalato 0,035 s de cada lado (ela não deixou pausa; não havia mais trecho calado sem repetir).",
+  "Ganho IA +0,8 dB: gancho -17,7 LUFS e nomes -16,2/-16,5/-16,6 LUFS contra -17,0 LUFS da fala dela (medido no bruto novo).",
+  "cortar 25,56-26,21: 'Ah!' (interjeição fora da copy, orig 20,56-21,02) entre o nome IA 'Magnésio Dimalato.' e 'Top 1' (whisper-janela 26,1-26,7 = 'Ah!'; janela seguinte = 'top / 1 / contribui'); o som dele também está mudo no bruto novo para a emenda não pegar o começo.",
+  "'Esse, nota 3' fica como ela falou (a IA diz 'Magnésio Quelato.' antes; copy 'Magnésio Quelato, nota 3').",
+  "transcricao.json = Whisper do bruto-orig levado pelo mapa + palavras da IA, tempos por alinhamento forçado MMS_FA (out/li-0812-05-alinhar.py, aplicar-alinhado.py); 'Nota 2' retemporizado pela energia (out/li-0812-05-ajuste-transc.py); 'que é lato'/'de uma lato' -> quelato/treonato/dimalato. transcricao-orig.json tem o mesmo texto (o bruto mudou).",
+  "ads-literal: REPETIÇÃO SUSPEITA 'um quelato num pote, um treonato em outro, um dimalato em outro' = frases paralelas da copy; TOMADA ENGOLIDA 35-45 s é falsa (o literal parte quelato/treonato/dimalato em 3 palavras cada e põe 'E você' no silêncio de 43 s; a fala real começa em 44,3 s pela energia).",
+  "manter de bordas medidas em blocos de 20 ms (out/li-0812-05-bordas.py): /s/ final de 'cápsulas', fim nasal de 'um' (3 em 1), estalo do /k/ de 'com' e /s/ de 'Se' (o link). Os outros cortes só têm respiração.",
+  "Lista 1./2./3. à esquerda (como a captura da ref) com MAGNÉSIO QUELATO(3), TREONATO(2), DIMALATO(1) entrando na fala de cada nome IA; números desde o 'Opa'; some em 'Por isso eu peguei', onde entra o pote. Sobreposta por out/li-0812-05-lista.py ao out/li-0812-05-final-base.mp4.",
+  "Pote Covitta Magnésio 3 em 1 sem fundo (covitta-magnesio-sem-fundo.png) no canto de cima à direita: 'Por isso eu peguei...' até '60 cápsulas' e de 'eu recomendo pegar da loja oficial' até o fim (ela não mostra o produto; folha out/li-0812-05-folha.jpg).",
+  "Produto físico: sem música no vídeo; _musica = 'Espresso - Sabrina Carpenter' (roteiro e ref não pedem música; a mesma dos ADs do lote).",
+  "Criadora gravou de blusa branca, sentada de frente (pedido do roteiro atendido pela gravação)."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "Cria uma voz na IA que irá falar isso (partes em azul: gancho e os 3 nomes)",
+   "temos": "sem ElevenLabs (sem créditos, regra 24/11)",
+   "fez": "voz neural grátis edge-tts pt-BR-FranciscaNeural (feminina), a mesma dos ADs iguais das outras criadoras",
+   "pergunta": "A voz IA feminina (Francisca) serve ou prefere outra? [manter Francisca] [trocar por voz masculina Antonio] [outra voz que você mandar]",
+   "bloqueia": false
+  },
+  {
+   "tipo": "pausa-som",
+   "pediu": "gancho e nomes na voz IA com a criadora calada",
+   "temos": "a Lívia gravou só 0,4 s calada antes do 'Opa' e pausas de 0,3-0,55 s antes dos nomes",
+   "fez": "gancho sobre 3 pausas caladas dela do mesmo vídeo (cortes secos, sem repetir nem vai e volta) e nomes com pausas caladas inseridas; voz IA a +45% para caber",
+   "pergunta": "Serve assim ou prefere pedir para a Lívia gravar 5 s calada (e pausas antes dos nomes) nos próximos? [manter] [pedir regravação]",
+   "bloqueia": false
+  }
+ ]
 }
