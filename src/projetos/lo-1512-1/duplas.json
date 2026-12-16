@@ -1,0 +1,96 @@
+{
+ "gancho": 30.73,
+ "resto": 116.4,
+ "saiEntra": {
+  "dur": 0.35,
+  "apos": 0.08,
+  "primeira": "tela",
+  "lado": "esquerda",
+  "px": 602
+ },
+ "pares": [
+  {
+   "q": [
+    0.0,
+    6.18
+   ],
+   "falaQ": [
+    0.1,
+    6.1
+   ],
+   "r": [
+    6.18,
+    7.58
+   ],
+   "falaR": [
+    6.38,
+    7.43
+   ],
+   "lento": 6.0
+  },
+  {
+   "q": [
+    7.58,
+    11.58
+   ],
+   "falaQ": [
+    7.93,
+    11.43
+   ],
+   "r": [
+    11.58,
+    13.58
+   ],
+   "falaR": [
+    11.78,
+    13.43
+   ],
+   "lento": 4.62
+  },
+  {
+   "q": [
+    13.58,
+    19.68
+   ],
+   "falaQ": [
+    13.93,
+    19.53
+   ],
+   "r": [
+    19.68,
+    21.18
+   ],
+   "falaR": [
+    19.88,
+    21.03
+   ],
+   "lento": 1.0
+  },
+  {
+   "q": [
+    21.18,
+    29.53
+   ],
+   "falaQ": [
+    21.53,
+    29.38
+   ],
+   "r": [
+    29.53,
+    30.73
+   ],
+   "falaR": [
+    29.73,
+    30.58
+   ],
+   "lento": 1.0
+  }
+ ],
+ "suave": true,
+ "avisos": [
+  "AVISAR O USUÁRIO: par 1, quem responde em câmera lenta 6.00x (passa de 1,85x): a criadora não gravou a espera (1.05 s gravados para 6.18 s de fala da outra)",
+  "AVISAR O USUÁRIO: par 2, quem responde em câmera lenta 4.62x (passa de 1,85x): a criadora não gravou a espera (0.90 s gravados para 4.00 s de fala da outra)"
+ ],
+ "congelado": [],
+ "permitido": {}
+}
