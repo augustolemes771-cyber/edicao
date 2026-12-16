@@ -8,12 +8,42 @@
  "fotos": [],
  "split": [],
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   25.89,
+   26.05
+  ],
+  [
+   30.95,
+   31.12
+  ],
+  [
+   49.0,
+   49.13
+  ],
+  [
+   50.79,
+   50.93
+  ],
+  [
+   73.85,
+   74.04
+  ],
+  [
+   78.07,
+   78.22
+  ],
+  [
+   119.0,
+   119.13
+  ]
+ ],
  "_avisos": [
   "Repetições suspeitas do ads-literal conferidas e mantidas (são da copy, uma tomada só, sem regravação): 13,7-18,3 'o problema não é tomar ... mas o problema é'; 47,3-52,7 'que você fez tudo certo ... na forma que você'; 80,3-84,4 'zinco em outro, cobre em outro, cisteína em outro e B12 em outro' (anáfora da copy); 113,4-118,7 'link aqui abaixo ... o link aqui embaixo' (as duas frases do CTA estão na copy).",
   "TOMADA ENGOLIDA 50-60 s: o Whisper engoliu 'Então presta atenção aqui, porque é aqui' (53,4-55,3 s; whisper-janela 52,4-58,4 e energia confirmam que está gravada, uma vez só). As 7 palavras foram inseridas no transcricao.json (_inserida) e o 'E' falso de 55,66 virou o início certo de 'que' (55,54); não é tomada errada, fica.",
   "Whisper do bruto adiantado ~0,24 s (mediana) no vídeo inteiro, até 0,85 s: transcrição encaixada por alinhamento forçado MMS_FA (out/v1212-ad08-alinhar.py + aplicar-alinhado.py, base transcricao-antes-encaixe.json); conferido pela energia em 52-56 s, 84 s, 91,4-93,6 s ('montar' que o Whisper punha em 92,69 começa em 92,18) e 111,9 s.",
-  "Música: produto físico (cápsulas) -> sem trilha no criativo (regra 13); roteiro e ref não pedem música: _musica = 'Espresso - Sabrina Carpenter', a mesma dos outros ADs do lote 1612; só vai no nome do arquivo."
+  "Música: produto físico (cápsulas) -> sem trilha no criativo (regra 13); roteiro e ref não pedem música: _musica = 'Espresso - Sabrina Carpenter', a mesma dos outros ADs do lote 1612; só vai no nome do arquivo.",
+  "Bordas de corte medidas (out/v1212-ad08-bordas.py/buracos.py, regra 14/12): o corte de pausas comia 40-80 ms do /s/ de início de 'Só' (25,94 e 50,84), 'cisteína' (31,00), 'sem' (73,90) e 'Se' (78,12) e o fim fraco de 'certo e' (49,05) e 'embaixo' (119,05): manter começando ~0,05 s antes do ataque. Os demais pedaços com energia (12,75; 61,1; 71,0; 94,6...) são respiração (banda >4,5 kHz alta, sem vozeado) e saem."
  ],
  "_pendenciasUsuario": []
 }
