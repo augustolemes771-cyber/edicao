@@ -2,7 +2,7 @@
  "_roteiro": "Maria Clara: 13/12 AD 04 - Tetra Magnésio Quantum (NÃO mostra o produto em nenhum quadro do bruto: B-roll do pote SEM FUNDO flutuando no canto de cima à direita, sem tela dividida, de 'Esse produto aqui, ele é o Tetra Magnésio da Quantum' até o fim, como na ref ssstik.io_1797069799386 (o pote aparece da menção ao fim); sobreposto com alfa depois do render: out/mc-1312-ad04-sobrepor.py); piii em 'perigoso' (medido no bruto, legenda 'perig@so'); legenda branca com borda preta e marcação vermelha (Captura de tela 2026-12-04 114837 = estiloLegenda vermelho); seta laranja do CTA até o fim; sem headline (o roteiro não pede); produto físico: sem música",
  "_copy": "Bom, hoje é meu quarto dia tomando o Tetra Magnésio e tome cuidado, ele é perigoso. Fica comigo que eu vou te explicar o que você precisa saber antes de começar a usar. Bom, muita gente toma magnésio e fala que depois não vê efeito nenhum, e eu vou te explicar o porquê de uma forma bem direta. Como especialista, eu vejo que o problema não é tomar. A pessoa até vai na boa intenção, mas o problema é qual magnésio ela tá tomando. O magnésio, a gente sabe, é essencial pra regular o cortisol no nosso corpo, que é o hormônio do estresse que bagunça tudo quando fica alto. Ele ajuda o cérebro a funcionar direito, ajuda o intestino, cuida do coração e fortalece os ossos. Por isso ele é tão procurado por quem vive com vontade de comer doce o tempo todo e não consegue parar, aquele cabelo que não para de cair, aquela madrugada que você acorda toda hora pra fazer xixi, aquele ombro travado que não sai do lugar, aquele zumbido no ouvido e aquele tremor no olho que não tem explicação. Só que o erro começa no tipo de magnésio. Muita gente compra qualquer pote, geralmente só com óxido de magnésio, que é a forma mais barata e mais fraca, não vê nada e abandona. Ou então vai atrás de comprar cada tipo separado, pra tentar pegar o malato, o quelato, o cloreto, e gasta uma fortuna sem precisar. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. O magnésio pra regular cortisol precisa ser de 4 fontes juntas: são 2 cápsulas por dia, preferencialmente junto das refeições. E é exatamente por isso que muita gente toma, toma e não sente diferença nenhuma: toma só uma fonte fraca ou gasta rios de dinheiro comprando tudo separado. Mas agora vem a parte prática. Em vez de ficar comprando pote de marca que você nem conhece, com só óxido e nada mais, ou comprando cada magnésio separado, esse produto aqui, o Tetra Magnésio da Quantum, me chamou muito a atenção. Ele reúne as 4 fontes de magnésio numa fórmula só: óxido, quelato, malato e cloreto de magnésio. Outra coisa que eu gosto no Tetra Magnésio da Quantum é que é um suplemento sem glúten e sem lactose, fabricado no Brasil e testado em laboratório independente. E tá na oferta relâmpago, com parceria TikTok Shop, só que esse valor o estoque não segura. Ou acaba, ou sobe. Já deixei o link aqui embaixo. É só clicar no link abaixo e pegar o seu.",
  "_produtoFisico": true,
- "_musica": "Espresso - Sabrina Carpenter",
+ "_musica": "",
  "estiloLegenda": "vermelho",
  "produto": [],
  "mudosBruto": [
@@ -97,7 +97,8 @@
   "Cortes de pausa: medida a energia dentro de cada pedaço cortado e nas bordas (out/mc-1312-ad04-buracos.py, blocos de 10 ms); 'manter' onde o corte comia fala: início 0,40-0,66 (ataque de 'Bom' em 0,64), 'e' de 'e toma cuidado' 4,40-4,60, /s/ final de 'estresse' 42,80-43,20, fim de 'alto' 46,10-46,30, /s/ de 'ossos' 55,55-55,78, /s/ de 'Sabe' 63,74-63,90, fim de 'ouvido' 79,00-79,14, fim de 'barata' 97,70-97,88, fim de 'precisa' 113,80-114,12, /s/ de 'juntas' 128,40-128,66, /s/ de 'refeições' 133,70-133,86, fim de 'disso' 160,20-160,34, fim de 'quelato' 177,65-177,82, /s/ de 'Só' 200,42-200,60, 'e' de 'e pegar' 209,06-209,24. Os buracos que sobram são respiração (só ruído >4,5 kHz ou voz <= -36 dB, longe das palavras).",
   "Sincronia: legenda pelo alinhamento forçado, conferida pela energia e whisper-janela em 0,6-6,9 s, 59,5-63,3 s, 79,4-82,5 s, 84,8-87,0 s, 143,5-145,5 s e 204,9-210,3 s (CTA): cada palavra no seu ataque (< 0,2 s). Os avisos legenda-sincronia do portão ('TREMOR NO OLHO QUE FICA', 'SÓ QUE O ERRO ELE', 'PORQUE SÓ TOMA UMA FONTE') são o Whisper do final adiantando: ex. 'o erro' tem a voz em 86,10-86,58 s do bruto depois de uma pausa de 0,6 s (85,48-86,08), onde a legenda está (86,14); o /s/ de 'só' em 'Porque só toma' está em 144,82-144,92 (legenda 144,88); 'tremor' tem a explosão do /t/ em 80,06 (legenda 80,02).",
   "Legenda: estilo 'vermelho' = letras brancas com borda preta e a palavra falada numa caixa vermelha, igual à Captura de tela 2026-12-04 114837 (baixada em public/projetos/mc-1312-ad04/). Seta laranja do CTA desde 'Então eu já deixei o link aqui embaixo' (205,10 s do bruto) até o fim. Sem headline (o roteiro do AD 04 não pede).",
-  "Música: produto físico, sem trilha no criativo (regra 13); roteiro e ref não pedem música: _musica = 'Espresso - Sabrina Carpenter' (a mesma dos outros ADs destes lotes); só vai no nome do arquivo. O piii é efeito sonoro, não música."
+  "Música: produto físico, sem trilha no criativo (regra 13); _musica vazio por pedido do usuário (16/12): a música entra na plataforma. O piii é efeito sonoro, não música.",
+  "Marca d'água 'Recorded with BIGVU' tapada com retângulo preto sólido no canto de baixo à direita (x=925 y=1785 155x135) o vídeo inteiro, no out/mc-1312-ad04-sobrepor.py (pedido do usuário 16/12)."
  ],
  "_pendenciasUsuario": [
   {
@@ -106,14 +107,6 @@
    "temos": "Ela gravou o vídeo inteiro com a mesma regata nude, sem jaleco nem blusa branca; o gancho (0-12 s) é em outro cômodo, o resto na cozinha",
    "fez": "Editado como gravado (não dá para trocar a roupa na edição)",
    "pergunta": "Entregar assim? [sim, entregar] [pedir para a Maria Clara regravar a parte de especialista de jaleco/blusa branca]",
-   "bloqueia": false
-  },
-  {
-   "tipo": "desvio-ref",
-   "pediu": "(observação) vídeo limpo",
-   "temos": "O bruto tem a marca d'água 'Recorded with BIGVU' (app de teleprompter) no canto de baixo à direita o vídeo inteiro",
-   "fez": "Mantida (é do arquivo da criadora; o roteiro não pede tirar)",
-   "pergunta": "Pode ir com a marca BIGVU? [sim] [tapar/recortar o canto]",
    "bloqueia": false
   }
  ]
