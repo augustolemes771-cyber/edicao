@@ -10,7 +10,8 @@
   "Tomadas cortadas: (1) 'Mas olha, antes de comprar o seu ... e a vitamina E, né, que é um antioxidante. Ai, gente, ficou cagado, deixa eu ver de novo.' (59,6-89,45 s do bruto novo) -> fica a 2ª tomada 'Mas antes de comprar o seu...'; (2) 'E tudo isso,' recomeçado (109,55-111,9) -> fica 'e tudo isso eu encontrei'.",
   "ads-literal: REPETIÇÃO SUSPEITA 18-25 s ('sem disposição pra nada' / 'pra nada, sem disposição') = frases diferentes da copy (fim da Q3 e começo da Q4), não é tomada.",
   "Falas fora da copy mantidas (naturais): 'aquele', 'Gente', 'bastante', 'Mas olha', 'né', 'é, gente', 'tá?', 'Olha', 'Então, aproveita, tá?', 'e garante a sua'; a legenda segue a fala ('tá seca igual no deserto', 'sem ânimo pra nada, sem disposição pra namorar', 'o mesmo erro').",
-  "Produto: ela mostra o frasco conta-gotas rosa (Composto Meno) com o rótulo para a câmera de 'nesse suplemento aqui' até o fim -> sem B-roll (regra 4; checklist 11/12)."
+  "Produto: ela mostra o frasco conta-gotas rosa (Composto Meno) com o rótulo para a câmera de 'nesse suplemento aqui' até o fim -> sem B-roll (regra 4; checklist 11/12).",
+  "Regra 14/12 (bordas dos cortes de pausa; out/lo-1512-1-buracos.py, blocos de 20 ms, voz 150-4000 Hz acima do piso e razão >4,5 kHz): manter nas bordas com /s/ de início ('Se' 8,16, 'sem' 18,30) e nos cortes curtos com cauda de vogal 6-12 dB acima do piso ('ânimo', 'inteiro', 'suplemento', 'frascos', 'meses', 'relâmpago', 'estoque' etc.); os demais cortes têm só piso (-5 a +5 dB)."
  ],
  "_pendenciasUsuario": [
   {
@@ -25,10 +26,89 @@
  "estiloLegenda": "vermelho",
  "headline": null,
  "cortar": [
-  [59.6, 89.45],
-  [109.55, 111.9]
+  [
+   59.6,
+   89.45
+  ],
+  [
+   109.55,
+   111.9
+  ]
  ],
- "manter": [],
+ "manter": [
+  [
+   2.83,
+   2.94
+  ],
+  [
+   8.1,
+   8.3
+  ],
+  [
+   9.96,
+   10.1
+  ],
+  [
+   18.24,
+   18.4
+  ],
+  [
+   23.5,
+   23.64
+  ],
+  [
+   27.8,
+   27.9
+  ],
+  [
+   48.7,
+   48.87
+  ],
+  [
+   54.5,
+   54.8
+  ],
+  [
+   95.2,
+   95.36
+  ],
+  [
+   105.9,
+   106.07
+  ],
+  [
+   116.6,
+   116.87
+  ],
+  [
+   119.73,
+   119.85
+  ],
+  [
+   123.0,
+   123.1
+  ],
+  [
+   125.63,
+   125.8
+  ],
+  [
+   133.1,
+   133.3
+  ],
+  [
+   136.78,
+   136.92
+  ],
+  [
+   139.53,
+   139.7
+  ],
+  [
+   152.7,
+   152.85
+  ]
+ ],
  "fotos": [],
  "produto": [],
  "sons": []
