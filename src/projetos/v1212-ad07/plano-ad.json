@@ -34,6 +34,18 @@
    107.3
   ]
  ],
- "_avisos": [],
+ "_avisos": [
+  "Tomadas: nenhuma tomada errada no bruto. As REPETIÇÕES SUSPEITAS do ads-literal (14,65-19,35 'o problema ... o problema', 41,00-47,25 'forma que ... uma forma que', 59,10-60,78 'Existe em pó, existe em casca') são frases paralelas da própria copy; ela só acrescentou um 'existe'. Ficaram.",
+  "Transcrição: o Whisper adiantava tudo cerca de 0,3 s (mediana). Os tempos de todas as palavras vêm do alinhamento forçado MMS_FA (out/v1212-ad07-alinhar.py + aplicar-alinhado.py); o original está em transcricao-antes-encaixe.json = transcricao-orig.json. O 'um' de 'Compro um Mounjar' (fora da copy; o Whisper do bruto e o do final ouvem, o whisper-janela não) ficou, em 1,24-1,35 s.",
+  "Produto: ela mostra o pote do Mounjar Natural de ~78 s até o fim (out/v1212-ad07-folha.jpg), então não entra B-roll (regra 4).",
+  "Roupa: o gancho (0,9-6,2 s) foi gravado com blusa verde (roupa normal) e o resto de jaleco, como pede o roteiro. A troca de clipe da criadora em 6,4 s cai no corte da pausa 6,18-6,75.",
+  "Sem headline: a seção do AD 07 no roteiro (entrada/lote1612/rot/v.md) e a ficha não têm linha 'Headline'. Nada foi inventado.",
+  "Bordas de corte medidas (out/v1212-ad07-bordas.py, buracos.py, perfil.py; >4,5 kHz e 150-1500 Hz em blocos de 10-20 ms). manter para não comer o /s/ ou /f/ do começo da palavra: 'forma' 25,3, 'Só' 39,93, 'Sem' 69,22, 'São' 91,86, 'Se' 107,21; e o fim fraco de 'muito.' 94,65-94,75.",
+  "rosto.json: queixo 1902 em 110,25 s (a mão com os óculos) jogava a legenda para pos(540,1700). Troquei pela mediana dos vizinhos (937); o original está em rosto-orig.json.",
+  "Sincronia: out/v1212-ad07-sinc.py compara cada retomada de voz do final com a legenda, 28 retomadas. As 2 diferenças acima de 0,15 s são oclusões internas ('prá-ti-CA', 'bas-TAN-te') medidas no bruto. A legenda está certa: 'Ao' 73,99 com a voz em 73,96; 'bastante' 103,14 com a voz em 103,16.",
+  "Portão APROVADO com 3 avisos conferidos. (1) inicio: o 1º trecho começa em 0,917 s e a voz de 'Compro' em 0,96 s (energia), ataque inteiro. (2) audio-buraco 4,73/63,9/88,11 s: são pausas de ar ambiente (corte de troca de clipe 6,18-6,75; 'prática.|Ao'; 'gosma.|É só'), sem zeros digitais no final. (3) legenda-relampago 'QUE ELA É' 0,24 s: grupo automático curto, fala rápida.",
+  "Grafia automática: 'Por quê?' virou 'porque?' na legenda (casa com o 'porque' da copy); 'muita atenção' virou 'muito a atenção'.",
+  "Música: produto físico (cápsulas), então não há trilha no criativo (regra 13). O roteiro e a ref não pedem música; _musica = 'Espresso - Sabrina Carpenter', a mesma dos outros ADs do lote, e só vai no nome do arquivo."
+ ],
  "_pendenciasUsuario": []
 }

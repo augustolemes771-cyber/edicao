@@ -1,7 +1,76 @@
-{"voz": "pt-BR-FranciscaNeural", "ganho_db": 0.8,
- "_nota": "16/12: refeito SEM repetir quadro (regra 15/12: nada de vai e volta). A Lívia não gravou clipe calado para o gancho nem pausas para os nomes: entram pausas caladas dela (boca fechada, bruto-orig, s) que o corte de pausas tira do lugar original; cada quadro aparece uma vez só, sempre para a frente, corte seco. Gancho: 37,60-38,967 + 68,50-69,70 + 60,20-61,333 e depois o bruto desde 0 (boca fechada até 0,43 s).",
- "gancho": {"texto": "3 formas de magnésio que toda mulher de mais de 30 precisa conhecer antes de ir à farmácia.", "rate": "+35%", "lead": 0.04,
-            "clipes": [[37.6, 38.966667], [68.5, 69.7], [60.2, 61.333333]], "calar_inicio": 0.93},
- "itens": [{"texto": "Magnésio Quelato.", "rate": "+45%", "calar": [2.60, 2.97], "corte": 2.766667, "insercoes": [[88.833333, 89.2], [55.133333, 55.366667]]},
-           {"texto": "Magnésio Treonato.", "rate": "+45%", "calar": [14.14, 14.69], "corte": 14.4, "insercoes": [[46.466667, 46.866667]]},
-           {"texto": "Magnésio Dimalato.", "rate": "+45%", "calar": [20.26, 20.55], "corte": 20.4, "insercoes": [[76.1, 77.0]]}]}
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "ganho_db": 0.8,
+ "_nota": "16/12: refeito SEM repetir quadro (regra 15/12: nada de vai e volta). A Lívia não gravou clipe calado para o gancho nem pausas para os nomes: entram pausas caladas dela (boca fechada, bruto-orig, s), cada uma uma vez só, para a frente, corte seco; no lugar original esses quadros saem pelo 'cortar' do plano (conferido com out/li-0812-05-repetidos.py). Gancho: 37,60-38,967 + 68,55-69,70 + 60,20-61,333 e depois o bruto desde 0 (boca fechada até 0,43 s).",
+ "gancho": {
+  "texto": "3 formas de magnésio que toda mulher de mais de 30 precisa conhecer antes de ir à farmácia.",
+  "rate": "+35%",
+  "lead": 0.02,
+  "clipes": [
+   [
+    37.6,
+    38.966667
+   ],
+   [
+    68.55,
+    69.7
+   ],
+   [
+    60.2,
+    61.333333
+   ]
+  ],
+  "calar_inicio": 0.93
+ },
+ "itens": [
+  {
+   "texto": "Magnésio Quelato.",
+   "rate": "+45%",
+   "calar": [
+    2.6,
+    2.97
+   ],
+   "corte": 2.766667,
+   "insercoes": [
+    [
+     88.833333,
+     89.2
+    ],
+    [
+     55.166667,
+     55.366667
+    ]
+   ]
+  },
+  {
+   "texto": "Magnésio Treonato.",
+   "rate": "+45%",
+   "calar": [
+    14.14,
+    14.69
+   ],
+   "corte": 14.4,
+   "insercoes": [
+    [
+     46.466667,
+     46.866667
+    ]
+   ]
+  },
+  {
+   "texto": "Magnésio Dimalato.",
+   "rate": "+45%",
+   "calar": [
+    20.26,
+    20.55
+   ],
+   "corte": 20.4,
+   "insercoes": [
+    [
+     76.1,
+     77.0
+    ]
+   ]
+  }
+ ]
+}
