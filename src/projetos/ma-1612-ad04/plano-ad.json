@@ -12,7 +12,8 @@
   "Legenda azul: o montar-ads não tem estilo de marcação azul; out/ma-1612-ad04-montar-azul.py executa o scripts/montar-ads.py sem alterá-lo, trocando só a cor da caixa VermCaixa (vermelho -> azul RGB 24,96,198 da captura) e a fonte Anton -> Arial Black (captura usa sans pesada larga). A conferência (conferir-ad) lê o .ass igual ao estilo 'vermelho'.",
   "Roupa: ela está de blazer cinza claro o vídeo todo (o roteiro pedia jaleco 'veja a ref'): material gravado, não é coisa de edição.",
   "piii: tom de 1 kHz gerado (public/projetos/ma-1612-ad04/piii.wav, 1,08 s) no lugar de 'perigosa' medida pela energia (ataque 3,40, /s/ 4,26-4,30, 'a' até 4,44).",
-  "semGrafia: a correção automática de grafia pela copy trocava 'muita atenção' (falado) por 'muito a atenção' (palavra 'a' que ela não fala); legenda segue a fala (regra 16/12). Sem ela, 'porta comprimidos' fica em duas palavras, como falado."
+  "semGrafia: a correção automática de grafia pela copy trocava 'muita atenção' (falado) por 'muito a atenção' (palavra 'a' que ela não fala); legenda segue a fala (regra 16/12). Sem ela, 'porta comprimidos' fica em duas palavras, como falado.",
+  "Bordas dos cortes de pausa medidas (out/ma-1612-ad04-buracos.py e -sibilantes.py, regra 14/12): manter no fim de 'perigosa' (4,30-4,50: o corte de 0,10 s encurtava o trecho bipado e o piii invadia 'hoje'), no /s/ final de 'baratas' (54,20-54,50), no /k/ de 'que' em 'separado que vai' (93,46-93,62) e no ataque de 'bem' (143,80-143,95). 'amigas' (/s/ até 75,42, trecho até 75,45) ok."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
@@ -32,7 +33,24 @@
    155.35
   ]
  ],
- "manter": [],
+ "manter": [
+  [
+   4.3,
+   4.5
+  ],
+  [
+   54.2,
+   54.5
+  ],
+  [
+   93.46,
+   93.62
+  ],
+  [
+   143.8,
+   143.95
+  ]
+ ],
  "mudosBruto": [
   [
    3.38,
