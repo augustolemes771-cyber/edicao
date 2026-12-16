@@ -1,22 +1,22 @@
 {
  "voz": "pt-BR-FranciscaNeural",
  "ganho_db": 0.8,
- "_nota": "16/12: refeito SEM repetir quadro (regra 15/12: nada de vai e volta). A Lívia não gravou clipe calado para o gancho nem pausas para os nomes: entram pausas caladas dela (boca fechada, bruto-orig, s), cada uma uma vez só, para a frente, corte seco; no lugar original esses quadros saem pelo 'cortar' do plano (conferido com out/li-0812-05-repetidos.py). Gancho: 37,60-38,967 + 68,55-69,70 + 60,20-61,333 e depois o bruto desde 0 (boca fechada até 0,43 s).",
+ "_nota": "16/12: refeito SEM repetir quadro (regra 15/12: nada de vai e volta). A Lívia não gravou clipe calado para o gancho nem pausas para os nomes: entram pausas caladas dela (boca fechada, bruto-orig, s), cada uma uma vez só, para a frente, corte seco. O início de cada clipe fica depois da sobra que o corte de pausas mantém no lugar original (0,14 s depois da voz), e o rabo do fim para antes do clipe 88,633 (cortar no plano): nenhum quadro aparece duas vezes no final (out/li-0812-05-repetidos.py). Gancho (+45%): 37,70-38,967 + 68,65-69,70 + 60,267-61,333 e depois o bruto desde 0 (boca fechada até 0,43 s). Nomes +45%.",
  "gancho": {
   "texto": "3 formas de magnésio que toda mulher de mais de 30 precisa conhecer antes de ir à farmácia.",
-  "rate": "+35%",
+  "rate": "+45%",
   "lead": 0.02,
   "clipes": [
    [
-    37.6,
+    37.7,
     38.966667
    ],
    [
-    68.55,
+    68.65,
     69.7
    ],
    [
-    60.2,
+    60.266667,
     61.333333
    ]
   ],
@@ -33,12 +33,8 @@
    "corte": 2.766667,
    "insercoes": [
     [
-     88.833333,
+     88.633333,
      89.2
-    ],
-    [
-     55.166667,
-     55.366667
     ]
    ]
   },
@@ -52,8 +48,12 @@
    "corte": 14.4,
    "insercoes": [
     [
-     46.466667,
+     46.566667,
      46.866667
+    ],
+    [
+     55.25,
+     55.366667
     ]
    ]
   },
@@ -67,7 +67,7 @@
    "corte": 20.4,
    "insercoes": [
     [
-     76.1,
+     76.2,
      77.0
     ]
    ]
