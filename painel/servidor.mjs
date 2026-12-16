@@ -686,6 +686,11 @@ const enviar = (res, f, faixa, dono) => {
 	res.on('close', () => s.destroy());
 	s.pipe(res);
 };
+// Reedição de um vídeo só, pedida na tela de revisão: vai para a conversa das criadoras (a mesma dos botões do painel).
+const PROJ_CRIADORAS = 'videos-criadoras';
+const arqReedicoes = path.join(estado, 'reedicoes.json');
+const inicioPainel = Date.now();
+const pedidoReeditar = (rel) => `Reedite SÓ este vídeo, sem mexer em nenhum outro: pasta "${rel}" dentro de CONTAS A POSTAR(ttk) (DESTINO em scripts/entrega.py). Leia inteiro o "o que refazer.txt" da pasta e corrija tudo o que ele pede; onde ele fugir do roteiro, vale o que está nele. Siga a regra Reeditados da seção Entrega de regras-lote.md: passe no verificador, entregue em reeditados com o nome da pasta, levando junto o "o que refazer.txt" e o "por que aconteceu.txt" (complete este com o que foi feito), e só depois de conferir a entrega apague a pasta de reeditar. Se o erro puder se repetir em outros vídeos, registre a regra com scripts/aprendizado.py; se for exceção só deste vídeo, não registre. Vá até o fim sem me perguntar e termine com uma linha dizendo o que foi corrigido.`;
 const comVideoSolto = async (id, fn) => {
 	mexendo.add(id);
 	try {
@@ -801,7 +806,22 @@ createServer(async (req, res) => {
 		// Revisão dos ADs das criadoras (revisar.html): lista, vídeo, roteiro simplificado, aprovar e reprovar.
 		if (p.startsWith('/api/revisar')) {
 			try {
-				if (p === '/api/revisar/lista') return json(res, {itens: revisao.listar()});
+				if (p === '/api/revisar/lista') {
+					const r = lerJson(arqReedicoes, {}), itens = revisao.listar();
+					// "rodando" só vale se a conversa que recebeu o pedido continua aberta (fechar o painel encerra o Claude).
+					for (const i of itens) if (i.estado === 'reeditar' && r[i.id]) i.reedicao = {em: r[i.id].em, rodando: r[i.id].painel === inicioPainel && terminal.ativo(PROJ_CRIADORAS)};
+					return json(res, {itens});
+				}
+				if (p === '/api/revisar/reeditar' && req.method === 'POST') {
+					const c = await corpo(req);
+					if (!/\/videos prontos\/reeditar\/[^/]+$/i.test(String(c.id))) return json(res, {erro: 'Esse vídeo não está em reeditar. Atualize a lista.'}, 400);
+					const {para} = await comVideoSolto(c.id, () => revisao.reprovar(c)); // grava o texto em "o que refazer.txt"
+					await terminal.pedir(PROJ_CRIADORAS, pedidoReeditar(para));
+					const r = lerJson(arqReedicoes, {});
+					r[para] = {em: Date.now(), painel: inicioPainel};
+					writeFileSync(arqReedicoes, JSON.stringify(r, null, 1));
+					return json(res, {ok: true, para});
+				}
 				if (p === '/api/revisar/video') {
 					const id = url.searchParams.get('id');
 					if (mexendo.has(id)) return json(res, {erro: 'Este vídeo está sendo movido.'}, 409);

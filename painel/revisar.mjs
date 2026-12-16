@@ -584,6 +584,8 @@ export const criarRevisar = ({raiz}) => {
 	};
 	const aprovar = ({id}) => {
 		const v = pastaDoVideo(id);
+		// Em reeditar só existem Reeditar e Cancelar (16/12): aprovar dali tirava o vídeo da fila sem querer.
+		if (path.relative(v.base, v.f).split(path.sep)[2].toLowerCase() === 'reeditar') throw erro('Este vídeo está em reeditar: use Reeditar ou Cancelar.', 400);
 		if (v.solto) { const para = empastar(v, path.join(v.criadora, 'aprovados')); return {ok: true, para: path.relative(v.base, para).split(path.sep).join('/')}; }
 		const para = livre(path.join(v.criadora, 'aprovados', v.nome));
 		mover(v.f, para);

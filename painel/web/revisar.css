@@ -87,3 +87,6 @@
 .cancelar .plano ul{margin:4px 0;padding-left:18px}
 .cancelar .atencao{color:var(--alerta)}
 .cancelar .botoes{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+#botoesDecidir .btn[hidden]{display:none}
+.reprovar.reeditar{border-color:var(--linha-2)}
+.reprovar[hidden],.decidir .botoes[hidden]{display:none}

@@ -27,6 +27,8 @@ const observacao = (i) => {
 		: p.ate ? `antes de ${dataHora(p.ate)}` : 'data não registrada';
 	return [`Na pasta a editar: ${i.editado}`, `Original já editado: ${i.nomeOriginal || 'não achei a cópia'}`, `Vídeo pronto: ${i.nomePronto || 'não está mais no Drive'}`, `Enviado para editar: ${dataHora(i.enviado)}`, `Postado: ${saiu}`];
 };
+const textoReedicao = (i) => (!i.reedicao ? '' : i.reedicao.rodando ? `Reedição pedida em ${dataHora(i.reedicao.em)}. Acompanhe na conversa do painel.` : `A reedição pedida em ${dataHora(i.reedicao.em)} foi interrompida (o painel fechou). Clique em Reeditar de novo.`);
+const notaDe = (it) => (!it.nota ? '' : naOrigem(it) ? [it.nota, ...observacao(it)].join('\n') : [`Pedido de reedição: ${it.nota}`, textoReedicao(it)].filter(Boolean).join('\n'));
 const soConsulta = (i) => i.estado === 'postado' || naOrigem(i);
 const S = {itens: [], filtro: 'todos', criadora: '', atual: null, verOriginal: lembrar('original') === '1', verRoteiro: lembrar('roteiro') === '1'};
 const video = (it, arq) => `/api/revisar/video?id=${enc(it.id)}&arq=${enc(arq)}&t=${enc(T)}`;
@@ -44,7 +46,7 @@ const desenharLista = () => {
 		b.setAttribute('aria-selected', String(f === S.filtro));
 	}
 	$('#lista').innerHTML = vs.length
-		? vs.map((i) => `<li data-id="${esc(i.id)}" aria-current="${S.atual?.id === i.id}"><b>${esc(i.nome)}</b><span><i class="selo ${i.estado}">${NOMES[i.estado]}</i>${esc(i.criadora)}</span>${i.estado === 'duplicado' ? observacao(i).map((o) => `<em class="obs">${esc(o)}</em>`).join('') : i.nota ? `<em title="${esc(i.nota)}">${esc(i.nota)}</em>` : ''}</li>`).join('')
+		? vs.map((i) => `<li data-id="${esc(i.id)}" aria-current="${S.atual?.id === i.id}"><b>${esc(i.nome)}</b><span><i class="selo ${i.estado}">${NOMES[i.estado]}</i>${esc(i.criadora)}</span>${i.estado === 'duplicado' ? observacao(i).map((o) => `<em class="obs">${esc(o)}</em>`).join('') : i.reedicao ? `<em class="obs">${esc(textoReedicao(i))}</em>` : i.nota ? `<em title="${esc(i.nota)}">${esc(i.nota)}</em>` : ''}</li>`).join('')
 		: '<li class="carregando">Nenhum vídeo aqui.</li>';
 	const conta = (e) => S.itens.filter((i) => i.estado === e).length;
 	const post = conta('postado'), novos = conta('pendente'), re = conta('reeditar'), dup = conta('duplicado'), rev = S.itens.length - post - novos - dup;
@@ -77,13 +79,15 @@ const abrir = (it) => {
 	$('#sub').textContent = `${it.criadora} · ${NOMES[it.estado]}${it.solto ? ' · arquivo solto em reeditar (ganha a pasta certa ao aprovar ou reprovar)' : ''}${it.estado === 'postado' ? (it.onde ? ` em ${it.onde}` : ' · não está mais no Drive') : ''}${it.estado === 'pendente' ? ` · esperando edição em ${it.onde}` : it.estado === 'duplicado' ? ` · ainda na pasta a editar: ${it.onde}` : it.originais.length ? '' : ' · sem original'}`;
 	$('#decidir').hidden = soConsulta(it);
 	$('#decidirDup').hidden = it.estado !== 'duplicado';
-	$('#cancelarVideo').hidden = it.estado !== 'reeditar';
+	const re = it.estado === 'reeditar'; // em reeditar só há dois botões: cancelar e reeditar
+	$('#cancelarVideo').hidden = !re; $('#reeditar').hidden = !re;
+	$('#aprovar').hidden = re; $('#reprovar').hidden = re;
 	$('#rotOriginal').textContent = it.estado === 'duplicado' ? 'Já editado' : 'Original';
 	$('#semOriginal').textContent = it.estado === 'duplicado' ? 'Não achei a cópia do original que foi editado.' : 'Esta pasta não tem o vídeo original.';
 	$('#verOriginal').hidden = naOrigem(it);
 	$('#rotEditado').textContent = it.estado === 'pendente' ? 'Gravação (ainda sem edição)' : it.estado === 'duplicado' ? `Na pasta a editar: ${it.editado}` : 'Editado';
 	$('#nota').hidden = !it.nota;
-	$('#nota').textContent = it.nota ? (naOrigem(it) ? [it.nota, ...observacao(it)].join('\n') : `Pedido de reedição: ${it.nota}`) : ''; mostrarMotivo(it);
+	$('#nota').textContent = notaDe(it); mostrarMotivo(it);
 	const ve = $('#vEditado');
 	if (it.editado) ve.src = video(it, it.editado);
 	else { ve.removeAttribute('src'); ve.load(); }
@@ -224,13 +228,40 @@ $('#cxConfirmar').onclick = async () => {
 	} catch (e) { toast(e.message); $('#cxPlano').innerHTML = `<span class="atencao">${esc(e.message)}</span>`; if (S.atual?.id === it.id) $('#vEditado').src = video(it, it.editado); }
 	finally { CX.ocupado = false; for (const b of bs) b.disabled = false; $('#cxConfirmar').textContent = 'Cancelar vídeo e tirar das pastas'; }
 };
+const modoTexto = (re) => {
+	$('#caixaReprovar').classList.toggle('reeditar', re);
+	$('#rotTexto').textContent = re ? 'Instrução da reedição: mantenha como está ou altere' : 'O que precisa ser refeito?';
+	$('#dicaTexto').textContent = re ? 'É o que o Claude vai seguir. Ao clicar em Reeditar agora, a edição começa.' : 'Enter pula linha. O pedido vai inteiro para o arquivo “o que refazer.txt” na pasta do vídeo.';
+	$('#mandar').textContent = re ? 'Reeditar agora' : 'Mandar para reeditar';
+	$('#mandar').className = `btn ${re ? 'aprovar' : 'perigo'}`;
+	$('#cancelar').textContent = re ? 'Voltar' : 'Cancelar';
+};
+$('#reeditar').onclick = () => {
+	const it = S.atual;
+	if (it?.estado !== 'reeditar') return;
+	if (it.reedicao?.rodando && !confirm('Este vídeo já foi mandado para reedição. Mandar de novo?')) return;
+	modoTexto(true);
+	$('#texto').value = it.nota || '';
+	$('#caixaReprovar').hidden = false; $('#botoesDecidir').hidden = true; $('#texto').focus();
+};
+const reeditarAgora = async (it, texto) => {
+	travar(true); $('#mandar').textContent = 'Mandando para o Claude…';
+	try {
+		for (const v of [$('#vEditado'), $('#vOriginal')]) v.pause();
+		const r = await api('/api/revisar/reeditar', {id: it.id, texto});
+		toast(`Reedição de ${it.nome} pedida. Quando ficar pronto, ele aparece em Reeditados.`);
+		if (S.atual?.id === it.id) { fecharReprovar(); S.atual = {...it, id: r.para}; }
+		await carregar();
+	} catch (e) { toast(e.message); $('#mandar').textContent = 'Reeditar agora'; } finally { travar(false); }
+};
 const fecharReprovar = () => { $('#caixaReprovar').hidden = true; $('#botoesDecidir').hidden = false; $('#texto').value = ''; };
-$('#reprovar').onclick = () => { $('#caixaReprovar').hidden = false; $('#botoesDecidir').hidden = true; $('#texto').focus(); };
+$('#reprovar').onclick = () => { modoTexto(false); $('#caixaReprovar').hidden = false; $('#botoesDecidir').hidden = true; $('#texto').focus(); };
 $('#cancelar').onclick = fecharReprovar;
 $('#mandar').onclick = async () => {
 	const it = S.atual;
 	const texto = $('#texto').value.trim();
 	if (texto.length < 3) { $('#texto').focus(); toast('Escreva o que precisa ser refeito.'); return; }
+	if (it.estado === 'reeditar') return reeditarAgora(it, texto);
 	travar(true);
 	try {
 		$('#vEditado').pause(); $('#vOriginal').pause();
@@ -277,7 +308,7 @@ const carregar = async (saiu) => {
 		// Continua lá: só troca os dados (pedido, originais) sem reiniciar o vídeo que está tocando.
 		S.atual = mesmo;
 		$('#nota').hidden = !mesmo.nota;
-		$('#nota').textContent = mesmo.nota ? (naOrigem(mesmo) ? [mesmo.nota, ...observacao(mesmo)].join('\n') : `Pedido de reedição: ${mesmo.nota}`) : ''; mostrarMotivo(mesmo);
+		$('#nota').textContent = notaDe(mesmo); mostrarMotivo(mesmo);
 		desenharLista();
 	} else if (!$('#caixaReprovar').hidden && $('#texto').value.trim()) {
 		desenharLista(); // está escrevendo o pedido: não troca de vídeo no meio

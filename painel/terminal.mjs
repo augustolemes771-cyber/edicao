@@ -26,13 +26,14 @@ export const criarTerminal = ({raiz, nomeValido, hostsOk, tokenOk, cookieOk}) =>
 			cwd: raiz,
 			env: {...process.env, TERM: 'xterm-256color', COLORTERM: 'truecolor', BASH_DEFAULT_TIMEOUT_MS: '1800000', BASH_MAX_TIMEOUT_MS: '3600000'},
 		});
-		const s = {proc, tela: '', clientes: new Set()};
+		const s = {proc, tela: '', clientes: new Set(), ultimo: Date.now()};
 		const enviar = (o) => {
 			const txt = JSON.stringify(o);
 			for (const c of s.clientes) if (c.readyState === 1) c.send(txt);
 		};
 		proc.onData((d) => {
 			s.tela = (s.tela + d).slice(-LIMITE_TELA);
+			s.ultimo = Date.now();
 			enviar({t: 'o', d});
 		});
 		proc.onExit(({exitCode}) => {
@@ -87,6 +88,25 @@ export const criarTerminal = ({raiz, nomeValido, hostsOk, tokenOk, cookieOk}) =>
 		});
 	};
 
+	// Manda um pedido para a conversa do vídeo, abrindo o Claude Code se preciso (botão Reeditar da tela de revisão). O texto entra digitado no
+	// terminal, nunca na linha de comando. Se o Claude estiver trabalhando, o próprio Claude Code põe o pedido na fila.
+	const espera = (ms) => new Promise((r) => setTimeout(r, ms));
+	const pedir = async (projeto, texto) => {
+		let s = sessoes.get(projeto);
+		if (!s) {
+			s = abrir(projeto, 120, 35);
+			// Pronto = já desenhou a tela e ficou quieto; se ele não aquietar em 60 s, manda assim mesmo (entra na fila).
+			for (let i = 0; i < 120 && sessoes.get(projeto) === s; i++) { await espera(500); if (i > 12 && s.tela.length > 500 && Date.now() - s.ultimo > 2500) break; }
+		}
+		if (sessoes.get(projeto) !== s) throw Object.assign(new Error('O Claude Code não abriu. Abra o painel, confira a conversa e tente de novo.'), {codigo: 500});
+		// O Enter do pedido não pode responder sozinho uma pergunta que está esperando o usuário.
+		const fim = s.tela.slice(-4000).replace(/\x1b\[[0-9;?]*[ -/]*[@-~]/g, ' ').replace(/\s+/g, '');
+		if (/Doyouwant|Esctocancel/i.test(fim)) throw Object.assign(new Error('O Claude está esperando uma resposta sua na conversa do painel. Responda lá e clique em Reeditar de novo.'), {codigo: 409});
+		s.proc.write(texto.replace(/[\x00-\x1f\x7f\s]+/g, ' ').trim());
+		await espera(700);
+		s.proc.write('\r');
+	};
+
 	const encerrar = (projeto) => {
 		const s = sessoes.get(projeto);
 		if (!s) return false;
@@ -98,5 +118,5 @@ export const criarTerminal = ({raiz, nomeValido, hostsOk, tokenOk, cookieOk}) =>
 	const encerrarTodos = () => [...sessoes.keys()].forEach(encerrar);
 	process.on('exit', encerrarTodos);
 
-	return {aoUpgrade, encerrar, ativo: (projeto) => sessoes.has(projeto)};
+	return {aoUpgrade, pedir, encerrar, ativo: (projeto) => sessoes.has(projeto)};
 };

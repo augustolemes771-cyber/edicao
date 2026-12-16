@@ -72,9 +72,9 @@
 			</div>
 			<div class="decidir" id="decidir">
 				<div class="reprovar" id="caixaReprovar" hidden>
-					<label for="texto">O que precisa ser refeito?</label>
+					<label for="texto" id="rotTexto">O que precisa ser refeito?</label>
 					<textarea id="texto" rows="5" placeholder="Escreva tudo o que precisa mudar, sem limite. Ex.: headline cortada no fim; foto em cima do rosto aos 8 s; B-roll entrou antes da fala do produto."></textarea>
-					<small>Enter pula linha. O pedido vai inteiro para o arquivo “o que refazer.txt” na pasta do vídeo.</small>
+					<small id="dicaTexto">Enter pula linha. O pedido vai inteiro para o arquivo “o que refazer.txt” na pasta do vídeo.</small>
 					<div class="botoes">
 						<button class="btn fantasma" id="cancelar">Cancelar</button>
 						<button class="btn perigo" id="mandar">Mandar para reeditar</button>
@@ -84,6 +84,7 @@
 					<button class="btn perigo-contorno grande" id="cancelarVideo" hidden title="A criadora vai gravar de novo: o vídeo sai das pastas e não é mais editado">Cancelar vídeo e avisar criadora</button>
 					<button class="btn perigo-contorno grande" id="reprovar">Reprovar</button>
 					<button class="btn aprovar grande" id="aprovar">Aprovar</button>
+					<button class="btn aprovar grande" id="reeditar" hidden title="Abre a instrução para conferir e começa a reedição">Reeditar</button>
 				</div>
 			</div>
 		</div>
