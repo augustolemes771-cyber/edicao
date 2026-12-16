@@ -18,14 +18,14 @@
   ],
   [
    19.06,
-   20.16
+   20.19
   ],
   [
-   21.62,
-   21.82
+   21.65,
+   21.85
   ],
   [
-   27.7,
+   27.75,
    28.83
   ],
   [
@@ -36,7 +36,7 @@
  "_avisos": [
   "REFEITO em 16/12 (lote1612) por causa da regra de 15/12 (vai e volta reprovado pelo usuário em li-0812-01/02): a versão de 15/12 alongava as pausas dos nomes IA com vai e volta. Agora bruto.mov = trechos só para a frente, sem quadro repetido (out/li-0812-06-ia2.py, src/projetos/li-0812-06/ia.json); a versão antiga ficou em public/projetos/li-0812-06/bruto-1512-vaivem.mov e src/projetos/li-0812-06/v1512/.",
   "Gancho IA (0,12-4,04 s do bruto novo) sobre 4 pausas caladas da própria Lívia no bruto-orig do AD li-0812-05 (37,70-39,07 / 60,33-61,70 / 76,20-77,10 / 68,63-69,30 s; voz < -15 dB e boca fechada nos quadros; mesma camisa, óculos, cabelo preso e cenário; ali ela está sem o fone de ouvido branco). Ela só deixou ~0,45 s calada antes do 'Opa' (boca já abre em 0,55 s).",
-  "Nomes IA: cada um na pausa dela antes do 'Nota N' + miolos calados de pausas do próprio bruto que o corte de pausas tira do final (Psyllium: 0,00-0,33 + pausa 2,23-2,53; Magnésio: 7,57-7,77 + 11,30-11,47 + pausa 15,17-15,60; L-glutamina: 17,00-17,13 + pausa 23,23-24,13; s do bruto-orig). Corte seco (jump cut), só para a frente. Voz IA dos nomes com rate +5/+10/+12% para caber sem esticar a imagem.",
+  "Nomes IA: cada um na pausa dela antes do 'Nota N' + miolos calados de pausas do próprio bruto que o corte de pausas tira do final (Psyllium: 0,00-0,33 + pausa 2,23-2,53; Magnésio: 0,33-0,47 + 7,63-7,77 + 11,33-11,47 + pausa 15,17-15,60; L-glutamina: 17,00-17,10 + pausa 23,23-24,13; s do bruto-orig). Corte seco (jump cut), só para a frente. Voz IA dos nomes com rate +5/+10/+12% para caber sem esticar a imagem.",
   "Ganho: gancho +1,9 dB, nomes 0 dB (mesmos valores de 15/12; conferido no final com ebur128).",
   "REPETIÇÃO SUSPEITA 'um pote de fibra, um pote de magnésio, um pote de' e 'aqui embaixo ... aqui embaixo' = frases da copy, não tomadas: nada cortado.",
   "transcricao.json = a de 15/12 (Whisper + alinhamento forçado MMS_FA) levada para o bruto novo pelo mapa do ia-bruto.json (out/li-0812-06-remapear.py); 'Aqui, ó' inserido em 15/12 (falado e omitido pelo Whisper).",
