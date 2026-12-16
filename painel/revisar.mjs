@@ -20,7 +20,7 @@
 // tamanho igual ao out/<p>-final.mp4 deste PC (a entrega copia byte a byte); o original vem da cópia local do projeto
 // (public/projetos/<p>/bruto-orig.mov ou bruto.mov) e, ao aprovar/reprovar, o vídeo ganha a pasta <nome>/ certa.
 import {open as abrirArq} from 'node:fs/promises';
-import {closeSync, rmdirSync, rmSync, unlinkSync, copyFileSync, openSync, readSync, existsSync, readFileSync, readdirSync, renameSync, statSync, mkdirSync, writeFileSync} from 'node:fs';
+import {closeSync, rmdirSync, unlinkSync, copyFileSync, openSync, readSync, existsSync, readFileSync, readdirSync, renameSync, statSync, mkdirSync, writeFileSync} from 'node:fs';
 import path from 'node:path';
 
 const VIDEO = /\.(mp4|mov|m4v|webm)$/i;
@@ -414,6 +414,16 @@ export const criarRevisar = ({raiz}) => {
 			roteiro: t.slice(Math.max(ini, 0), fim > 0 ? fim : undefined).replace(/\]\(https?:[^)]*\)/g, ']'),
 		};
 	};
+	// Apaga de verdade: no Windows, arquivo aberto por alguém fica "marcado para apagar" e só some quando soltarem.
+	const apagarArq = async (f) => {
+		let cod = 'preso';
+		for (let i = 0; i < 16; i++) {
+			try { unlinkSync(f); } catch (e) { if (e.code === 'ENOENT') return null; cod = e.code ?? e.message; }
+			await new Promise((r) => setTimeout(r, i ? 500 : 50));
+			try { statSync(f); } catch (e) { if (e.code === 'ENOENT') return null; }
+		}
+		return cod;
+	};
 	const cancelar = async ({id, texto}) => {
 		const c = paraCancelar(id);
 		const t = String(texto ?? '').replace(/\r\n?/g, '\n').trim().slice(0, 20000);
@@ -436,12 +446,26 @@ export const criarRevisar = ({raiz}) => {
 			renameSync(`${arqCancelados}.tmp`, arqCancelados);
 		};
 		// Primeiro sai de reeditar; se o Drive recusar, nada foi registrado e o vídeo continua na lista.
-		try { rmSync(c.v.f, {recursive: !c.v.solto, maxRetries: 8, retryDelay: 400}); } catch (e) { throw erro(`O Drive não deixou tirar o vídeo de reeditar (${e.code ?? e.message}). Nada foi cancelado; tente de novo.`, 500); }
-		reg.removidos.push(path.relative(c.v.base, c.v.f).split(path.sep).join('/'));
-		gravar();
+		// O editado vai primeiro: é o que costuma estar aberto num player. Se ele não sair, para antes de tocar no resto.
+		const relD = (f) => path.relative(c.v.base, f).split(path.sep).join('/');
+		const principal = c.v.solto ? c.v.f : path.join(c.v.f, c.it.editado);
+		const cod = await apagarArq(principal);
+		if (cod) throw erro(`O vídeo está aberto em outro programa e o Drive não deixou tirar (${cod}). O cancelamento não foi feito: feche o vídeo onde estiver aberto e tente de novo.`, 409);
+		gravar(); // daqui em diante está cancelado, mesmo que sobre algum arquivo
 		const falhou = diferentes.map((a) => a.rel);
+		if (!c.v.solto) {
+			const varrer = async (d) => {
+				let nomes = [];
+				try { nomes = readdirSync(d); } catch { return; }
+				for (const n of nomes) { const f = path.join(d, n); if (ehDir(f)) await varrer(f); else if (await apagarArq(f)) falhou.push(relD(f)); }
+				for (let i = 0; i < 10; i++) { try { rmdirSync(d); return; } catch (e) { if (e.code === 'ENOENT') return; } await new Promise((r) => setTimeout(r, 400)); }
+			};
+			await varrer(c.v.f);
+		}
+		reg.removidos.push(relD(c.v.f));
 		for (const a of tirar) {
-			try { unlinkSync(a.f); reg.removidos.push(`origem: ${a.rel}`); limparVazias(a.f, a.raizCriadora); } catch { falhou.push(a.rel); }
+			if (await apagarArq(a.f)) falhou.push(a.rel);
+			else { reg.removidos.push(`origem: ${a.rel}`); limparVazias(a.f, a.raizCriadora); }
 		}
 		const p = lerPedidos();
 		if (p[chavePedido(c.it.criadora, c.v.nome)]) { delete p[chavePedido(c.it.criadora, c.v.nome)]; try { writeFileSync(arqPedidos, JSON.stringify(p, null, 1), 'utf8'); } catch {} }

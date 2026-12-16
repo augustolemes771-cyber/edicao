@@ -218,7 +218,7 @@ $('#cxConfirmar').onclick = async () => {
 		$('#cxTitulo').textContent = `${it.nome} foi cancelado`;
 		$('#cxSub').textContent = copiou ? 'O texto já está copiado: é só colar na conversa com o supervisor.' : 'Copie o texto e mande para o supervisor.';
 		$('#cxObsBloco').hidden = true; $('#cxConfirmar').hidden = true; $('#cxVoltar').textContent = 'Fechar';
-		$('#cxPlano').innerHTML = `<b>Saiu do Drive:</b><ul>${r.removidos.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>${r.ficou.length ? `<span class="atencao">Continua na pasta a editar, tire à mão: ${esc(r.ficou.join(', '))}</span>` : ''}`;
+		$('#cxPlano').innerHTML = `<b>Saiu do Drive:</b><ul>${r.removidos.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>${r.ficou.length ? `<span class="atencao">Não consegui tirar, apague à mão: ${esc(r.ficou.join(', '))}</span>` : ''}`;
 		if (S.atual?.id === it.id) proximo(it.id);
 		carregar();
 	} catch (e) { toast(e.message); $('#cxPlano').innerHTML = `<span class="atencao">${esc(e.message)}</span>`; if (S.atual?.id === it.id) $('#vEditado').src = video(it, it.editado); }

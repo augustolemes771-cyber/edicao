@@ -674,7 +674,27 @@ const esperarPorta = async (porta, ms = 40000) => {
 
 // ---------- HTTP ----------
 const tipos = {'.wav': 'audio/wav', '.woff2': 'font/woff2', '.woff': 'font/woff', '.ttf': 'font/ttf', '.otf': 'font/otf', '.json': 'application/json', '.txt': 'text/plain; charset=utf-8', '.md': 'text/plain; charset=utf-8', '.mkv': 'video/x-matroska', '.ogg': 'audio/ogg', '.flac': 'audio/flac', '.aac': 'audio/aac', '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.mp4': 'video/mp4', '.mov': 'video/quicktime', '.webm': 'video/webm', '.m4v': 'video/mp4', '.mp3': 'audio/mpeg', '.m4a': 'audio/mp4', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.gif': 'image/gif', '.svg': 'image/svg+xml', '.pdf': 'application/pdf'};
-const arquivo = (req, res, f) => {
+// Arquivos que o painel está servindo: pipe() sozinho não fecha o arquivo quando o navegador desiste no meio, e no Drive arquivo aberto não
+// pode ser movido nem apagado (EPERM no cancelamento de 16/12). Fecha ao cair a conexão e, na revisão, antes de mexer no vídeo.
+const abertos = new Map(); // leitura -> id do vídeo na revisão
+const mexendo = new Set(); // vídeos que estão sendo movidos ou apagados agora: não reabrir
+const enviar = (res, f, faixa, dono) => {
+	const s = createReadStream(f, faixa);
+	abertos.set(s, dono);
+	s.on('close', () => abertos.delete(s));
+	s.on('error', () => res.destroy());
+	res.on('close', () => s.destroy());
+	s.pipe(res);
+};
+const comVideoSolto = async (id, fn) => {
+	mexendo.add(id);
+	try {
+		for (const [s, dono] of [...abertos]) if (dono === id) s.destroy();
+		for (let i = 0; i < 20 && [...abertos.values()].includes(id); i++) await new Promise((r) => setTimeout(r, 100));
+		return await fn();
+	} finally { mexendo.delete(id); }
+};
+const arquivo = (req, res, f, dono) => {
 	if (!existsSync(f) || !statSync(f).isFile()) {
 		res.writeHead(404);
 		return res.end();
@@ -690,10 +710,10 @@ const arquivo = (req, res, f) => {
 			return res.end();
 		}
 		res.writeHead(206, {'content-type': tipo, 'content-range': `bytes ${ini}-${fim}/${tam}`, 'accept-ranges': 'bytes', 'content-length': fim - ini + 1});
-		return createReadStream(f, {start: ini, end: fim}).pipe(res);
+		return enviar(res, f, {start: ini, end: fim}, dono);
 	}
 	res.writeHead(200, {'content-type': tipo, 'content-length': tam, 'accept-ranges': 'bytes'});
-	createReadStream(f).pipe(res);
+	enviar(res, f, undefined, dono);
 };
 
 // Player embutido (mesma composição do Studio), recompilado sozinho quando a edição muda.
@@ -782,14 +802,19 @@ createServer(async (req, res) => {
 		if (p.startsWith('/api/revisar')) {
 			try {
 				if (p === '/api/revisar/lista') return json(res, {itens: revisao.listar()});
-				if (p === '/api/revisar/video') return arquivo(req, res, revisao.caminhoVideo(url.searchParams.get('id'), url.searchParams.get('arq')));
+				if (p === '/api/revisar/video') {
+					const id = url.searchParams.get('id');
+					if (mexendo.has(id)) return json(res, {erro: 'Este vídeo está sendo movido.'}, 409);
+					return arquivo(req, res, revisao.caminhoVideo(id, url.searchParams.get('arq')), id);
+				}
+				const mexer = async (fn) => { const c = await corpo(req); return json(res, await comVideoSolto(c.id, () => fn(c))); };
 				if (p === '/api/revisar/roteiro') return json(res, revisao.roteiro({id: url.searchParams.get('id')}));
-				if (p === '/api/revisar/aprovar' && req.method === 'POST') return json(res, revisao.aprovar(await corpo(req)));
-				if (p === '/api/revisar/duplicado' && req.method === 'POST') return json(res, await revisao.decidirDuplicado(await corpo(req)));
+				if (p === '/api/revisar/aprovar' && req.method === 'POST') return await mexer(revisao.aprovar);
+				if (p === '/api/revisar/duplicado' && req.method === 'POST') return await mexer(revisao.decidirDuplicado);
 				if (p === '/api/revisar/cancelar/plano') return json(res, revisao.planoCancelar({id: url.searchParams.get('id')}));
 				if (p === '/api/revisar/cancelar/texto' && req.method === 'POST') { const c = await corpo(req); return json(res, {texto: await gerarAviso({...revisao.materialAviso(c), obs: c.obs})}); }
-				if (p === '/api/revisar/cancelar' && req.method === 'POST') return json(res, await revisao.cancelar(await corpo(req)));
-				if (p === '/api/revisar/reprovar' && req.method === 'POST') return json(res, revisao.reprovar(await corpo(req)));
+				if (p === '/api/revisar/cancelar' && req.method === 'POST') return await mexer(revisao.cancelar);
+				if (p === '/api/revisar/reprovar' && req.method === 'POST') return await mexer(revisao.reprovar);
 			} catch (e) { return json(res, {erro: e.message}, e.codigo ?? 500); }
 			return json(res, {erro: 'Rota desconhecida'}, 404);
 		}
