@@ -9,10 +9,6 @@
   [
    5.83,
    6.32
-  ],
-  [
-   157.59,
-   157.7
   ]
  ],
  "sons": [
@@ -103,7 +99,7 @@
   "Legenda: estilo 'vermelho' = letras brancas com borda preta e a palavra falada numa caixa vermelha, igual à Captura de tela 2026-12-04 114837 (baixada em public/projetos/mc-1312-ad04/). Seta laranja do CTA desde 'Então eu já deixei o link aqui embaixo' (205,10 s do bruto) até o fim. Sem headline (o roteiro do AD 04 não pede).",
   "Música: produto físico, sem trilha no criativo (regra 13); _musica vazio por pedido do usuário (16/12): a música entra na plataforma. O piii é efeito sonoro, não música.",
   "Marca d'água 'Recorded with BIGVU' tapada com retângulo preto sólido no canto de baixo à direita (x=925 y=1785 155x135) o vídeo inteiro, no out/mc-1312-ad04-sobrepor.py (pedido do usuário 16/12).",
-  "Estalo de boca (clique) no bruto em 157,66 s (pico 0,91, 10 ms, banda larga, sem voz: pausa entre 'conhece' fim 157,36 e o /k/ de 'com' 157,92): mudo 157,59-157,70 (o áudio do bruto está ~30 ms adiantado em relação ao tempo do vídeo ali; janela larga, toda dentro da pausa sem voz) (mudosBruto); o verificador ouviu em 128,52 s do final (16/12)."
+  "Estalo de boca (clique) no bruto em 157,61-157,66 s (pico 0,91, sem voz: pausa entre 'conhece' fim 157,36 e o /k/ de 'com' 157,92): mudo feito no out/mc-1312-ad04-sobrepor.py (não no mudosBruto, que corta seco) de 128,462 a 128,555 s do final com rampas de 8 ms nas duas bordas (aeval por amostra); o verificador ouviu o estalo em 128,52 e o tique em 128,475 s do final (16/12)."
  ],
  "_pendenciasUsuario": [
   {
