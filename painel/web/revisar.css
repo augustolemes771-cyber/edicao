@@ -21,6 +21,10 @@
 .motivo{background:var(--card);border:1px solid var(--linha-2);border-radius:var(--r-2);padding:8px 12px;font-size:13px}
 .motivo summary{cursor:pointer;font-weight:500}
 .motivo p{white-space:pre-wrap;max-height:180px;overflow:auto;margin:8px 0 0;color:var(--txt-2)}
+#pOriginal figcaption{display:flex;align-items:center;gap:8px;min-width:0}
+#rotOriginal{flex:none}
+#qualOriginal{flex:0 1 auto;min-width:0;max-width:100%;text-overflow:ellipsis}
+.painel{min-width:0}
 .selo.duplicado{background:#c08bff22;color:#c9a2ff}
 .selo.pendente{background:#5aa9ff22;color:#7dbbff}
 #verOriginal[hidden]{display:none}
@@ -35,7 +39,7 @@
 .rev-topo b{font-size:18px;display:block}
 .alternar{display:flex;gap:8px}
 .alternar .btn[aria-pressed=true]{border-color:var(--cor);background:var(--cor-fundo);color:var(--cor)}
-.nota{white-space:pre-wrap;max-height:120px;overflow:auto;margin:0;background:#f5b5441a;border:1px solid #f5b54455;color:var(--alerta);border-radius:var(--r-2);padding:8px 12px;font-size:13px}
+.nota{white-space:pre-wrap;max-height:190px;overflow:auto;margin:0;background:#f5b5441a;border:1px solid #f5b54455;color:var(--alerta);border-radius:var(--r-2);padding:8px 12px;font-size:13px}
 .paineis{display:flex;gap:14px;flex:1;min-height:0;align-items:stretch}
 .painel{margin:0;flex:1;min-width:0;background:var(--card);border:1px solid var(--linha);border-radius:var(--r-3);padding:10px;display:flex;flex-direction:column;gap:8px}
 .painel figcaption{font-size:12px;color:var(--mudo);display:flex;gap:8px;align-items:center}

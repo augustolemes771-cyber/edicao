@@ -283,15 +283,23 @@ export const criarRevisar = ({raiz}) => {
 					const aprovado = !!feito && dup.aprovados[rel] === tam; // trocou o arquivo (outro tamanho)? a decisão antiga não vale
 					if (aprovado) feito = undefined;
 					const pronto = feito ? prontoDe(feito) : null;
+					// Comparação da tela = gravação x gravação: o original que foi usado na edição (no Drive ou guardado neste PC).
+					const orig = feito ? (postados().copias.get(tam) ?? []).find((c) => existsSync(c)) : null;
+					const extras = {};
+					if (orig) extras.__original__ = orig;
+					if (pronto) extras.__pronto__ = path.join(pronto.dir, pronto.n);
+					const doPC = orig?.startsWith(path.join(raiz, 'public'));
+					const nomeOriginal = !orig ? '' : !doPC ? path.basename(orig) : `${path.basename([...proj].find(([, p]) => p === path.basename(path.dirname(orig)))?.[0] ?? 'gravação')} (cópia guardada neste PC)`;
 					if (feito) aguardando[rel] = tam;
 					const id = `__origem__/${rel}`;
 					itens.push({
-						id, criadora, estado: feito ? 'duplicado' : 'pendente', nome: VIDEO.test(n) ? path.parse(n).name.trim() : n, projeto, editado: n, originais: pronto ? [pronto.n] : [], quando, enviado,
+						id, criadora, estado: feito ? 'duplicado' : 'pendente', nome: VIDEO.test(n) ? path.parse(n).name.trim() : n, projeto, editado: n, originais: Object.keys(extras), quando, enviado,
+						...(feito ? {nomeOriginal, nomePronto: pronto?.n ?? ''} : {}),
 						...(feito ? {postagem: postagem(feito, reg)} : {}),
 						nota: feito ? `Já foi editado. O vídeo pronto está em: ${feito.split('/').slice(0, -1).join(' / ')}${/\/(facebook|postados?)$/i.test(feito.split('/').slice(0, -1).join('/')) ? ` / ${feito.split('/').pop()}` : ''}` : aprovado ? 'Você confirmou que não é duplicado: deve ser editado.' : projeto && ent.has(projeto) ? 'Já existe uma entrega deste vídeo, mas a gravação está de novo na pasta de origem.' : '',
 						onde: rel.split('/').slice(0, -1).join('/'),
 					});
-					arqs.set(id, {f, projeto, originais: pronto ? [pronto.n] : [], editado: n, dir: pronto?.dir ?? null, duplicado: !!feito, rel, tam, raizCriadora: path.join(origem, pasta)});
+					arqs.set(id, {f, projeto, originais: Object.keys(extras), extras, editado: n, dir: null, duplicado: !!feito, rel, tam, raizCriadora: path.join(origem, pasta)});
 				}
 			};
 			andar(path.join(origem, pasta), 1);
@@ -462,7 +470,7 @@ export const criarRevisar = ({raiz}) => {
 	const caminhoVideo = (id, arq) => {
 		const post = acharPostado(id); // só serve o que a própria lista de postados achou
 		if (post) {
-			const f = arq === LOCAL ? originalLocal(post.projeto) : arq === post.editado ? post.f : post.originais.includes(arq) && post.dir ? path.join(post.dir, arq) : null;
+			const f = post.extras?.[arq] ? post.extras[arq] : arq === LOCAL ? originalLocal(post.projeto) : arq === post.editado ? post.f : post.originais.includes(arq) && post.dir ? path.join(post.dir, arq) : null;
 			if (!f) throw Object.assign(new Error('Arquivo inválido'), {codigo: 400});
 			return f;
 		}

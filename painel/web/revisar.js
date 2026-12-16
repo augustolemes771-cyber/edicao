@@ -25,7 +25,7 @@ const observacao = (i) => {
 	const saiu = p.aPostar ? 'ainda não, continua em videos prontos'
 		: p.de && p.ate ? (p.ate - p.de < 180000 ? dataHora(p.ate) : `entre ${dataHora(p.de)} e ${dataHora(p.ate)}`)
 		: p.ate ? `antes de ${dataHora(p.ate)}` : 'data não registrada';
-	return [`Na pasta a editar: ${i.editado}`, `Vídeo pronto: ${i.originais[0] ?? 'não está mais no Drive'}`, `Enviado para editar: ${dataHora(i.enviado)}`, `Postado: ${saiu}`];
+	return [`Na pasta a editar: ${i.editado}`, `Original já editado: ${i.nomeOriginal || 'não achei a cópia'}`, `Vídeo pronto: ${i.nomePronto || 'não está mais no Drive'}`, `Enviado para editar: ${dataHora(i.enviado)}`, `Postado: ${saiu}`];
 };
 const soConsulta = (i) => i.estado === 'postado' || naOrigem(i);
 const S = {itens: [], filtro: 'todos', criadora: '', atual: null, verOriginal: lembrar('original') === '1', verRoteiro: lembrar('roteiro') === '1'};
@@ -53,7 +53,7 @@ const desenharLista = () => {
 const desenharPaineis = () => {
 	$('#verOriginal').setAttribute('aria-pressed', String(S.verOriginal));
 	$('#verRoteiro').setAttribute('aria-pressed', String(S.verRoteiro));
-	const comPronto = S.atual?.estado === 'duplicado'; // duplicado: o vídeo pronto fica sempre ao lado, para comparar
+	const comPronto = S.atual?.estado === 'duplicado'; // duplicado: o original já editado fica sempre ao lado, para comparar
 	$('#pOriginal').hidden = comPronto ? false : !S.verOriginal || naOrigem(S.atual);
 	$('#pRoteiro').hidden = !S.verRoteiro;
 	const it = S.atual;
@@ -77,8 +77,8 @@ const abrir = (it) => {
 	$('#sub').textContent = `${it.criadora} · ${NOMES[it.estado]}${it.solto ? ' · arquivo solto em reeditar (ganha a pasta certa ao aprovar ou reprovar)' : ''}${it.estado === 'postado' ? (it.onde ? ` em ${it.onde}` : ' · não está mais no Drive') : ''}${it.estado === 'pendente' ? ` · esperando edição em ${it.onde}` : it.estado === 'duplicado' ? ` · ainda na pasta a editar: ${it.onde}` : it.originais.length ? '' : ' · sem original'}`;
 	$('#decidir').hidden = soConsulta(it);
 	$('#decidirDup').hidden = it.estado !== 'duplicado';
-	$('#rotOriginal').textContent = it.estado === 'duplicado' ? `Vídeo pronto: ${it.originais[0] ?? ''}` : 'Original';
-	$('#semOriginal').textContent = it.estado === 'duplicado' ? 'O vídeo pronto não está mais no Drive.' : 'Esta pasta não tem o vídeo original.';
+	$('#rotOriginal').textContent = it.estado === 'duplicado' ? 'Já editado' : 'Original';
+	$('#semOriginal').textContent = it.estado === 'duplicado' ? 'Não achei a cópia do original que foi editado.' : 'Esta pasta não tem o vídeo original.';
 	$('#verOriginal').hidden = naOrigem(it);
 	$('#rotEditado').textContent = it.estado === 'pendente' ? 'Gravação (ainda sem edição)' : it.estado === 'duplicado' ? `Na pasta a editar: ${it.editado}` : 'Editado';
 	$('#nota').hidden = !it.nota;
@@ -89,8 +89,8 @@ const abrir = (it) => {
 	const vo = $('#vOriginal');
 	vo.removeAttribute('src'); vo.dataset.src = ''; vo.load();
 	const q = $('#qualOriginal');
-	q.innerHTML = it.originais.map((o) => `<option value="${esc(o)}">${o === '__local__' ? 'cópia guardada neste PC' : esc(o)}</option>`).join('');
-	q.hidden = it.originais.length < 2 && it.originais[0] !== '__local__';
+	q.innerHTML = it.originais.map((o) => `<option value="${esc(o)}">${o === '__local__' ? 'cópia guardada neste PC' : o === '__original__' ? `Original: ${esc(it.nomeOriginal)}` : o === '__pronto__' ? `Versão editada: ${esc(it.nomePronto)}` : esc(o)}</option>`).join('');
+	q.hidden = it.estado !== 'duplicado' && it.originais.length < 2 && it.originais[0] !== '__local__';
 	vo.hidden = !it.originais.length;
 	$('#semOriginal').hidden = !!it.originais.length;
 	$('#roteiro').dataset.id = '';
