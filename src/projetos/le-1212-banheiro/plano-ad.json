@@ -1,0 +1,22 @@
+{
+  "_formato": "texto na tela sem fala: montado por out/le-1212-banheiro-texto.py (adaptado de out/le-1312-ad01-texto-musica.py), NÃO pelo montar-ads (sem fala o montar-ads cortaria tudo como pausa)",
+  "_roteiro": "Letícia: 12/12 AD 04 - Luminária 3 tons, banheiro (produto físico; mostra o produto o vídeo todo: sem B-roll). Sem fala, texto na tela + música; headline do começo ao fim no estilo da ref-lumaburle (mesma frase da ref); corte em 15 s; seta para o carrinho laranja até o fim.",
+  "_copy": "você mudou a experiência do seu banho com uma única luminária 💫",
+  "trecho": [0.0, 15.0],
+  "semLegenda": true,
+  "semGrafia": true,
+  "seta": 0.0,
+  "headline": {"linhas": ["você mudou a experiência do seu banho", "com uma única luminária 💫"], "de": 0.0, "ate": 15.0, "y": 495, "estilo": "ref-lumaburle (branca, Segoe UI Bold 45 px, sem caixa, sombra dupla, emoji colorido seguiemj)"},
+  "_produtoFisico": true,
+  "_musica": "original sound - gentle motif",
+  "_avisos": [
+    "Trecho 0,00-15,00 s do bruto (32,6 s). O bruto tem duas tomadas: A 0-14,93 (plano aberto da pia iluminada só pela luminária -> aproxima até o close -> mão toca 10,75-11,3 -> quente/fria 11,5/neutra 12,5 -> ela apaga em 14,93) e B 14,93-32,6 (escuro 14,93-15,63 -> acende quente 15,67 -> plano médio/aberto 19 -> close 22-25 -> afasta 26-29 -> mão 29 -> fria 29,93 -> neutra 30,87). Nenhuma janela de 15 s tem as quatro partes na ordem do roteiro: escuro+acender e os 3 tons da tomada B ficam a 15,97 s (14,93-30,90). Escolhida a tomada A: tem os 3 tons (o produto é a luminária 3 tons), close e plano aberto, segue a ordem da ref-lumaburle (aberto -> close -> mão troca o tom) e é o corte literal 'nos 15 segundos'. Os 2 últimos quadros (14,93-15,00) são a luminária apagando (escuro), com texto e seta.",
+    "Música: regra 13 (produto físico = sem música no criativo, 15/12): sem trilha; áudio = ambiente original sem normalizar (~-55 LUFS, pico -37 dB, praticamente mudo). Nome da música em _musica para o lote.py entregar pôr no nome do arquivo. Variante com som-lumaburle.mp3 (o som da própria ref desta headline, provável 'gentle motif') em out/le-1212-banheiro-commusica.mp4, só para decisão do usuário.",
+    "Seta: a padrão do montar-ads/receita (x 150, laranja, pulsa 1430/1470) do 0 ao fim, a mesma dos le-1312 com o mesmo pedido 'seta apontando para o carrinho laranja até o final' (regra 1: instrução genérica = padrão). Não foi para o canto inferior direito.",
+    "Sem 1,1x (sem fala; a receita texto+música não acelera; 'corte nos 15 segundos da gravação')."
+  ],
+  "_pendenciasUsuario": [
+    {"tipo": "desvio-ref", "pediu": "música 'original sound - gentle motif'", "temos": "regra 13: produto físico sem música; som-lumaburle.mp3 (som da ref) existe no repositório", "fez": "final sem música (ambiente original); variante out/le-1212-banheiro-commusica.mp4 com som-lumaburle", "pergunta": "Letícia 12/12 AD 04 banheiro: posta sem música e põe 'gentle motif' no TikTok? [sem música (regra 13)] [usar a variante com som-lumaburle]", "bloqueia": false},
+    {"tipo": "desvio-ref", "pediu": "sequência escuro+mão acende -> 3 tons -> close -> plano aberto em 15 s", "temos": "nenhum trecho de 15 s tem as quatro partes na ordem; acender (0:14,9-0:15,7 do bruto) e os 3 tons da 2ª tomada (0:29,9-0:30,9) ficam a 16 s", "fez": "0:00-0:15 (aberto -> close -> mão troca quente/fria/neutra -> apaga)", "pergunta": "Fica com 0:00-0:15? [fica] [usar 0:14,93-0:29,93 (acende no início, sem troca de tons)]", "bloqueia": false}
+  ]
+}
