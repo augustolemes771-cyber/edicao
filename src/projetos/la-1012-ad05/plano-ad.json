@@ -8,7 +8,9 @@
   "'ou' de 'ou sua pele' não foi falado (pausa 8,6-9,7 s enquanto risca perto da boca): copy-nao-gravada pequena, sem pedido de regravação.",
   "Headline em 1 linha (ficha: 'HEADLINE em 1 linha') apesar da captura da ref em 2 linhas; texto da ficha em minúsculas como a tipografia da ref. 'Quero o formato da legenda com a mesma tipografia dessa imagem' = a captura é a headline da ref (texto branco TikTok); aplicado na headline e a legenda segue o padrão vermelho, como em fe-1012-ad05 e lo-0812-7r aprovados (mesmo roteiro).",
   "AVISO 'a ficha tem HEADLINE e o plano não tem headline': a headline é sobreposta com alfa depois do render (out/la-1012-ad05-sobrepor.py), só no gancho e abaixo do queixo, como em fe-1012-ad05.",
-  "Produto físico (suplemento): sem música no criativo (regra 13). O roteiro e a ref não pedem música; nome sugerido para o arquivo: 'Espresso - Sabrina Carpenter' (em alta, a mesma usada no lote)."
+  "Produto físico (suplemento): sem música no criativo (regra 13). O roteiro e a ref não pedem música; nome sugerido para o arquivo: 'Espresso - Sabrina Carpenter' (em alta, a mesma usada no lote).",
+  "manter 9,66-9,90: o /s/ de 'sua' (energia >4,5 kHz -32 a -37 dB de 9,70 a 9,87) ficava dentro do corte de pausa; manter 99,50-99,58: cauda do 'i' de 'aqui' (-38 dB) ia para o corte. Bordas de todos os cortes medidas com out/la-1012-ad05-bordas.py.",
+  "Fim de 'outro.' marcado em 31,76 (cauda da vogal até 31,80; vale 31,82-31,84) para o trecho terminar antes do 'P' do 'Porque' da tomada errada (31,86)."
  ],
  "_pendenciasUsuario": [],
  "_produtoFisico": true,
@@ -20,5 +22,14 @@
    40.12
   ]
  ],
- "manter": []
+ "manter": [
+  [
+   9.66,
+   9.9
+  ],
+  [
+   99.5,
+   99.58
+  ]
+ ]
 }

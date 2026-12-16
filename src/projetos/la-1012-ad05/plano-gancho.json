@@ -1,0 +1,36 @@
+{
+ "_roteiro": "Larissa: 10/12 AD 05 - Rejuvex (mostra: sem B-roll; ela segura o pote do Rejuvex Ultra de 'E esse daqui, ó' (56,5 s do bruto) até o CTA, lido na folha out/la-1012-ad05-folha.jpg); gancho com os riscos no rosto como gravado (riscou entre as sobrancelhas, perto dos olhos e perto da boca, igual à ref); headline 'segredo do lifiting facial das famosas' em 1 linha, tipografia da captura/ref (texto branco minúsculo, sombra escura, estilo TikTok), ABAIXO DO QUEIXO, só no gancho (até 'Menina', como na ref), sobreposta com alfa depois do render (out/la-1012-ad05-sobrepor.py, receita aprovada de fe-1012-ad05/lo-0812-7r, mesmo roteiro); legenda padrão vermelho (abaixo da headline no gancho); seta do CTA até o fim. Render em 2 bases: base A (plano-gancho.json = este plano + legendaY 1420) só no gancho; base B (este plano) do 'Menina' ao fim.",
+ "_copy": "Se você tem flacidez aqui, linha de expressão aqui e aqui, ou sua pele tá com aspecto de mexerica velha, eu vou te mostrar agora um segredinho que tá diretamente incluído na rotina de beleza de quem cuida da pele de dentro pra fora, e que vai te ajudar e muito. Menina, eu tava com um aspecto de cansada sabe? Eu até que dormia bem, mas o problema era outro. Porque a gente passa creme em tudo, só que esses sinais não começam na superfície, eles começam de dentro das células. Com o tempo, a produção de colágeno cai, o ácido hialurônico some e a pele perde sustentação. E esse daqui em específico, ó, ele apoia a firmeza e a elasticidade da pele de dentro pra fora, porque reúne 5 ativos em uma cápsula só. É um dos suplementos de beleza mais comentados desse TikTok. Eu tô usando o Rejuvex Ultra da Life In, que não leva esse nome em vão. Tem colágeno hidrolisado pra dar suporte à estrutura da pele, tem ácido hialurônico, que ajuda na retenção de água e na hidratação, tem resveratrol e retinol, antioxidantes que combatem os radicais livres, e ainda tem biotina, que também cuida do cabelo e das unhas. Deixei o link pra você testar aí, só clica pra garantir o seu. Porque o único defeito desse produto aqui é que zera rápido o estoque e demora muito pra voltar. E se eu fosse você, não corria o risco de ficar sem.",
+ "_avisos": [
+  "Tomada errada 31,83-40,12 s: 'Porque a gente passa creme em tudo, só que esses sinais começam na superfície. Eles começam de dentro das células.' (sem o 'não', erro de sentido) cortada; fica a 2ª, 'Porque a gente passa creme em tudo, só que esses sinais NÃO começam na superfície...'. Início do corte no vale de energia 31,82-31,84 entre 'outro' (cauda até 31,80) e o 'Porque' da 1ª tomada (31,86); fim no ataque do 2º 'Porque' (40,14, energia).",
+  "Transcrição INTEIRA encaixada por alinhamento forçado (torchaudio MMS_FA, receita lo-1012-1: out/la-1012-ad05-alinhar.py + out/la-1012-ad05-aplicar-alinhado.py): o Whisper do bruto estava adiantado 0,3-1,4 s no vídeo inteiro (pior em 8-11 s, 55-62 s e 72-74 s). Ajustes pela energia (out/la-1012-ad05-energia.py): 'Se' 0,62 (/s/), 'sua' 9,70 (/s/), 'E esse daqui' 56,55, 2º 'ó' 58,65. Original em transcricao-orig.json.",
+  "Produto mostrado (pote do Rejuvex Ultra na mão de 56,5 s a ~100 s): sem B-roll nem tela dividida (regra 4; o EDITOR só pede B-roll 'se a criadora não tiver o produto').",
+  "'ou' de 'ou sua pele' não foi falado (pausa 8,6-9,7 s enquanto risca perto da boca): copy-nao-gravada pequena, sem pedido de regravação.",
+  "Headline em 1 linha (ficha: 'HEADLINE em 1 linha') apesar da captura da ref em 2 linhas; texto da ficha em minúsculas como a tipografia da ref. 'Quero o formato da legenda com a mesma tipografia dessa imagem' = a captura é a headline da ref (texto branco TikTok); aplicado na headline e a legenda segue o padrão vermelho, como em fe-1012-ad05 e lo-0812-7r aprovados (mesmo roteiro).",
+  "AVISO 'a ficha tem HEADLINE e o plano não tem headline': a headline é sobreposta com alfa depois do render (out/la-1012-ad05-sobrepor.py), só no gancho e abaixo do queixo, como em fe-1012-ad05.",
+  "Produto físico (suplemento): sem música no criativo (regra 13). O roteiro e a ref não pedem música; nome sugerido para o arquivo: 'Espresso - Sabrina Carpenter' (em alta, a mesma usada no lote).",
+  "manter 9,66-9,90: o /s/ de 'sua' (energia >4,5 kHz -32 a -37 dB de 9,70 a 9,87) ficava dentro do corte de pausa; manter 99,50-99,58: cauda do 'i' de 'aqui' (-38 dB) ia para o corte. Bordas de todos os cortes medidas com out/la-1012-ad05-bordas.py.",
+  "Fim de 'outro.' marcado em 31,76 (cauda da vogal até 31,80; vale 31,82-31,84) para o trecho terminar antes do 'P' do 'Porque' da tomada errada (31,86)."
+ ],
+ "_pendenciasUsuario": [],
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "estiloLegenda": "vermelho",
+ "cortar": [
+  [
+   31.83,
+   40.12
+  ]
+ ],
+ "manter": [
+  [
+   9.66,
+   9.9
+  ],
+  [
+   99.5,
+   99.58
+  ]
+ ],
+ "legendaY": 1420
+}

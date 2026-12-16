@@ -13,17 +13,83 @@
  "_pendenciasUsuario": [],
  "headline": null,
  "estiloLegenda": "pop",
- "cortar": [[23.0, 26.35]],
- "manter": [[4.45, 5.05], [7.15, 7.70], [9.95, 10.32]],
+ "cortar": [
+  [
+   23.0,
+   26.35
+  ]
+ ],
+ "manter": [
+  [
+   4.45,
+   5.05
+  ],
+  [
+   7.15,
+   7.7
+  ],
+  [
+   9.95,
+   10.32
+  ]
+ ],
  "split": [],
  "fotos": [
-  {"img": "public/projetos/la-1012-ad02/foto1.png", "de": 3.95, "ate": 5.05, "modo": "canto", "crop": "308:182:0:7", "box": [140, 80, 801, 473]},
-  {"img": "public/projetos/la-1012-ad02/foto2.png", "de": 6.55, "ate": 7.70, "modo": "canto", "crop": "302:177:0:0", "box": [148, 80, 785, 460]},
-  {"img": "public/projetos/la-1012-ad02/foto3.png", "de": 9.10, "ate": 10.32, "modo": "canto", "crop": "297:175:0:1", "box": [154, 80, 772, 455]}
+  {
+   "img": "public/projetos/la-1012-ad02/foto1.png",
+   "de": 3.95,
+   "ate": 5.05,
+   "modo": "canto",
+   "crop": "308:182:0:7",
+   "box": [
+    140,
+    80,
+    801,
+    473
+   ]
+  },
+  {
+   "img": "public/projetos/la-1012-ad02/foto2.png",
+   "de": 6.55,
+   "ate": 7.7,
+   "modo": "canto",
+   "crop": "302:177:0:0",
+   "box": [
+    148,
+    80,
+    785,
+    460
+   ]
+  },
+  {
+   "img": "public/projetos/la-1012-ad02/foto3.png",
+   "de": 9.1,
+   "ate": 10.32,
+   "modo": "canto",
+   "crop": "297:175:0:1",
+   "box": [
+    154,
+    80,
+    772,
+    455
+   ]
+  }
  ],
  "produto": [
-  {"de": 78.35, "ate": 83.2, "img": "public/projetos/la-1012-ad02/magnesio-active7.jpg", "modo": "topo"},
-  {"de": 134.85, "ate": 144.97, "img": "public/projetos/la-1012-ad02/magnesio-active7.jpg", "modo": "topo"}
+  {
+   "de": 78.35,
+   "ate": 83.2,
+   "img": "public/projetos/la-1012-ad02/magnesio-active7.jpg",
+   "modo": "topo"
+  },
+  {
+   "de": 134.85,
+   "ate": 144.97,
+   "img": "public/projetos/la-1012-ad02/magnesio-active7.jpg",
+   "modo": "topo"
+  }
  ],
- "sons": []
+ "sons": [],
+ "rostoY": 654,
+ "olhosY": 569
 }
