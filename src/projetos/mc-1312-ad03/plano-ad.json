@@ -4,7 +4,6 @@
  "_produtoFisico": true,
  "_musica": "",
  "_avisos": [
-  "frase-repetida 'da nacao verde e' (final ~113 s e ~118 s) é ALARME FALSO (regra 11/12 la-0412-ad01): são duas frases DIFERENTES da copy ('esse produto aqui, ó, ele é o NAC da Nação Verde. E por que que ele me chamou muito a atenção?' e 'Outra coisa que eu gosto do NAC da Nação Verde é que, amiga, ele é um suplemento natural'); o 'E' que ela acrescentou depois do 1º 'Verde' casa com o 'é' do 2º. whisper-janela do bruto 133-146 s: uma tomada só, contínua, sem recomeço. Pedir verificador para aceito_por_principal.",
   "cortes_tomada do relatório (Muita gente 10,68; Ou seja 38,98; no seu 74,25; Outra coisa 139,62) usam tempos do transcricao-orig.json (Whisper adiantado para dentro da pausa, regra 11/12 fe-0711): todas as palavras estão no final (cobertura dos trechos >= 0,62 em todas as 451 palavras; 'Outra' começa em 140,54 s do bruto pela energia).",
   "transcricao-editada 'perigoso': a palavra foi censurada na legenda ('PERIG@SO', regra 11/12 lo-0812-6), não apagada.",
   "legenda-relampago 'QUE EU VOU' (0,22 s, final 5,1 s): fala rápida dela, aviso só.",
@@ -12,7 +11,8 @@
   "Música: _musica vazio por ordem do principal (16/12): produto físico, sem música no criativo; a música entra na plataforma.",
   "Bipe 'desinflamando' conferido de novo (16/12) contra o relato do verificador: no final, 36,01-36,37 s é 'estar' (whisper-janela do final 34,5-36,38: '... ajuda a estar de'); no bruto, janela até 44,90 termina em 'a estar' e janela de 44,90 começa em 'desinflamando' (44,94); energia: /dʒ/ em 44,95, 'mando' até ~45,94, 'o' 45,96. O mudo 44,92-45,92 cobre só a palavra; mantido.",
   "Selo BIGVU do app de gravação no canto inferior direito: coberto com retângulo preto (drawbox x=925 y=1785 w=155 h=135) no vídeo inteiro, no out/mc-1312-ad03-sobrepor.py, por ordem do principal.",
-  "Bipe 'desinflamando' adiantado para 44,88 s do bruto (16/12): no render anterior o ataque /dʒ/ (30 ms, >4,5 kHz a -4 dB) vazava em 36,38-36,40 s do final antes do bipe; 'estar' termina em ~44,86-44,89 (decaindo a -15 dB)."
+  "Bipe 'desinflamando' adiantado para 44,88 s do bruto (16/12): no render anterior o ataque /dʒ/ (30 ms, >4,5 kHz a -4 dB) vazava em 36,38-36,40 s do final antes do bipe; 'estar' termina em ~44,86-44,89 (decaindo a -15 dB).",
+  "cortar [137,30-137,47] (16/12, pedido do principal): tira só o 'E' que ela acrescentou em 'Nação Verde. E por que que ele me chamou' (137,35-137,46 do bruto, 2:17,3); era ele que fazia o bloco 'da Nação Verde e' aparecer 2x e o portão reprovar frase-repetida. As duas frases são de partes diferentes da copy e ficam inteiras; emenda em pausa (-34 dB dos dois lados, sem clique)."
  ],
  "_pendenciasUsuario": [
   {
