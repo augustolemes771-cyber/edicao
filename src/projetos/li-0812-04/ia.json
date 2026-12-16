@@ -1,127 +1,124 @@
 {
  "voz": "pt-BR-FranciscaNeural",
  "ganho_db": 1.0,
- "_": "quadros do bruto-orig (30 fps); partes = [de, ate, fusao]; de > ate = trecho ao contrário (pose parada vai e volta); sai/volta = quadro em que o original para/recomeça; folga = pausa do original encostada no vão",
+ "_": "quadros do bruto-orig (30 fps); partes = [de, ate, fusao], SEMPRE de < ate (só para a frente, sem vai e volta, regra 15/12); sai/volta = quadro em que o original para/recomeça; folga = pausa do original encostada no vão",
  "gancho": {
   "texto": "4 formas de magnésio que toda mulher de mais de 30 precisa conhecer antes de ir à farmácia.",
-  "rate": "+24%",
+  "rate": "+30%",
   "sai": 0,
   "volta": 0,
   "partes": [
    [
-    1627,
-    1658,
+    1620,
+    1664,
     0
    ],
    [
-    1656,
-    1627,
+    1465,
+    1481,
     0
    ],
    [
-    630,
-    652,
+    1217,
+    1230,
     0
    ],
    [
-    650,
-    643,
+    1985,
+    1992,
     0
    ],
    [
-    2975,
+    2168,
+    2181,
+    0
+   ],
+   [
+    1851,
+    1861,
+    0
+   ],
+   [
+    2885,
+    2899,
+    0
+   ],
+   [
+    2986,
     2993,
-    0
-   ],
-   [
-    2991,
-    2979,
-    0
-   ],
-   [
-    2981,
-    2993,
-    0
-   ],
-   [
-    2991,
-    2979,
     0
    ]
-  ]
+  ],
+  "folga_depois": 0.35
  },
  "itens": [
   {
    "texto": "Magnésio Citrato.",
-   "rate": "+15%",
-   "sai": 60,
-   "volta": 66,
+   "rate": "+28%",
+   "sai": 59,
+   "volta": 59,
    "partes": [
     [
-     1627,
-     1658,
+     908,
+     918,
      0
     ],
     [
-     1656,
-     1652,
+     2771,
+     2783,
+     0
+    ],
+    [
+     2821,
+     2830,
      0
     ]
-   ]
+   ],
+   "folga_depois": 0.25
   },
   {
    "texto": "Magnésio Taurato.",
-   "rate": "+15%",
-   "sai": 428,
-   "volta": 440,
+   "rate": "+28%",
+   "sai": 420,
+   "volta": 420,
    "partes": [
     [
-     630,
-     652,
-     0
-    ],
-    [
-     650,
-     634,
+     806,
+     817,
      0
     ]
-   ]
+   ],
+   "folga_depois": 0.66
   },
   {
    "texto": "Magnésio Bisglicinato.",
-   "rate": "+15%",
-   "sai": 652,
-   "volta": 652,
-   "folga_antes": 0.66,
-   "folga_depois": 0.48,
+   "rate": "+28%",
+   "sai": 631,
+   "volta": 631,
+   "folga_depois": 0.76,
    "partes": [
     [
-     650,
-     638,
+     2665,
+     2678,
      0
     ],
     [
-     640,
-     652,
+     2594,
+     2599,
      0
     ]
    ]
   },
   {
    "texto": "Magnésio Dimalato.",
-   "rate": "+15%",
-   "sai": 955,
-   "volta": 974,
-   "folga_depois": 0.15,
+   "rate": "+28%",
+   "sai": 953,
+   "volta": 953,
+   "folga_depois": 0.7,
    "partes": [
     [
-     1627,
-     1658,
-     0
-    ],
-    [
-     1656,
-     1652,
+     2290,
+     2301,
      0
     ]
    ]
