@@ -11,7 +11,9 @@
   "Copy não gravada (pequena, sem pedir regravação): 'Bom,' antes de 'muita gente' e 'que' em 'fala que depois' (ela diz 'fala, depois').",
   "Roupa: gancho (0-15 s) de regata preta, depois blazer/jaleco claro, como o roteiro pede (roupa normal na dúvida, aspecto de especialista no resto).",
   "Legenda azul: o montar-ads não tem estilo de marcação azul; out/ma-1612-ad03-montar-azul.py executa o scripts/montar-ads.py sem alterá-lo, trocando só a cor da caixa VermCaixa (vermelho -> azul da captura) e a fonte Anton -> Arial Black; a conferência lê o .ass igual ao estilo 'vermelho'.",
-  "Bordas de corte medidas (out/ma-1612-ad03-buracos.py + energia 150-4000 Hz, razão >4,5 kHz e 80-400 Hz em blocos de 20 ms): manter no fim de 'Bom,' (4,28-4,50), cauda de 'absorção' (33,95-34,40), /s/ entre 'formigamento, aquele' (46,76-46,95), fim de 'corpo.' (79,90-80,06), fim de 'atenção.' (105,70-105,92) e o /b/ pré-vozeado de 'B9' (112,49-112,70); os demais pedaços cortados com agudo são respiração (sem 80-400 Hz)."
+  "Bordas de corte medidas (out/ma-1612-ad03-buracos.py + energia 150-4000 Hz, razão >4,5 kHz e 80-400 Hz em blocos de 20 ms): manter no fim de 'Bom,' (4,28-4,50), cauda de 'absorção' (33,95-34,40), /s/ entre 'formigamento, aquele' (46,76-46,95), fim de 'corpo.' (79,90-80,06), fim de 'atenção.' (105,70-105,92) e o /b/ pré-vozeado de 'B9' (112,49-112,70); os demais pedaços cortados com agudo são respiração (sem 80-400 Hz).",
+  "piii: tom de 1 kHz gerado (public/projetos/ma-1612-ad03/piii.wav, 1,2 s) cobrindo 'perigosa' inteira (8,72-9,88 do bruto = 1,05 s no final); com volume 1,0 ficou -30 dB (17 dB abaixo da fala, -12,9 dB): volume 5,0 para ficar perto do nível da fala (medido no final).",
+  "Início: a voz de 'Esse' começa em 0,82 s do bruto e o 1º trecho começava em 0,85 (portão: onset pode estar cortado) -> manter [0,76, 1,0]."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
@@ -23,6 +25,10 @@
   ]
  ],
  "manter": [
+  [
+   0.76,
+   1.0
+  ],
   [
    4.28,
    4.5
@@ -59,7 +65,7 @@
    "de": 8.72,
    "arquivo": "public/projetos/ma-1612-ad03/piii.wav",
    "dur": 1.05,
-   "volume": 1.0
+   "volume": 5.0
   }
  ],
  "fotos": [],
