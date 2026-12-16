@@ -1,0 +1,28 @@
+{
+ "_roteiro": "Lorena: 14/12 AD 05 - Complexo B Revita (não mostra o produto: B-roll em tela dividida na 1ª menção 'Tudo isso eu encontrei nesse suplemento aqui' até 'juntas.' e no CTA do link até o fim); duplas/2 personagens como a ref ssstik.io_1795281074632: um arquivo só com os 2 lados gravados (quem pergunta = Lorena de top azul-marinho, à esquerda, de perfil, voz do lado; quem responde = Lorena de camisa branca com o copo de vidro, fala 'Vitamina Bx' e joga o comprimido no copo) -> scripts/duplas-lado.py entrada/lote1612/lo-1412-5-duplas.json (recorte x 0, escala 1.0, sem espelho, saiEntra 0,35 s, mascaraR); corpo = orig.mov a partir de 94,3 s; gancho 0-29,25 s; seta até o fim; sem headline; produto físico sem música",
+ "_copy": "Copy: Eu acordo cansada mesmo dormindo 8 horas. Vitamina B12. Eu tô sem energia, sem ânimo pra nada. Vitamina B3. Meu cabelo e minha unha são tão fracos, quebrando por qualquer coisinha. Vitamina B7. Minha imunidade tá lá embaixo, qualquer ventinho eu já fico mal. Vitamina B6. O problema é que, pra conseguir todas essas vitaminas, eu ia ter que comprar cada uma separada. Sai caríssimo, e eu ia virar um porta-comprimidos ambulante, tomando cápsula o dia inteiro. E foi justamente por isso que eu pesquisei e descobri que existe um suplemento com o Complexo B completo, tudo numa cápsula só. Mas antes de comprar o seu, você precisa verificar se a fórmula traz a B12 e a B9 na forma ativa, que é a forma que o corpo consegue reconhecer e absorver. Elas aparecem como metilcobalamina e metilfolato. E vê se não tem glúten. Isso é importante porque quanto mais simples a fórmula, mais fácil fica a sua rotina. E tudo isso eu encontrei nesse suplemento aqui. O Complexo B Revita Beauty. Olha só, ele traz todas as vitaminas da B1 a B12 juntas. Só não cometa o erro que eu cometi. Eu comprei e paguei o preço cheio, e ele acabou de entrar em promoção. Dá pra levar 1, 2 ou 3 potes, e quem leva mais de um já deixa a rotina garantida por meses. Mas é uma oferta relâmpago e pode acabar a qualquer momento. Então, se o link ainda estiver aparecendo aqui embaixo pra você, significa que ainda restam algumas unidades em estoque. Mas elas não duram muito. Então corre.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "_avisos": [
+  "DECISÃO: formato duplas lado a lado (1 arquivo), embora o pedido do principal dissesse 'não é dupla': a Lorena gravou os 2 personagens no mesmo arquivo como a ref ssstik.io_1795281074632 (0-45 s quem pergunta de azul à esquerda; 46-90 s quem responde de branco com o copo) e o CHECKLIST 1-10 pede exatamente isso (regra 11: 2 lados gravados -> duplas-lado). Mesmo tratamento do lo-1412-1b e le-2911-ad05. Não há par com outro arquivo (duplas.tsv só tem 1b+2).",
+  "duplas.json: par 1, quem responde em câmera lenta interpolada 2,12x (ela só chega ao lugar em ~46,1 s do original; 1,78 s gravados para 3,70 s de fala da outra). Pares 2-4: 1,09x / 1,60x / 1,67x.",
+  "transcrição: gancho = duplas-gancho.json, corpo = Whisper do orig.mov deslocado -65,05 s; tudo retemporizado por alinhamento forçado MMS_FA (out/lo-1412-5-alinhar.py / aplicar-alinhado.py): o Whisper do corpo estava 0,4-0,9 s adiantado de forma sistemática. 'B6.' do par 4 pela energia do original (alinhador com score 0,03).",
+  "grafia (sem apagar palavras): 'vetaminas' -> 'vitaminas'; 'B-Revita Beauty.' dividido em 'B' 'Revita' 'Beauty.'; 'o mesmo eu que eu cometi' -> 'o mesmo erro que eu cometi' (o Whisper ouve 'eu' para o 'erro' engolido).",
+  "copy x gravado (legenda segue a fala): 'oito horas por dia', 'sem energia e sem ânimo', 'O meu cabelo e a minha unha estão tão fracos', 'Qualquer ventinho, ó, já fica doente' (copy: 'eu já fico mal'), 'essas vitaminas aqui', 'Gente, sai caríssimo', 'Tudo em uma só cápsula', 'nosso corpo', 'glúten, hein?', 'importantíssimo', 'simples e limpa', 'nossa rotina', 'Olha só, gente', 'Só não comete o mesmo erro que eu cometi, tá?', 'Mas olha, é uma oferta', 'Então, olha, se o link', 'Mas elas, ó, não duram muito', 'Então, corre e aproveita'.",
+  "música: produto físico sem trilha no vídeo; roteiro/ref não pedem música -> 'Espresso - Sabrina Carpenter' (a mesma do lo-1412-1b, mesmo produto) só no nome do arquivo"
+ ],
+ "_pendenciasUsuario": [],
+ "split": [],
+ "fotos": [],
+ "fundo": [],
+ "produto": [
+  {"de": 74.55, "ate": 84.5, "img": "public/projetos/lo-1412-5/revita-complexo-b.webp", "modo": "topo"},
+  {"de": 103.65, "ate": 116.3, "img": "public/projetos/lo-1412-5/revita-complexo-b.webp", "modo": "topo"}
+ ],
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "manter": [[0, 29.25]],
+ "semRegravacao": true,
+ "cortar": []
+}
