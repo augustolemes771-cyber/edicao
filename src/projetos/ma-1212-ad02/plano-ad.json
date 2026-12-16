@@ -19,7 +19,7 @@
    ]
   },
   {
-   "de": 2.8,
+   "de": 1.96,
    "ate": 5.12,
    "img": "public/projetos/ma-1212-ad02/foto1-intestino.png",
    "modo": "canto",
@@ -46,18 +46,26 @@
  "produto": [],
  "sons": [
   {
-   "de": 2.8,
+   "de": 1.96,
    "arquivo": "public/projetos/ma-1212-ad02/ronco-estomago.wav",
    "inicio": 0,
-   "dur": 1.08,
+   "dur": 0.86,
+   "volume": 0.12,
+   "modo": "mistura"
+  },
+  {
+   "de": 2.82,
+   "arquivo": "public/projetos/ma-1212-ad02/ronco-estomago.wav",
+   "inicio": 0.86,
+   "dur": 1.06,
    "volume": 0.25,
    "modo": "mistura"
   },
   {
    "de": 3.88,
    "arquivo": "public/projetos/ma-1212-ad02/ronco-estomago.wav",
-   "inicio": 1.08,
-   "dur": 2.22,
+   "inicio": 1.92,
+   "dur": 1.18,
    "volume": 0.12,
    "modo": "mistura"
   }
