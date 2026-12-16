@@ -3,8 +3,28 @@
  "_copy": "Só fica nesse vídeo se Se você tá assim assim ou assim Você precisa saber da polêmica que a indústria prefere esconder. Tem uma fórmula pra cabelo explodindo na gringa, mas aqui no Brasil quase ninguém fala sobre ela. E o pior: tu pode estar tomando biotina sozinha há meses, passando ampola, máscara e shampoo antiqueda, e o cabelo continua indo pro ralo do mesmo jeito. Olha só essas 4 coisas que aconteceram comigo depois que eu comecei a usar. Primeiro, minha rotina de cuidado com o cabelo parou de ser uma batalha. Aquela sensação de fazer tudo certo e não ver diferença, que ninguém comenta, foi ficando pra trás. Segundo, aquele susto de olhar o ralo do banheiro e ver tanto fio foi diminuindo. Aquela frustração no banho, na hora de pentear, na hora de se arrumar pra sair? Foi amenizando. Terceiro, meu cabelo passou a ter um aspecto mais forte e mais cuidado, minhas unhas começaram a acompanhar e até a minha pele foi ficando com outra cara. Sabe aquela sensação de cabelo opaco, sem vida, sem força? Foi diminuindo. E quarto, que é o último mas não menos importante: o Fit Hair da Always Fit reúne numa cápsula só ferro, zinco, cobre, selênio, cisteína, biotina, B12 na forma ativa (metilcobalamina), vitamina C, vitamina E e o complexo B. É uma suplementação muito mais completa que uma biotina comum, porque o cabelo não depende de um nutriente só, depende de vários trabalhando juntos. Olha só, se tu fosse comprar o ferro num pote, o zinco em outro, o cobre em outro, a cisteína em outro e a B12 metilada em outro, ia sair bem mais caro. Eu não pago isso nunca. Eu sempre compro aqui na loja oficial, e o produto segue a regulamentação da Anvisa. E atenção, só quem ficou até o final do vídeo vai aproveitar uma super campanha de desconto. É só apertar o link aqui abaixo, ó, que vai aparecer aqui embaixo. Se aparecer pra ti, hein, porque o estoque acaba super rápido.",
  "_produtoFisico": true,
  "_musica": null,
- "_avisos": [],
- "_pendenciasUsuario": [],
+ "_avisos": [
+  "Sem tomada errada: as 3 REPETIÇÕES SUSPEITAS do ads-literal (61,81 'na hora de pentear, na hora de'; 105,07 'depende de um nutriente só. Depende de'; 113,93-119,24 'o zinco em outro, o cobre em outro...') são anáforas/frases paralelas da própria copy; nada cortado. TOMADA ENGOLIDA: nenhuma.",
+  "Transcrição retemporizada por alinhamento forçado MMS_FA (out/la-1012-ad03-alinhar.py + aplicar-alinhado.py): o Whisper do bruto adiantava até ~1 s (gancho: 'Você' 10,62 no Whisper x 14,56 real, depois de 3,3 s de pausa). Original em transcricao-orig.json / transcricao-antes-encaixe.json; nenhuma palavra apagada. Gancho conferido por quadros, energia e whisper-janela: 'assim,' 4,10-4,54; 'assim' 7,35-7,83; 'ou assim.' 10,03-10,61 (whisper-janela 6,9-8,3 e 9,6-11,0 confirmam).",
+  "Legenda x energia (out/la-1012-ad03-sinc.py): os avisos legenda-sincronia do portão (5,6-7,8 / 38,9-42,5 / 99,7-106,0 s, até 0,8 s) são do Whisper do final adiantado (põe 'E o produto' em 100,34 e 'Segundo' em 39,32, dentro da pausa/fim da palavra anterior); pela energia do final 'Segundo' começa no /s/ de 39,68 (legenda 39,94), 'E o produto' em 101,02 (legenda 101,06) e 'Só quem ficou' no /s/ de 104,58 (legenda 104,77). No bruto: 'oficial' 125,61, 'e' 126,65, 'produto' 126,83 batem com os ataques medidos.",
+  "Grafia: 'seleno' do Whisper (92,32 s) corrigido para 'selênio' (copy).",
+  "Produto: ela segura o pote do Fit Hair de ~84 s do bruto ('E quarto... o Fit Hair da Always Fit') até o fim, inclusive no CTA (folha do bruto out/la-1012-ad03-folha.jpg): sem B-roll nem tela dividida (regra 4).",
+  "Fotos do gancho: os 3 arquivos do roteiro (Klickpin cozy corner, bathroom, vision board) são os mesmos já baixados do Drive em fe-1012-ad03 (copiados). Gestos pelos quadros 4/s do bruto: dedo erguido à DIREITA do quadro 3,75-5,75 s, à ESQUERDA 6,75-8,75 s e à DIREITA 9,75-10,9 s; cada foto fica do lado do dedo, no alto (modo canto, 420 px de largura na proporção original, NÃO tela dividida), entra no gesto e sai quando entra a próxima; as pausas mudas 4,8-7,2 e 8,1-9,9 saem (regra de 11/12: não segurar foto com manter). No final cada foto fica ~0,8-1,0 s (o roteiro pede 1 s).",
+  "manter pelas bordas de corte (out/la-1012-ad03-bordas.py, blocos de 10-20 ms, 80-400/150-1500/>4,5 kHz): [0,50-0,80] /s/ de 'Só' (0,55-0,76; o corte começava em 0,72); [78,13-78,24] /s/ de 'Sabe'; [83,10-83,26] fim fraco de 'diminuindo'; [109,52-109,66] /s/ final de 'juntos'; [110,80-110,90] /s/ de 'se'; [130,58-130,74] /s/ de 'só' (o corte de 0,10 s era todo o /s/); [139,06-139,20] /s/ de 'Se aparecer'. O trecho de 0,15 s vozeado em 13,92-14,07 (antes de 'Você') e 83,31-83,41 são respiração/estalo sem palavra: cortados.",
+  "Fala diferente da copy, fica como gravada: 'Eu não pago de jeito nenhum' (copy: 'Eu não pago isso nunca'), 'compro na loja oficial' (sem 'aqui'), 'aqui embaixo, ó, que vai aparecer aqui pra vocês. Se aparecer, hein?' (copy: 'aqui abaixo... aqui embaixo. Se aparecer pra ti, hein'); o portão dá copy-faltando 'pra ti' (aviso).",
+  "Legenda: formato da ref tiktok @compraslari 7658629602050411793 = estiloLegenda pop, como nos outros vídeos do mesmo roteiro (fe-1012-ad03, v1012-ad03, li-1012-03).",
+  "Produto físico (regra 13): _produtoFisico true, sem música no criativo; o roteiro e a ref não pedem música: ver _pendenciasUsuario."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "musica",
+   "pediu": "Regra 13: produto físico sai sem música, com o nome da música no nome do arquivo",
+   "temos": "O roteiro do AD 03 Fit Hair e a ref de legenda não indicam música",
+   "fez": "Vídeo sem música; _musica vazio (o lote.py entregar entrega sem o nome da música)",
+   "pergunta": "Qual música vai no nome do arquivo do Larissa 10/12 AD 03 Fit Hair? [a mesma usada nos outros AD 03 Fit Hair do lote] [deixar sem música no nome]",
+   "bloqueia": false
+  }
+ ],
  "estiloLegenda": "pop",
  "cortar": [],
  "manter": [
