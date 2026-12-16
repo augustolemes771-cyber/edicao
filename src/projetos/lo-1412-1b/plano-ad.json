@@ -1,0 +1,51 @@
+{
+ "_roteiro": "Lorena: 14/12 AD 07 - Complexo B Revita (não mostra o produto: B-roll em tela dividida na 1ª menção 'tudo isso eu encontrei nesse suplemento' até 'juntas, tá?' e no CTA do link até o fim); duplas/2 personagens como a ref ssstik.io_1795281074632: parte 1 (14.12 6 parte 1) tem os 2 lados gravados no mesmo arquivo (quem pergunta = Lorena de preto, à esquerda, de perfil; quem responde = Lorena de branco sentada com o copo, fala 'Vitamina Bx' e joga o comprimido no copo) -> scripts/duplas-lado.py entrada/lote1612/lo-1412-1b-duplas.json (recorte x 0, escala 1.0, sem espelho, saiEntra 0,35 s, mascaraR); corpo = parte 2 (14.12 6 parte 2) emendada depois do gancho (orig.mov = parte 1 + parte 2, corpo a partir de 153,2 s); gancho 0-29,94 s; seta até o fim; sem headline; produto físico sem música",
+ "_copy": "Copy: Meu cabelo e minha unha são tão fracos, quebrando por qualquer coisinha. Vitamina B7. Minha imunidade tá lá embaixo, qualquer ventinho eu já fico mal. . Vitamina B6. Eu acordo cansada mesmo dormindo 8 horas. Vitamina B12. Eu tô sem energia, sem ânimo pra nada Vitamina B3. O problema é que, pra conseguir todas essas vitaminas, eu ia ter que comprar cada uma separada. Sai caríssimo, e eu ia virar um porta-comprimidos ambulante, tomando cápsula o dia inteiro. E foi justamente por isso que eu pesquisei e descobri que existe um suplemento com o Complexo B completo, tudo numa cápsula só. Mas antes de comprar o seu, você precisa verificar se a fórmula traz a B12 e a B9 na forma ativa, que é a forma que o corpo consegue reconhecer e absorver. Elas aparecem como metilcobalamina e metilfolato. E vê se não tem glúten. Isso é importante porque quanto mais simples a fórmula, mais fácil fica a sua rotina. E tudo isso eu encontrei nesse suplemento aqui. O Complexo B Revita Beauty. Olha só, ele traz todas as vitaminas da B1 a B12 juntas. Só não cometa o erro que eu cometi. Eu comprei e paguei o preço cheio, e ele acabou de entrar em promoção. Dá pra levar 1, 2 ou 3 potes, e quem leva mais de um já deixa a rotina garantida por meses. Mas é uma oferta relâmpago e pode acabar a qualquer momento. Então, se o link ainda estiver aparecendo aqui embaixo pra você, significa que ainda restam algumas unidades em estoque. Mas elas não duram muito. Então corre.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "_avisos": [
+  "duplas.json: par 1, quem responde em câmera lenta interpolada 3,58x (a criadora só termina de sentar em ~108,1 s do original; 1,38 s gravados para 4,82 s de fala da outra). Pares 2-4 sem lenta (1,0-1,05x).",
+  "parte 1 é 1080x1864: convertida para 1080x1920 com scale 1112x1920 + crop central de 1080 (sem distorcer) antes do duplas-lado",
+  "falas fora da copy na parte 1 ('Não estou entrevesando', 'Gente, quando é isso? Chegou', 'Vamos lá') ficaram de fora: o gancho só usa os 4 pares",
+  "cortar [118.62, 120.74]: tomada falsa 'Mas elas' (parou e recomeçou 'Mas elas não duram muito'; whisper-janela 117-120,6 e energia 118,67-119,17)",
+  "transcrição: gancho = duplas-gancho.json + 'igual' (falado: 'sem ânimo igual pra absolutamente nada'), corpo = transcrição da parte 2 +29,94 s; tudo retemporizado por alinhamento forçado MMS_FA (out/lo-1412-1b-alinhar.py / aplicar-alinhado.py); 'Tá?' final era alucinação do Whisper (whisper-janela só ouve 'Corre, aproveita') e saiu; 'Revita Beauty' dividido em duas palavras",
+  "copy x gravado: a criadora disse 'fico doente' (copy 'já fico mal'), 'sem ânimo igual pra absolutamente nada', 'Gente, sai caríssimo. Além disso', 'Olha, e tudo isso ... aqui, gente', 'paguei o preço cheio' (sem 'Eu comprei e'), 'Então corre, aproveita': legenda segue a fala",
+  "música: produto físico sem trilha no vídeo; roteiro/ref não pedem música -> 'Espresso - Sabrina Carpenter' (a em alta usada no lote) só no nome do arquivo"
+ ],
+ "_pendenciasUsuario": [],
+ "split": [],
+ "fotos": [],
+ "fundo": [],
+ "produto": [
+  {
+   "de": 79.15,
+   "ate": 89.3,
+   "img": "public/projetos/lo-1412-1b/revita-complexo-b.webp",
+   "modo": "topo"
+  },
+  {
+   "de": 111.88,
+   "ate": 126.0,
+   "img": "public/projetos/lo-1412-1b/revita-complexo-b.webp",
+   "modo": "topo"
+  }
+ ],
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "manter": [
+  [
+   0,
+   29.94
+  ]
+ ],
+ "semRegravacao": true,
+ "cortar": [
+  [
+   118.62,
+   120.74
+  ]
+ ],
+ "rostoY": 1108,
+ "olhosY": 1053
+}
