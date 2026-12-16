@@ -1,13 +1,13 @@
 {
- "_roteiro": "Lorena: 15/12 1 = AD 01 - Composto Meno (pasta diz Always Fit; a criadora FALA Composto Meno). MOSTRA o produto (frasco conta-gotas rosa na mão em 'nesse suplemento aqui... o Composto Meno' até o fim) -> sem B-roll. 2 personagens gravadas no MESMO arquivo (orig.mov): quem reclama em pé à esquerda (0-59 s do orig) e quem responde com o copo e o conta-gotas (64-111 s do orig); montadas em TELA CHEIA com takes alternados pergunta -> resposta (out/lo-1512-1-alternar.py, mapa em alternado.json), não lado a lado (ver _avisos). Tempos deste plano = bruto.mov NOVO (alternado). Legenda vermelho padrão; seta do CTA até o fim; sem headline; produto físico: sem música no vídeo.",
+ "_roteiro": "Lorena: 15/12 1 = AD 01 - Composto Meno (pasta diz Always Fit; a criadora FALA Composto Meno). MOSTRA o produto (frasco conta-gotas rosa na mão de 'nesse suplemento aqui' até o fim) -> sem B-roll. Duplas/2 personagens LADO A LADO como a ref ssstik.io_1795281074632: um arquivo só com os 2 lados gravados (quem pergunta = Lorena em pé à esquerda, de perfil; quem responde = Lorena com o copo e o conta-gotas) -> scripts/duplas-lado.py entrada/lote1612/lo-1512-1-duplas.json (recorte x 0, escala 1.0, sem espelho, saiEntra 0,35 s, mascaraR: quem responde na frente); gancho 0-30,73 s do bruto, corpo = orig a partir de 116,40 s, na ordem gravada; legenda vermelho padrão; seta do CTA até o fim; sem headline; produto físico: sem música no vídeo.",
  "_copy": "Eu acordo de madrugada suando, com calor no rosto, e não consigo mais dormir. Óleo de prímula. Se lá embaixo está seco igual um deserto do Saara. Óleo de borragem. Eu vivo com o corpo dolorido, as articulações doendo, sem disposição pra nada. Óleo de linhaça. Eu tô sem ânimo, sem vontade nem de namorar, e meu marido acha que eu não gosto mais dele. Vitamina E. O problema é que, pra conseguir todos esses ativos, eu ia ter que comprar cada um separado. Sai caríssimo, e eu ia virar um porta-frascos ambulante, tomando um monte de coisa o dia inteiro. E foi justamente por isso que eu pesquisei e descobri que existe um suplemento com esses quatro ativos, tudo num frasco só, em gotas. Mas antes de comprar o seu, você precisa verificar se a fórmula traz os óleos vegetais, que são fontes naturais de ácidos graxos essenciais, como o GLA da prímula e da borragem e o ômega-3 vegetal da linhaça, e a vitamina E, que é um antioxidante. E tudo isso eu encontrei nesse suplemento aqui. O Composto Meno. Olha só, ele traz óleo de prímula, óleo de borragem, óleo de linhaça e vitamina E, tudo juntos. Só não cometa o erro que eu cometi. Eu comprei e paguei o preço cheio, e ele acabou de entrar em promoção. Dá pra levar 1, 2 ou 3 frascos, e quem leva mais de um já deixa a rotina garantida por meses. Mas é uma oferta relâmpago e pode acabar a qualquer momento. Então, se o link ainda estiver aparecendo aqui embaixo pra você, significa que ainda restam algumas unidades em estoque. Mas elas não duram muito. Então corre.",
  "_produtoFisico": true,
  "_musica": "Espresso - Sabrina Carpenter",
  "_avisos": [
-  "DESTAQUE - formato das 2 personagens: o roteiro/ref (ssstik.io_1795281074632) pede as duas LADO A LADO (duplas-lado). A criadora gravou os 2 lados num arquivo só, mas quem responde NÃO gravou a espera antes das duas primeiras respostas: ela volta da câmera e para no lugar em 66,45 s do orig e diz 'Óleo de prímula' em 67,10 (0,65 s gravados para 6,2 s da pergunta = 10x, acima do limite de 6x do duplas-lado, que congela e reprova) e em ~77,9 / 'Óleo de borragem' 78,60 (0,7 s para 3,9 s, 5,6x). O duplas-lado manda trocar para tela cheia alternada nesse caso (cabeçalho do script, regra 01/12), e a ordem recebida do principal foi 'este AD NÃO é dupla': montei em TELA CHEIA, takes alternados (pergunta em tela cheia -> resposta em tela cheia), na ordem da conversa. Pendência informativa para o usuário (não bloqueia).",
-  "Bruto alternado (out/lo-1512-1-alternar.py, fila da placa): Q1 orig 1,20-7,60 | R1 66,70-68,40 | Q2 14,70-18,60 | R2 78,20-80,50 | Q3 35,00-41,10 (tomada boa; a 1ª 'Eu vivo com o corpo doendo, as articulações doloridas' 24,4-28,6 e o 'errei' 31,9 ficaram fora) | R3 91,40-93,10 | Q4 50,50-58,80 | R4 109,40-110,80 | corpo 116,40-fim. Falas medidas pela energia (150-4000 Hz) e confirmadas com whisper-janela; os trechos começam/acabam com ela parada no lugar (as idas e vindas até a câmera em 59-66, 72-77,8 e 114-116 s do orig ficaram fora). Original intacto em public/projetos/lo-1512-1/orig.mov; transcrição do bruto antigo em transcricao-orig-pre-alternado.json.",
+  "Duplas lado a lado (16/12, correção do principal: a 1ª versão em tela cheia alternada foi recusada). duplas.json: par 1 quem responde em câmera lenta INTERPOLADA 6,00x e par 2 4,62x (passam de 1,85x e do ~3,6x do lo-1412-1b): ela só volta da câmera e chega ao lugar em ~65,85 s e ~77,5 s do orig e fala 'Óleo de prímula' em 67,10 e 'Óleo de borragem' em 78,60; 1,05 s e 0,90 s gravados para 6,18 s e 4,00 s de pergunta. idleR começa ainda no fim do passo para trás (ela aparece um pouco maior/mais perto e recua devagar no 1º ~1,5 s do vídeo e em ~9-10 s), porque começar depois congela (o checador reprovou 0,70 s de congelamento com o idleR em 65,95). Pares 3 e 4 sem lenta (esperas de 10,9 s e 16,2 s gravadas). Nenhum quadro de outro momento nem vai-e-volta.",
+  "Transcrição: a encaixada por MMS_FA no bruto alternado foi levada para o bruto duplas por out/lo-1512-1-remapear.py (fala a 1x nos dois: início da fala do duplas.json + deslocamento no orig; corpo = 30,73 + orig - 116,40); mesmo para transcricao-orig.json e cortar/manter (estado anterior em *-alternado.json). manter [0, 30,73] protege o gancho montado (as folgas entre as falas são as do duplas-lado) e semRegravacao: true (as duas tomadas erradas saem pelo cortar explícito).",
   "Transcrição: bruto novo retranscrito (transcrever.mjs, fila do Whisper) -> transcricao-orig.json; Whisper adiantado ~0,6 s nos takes do gancho -> encaixe por alinhamento forçado MMS_FA (out/lo-1512-1-alinhar.py + out/lo-1512-1-aplicar-alinhado.py; antes do encaixe em transcricao-antes-encaixe.json). Início de cada take conferido pela energia (diferença <= 0,09 s). Grafia: 'Prínola' -> 'prímula' (ela diz prímula).",
-  "Tomadas cortadas: (1) 'Mas olha, antes de comprar o seu ... e a vitamina E, né, que é um antioxidante. Ai, gente, ficou cagado, deixa eu ver de novo.' (59,6-89,45 s do bruto novo) -> fica a 2ª tomada 'Mas antes de comprar o seu...'; (2) 'E tudo isso,' recomeçado (109,55-111,9) -> fica 'e tudo isso eu encontrei'.",
+  "Tomadas cortadas: (1) 'Mas olha, antes de comprar o seu ... e a vitamina E, né, que é um antioxidante. Ai, gente, ficou cagado, deixa eu ver de novo.' (59,6-89,45 s do bruto alternado = 58,53-88,38 s do bruto duplas) -> fica a 2ª tomada 'Mas antes de comprar o seu...'; (2) 'E tudo isso,' recomeçado (109,55-111,9 alternado = 108,48-110,83 duplas) -> fica 'e tudo isso eu encontrei'.",
   "ads-literal: REPETIÇÃO SUSPEITA 18-25 s ('sem disposição pra nada' / 'pra nada, sem disposição') = frases diferentes da copy (fim da Q3 e começo da Q4), não é tomada.",
   "Falas fora da copy mantidas (naturais): 'aquele', 'Gente', 'bastante', 'Mas olha', 'né', 'é, gente', 'tá?', 'Olha', 'Então, aproveita, tá?', 'e garante a sua'; a legenda segue a fala ('tá seca igual no deserto', 'sem ânimo pra nada, sem disposição pra namorar', 'o mesmo erro').",
   "Produto: ela mostra o frasco conta-gotas rosa (Composto Meno) com o rótulo para a câmera de 'nesse suplemento aqui' até o fim -> sem B-roll (regra 4; checklist 11/12).",
@@ -15,11 +15,11 @@
  ],
  "_pendenciasUsuario": [
   {
-   "tipo": "desvio-ref",
-   "pediu": "as 2 personagens lado a lado como a ref ssstik.io_1795281074632 (uma de cada lado, conversa)",
-   "temos": "os 2 lados gravados, mas sem a espera de quem responde antes de 'Óleo de prímula' (0,65 s para 6,2 s de pergunta) e de 'Óleo de borragem' (0,7 s para 3,9 s): lado a lado ela ficaria congelada ou em câmera lenta 6-10x",
-   "fez": "tela cheia com takes alternados (pergunta -> resposta), na ordem da copy",
-   "pergunta": "As 2 personagens ficaram em tela cheia alternada. Entregar assim? [sim, entregar] [refazer lado a lado com câmera lenta forte nas 2 primeiras respostas]",
+   "tipo": "segundo-lado",
+   "pediu": "quem responde esperando calada (ouvindo) enquanto a outra fala, como na ref",
+   "temos": "só ~1,0 s gravado antes de 'Óleo de prímula' e ~0,9 s antes de 'Óleo de borragem' (ela volta da câmera e já responde)",
+   "fez": "câmera lenta interpolada 6,0x (par 1) e 4,6x (par 2) só no lado que espera; ela recua devagar para o lugar no 1º ~1,5 s",
+   "pergunta": "As duas primeiras esperas de quem responde ficaram em câmera lenta forte (6x e 4,6x). Entregar assim? [sim, entregar] [pedir à criadora 5 s parada antes de cada resposta]",
    "bloqueia": false
   }
  ],
@@ -37,28 +37,8 @@
  ],
  "manter": [
   [
-   2.73,
-   2.84
-  ],
-  [
-   7.68,
-   7.93
-  ],
-  [
-   9.59,
-   9.73
-  ],
-  [
-   17.62,
-   17.78
-  ],
-  [
-   22.73,
-   22.87
-  ],
-  [
-   27.03,
-   27.13
+   0.0,
+   30.73
   ],
   [
    47.63,
@@ -111,5 +91,6 @@
  ],
  "fotos": [],
  "produto": [],
- "sons": []
+ "sons": [],
+ "semRegravacao": true
 }
