@@ -13,7 +13,8 @@
   "Produto físico (suplemento): sem música no criativo (regra 13). O roteiro e a ref não pedem música; _musica 'Espresso - Sabrina Carpenter', a mesma do mesmo AD em fe-1212-ad03.",
   "Copy não gravada (pequena, sem pedir regravação): 'indo pro ralo' (ela diz 'o cabelo continua do mesmo jeito?', whisper-janela 13,0-19,6).",
   "manter nas bordas de corte medidas pela energia (out/le-1312-sup03-bordas.py: voz 150-1500 Hz/80-400 Hz e fricativa >4,5 kHz em blocos de 10 ms; regras 12/12 e 14/12 da Letícia): fins de palavra fracos e /s/ /f/ /v/ /ʒ/ de começo que o detector de pausa comia (ex.: '-lo' de 'cabelo' 2,32-2,63; 'nutrientes' 72,75-72,98; 'situação' 78,92-79,13; 'Só' 155,54; 'significa' 150,70; 'ferro' 137,51) e pedaços de 30-170 ms no meio da fala.",
-  "manter [0,56-0,72]: o ataque do 'A' de 'Amiga' está em 0,62 s do bruto (80-1500 Hz sobe de -39 para +20 dB); no 1o render o trecho começava em 0,65 (30 ms do ataque comidos, aviso 'inicio' do portão)."
+  "manter [0,56-0,72]: o ataque do 'A' de 'Amiga' está em 0,62 s do bruto (80-1500 Hz sobe de -39 para +20 dB); no 1o render o trecho começava em 0,65 (30 ms do ataque comidos, aviso 'inicio' do portão).",
+  "Sincronia conferida palavra a palavra contra o rev do portão (out/le-1312-sup03-sinc.py): mediana legenda-rev +0,21 s; onde o rev fica 0,4-0,67 s atrás ('essa situação E o que' 77,9-79,4; 'a dar pro meu cabelo' 86,4-87,2; 'na sua mão' 8,1-8,7; 'você faz tudo certo' 37,3-38,2; 'lugar pra vocês' 147,7-148,1) a energia do bruto confirma o alinhamento (o Whisper do final atrasa nesses trechos). Corrigido pela energia + whisper-janela: 'vitamina' 124,87->125,00, 'vitamina' 125,61->125,74, 'E' 126,17->126,76 ('e o complexo' 126,90/127,00/127,12)."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
