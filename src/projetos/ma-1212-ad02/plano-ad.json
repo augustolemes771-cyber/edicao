@@ -112,6 +112,10 @@
    59.05
   ],
   [
+   59.56,
+   59.7
+  ],
+  [
    61.9,
    62.14
   ],
@@ -177,7 +181,8 @@
   "Cortes de pausa: energia medida nas bordas de cada pedaço cortado (out/ma-1212-ad02-bordas.py, blocos de 20 ms: 150-1500 Hz e >4,5 kHz); manter onde o corte comia fala: 'porque' 12,82-12,98, 'dificuldade' 21,52-21,70, fim de 'dentro' 27,46-27,58, fim de 'intestino' 39,0-39,16, 'E' 40,84-41,0, /s/ de 'estudos' 41,72-41,82, /s/ de 'hábitos' 55,96-56,06, fim de 'situação' 58,88-59,05, /f/ de 'foi' 61,9-62,14, fim de 'funcionar' 68,9-69,04, 'que' 80,9-81,2, fim de 'dentro' 82,76-82,9, fim de 'rotina' 86,72-86,86, fim de 'feno-grego' 91,8-91,94, /s/ de 'naturais' 93,7-93,86, 'é' 100,36-100,5, fim de 'suplemento' 101,63-101,84, fim de 'reais' 107,18-107,36, /s/ de 'significa' 117,22-117,4, fim de 'estoque' 121,22-121,32, /k/ de 'link' 125,4-125,56. O resto dos buracos é respiração.",
   "Sincronia: os avisos legenda-sincronia do portão (37,0-41,7, 44,3-46,4 e 79,3-82,4 s do final) são o Whisper do final ADIANTADO 0,5-0,7 s: na energia do final o ataque de 'E' (39,58), 'ultraprocessados' (40,6), 'pioram' (44,33, oclusão do /p/ antes), 'essa' (45,88) e 'custa' (80,98, oclusão do /k/) cai onde está a legenda (desvio <= 0,12 s; out/ma-1212-ad02-sincronia.py). O de 1,0-3,8 s é o Whisper do portão pondo 'E as suas' em 1,76 s, dentro da pausa com o ronco; a fala volta em 3,88 s do bruto = 2,75 s do final, onde está a legenda. CTA conferido: 'se', 'significa', 'só' com /s/ começando 0,12 s antes da legenda. Correção 16/12 (verificador em Haiku): o .ass fica no tempo ANTES do 1,1x (46,21 s no .ass = 42,01 s no final; 97,65 = 88,77); nos quadros 'ALTOS NÍVEIS DE' entra em 42,10 s e 'EMBAIXO PARA VOCÊ' em 88,83 s, o .ass não está desatualizado. 'DIARIAMENTE' (38,70 s do final = 49,11 s do bruto) e 'ULTRAPROCESSADOS' (40,69) estão certos: no bruto 'quantidade' tem o /tʃ/ e o /dʒ/ em 47,40 e 47,72, pausa 47,76-47,90, 'ideal' com o /dʒ/ em 48,24, 'de' (/dʒ/) 48,60-48,76, 'fibras' 48,77, 'diariamente' 49,11 terminando no /tʃ/ de 'mente' 49,72-49,84 antes da pausa 49,85; 'ultraprocessados' ataca em 40,61 s do final depois de silêncio. O whisper-janela erra o começo das janelas (ex.: põe 'Mas' em 31,00 com a pausa até 31,40; 'E' em 58,79 com a pausa até 59,70) e não serve de prova aqui (out/ma-1212-ad02-varrer.py).",
   "Avisos do portão aceitos: legenda-relampago 'E NÃO É' (0,24 s) e 'E O QUE' (0,20 s) = fala rápida dela; audio-video 0,11 s (fim da sobreposição; o áudio vem copiado da base); audio-buraco curtos nas emendas.",
-  "Produto físico (regra 13): sem música no criativo; roteiro e ref não pedem música: _musica = 'Espresso - Sabrina Carpenter' (a mesma dos outros ADs deste lote); o ronco é efeito sonoro, não música."
+  "Produto físico (regra 13): sem música no criativo; roteiro e ref não pedem música: _musica = 'Espresso - Sabrina Carpenter' (a mesma dos outros ADs deste lote); o ronco é efeito sonoro, não música.",
+  "Correção 16/12 (verificador em Fable, legenda < 0,25 s): vírgula tirada de 'Olha,' (só grafia) para os grupos virarem 'OLHA EU NÃO' / 'POSSO TE CULPAR' / 'POR ISSO' (antes 'ISSO' sozinho 0,17 s); 'E' de 'E não é' começa em 18,68 s do bruto (início do trecho, antes 18,74) e 'E' de 'E o que' em 59,58 s com manter [59,56, 59,70] (0,14 s de silêncio da pausa), para os grupos 'E NÃO É' e 'E O QUE' ficarem >= 0,25 s. Estalo de boca em 31,0 s do bruto (pedaço 30,95-31,18 que ficava entre 'sérios.' e 'Mas'): as pausas [30,7, 31,0] e [31,025, 31,4] do silencios.json foram juntadas em [30,7, 31,4] (antigo em silencios-antes-estalo.json)."
  ],
  "_pendenciasUsuario": []
 }
