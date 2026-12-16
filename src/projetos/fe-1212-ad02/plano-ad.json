@@ -37,9 +37,9 @@
    "modo": "canto",
    "box": [
     10,
-    130,
-    430,
-    526
+    60,
+    400,
+    489
    ]
   }
  ],
@@ -121,7 +121,8 @@
   "Música: produto físico, sem trilha no criativo (regra 13); roteiro e ref não pedem música: _musica = 'Espresso - Sabrina Carpenter' (a mesma dos outros ADs da Fernanda/Larissa destes lotes); só vai no nome do arquivo. O ronco é efeito sonoro, não música.",
   "Início: 'manter' 0,45-0,75 s para a fala não começar colada no 1º quadro (o 'O' ataca em 0,60 s do bruto; o portão avisava fala em 0,02 s).",
   "Sincronia: a legenda segue o alinhamento forçado (MMS_FA) e foi conferida pela energia do bruto em 0,6-5,2 s, 8,4-10,8 s, 39,3-42,0 s, 44,1-47,7 s, 48,6-50,4 s, 50,4-53,8 s e 96,0-97,2 s (CTA): cada palavra no seu ataque (oclusões/vales), desvio < 0,15 s. Os avisos legenda-sincronia do portão (rev 0,5-0,9 s ADIANTADO em 'posso te culpar', 'brasileiros não consomem', 'e maus hábitos ainda podem piorar') são o Whisper do final adiantando: ex. 'podem' e 'piorar' têm a oclusão do /p/ em 50,00 e 50,32 s do bruto, onde a legenda está (50,06/50,34); o rev os põe 0,85 s antes.",
-  "'em' antes de 'psyllium' (64,36 s) tirado da transcrição: o Whisper duplicou o nasal de 'tem' (whisper-janela 63,3-65,2 ouve 'que tem psyllium'; o alinhador deu confiança 0,05); o portão avisava legenda-sobra 'EM PSYLLIUM'. transcricao-orig.json = transcricao-antes-encaixe.json (Whisper original)."
+  "'em' antes de 'psyllium' (64,36 s) tirado da transcrição: o Whisper duplicou o nasal de 'tem' (whisper-janela 63,3-65,2 ouve 'que tem psyllium'; o alinhador deu confiança 0,05); o portão avisava legenda-sobra 'EM PSYLLIUM'. transcricao-orig.json = transcricao-antes-encaixe.json (Whisper original).",
+  "Correção 16/12 (reprova do verificador): a foto 2 (barriga) com box [10,130,430,526] (base y=656) cobria a ponta da sobrancelha direita e o canto do olho de 3,50 a 4,77 s do final; nova caixa [10,60,400,489] (base y=549, acima da sobrancelha em y 570-630; borda direita x=410), mesma proporção, ainda maior que a foto 1 (340x478); entra em 3,9 s do bruto, depois da headline (sai em 3,78 s do bruto = 3,07 s do final). Legenda: 'vivi' -> 'vivia' (whisper-janela 12,6-15,2 e 13,0-14,2 s do bruto ouvem 'vivia'; copy 'vivia') e 'tem' -> 'têm' em 'as fibras têm' (copy), só o texto, sem mudar tempo."
  ],
  "_pendenciasUsuario": []
 }
