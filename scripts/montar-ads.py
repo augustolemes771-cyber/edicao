@@ -62,14 +62,15 @@ def norm(s):
 
 arq_plano = opc('--plano', f'src/projetos/{proj}/plano-ad.json')
 plano = json.load(open(arq_plano, encoding='utf-8')) if os.path.exists(arq_plano) else {}
-# Produto físico (Trello jVr48Aps, 15/12/2026): a IA não põe música no criativo; o nome dela vai só no nome do arquivo (lote.py entregar).
-if plano.get('_produtoFisico'):
+# REGRA DO USUÁRIO (16/12/2026): NUNCA música nos vídeos das criadoras, qualquer produto; só os efeitos sonoros que o roteiro pedir.
+# (Produto físico, Trello jVr48Aps: o nome da música vai só no nome do arquivo, lote.py entregar.)
+if plano:
     for _f in plano.get('fundo', []):
-        if _f.get('audio') == 'mistura': _f.pop('audio'); print('AVISO produto físico: música do fundo retirada')
+        if _f.get('audio') == 'mistura': _f.pop('audio'); print('AVISO sem música: música do fundo retirada')
     _n = len(plano.get('sons', []))
     if _n:
         plano['sons'] = [x for x in plano['sons'] if not x.get('musica')]
-        if len(plano['sons']) < _n: print('AVISO produto físico: música de "sons" retirada')
+        if len(plano['sons']) < _n: print('AVISO sem música: música de "sons" retirada')
 if '--plano' in args and not os.path.exists(arq_plano): erro(f'--plano {arq_plano} não existe')
 liga = lambda nome, campo=None: nome not in desl and not (campo and plano.get(campo))
 

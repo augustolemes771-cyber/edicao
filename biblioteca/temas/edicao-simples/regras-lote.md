@@ -104,8 +104,8 @@ Checklist curto: brief + ficha → ads-literal → whisper-janela nas suspeitas 
   - Refazer as duplas muda o tamanho do gancho e DESLOCA o corpo: somar a diferença em todo `manter`/`cortar`/`produto` do corpo e montar a transcrição = `duplas-gancho.json` + corpo antigo deslocado (não retranscrever o bruto novo; `ads-literal.py --refazer`); conferir cada emenda de tomada pela energia (03/12).
   - Ficaram só para `--stats`: `entrada/lote0212d/oclusao.py` e `entrada/reeditar0212/oclusao-trechos.py`; as cópias duplas-lado-suave/trechos foram aposentadas (02/12).
 - **Vídeo de fundo com a criadora no canto** (17/11)
-  - `fundo` [{de, ate|dur, video, inicio, audio:"troca"|"mistura"}] + `python scripts/mascara.py <p>`; criadora a 0,5 no canto de baixo à direita (17/11).
-  - O fundo roda até acabar com o áudio dele; legenda sobe para y 760 durante o fundo; B-roll só depois do fundo (17/11).
+  - `fundo` [{de, ate|dur, video, inicio, audio:"troca"}] (fundo só com música entra mudo, regra 13) + `python scripts/mascara.py <p>`; criadora a 0,5 no canto de baixo à direita (17/11).
+  - O fundo roda até acabar, com o áudio dele só quando tem fala; legenda sobe para y 760 durante o fundo; B-roll só depois do fundo (17/11).
   - `"ateFala": true` (sem ate/dur) faz o clipe sair quando ela volta a falar; use junto com `manter` na pausa (02/12).
 - **Ronco/som na pausa** ("ronca assim?", "barulho do começo")
   - Pausa gravada: `entrada/lote2711/ronco.py <p>` mede a pausa; som com `sons` + `manter` (27/11).
