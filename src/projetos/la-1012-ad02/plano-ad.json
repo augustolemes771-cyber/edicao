@@ -10,7 +10,8 @@
   "Gestos pelos quadros 5/s do bruto (out/la-1012-ad02-gancho.jpg): dedo erguido 3,9-5,7 s (lado direito do quadro), 6,5-8,5 s (esquerdo), 9,3-10,6 s (direito). Fotos 1-3 entram no 'assim' e ficam ~1 s (1,1 s do bruto a 1,1x); das pausas mudas só fica o trecho do dedo erguido necessário para 1 s (manter), o resto sai.",
   "Música: produto físico, sem trilha no criativo (regra 13); roteiro e ref não pedem música: _musica = 'Espresso - Sabrina Carpenter', a mesma dos outros ADs deste lote (la-1012-ad05/ad06, fe-1012-ad06).",
   "manter pela energia das bordas de corte (receitas out/la-1012-ad02-buracos.py e -bordas.py; banda 80-400/150-1500/>4,5 kHz, blocos de 10-20 ms; lições 76/81/83): 'e óxido' 91,06-91,66 (o silêncio do montar comia 'xido' e o 'e'; manter 90,55-91,92 emendado aos vizinhos porque o filtro de órfão tirava o trecho isolado); 'e' entre treonato e quelato 120,19-120,29; /s/ de início de 'Só' 0,54, 'Segundo' 45,69, 'sete' 80,54, 'se' 112,38, 'só' 129,91; meio de 'desconto' 134,15-134,25 (corte de 0,1 s dentro da palavra); fins fracos de 'usar' 31,77-31,92, 'amenizando' 58,08-58,16, 'diminuindo' 74,55-74,67, 'dentes' 107,46-107,56, 'magnésio' 115,1, 'taurato' 119,35, 'quelato' 121,17, 'rápido' 143,28-143,34 e ataque nasal de 'Então' 143,60-143,70; última palavra 'tempo' (manter até o fim do bruto). Ficam fora (respiração/ruído < 5 dB sem vozeado 80-400 Hz): 39,85-40,11, 49,62, 50,62, 140,91-140,97, 33,0-33,3 (inspiração antes de 'Primeiro').",
-  "Correção 16/12 (verificador): o evento 'SÓ' (fim de 'numa fórmula só', 82,81 s do bruto) atravessava o fim da tela dividida (produto até 83,117 = 68,433 s editado) e ia para y 1400, em cima do rosto na metade de baixo. O montar-ads põe a altura pelo meio do evento; sem opção no plano, o final foi montado pelo invólucro scratchpad/la-1012-ad02/montar-so-fix.py, que só troca os 2 eventos do 'SÓ' (Pombo/Pop) para y 956/960 e termina em 1:08.43 editado (62,21 s do final). Remontar só com scripts/montar-ads.py desfaz isto: refaça a mesma troca no .ass."
+  "Correção 16/12 (verificador): o evento 'SÓ' (fim de 'numa fórmula só', 82,81 s do bruto) atravessava o fim da tela dividida (produto até 83,117 = 68,433 s editado) e ia para y 1400, em cima do rosto na metade de baixo. O montar-ads põe a altura pelo meio do evento; sem opção no plano, o final foi montado pelo invólucro scratchpad/la-1012-ad02/montar-so-fix.py, que só troca os 2 eventos do 'SÓ' (Pombo/Pop) para y 956/960 e termina em 1:08.43 editado (62,21 s do final). Remontar só com scripts/montar-ads.py desfaz isto: refaça a mesma troca no .ass.",
+  "Correção 16/12 (2ª verificação): começo falso de 'dimalato' depois de 'numa fórmula só' (fragmento 83,44-84,06, riso e silêncio até 85,58; energia: 'só' termina 82,97, fragmento -> 83,40, 'Dimalato' vozeado em 85,60): cortar [83,3, 85,58]; a tela dividida (até 83,117) não muda. 'DESCONTO' (última palavra antes do split do CTA) saía 0,02 s depois da entrada do split e ficava 1 quadro em y 1400 sobre o rosto: agora termina 0,06 s antes do 'É'. As duas trocas (SÓ e DESCONTO) são feitas pelo invólucro scratchpad/la-1012-ad02/montar-fix2.py (substitui o montar-so-fix.py)."
  ],
  "_pendenciasUsuario": [],
  "headline": null,
@@ -19,6 +20,10 @@
   [
    23.0,
    26.35
+  ],
+  [
+   83.3,
+   85.58
   ]
  ],
  "manter": [
