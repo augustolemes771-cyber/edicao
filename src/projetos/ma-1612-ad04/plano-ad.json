@@ -13,7 +13,8 @@
   "Roupa: ela está de blazer cinza claro o vídeo todo (o roteiro pedia jaleco 'veja a ref'): material gravado, não é coisa de edição.",
   "piii: tom de 1 kHz gerado (public/projetos/ma-1612-ad04/piii.wav, 1,08 s) no lugar de 'perigosa' medida pela energia (ataque 3,40, /s/ 4,26-4,30, 'a' até 4,44).",
   "semGrafia: a correção automática de grafia pela copy trocava 'muita atenção' (falado) por 'muito a atenção' (palavra 'a' que ela não fala); legenda segue a fala (regra 16/12). Sem ela, 'porta comprimidos' fica em duas palavras, como falado.",
-  "Bordas dos cortes de pausa medidas (out/ma-1612-ad04-buracos.py e -sibilantes.py, regra 14/12): manter no fim de 'perigosa' (4,30-4,50: o corte de 0,10 s encurtava o trecho bipado e o piii invadia 'hoje'), no /s/ final de 'baratas' (54,20-54,50), no /k/ de 'que' em 'separado que vai' (93,46-93,62) e no ataque de 'bem' (143,80-143,95). 'amigas' (/s/ até 75,42, trecho até 75,45) ok."
+  "Bordas dos cortes de pausa medidas (out/ma-1612-ad04-buracos.py e -sibilantes.py, regra 14/12): manter no fim de 'perigosa' (4,30-4,50: o corte de 0,10 s encurtava o trecho bipado e o piii invadia 'hoje'), no /s/ final de 'baratas' (54,20-54,50), no /k/ de 'que' em 'separado que vai' (93,46-93,62) e no ataque de 'bem' (143,80-143,95). 'amigas' (/s/ até 75,42, trecho até 75,45) ok.",
+  "rosto.json pegou a mão/mesa como queixo em 28 amostras (valor ~1880-1930: legenda ia para pos(540,1700)); trocadas pela mediana dos vizinhos (original em rosto-orig.json), regra 12/12."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",

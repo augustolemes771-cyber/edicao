@@ -9,7 +9,7 @@
   "TOMADA ENGOLIDA 65-75 s do ads-literal é falsa: whisper-janela 69,5-78,5 ouve uma tomada só ('o que finalmente me ajudou de verdade foi esse Fit Hair aqui, da Always Fit. Ele me ajudou'); era só o Whisper empilhando as palavras em 73,9-76,4. Corrigido pelo alinhamento.",
   "Transcrição: grafia 'anti-qued' -> 'antiqueda', 'está' -> 'tá' (gancho, como ela fala); tempos por alinhamento forçado MMS_FA (out/ma-1212-ad03-alinhar.py + aplicar-alinhado.py, receita fe-1212-ad03/le-1312-sup03). Ajustes pela energia (out/ma-1212-ad03-energia.py): 'olha' 13,84 (fala baixa, -10 dB, dentro da 'pausa' 13,1-14,55 do silencios.json: manter 13,80-14,20); 'a dar pro meu' 78,00/78,36/78,66/78,88 (o 'a' é fraco, manter 77,97-78,42); 'que é a' 90,62/90,70/90,78.",
   "silencios.json: pausas 2,725-3,475 e 3,5-4,025 juntadas (entre elas só um estalo de boca de 40 ms em 3,48 s, que virava um trecho de 0,2 s no gancho); original em silencios-orig.json.",
-  "manter nas bordas de corte medidas pela energia (out/ma-1212-ad03-bordas.py, receita le-1312-sup03: voz 150-1500/80-400 Hz e fricativa >4,5 kHz em blocos de 10 ms), duas passadas.",
+  "manter nas bordas de corte medidas pela energia (out/ma-1212-ad03-bordas.py, receita le-1312-sup03: voz 150-1500/80-400 Hz e fricativa >4,5 kHz em blocos de 10 ms), duas passadas; tirados os que eram respiração (37,4-37,6 e 111,46-111,87: ruído largo -15/-20 dB sem palavra); manter 1,26-1,40 para o ataque do 'O' (1,34 s) não ficar a 20 ms do início.",
   "Tela dividida (colagem da ref ssstik.io_1796775078797, recorte do rosto pelo rosto-topo) + headline de 0 a 5,60 s do bruto (~3,1 s no final), cobrindo 'O seu cabelo tá assim? Ou ele tá ficando assim na sua' enquanto ela aponta pra cima. A foto da mão com cabelo (Captura 211310) entra quando a tela dividida sai e fica ~3 s (5,60-9,30 s do bruto), um pouco grande (500 px), no canto de cima à DIREITA: em 4-6,5 s ela aponta pra cima com a mão do lado direito do quadro (regra 11/12).",
   "Produto: ela NÃO mostra o pote em nenhum quadro (folha a cada 3 s e folha 2 fps de 73-79 s): B-roll mockup do Fit Hair sem fundo (fit-hair-sem-fundo.png, o mesmo de le-1312-sup03/li-0812-01) flutuando, 5 s a partir de 'esse Fit Hair aqui' (73,38 s do bruto), sem tela dividida e sem fundo branco, no canto de cima à esquerda (em 73-74,5 s ela aponta pra cima com a mão do lado esquerdo do quadro). Sobreposto depois do render (out/ma-1212-ad03-sobrepor.py) porque o montar-ads achata PNG transparente.",
   "Produto físico (suplemento): sem música no criativo (regra 13); _musica 'Espresso - Sabrina Carpenter', a mesma do mesmo AD em fe-1212-ad03/le-1312-sup03 (roteiro e ref não pedem música)."
@@ -23,6 +23,10 @@
   ]
  ],
  "manter": [
+  [
+   1.26,
+   1.4
+  ],
   [
    4.6,
    4.7
@@ -68,14 +72,6 @@
    37.39
   ],
   [
-   37.4,
-   37.47
-  ],
-  [
-   37.43,
-   37.57
-  ],
-  [
    40.43,
    40.63
   ],
@@ -118,14 +114,6 @@
   [
    109.04,
    109.2
-  ],
-  [
-   111.46,
-   111.78
-  ],
-  [
-   111.76,
-   111.87
   ],
   [
    116.3,
