@@ -12,7 +12,12 @@
   "Grafia do Whisper (out/lo-1412-4-grafia.py): 'Revitabilo' -> 'Revita' + 'Beauty' (duas entradas, regra 12/12 v0812-ad03), 'petilcomalamina' -> 'metilcobalamina'.",
   "Legenda azul: o montar-ads não tem estilo de marcação azul; out/lo-1412-4-montar-azul.py executa o scripts/montar-ads.py sem alterá-lo, trocando só a cor da caixa VermCaixa (vermelho -> azul RGB 24,96,198 da captura) e a fonte Anton -> Arial Black (como lo-1412-3).",
   "Legenda segue a fala, não a copy: 'nenhum efeito', 'versões mais baratinhas', 'O que isso significa?', 'gente', 'né?', 'bem limpa, estruturada', 'super bem embaladinho', 'Olha, eu já deixei um link aqui embaixo', 'Aproveita!' (falas fora da copy mantidas, naturais, não são tomada).",
-  "Roupa: no gancho (0-12,7 s) ela está de regata listrada e de camisa do 'Bom, muita gente' em diante; o roteiro pedia jaleco: material gravado, não é coisa de edição."
+  "Roupa: no gancho (0-12,7 s) ela está de regata listrada e de camisa do 'Bom, muita gente' em diante; o roteiro pedia jaleco: material gravado, não é coisa de edição.",
+  "Pontuação de fim de frase (out/lo-1412-4-pontuar.py, depois do aplicar-alinhado): o Whisper deste bruto não pôs ponto e a legenda juntava fim e começo de frase ('AO DIA ESSE', 'NERVOS ELA', 'ENTREGA OLHA'); 34 palavras ganharam '.'/',' (palavras iguais).",
+  "Produto no canto de cima à DIREITA: em 'esse produto aqui, gente' ela não aponta com o dedo, mostra a palma da mão aberta do lado direito do quadro (como se vê no vídeo; quadros 88,3-90,1 s do bruto em out/lo-1412-4-folha-aponta.jpg). Entra no quadro 2140 do final, junto com a legenda 'ESSE PRODUTO AQUI' (out/lo-1412-4-v-produto.jpg).",
+  "Bordas de corte (regra 14/12, out/lo-1412-4-sibilantes.py e -buracos.py): todas as fricativas de borda ficam dentro dos trechos; os pedaços cortados com agudo são respiração (-12 a +8 dB na banda da voz contra +20 a +28 da fala, sem 80-400 Hz).",
+  "Portão APROVADO com 4 avisos: audio-video 0,09 s (padrão); legenda-relampago 'ELE É UM' 0,24 s (fala rápida, 'Ele é um complexo B'); legenda-sincronia 53,7-55,6 'A B6 E A B9' = Whisper do portão (alinhamento forçado no áudio do final, out/lo-1412-4-sinc.py: 386 palavras, mediana -0,03 s, só 1 > 0,3 s: 'ELA' do gancho, -0,34, onde o alinhador se confunde com o piii; pela energia 'ela' começa em 2,96 s do bruto = 2,31 s do final, legenda 2,32); transcricao-editada 'perigosa' = bipada de propósito e escrita 'PERIG@SA'.",
+  "Piii no final: -18,4 dB RMS contra -17,3/-16,3 dB da fala antes/depois; o Whisper do portão ouve 'ela é f***.' (a palavra não vaza)."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
