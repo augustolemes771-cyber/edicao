@@ -5,27 +5,108 @@
  "_musica": "Espresso - Sabrina Carpenter",
  "split": [],
  "fotos": [
-  {"de": 0, "ate": 3.91, "img": "public/projetos/v1212-ad01/headline.png", "modo": "canto", "box": [72, 110, 935, 90]},
-  {"de": 2.40, "ate": 5.75, "img": "public/projetos/v1212-ad01/foto1-intestino.png", "modo": "canto", "box": [640, 230, 320, 450]},
-  {"de": 5.75, "ate": 7.9, "img": "public/projetos/v1212-ad01/foto2-barriga.png", "modo": "canto", "box": [30, 120, 420, 514]}
+  {
+   "de": 0,
+   "ate": 3.91,
+   "img": "public/projetos/v1212-ad01/headline.png",
+   "modo": "canto",
+   "box": [
+    72,
+    110,
+    935,
+    90
+   ]
+  },
+  {
+   "de": 2.5,
+   "ate": 5.8,
+   "img": "public/projetos/v1212-ad01/foto1-intestino.png",
+   "modo": "canto",
+   "box": [
+    640,
+    230,
+    320,
+    450
+   ]
+  },
+  {
+   "de": 5.8,
+   "ate": 7.9,
+   "img": "public/projetos/v1212-ad01/foto2-barriga.png",
+   "modo": "canto",
+   "box": [
+    30,
+    120,
+    420,
+    514
+   ]
+  }
  ],
  "produto": [],
  "headline": null,
  "sons": [
-  {"de": 2.40, "arquivo": "public/projetos/v1212-ad01/ronco-estomago.wav", "inicio": 0.3, "dur": 1.4, "volume": 0.7, "modo": "mistura"},
-  {"de": 3.80, "arquivo": "public/projetos/v1212-ad01/ronco-estomago.wav", "inicio": 1.2, "dur": 1.9, "volume": 0.3, "modo": "mistura"}
+  {
+   "de": 2.5,
+   "arquivo": "public/projetos/v1212-ad01/ronco-estomago.wav",
+   "inicio": 0.3,
+   "dur": 1.3,
+   "volume": 0.7,
+   "modo": "mistura"
+  },
+  {
+   "de": 3.8,
+   "arquivo": "public/projetos/v1212-ad01/ronco-estomago.wav",
+   "inicio": 1.1,
+   "dur": 2.0,
+   "volume": 0.3,
+   "modo": "mistura"
+  }
  ],
  "legenda": "meio",
  "estiloLegenda": "vermelho",
  "cortar": [],
- "manter": [[2.40, 3.80], [5.75, 7.35]],
+ "manter": [
+  [
+   1.95,
+   3.8
+  ],
+  [
+   5.8,
+   7.35
+  ],
+  [
+   21.76,
+   21.86
+  ],
+  [
+   31.4,
+   31.63
+  ],
+  [
+   47.7,
+   47.88
+  ],
+  [
+   86.2,
+   86.4
+  ],
+  [
+   89.82,
+   89.95
+  ],
+  [
+   92.78,
+   92.9
+  ]
+ ],
  "_avisos": [
   "Uma tomada só, sem regravação: o ads-literal acusou 'me ajudou de verdade foi esse Mounjarinho aqui. Ele me ajudou' (53,7-57,5 s), que são duas frases da copy (paralelas), não regravação.",
   "Assets do mesmo AD já aprovado (lo-0912-1, mesma ref ssstik.io_1796772710815 e mesma captura de tela): headline.png, foto1-intestino.png, foto2-barriga.png e ronco-estomago.wav (recorte da ref 1,5-4,6 s no stem no_vocals do demucs, sem voz).",
-  "Pausas gravadas mantidas (ela aponta pra cima, pedido do roteiro): 2,40-3,80 s (foto 1 + ronco) e 5,75-7,35 s (foto 2); o resto da 2ª pausa (7,35-7,8) sai.",
+  "Pausas gravadas mantidas (ela aponta pra cima, pedido do roteiro): 1,95-3,80 s (fim de 'assim?' com o /s/ inteiro + pausa da foto 1 e do ronco) e 5,80-7,35 s (foto 2); o resto da 2ª pausa (7,35-7,8) sai.",
   "Ronco: voz da Vanessa no bruto -10,1 LUFS e o recorte -11,4 LUFS; volume 0,7 na pausa (ronco ~3 dB abaixo da voz) e 0,3 por baixo de 'E as suas camisetas marcam assim?' (regra 10); 3,3 s editados = 3,0 s no final (o arquivo tem 2,8 s de som: o 2º item repete a partir de 1,2 s do recorte).",
   "Transcrição: 'monjarinho' -> 'Mounjarinho' (ela fala assim) e 'piscínio' -> 'psyllium' (Whisper). Tempos encaixados por alinhamento forçado MMS_FA (out/v1212-ad01-alinhar.py + aplicar-alinhado.py): o Whisper adiantava as frases até 2 s no gancho e ~0,8-1 s no resto.",
-  "Produto físico (regra 13): sem música; _musica = 'Espresso - Sabrina Carpenter' (sem pedido no roteiro/ref; a mesma dos outros ADs do lote)."
+  "Produto físico (regra 13): sem música; _musica = 'Espresso - Sabrina Carpenter' (sem pedido no roteiro/ref; a mesma dos outros ADs do lote).",
+  "Bordas de corte medidas (out/v1212-ad01-buracos.py, blocos de 10 ms, 80-400 / 150-1500 / >4,5 kHz): manter curtos para não comer o /s/ final de 'sérios' (31,46-31,59), o /s/ de 'se' (86,26) e de 'significa' (89,88), o /ʒ/ de 'Junto' (21,82), o fim de 'ultraprocessados' (47,7-47,88) e o 'É' de 'É só' (92,85). O resto dos pedaços cortados é respiração (só >4,5 kHz/150-1500 fraco, 80-400 Hz < -20 dB)."
  ],
  "_pendenciasUsuario": []
 }
