@@ -11,7 +11,8 @@
   "Produto: a criadora não mostra o Complexo B em nenhum quadro (folha do bruto a cada 3 s; em 'Esse produto aqui, ó' só gesticula): B-roll SEM FUNDO (.painel/mcf/ref/revita-complexo-b-sem-fundo.png) sobreposto com alfa depois do montar-ads (regra 04/12 do PNG transparente; out/ma-1612-ad02-sobrepor.py) no canto de cima à direita, de 'Esse produto aqui' (101,12 s do bruto) até o fim.",
   "Render: montar-ads com --saida out/ma-1612-ad02-final-base.mp4 e sobreposição do PNG por out/ma-1612-ad02-sobrepor.py (pela fila) -> out/ma-1612-ad02-final.mp4; remontar exige refazer a sobreposição.",
   "Produto físico (suplemento): sem música no criativo (regra 13); _musica = 'Espresso - Sabrina Carpenter', a mesma dos lotes de suplementos de 10-13/12 (roteiro e ref não pedem música).",
-  "manter pelas bordas de corte medidas (out/ma-1612-ad02-bordas.py / bordas2.py, blocos de 10 ms, 150-4000 Hz, 80-400 Hz e razão >4,5 kHz): fim de 'velha' 2,22-2,36 e /s/ de 'Será' 2,70; 'por' de 'porque' 9,76-9,84; /f/ de 'Fica' 11,69; fim de 'nenhum' 23,35; 'porquê' 24,55-24,61; fim de 'direta' 26,00-26,12; fim de 'erro' 51,58; fim de 'completo' 110,95-111,05; 'metilcobalamina, a' 114,18-114,25; depois de 'link' 151,85-151,91. Os demais pedaços cortados com energia são respiração (sem 80-400 Hz)."
+  "manter pelas bordas de corte medidas (out/ma-1612-ad02-bordas.py / bordas2.py, blocos de 10 ms, 150-4000 Hz, 80-400 Hz e razão >4,5 kHz): fim de 'velha' 2,22-2,36 e /s/ de 'Será' 2,70; 'por' de 'porque' 9,76-9,84; /f/ de 'Fica' 11,69; fim de 'nenhum' 23,35; 'porquê' 24,55-24,61; fim de 'direta' 26,00-26,12; fim de 'erro' 51,58; fim de 'completo' 110,95-111,05; 'metilcobalamina, a' 114,18-114,25; depois de 'link' 151,85-151,91. Os demais pedaços cortados com energia são respiração (sem 80-400 Hz).",
+  "Bipe: com volume 1,0 ficou a -14,2 dB RMS (= p90 da fala, -14,0; mediana -19,6): volume 0,7 (~-17 dB, perto do p75 da fala)."
  ],
  "_pendenciasUsuario": [],
  "legenda": "meio",
@@ -19,6 +20,10 @@
  "headline": null,
  "cortar": [],
  "manter": [
+  [
+   0.8,
+   1.0
+  ],
   [
    2.15,
    2.4
@@ -75,7 +80,7 @@
    "de": 10.28,
    "arquivo": "public/projetos/ma-1612-ad02/piii.wav",
    "dur": 1.06,
-   "volume": 1.0
+   "volume": 0.7
   }
  ],
  "fotos": [],
