@@ -9,11 +9,25 @@
   "Transcrição (grafia): 'Monjara em psyllium' -> 'Mounjarin Psyllium' (2x, 1,1 e 75,2 s): 'Monjara' + 'em' viram UMA entrada 'Mounjarin' (o 'em' é o fim do nome); out/fe-1212-ad06-texto.py; original em transcricao-orig.json. O portão pode avisar transcricao-editada por isso (nenhuma palavra falada apagada).",
   "Sincronia: transcrição inteira encaixada por ALINHAMENTO FORÇADO (torchaudio MMS_FA, venv-demucs, CPU; out/fe-1212-ad06-alinhar.py + aplicar-alinhado.py, receita fe-1212-ad05).",
   "Roupa (itens 3 e 4, pedidos à criadora): gancho 'Tomei o Mounjarin Psyllium... farsa' gravado de blusa preta em outro cenário (roupa normal, como a ref); o resto de jaleco branco (aspecto de especialista). Cumprido pela gravação.",
-  "Música: produto físico (cápsulas) -> sem música no criativo (regra 13); roteiro e ref não pedem música: _musica = 'Espresso - Sabrina Carpenter', a mesma dos outros ADs do lote 1612; só vai no nome do arquivo."
+  "Música: produto físico (cápsulas) -> sem música no criativo (regra 13); roteiro e ref não pedem música: _musica = 'Espresso - Sabrina Carpenter', a mesma dos outros ADs do lote 1612; só vai no nome do arquivo.",
+  "manter de consoantes que o corte de pausas comia (energia 150-4000 Hz e razão >4,5 kHz em blocos de 20 ms; out/fe-1212-ad06-bordas.py/buracos.py): /s/ de 'Só' (ataque 37,03; trecho começava 37,08) 36,98-37,12; /v/ de 'vêm' (vozeado desde 42,36; corte 42,32-42,38) 42,28-42,42; /s/ de 'Se' (ataque 91,18; trecho começava 91,22) 91,13-91,25."
  ],
  "_pendenciasUsuario": [],
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   36.98,
+   37.12
+  ],
+  [
+   42.28,
+   42.42
+  ],
+  [
+   91.13,
+   91.25
+  ]
+ ],
  "produto": [],
  "fotos": [],
  "split": [],
