@@ -496,27 +496,19 @@
   "_trecho": 6
  },
  {
-  "text": " ânimo",
+  "text": " ânimo,",
   "startMs": 34864,
-  "endMs": 35104,
+  "endMs": 35124,
   "timestampMs": null,
   "confidence": 0.813,
   "_trecho": 6
  },
  {
-  "text": " nenhum,",
-  "startMs": 35104,
+  "text": " tá?",
+  "startMs": 35165,
   "endMs": 35325,
   "timestampMs": null,
-  "confidence": 0.071,
-  "_trecho": 6
- },
- {
-  "text": " tá?",
-  "startMs": 35325,
-  "endMs": 35445,
-  "timestampMs": null,
-  "confidence": 0.01,
+  "confidence": 0.905,
   "_trecho": 6
  },
  {
@@ -1850,9 +1842,57 @@
  {
   "text": " cápsulas",
   "startMs": 108797,
-  "endMs": 111820,
+  "endMs": 109397,
   "timestampMs": null,
-  "confidence": 0.113,
+  "confidence": 0.068,
+  "_trecho": 8
+ },
+ {
+  "text": " Só",
+  "startMs": 110919,
+  "endMs": 111059,
+  "timestampMs": null,
+  "confidence": 0.279,
+  "_trecho": 8
+ },
+ {
+  "text": " não",
+  "startMs": 111059,
+  "endMs": 111199,
+  "timestampMs": null,
+  "confidence": 0.153,
+  "_trecho": 8
+ },
+ {
+  "text": " comete",
+  "startMs": 111199,
+  "endMs": 111600,
+  "timestampMs": null,
+  "confidence": 0.323,
+  "_trecho": 8
+ },
+ {
+  "text": " o",
+  "startMs": 111600,
+  "endMs": 111640,
+  "timestampMs": null,
+  "confidence": 0.376,
+  "_trecho": 8
+ },
+ {
+  "text": " mesmo",
+  "startMs": 111640,
+  "endMs": 111900,
+  "timestampMs": null,
+  "confidence": 0.492,
+  "_trecho": 8
+ },
+ {
+  "text": " que...",
+  "startMs": 111920,
+  "endMs": 112080,
+  "timestampMs": null,
+  "confidence": 0.437,
   "_trecho": 8
  },
  {
