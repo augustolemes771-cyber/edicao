@@ -5,9 +5,9 @@
  "_avisos": [
   "Produto físico (regra 13): sem música no criativo; roteiro e ref não pedem música: _musica = 'Espresso - Sabrina Carpenter', a mesma dos outros ADs do lote; só vai no nome do arquivo.",
   "Tomada errada cortada: 19,28-21,20 'E o pior, tudo.' (recomeço 'E o pior, tu pode estar...' em 21,28).",
-  "'que vai aparecer aqui embaixo, ó, que vai aparecer aqui embaixo pra você' (124,5-127,2) fica: a copy tem as duas frases ('o link aqui abaixo, ó, que vai aparecer aqui embaixo'); é ênfase do CTA, não tomada.",
+  "Repetição no CTA 'o link que vai aparecer aqui embaixo, ó, que vai aparecer aqui embaixo pra você' (portão: frase-repetida): pela regra 3 (mesma frase 2x = tomada, fica a última) cortado 124,49-125,82 ('que vai aparecer aqui embaixo, ó,'); fica 'É só apertar o link que vai aparecer aqui embaixo pra você', emenda entre o /k/ de 'link' e o /k/ de 'que' (medido pela energia).",
   "'Clique já!' falado no fim (132,3-132,85, voz medida pela energia, whisper-janela confirma) fica como fecho do CTA.",
-  "manter nas bordas em que o corte de pausas comia sílaba (medido em blocos de 10-20 ms): 'assiM' 6,08-6,22; /s/ de 'preciSa' 7,11-7,39; 'gringA' 15,22; /s/ de 'meseS' 24,48; 'jeitO' 31,28-31,34; 'amenizandO' 56,62; /s/ de 'Selênio' 82,16 e 'Cisteína' 82,98; /s/ de 'Segue' 113,64-113,88; 'campanhA' 122,92; /s/ de 'Se aparecer' 127,65.",
+  "manter no /s/ de 'Só' (0,44, início) e nas bordas em que o corte de pausas comia sílaba (medido em blocos de 10-20 ms): 'assiM' 6,08-6,22; /s/ de 'preciSa' 7,11-7,39; 'gringA' 15,22; /s/ de 'meseS' 24,48; 'jeitO' 31,28-31,34; 'amenizandO' 56,62; /s/ de 'Selênio' 82,16 e 'Cisteína' 82,98; /s/ de 'Segue' 113,64-113,88; 'campanhA' 122,92; /s/ de 'Se aparecer' 127,65.",
   "Transcrição encaixada por alinhamento forçado (MMS_FA, out/li-1012-03-alinhar.py) porque o Whisper do bruto adiantava até 1,4 s; fotos do gancho emendadas nos 3 'assim' (~1 s cada já com os cortes de pausa)."
  ],
  "_pendenciasUsuario": [],
@@ -16,9 +16,17 @@
   [
    19.28,
    21.2
+  ],
+  [
+   124.49,
+   125.79
   ]
  ],
  "manter": [
+  [
+   0.38,
+   0.7
+  ],
   [
    5.9,
    6.3
