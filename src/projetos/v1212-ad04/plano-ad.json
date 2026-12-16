@@ -5,7 +5,7 @@
  "split": [
   {
    "de": 0,
-   "ate": 18.6,
+   "ate": 11.48,
    "video": "public/projetos/v1212-ad04/ssstik.io_1796776329279.mp4",
    "inicio": 0,
    "crop": "400:352:88:0",
@@ -60,7 +60,7 @@
   "Repetições suspeitas do ads-literal conferidas e mantidas (são da copy, não tomadas erradas): 80,3-86,2 'me ajudou de verdade ... Ele me ajudou' e 96,4-101,4 'que ajuda a manter ... que ajuda na retenção'.",
   "Transcrição: grafia 'vício' -> 'viço' (nenhuma palavra apagada). Tempos de todas as palavras pelo alinhamento forçado MMS_FA (out/v1212-ad04-alinhar.py + aplicar-alinhado.py); o Whisper adiantava o gancho até 1,5 s.",
   "Produto: ela mostra o pote do Rejuvex Ultra de ~81 s até o fim do bruto (folha out/v1212-ad04-folha.jpg): sem B-roll (regra 4).",
-  "Tela dividida: só a ilustração de cima do ssstik.io_1796776329279 (mesmo recorte 400x352 de lo-0912-4, mesmo AD), sem o áudio dele, ~8 s no início.",
+  "Tela dividida: só a ilustração de cima do ssstik.io_1796776329279 (mesmo recorte 400x352 de lo-0912-4, mesmo AD), sem o áudio dele, de 0 a 11,48 s do bruto = 0-7,65 s do final (pedido: 8 s): termina no fim das 3 perguntas do gancho, junto com o início do grupo de legenda 'Olha', para a legenda não pular com a tela dividida ainda ativa.",
   "Headline entra por sobreposição depois do render (tarja vermelha arredondada, texto branco, centro do vídeo, 0-3 s), script out/v1212-ad04-sobrepor.py sobre out/v1212-ad04-final-base.mp4, como em lo-0912-4.",
   "manter [[2.3,2.95],[5.95,6.6]]: ~0,65 s de cada pausa gravada em que ela aponta pra cima para o vídeo de cima (pedido 'Criadora: Aponta pra cima'); o resto da pausa sai pelo padrão.",
   "Bordas de corte medidas (out/v1212-ad04-bordas.py e buracos.py, energia >4,5 kHz e 80-400 Hz em blocos de 10-20 ms): manter para não comer /s/ de início ('sem' 24,78, 'São' 115,10, 'se' 130,25, 'significa' 134,17), o 'ço' de 'viço' (105,32-105,60), o /k/ de 'que' (108,02), o /ks/ de 'Rejuvex' (84,0) e o /s/ final de 'juntos' (68,3)."

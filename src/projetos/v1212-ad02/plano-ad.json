@@ -5,20 +5,96 @@
  "_musica": "Espresso - Sabrina Carpenter",
  "split": [],
  "fotos": [
-  {"de": 0, "ate": 3.85, "img": "public/projetos/v1212-ad02/headline.png", "modo": "canto", "box": [72, 230, 935, 90]},
-  {"de": 2.3, "ate": 5.45, "img": "public/projetos/v1212-ad02/foto1-intestino.png", "modo": "canto", "box": [40, 420, 340, 478]},
-  {"de": 5.45, "ate": 8.4, "img": "public/projetos/v1212-ad02/foto2-barriga.png", "modo": "canto", "box": [30, 420, 440, 538]}
+  {
+   "de": 0,
+   "ate": 3.85,
+   "img": "public/projetos/v1212-ad02/headline.png",
+   "modo": "canto",
+   "box": [
+    72,
+    230,
+    935,
+    90
+   ]
+  },
+  {
+   "de": 2.3,
+   "ate": 5.45,
+   "img": "public/projetos/v1212-ad02/foto1-intestino.png",
+   "modo": "canto",
+   "box": [
+    40,
+    420,
+    340,
+    478
+   ]
+  },
+  {
+   "de": 5.45,
+   "ate": 8.4,
+   "img": "public/projetos/v1212-ad02/foto2-barriga.png",
+   "modo": "canto",
+   "box": [
+    30,
+    420,
+    440,
+    538
+   ]
+  }
  ],
  "produto": [],
  "headline": null,
  "sons": [
-  {"de": 2.3, "arquivo": "public/projetos/v1212-ad02/ronco-estomago.wav", "inicio": 0, "dur": 1.05, "volume": 1.2, "modo": "mistura"},
-  {"de": 3.46, "arquivo": "public/projetos/v1212-ad02/ronco-estomago.wav", "inicio": 1.05, "dur": 1.95, "volume": 0.5, "modo": "mistura"}
+  {
+   "de": 2.3,
+   "arquivo": "public/projetos/v1212-ad02/ronco-estomago.wav",
+   "inicio": 0,
+   "dur": 1.05,
+   "volume": 1.2,
+   "modo": "mistura"
+  },
+  {
+   "de": 3.46,
+   "arquivo": "public/projetos/v1212-ad02/ronco-estomago.wav",
+   "inicio": 1.05,
+   "dur": 1.95,
+   "volume": 0.5,
+   "modo": "mistura"
+  }
  ],
  "legenda": "meio",
  "estiloLegenda": "vermelho",
  "cortar": [],
- "manter": [[2.3, 3.5], [5.42, 6.7]],
+ "manter": [
+  [
+   2.3,
+   3.5
+  ],
+  [
+   5.42,
+   6.7
+  ],
+  [
+   16.8,
+   17.06
+  ],
+  [
+   23.98,
+   24.12
+  ],
+  [
+   85.83,
+   85.92
+  ],
+  [
+   95.24,
+   95.45
+  ],
+  [
+   98.65,
+   98.8
+  ]
+ ],
  "_avisos": [],
  "_pendenciasUsuario": []
 }
