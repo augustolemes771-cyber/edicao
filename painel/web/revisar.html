@@ -54,7 +54,7 @@
 					<video id="vEditado" controls preload="metadata" playsinline></video>
 				</figure>
 				<figure class="painel" id="pOriginal" hidden>
-					<figcaption>Original <select id="qualOriginal" hidden></select></figcaption>
+					<figcaption><span id="rotOriginal">Original</span> <select id="qualOriginal" hidden></select></figcaption>
 					<video id="vOriginal" controls preload="metadata" playsinline></video>
 					<div class="sem" id="semOriginal" hidden>Esta pasta não tem o vídeo original.</div>
 				</figure>
@@ -63,7 +63,13 @@
 					<div id="roteiro"></div>
 				</article>
 			</div>
-			<div class="decidir">
+			<div class="decidir" id="decidirDup" hidden>
+				<div class="botoes">
+					<button class="btn perigo-contorno grande" id="dupSim" title="É o mesmo vídeo: sai da pasta a editar">Duplicado: tirar da pasta</button>
+					<button class="btn aprovar grande" id="dupNao" title="Foi colocado corretamente: vai para Pendentes">Aprovado: deve ser editado</button>
+				</div>
+			</div>
+			<div class="decidir" id="decidir">
 				<div class="reprovar" id="caixaReprovar" hidden>
 					<label for="texto">O que precisa ser refeito?</label>
 					<textarea id="texto" rows="5" placeholder="Escreva tudo o que precisa mudar, sem limite. Ex.: headline cortada no fim; foto em cima do rosto aos 8 s; B-roll entrou antes da fala do produto."></textarea>

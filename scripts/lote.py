@@ -79,8 +79,15 @@ def nome_projeto(cr, rel):
     return f'{pre}{d}{m}-{n}' + (f'-{parte}' if parte else '')
 
 
+def duplicados():
+    """Decisões da aba Duplicados do painel (16/12): {caminho na origem: tamanho} que aguardam o usuário e que ele aprovou para editar."""
+    try: d = json.load(open('.painel/duplicados.json', encoding='utf8'))
+    except (OSError, ValueError): d = {}
+    return d.get('aguardando', {}), d.get('aprovados', {})
+
+
 def listar():
-    out, vistos = [], set()
+    out, vistos = [], set(); aguarda, aprov = duplicados()
     for cr in CRIADORAS:
         base = os.path.join(ORIGEM, cr)
         for dp, _, fs in os.walk(base):
@@ -89,7 +96,10 @@ def listar():
                 full = os.path.join(dp, f)
                 if not eh_video(full, f) or PULAR.search(rel): continue
                 if time.time() - os.path.getmtime(full) < 120: continue  # ainda subindo
+                tam = os.path.getsize(full)
+                if aguarda.get(rel) == tam: print(f'DUPLICADO, fora do lote (já foi editado; o usuário decide na aba Duplicados): {rel}'); continue
                 p = nome_projeto(cr, rel)
+                if aprov.get(rel) == tam: p += 'r'; print(f'APROVADO PELO USUÁRIO: editar de novo como {p}, mesmo já existindo um vídeo entregue: {rel}')
                 while p in vistos: p += 'b'
                 vistos.add(p); out.append((p, rel))
     out.sort(); os.makedirs(L, exist_ok=True)

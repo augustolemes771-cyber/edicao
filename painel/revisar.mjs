@@ -8,13 +8,16 @@
 // Pendente (16/12): gravação na origem CONTAS(FELIPE EDITAR) esperando edição, com os mesmos critérios do `lote.py listar`
 //               (criadoras e pastas puladas são lidas de lá). Só consulta.
 // Duplicado (16/12): gravação que ainda está na origem mas já foi editada: tamanho idêntico ao de um arquivo das pastas da criadora em
-//               CONTAS A POSTAR ou ao bruto guardado neste PC de um projeto já entregue. Não conta como pendente. Só consulta.
+//               CONTAS A POSTAR ou ao bruto guardado neste PC de um projeto já entregue. Não conta como pendente. O usuário decide na tela: "Aprovado" = deve ser
+//               editado (vira pendente) ou "Duplicado" = sai da origem, só se houver outra cópia idêntica byte a byte. As decisões ficam em
+//               .painel/duplicados.json, que o `lote.py listar` lê (pula o que aguarda decisão).
 // Saída de "videos prontos" = postado (16/12): o Drive não guarda quando um arquivo mudou de pasta, então o painel observa a cada minuto
 //               (vigiarSaidas) e anota em .painel/saidas.json entre quais horários o vídeo saiu.
 // Vídeo SOLTO em reeditar (09/12: o usuário move só o arquivo, renomeado com o erro, sem a pasta): é identificado pelo
 // tamanho igual ao out/<p>-final.mp4 deste PC (a entrega copia byte a byte); o original vem da cópia local do projeto
 // (public/projetos/<p>/bruto-orig.mov ou bruto.mov) e, ao aprovar/reprovar, o vídeo ganha a pasta <nome>/ certa.
-import {closeSync, copyFileSync, openSync, readSync, existsSync, readFileSync, readdirSync, renameSync, statSync, mkdirSync, writeFileSync} from 'node:fs';
+import {open as abrirArq} from 'node:fs/promises';
+import {closeSync, rmdirSync, unlinkSync, copyFileSync, openSync, readSync, existsSync, readFileSync, readdirSync, renameSync, statSync, mkdirSync, writeFileSync} from 'node:fs';
 import path from 'node:path';
 
 const VIDEO = /\.(mp4|mov|m4v|webm)$/i;
@@ -150,6 +153,8 @@ export const criarRevisar = ({raiz}) => {
 		const porNome = new Map([...ent].map(([p, a]) => [norm(path.parse(a).name), p]));
 		const itens = [], arqs = new Map();
 		const tamanhos = new Map(); // tamanho -> onde está: tudo o que já foi entregue (editados e originais)
+		const copias = new Map(); // tamanho -> caminhos das cópias guardadas (Drive e este PC)
+		const copia = (t, f) => { if (t > 0) copias.set(t, [...(copias.get(t) ?? []), f]); };
 		const ondeProj = new Map(); // projeto -> onde está o final dele no Drive
 		const nomes = new Set(), projetos = new Set(); // tudo o que ainda está em algum lugar do Drive
 		const nomeCriadora = (c) => c.replace(/[\s(-]*(postar|p\))?[\s)-]*$/i, '').trim() || c;
@@ -164,7 +169,7 @@ export const criarRevisar = ({raiz}) => {
 		const andar = (dir, criadora, conta, nivel) => {
 			const filhos = ls(dir);
 			const vs = filhos.filter((n) => VIDEO.test(n));
-			for (const n of filhos) if (VIDEO.test(n) || !n.includes('.')) { const f = path.join(dir, n); if (!ehDir(f)) tamanhos.set(tamanho(f), path.relative(base, f).split(path.sep).join('/')); }
+			for (const n of filhos) if (VIDEO.test(n) || !n.includes('.')) { const f = path.join(dir, n); if (!ehDir(f)) { const t = tamanho(f); tamanhos.set(t, path.relative(base, f).split(path.sep).join('/')); copia(t, f); } }
 			const local = path.relative(base, dir).split(path.sep).slice(1);
 			// Pasta de UM vídeo (o editado tem o nome da pasta): os outros vídeos dela são os originais.
 			const ed = vs.find((n) => norm(path.parse(n).name) === norm(path.basename(dir)));
@@ -211,10 +216,11 @@ export const criarRevisar = ({raiz}) => {
 			if (!/^[\w.-]+$/.test(p)) continue;
 			for (const n of ['bruto-original.mov', 'bruto-orig.mov', 'bruto.mov']) {
 				const t = tamanho(path.join(raiz, 'public/projetos', p, n));
+				copia(t, path.join(raiz, 'public/projetos', p, n));
 				if (t > 0 && !tamanhos.has(t)) tamanhos.set(t, ondeProj.get(p) ?? ent.get(p)?.split('CONTAS A POSTAR(ttk)/')[1] ?? p);
 			}
 		}
-		cachePost = {em: Date.now(), itens: itens.sort((a, b) => b.quando - a.quando), arqs, tamanhos};
+		cachePost = {em: Date.now(), itens: itens.sort((a, b) => b.quando - a.quando), arqs, tamanhos, copias};
 		return cachePost;
 	};
 	// ---------- Pendentes (ainda na origem, sem edição) ----------
@@ -227,6 +233,22 @@ export const criarRevisar = ({raiz}) => {
 			try { readSync(h, b, 0, 8, 0); } finally { closeSync(h); }
 			return ['ftyp', 'moov', 'mdat', 'wide'].includes(b.toString('latin1', 4, 8));
 		} catch { return false; }
+	};
+	const arqDup = path.join(raiz, '.painel', 'duplicados.json');
+	const lerDup = () => { try { return {aprovados: {}, aguardando: {}, ...JSON.parse(readFileSync(arqDup, 'utf8'))}; } catch { return {aprovados: {}, aguardando: {}}; } };
+	const gravarDup = (d) => {
+		mkdirSync(path.dirname(arqDup), {recursive: true});
+		writeFileSync(`${arqDup}.tmp`, JSON.stringify(d, null, 1), 'utf8');
+		renameSync(`${arqDup}.tmp`, arqDup);
+	};
+	// Vídeo editado que corresponde ao arquivo achado (que pode ser o original guardado ao lado dele).
+	const prontoDe = (rel) => {
+		try {
+			const f = path.join(destino(), rel), dir = path.dirname(f);
+			const ed = ls(dir).find((n) => VIDEO.test(n) && norm(path.parse(n).name) === norm(path.basename(dir)));
+			const n = ed ?? (VIDEO.test(f) && existsSync(f) ? path.basename(f) : null);
+			return n ? {dir, n} : null;
+		} catch { return null; }
 	};
 	const pendentes = (conhecidas = []) => {
 		if (Date.now() - cachePend.em < 5000) return cachePend;
@@ -243,6 +265,7 @@ export const criarRevisar = ({raiz}) => {
 		const ent = entregas();
 		const jaFeitos = postados().tamanhos;
 		const reg = lerSaidas();
+		const dup = lerDup(), aguardando = {};
 		for (const m of lote.matchAll(/^ {4}'([^']+)': \('[^']*', '([^']+)'/gm)) {
 			const pasta = m[1];
 			const criadora = conhecidas.find((c) => [norm(pasta), norm(m[2])].includes(norm(c))) ?? pasta;
@@ -254,22 +277,73 @@ export const criarRevisar = ({raiz}) => {
 					if (pular.test(rel) || !ehGravacao(f, n)) continue;
 					const quando = mtime(f);
 					if (Date.now() - quando < 120000) continue; // ainda subindo
-					let feito, enviado;
-					try { const st = statSync(f); feito = jaFeitos.get(st.size); enviado = st.birthtimeMs || st.mtimeMs; } catch { continue; }
+					let feito, enviado, tam;
+					try { const st = statSync(f); tam = st.size; feito = jaFeitos.get(tam); enviado = st.birthtimeMs || st.mtimeMs; } catch { continue; }
 					const projeto = proj.get(rel) ?? null;
+					const aprovado = !!feito && dup.aprovados[rel] === tam; // trocou o arquivo (outro tamanho)? a decisão antiga não vale
+					if (aprovado) feito = undefined;
+					const pronto = feito ? prontoDe(feito) : null;
+					if (feito) aguardando[rel] = tam;
 					const id = `__origem__/${rel}`;
 					itens.push({
-						id, criadora, estado: feito ? 'duplicado' : 'pendente', nome: VIDEO.test(n) ? path.parse(n).name.trim() : n, projeto, editado: n, originais: [], quando, enviado,
+						id, criadora, estado: feito ? 'duplicado' : 'pendente', nome: VIDEO.test(n) ? path.parse(n).name.trim() : n, projeto, editado: n, originais: pronto ? [pronto.n] : [], quando, enviado,
 						...(feito ? {postagem: postagem(feito, reg)} : {}),
-						nota: feito ? `Já foi editado. O vídeo pronto está em: ${feito.split('/').slice(0, -1).join(' / ')}${/\/(facebook|postados?)$/i.test(feito.split('/').slice(0, -1).join('/')) ? ` / ${feito.split('/').pop()}` : ''}` : projeto && ent.has(projeto) ? 'Já existe uma entrega deste vídeo, mas a gravação está de novo na pasta de origem.' : '',
+						nota: feito ? `Já foi editado. O vídeo pronto está em: ${feito.split('/').slice(0, -1).join(' / ')}${/\/(facebook|postados?)$/i.test(feito.split('/').slice(0, -1).join('/')) ? ` / ${feito.split('/').pop()}` : ''}` : aprovado ? 'Você confirmou que não é duplicado: deve ser editado.' : projeto && ent.has(projeto) ? 'Já existe uma entrega deste vídeo, mas a gravação está de novo na pasta de origem.' : '',
 						onde: rel.split('/').slice(0, -1).join('/'),
 					});
-					arqs.set(id, {f, projeto, originais: [], editado: n, dir: null});
+					arqs.set(id, {f, projeto, originais: pronto ? [pronto.n] : [], editado: n, dir: pronto?.dir ?? null, duplicado: !!feito, rel, tam, raizCriadora: path.join(origem, pasta)});
 				}
 			};
 			andar(path.join(origem, pasta), 1);
 		}
+		if (JSON.stringify(aguardando) !== JSON.stringify(dup.aguardando)) gravarDup({...dup, aguardando});
 		return (cachePend = {em: Date.now(), itens: itens.sort((a, b) => b.quando - a.quando), arqs});
+	};
+	// ---------- Decisão do usuário sobre um duplicado ----------
+	const identicos = async (a, b) => {
+		const ha = await abrirArq(a, 'r');
+		try {
+			const hb = await abrirArq(b, 'r');
+			try {
+				const T = 4 << 20, ba = Buffer.alloc(T), bb = Buffer.alloc(T);
+				const encher = async (h, buf, pos) => { let n = 0; while (n < T) { const {bytesRead} = await h.read(buf, n, T - n, pos + n); if (!bytesRead) break; n += bytesRead; } return n; };
+				for (let pos = 0; ; pos += T) {
+					const [na, nb] = await Promise.all([encher(ha, ba, pos), encher(hb, bb, pos)]);
+					if (na !== nb || ba.compare(bb, 0, nb, 0, na) !== 0) return false;
+					if (na < T) return pos + na > 0;
+				}
+			} finally { await hb.close(); }
+		} finally { await ha.close(); }
+	};
+	const erro = (msg, codigo) => Object.assign(new Error(msg), {codigo});
+	const decidirDuplicado = async ({id, decisao}) => {
+		const a = String(id).startsWith('__origem__/') ? pendentes().arqs.get(id) : null;
+		if (!a?.duplicado) throw erro('Esse vídeo não está mais entre os duplicados. Atualize a lista.', 404);
+		if (decisao === 'aprovado') {
+			const d = lerDup();
+			d.aprovados[a.rel] = a.tam;
+			delete d.aguardando[a.rel];
+			gravarDup(d);
+			cachePend.em = 0;
+			return {ok: true};
+		}
+		if (decisao !== 'duplicado') throw erro('Decisão inválida', 400);
+		let igual = null;
+		for (const c of postados().copias.get(a.tam) ?? []) { try { if (await identicos(a.f, c)) { igual = c; break; } } catch {} }
+		if (!igual) throw erro('Não tirei da pasta: não achei outra cópia idêntica desta gravação. Ela tem o mesmo tamanho, mas o conteúdo é diferente ou não abriu.', 409);
+		try { if (statSync(a.f).size !== a.tam) throw 0; } catch { throw erro('A gravação mudou durante a conferência. Atualize a lista.', 409); }
+		try { unlinkSync(a.f); } catch (e) { throw erro(`O Drive não deixou tirar a gravação (${e.code ?? e.message}).`, 500); }
+		// Pasta que ficou vazia sai junto (regra de 02/12), nunca a pasta da criadora.
+		for (let d = path.dirname(a.f); path.resolve(d).startsWith(path.resolve(a.raizCriadora) + path.sep); d = path.dirname(d)) {
+			try {
+				const n = readdirSync(d);
+				if (n.some((x) => !IGNORAR.has(x.toLowerCase()))) break;
+				for (const x of n) unlinkSync(path.join(d, x));
+				rmdirSync(d);
+			} catch { break; }
+		}
+		cachePend.em = 0;
+		return {ok: true, copia: igual};
 	};
 	// ---------- Quando cada vídeo saiu de "videos prontos" ----------
 	const arqSaidas = path.join(raiz, '.painel', 'saidas.json');
@@ -489,5 +563,5 @@ export const criarRevisar = ({raiz}) => {
 		const a = [...listar(), ...postados().itens];
 		return [...a, ...pendentes([...new Set(a.map((i) => i.criadora))]).itens];
 	};
-	return {vigiarSaidas, listar: tudo, aprovar, reprovar, caminhoVideo, roteiro};
+	return {vigiarSaidas, decidirDuplicado, listar: tudo, aprovar, reprovar, caminhoVideo, roteiro};
 };

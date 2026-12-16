@@ -25,7 +25,7 @@ const observacao = (i) => {
 	const saiu = p.aPostar ? 'ainda não, continua em videos prontos'
 		: p.de && p.ate ? (p.ate - p.de < 180000 ? dataHora(p.ate) : `entre ${dataHora(p.de)} e ${dataHora(p.ate)}`)
 		: p.ate ? `antes de ${dataHora(p.ate)}` : 'data não registrada';
-	return [`Enviado para editar: ${dataHora(i.enviado)}`, `Postado: ${saiu}`];
+	return [`Na pasta a editar: ${i.editado}`, `Vídeo pronto: ${i.originais[0] ?? 'não está mais no Drive'}`, `Enviado para editar: ${dataHora(i.enviado)}`, `Postado: ${saiu}`];
 };
 const soConsulta = (i) => i.estado === 'postado' || naOrigem(i);
 const S = {itens: [], filtro: 'todos', criadora: '', atual: null, verOriginal: lembrar('original') === '1', verRoteiro: lembrar('roteiro') === '1'};
@@ -53,16 +53,17 @@ const desenharLista = () => {
 const desenharPaineis = () => {
 	$('#verOriginal').setAttribute('aria-pressed', String(S.verOriginal));
 	$('#verRoteiro').setAttribute('aria-pressed', String(S.verRoteiro));
-	$('#pOriginal').hidden = !S.verOriginal || naOrigem(S.atual);
+	const comPronto = S.atual?.estado === 'duplicado'; // duplicado: o vídeo pronto fica sempre ao lado, para comparar
+	$('#pOriginal').hidden = comPronto ? false : !S.verOriginal || naOrigem(S.atual);
 	$('#pRoteiro').hidden = !S.verRoteiro;
 	const it = S.atual;
 	if (!it) return;
 	const vo = $('#vOriginal');
-	if (S.verOriginal && it.originais.length) {
+	if ((S.verOriginal || comPronto) && it.originais.length) {
 		const arq = $('#qualOriginal').value || it.originais[0];
 		const src = video(it, arq);
 		if (vo.dataset.src !== src) { vo.dataset.src = src; vo.src = src; }
-	} else if (!S.verOriginal && vo.src) { vo.pause(); }
+	} else if (!S.verOriginal && !comPronto && vo.src) { vo.pause(); }
 	if (S.verRoteiro && $('#roteiro').dataset.id !== it.id) carregarRoteiro(it);
 };
 const mostrarMotivo = (it) => { $('#motivo').hidden = !it.motivo; $('#motivoTexto').textContent = it.motivo || ''; };
@@ -74,9 +75,12 @@ const abrir = (it) => {
 	if (!it) return;
 	$('#titulo').textContent = it.nome;
 	$('#sub').textContent = `${it.criadora} · ${NOMES[it.estado]}${it.solto ? ' · arquivo solto em reeditar (ganha a pasta certa ao aprovar ou reprovar)' : ''}${it.estado === 'postado' ? (it.onde ? ` em ${it.onde}` : ' · não está mais no Drive') : ''}${it.estado === 'pendente' ? ` · esperando edição em ${it.onde}` : it.estado === 'duplicado' ? ` · ainda na pasta a editar: ${it.onde}` : it.originais.length ? '' : ' · sem original'}`;
-	$('.decidir').hidden = soConsulta(it);
+	$('#decidir').hidden = soConsulta(it);
+	$('#decidirDup').hidden = it.estado !== 'duplicado';
+	$('#rotOriginal').textContent = it.estado === 'duplicado' ? `Vídeo pronto: ${it.originais[0] ?? ''}` : 'Original';
+	$('#semOriginal').textContent = it.estado === 'duplicado' ? 'O vídeo pronto não está mais no Drive.' : 'Esta pasta não tem o vídeo original.';
 	$('#verOriginal').hidden = naOrigem(it);
-	$('#rotEditado').textContent = it.estado === 'pendente' ? 'Gravação (ainda sem edição)' : it.estado === 'duplicado' ? 'Gravação (já editada)' : 'Editado';
+	$('#rotEditado').textContent = it.estado === 'pendente' ? 'Gravação (ainda sem edição)' : it.estado === 'duplicado' ? `Na pasta a editar: ${it.editado}` : 'Editado';
 	$('#nota').hidden = !it.nota;
 	$('#nota').textContent = it.nota ? (naOrigem(it) ? [it.nota, ...observacao(it)].join('\n') : `Pedido de reedição: ${it.nota}`) : ''; mostrarMotivo(it);
 	const ve = $('#vEditado');
@@ -135,6 +139,23 @@ $('#aprovar').onclick = async () => {
 		proximo(it.id);
 	} catch (e) { toast(e.message); $('#vEditado').src = video(it, it.editado); } finally { travar(false); }
 };
+// Duplicados: "Aprovado" = deve ser editado; "Duplicado" = sai da pasta a editar (o servidor só tira se houver cópia idêntica).
+const decidirDup = async (decisao) => {
+	const it = S.atual;
+	if (it?.estado !== 'duplicado') return;
+	if (decisao === 'duplicado' && !confirm(`Tirar "${it.editado}" da pasta a editar de ${it.criadora}?\n\nAntes de tirar, confiro se existe outra cópia idêntica guardada.`)) return;
+	const bs = [$('#dupSim'), $('#dupNao')];
+	for (const b of bs) b.disabled = true;
+	if (decisao === 'duplicado') { $('#dupSim').textContent = 'Conferindo a cópia…'; $('#vEditado').pause(); $('#vEditado').removeAttribute('src'); $('#vEditado').load(); }
+	try {
+		await api('/api/revisar/duplicado', {id: it.id, decisao});
+		toast(decisao === 'duplicado' ? `${it.editado} saiu da pasta a editar.` : `${it.editado} vai ser editado: agora está em Pendentes.`);
+		if (S.atual?.id === it.id) proximo(it.id);
+		carregar();
+	} catch (e) { toast(e.message); if (S.atual?.id === it.id) $('#vEditado').src = video(it, it.editado); } finally { for (const b of bs) b.disabled = false; $('#dupSim').textContent = 'Duplicado: tirar da pasta'; }
+};
+$('#dupSim').onclick = () => decidirDup('duplicado');
+$('#dupNao').onclick = () => decidirDup('aprovado');
 const fecharReprovar = () => { $('#caixaReprovar').hidden = true; $('#botoesDecidir').hidden = false; $('#texto').value = ''; };
 $('#reprovar').onclick = () => { $('#caixaReprovar').hidden = false; $('#botoesDecidir').hidden = true; $('#texto').focus(); };
 $('#cancelar').onclick = fecharReprovar;

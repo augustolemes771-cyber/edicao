@@ -699,7 +699,7 @@ const arquivo = (req, res, f) => {
 const player = await criarPlayer({raiz, estado});
 const revisao = criarRevisar({raiz});
 // Anota quando cada vídeo sai de "videos prontos" (o Drive não guarda essa data). Cópia de teste (SEM_SALVAR) não anota.
-if (!process.env.SEM_SALVAR) { setTimeout(revisao.vigiarSaidas, 3000); setInterval(revisao.vigiarSaidas, 60000); }
+if (!process.env.SEM_SALVAR) { setTimeout(revisao.vigiarSaidas, 3000); setInterval(revisao.vigiarSaidas, 60000); setInterval(() => { try { revisao.listar(); } catch {} }, 180000); /* mantém .painel/duplicados.json em dia para o lote.py */ }
 const paginaPlayer = (v) => `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Player</title>
 <style>html,body,#raiz{margin:0;height:100%;background:#000;overflow:hidden}.msg{color:#9aa4a6;font:14px system-ui,sans-serif;display:flex;align-items:center;justify-content:center;height:100%;text-align:center;padding:16px}</style></head>
 <body><div id="raiz"></div><script src="/player/player.js?v=${v}"></script></body></html>`;
@@ -784,6 +784,7 @@ createServer(async (req, res) => {
 				if (p === '/api/revisar/video') return arquivo(req, res, revisao.caminhoVideo(url.searchParams.get('id'), url.searchParams.get('arq')));
 				if (p === '/api/revisar/roteiro') return json(res, revisao.roteiro({id: url.searchParams.get('id')}));
 				if (p === '/api/revisar/aprovar' && req.method === 'POST') return json(res, revisao.aprovar(await corpo(req)));
+				if (p === '/api/revisar/duplicado' && req.method === 'POST') return json(res, await revisao.decidirDuplicado(await corpo(req)));
 				if (p === '/api/revisar/reprovar' && req.method === 'POST') return json(res, revisao.reprovar(await corpo(req)));
 			} catch (e) { return json(res, {erro: e.message}, e.codigo ?? 500); }
 			return json(res, {erro: 'Rota desconhecida'}, 404);
