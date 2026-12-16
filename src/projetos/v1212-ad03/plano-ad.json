@@ -8,12 +8,54 @@
   "Imagens do gancho iguais às do mesmo AD da Lorena já entregue (lo-0912-214): topo-colagem.png = 1a foto (colagem) da ref ssstik.io_1796775078797 sem a tarja de texto; headline.png = caixa vermelha/Arial Bold branco, 1 linha (formato da Captura 215912).",
   "Sem tomada errada: a repetição suspeita 68,2-73,2 s ('esse cara aqui. Ele é o Fit Hair da Always Fit. Ele me ajudou') é paráfrase da copy falada uma vez só, mantida. 'pro ralo do banho do mesmo jeito' é fala corrida, sem recomeço.",
   "Transcrição encaixada por alinhamento forçado (MMS_FA, out/v1212-ad03-alinhar.py + aplicar-alinhado.py; o Whisper adiantava até 2,5 s no gancho); 'formativa' do Whisper dividida em 'forma' + 'ativa' (uma palavra por entrada).",
-  "Gancho: tela dividida (colagem) e headline de 0 a 3,0 s do final (bruto 0-6,68, até o fim de 'Ou ele tá ficando assim na sua mão?'); a foto da mão (Captura 211310, canto de cima à esquerda, 440x409, sem dividir) entra em 3,0 s e fica ~2,9 s, enquanto ela ainda aponta para cima (bruto 6,7-7,6). As duas frases do gancho duram 3,15 s no final, então 3 s de tela dividida cobrem as duas; a foto da mão vem logo depois (mesma solução do lo-0912-214 entregue). Sem manter nas pausas para segurar foto (regra 68)."
+  "Gancho: tela dividida (colagem) e headline de 0 a 3,0 s do final (bruto 0-6,68, até o fim de 'Ou ele tá ficando assim na sua mão?'); a foto da mão (Captura 211310, canto de cima à esquerda, 440x409, sem dividir) entra em 3,0 s e fica ~2,9 s, enquanto ela ainda aponta para cima (bruto 6,7-7,6). As duas frases do gancho duram 3,15 s no final, então 3 s de tela dividida cobrem as duas; a foto da mão vem logo depois (mesma solução do lo-0912-214 entregue). Sem manter nas pausas para segurar foto (regra 68).",
+  "manter nas bordas de corte que comiam fricativas (medido em blocos de 10 ms, banda >4,5 kHz x 150-4000 Hz, out/v1212-ad03-perfil.py): /s/ inicial de 'sem' 27,41, 'se' 116,76, 'significa' 120,48; /f/ de 'Foi' 40,23 e 'Ferro' 50,80; /z/ de 'zinco' 51,54 e 97,74; /s/ final de 'nutrientes' 62,05, 'restritivas' 64,99, 'unhas' 76,74; r final fricativo de 'resolver' 40,0-40,12. O ruído >4,5 kHz dos outros cortes curtos é respiração (separado da palavra por vale, palavra vizinha sem fricativa)."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   27.36,
+   27.56
+  ],
+  [
+   39.98,
+   40.31
+  ],
+  [
+   50.76,
+   50.9
+  ],
+  [
+   51.5,
+   51.59
+  ],
+  [
+   61.99,
+   62.08
+  ],
+  [
+   64.86,
+   65.02
+  ],
+  [
+   76.57,
+   76.76
+  ],
+  [
+   97.71,
+   97.78
+  ],
+  [
+   116.72,
+   116.86
+  ],
+  [
+   120.44,
+   120.56
+  ]
+ ],
  "fotos": [
   {
    "img": "public/projetos/v1212-ad03/topo-colagem.png",
