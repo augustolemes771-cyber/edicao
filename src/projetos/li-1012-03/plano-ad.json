@@ -8,7 +8,8 @@
   "Repetição no CTA 'o link que vai aparecer aqui embaixo, ó, que vai aparecer aqui embaixo pra você' (portão: frase-repetida): pela regra 3 (mesma frase 2x = tomada, fica a última) cortado 124,49-125,82 ('que vai aparecer aqui embaixo, ó,'); fica 'É só apertar o link que vai aparecer aqui embaixo pra você', emenda entre o /k/ de 'link' e o /k/ de 'que' (medido pela energia).",
   "'Clique já!' falado no fim (132,3-132,85, voz medida pela energia, whisper-janela confirma) fica como fecho do CTA.",
   "manter no /s/ de 'Só' (0,44, início) e nas bordas em que o corte de pausas comia sílaba (medido em blocos de 10-20 ms): 'assiM' 6,08-6,22; /s/ de 'preciSa' 7,11-7,39; 'gringA' 15,22; /s/ de 'meseS' 24,48; 'jeitO' 31,28-31,34; 'amenizandO' 56,62; /s/ de 'Selênio' 82,16 e 'Cisteína' 82,98; /s/ de 'Segue' 113,64-113,88; 'campanhA' 122,92; /s/ de 'Se aparecer' 127,65.",
-  "Transcrição encaixada por alinhamento forçado (MMS_FA, out/li-1012-03-alinhar.py) porque o Whisper do bruto adiantava até 1,4 s; fotos do gancho emendadas nos 3 'assim' (~1 s cada já com os cortes de pausa)."
+  "Transcrição encaixada por alinhamento forçado (MMS_FA, out/li-1012-03-alinhar.py) porque o Whisper do bruto adiantava até 1,4 s; fotos do gancho emendadas nos 3 'assim' (~1 s cada já com os cortes de pausa).",
+  "16/12: tela dividida do produto alinhada a fronteira de palavra (de 75,775 = inicio de 'o Fit Hair'; ate 90,715 = inicio de 'E uma', a legenda 'B' acaba junto; de 123,48 = inicio de 'E so apertar'), para a legenda nao ficar sobre olho/boca na troca; manter 70,85-70,97 (/f/ de 'Foi') e 79,75-79,90 (/f/ de 'ferro'), medidos pela energia."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "pop",
@@ -50,6 +51,14 @@
   [
    56.55,
    56.7
+  ],
+  [
+   70.85,
+   70.97
+  ],
+  [
+   79.75,
+   79.9
   ],
   [
    82.1,
@@ -113,14 +122,14 @@
  ],
  "produto": [
   {
-   "de": 75.7,
-   "ate": 90.4,
+   "de": 75.775,
+   "ate": 90.715,
    "img": "public/projetos/li-1012-03/fit-hair.jpg",
    "modo": "topo",
    "crop": "540:480:80:110"
   },
   {
-   "de": 123.3,
+   "de": 123.48,
    "ate": 9999,
    "img": "public/projetos/li-1012-03/fit-hair.jpg",
    "modo": "topo",
