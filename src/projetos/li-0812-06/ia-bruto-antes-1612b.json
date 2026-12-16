@@ -1,0 +1,184 @@
+{
+ "_receita": "out/li-0812-06-ia2.py",
+ "mapa": [
+  {
+   "fonte": "li-0812-05",
+   "de": 37.7,
+   "ate": 39.06666666666667,
+   "novo": 0.0,
+   "audio": "tom",
+   "grupo": "gancho"
+  },
+  {
+   "fonte": "li-0812-05",
+   "de": 60.333333333333336,
+   "ate": 61.13333333333333,
+   "novo": 1.366667,
+   "audio": "tom",
+   "grupo": "gancho"
+  },
+  {
+   "fonte": "li-0812-05",
+   "de": 14.066666666666666,
+   "ate": 14.6,
+   "novo": 2.166667,
+   "audio": "tom",
+   "grupo": "gancho"
+  },
+  {
+   "fonte": "li-0812-05",
+   "de": 76.2,
+   "ate": 76.86666666666666,
+   "novo": 2.7,
+   "audio": "tom",
+   "grupo": "gancho"
+  },
+  {
+   "fonte": "li-0812-05",
+   "de": 68.63333333333334,
+   "ate": 69.43333333333334,
+   "novo": 3.366667,
+   "audio": "tom",
+   "grupo": "gancho"
+  },
+  {
+   "fonte": "li-0812-06",
+   "de": 0.4666666666666667,
+   "ate": 2.2333333333333334,
+   "novo": 4.166667,
+   "audio": "orig",
+   "grupo": null
+  },
+  {
+   "fonte": "li-0812-06",
+   "de": 0.0,
+   "ate": 0.3333333333333333,
+   "novo": 5.933333,
+   "audio": "tom",
+   "grupo": "item0"
+  },
+  {
+   "fonte": "li-0812-06",
+   "de": 2.2333333333333334,
+   "ate": 2.533333333333333,
+   "novo": 6.266667,
+   "audio": "tom",
+   "grupo": "item0"
+  },
+  {
+   "fonte": "li-0812-06",
+   "de": 2.533333333333333,
+   "ate": 15.166666666666666,
+   "novo": 6.566667,
+   "audio": "orig",
+   "grupo": null
+  },
+  {
+   "fonte": "li-0812-06",
+   "de": 0.3333333333333333,
+   "ate": 0.4666666666666667,
+   "novo": 19.2,
+   "audio": "tom",
+   "grupo": "item1"
+  },
+  {
+   "fonte": "li-0812-06",
+   "de": 7.666666666666667,
+   "ate": 7.766666666666667,
+   "novo": 19.333333,
+   "audio": "tom",
+   "grupo": "item1"
+  },
+  {
+   "fonte": "li-0812-06",
+   "de": 11.333333333333334,
+   "ate": 11.466666666666667,
+   "novo": 19.433333,
+   "audio": "tom",
+   "grupo": "item1"
+  },
+  {
+   "fonte": "li-0812-06",
+   "de": 15.166666666666666,
+   "ate": 15.6,
+   "novo": 19.566667,
+   "audio": "tom",
+   "grupo": "item1"
+  },
+  {
+   "fonte": "li-0812-06",
+   "de": 15.6,
+   "ate": 23.233333333333334,
+   "novo": 20.0,
+   "audio": "orig",
+   "grupo": null
+  },
+  {
+   "fonte": "li-0812-06",
+   "de": 23.233333333333334,
+   "ate": 24.133333333333333,
+   "novo": 27.633333,
+   "audio": "tom",
+   "grupo": "item2"
+  },
+  {
+   "fonte": "li-0812-06",
+   "de": 24.133333333333333,
+   "ate": 86.33333333333333,
+   "novo": 28.533333,
+   "audio": "orig",
+   "grupo": null
+  }
+ ],
+ "falas": [
+  {
+   "id": "gancho",
+   "texto": "3 suplementos que toda pessoa precisa comprar para quem já passou dos 30.",
+   "fala_bruto": [
+    0.12,
+    4.04
+   ],
+   "janela": [
+    0.0,
+    4.167
+   ]
+  },
+  {
+   "id": "item0",
+   "texto": "Psyllium.",
+   "fala_bruto": [
+    6.02,
+    6.48
+   ],
+   "janela": [
+    5.933,
+    6.567
+   ]
+  },
+  {
+   "id": "item1",
+   "texto": "Magnésio.",
+   "fala_bruto": [
+    19.26,
+    19.94
+   ],
+   "janela": [
+    19.2,
+    20.0
+   ]
+  },
+  {
+   "id": "item2",
+   "texto": "L-glutamina.",
+   "fala_bruto": [
+    27.688,
+    28.478
+   ],
+   "janela": [
+    27.633,
+    28.533
+   ]
+  }
+ ],
+ "dur": 90.733333
+}

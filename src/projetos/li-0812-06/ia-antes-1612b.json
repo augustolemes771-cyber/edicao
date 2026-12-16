@@ -1,0 +1,150 @@
+{
+ "_versao": "16/12 (lote1612): refeito SEM vai e volta (regra 15/12). Cada trecho calado roda só para a frente e nenhum quadro se repete no final.",
+ "voz": "pt-BR-FranciscaNeural",
+ "_segmentos": "[fonte, de, ate, audio] em s do bruto-orig de cada fonte; audio 'orig' = som da Lívia, 'tom' = ruído de sala (0,05-0,45 s deste bruto) por baixo da voz IA. Gancho: 5 pausas caladas da própria Lívia no bruto-orig do AD li-0812-05 (mesma camisa, óculos, cabelo preso e cenário; sem o fone de ouvido) medidas pela energia (voz < -15 dB) e pelos quadros a cada 0,15 s (boca fechada; tirados os quadros de riso/boca aberta 61,2-61,7 e 76,9-77,1). Nomes: a pausa (L-glutamina só na pausa dela, 23,23-24,13) dela antes de cada 'Nota N' + miolos calados de pausas deste bruto que o corte de pausas tira do final (0,00-0,33 e 0,33-0,47 do começo; 7,67-7,77; 11,33-11,47; conferido no out/ass/li-0812-06-trechos.json que nenhum desses quadros fica no final no lugar original).",
+ "segmentos": [
+  [
+   "li-0812-05",
+   37.7,
+   39.05,
+   "tom",
+   "gancho"
+  ],
+  [
+   "li-0812-05",
+   60.33,
+   61.15,
+   "tom",
+   "gancho"
+  ],
+  [
+   "li-0812-05",
+   14.05,
+   14.6,
+   "tom",
+   "gancho"
+  ],
+  [
+   "li-0812-05",
+   76.2,
+   76.88,
+   "tom",
+   "gancho"
+  ],
+  [
+   "li-0812-05",
+   68.63,
+   69.43,
+   "tom",
+   "gancho"
+  ],
+  [
+   "li-0812-06",
+   0.45,
+   2.233,
+   "orig",
+   null
+  ],
+  [
+   "li-0812-06",
+   0.0,
+   0.35,
+   "tom",
+   "item0"
+  ],
+  [
+   "li-0812-06",
+   2.233,
+   2.533,
+   "tom",
+   "item0"
+  ],
+  [
+   "li-0812-06",
+   2.533,
+   15.167,
+   "orig",
+   null
+  ],
+  [
+   "li-0812-06",
+   0.333,
+   0.467,
+   "tom",
+   "item1"
+  ],
+  [
+   "li-0812-06",
+   7.667,
+   7.767,
+   "tom",
+   "item1"
+  ],
+  [
+   "li-0812-06",
+   11.333,
+   11.467,
+   "tom",
+   "item1"
+  ],
+  [
+   "li-0812-06",
+   15.167,
+   15.6,
+   "tom",
+   "item1"
+  ],
+  [
+   "li-0812-06",
+   15.6,
+   23.233,
+   "orig",
+   null
+  ],
+  [
+   "li-0812-06",
+   23.233,
+   24.133,
+   "tom",
+   "item2"
+  ],
+  [
+   "li-0812-06",
+   24.133,
+   86.333,
+   "orig",
+   null
+  ]
+ ],
+ "falas": [
+  {
+   "id": "gancho",
+   "texto": "3 suplementos que toda pessoa precisa comprar para quem já passou dos 30.",
+   "arquivo": "gancho.mp3",
+   "rate": "+8%",
+   "em": 0.12,
+   "ganho_db": 1.9
+  },
+  {
+   "id": "item0",
+   "texto": "Psyllium.",
+   "arquivo": "n0.mp3",
+   "rate": "+5%",
+   "ganho_db": 0.0
+  },
+  {
+   "id": "item1",
+   "texto": "Magnésio.",
+   "arquivo": "n1.mp3",
+   "rate": "+10%",
+   "ganho_db": 0.0
+  },
+  {
+   "id": "item2",
+   "texto": "L-glutamina.",
+   "arquivo": "n2.mp3",
+   "rate": "+15%",
+   "ganho_db": 0.0
+  }
+ ]
+}
