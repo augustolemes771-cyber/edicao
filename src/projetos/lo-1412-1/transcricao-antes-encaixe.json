@@ -1022,7 +1022,7 @@
   "confidence": 0.999935
  },
  {
-  "text": " cianocomalamina.",
+  "text": " cianocobalamina.",
   "startMs": 55470,
   "endMs": 56740,
   "timestampMs": null,
@@ -1701,14 +1701,14 @@
   "confidence": 0.998313
  },
  {
-  "text": " porta-comprimido",
+  "text": " porta-comprimidos",
   "startMs": 89480,
   "endMs": 90310,
   "timestampMs": null,
   "confidence": 0.910417
  },
  {
-  "text": " desambulante,",
+  "text": " ambulante,",
   "startMs": 90310,
   "endMs": 91040,
   "timestampMs": null,
@@ -1806,8 +1806,15 @@
   "confidence": 0.920335
  },
  {
-  "text": " Revitabury,",
+  "text": " Revita",
   "startMs": 95080,
+  "endMs": 95450,
+  "timestampMs": null,
+  "confidence": 0.641499
+ },
+ {
+  "text": " Beauty,",
+  "startMs": 95450,
   "endMs": 95820,
   "timestampMs": null,
   "confidence": 0.641499
@@ -2359,8 +2366,15 @@
   "confidence": 0.959514
  },
  {
-  "text": " Revitabury",
+  "text": " Revita",
   "startMs": 121170,
+  "endMs": 121470,
+  "timestampMs": null,
+  "confidence": 0.984955
+ },
+ {
+  "text": " Beauty",
+  "startMs": 121470,
   "endMs": 121770,
   "timestampMs": null,
   "confidence": 0.984955
