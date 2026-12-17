@@ -12,7 +12,8 @@
   "REPETIÇÃO SUSPEITA do ads-literal 45,11-49,42 ('em outro... em outro') e 75,76-86,46 ('ácido hialurônico... O ácido hialurônico') = enumeração da própria copy, não tomada",
   "copy x gravado (legenda segue a fala): 'Olha, eu passo creme na minha pele, mas continuo parecendo velho', 'O meu bigodinho', 'A minha mão, olha,', 'A pele, ó, mole e sem sustentação', 'Olha, o problema', 'Colágeno em um pote... e resveratrol em outro. Retinol em outro e a biotina em outro, né?', 'Gente, sai caríssimo. E a gente ainda vira um porta-potes ambulante, tomando cápsulas', 'Gente, foi justamente', 'Mas antes de você comprar o seu, você precisa', 'Gente, o colágeno hidrolisado, ele dá um suporte', 'O ácido hialurônico, ele ajuda', 'E tudo isso, gente, eu encontrei nesse suplemento aqui embaixo, o Rejuvex Ultra da Life In Suplementos', 'Só não comete o mesmo erro que eu cometi, tá?', 'um, dois ou três potes, tá?', 'por meses, tá? Olha, mas essa é uma oferta relâmpago, então ela pode', 'se o link estiver aparecendo aqui embaixo pra você', 'Mas olha, elas não duram muito, viu? Então, corre e aproveita. Garante o seu!'",
   "marca: Rejuvex Ultra (copy, fala e pasta batem); B-roll com public/projetos/lo-1512-4/rejuvex-ultra.png (cópia de .painel/mcf/ref/rejuvex-ultra.png, RGB sem transparência: entra pelo próprio montar-ads em modo topo)",
-  "música: produto físico sem trilha no vídeo; roteiro/ref não pedem música -> 'Espresso - Sabrina Carpenter' (a mesma de lo-1512-1/2) só no nome do arquivo"
+  "música: produto físico sem trilha no vídeo; roteiro/ref não pedem música -> 'Espresso - Sabrina Carpenter' (a mesma de lo-1512-1/2) só no nome do arquivo",
+  "manter de borda no corpo (regra 14/12, razão >4,5 kHz): [101.15, 101.34] /s/ final de 'livres' (out/lo-1512-4-bordas2.py)"
  ],
  "_pendenciasUsuario": [],
  "split": [],
@@ -39,6 +40,10 @@
   [
    0,
    34.13
+  ],
+  [
+   101.15,
+   101.34
   ]
  ],
  "cortar": [
