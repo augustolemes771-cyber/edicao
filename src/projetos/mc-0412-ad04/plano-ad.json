@@ -4,7 +4,56 @@
   "semLegenda": true,
   "headline": null,
   "cortar": [],
-  "fotos": [],
+  "fotos": [
+    {
+      "de": 0.43,
+      "ate": 2.63,
+      "img": "public/projetos/mc-0412-ad04/foto1.png",
+      "modo": "canto",
+      "box": [
+        755,
+        40,
+        285,
+        300
+      ]
+    },
+    {
+      "de": 2.63,
+      "ate": 5.097,
+      "img": "public/projetos/mc-0412-ad04/foto2.png",
+      "modo": "canto",
+      "box": [
+        760,
+        40,
+        280,
+        131
+      ]
+    },
+    {
+      "de": 5.097,
+      "ate": 7.697,
+      "img": "public/projetos/mc-0412-ad04/foto3.png",
+      "modo": "canto",
+      "box": [
+        740,
+        40,
+        300,
+        187
+      ]
+    },
+    {
+      "de": 7.697,
+      "ate": 9.897,
+      "img": "public/projetos/mc-0412-ad04/foto4.png",
+      "modo": "canto",
+      "box": [
+        740,
+        40,
+        300,
+        230
+      ]
+    }
+  ],
   "produto": [],
   "manter": [
     [
@@ -15,7 +64,13 @@
   "_avisos": [
     "Tomada única: a repetição 'sistema nervoso depois do treino. E o sistema nervoso' (16,24-20,14 s) é da copy (anáfora), fica.",
     "Palavra 'pochete' fica: o roteiro deste AD não manda mutar (regra 6 só quando o roteiro pede).",
-    "manter 19,18-19,42: /s/ longo de 'sistema' (razão >4,5 kHz 7-14 dB acima do ruído desde 19,16 s; voz em 19,42); o corte automático começava em 19,38 e comia o 's'."
+    "manter 19,18-19,42: /s/ longo de 'sistema' (razão >4,5 kHz 7-14 dB acima do ruído desde 19,16 s; voz em 19,42); o corte automático começava em 19,38 e comia o 's'.",
+    "Fotos: as 4 capturas do roteiro (pochete, olheira, estresse, ansiedade) por 2,0 s do final cada, em seguida, desde 'Pochete' (0,43 s do bruto), no canto de cima à direita acima da cabeça, como na ref e no fe-0412-ad04 aprovado (mesmo roteiro). Por seguir os '2 segundos' do roteiro, cada foto não cai exatamente na palavra dela (as 4 palavras são ditas em ~4 s).",
+    "Foto 2 (close dos olhos) em 280x131, como no fe-0412-ad04: maior que isso o detector de rosto do portão toma os olhos da foto pelo rosto da criadora.",
+    "Produto 'sem fundo': a criadora não mostra o pote da Soufit (só copo, medidor e jarra; um pote preto cortado no canto inferior esquerdo nos 2 primeiros segundos, sem marca legível). B-roll da Creatina Soufit (public/projetos/mc-0412-ad04/creatina-soufit-sem-fundo.png, recorte do .painel/mcf/ref/creatina-soufit.png) sobreposto com alfa depois do render (out/mc-0412-ad04-sobrepor.py, base out/mc-0412-ad04-final-base.mp4) no canto de cima à direita (lado da mão dela no CTA) em 'e tomar essa creatina aqui, ela melhorou até o meu treino' e do CTA ('Então, eu vou deixar o link') até o fim.",
+    "Selo 'BIGVU' do app de gravação no canto inferior direito coberto com retângulo preto (drawbox 925,1785,155x135) no vídeo inteiro, no sobrepor (pedido do usuário 16/12 para os vídeos da Maria Clara).",
+    "Aspas: a criadora faz as aspas com os dedos em 'só coisa boa' (23,5 s do bruto); nada a fazer na edição.",
+    "Marca falada 'Soul Fit' (Whisper) = Soufit; sem legenda, então não aparece no vídeo."
   ],
   "_pendenciasUsuario": []
 }

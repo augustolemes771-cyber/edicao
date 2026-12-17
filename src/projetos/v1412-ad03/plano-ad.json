@@ -9,7 +9,9 @@
   "Falas fora da copy mantidas (naturais): 'Esse produto aqui, ó.', 'Já vem tudo aqui, ó.', 'tá?', 'pra você, viu?'.",
   "Copy 'É produto original...' gravada como 'É um produto original, vem super bem embalado e tem a pronta entrega, tá?' (ok).",
   "Bordas dos cortes de pausa medidas (out/v1412-ad03-buracos.py, 150-4000 Hz, 80-400 Hz, razão >4,5 kHz/150-1500 em blocos de 10 ms): os pedaços cortados são respiração (sem vozeado, só agudo); manter no /s/ de 'Só que o erro' (ataque 45,82) e no início de 'Esse' (0,31).",
-  "Bipe: com volume 1,0 o piii saiu a -36,8 dB RMS no final contra ~-13 dB da fala; volume 12 para ficar perto do nível da fala (regra 11/12, medir no final)."
+  "Bipe: com volume 1,0 o piii saiu a -36,8 dB RMS no final contra ~-13 dB da fala; volume 12 para ficar perto do nível da fala (regra 11/12, medir no final).",
+  "PORTÃO audio-buraco (4 'fortes' em 9,12/10,26/15,30/17,52 s do final) = ALARME FALSO: os 4 pontos (bruto 10,55/11,80/17,78/20,22 s) ficam DENTRO dos trechos contínuos [3,98-14,45] e [15,32-22,32] (out/ass/v1412-ad03-trechos.json), sem emenda; são oclusões naturais da fala (/k/ /p/ /t/) que no bruto já caem a -50/-57 dBFS; o final sai normalizado ~7 dB abaixo do bruto (p90 -12,9 x -5,6 dBFS), então passam do limite fixo de -58 dB do portão, que no bruto não é atingido. Amostra < 2/32768 no final: só 1 trecho (7,89 s, 0,057 s entre o fim do piii e o fim do mudo pedido). Pedir verificador para aceito_por_principal.",
+  "Portão legenda-sincronia (60,8-62,4 e 88,4-90,7 s, até 0,6 s) = Whisper do rev adiantado: no final, 'PARA' em 61,38 cai na explosão do /p/ (oclusão 61,36), 'FUNCIONAR' 61,67 no /f/ (61,62), 'E' 89,67 na vogal depois da pausa (89,62); legenda vem do alinhamento forçado."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
