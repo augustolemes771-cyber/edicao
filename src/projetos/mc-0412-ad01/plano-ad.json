@@ -7,7 +7,9 @@
   "Fotos com o tamanho da ref (caixas da ref 576x1024 escaladas x1,875, as mesmas de le-0212-ad01); fotos 1 e 2 na posição da ref; fotos 3 e 4 descidas para baixo do queixo (ref: ombro y 1238 e barriga y 1095, que aqui cobriam o queixo/boca da Maria Clara) -> ombro [600,1430], barriga [24,1440].",
   "'3 segundos' por foto: as 4 frases do gancho duram ~2,5 s cada no bruto e as fotos são encadeadas (cada uma entra na sua frase e sai quando entra a próxima), sem segurar pausa com manter (regra de 11/12 'início muito lento'); no final cada foto fica ~1,8-2,2 s.",
   "Produto 'sem fundo': o montar-ads achata PNG transparente; o frasco recortado (covitta-magnesio-sem-fundo.png, de le-0212-ad01) entra por sobreposição com alfa DEPOIS do render (out/mc-0412-ad01-sobrepor.py; base em out/mc-0412-ad01-final-base.mp4). 1ª menção no lado esquerdo embaixo porque ela aponta o dedo para baixo à esquerda em 35,5-38,5 s (regra 16/12: foto onde ela aponta); no CTA ela aponta para o botão (onde está a seta), então o frasco fica no canto de cima à direita.",
-  "Material da criadora: o roteiro pede 'não é para apontar' e ela aponta em 35,5-38,5 s e no CTA (101-107 s). Não há como tirar; o frasco foi posto onde ela aponta."
+  "Material da criadora: o roteiro pede 'não é para apontar' e ela aponta em 35,5-38,5 s e no CTA (101-107 s). Não há como tirar; o frasco foi posto onde ela aponta.",
+  "semRegravacao: o detector marcou 'Isso é cortisol alto, isso é cortisol alto' (0,45-5,52 s) como regravação e cortava a anáfora do gancho; não há tomada errada na gravação, então nada é cortado à mão.",
+  "Retemporizados pela energia/whisper-janela (palavras no meio de pausas): 'Se a sua boca tá podre' (10,52-11,46; o /s/ começa em 10,52), 'tinha que | ficar com vários' (que acaba em 69,28; /f/ de 'ficar' em 69,84) e 'Se o' fraco antes de 'link' (100,70-100,94, ~-40 dB, ouvido pelo whisper-janela). manter nesses três pontos para o corte de pausa não comer o /s/, o /f/ e o 'Se o'."
  ],
  "_pendenciasUsuario": [],
  "semLegenda": true,
@@ -17,11 +19,69 @@
  "cortar": [],
  "split": [],
  "fotos": [
-  {"de": 0.4, "ate": 2.98, "img": "public/projetos/mc-0412-ad01/foto1-calcinha.png", "modo": "canto", "box": [474, 83, 583, 341]},
-  {"de": 2.98, "ate": 5.5, "img": "public/projetos/mc-0412-ad01/foto2-olheira.png", "modo": "canto", "box": [71, 285, 426, 300]},
-  {"de": 5.5, "ate": 7.66, "img": "public/projetos/mc-0412-ad01/foto3-ombro.png", "modo": "canto", "box": [600, 1430, 446, 350]},
-  {"de": 7.66, "ate": 10.0, "img": "public/projetos/mc-0412-ad01/foto4-barriga.png", "modo": "canto", "box": [24, 1440, 381, 377]}
+  {
+   "de": 0.4,
+   "ate": 2.98,
+   "img": "public/projetos/mc-0412-ad01/foto1-calcinha.png",
+   "modo": "canto",
+   "box": [
+    474,
+    83,
+    583,
+    341
+   ]
+  },
+  {
+   "de": 2.98,
+   "ate": 5.5,
+   "img": "public/projetos/mc-0412-ad01/foto2-olheira.png",
+   "modo": "canto",
+   "box": [
+    71,
+    285,
+    426,
+    300
+   ]
+  },
+  {
+   "de": 5.5,
+   "ate": 7.66,
+   "img": "public/projetos/mc-0412-ad01/foto3-ombro.png",
+   "modo": "canto",
+   "box": [
+    600,
+    1430,
+    446,
+    350
+   ]
+  },
+  {
+   "de": 7.66,
+   "ate": 10.0,
+   "img": "public/projetos/mc-0412-ad01/foto4-barriga.png",
+   "modo": "canto",
+   "box": [
+    24,
+    1440,
+    381,
+    377
+   ]
+  }
  ],
  "produto": [],
- "manter": []
+ "manter": [
+  [
+   10.48,
+   10.7
+  ],
+  [
+   69.8,
+   70.0
+  ],
+  [
+   100.68,
+   101.16
+  ]
+ ],
+ "semRegravacao": true
 }
