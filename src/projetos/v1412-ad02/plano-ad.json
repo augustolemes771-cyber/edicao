@@ -11,13 +11,23 @@
   "Copy não gravada (pequena, regra 11/12): 'Ou seja, você não precisa montar a fórmula sozinha.' Falas fora da copy mantidas (naturais): 'viu?', 'tá?', 'pra você'.",
   "B-roll: não usado; ela mostra o pote do Complexo B Revita Beauty na mão de 'Esse produto aqui' até o fim (folha out/v1412-ad02-folha.jpg).",
   "semGrafia: as trocas da grafia eram da copy contra a fala ('muita' -> 'muito a', 'porta-comprimido' -> 'porta-comprimidos'): a legenda segue a fala.",
-  "semRegravacao: a única 'regravação' detectada (33,76-35,10 'Ela ajuda na memória,') é a anáfora da copy ('Ela ajuda na memória, ela ajuda na disposição', regra 3) e o manter não a protegia; o bruto não tem tomada errada (transcrição lida inteira), então nada precisa ser cortado à mão."
+  "semRegravacao: a única 'regravação' detectada (33,76-35,10 'Ela ajuda na memória,') é a anáfora da copy ('Ela ajuda na memória, ela ajuda na disposição', regra 3) e o manter não a protegia; o bruto não tem tomada errada (transcrição lida inteira), então nada precisa ser cortado à mão.",
+  "manter 10,08-10,22 e 44,08-44,20: o corte de pausa comia o /f/ de 'Fica' (ataque 10,13) e encostava no /s/ de 'Só' (ataque 44,13), medido por energia >4,5 kHz em blocos de 10 ms (out/v1412-ad02-buracos.py); demais bordas de corte conferidas: respiração/estalo."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
  "headline": null,
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   10.08,
+   10.22
+  ],
+  [
+   44.08,
+   44.2
+  ]
+ ],
  "mudosBruto": [
   [
    9.28,
