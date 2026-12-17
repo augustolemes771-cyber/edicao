@@ -5,7 +5,56 @@
  "semLegenda": true,
  "headline": null,
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   0.38,
+   0.46
+  ],
+  [
+   2.86,
+   3.0
+  ],
+  [
+   7.52,
+   7.67
+  ],
+  [
+   8.52,
+   8.67
+  ],
+  [
+   15.53,
+   15.67
+  ],
+  [
+   17.6,
+   17.8
+  ],
+  [
+   45.2,
+   45.34
+  ],
+  [
+   52.5,
+   52.67
+  ],
+  [
+   62.8,
+   63.0
+  ],
+  [
+   79.23,
+   79.37
+  ],
+  [
+   81.9,
+   82.0
+  ],
+  [
+   82.7,
+   82.84
+  ]
+ ],
  "fotos": [],
  "produto": [],
  "split": [],
@@ -13,7 +62,8 @@
  "_avisos": [
   "Transcrição: 'Blessing' -> 'Blessy' (3x) e 'cortelã' -> 'hortelã' (só grafia; sem legenda no vídeo).",
   "Sem música (regra 13); _musica vazio como nos ADs de 16/12 (a música entra na plataforma).",
-  "Fala dela fora da copy mantida (sem tomada errada): 'sabe?', 'tá?', 'ó', 'hein?'."
+  "Fala dela fora da copy mantida (sem tomada errada): 'sabe?', 'tá?', 'ó', 'hein?'.",
+  "manter nas bordas de corte medidas por out/li-0712-03-bordas2.py (RMS 10 ms + razão >4,5 kHz): /s/ de 'sem' 17,64 e 'Sem' 62,84, /f/ de 'frutas' 8,58 e 'Fora' 52,56, /s/ de 'sabe' 45,26, 'Se' 82,76, sibilante antes de 'quiser' 79,29, ataque de 'É' 0,44; e cortes de 0,1 s com som fraco no meio da fala (2,88 'dias, tomando', 7,55 'e não', 15,55 '23 ingredientes', 81,92 'embaixo, ó'). Os demais trechos cortados com som são respiração (-30 a -38 dBFS contra fala -5 a -15)."
  ],
  "_pendenciasUsuario": []
 }

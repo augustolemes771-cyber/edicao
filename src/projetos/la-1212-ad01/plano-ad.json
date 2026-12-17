@@ -5,20 +5,100 @@
  "_musica": "Espresso - Sabrina Carpenter",
  "split": [],
  "fotos": [
-  {"de": 0, "ate": 4.2, "img": "public/projetos/la-1212-ad01/headline.png", "modo": "canto", "box": [72, 160, 935, 90]},
-  {"de": 2.9, "ate": 4.82, "img": "public/projetos/la-1212-ad01/foto1-intestino.png", "modo": "canto", "box": [30, 275, 270, 380]},
-  {"de": 4.82, "ate": 8.6, "img": "public/projetos/la-1212-ad01/foto2-barriga.png", "modo": "canto", "box": [15, 100, 320, 391]}
+  {
+   "de": 0,
+   "ate": 4.2,
+   "img": "public/projetos/la-1212-ad01/headline.png",
+   "modo": "canto",
+   "box": [
+    72,
+    160,
+    935,
+    90
+   ]
+  },
+  {
+   "de": 2.9,
+   "ate": 4.82,
+   "img": "public/projetos/la-1212-ad01/foto1-intestino.png",
+   "modo": "canto",
+   "box": [
+    30,
+    275,
+    270,
+    380
+   ]
+  },
+  {
+   "de": 4.82,
+   "ate": 8.6,
+   "img": "public/projetos/la-1212-ad01/foto2-barriga.png",
+   "modo": "canto",
+   "box": [
+    15,
+    100,
+    320,
+    391
+   ]
+  }
  ],
  "produto": [],
  "headline": null,
  "sons": [
-  {"de": 2.9, "arquivo": "public/projetos/la-1212-ad01/ronco-estomago.wav", "inicio": 0, "dur": 1.25, "volume": 0.3, "modo": "mistura"},
-  {"de": 4.3, "arquivo": "public/projetos/la-1212-ad01/ronco-estomago.wav", "inicio": 1.25, "dur": 1.75, "volume": 0.15, "modo": "mistura"}
+  {
+   "de": 2.9,
+   "arquivo": "public/projetos/la-1212-ad01/ronco-estomago.wav",
+   "inicio": 0,
+   "dur": 1.25,
+   "volume": 0.3,
+   "modo": "mistura"
+  },
+  {
+   "de": 4.3,
+   "arquivo": "public/projetos/la-1212-ad01/ronco-estomago.wav",
+   "inicio": 1.25,
+   "dur": 1.75,
+   "volume": 0.15,
+   "modo": "mistura"
+  }
  ],
  "legenda": "meio",
  "estiloLegenda": "vermelho",
  "cortar": [],
- "manter": [[2.9, 4.32]],
+ "manter": [
+  [
+   2.9,
+   4.32
+  ],
+  [
+   8.1,
+   8.3
+  ],
+  [
+   26.42,
+   26.6
+  ],
+  [
+   32.6,
+   32.84
+  ],
+  [
+   48.35,
+   48.65
+  ],
+  [
+   52.4,
+   52.52
+  ],
+  [
+   99.36,
+   99.5
+  ],
+  [
+   101.0,
+   101.2
+  ]
+ ],
  "_avisos": [],
  "_pendenciasUsuario": []
 }

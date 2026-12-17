@@ -6,16 +6,80 @@
  "estiloLegenda": "vermelho",
  "legenda": "meio",
  "fotos": [
-  {"de": 0, "ate": 4.55, "img": "public/projetos/la-1212-ad02/headline.png", "modo": "canto", "box": [72, 30, 935, 90]},
-  {"de": 2.68, "ate": 5.45, "img": "public/projetos/la-1212-ad02/foto1-intestino.png", "modo": "canto", "box": [40, 140, 320, 450]},
-  {"de": 5.45, "ate": 8.9, "img": "public/projetos/la-1212-ad02/foto2-barriga.png", "modo": "canto", "box": [10, 40, 370, 452]}
+  {
+   "de": 0,
+   "ate": 4.55,
+   "img": "public/projetos/la-1212-ad02/headline.png",
+   "modo": "canto",
+   "box": [
+    72,
+    30,
+    935,
+    90
+   ]
+  },
+  {
+   "de": 2.68,
+   "ate": 5.45,
+   "img": "public/projetos/la-1212-ad02/foto1-intestino.png",
+   "modo": "canto",
+   "box": [
+    40,
+    140,
+    320,
+    450
+   ]
+  },
+  {
+   "de": 5.45,
+   "ate": 8.9,
+   "img": "public/projetos/la-1212-ad02/foto2-barriga.png",
+   "modo": "canto",
+   "box": [
+    10,
+    40,
+    370,
+    452
+   ]
+  }
  ],
  "produto": [],
  "sons": [
-  {"de": 2.68, "arquivo": "public/projetos/la-1212-ad02/ronco-estomago.wav", "inicio": 0, "dur": 0.77, "volume": 0.25, "modo": "mistura"},
-  {"de": 3.95, "arquivo": "public/projetos/la-1212-ad02/ronco-estomago.wav", "inicio": 0.77, "dur": 2.23, "volume": 0.12, "modo": "mistura"}
+  {
+   "de": 2.68,
+   "arquivo": "public/projetos/la-1212-ad02/ronco-estomago.wav",
+   "inicio": 0,
+   "dur": 0.77,
+   "volume": 0.25,
+   "modo": "mistura"
+  },
+  {
+   "de": 3.95,
+   "arquivo": "public/projetos/la-1212-ad02/ronco-estomago.wav",
+   "inicio": 0.77,
+   "dur": 2.23,
+   "volume": 0.12,
+   "modo": "mistura"
+  }
  ],
- "manter": [[0.62, 0.8], [2.68, 3.45]],
+ "manter": [
+  [
+   0.62,
+   0.8
+  ],
+  [
+   2.68,
+   3.45
+  ],
+  [
+   67.33,
+   67.53
+  ],
+  [
+   95.97,
+   96.1
+  ]
+ ],
  "cortar": [],
  "_avisos": [],
  "_pendenciasUsuario": []
