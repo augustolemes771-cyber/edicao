@@ -410,6 +410,20 @@ import {v2611Ad03} from './v2611-ad03/edit';
 import {v2611Ad05} from './v2611-ad05/edit';
 import {edicaoSimples30112249} from './edicao-simples-3011-2249/edit';
 import {edicaoSimples01121346} from './edicao-simples-0112-1346/edit';
+import {la1212Ad04} from './la-1212-ad04/edit';
+import {la1212Ad06} from './la-1212-ad06/edit';
+import {la1212Ad03} from './la-1212-ad03/edit';
+import {la1212Ad05} from './la-1212-ad05/edit';
+import {la1212Ad01} from './la-1212-ad01/edit';
+import {la1212Ad07} from './la-1212-ad07/edit';
+import {li071203} from './li-0712-03/edit';
+import {li071204} from './li-0712-04/edit';
+import {mc0412Ad01} from './mc-0412-ad01/edit';
+import {mc0412Ad02} from './mc-0412-ad02/edit';
+import {mc0412Ad03} from './mc-0412-ad03/edit';
+import {mc0412Ad04} from './mc-0412-ad04/edit';
+import {mc0412Ad05} from './mc-0412-ad05/edit';
+import {mc0412Ad06} from './mc-0412-ad06/edit';
 
 // Cada projeto novo entra aqui. O nome vira o id da composição no Studio e no render.
 export const projetos: Record<string, Edit> = {
@@ -824,4 +838,18 @@ export const projetos: Record<string, Edit> = {
 	'v2611-ad05': v2611Ad05,
 	'edicao-simples-3011-2249': edicaoSimples30112249,
 	'edicao-simples-0112-1346': edicaoSimples01121346,
+	'la-1212-ad04': la1212Ad04,
+	'la-1212-ad06': la1212Ad06,
+	'la-1212-ad03': la1212Ad03,
+	'la-1212-ad05': la1212Ad05,
+	'la-1212-ad01': la1212Ad01,
+	'la-1212-ad07': la1212Ad07,
+	'li-0712-03': li071203,
+	'li-0712-04': li071204,
+	'mc-0412-ad01': mc0412Ad01,
+	'mc-0412-ad02': mc0412Ad02,
+	'mc-0412-ad03': mc0412Ad03,
+	'mc-0412-ad04': mc0412Ad04,
+	'mc-0412-ad05': mc0412Ad05,
+	'mc-0412-ad06': mc0412Ad06,
 };
