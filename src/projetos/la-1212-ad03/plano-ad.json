@@ -8,12 +8,22 @@
   "Transcrição: grafia 'raio' -> 'ralo', 'anti-queda' -> 'antiqueda', 'formativa' -> 'forma' + 'ativa' (duas entradas). Tempos por alinhamento forçado MMS_FA (out/la-1212-ad03-alinhar.py + aplicar-alinhado.py, receita ma-1212-ad03): o Whisper estava ~0,8-1,0 s adiantado no vídeo todo (ex.: 'O' 0,05 -> 0,82, logo depois da pausa 0-0,775 do silencios.json).",
   "Tela dividida (colagem da ref ssstik.io_1796775078797) + headline de 0 a 5,0 s do bruto (~3 s no final), cobrindo 'O seu cabelo tá assim? Ou ele tá ficando' enquanto ela aponta pra cima (1,5-3 s). A foto da mão com cabelo (Captura 211310) entra em 'assim na sua mão' (5,0 s; 2o aponta pra cima em 5,5-7 s) e fica ~2,7 s, um pouco grande (500 px), no canto de cima à ESQUERDA, lado para onde ela aponta no quadro.",
   "Produto: ela segura o pote do Fit Hair a partir de ~72 s do bruto e no CTA (folha a cada 3 s): sem B-roll (regra 4).",
-  "Produto físico (suplemento): sem música no criativo (regra 13); _musica 'Espresso - Sabrina Carpenter', a mesma do mesmo AD em ma-1212-ad03/fe-1212-ad03 (roteiro e ref não pedem música)."
+  "Produto físico (suplemento): sem música no criativo (regra 13); _musica 'Espresso - Sabrina Carpenter', a mesma do mesmo AD em ma-1212-ad03/fe-1212-ad03 (roteiro e ref não pedem música).",
+  "Bordas de corte medidas pela energia (out/la-1212-ad03-perfil.py: voz 150-1500 Hz relativa à fala, razão >4,5 kHz e periodicidade, blocos de 20 ms): todos os pedaços cortados ficam 15-25 dB abaixo da fala (respiração/fundo), menos o /z/ de 'zinco' (100,13 s) e o /ʒ/ de 'geralmente' (115,50 s): manter. O 'órfão' 70,18-70,44 que o montar-ads tira é estalo de boca não periódico (pico de 20 ms em 70,26); o 'E' de 'E o que finalmente' está em 70,68 (periódico, +8 dB), mantido."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   100.1,
+   100.22
+  ],
+  [
+   115.45,
+   115.54
+  ]
+ ],
  "fotos": [
   {
    "img": "public/projetos/la-1212-ad03/topo-colagem.png",
