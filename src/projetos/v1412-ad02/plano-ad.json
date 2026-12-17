@@ -9,17 +9,31 @@
   "Whisper do bruto adiantado ~0,26 s (mediana, até 0,8 s): transcrição encaixada por alinhamento forçado MMS_FA (out/v1412-ad02-alinhar.py + out/v1412-ad02-aplicar-alinhado.py; original em transcricao-orig.json e transcricao-antes-encaixe.json). 'perigosa' medida pela energia (9,30-9,96).",
   "Legenda azul: o montar-ads não tem estilo de marcação azul; out/v1412-ad02-montar-azul.py executa o scripts/montar-ads.py sem alterá-lo, trocando só a cor da caixa VermCaixa (vermelho -> azul RGB 24,96,198 da captura, medido no lo-1412-1) e a fonte Anton -> Arial Black.",
   "Copy não gravada (pequena, regra 11/12): 'Ou seja, você não precisa montar a fórmula sozinha.' Falas fora da copy mantidas (naturais): 'viu?', 'tá?', 'pra você'.",
-  "B-roll: não usado; ela mostra o pote do Complexo B Revita Beauty na mão de 'Esse produto aqui' até o fim (folha out/v1412-ad02-folha.jpg)."
+  "B-roll: não usado; ela mostra o pote do Complexo B Revita Beauty na mão de 'Esse produto aqui' até o fim (folha out/v1412-ad02-folha.jpg).",
+  "semGrafia: as trocas da grafia eram da copy contra a fala ('muita' -> 'muito a', 'porta-comprimido' -> 'porta-comprimidos'): a legenda segue a fala.",
+  "semRegravacao: a única 'regravação' detectada (33,76-35,10 'Ela ajuda na memória,') é a anáfora da copy ('Ela ajuda na memória, ela ajuda na disposição', regra 3) e o manter não a protegia; o bruto não tem tomada errada (transcrição lida inteira), então nada precisa ser cortado à mão."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
  "headline": null,
  "cortar": [],
  "manter": [],
- "mudosBruto": [[9.28, 9.97]],
+ "mudosBruto": [
+  [
+   9.28,
+   9.97
+  ]
+ ],
  "sons": [
-  {"de": 9.28, "arquivo": "public/projetos/v1412-ad02/piii.wav", "dur": 0.68, "volume": 1.0}
+  {
+   "de": 9.28,
+   "arquivo": "public/projetos/v1412-ad02/piii.wav",
+   "dur": 0.68,
+   "volume": 1.0
+  }
  ],
  "fotos": [],
- "produto": []
+ "produto": [],
+ "semGrafia": true,
+ "semRegravacao": true
 }
