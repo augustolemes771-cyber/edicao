@@ -1,0 +1,51 @@
+{
+ "_roteiro": "Larissa: 12/12 AD 03 - Fit Hair (Always Fit) (mostra: segura o pote do Fit Hair a partir de ~72 s do bruto ('esse Fit Hair aqui') e no CTA, sem B-roll); headline 'Cabelo ca1ndo? Veja isso agora' em 1 linha, tarja vermelha com texto branco (formato da Captura 2026-12-07 215912), no centro do vídeo logo abaixo da foto de cima como na Captura 2026-12-08 211520, só nos primeiros ~3 s; tela dividida com a 1a foto (colagem) da ref ssstik.io_1796775078797 nos primeiros ~3 s, enquanto ela aponta pra cima; foto da mão com cabelo (Captura 2026-12-08 211310) um pouco grande no canto, sem dividir, por até 3 s, no 2o 'aponta pra cima'; seta do CTA até o fim; legenda vermelha padrão. Mesmo AD de ma-1212-ad03, fe-1212-ad03, le-1312-sup03 e lo-0912-214 (mesmos arquivos headline.png/topo-colagem.png).",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "_copy": "O seu cabelo tá assim? Ou ele tá ficando assim na sua mão? Já tomou biotina, ampola, máscara, shampoo antiqueda e o cabelo continua indo pro ralo do mesmo jeito? Olha, eu não posso te culpar por isso porque eu também já fui assim. Eu vivia gastando com produto novo e olhando o ralo cheio depois de cada banho. E não é só a frustração. Junto vem o fio fraco, sem vida, quebradiço, a unha fraca, aquela sensação de que você faz tudo certo e nada muda. Isso sem contar o dinheiro que a gente joga fora toda vez que compra uma coisa nova na esperança de resolver. Mas foi aí que eu vi um vídeo de um profissional de saúde explicando que cabelo não depende só de biotina. Porque o fio precisa de vários nutrientes trabalhando juntos: ferro, zinco, cobre, cisteína, biotina e B12. Quando falta algum deles, a biotina sozinha não dá conta. E a rotina corrida, a alimentação pobre em nutrientes, o estresse e as dietas restritivas pioram ainda mais essa situação. E o que finalmente me ajudou de verdade foi esse Fit Hair aqui, da Always Fit. Ele me ajudou a dar pro meu cabelo, minha pele e minhas unhas os nutrientes que eu não estava conseguindo só com a alimentação. É um suplemento em cápsulas que tem cisteína, o aminoácido que é a matéria-prima do fio, colágeno hidrolisado e metilcobalamina, a forma ativa da B12, que contribui pro metabolismo dos nutrientes e traz o equilíbrio de volta pra sua rotina. E ainda vem com ferro, zinco, cobre, selênio, biotina, vitamina C, vitamina E e o complexo B, nutrientes que completam a fórmula e trabalham em conjunto com a cisteína. O único problema é que comprar ferro, zinco, cobre, cisteína e B12 metilada separados geralmente custa muito caro. Então, se o link ainda tiver aparecendo em algum lugar aqui embaixo pra você, significa que ainda restam algumas unidades em estoque. Só clicar no link abaixo e pegar o seu.",
+ "_avisos": [
+  "Gravação sem tomada errada: as 2 REPETIÇÕES SUSPEITAS do ads-literal são da copy ('seu cabelo ... e o seu cabelo' 0,1-12,2 s; 'me ajudou ... me ajudou' 71,2-76,5 s): mantidas, nada cortado por tomada.",
+  "Transcrição: grafia 'raio' -> 'ralo', 'anti-queda' -> 'antiqueda', 'formativa' -> 'forma' + 'ativa' (duas entradas). Tempos por alinhamento forçado MMS_FA (out/la-1212-ad03-alinhar.py + aplicar-alinhado.py, receita ma-1212-ad03): o Whisper estava ~0,8-1,0 s adiantado no vídeo todo (ex.: 'O' 0,05 -> 0,82, logo depois da pausa 0-0,775 do silencios.json).",
+  "Tela dividida (colagem da ref ssstik.io_1796775078797) + headline de 0 a 5,0 s do bruto (~3 s no final), cobrindo 'O seu cabelo tá assim? Ou ele tá ficando' enquanto ela aponta pra cima (1,5-3 s). A foto da mão com cabelo (Captura 211310) entra em 'assim na sua mão' (5,0 s; 2o aponta pra cima em 5,5-7 s) e fica ~2,7 s, um pouco grande (500 px), no canto de cima à ESQUERDA, lado para onde ela aponta no quadro.",
+  "Produto: ela segura o pote do Fit Hair a partir de ~72 s do bruto e no CTA (folha a cada 3 s): sem B-roll (regra 4).",
+  "Produto físico (suplemento): sem música no criativo (regra 13); _musica 'Espresso - Sabrina Carpenter', a mesma do mesmo AD em ma-1212-ad03/fe-1212-ad03 (roteiro e ref não pedem música)."
+ ],
+ "_pendenciasUsuario": [],
+ "estiloLegenda": "vermelho",
+ "cortar": [],
+ "manter": [],
+ "fotos": [
+  {
+   "img": "public/projetos/la-1212-ad03/topo-colagem.png",
+   "de": 0,
+   "ate": 5.0,
+   "modo": "topo"
+  },
+  {
+   "img": "public/projetos/la-1212-ad03/headline.png",
+   "de": 0,
+   "ate": 5.0,
+   "modo": "canto",
+   "box": [
+    68,
+    795,
+    943,
+    102
+   ]
+  },
+  {
+   "img": "public/projetos/la-1212-ad03/Captura de tela 2026-12-08 211310.png",
+   "de": 5.0,
+   "ate": 8.9,
+   "modo": "canto",
+   "box": [
+    20,
+    30,
+    500,
+    465
+   ]
+  }
+ ],
+ "rostoY": 695,
+ "olhosY": 632
+}

@@ -5,6 +5,7 @@
  "_musica": "Espresso - Sabrina Carpenter",
  "_avisos": [
   "Tomadas: gravação numa tomada só. REPETIÇÃO SUSPEITA 16,34-21,49 ('o problema não é tomar ... mas o problema'), 43,33-50,24 ('forma que você compra ... essa é uma forma que') e 86,25-89,58 ('Esse aqui, ó, é o Mounjar natural. Esse aqui, ó, ele já vem pronto') = frases paralelas da copy ('esse produto aqui, o MONJAR Natural' / 'Esse aqui é um que já pronto'), sem recomeço. Nada cortado como tomada; 0 tomadas engolidas.",
+  "semRegravacao: true: a detecção cortava 86,69-90,38 'Esse aqui, ó, é o Mounjar natural.' como regravação de 'Esse aqui, ó, ele já vem pronto' (frases paralelas da copy, a 1ª é a apresentação do produto); não há nenhuma tomada errada no bruto (ads-literal + leitura da transcrição inteira).",
   "Produto: ela MOSTRA o pote (folha 1/3 s do bruto: pote 'Mounjaro Natural' na mão de ~87 s ao fim): sem B-roll.",
   "Transcrição: 'em cápsula, em cápsula' (67,3 s) = 'em casca, em cápsula' (whisper-janela ouve 'Encáscula, encápsula'; copy 'em pó, em casca, em cápsula'): 1ª palavra corrigida para 'casca'. 'Compro um Mounjar' -> 'Compro o Mounjar' (whisper-janela: 'Compre o Monjar'). Tempos de todas as palavras por alinhamento forçado (MMS_FA, out/la-1212-ad07-alinhar.py + aplicar-alinhado.py).",
   "Roupa (itens 3 e 4 do checklist): ela gravou tudo de regata preta, sem jaleco/blusa clara na parte de especialista: material da criadora, nada a fazer na edição.",
@@ -19,5 +20,6 @@
  "split": [],
  "sons": [],
  "headline": null,
- "estiloLegenda": "vermelho"
+ "estiloLegenda": "vermelho",
+ "semRegravacao": true
 }

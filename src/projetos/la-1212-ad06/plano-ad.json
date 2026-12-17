@@ -1,0 +1,23 @@
+{
+ "_roteiro": "Larissa: 12/12 AD 06 - Mounjarin Psyllium (NÃO mostra o produto: segura só o microfone preto o vídeo todo -> B-roll do pote SEM FUNDO (public/projetos/la-1212-ad06/mounjarin-psyllium-sem-fundo.png, mesmo recorte do fe-1212-ad06) no canto de cima à direita, sem tela dividida, composto com alfa DEPOIS do render (out/la-1212-ad06-sobrepor.py), de 'esse produto aqui, ó, o Mounjarin Psyllium' até o fim, passando pelo CTA; ela aponta para CIMA à direita nessa frase); legenda no formato da captura 2026-12-04 114837 (branca, borda preta, marcação vermelha = estiloLegenda vermelho); seta laranja do CTA até o fim; sem headline (o roteiro não pede); produto físico: sem música",
+ "_copy": "Tomei o mounjarin psyllium por 30 dias pra te provar que é uma verdadeira farsa. Bom, muita gente toma psyllium e fala que depois não vê efeito nenhum, e eu vou te explicar o porquê de uma forma bem direta. O que eu vejo é que o problema não é tomar. A pessoa até vai na boa intenção, mas o problema é a forma de psyllium que ela escolhe. O psyllium, a gente sabe, é uma fibra solúvel. Ele absorve água, forma um gel no estômago e ajuda na saciedade e na regularidade do intestino. Por isso ele é tão procurado por quem vive naquela vontade de beliscar o dia todo, aquele intestino preso, que chega no fim do dia estufada sem se sentir leve. Só que o erro começa na forma do psyllium. Muitas dessas versões mais baratas vêm só em pó. E essa é uma forma que a gente costuma largar rápido, porque vira uma gosma no copo que ninguém aguenta tomar todo dia. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. Psyllium não é tudo igual. Existe em pó, em casca, em cápsula, e cada um é uma forma diferente de levar a fibra pro nosso corpo. E é por isso que não dá pra escolher só pelo preço, sem olhar o que tem dentro do pote. Mas agora vem a parte prática. Em vez de ficar misturando pó no copo e virar refém daquela textura, esse produto aqui, o Mounjarin Psyllium, me chamou muito a atenção. Esse aqui é um psyllium já pronto pra tomar. Ou seja, você não precisa misturar nada, nem sofrer com a gosma. É só tomar a cápsula com bastante água e seguir o dia. Já deixei o link aqui abaixo. Se ele estiver aparecendo pra você, deu sorte, viu? É só apertar, garantir o seu e começar a cuidar de você.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "_avisos": [
+  "Tomadas: gravação numa tomada só. REPETIÇÃO SUSPEITA 14,68-19,80 ('o problema não é tomar ... mas o problema é a forma') = frase paralela da copy; transcrição contínua, sem recomeço. Nada cortado como tomada. 0 tomadas engolidas.",
+  "Produto: ela NÃO mostra o pote (folha 1/3 s do bruto inteiro + quadros 87 s e 103,8 s: só o microfone preto na mão). B-roll SEM FUNDO no canto de cima à direita, sem tela dividida (o EDITOR pede 'sem fundo, não é tela dividida'); o montar-ads achata PNG transparente: render em out/la-1212-ad06-final-base.mp4 e sobreposição com alfa por out/la-1212-ad06-sobrepor.py -> out/la-1212-ad06-final.mp4. Em 'esse produto aqui, ó' ela aponta o indicador para cima à direita: o pote fica do lado do gesto.",
+  "Sincronia: o Whisper do bruto estava ~0,5 s adiantado no vídeo inteiro (até 1,76 s depois da pausa de 31,1-32,95). Transcrição inteira encaixada por ALINHAMENTO FORÇADO (torchaudio MMS_FA, venv-demucs; out/la-1212-ad06-alinhar.py + aplicar-alinhado.py, receita fe-1212-ad06); original em transcricao-orig.json / transcricao-antes-encaixe.json.",
+  "Grafia: ela fala 'gosma no corpo' (54,6 s; whisper-janela e alinhamento 0,999 confirmam 'corpo'), a copy diz 'copo': a legenda segue a fala.",
+  "Roupa (itens 3 e 4, pedidos à criadora): gravou de regata preta o vídeo todo, sem jaleco nem blusa clara na parte de especialista; é material da criadora, não se corrige na edição.",
+  "Música: produto físico (cápsulas) -> sem música no criativo (regra 13); roteiro e ref não pedem música: _musica = 'Espresso - Sabrina Carpenter', a mesma do fe-1212-ad06 (mesmo AD); só vai no nome do arquivo."
+ ],
+ "_pendenciasUsuario": [],
+ "cortar": [],
+ "manter": [],
+ "produto": [],
+ "fotos": [],
+ "split": [],
+ "sons": [],
+ "headline": null,
+ "estiloLegenda": "vermelho"
+}
