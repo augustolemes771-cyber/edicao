@@ -1,0 +1,33 @@
+{
+ "_roteiro": "Vanessa: 14/12 AD 03 - Complexo B Revita Beauty (seção [348] do rot/v.md, NÃO a [346] que a ficha casou; mostra o produto de 'Esse produto aqui, ó' (~89 s) até o fim: sem B-roll); legenda no formato da captura do EDITOR (letras brancas, borda preta, marcação AZUL na palavra falada = estilo 'vermelho' com caixa azul e Arial Black, render por out/v1412-ad03-montar-azul.py, receita de lo-1212-1/lo-1412-1); piii em 'perigosa' (8,50-9,26 s do bruto, legenda 'PERIG@SA'); seta do CTA até o fim; sem headline (a seção não pede e a ref ssstik.io_1797172578191 não tem). Roupa: regata vermelha no gancho, camisa branca social do 'Bom, muita gente' em diante (como o roteiro pede).",
+ "_copy": "Esse é o jeito correto de tomar a vitamina B12? Bom, hoje é meu quarto dia tomando vitamina B12 e tome cuidado, ele é perigoso. Fica comigo que eu vou te explicar o que você precisa saber antes de começar a usar. Bom, muita gente toma B12 e fala que depois não vê efeito nenhum, e eu vou te explicar o porquê de uma forma bem direta. Como especialista, eu vejo que o problema não é tomar. A pessoa até vai na boa intenção, mas o problema é a absorção. A B12, a gente sabe, é essencial pra proteger os nossos nervos. Ela ajuda na memória, ajuda na disposição, na saúde do nosso cérebro. Por isso ela é tão procurada por quem sente aquele formigamento, aquele choquezinho nas mãos, aquela neuropatia. Só que o erro começa na forma da vitamina. Essas versões mais baratas normalmente estão na forma de cianocobalamina. Isso significa que o nosso corpo ainda precisa converter essa vitamina pra forma ativa. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. A B12 não trabalha sozinha. Ela depende de duas amigas, a B6 e a B9, pra funcionar de verdade no nosso corpo. E é exatamente por isso que muita gente toma, toma, toma e não sente diferença nenhuma. Mas agora vem a parte prática. Em vez de sair comprando tudo separado, que sai caríssimo, e virar um porta-comprimidos ambulante tomando várias cápsulas ao dia, esse produto aqui, o Complexo B Revita Beauty, me chamou muito a atenção. Esse aqui é um complexo B já completo. Ele tem a B12 na forma de metilcobalamina, a B9 na forma de metilfolato e a B6 junto. E ainda vem com as 8 vitaminas do complexo B numa cápsula só. Ou seja, você não precisa montar a fórmula sozinha. Já vem tudo junto, e as duas principais, a B12 e a B9, já vêm na forma ativa. Outra coisa que eu gosto na Revita Beauty é que a fórmula é bem estruturada e não contém glúten, diferente de muito produto genérico que a gente encontra por aí. É produto original, bem embalado e com pronta entrega. Já deixei o link aqui abaixo. É só apertar e pegar a sua.",
+ "_avisos": [
+  "Ficha casou a seção errada ([346], AD 01, 'sétimo dia'); usada a [348] AD 03 ('Esse é o jeito correto de tomar a vitamina B12?') por ordem do principal.",
+  "ads-literal: 6 REPETIÇÕES SUSPEITAS (1,80-6,60 'vitamina B12'; 24,05-28,83 'o problema'; 34,47-36,03 'ajuda na'; 46,85-51,95 'na forma'; 91,75-95,39 'Complexo B'; 97,63-100,65 'na forma') = frases paralelas/anáfora da copy; transcrição lida inteira, nenhuma tomada errada; 0 TOMADA ENGOLIDA.",
+  "Whisper do bruto adiantado ~0,29 s (mediana) no vídeo inteiro (ex.: 'Bom,' 14,28 com a pausa até 14,85): transcrição encaixada por alinhamento forçado MMS_FA (out/v1412-ad03-alinhar.py + out/v1412-ad03-aplicar-alinhado.py; Whisper em transcricao-orig.json, antes do encaixe em transcricao-antes-encaixe.json).",
+  "Grafia do Whisper: 'comprimida amulante' -> 'comprimidos ambulante'; 'formativa' dividida em 'forma' + 'ativa.' (duas entradas).",
+  "Falas fora da copy mantidas (naturais): 'Esse produto aqui, ó.', 'Já vem tudo aqui, ó.', 'tá?', 'pra você, viu?'.",
+  "Copy 'É produto original...' gravada como 'É um produto original, vem super bem embalado e tem a pronta entrega, tá?' (ok)."
+ ],
+ "_pendenciasUsuario": [],
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "cortar": [],
+ "manter": [],
+ "mudosBruto": [
+  [
+   8.5,
+   9.26
+  ]
+ ],
+ "sons": [
+  {
+   "de": 8.52,
+   "arquivo": "public/projetos/v1412-ad03/piii.wav",
+   "dur": 0.68,
+   "volume": 1.0
+  }
+ ],
+ "fotos": [],
+ "produto": []
+}
