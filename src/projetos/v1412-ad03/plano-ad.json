@@ -7,13 +7,23 @@
   "Whisper do bruto adiantado ~0,29 s (mediana) no vídeo inteiro (ex.: 'Bom,' 14,28 com a pausa até 14,85): transcrição encaixada por alinhamento forçado MMS_FA (out/v1412-ad03-alinhar.py + out/v1412-ad03-aplicar-alinhado.py; Whisper em transcricao-orig.json, antes do encaixe em transcricao-antes-encaixe.json).",
   "Grafia do Whisper: 'comprimida amulante' -> 'comprimidos ambulante'; 'formativa' dividida em 'forma' + 'ativa.' (duas entradas).",
   "Falas fora da copy mantidas (naturais): 'Esse produto aqui, ó.', 'Já vem tudo aqui, ó.', 'tá?', 'pra você, viu?'.",
-  "Copy 'É produto original...' gravada como 'É um produto original, vem super bem embalado e tem a pronta entrega, tá?' (ok)."
+  "Copy 'É produto original...' gravada como 'É um produto original, vem super bem embalado e tem a pronta entrega, tá?' (ok).",
+  "Bordas dos cortes de pausa medidas (out/v1412-ad03-buracos.py, 150-4000 Hz, 80-400 Hz, razão >4,5 kHz/150-1500 em blocos de 10 ms): os pedaços cortados são respiração (sem vozeado, só agudo); manter no /s/ de 'Só que o erro' (ataque 45,82) e no início de 'Esse' (0,31)."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
  "headline": null,
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   0.27,
+   0.45
+  ],
+  [
+   45.78,
+   45.92
+  ]
+ ],
  "mudosBruto": [
   [
    8.5,

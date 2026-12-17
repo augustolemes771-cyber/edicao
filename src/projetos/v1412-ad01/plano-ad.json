@@ -32,6 +32,16 @@
  "fotos": [],
  "produto": [],
  "split": [],
- "_avisos": [],
+ "_avisos": [
+  "piii: ela fala 'porque ela é muito perigosa' (copy: 'ele é perigoso'); mudo 5,53-6,27 s do bruto medido pela energia ('muito' termina 5,52, vale -31 dB em 5,54; 'perigosa' 5,56-6,25 com /s/ em 6,14; whisper-janela 5,55-6,60 = 'perigosa.' 5,57; /f/ de 'Fica' 6,60). Bipe 1 kHz 0,74 s (public/projetos/v1412-ad01/piii.wav), volume 6: no final -2,5 dB (banda 150-4000, mesma escala) contra a fala 0 a +4 dB; dentro do bipe só o tom (80-400 Hz a -90 dB, nenhuma voz). Legenda 'PERIG@SA'.",
+  "Sem tomada errada: as 6 'REPETIÇÃO SUSPEITA' do ads-literal (problema/tomar, ela ajuda, na forma, toma toma toma, Complexo B, na forma) são frases paralelas/anáfora da própria copy; o montar-ads não cortou nada (0 palavras de regravação).",
+  "Transcrição: Whisper do bruto adiantado ~0,25 s (máx. 0,83 s) -> alinhamento forçado MMS_FA (out/v1412-ad01-alinhar.py + aplicar-alinhado.py; base transcricao-antes-encaixe.json). Relâmpago 'E EU VOU' (0,24 s): E 16,40 / eu 16,52 / vou 16,62 / te 16,80 (antes 16,48/16,54/16,62/16,74; fala real 16,46-16,70 e 'te' 16,74; destaque até 0,08 s fora da fala), grupo agora 0,36 s. Original em out/v1412-ad01-transcricao-antes-relampago.json.",
+  "manter 6,56-6,68 (/f/ de 'Fica' que o corte comia 0,05 s) e 44,08-44,20 (/s/ de 'Só que', 44,12, o corte terminava em 44,18). Bordas medidas por out/v1412-ad01-cortes.py.",
+  "Legenda: o roteiro pede letras brancas, borda preta e marcação AZUL como a captura (public/projetos/v1412-ad01/Captura de tela 2026-12-13 105041.png). O montar-ads não tem caixa azul: base renderizada sem legenda (out/v1412-ad01-plano-base.json = este plano + semLegenda) e a legenda do out/ass/v1412-ad01.ass (--so-legenda com este plano, estrutura estiloLegenda vermelho) queimada por out/v1412-ad01-sobrepor.py com Montserrat Black 60, caixa azul RGB(26,115,232), tempos / 1,1 (receita ma-1612-ad01, o mesmo AD).",
+  "Produto: ela MOSTRA o pote do Complexo B Revita de 'Esse produto aqui, ó' (~87 s do bruto) até o fim (folha do bruto a cada 3 s): sem B-roll (regra 4).",
+  "Portão: REPROVA audio-buraco 113,44 s do final é falsa: é a oclusão do /p/ de 'e pegar' (bruto 127,33-127,38, 60 ms a -54 dB em RMS de 10 ms, sem corte perto: o trecho vai de 126,28 a 128,28); a 1,1x com a normalização vira 30 ms abaixo de -58 dB. Não é emenda; remontar daria o mesmo arquivo.",
+  "Sem headline (o roteiro não pede). Produto físico: sem música (regra 13); _musica vazio como em ma-1612-ad01 (música entra na plataforma).",
+  "Fala extra dela mantida: 'sabe?' (41 s), 'aí, ó' (79 s), 'tá' (102 e 125 s), 'pra você' (125 s)."
+ ],
  "_pendenciasUsuario": []
 }
