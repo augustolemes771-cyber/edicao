@@ -8,7 +8,67 @@
  "manter": [
   [
    0,
-   23.28
+   23.48
+  ],
+  [
+   31.763,
+   31.853
+  ],
+  [
+   35.32,
+   35.5
+  ],
+  [
+   46.997,
+   47.097
+  ],
+  [
+   54.797,
+   54.917
+  ],
+  [
+   58.297,
+   58.437
+  ],
+  [
+   62.963,
+   63.083
+  ],
+  [
+   64.597,
+   64.667
+  ],
+  [
+   67.16,
+   67.4
+  ],
+  [
+   73.097,
+   73.227
+  ],
+  [
+   78.16,
+   78.3
+  ],
+  [
+   85.2,
+   85.47
+  ],
+  [
+   90.93,
+   90.99
+  ],
+  [
+   94.363,
+   94.453
+  ],
+  [
+   95.83,
+   95.94
+  ],
+  [
+   98.43,
+   98.58
   ]
  ],
  "semRegravacao": true,
@@ -23,7 +83,8 @@
   "Produto físico (regra 13): sem trilha no vídeo; música sem pedido no roteiro/ref -> 'Espresso - Sabrina Carpenter' (a mesma dos outros ADs de Complexo B da Vanessa 14/12, v1412-ad02/ad04), só no nome do arquivo.",
   "Duplas de 1 arquivo (bruto original guardado em public/projetos/v1412-ad06/orig.mov): 4 pares, todas as esperas em velocidade normal (x1,00, nenhuma câmera lenta, nenhum congelamento); duplas.json sem 'AVISAR O USUÁRIO'.",
   "Transcrição: gancho = palavras do duplas-gancho.json; corpo = Whisper do bruto novo (adiantado ~0,27 s em todo o corpo); todas as palavras encaixadas por alinhamento forçado MMS_FA (out/v1412-ad06-alinhar.py + aplicar-alinhado.py). Grafia: 'formativa' -> 'forma ativa' (duas entradas), 'porta-compromido' -> 'porta-comprimidos'.",
-  "Copy x fala (legenda segue a fala): 'Sairia caríssimo', 'E eu ainda ia virar', 'Aí vê se tem também', 'quanto mais completa, mais simples a fórmula. Mais fácil também fica na sua rotina', 'Ele é o complexo B da Always Fit', 'Ele traz todas as vitaminas, da B1 até a B12', 'o mesmo erro', 'todos os dias', 'você deu muita sorte, tá?', 'Clica logo'; 'carrinho link' da copy foi gravado só 'carrinho'."
+  "Copy x fala (legenda segue a fala): 'Sairia caríssimo', 'E eu ainda ia virar', 'Aí vê se tem também', 'quanto mais completa, mais simples a fórmula. Mais fácil também fica na sua rotina', 'Ele é o complexo B da Always Fit', 'Ele traz todas as vitaminas, da B1 até a B12', 'o mesmo erro', 'todos os dias', 'você deu muita sorte, tá?', 'Clica logo'; 'carrinho link' da copy foi gravado só 'carrinho'.",
+  "manter nas bordas dos cortes de pausa (medidas em blocos de 10 ms, out/v1412-ad06-bordas.py): /s/ final de 'B6' (23,28-23,48), /s/ inicial de 'sairia' (35,32-35,50), 'Só' (78,16-78,30) e 'Significa' (95,83-95,94), 'E' de 'E tudo isso' (67,16-67,40), fim de 'abaixo' (85,20-85,47), 'Aí' (58,30-58,44) e fins de palavra fracos em 31,8/47,0/54,8/63,0/64,6/73,1/90,9/94,4/98,4."
  ],
  "_pendenciasUsuario": []
 }
