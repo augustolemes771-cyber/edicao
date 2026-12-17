@@ -6,10 +6,16 @@
   "cortar": [],
   "fotos": [],
   "produto": [],
-  "manter": [],
+  "manter": [
+    [
+      19.18,
+      19.42
+    ]
+  ],
   "_avisos": [
     "Tomada única: a repetição 'sistema nervoso depois do treino. E o sistema nervoso' (16,24-20,14 s) é da copy (anáfora), fica.",
-    "Palavra 'pochete' fica: o roteiro deste AD não manda mutar (regra 6 só quando o roteiro pede)."
+    "Palavra 'pochete' fica: o roteiro deste AD não manda mutar (regra 6 só quando o roteiro pede).",
+    "manter 19,18-19,42: /s/ longo de 'sistema' (razão >4,5 kHz 7-14 dB acima do ruído desde 19,16 s; voz em 19,42); o corte automático começava em 19,38 e comia o 's'."
   ],
   "_pendenciasUsuario": []
 }

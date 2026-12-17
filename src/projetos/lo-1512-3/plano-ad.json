@@ -1,0 +1,31 @@
+{
+ "_roteiro": "Lorena: 15/12 AD 03 - Fit Hair da Always Fit (mostra o produto: pote na mão de 'tudo isso eu encontrei nesse suplemento aqui' até o fim, sem B-roll); duplas/2 personagens LADO A LADO como a ref ssstik.io_1795281074632 (1 arquivo, os 2 lados gravados): quem pergunta = Lorena de regata preta com a escova rosa, à direita (queixas), recortada com máscara RVM sobre a cena de quem responde = Lorena de blazer azul-claro no centro com o copo de vidro ('Toma X' + comprimido no copo) -> scripts/duplas-lado.py entrada/lote1712/lo-1512-3-duplas.json (recorte x 0, escala 1.0, sem espelho, saiEntra 0,35 s pela direita, mascaraR); gancho 0-30,85 s (manter inteiro, como lo-1512-2); corpo = selfie em close a partir de 99,45 s do original; seta até o fim; sem headline; produto físico sem música",
+ "_copy": "Copy: Eu passo ampola, máscara, shampoo antiqueda e o cabelo continua caindo no ralo do mesmo jeito. Toma biotina. Eu via meu cabelo indo pro ralo, literalmente tufos caião da minha cabeça na hora do banho. Toma B12 metilcobalamina. Meu fios estão fracos, quebradiços, sem vida. Toma zinco O problema é que, pra conseguir tudo isso, eu ia ter que comprar cada um separado: ferro num pote, zinco em outro, cobre em outro, cisteína em outro, B12 em outro. Sai caríssimo, e eu ia virar um porta-potes ambulante, tomando um monte de coisa o dia inteiro. E foi justamente por isso que eu pesquisei e descobri que existe um suplemento com tudo isso numa cápsula só. Mas antes de comprar o teu, tu precisa verificar se a fórmula traz mais do que só biotina, como ferro, zinco, cobre, selênio, cisteína e B12 na forma metilada, a metilcobalamina. A biotina, o zinco e o selênio contribuem para a manutenção de cabelos, pele e unhas normais. O ferro contribui para o transporte normal de oxigênio no organismo, e a vitamina C e o complexo B completam a fórmula. E tudo isso eu encontrei nesse suplemento aqui. O Fit Hair, da Always Fit. Só não comete o erro que eu cometi. Eu comprei e paguei o preço cheio, e ele acabou de entrar em promoção.Dá pra levar 1, 2 ou 3 potes, e quem leva mais de um já deixa a rotina garantida por meses. Mas é uma oferta relâmpago e pode acabar a qualquer momento. Então, se o link ainda estiver aparecendo aqui embaixo pra ti, significa que ainda restam algumas unidades em estoque.Mas elas não duram muito. Então corre.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "_avisos": [
+  "formato: duplas-lado (roteiro e ref pedem as duas lado a lado, como lo-1512-1/2 aprovados). Quem pergunta sai/entra deslizando pela direita (saiEntra 0,35 s, 630 px) enquanto a outra responde (regra de duplas de 1 arquivo, 03/12). Câmera lenta interpolada em quem responde esperando: par 1 x4,51 (AVISAR O USUÁRIO: ela só senta em 61,8 s do original e fala 'Toma biotina' em 64,05 s: 2,05 s gravados para 9,1 s de fala da outra), pares 2 e 3 x1,00",
+  "gancho com manter inteiro [0, 30.85] (como lo-1512-2): o comprimido caindo no copo depois de cada 'Toma X' fica inteiro",
+  "falas fora da copy que ficaram de fora do gancho: 'A gente acabou tudo' (42,1 s do original, ela andando até a câmera) e 'Se quiser ficar rindo da gente aí, né?' (58,7 s, perto da câmera)",
+  "transcrição: texto pelo whisper-janela/literal do bruto-orig, tempos por alinhamento forçado MMS_FA por trecho no bruto novo (out/lo-1512-3-alinhar.py, lê os q/r do duplas.json); 'Olha,' do início do corpo inserido (o literal tinha posto antes, dentro da pausa); 'Isso sai' -> 'Sai' e 'A gente tomando' -> 'gente, tomando', 'uma cápsula' -> 'numa cápsula' (whisper-janela 41,8-49,5 e 56,5-60 do bruto novo)",
+  "cortar (tempos do bruto novo): [106.75, 108.12] tomada errada 'Eu comprei,' (recomeço 'eu comprei e paguei o preço cheio'; 174,9-176,6 s do original)",
+  "copy x gravado (legenda segue a fala): 'Olha, eu passo máscara, ampola', 'o meu cabelo', 'Eu vi o meu cabelo indo pro ralo literalmente, ó, tufos e tufos caindo', 'Toma B12.' (sem 'metilcobalamina': copy-nao-gravada pequena), 'Meus fios tão fracos... sem vida nenhuma', 'Olha, o problema', 'tudo isso aqui', 'Sai caríssimo, gente. E eu ainda ia', 'ambulante, gente, tomando', 'antes de você comprar o seu, você precisa', 'só a biotina', 'e a B12', 'pra manutenção do nosso cabelo', 'completam toda a fórmula', 'Gente, tudo isso', 'Só não comete o mesmo erro que eu cometi, tá?', 'entrar na promoção', 'um, dois ou até três potes, tá?', 'Mas olha, é uma oferta relâmpago, então ela pode', 'Então presta atenção, se o link', 'pra você', 'algumas unidades, tá?' (sem 'em estoque'), 'então corre e aproveita'",
+  "produto: a criadora mostra o pote do Fit Hair de 'nesse suplemento aqui' até o fim (folha do bruto, 156-210 s do original): sem B-roll (regra 4)",
+  "música: produto físico sem trilha no vídeo; roteiro/ref não pedem música -> 'Espresso - Sabrina Carpenter' (a mesma de lo-1512-1/2) só no nome do arquivo"
+ ],
+ "_pendenciasUsuario": [],
+ "split": [],
+ "fotos": [],
+ "fundo": [],
+ "produto": [],
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "semRegravacao": true,
+ "manter": [
+  [0, 30.85]
+ ],
+ "cortar": [
+  [106.75, 108.12]
+ ]
+}
