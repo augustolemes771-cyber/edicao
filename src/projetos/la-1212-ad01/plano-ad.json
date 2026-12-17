@@ -7,7 +7,7 @@
  "fotos": [
   {
    "de": 0,
-   "ate": 4.2,
+   "ate": 4.1,
    "img": "public/projetos/la-1212-ad01/headline.png",
    "modo": "canto",
    "box": [
@@ -23,10 +23,10 @@
    "img": "public/projetos/la-1212-ad01/foto1-intestino.png",
    "modo": "canto",
    "box": [
-    30,
+    20,
     275,
-    270,
-    380
+    250,
+    352
    ]
   },
   {
@@ -99,6 +99,15 @@
    101.2
   ]
  ],
- "_avisos": [],
+ "_avisos": [
+  "Tomadas: ads-literal sem tomada errada nem engolida; as 2 'REPETIÇÃO SUSPEITA' (56,2-61,3 s 'me ajudou de verdade... Ele me ajudou' e 94,4-101,0 s 'link aqui embaixo... link aqui embaixo') são frases da copy, não regravação. Nada cortado por tomada; gravação única do começo ao fim.",
+  "Transcrição: o Whisper adiantava as frases 0,3-1,6 s (mediana 0,49 s; 'e suas' 1,4 s, 'Você' 1,6 s): alinhamento forçado MMS_FA (out/la-1212-ad01-alinhar.py + aplicar-alinhado.py, receita lo-1012-1/fe-1212-ad01); base em transcricao-antes-encaixe.json, original em transcricao-orig.json. Trecho 'lactose e corantes artificiais' (79,9-81,3 s) com confiança baixa no alinhador; whisper-janela 77,5-83,5 s dá até 0,2 s de diferença (abaixo do limite de 0,3 s).",
+  "Grafia: 'E-Tron' -> 'Etron' (nomes.json); 'assim' -> 'assim?' no fim de 'ronca assim' para a legenda quebrar antes de 'e suas' (ela faz 1,3 s de pausa ali).",
+  "Gancho: ela aponta pra cima com a mão do lado esquerdo do quadro ('ronca assim?' e na pausa 2,9-4,3 s); pausa gravada de 1,35 s depois de 'ronca assim?' mantida (manter 2,9-4,32) com o barulho de estômago da ref (recorte sem voz já usado no fe-1212-ad01/lo-0912-1): 1,25 s na pausa (volume 0,3) e 1,75 s por baixo de 'e suas camisetas marcam assim' (0,15), 3,0 s no total. Foto 1 (intestino) no canto de cima à esquerda, onde ela aponta, de 2,9 a 4,82 s do bruto (~1,75 s no final); foto 2 (barriga marcando a camiseta), maior, em 'e suas camisetas marcam assim' 4,82-8,6 s (~2,3 s no final, máx. 3 s). DESVIO CONSCIENTE do '3 segundos' da foto 1: o som dura 3 s, mas a foto 1 sai quando entra a foto 2 em 'camisetas' (como na ref; foi a correção pedida pelo verificador no fe-1212-ad01, mesmo roteiro). Nenhuma é tela dividida.",
+  "Headline 'Gases que cheiram 🥚🥚 podres!' em 1 linha (= ficha), arte do fe-1212-ad01 (formato da captura de tela 2026-12-07 215912: caixa vermelha, texto branco), box [72,160,935,90] logo acima da cabeça, 0-4,1 s do bruto (< 3 s do final).",
+  "Produto: ela NÃO mostra o pote (folha 1/3 s do bruto inteiro). B-roll do Mounjarin Psyllium etron SEM FUNDO flutuando (sobe e desce, sombra) no canto de cima à direita, para onde ela aponta em 'esse aqui, o Mounjarin', 5 s a partir de 'esse' (58,49 s do bruto), sem tela dividida; o montar-ads achata PNG transparente: render em out/la-1212-ad01-final-base.mp4 e sobreposição por out/la-1212-ad01-sobrepor.py -> out/la-1212-ad01-final.mp4, pela fila da placa. Sem B-roll no CTA (o roteiro só pede nesse trecho).",
+  "manter nas bordas de corte (regra 14/12, medido em out/la-1212-ad01-buracos.py): /v/ de 'Você' (8,1 s), fim fraco de 'energia' (26,45 s), /s/ final de 'sérios' (32,62-32,80 s), 'alimentos ultra' (48,37-48,57 s, voz dentro do corte), /s/ final de 'hábitos' (52,44-52,50 s), /s/ de 'Só' (99,40 s), fim de 'embaixo' (101,0-101,18 s). Os outros cortes de pausa são respiração (banda 150-1500 Hz >= 7 dB abaixo da fala, sem /s/).",
+  "Música: produto físico (regra 13) -> sem trilha no criativo; roteiro e ref não pedem música: _musica = 'Espresso - Sabrina Carpenter', a mesma dos outros ADs da Larissa/Fernanda; só vai no nome do arquivo."
+ ],
  "_pendenciasUsuario": []
 }
