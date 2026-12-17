@@ -9,12 +9,19 @@
   "Tela dividida (colagem da ref ssstik.io_1796775078797) + headline de 0 a 5,0 s do bruto (~3 s no final), cobrindo 'O seu cabelo tá assim? Ou ele tá ficando' enquanto ela aponta pra cima (1,5-3 s). A foto da mão com cabelo (Captura 211310) entra em 'assim na sua mão' (5,0 s; 2o aponta pra cima em 5,5-7 s) e fica ~2,7 s, um pouco grande (500 px), no canto de cima à ESQUERDA, lado para onde ela aponta no quadro.",
   "Produto: ela segura o pote do Fit Hair a partir de ~72 s do bruto e no CTA (folha a cada 3 s): sem B-roll (regra 4).",
   "Produto físico (suplemento): sem música no criativo (regra 13); _musica 'Espresso - Sabrina Carpenter', a mesma do mesmo AD em ma-1212-ad03/fe-1212-ad03 (roteiro e ref não pedem música).",
-  "Bordas de corte medidas pela energia (out/la-1212-ad03-perfil.py: voz 150-1500 Hz relativa à fala, razão >4,5 kHz e periodicidade, blocos de 20 ms): todos os pedaços cortados ficam 15-25 dB abaixo da fala (respiração/fundo), menos o /z/ de 'zinco' (100,13 s) e o /ʒ/ de 'geralmente' (115,50 s): manter. O 'órfão' 70,18-70,44 que o montar-ads tira é estalo de boca não periódico (pico de 20 ms em 70,26); o 'E' de 'E o que finalmente' está em 70,68 (periódico, +8 dB), mantido."
+  "Bordas de corte medidas pela energia (out/la-1212-ad03-perfil.py: voz 150-1500 Hz relativa à fala, razão >4,5 kHz e periodicidade, blocos de 20 ms): todos os pedaços cortados ficam 15-25 dB abaixo da fala (respiração/fundo), menos o /z/ de 'zinco' (100,13 s) e o /ʒ/ de 'geralmente' (115,50 s): manter. O 'órfão' 70,18-70,44 que o montar-ads tira é estalo de boca não periódico (pico de 20 ms em 70,26); o 'E' de 'E o que finalmente' está em 70,68 (periódico, +8 dB), mantido.",
+  "Aviso do portão 'inicio' (1o render): o ataque do 'O' está em 0,79 s do bruto (energia 150-1500 Hz sobe de -22 para -9 dB) e o trecho começava em 0,783 s; manter 0,70-0,80 para dar ~80 ms de folga antes do ataque.",
+  "Aviso do portão legenda-sincronia 54,4-55,9 s ('pioram ainda mais a situação'): falso. Pela energia do bruto os ataques são 'pioram' 68,24 (legenda 68,21), 'ainda' 68,78 (legenda 68,83), /s/ de 'situação' ~69,5 (legenda 69,51); o rev do final está ~0,4 s adiantado (rev 'pioram' 53,93 x legenda 54,35 no final). Varredura de todas as 329 palavras (out/la-1212-ad03-sinc.py): nenhuma começa em silêncio.",
+  "copy-faltando 'C, vitamina' e copy-nao-gravada 'ferro, zinco, cobre, cisteína e B12 metilada separados': ela gravou 'biotina, vitamina E e o complexo B' (sem 'vitamina C') e 'comprar tudo isso separado' no lugar da lista; não está no bruto. Aviso ao usuário, não bloqueia."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
  "cortar": [],
  "manter": [
+  [
+   0.7,
+   0.8
+  ],
   [
    100.1,
    100.22
