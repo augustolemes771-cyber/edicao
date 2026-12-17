@@ -4,7 +4,8 @@
  "_avisos": [
   "Ficha: MARCA Mounjar Natural e HEADLINE 'PAGUEI MINHA LÍNGUA' vêm do bloco seguinte do roteiro (sem título), casado junto por engano; o roteiro do AD 06 - GHKCU pede 'Sem headline e sem legendas'. Seguido o AD 06.",
   "REPETIÇÃO SUSPEITA 8.69-20.85 e 32.25-38.85 do ads-literal: falsas (fala corrida, uma tomada só, conferido na transcrição e whisper-janela).",
-  "manter: 4.27-4.45 (/s/ de 'Se você' comido 0,06 s), 32.40-33.30 (3 cortes de 0,03-0,10 s DENTRO de 'não consigo te explicar', voz a -2/-6 dB da mediana), 37.66-37.98 ('que eu' de 'que eu não consigo', silencios.json marcava pausa 37.55-38.58 sobre a fala). Medido com out/mc-0412-ad06-bordas.py."
+  "manter: 4.27-4.45 (/s/ de 'Se você' comido 0,06 s), 32.40-33.30 (3 cortes de 0,03-0,10 s DENTRO de 'não consigo te explicar', voz a -2/-6 dB da mediana), 37.66-37.98 ('que eu' de 'que eu não consigo', silencios.json marcava pausa 37.55-38.58 sobre a fala). Medido com out/mc-0412-ad06-bordas.py.",
+  "Portão REPROVA frase-repetida 'que eu nao consigo' (~27 s e 31 s do final) = alarme falso (lição 11/12): são duas frases diferentes da fala ('num nível que eu não consigo te explicar' e 'aquele viço que eu não consigo só lavando o rosto'), a criadora acrescentou a 1ª; uma tomada só, nada a cortar. Confirmado no rev do final e no whisper-janela 31-41 do bruto. Precisa do verificador para aceito_por_principal."
  ],
  "split": [],
  "fotos": [],

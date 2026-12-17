@@ -82,6 +82,7 @@ Checklist curto: brief + ficha → ads-literal → whisper-janela nas suspeitas 
 - (14/12) (lote 1412) Cortes de pausa comem o /s/ de início de palavra (sobra 30-50 ms) e fins de palavra fracos (vogal a -35/-45 dB, ex. 'eixo'): o verificador reprova. Antes do portão medir todas as bordas de corte (razão >4,5 kHz em blocos de 10 ms; 80-400 Hz + periodicidade nos fins) e pôr manter começando 0,05 s antes do ataque (a grade de meio quadro pode atrasar 1/60 s).
 - (14/12) (lote 1412) B-roll/tela dividida modo topo: plano sem olhosY/rostoY usa o recorte padrão, que corta o rosto no nariz, e o portão não acusa. Rodar scripts/rosto-topo.py <p> antes do render e LER um quadro (olhos ~300 px abaixo da emenda).
 - (14/12) (lote 1412) A seta do CTA pode cobrir a 1ª letra da legenda ('INK AQUI'): LER quadros do CTA; quebrar o grupo da legenda com vírgula de grafia resolve. Duas palavras bipadas (texto com @) sempre dão reprova transcricao-editada falsa.
+- (17/12) piii: medir o bipe no final; piii.wav com volume 1 saiu ~20 dB abaixo da fala, usar volume ~9 para ficar no nível dela (v1412-ad02/03/04, 17/12)
 
 ## Formatos especiais (cada bullet entra no brief-<p>.md só quando o formato é detectado; copie a solução, não reinvente)
 - **2 personagens em TELA CHEIA, takes alternados** (CORREÇÃO DO USUÁRIO 01/12, Fernanda 23/11 AD 04, ref ssstik.io_1795524574041)
