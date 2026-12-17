@@ -6,10 +6,37 @@
  "_avisos": [
   "REPETIÇÃO SUSPEITA 2.67-11.26 s do ads-literal é falsa: 'de fibra' aparece em 'meta de fibra' e '6 gramas de fibra', frases diferentes da copy; gravação de tomada única (sem cortes de tomada).",
   "Produto físico (regra 13): sem música no vídeo; _musica = 'Espresso - Sabrina Carpenter' (roteiro e ref não pedem música; a mesma dos outros ADs da Lívia).",
-  "Whisper ouve '5 miligramas' (16,1-17,7 s) onde a copy diz 100 mg; sem legenda no vídeo, fica como gravado. Também 'porque eu já testei' (copy: 'pós que eu já testei') e extras 'Olha que show!' e 'Clique já!' ficam como gravados."
+  "Whisper ouve '5 miligramas' (16,1-17,7 s) onde a copy diz 100 mg; sem legenda no vídeo, fica como gravado. Também 'porque eu já testei' (copy: 'pós que eu já testei') e extras 'Olha que show!' e 'Clique já!' ficam como gravados.",
+  "manter nas bordas de corte medidas pela energia (razão >4,5 kHz e 80-400 Hz + periodicidade): /s/ de 'sendo' 3,90 e 'sem' 14,27, 'tu' de 'tudo' 22,78-22,93, ataque de 'não' 25,99, /s/ de 'estocado' 42,82-42,91, sibilante depois de 'magnésio' 18,92. As 'pausas' do meio (7,2; 29,2; 34,4; 40,4-40,7; 44,76-44,94; 47,7) são respirações (aperiódicas, energia 1,5-5,5 kHz) e saem.",
+  "transcricao.json retemporizado pela energia (orig salvo em transcricao-orig.json): início 'É assim que eu consigo bater a' (Whisper 0,40 s, voz em 0,86 s) e 'É só uma colher' (Whisper 44,68, voz 45,00; /s/ 45,10). Sem legenda no vídeo: só afeta o portão."
  ],
  "semLegenda": true,
  "headline": null,
  "cortar": [],
- "manter": []
+ "manter": [
+  [
+   3.86,
+   4.0
+  ],
+  [
+   14.22,
+   14.45
+  ],
+  [
+   18.88,
+   19.02
+  ],
+  [
+   22.76,
+   23.07
+  ],
+  [
+   25.93,
+   26.05
+  ],
+  [
+   42.8,
+   43.0
+  ]
+ ]
 }
