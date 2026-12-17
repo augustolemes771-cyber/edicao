@@ -8,8 +8,26 @@
  "produto": [],
  "fotos": [],
  "cortar": [],
- "_avisos": [],
- "_pendenciasUsuario": [],
+ "_avisos": [
+  "Clipe do cabelo crescendo: o roteiro pede gerar na IA; não há gerador de vídeo por IA neste PC (mesma decisão de le-0212-ad03/fe-0412-ad03/li-0412-03): usei o próprio cartão animado da ref ssstik.io_1796220332569 (recorte 1080x960 de public/projetos/lo-0212-4/clipe-cabelo.mp4, sem a tarja e sem o rapaz), com cada rótulo (B7, Zn, Cu, Se, Si, Fe) entrando no início pela energia da frase do nutriente dela (bruto 0,68/5,15/9,05/13,78/18,38/22,95 s; fim da lista 28,02 s), fator 0,97-1,37x; faixa aac muda (mudoOk: a voz dela continua). Receita out/mc-0412-ad03-clipe.py.",
+  "Composição: a ref põe o cartão sobreposto no canto de cima à esquerda com o rapaz embaixo à direita; a Maria Clara gravou no CENTRO do quadro (rosto ocupa o meio, dedo levantado à esquerda; item 4 do checklist não cumprido por ela): um cartão no canto taparia o rosto, então usei tela dividida (cartão em cima, ela embaixo, recorte pelo rosto-topo).",
+  "Produto: ela mostra o pote do Fit Hair (rosa, Always Fit) de ~39 s ao fim: sem B-roll (regra 4).",
+  "ads-literal: REPETIÇÃO SUSPEITA 5,30-23,54 s = anáfora da copy ('ajuda os cabelos...' x6), fica. Nenhuma TOMADA ENGOLIDA; nenhuma frase dita 2x: sem cortes de tomada.",
+  "Falas dela fora da copy mantidas (não são tomada errada): 'fica tipo assim', 'Olha,' 'Ele é o Fit Hair. Perfeito.', 'que eu acabei de te falar aí agora, tá?', 'outros benefícios', 'usou, assim como eu', 'então presta atenção', 'é porque ainda tem disponível, tá?' e no fim 'Então, aproveita e garanta o seu' (fecha o CTA).",
+  "manter: o detector de silêncio cortava DENTRO de palavras (energia de voz/sibilante medida em blocos de 10-20 ms, receita out/mc-0412-ad03-ativos.py): /s/ de 'dos' (3,92), '-los' de 'cabelos' (4,22-4,60), 'não nascem' (7,32-7,45), 'perdendo' (10,62/11,25), 'Fit Hair' (45,58), 'Só' (88,19), 'tá?' (105,15) etc.; 17 manter cobrindo as bordas. Sobram só 3 estalos de 30-40 ms no meio de pausas (28,31/60,94/92,25 s).",
+  "--so-cortes: 'palavras mantidas sem áudio' (cobre 8.35, o 36.43, é 40.93, o 107.65) = Whisper adiantado para dentro das pausas; whisper-janela começando em 8,95 ouve 'e o cobre' dentro do trecho mantido. Sem legenda, nada a retemporizar.",
+  "Marca d'água 'Recorded on BIGVU' (app de gravação da criadora) no canto de baixo à direita do bruto inteiro: vem do material, não foi tirada."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "gerar na IA o mesmo vídeo do cabelo crescendo da ref e pôr ao lado da criadora (ela no canto, como o rapaz)",
+   "temos": "o cartão animado da própria ref (17 s); nenhum gerador de vídeo por IA neste PC; a criadora gravou no centro do quadro",
+   "fez": "cartão da ref em tela dividida (em cima) com ela embaixo durante a lista de nutrientes, cada rótulo alinhado à fala",
+   "pergunta": "Serve o clipe da ref em tela dividida? [sim] [não, gerar na IA com o serviço X]",
+   "bloqueia": false
+  }
+ ],
  "manter": [
   [
    3.85,
@@ -79,5 +97,16 @@
    105.1,
    105.3
   ]
- ]
+ ],
+ "split": [
+  {
+   "de": 0,
+   "ate": 28.02,
+   "video": "public/projetos/mc-0412-ad03/clipe-cabelo.mp4",
+   "inicio": 0,
+   "mudoOk": true
+  }
+ ],
+ "rostoY": 1050,
+ "olhosY": 969
 }
