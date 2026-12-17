@@ -1,0 +1,27 @@
+{
+ "_roteiro": "Maria Clara: 04/12 AD 01 - Magnésio 3 em 1 Covitta (não mostra o produto: nenhum frasco nos quadros, só aponta com o dedo -> B-roll do produto SEM FUNDO, sobreposto com alfa depois do render: em 'isso aqui é o magnésio 3 em 1 da Covitta... na minha rotina, viu?' no lado esquerdo embaixo, onde o dedo aponta, e do 'presta atenção que ele tá com uma super oferta' até o fim no canto de cima à direita); sem headline, sem legenda; 4 fotos nos 4 'isso é cortisol alto' com o tamanho da ref ssstik.io_1796216930302 (fotos 1-3 = capturas do roteiro, foto 4 = barriga recortada da ref, ver _avisos); seta do CTA até o fim.",
+ "_copy": "Isso é cortisol alto, isso é cortisol alto, isso é cortisol alto, e isso também é cortisol alto. Sua boca tá podre, acordando às 3 com aquela vontade de fazer xixi, cabelo caindo, zumbido no ouvido, dor no ombro, acordar às 3, sente cansaço mesmo dormindo muito, aquela vontade de comer açúcar à noite e aquela sensação de estar sempre estufada. Olha, eu tive tudo isso por muito tempo sem perceber, quando uma nutricionista me indicou isso aqui, ó, o Magnésio 3 em 1 da Covitta, que eu comecei a prestar mais atenção na minha rotina, viu? Ele reúne 3 formas de magnésio, Treonato, Dimalato e Quelato, em uma única fórmula, num frasco com 60 cápsulas. O magnésio auxilia no metabolismo energético e no funcionamento normal do sistema nervoso. O problema é comprar cada tipo de magnésio separado. Eu gastava um dinheirão todo mês, sem falar, né, que tinha que ficar com vários potes e tomando um monte de cápsula de marcas diferentes. Foi aí que essa nutricionista me explicou que eu poderia encontrar essas 3 formas reunidas em uma única fórmula, com ingredientes selecionados e cápsulas de fácil consumo. Gente, ele é um suplemento, tá? Não é medicamento não. E ele tá com uma oferta super especial somente hoje. Se o link aparecer aqui embaixo, ó, aproveita e confere o preço disponível.",
+ "_avisos": [
+  "Repetições 0.50-10.06 s ('isso é cortisol alto' x4) e 13.04-24.36 s ('acordando às três' / 'acorda às três', 'aquela vontade de' x2) são da copy (anáfora/frases paralelas): nenhuma tomada errada, nada cortado à mão. A gravação é uma tomada só, sem regravação.",
+  "DESVIO DO ROTEIRO (destaque): o roteiro repete o link da 'Captura de tela 2026-12-02 170054' (ombro) na 3ª e na 4ª foto. Na ref ssstik.io_1796216930302 a 4ª foto ('e isso também é cortisol alto') é a barriga estufada; a repetição foi tratada como erro de cópia e a 4ª foto é a barriga recortada da ref (mesmo recorte usado em le-0212-ad01, mesmo roteiro). Fotos 1-3 são as capturas do roteiro (a 1ª sem a faixa de 8 px de cima com os '...' do TikTok).",
+  "Fotos com o tamanho da ref (caixas da ref 576x1024 escaladas x1,875, as mesmas de le-0212-ad01); fotos 1 e 2 na posição da ref; fotos 3 e 4 descidas para baixo do queixo (ref: ombro y 1238 e barriga y 1095, que aqui cobriam o queixo/boca da Maria Clara) -> ombro [600,1430], barriga [24,1440].",
+  "'3 segundos' por foto: as 4 frases do gancho duram ~2,5 s cada no bruto e as fotos são encadeadas (cada uma entra na sua frase e sai quando entra a próxima), sem segurar pausa com manter (regra de 11/12 'início muito lento'); no final cada foto fica ~1,8-2,2 s.",
+  "Produto 'sem fundo': o montar-ads achata PNG transparente; o frasco recortado (covitta-magnesio-sem-fundo.png, de le-0212-ad01) entra por sobreposição com alfa DEPOIS do render (out/mc-0412-ad01-sobrepor.py; base em out/mc-0412-ad01-final-base.mp4). 1ª menção no lado esquerdo embaixo porque ela aponta o dedo para baixo à esquerda em 35,5-38,5 s (regra 16/12: foto onde ela aponta); no CTA ela aponta para o botão (onde está a seta), então o frasco fica no canto de cima à direita.",
+  "Material da criadora: o roteiro pede 'não é para apontar' e ela aponta em 35,5-38,5 s e no CTA (101-107 s). Não há como tirar; o frasco foi posto onde ela aponta."
+ ],
+ "_pendenciasUsuario": [],
+ "semLegenda": true,
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "cortar": [],
+ "split": [],
+ "fotos": [
+  {"de": 0.4, "ate": 2.98, "img": "public/projetos/mc-0412-ad01/foto1-calcinha.png", "modo": "canto", "box": [474, 83, 583, 341]},
+  {"de": 2.98, "ate": 5.5, "img": "public/projetos/mc-0412-ad01/foto2-olheira.png", "modo": "canto", "box": [71, 285, 426, 300]},
+  {"de": 5.5, "ate": 7.66, "img": "public/projetos/mc-0412-ad01/foto3-ombro.png", "modo": "canto", "box": [600, 1430, 446, 350]},
+  {"de": 7.66, "ate": 10.0, "img": "public/projetos/mc-0412-ad01/foto4-barriga.png", "modo": "canto", "box": [24, 1440, 381, 377]}
+ ],
+ "produto": [],
+ "manter": []
+}
