@@ -8,10 +8,11 @@
   "gancho com manter inteiro [0, 30.85] (como lo-1512-2): o comprimido caindo no copo depois de cada 'Toma X' fica inteiro",
   "falas fora da copy que ficaram de fora do gancho: 'A gente acabou tudo' (42,1 s do original, ela andando até a câmera) e 'Se quiser ficar rindo da gente aí, né?' (58,7 s, perto da câmera)",
   "transcrição: texto pelo whisper-janela/literal do bruto-orig, tempos por alinhamento forçado MMS_FA por trecho no bruto novo (out/lo-1512-3-alinhar.py, lê os q/r do duplas.json); 'Olha,' do início do corpo inserido (o literal tinha posto antes, dentro da pausa); 'Isso sai' -> 'Sai' e 'A gente tomando' -> 'gente, tomando', 'uma cápsula' -> 'numa cápsula' (whisper-janela 41,8-49,5 e 56,5-60 do bruto novo)",
-  "cortar (tempos do bruto novo): [106.75, 108.12] tomada errada 'Eu comprei,' (recomeço 'eu comprei e paguei o preço cheio'; 174,9-176,6 s do original)",
+  "cortar (tempos do bruto novo): [95.2, 97.0] tomada falsa 'Gente, tudo eu...' engolida pelo Whisper e pelo literal (whisper-janela 95-99 s: 'Gente, tudo eu... Gente, tudo isso eu encontrei'; energia 95,22-96,40 s, recomeço com o /ʒ/ em 97,04 s), palavras inseridas na transcrição (_inserida) para o cortar valer; [106.75, 108.12] tomada errada 'Eu comprei,' (recomeço 'eu comprei e paguei o preço cheio'; 174,9-176,6 s do original)",
   "copy x gravado (legenda segue a fala): 'Olha, eu passo máscara, ampola', 'o meu cabelo', 'Eu vi o meu cabelo indo pro ralo literalmente, ó, tufos e tufos caindo', 'Toma B12.' (sem 'metilcobalamina': copy-nao-gravada pequena), 'Meus fios tão fracos... sem vida nenhuma', 'Olha, o problema', 'tudo isso aqui', 'Sai caríssimo, gente. E eu ainda ia', 'ambulante, gente, tomando', 'antes de você comprar o seu, você precisa', 'só a biotina', 'e a B12', 'pra manutenção do nosso cabelo', 'completam toda a fórmula', 'Gente, tudo isso', 'Só não comete o mesmo erro que eu cometi, tá?', 'entrar na promoção', 'um, dois ou até três potes, tá?', 'Mas olha, é uma oferta relâmpago, então ela pode', 'Então presta atenção, se o link', 'pra você', 'algumas unidades, tá?' (sem 'em estoque'), 'então corre e aproveita'",
   "produto: a criadora mostra o pote do Fit Hair de 'nesse suplemento aqui' até o fim (folha do bruto, 156-210 s do original): sem B-roll (regra 4)",
-  "música: produto físico sem trilha no vídeo; roteiro/ref não pedem música -> 'Espresso - Sabrina Carpenter' (a mesma de lo-1512-1/2) só no nome do arquivo"
+  "música: produto físico sem trilha no vídeo; roteiro/ref não pedem música -> 'Espresso - Sabrina Carpenter' (a mesma de lo-1512-1/2) só no nome do arquivo",
+  "manter de borda no corpo (regra 14/12, energia 150-4000 Hz e razão >4,5 kHz em blocos de 10-20 ms, out/lo-1512-3-bordas.txt): [36.88,37.02] /f/ de 'Ferro', [38.22,38.30] início de 'cisteína', [56.46,56.54] /k/ de 'que existe', [97.0,97.25] /ʒ/ de 'Gente' no recomeço depois do cortar; os demais pedaços cortados com -10 a -20 dB (fala +5 a +15 na mesma escala) são respiração, sem razão alta"
  ],
  "_pendenciasUsuario": [],
  "split": [],
@@ -23,9 +24,35 @@
  "estiloLegenda": "vermelho",
  "semRegravacao": true,
  "manter": [
-  [0, 30.85]
+  [
+   0,
+   30.85
+  ],
+  [
+   36.88,
+   37.02
+  ],
+  [
+   38.22,
+   38.3
+  ],
+  [
+   56.46,
+   56.54
+  ],
+  [
+   97.0,
+   97.25
+  ]
  ],
  "cortar": [
-  [106.75, 108.12]
+  [
+   95.2,
+   97.0
+  ],
+  [
+   106.75,
+   108.12
+  ]
  ]
 }
