@@ -16,7 +16,7 @@
   "Falas dela fora da copy mantidas (não são tomada errada): 'fica tipo assim', 'Olha,' 'Ele é o Fit Hair. Perfeito.', 'que eu acabei de te falar aí agora, tá?', 'outros benefícios', 'usou, assim como eu', 'então presta atenção', 'é porque ainda tem disponível, tá?' e no fim 'Então, aproveita e garanta o seu' (fecha o CTA).",
   "manter: o detector de silêncio cortava DENTRO de palavras (energia de voz/sibilante medida em blocos de 10-20 ms, receita out/mc-0412-ad03-ativos.py): /s/ de 'dos' (3,92), '-los' de 'cabelos' (4,22-4,60), 'não nascem' (7,32-7,45), 'perdendo' (10,62/11,25), 'Fit Hair' (45,58), 'Só' (88,19), 'tá?' (105,15) etc.; 17 manter cobrindo as bordas. Sobram só 3 estalos de 30-40 ms no meio de pausas (28,31/60,94/92,25 s).",
   "--so-cortes: 'palavras mantidas sem áudio' (cobre 8.35, o 36.43, é 40.93, o 107.65) = Whisper adiantado para dentro das pausas; whisper-janela começando em 8,95 ouve 'e o cobre' dentro do trecho mantido. Sem legenda, nada a retemporizar.",
-  "Marca d'água 'Recorded on BIGVU' (app de gravação da criadora) no canto de baixo à direita do bruto inteiro: vem do material, não foi tirada."
+  "Marca d'água 'Recorded on BIGVU' (app de gravação da criadora) no canto de baixo à direita: coberto a partir de 21,85 s (pedido 16/12)"
  ],
  "_pendenciasUsuario": [
   {
