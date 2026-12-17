@@ -83,6 +83,8 @@ Checklist curto: brief + ficha → ads-literal → whisper-janela nas suspeitas 
 - (14/12) (lote 1412) B-roll/tela dividida modo topo: plano sem olhosY/rostoY usa o recorte padrão, que corta o rosto no nariz, e o portão não acusa. Rodar scripts/rosto-topo.py <p> antes do render e LER um quadro (olhos ~300 px abaixo da emenda).
 - (14/12) (lote 1412) A seta do CTA pode cobrir a 1ª letra da legenda ('INK AQUI'): LER quadros do CTA; quebrar o grupo da legenda com vírgula de grafia resolve. Duas palavras bipadas (texto com @) sempre dão reprova transcricao-editada falsa.
 - (17/12) piii: medir o bipe no final; piii.wav com volume 1 saiu ~20 dB abaixo da fala, usar volume ~9 para ficar no nível dela (v1412-ad02/03/04, 17/12)
+- (17/12) Tela dividida com clipe da ref: o montar-ads acelera o clipe 1,1x junto com a fala; o clipe precisa durar o tempo da divisão antes da aceleração
+- (17/12) Ficha pode casar a seção errada quando duas copies têm o mesmo gancho (Mounjar Natural x Mounjarin Psyllium): desempatar pela frase que muda e pela marca que ela fala
 
 ## Formatos especiais (cada bullet entra no brief-<p>.md só quando o formato é detectado; copie a solução, não reinvente)
 - **2 personagens em TELA CHEIA, takes alternados** (CORREÇÃO DO USUÁRIO 01/12, Fernanda 23/11 AD 04, ref ssstik.io_1795524574041)
