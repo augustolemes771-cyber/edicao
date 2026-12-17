@@ -36,6 +36,16 @@
    59.3
   ]
  ],
- "_avisos": [],
+ "_avisos": [
+  "ROTEIRO: a ficha casou 'AD 05 - Mounjarin Psyllium' (0,48). Pela fala a seção certa é '- Mounjar Natural' (sem número, antes do AD 01 Complexo B no mc.md): ela fala 'Mounjar, que tem psyllium, berberina, garcínia, feno grego e muito mais' (copy do Mounjar Natural; a do Mounjarin diz 'que é de psyllium, uma fibra de origem vegetal'), e marcas.json: 'monjaro/mounjar' = Mounjar Natural. Diferença que importa: o Mounjar Natural pede 'headline bem no centro da tela' (o Mounjarin dizia 'acima da cabeça'); foto do B-roll = .painel/mcf/ref/mounjar-natural.png.",
+  "Repetições do ads-literal (3,4-10,9 s 'toda hora... toda hora', 11,8-13,7 s 'nem bom de... nem bom de', 16,1-21,2 s 'porque eu... porque eu') são da copy: uma tomada só, sem frase repetida nem recomeço.",
+  "Transcrição: alinhamento forçado MMS_FA (out/mc-0412-ad07-alinhar.py + aplicar-alinhado.py; original em transcricao-orig.json, nada apagado); Whisper adiantava/atrasava até 1,6 s (ex.: 'não posso' 39,94 s; 'Sabe' 0,64 s). Conferido com whisper-janela 29-33 s e 38,3-41,5 s. Grafia: monjaro -> Mounjaro (é o que ela fala), barberina -> berberina, garcinia -> garcínia.",
+  "manter (energia medida nas bordas dos cortes, blocos de 10 ms, out/mc-0412-ad07-bordas.txt): [0.53,0.95] /s/ de 'Sabe' (0,56 s); [13.04,13.30] /R/ final de 'engolir'; [32.50,32.66] cauda nasal de 'psyllium'; [34.92,35.16] /f/ de 'feno' (o corte comia 0,13 s); [39.36,39.50] cauda de 'eu'; [53.05,53.21] cauda de 'comprei'; [59.18,59.30] início do /m/ de 'Mas'. Os 4 cortes restantes com som são inspirações (sibilante > voz).",
+  "AVISO do checar-plano 'a ficha tem HEADLINE e o plano não tem headline': a headline existe, entra pela sobreposição (emoji colorido não passa pelo montar-ads; precedentes fe-0412-ad07/la-0412-ad06/li-0412-07, mesmo AD/ref). Script: out/mc-0412-ad07-sobrepor.py; base em out/mc-0412-ad07-final-base.mp4.",
+  "Headline '💫 PAGUEI MINHA LÍNGUA 💫' em 1 linha (= ficha), do início ao fim, bem no centro da tela (centro y 960, como na ref), Segoe UI Semibold 70 px branca com contorno fino escuro, emoji colorido. No centro passa sobre o rosto da criadora (como na ref, sobre a testa do rapaz): pedido literal do roteiro, mesma decisão dos precedentes entregues.",
+  "Produto 'sem fundo': ela NÃO mostra o produto (nenhum pote nos quadros 0-64 s). Pote Mounjar Natural recortado do fundo branco, canto de cima à direita (x~800 y40, 240x441), em 'comprei esse Mounjaro aqui ... simplesmente amei' (16,55-22,45 s do bruto) e do CTA 'Mas se tiver...' (59,18 s) até o fim.",
+  "Selo 'Recorded with BIGVU' coberto com retângulo preto (x925 y1785 155x135) no vídeo inteiro (pedido do usuário 16/12, como mc-1312-ad01..04 e mc-0412-ad04).",
+  "Copy: extras gravados mantidos ('Eu' antes de 'paguei', 'aqui', 'O que que acontece?', 'que assim', 'logo em seguida', 'Absurdo.', 'Mas se tiver', 'agora'); 'simplesmente amei' no lugar de 'porque eu gostei'. Ângulo: gravou levemente de baixo para cima (material dela)."
+ ],
  "_pendenciasUsuario": []
 }
