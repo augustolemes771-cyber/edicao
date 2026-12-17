@@ -424,6 +424,14 @@ import {mc0412Ad03} from './mc-0412-ad03/edit';
 import {mc0412Ad04} from './mc-0412-ad04/edit';
 import {mc0412Ad05} from './mc-0412-ad05/edit';
 import {mc0412Ad06} from './mc-0412-ad06/edit';
+import {mc0412Ad07} from './mc-0412-ad07/edit';
+import {v1412Ad01} from './v1412-ad01/edit';
+import {v1412Ad02} from './v1412-ad02/edit';
+import {v1412Ad03} from './v1412-ad03/edit';
+import {v1412Ad04} from './v1412-ad04/edit';
+import {v1412Ad05} from './v1412-ad05/edit';
+import {v1412Ad06} from './v1412-ad06/edit';
+import {v1412Ad07} from './v1412-ad07/edit';
 
 // Cada projeto novo entra aqui. O nome vira o id da composição no Studio e no render.
 export const projetos: Record<string, Edit> = {
@@ -852,4 +860,12 @@ export const projetos: Record<string, Edit> = {
 	'mc-0412-ad04': mc0412Ad04,
 	'mc-0412-ad05': mc0412Ad05,
 	'mc-0412-ad06': mc0412Ad06,
+	'mc-0412-ad07': mc0412Ad07,
+	'v1412-ad01': v1412Ad01,
+	'v1412-ad02': v1412Ad02,
+	'v1412-ad03': v1412Ad03,
+	'v1412-ad04': v1412Ad04,
+	'v1412-ad05': v1412Ad05,
+	'v1412-ad06': v1412Ad06,
+	'v1412-ad07': v1412Ad07,
 };
