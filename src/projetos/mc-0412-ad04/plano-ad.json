@@ -70,7 +70,17 @@
     "Produto 'sem fundo': a criadora não mostra o pote da Soufit (só copo, medidor e jarra; um pote preto cortado no canto inferior esquerdo nos 2 primeiros segundos, sem marca legível). B-roll da Creatina Soufit (public/projetos/mc-0412-ad04/creatina-soufit-sem-fundo.png, recorte do .painel/mcf/ref/creatina-soufit.png) sobreposto com alfa depois do render (out/mc-0412-ad04-sobrepor.py, base out/mc-0412-ad04-final-base.mp4) no canto de cima à direita (lado da mão dela no CTA) em 'e tomar essa creatina aqui, ela melhorou até o meu treino' e do CTA ('Então, eu vou deixar o link') até o fim.",
     "Selo 'BIGVU' do app de gravação no canto inferior direito coberto com retângulo preto (drawbox 925,1785,155x135) no vídeo inteiro, no sobrepor (pedido do usuário 16/12 para os vídeos da Maria Clara).",
     "Aspas: a criadora faz as aspas com os dedos em 'só coisa boa' (23,5 s do bruto); nada a fazer na edição.",
-    "Marca falada 'Soul Fit' (Whisper) = Soufit; sem legenda, então não aparece no vídeo."
+    "Marca falada 'Soul Fit' (Whisper) = Soufit; sem legenda, então não aparece no vídeo.",
+    "copy-nao-gravada (portão, aviso): 'fora aquela' e o fim do CTA ('aproveita pra pegar o seu com frete grátis, antes que o estoque acabe!') não estão no bruto; a criadora fecha com 'e já garanta a sua'. Pendência não bloqueante."
   ],
-  "_pendenciasUsuario": []
+  "_pendenciasUsuario": [
+    {
+      "tipo": "copy-nao-gravada",
+      "pediu": "CTA 'Clica no link aqui abaixo e já aproveita pra pegar o seu com frete grátis, antes que o estoque acabe!' (e 'fora aquela ... né?' no gancho)",
+      "temos": "a criadora fala 'Clica aqui no link abaixo e já garanta a sua.' e 'ansiedade, falta de energia a semana toda'",
+      "fez": "usado como gravado",
+      "pergunta": "Aceita o CTA como ela gravou? [aceito] [regravar o CTA]",
+      "bloqueia": false
+    }
+  ]
 }
