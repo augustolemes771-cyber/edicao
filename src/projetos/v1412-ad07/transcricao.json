@@ -330,7 +330,7 @@
  },
  {
   "text": " problema",
-  "startMs": 23150,
+  "startMs": 23300,
   "endMs": 23750,
   "timestampMs": null,
   "confidence": 0.999985
@@ -681,13 +681,13 @@
  {
   "text": " Tudo",
   "startMs": 41740,
-  "endMs": 42110,
+  "endMs": 41775,
   "timestampMs": null,
   "confidence": 0.999945
  },
  {
   "text": " numa",
-  "startMs": 42110,
+  "startMs": 42450,
   "endMs": 42480,
   "timestampMs": null,
   "confidence": 0.999796
@@ -709,13 +709,13 @@
  {
   "text": " Mas",
   "startMs": 43820,
-  "endMs": 44030,
+  "endMs": 43850,
   "timestampMs": null,
   "confidence": 0.999958
  },
  {
   "text": " antes",
-  "startMs": 44030,
+  "startMs": 44150,
   "endMs": 44390,
   "timestampMs": null,
   "confidence": 0.99923
@@ -856,13 +856,13 @@
  {
   "text": " Que",
   "startMs": 50020,
-  "endMs": 50210,
+  "endMs": 50025,
   "timestampMs": null,
   "confidence": 0.999895
  },
  {
   "text": " é",
-  "startMs": 50210,
+  "startMs": 50350,
   "endMs": 50370,
   "timestampMs": null,
   "confidence": 0.999992
@@ -933,7 +933,7 @@
  {
   "text": " Elas",
   "startMs": 53240,
-  "endMs": 53590,
+  "endMs": 53250,
   "timestampMs": null,
   "confidence": 0.999695
  },
@@ -968,7 +968,7 @@
  {
   "text": " metilfolato.",
   "startMs": 55680,
-  "endMs": 56860,
+  "endMs": 56725,
   "timestampMs": null,
   "confidence": 0.999636
  },
@@ -1087,13 +1087,13 @@
  {
   "text": " mais",
   "startMs": 62060,
-  "endMs": 62330,
+  "endMs": 62100,
   "timestampMs": null,
   "confidence": 0.999253
  },
  {
   "text": " fácil",
-  "startMs": 62330,
+  "startMs": 62400,
   "endMs": 62740,
   "timestampMs": null,
   "confidence": 0.99984
@@ -1198,7 +1198,7 @@
  },
  {
   "text": " é",
-  "startMs": 67400,
+  "startMs": 67500,
   "endMs": 67560,
   "timestampMs": null,
   "confidence": 0.999777
@@ -1255,7 +1255,7 @@
  {
   "text": " só,",
   "startMs": 70270,
-  "endMs": 70720,
+  "endMs": 70375,
   "timestampMs": null,
   "confidence": 0.999575
  },
@@ -1269,13 +1269,13 @@
  {
   "text": " traz",
   "startMs": 70990,
-  "endMs": 71360,
+  "endMs": 71200,
   "timestampMs": null,
   "confidence": 0.984761
  },
  {
   "text": " todas",
-  "startMs": 71360,
+  "startMs": 71500,
   "endMs": 71980,
   "timestampMs": null,
   "confidence": 0.949682
@@ -1325,13 +1325,21 @@
  {
   "text": " juntas.",
   "startMs": 74100,
-  "endMs": 75020,
+  "endMs": 74825,
   "timestampMs": null,
   "confidence": 0.996632
  },
  {
-  "text": " Não",
-  "startMs": 75610,
+  "text": " Só",
+  "startMs": 75350,
+  "endMs": 75500,
+  "timestampMs": null,
+  "confidence": 0.9,
+  "_inserida": true
+ },
+ {
+  "text": " não",
+  "startMs": 75500,
   "endMs": 75670,
   "timestampMs": null,
   "confidence": 0.708139
@@ -1395,13 +1403,13 @@
  {
   "text": " Eu",
   "startMs": 77240,
-  "endMs": 77370,
+  "endMs": 77275,
   "timestampMs": null,
   "confidence": 0.999518
  },
  {
   "text": " comprei,",
-  "startMs": 77370,
+  "startMs": 77600,
   "endMs": 77950,
   "timestampMs": null,
   "confidence": 0.999487
@@ -1479,13 +1487,13 @@
  {
   "text": " Dá",
   "startMs": 81220,
-  "endMs": 81470,
+  "endMs": 81225,
   "timestampMs": null,
   "confidence": 0.99834
  },
  {
   "text": " pra",
-  "startMs": 81470,
+  "startMs": 81575,
   "endMs": 81720,
   "timestampMs": null,
   "confidence": 0.91605
@@ -1521,7 +1529,7 @@
  {
   "text": " potes",
   "startMs": 83350,
-  "endMs": 83840,
+  "endMs": 83750,
   "timestampMs": null,
   "confidence": 0.993576
  },
@@ -1534,7 +1542,7 @@
  },
  {
   "text": " quem",
-  "startMs": 83910,
+  "startMs": 84050,
   "endMs": 84170,
   "timestampMs": null,
   "confidence": 0.999899
@@ -1577,7 +1585,7 @@
  {
   "text": " deixa",
   "startMs": 85400,
-  "endMs": 85890,
+  "endMs": 85625,
   "timestampMs": null,
   "confidence": 0.999846
  },
@@ -1612,7 +1620,7 @@
  {
   "text": " meses.",
   "startMs": 87380,
-  "endMs": 88140,
+  "endMs": 88025,
   "timestampMs": null,
   "confidence": 0.999226
  },
@@ -1632,7 +1640,7 @@
  },
  {
   "text": " uma",
-  "startMs": 88420,
+  "startMs": 88550,
   "endMs": 88590,
   "timestampMs": null,
   "confidence": 0.999956
@@ -1703,7 +1711,7 @@
  {
   "text": " Então,",
   "startMs": 91860,
-  "endMs": 92310,
+  "endMs": 92200,
   "timestampMs": null,
   "confidence": 0.993265
  },
@@ -1723,7 +1731,7 @@
  },
  {
   "text": " link",
-  "startMs": 92470,
+  "startMs": 92625,
   "endMs": 92690,
   "timestampMs": null,
   "confidence": 0.999939
