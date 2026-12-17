@@ -1,0 +1,34 @@
+{
+ "_roteiro": "Vanessa: 14/12 AD 04 - Complexo B Revita Beauty (MOSTRA o produto: pote nas mãos de 'Esse produto aqui' ~91 s até o fim -> sem B-roll); de jaleco branco o vídeo todo (gravado como a ref); legenda no formato da captura do EDITOR (letras brancas, borda preta, marcação AZUL na palavra falada, sans pesada = estilo 'vermelho' com caixa azul e Arial Black, render por out/v1412-ad04-montar-azul.py, que roda o scripts/montar-ads.py sem alterá-lo, precedente lo-1412-1 aprovado); piii em 'perigosa' (3,12-3,93 s do bruto, legenda 'PERIG@SA'); seta do CTA até o fim; sem headline (o roteiro não pede).",
+ "_copy": "Tomem cuidado com a vitamina B12, ela é perigosa. Hoje é meu quarto dia tomando a B12 e fica comigo que eu vou te explicar o que você precisa saber antes de começar a usar. Bom, muita gente toma B12 e fala que depois não vê efeito nenhum, e eu vou te explicar o porquê de uma forma bem direta. Como especialista, eu vejo que o problema não é tomar. A pessoa até vai na boa intenção, mas o problema é a absorção. A B12, a gente sabe, é essencial pra proteger os nossos nervos. Ela ajuda na memória, ajuda na disposição, na saúde do nosso cérebro. Por isso ela é tão procurada por quem sente aquele formigamento, aquele choquezinho nas mãos, aquela neuropatia. Só que o erro começa na forma da vitamina. Essas versões mais baratas normalmente estão na forma de cianocobalamina. Isso significa que o nosso corpo ainda precisa converter essa vitamina pra forma ativa. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. A B12 não trabalha sozinha. Ela depende de duas amigas, a B6 e a B9, pra funcionar de verdade no nosso corpo. E é exatamente por isso que muita gente toma, toma, toma e não sente diferença nenhuma. Mas agora vem a parte prática. Em vez de sair comprando tudo separado, que sai caríssimo, e virar um porta-comprimidos ambulante tomando várias cápsulas ao dia, esse produto aqui, o Complexo B Revita Beauty, me chamou muito a atenção. Esse aqui é um complexo B já completo. Ele tem a B12 na forma de metilcobalamina, a B9 na forma de metilfolato e a B6 junto. E ainda vem com as 8 vitaminas do complexo B numa cápsula só. Ou seja, você não precisa montar a fórmula sozinha. Já vem tudo junto, e as duas principais, a B12 e a B9, já vêm na forma ativa. Outra coisa que eu gosto na Revita Beauty é que a fórmula é bem estruturada e não contém glúten, diferente de muito produto genérico que a gente encontra por aí. É produto original, bem embalado e com pronta entrega. Já deixei o link aqui abaixo. É só apertar e pegar a sua.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "estiloLegenda": "vermelho",
+ "cortar": [],
+ "manter": [],
+ "mudosBruto": [
+  [
+   3.11,
+   3.93
+  ]
+ ],
+ "sons": [
+  {
+   "de": 3.13,
+   "arquivo": "public/projetos/v1412-ad04/piii.wav",
+   "dur": 0.74,
+   "volume": 1.0
+  }
+ ],
+ "fotos": [],
+ "produto": [],
+ "split": [],
+ "_avisos": [
+  "Produto físico (regra 13): sem trilha no vídeo; música sem pedido no roteiro/ref -> 'Espresso - Sabrina Carpenter' (a mesma dos outros ADs de Complexo B, lo-1412-1/v1412-ad02), só no nome do arquivo.",
+  "ads-literal: 5 REPETIÇÕES SUSPEITAS (21,35-26,14 'o problema não é tomar... o problema é a absorção', 31,92-33,82 'ajuda na memória, ajuda na disposição', 45,70-50,78 'na forma da vitamina... na forma de cianocobalamina', 92,57-97,84 'Complexo B... um Complexo B já completo', 100,05-103,20 'na forma metilcobalamina, a B9 na forma') = frases paralelas da copy; transcrição lida inteira, fala contínua numa tomada só; 0 tomadas engolidas; nenhuma tomada errada.",
+  "Sincronia: Whisper do bruto adiantado ~0,25 s (mediana; até 0,78 s). Alinhamento forçado MMS_FA (out/v1412-ad04-alinhar.py + aplicar-alinhado.py) sobre transcricao-antes-encaixe.json; conferido pela energia e por whisper-janela em 'perigosa' (3,12 x 3,14-3,16) e 'Hoje' (4,26 x 4,25; ataque de energia 4,24).",
+  "'formativa' do Whisper (2x) dividida em 'forma' + 'ativa' (ela fala 'forma ativa', como a copy).",
+  "piii: 'perigosa' medida pela energia (oclusão do /p/ 3,06-3,14, voz 3,14-3,92, silêncio 3,92) + whisper-janela 3,10-3,95 = 'perigosa' 3,16-3,94; mudosBruto 3,11-3,93 e bipe 0,74 s (piii.wav do v1412-ad01) de 3,13."
+ ],
+ "_pendenciasUsuario": []
+}
