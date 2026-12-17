@@ -8,7 +8,8 @@
   "Grafia do Whisper: 'comprimida amulante' -> 'comprimidos ambulante'; 'formativa' dividida em 'forma' + 'ativa.' (duas entradas).",
   "Falas fora da copy mantidas (naturais): 'Esse produto aqui, ó.', 'Já vem tudo aqui, ó.', 'tá?', 'pra você, viu?'.",
   "Copy 'É produto original...' gravada como 'É um produto original, vem super bem embalado e tem a pronta entrega, tá?' (ok).",
-  "Bordas dos cortes de pausa medidas (out/v1412-ad03-buracos.py, 150-4000 Hz, 80-400 Hz, razão >4,5 kHz/150-1500 em blocos de 10 ms): os pedaços cortados são respiração (sem vozeado, só agudo); manter no /s/ de 'Só que o erro' (ataque 45,82) e no início de 'Esse' (0,31)."
+  "Bordas dos cortes de pausa medidas (out/v1412-ad03-buracos.py, 150-4000 Hz, 80-400 Hz, razão >4,5 kHz/150-1500 em blocos de 10 ms): os pedaços cortados são respiração (sem vozeado, só agudo); manter no /s/ de 'Só que o erro' (ataque 45,82) e no início de 'Esse' (0,31).",
+  "Bipe: com volume 1,0 o piii saiu a -36,8 dB RMS no final contra ~-13 dB da fala; volume 12 para ficar perto do nível da fala (regra 11/12, medir no final)."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
@@ -35,7 +36,7 @@
    "de": 8.52,
    "arquivo": "public/projetos/v1412-ad03/piii.wav",
    "dur": 0.68,
-   "volume": 1.0
+   "volume": 12.0
   }
  ],
  "fotos": [],
