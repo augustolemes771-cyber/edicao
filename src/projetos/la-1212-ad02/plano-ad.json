@@ -8,7 +8,7 @@
  "fotos": [
   {
    "de": 0,
-   "ate": 4.55,
+   "ate": 4.35,
    "img": "public/projetos/la-1212-ad02/headline.png",
    "modo": "canto",
    "box": [
@@ -49,7 +49,7 @@
    "de": 2.68,
    "arquivo": "public/projetos/la-1212-ad02/ronco-estomago.wav",
    "inicio": 0,
-   "dur": 0.77,
+   "dur": 0.78,
    "volume": 0.25,
    "modo": "mistura"
   },
@@ -81,6 +81,17 @@
   ]
  ],
  "cortar": [],
- "_avisos": [],
+ "_avisos": [
+  "Sem tomada errada: o ads-literal acusou só 51,79-56,09 s ('me ajudou de verdade foi esse Mounjar aqui. Ele me ajudou'), que são duas frases paralelas da copy, não regravação; 0 TOMADA ENGOLIDA. Nada cortado por tomada.",
+  "Transcrição: Whisper adiantado 0,3-1,3 s (mediana 0,46 s; 'O' em 0,04 com a voz em 0,80): alinhamento forçado MMS_FA palavra a palavra (out/la-1212-ad02-alinhar.py + aplicar-alinhado.py, receita lo-1012-1/fe-1212-ad02); base em transcricao-antes-encaixe.json, Whisper original em transcricao-orig.json.",
+  "'Olha,' em 25,27 s (antes de 'isso sem contar') tirado da transcrição: alucinação do Whisper (whisper-janela 24,6-26,6 ouve 'energia. Isso, sem contar'; energia no fundo, -42/-44 dB, de 25,20 a 25,52 s; alinhador com confiança 0,00). Grafia: 'transo' -> 'trânsito'. 'supersolúvel' fica como ela falou (copy: 'solúvel'; whisper-janela 64,3-67,3 confirma 'supersolúvel').",
+  "Gancho: 'O seu intestino ronca assim?' 0,80-2,68 s apontando pra cima; pausa 2,68-3,95 s (bolinha de som de boca em 3,6 s): silencios.json com as duas pausas juntas [2,75-3,95] (original em silencios-orig.json) e manter 2,68-3,45 para o ronco soar sozinho 0,7 s. Foto 1 (intestino) + ronco (recorte demucs sem voz do fe-1212-ad02/lo-0912-1) juntos no fim de 'ronca assim?' (1,85 s do final); ronco 3,0 s no total (0,78 s com volume 0,25 na pausa e 2,23 s com 0,12 por baixo de 'E as suas camisetas marcam assim?', regra 10). A foto 1 fica 2,15 s (1,85-4,0 s do final, não 3 s) porque a foto 2 (barriga marcando a camiseta) tem de entrar em 'marcam assim?' (2º 'aponta pra cima'), mesma decisão aprovada pelo verificador no fe-1212-ad02 (mesmo roteiro).",
+  "Fotos no canto de cima à esquerda, lado para onde ela aponta (dedo da mão do lado esquerdo do quadro, x~240 px, ponta em y~600): foto 1 [40,140,320,450] (y 140-590, acima do dedo), foto 2 um pouco maior [10,40,370,452], 4,0-6,2 s do final (2,2 s, máx. 3 s); nenhuma é tela dividida.",
+  "Headline 'Gases que cheiram 🥚🥚 podres!' em 1 linha (= ficha), mesma arte do fe-1212-ad02/lo-0912-1 (formato da Captura de tela 2026-12-07 215912: caixa vermelha, texto branco), acima da cabeça (y 30-120; o cabelo começa em y~160), de 0 a 3,0 s do final (0-4,35 s do bruto).",
+  "Produto: ela mostra o pote do Mounjar Natural (na mesa em 'esse Mounjar aqui' ~54 s e na mão de ~63 s até o CTA; folha 1 q/3 s): sem B-roll (regra 4).",
+  "Bordas de corte medidas (out/la-1212-ad02-bordas.py e -buracos.py): manter no /s/ de 'significa' (95,97-96,10) e no fim fraco de 'vegetal' (67,33-67,53); HF antes de 'Porque' (36,88 s) é puxada de ar; demais buracos com voz no nível do ruído da sala (-42/-47 dB).",
+  "Início: manter 0,62-0,80 s para a fala não começar colada no 1º quadro.",
+  "Música: produto físico, sem trilha no criativo (regra 13); roteiro e ref não pedem música: _musica 'Espresso - Sabrina Carpenter' (a mesma dos outros ADs de produto físico destes lotes), só no nome do arquivo. O ronco é efeito sonoro pedido no roteiro."
+ ],
  "_pendenciasUsuario": []
 }
