@@ -9,15 +9,51 @@
   "Sincronia: o Whisper do bruto estava ~0,5 s adiantado no vídeo inteiro (até 1,76 s depois da pausa de 31,1-32,95). Transcrição inteira encaixada por ALINHAMENTO FORÇADO (torchaudio MMS_FA, venv-demucs; out/la-1212-ad06-alinhar.py + aplicar-alinhado.py, receita fe-1212-ad06); original em transcricao-orig.json / transcricao-antes-encaixe.json.",
   "Grafia: ela fala 'gosma no corpo' (54,6 s; whisper-janela e alinhamento 0,999 confirmam 'corpo'), a copy diz 'copo': a legenda segue a fala.",
   "Roupa (itens 3 e 4, pedidos à criadora): gravou de regata preta o vídeo todo, sem jaleco nem blusa clara na parte de especialista; é material da criadora, não se corrige na edição.",
-  "Música: produto físico (cápsulas) -> sem música no criativo (regra 13); roteiro e ref não pedem música: _musica = 'Espresso - Sabrina Carpenter', a mesma do fe-1212-ad06 (mesmo AD); só vai no nome do arquivo."
+  "Música: produto físico (cápsulas) -> sem música no criativo (regra 13); roteiro e ref não pedem música: _musica = 'Espresso - Sabrina Carpenter', a mesma do fe-1212-ad06 (mesmo AD); só vai no nome do arquivo.",
+  "manter nas bordas de corte que comiam som (energia 150-4000 Hz e razão >4,5 kHz em blocos de 20 ms; out/la-1212-ad06-buracos.py/bordas.py): 'estômago e' 28,50-28,65 (corte de 30 ms no meio da voz); /s/ de 'sem' 41,05-41,25; /s/ de 'Só' 42,70-42,92; 'nosso corpo' 73,12-73,25; /s/ de 'Sem' 77,15-77,28; fim de 'pote' 79,12-79,22; 'seja, você' 94,10-94,32 (voz dentro do corte); /s/ de 'Se' 104,71-104,80.",
+  "semGrafia: a única troca de grafia era 'muita' -> 'muito a' (89,2 s); ela fala 'muita atenção' e a legenda segue a fala (regra 16/12)."
  ],
  "_pendenciasUsuario": [],
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   28.5,
+   28.65
+  ],
+  [
+   41.05,
+   41.25
+  ],
+  [
+   42.7,
+   42.92
+  ],
+  [
+   73.12,
+   73.25
+  ],
+  [
+   77.15,
+   77.28
+  ],
+  [
+   79.12,
+   79.22
+  ],
+  [
+   94.1,
+   94.32
+  ],
+  [
+   104.71,
+   104.8
+  ]
+ ],
  "produto": [],
  "fotos": [],
  "split": [],
  "sons": [],
  "headline": null,
- "estiloLegenda": "vermelho"
+ "estiloLegenda": "vermelho",
+ "semGrafia": true
 }

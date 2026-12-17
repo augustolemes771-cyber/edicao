@@ -10,11 +10,69 @@
   "Transcrição: 'em cápsula, em cápsula' (67,3 s) = 'em casca, em cápsula' (whisper-janela ouve 'Encáscula, encápsula'; copy 'em pó, em casca, em cápsula'): 1ª palavra corrigida para 'casca'. 'Compro um Mounjar' -> 'Compro o Mounjar' (whisper-janela: 'Compre o Monjar'). Tempos de todas as palavras por alinhamento forçado (MMS_FA, out/la-1212-ad07-alinhar.py + aplicar-alinhado.py).",
   "Roupa (itens 3 e 4 do checklist): ela gravou tudo de regata preta, sem jaleco/blusa clara na parte de especialista: material da criadora, nada a fazer na edição.",
   "Fim do bruto: tela da CapCut depois de ~121 s; sai com o corte do rabo depois da última fala.",
-  "Música: produto físico -> sem música no criativo (regra 13); roteiro e ref não pedem: _musica = 'Espresso - Sabrina Carpenter', a mesma dos outros ADs da Larissa; só vai no nome do arquivo."
+  "Música: produto físico -> sem música no criativo (regra 13); roteiro e ref não pedem: _musica = 'Espresso - Sabrina Carpenter', a mesma dos outros ADs da Larissa; só vai no nome do arquivo.",
+  "manter de bordas (energia 150-4000 Hz e razão >4,5 kHz por blocos de 20 ms, out/la-1212-ad07-bordas.py/buracos.py): /s/ final de 'reais' 3,80-3,88; /s/ de 'Será' 5,20-5,40; fim nasal de 'nenhum' 11,90-12,00; /s/ de 'sem' 40,52-40,70; /s/ de 'Só' 42,33-42,50; /s/ final de 'iguais' 65,70-65,90; costura 'cápsula, que' 69,60-69,70; fim de 'corpo' 72,80-72,95; /s/ de 'Sem' 76,66-76,74; fim de 'pote' 78,70-78,80; fim de 'corpo' 102,80-102,90; /s/ de 'sem sofrer' 106,55-106,67; ataque de 'Eu' 111,85-111,97; /s/ de 'Se' 113,98-114,10. Pausas com som vozeado sem palavra (88,9-90,3; 102,9-103,3; 65,9-66,4; 62,7-63,3: whisper-janela não ouve palavra) = respiração/'hum', saem."
  ],
  "_pendenciasUsuario": [],
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   3.8,
+   3.88
+  ],
+  [
+   5.2,
+   5.4
+  ],
+  [
+   11.9,
+   12.0
+  ],
+  [
+   40.52,
+   40.7
+  ],
+  [
+   42.33,
+   42.5
+  ],
+  [
+   65.7,
+   65.9
+  ],
+  [
+   69.6,
+   69.7
+  ],
+  [
+   72.8,
+   72.95
+  ],
+  [
+   76.66,
+   76.74
+  ],
+  [
+   78.7,
+   78.8
+  ],
+  [
+   102.8,
+   102.9
+  ],
+  [
+   106.55,
+   106.67
+  ],
+  [
+   111.85,
+   111.97
+  ],
+  [
+   113.98,
+   114.1
+  ]
+ ],
  "produto": [],
  "fotos": [],
  "split": [],
