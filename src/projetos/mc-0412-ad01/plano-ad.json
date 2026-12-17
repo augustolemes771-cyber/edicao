@@ -9,7 +9,8 @@
   "Produto 'sem fundo': o montar-ads achata PNG transparente; o frasco recortado (covitta-magnesio-sem-fundo.png, de le-0212-ad01) entra por sobreposição com alfa DEPOIS do render (out/mc-0412-ad01-sobrepor.py; base em out/mc-0412-ad01-final-base.mp4). 1ª menção no lado esquerdo embaixo porque ela aponta o dedo para baixo à esquerda em 35,5-38,5 s (regra 16/12: foto onde ela aponta); no CTA ela aponta para o botão (onde está a seta), então o frasco fica no canto de cima à direita.",
   "Material da criadora: o roteiro pede 'não é para apontar' e ela aponta em 35,5-38,5 s e no CTA (101-107 s). Não há como tirar; o frasco foi posto onde ela aponta.",
   "semRegravacao: o detector marcou 'Isso é cortisol alto, isso é cortisol alto' (0,45-5,52 s) como regravação e cortava a anáfora do gancho; não há tomada errada na gravação, então nada é cortado à mão.",
-  "Retemporizados pela energia/whisper-janela (palavras no meio de pausas): 'Se a sua boca tá podre' (10,52-11,46; o /s/ começa em 10,52), 'tinha que | ficar com vários' (que acaba em 69,28; /f/ de 'ficar' em 69,84) e 'Se o' fraco antes de 'link' (100,70-100,94, ~-40 dB, ouvido pelo whisper-janela). manter nesses três pontos para o corte de pausa não comer o /s/, o /f/ e o 'Se o'."
+  "Retemporizados pela energia/whisper-janela (palavras no meio de pausas): 'Se a sua boca tá podre' (10,52-11,46; o /s/ começa em 10,52), 'tinha que | ficar com vários' (que acaba em 69,28; /f/ de 'ficar' em 69,84) e 'Se o' fraco antes de 'link' (100,70-100,94, ~-40 dB, ouvido pelo whisper-janela). manter nesses três pontos para o corte de pausa não comer o /s/, o /f/ e o 'Se o'.",
+  "Bordas de corte medidas pela energia (150-4000 Hz, 80-400 Hz e >4,5 kHz em blocos de 10-20 ms, script out/mc-0412-ad01-buracos.py): manter onde o corte de pausa comia som de fala: fim do 'o' de 'isso' (8,04), 'acordando' (11,8), 'xixi' (14,7), 'às' (19,15), 'tem' (23,26), '-te' de 'noite' (26,0), '-las' de 'cápsulas' (53,6-53,9), 'O problema' (62,1), /s/ de 'mês' (67,95), /f/ de 'Foi' (75,88), 'com' fraco (85,1), /s/ de 'Salvou' (89,4), 'vida' (90,9), /s/ de 'somente' (99,6), 'dis-' de 'disponível' (106,25). Bolhas fracas sem vozeamento (respiração) ficaram cortadas: 4,8; 33,3-33,5; 42,96; 79,0; 82,2-82,4."
  ],
  "_pendenciasUsuario": [],
  "semLegenda": true,
@@ -71,16 +72,84 @@
  "produto": [],
  "manter": [
   [
+   7.98,
+   8.1
+  ],
+  [
    10.48,
    10.7
+  ],
+  [
+   11.73,
+   11.87
+  ],
+  [
+   14.7,
+   14.8
+  ],
+  [
+   19.1,
+   19.2
+  ],
+  [
+   21.1,
+   21.26
+  ],
+  [
+   23.2,
+   23.3
+  ],
+  [
+   25.98,
+   26.15
+  ],
+  [
+   53.56,
+   53.9
+  ],
+  [
+   61.93,
+   62.34
+  ],
+  [
+   67.92,
+   68.02
   ],
   [
    69.8,
    70.0
   ],
   [
+   74.2,
+   74.28
+  ],
+  [
+   75.84,
+   75.96
+  ],
+  [
+   85.04,
+   85.3
+  ],
+  [
+   89.34,
+   89.57
+  ],
+  [
+   90.86,
+   90.95
+  ],
+  [
+   99.56,
+   99.67
+  ],
+  [
    100.68,
    101.16
+  ],
+  [
+   106.2,
+   106.3
   ]
  ],
  "semRegravacao": true

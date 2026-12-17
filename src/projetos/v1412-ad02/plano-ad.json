@@ -13,13 +13,18 @@
   "semGrafia: as trocas da grafia eram da copy contra a fala ('muita' -> 'muito a', 'porta-comprimido' -> 'porta-comprimidos'): a legenda segue a fala.",
   "semRegravacao: a única 'regravação' detectada (33,76-35,10 'Ela ajuda na memória,') é a anáfora da copy ('Ela ajuda na memória, ela ajuda na disposição', regra 3) e o manter não a protegia; o bruto não tem tomada errada (transcrição lida inteira), então nada precisa ser cortado à mão.",
   "manter 10,08-10,22 e 44,08-44,20: o corte de pausa comia o /f/ de 'Fica' (ataque 10,13) e encostava no /s/ de 'Só' (ataque 44,13), medido por energia >4,5 kHz em blocos de 10 ms (out/v1412-ad02-buracos.py); demais bordas de corte conferidas: respiração/estalo.",
-  "piii: com volume 1 o bipe saiu a -36,9 dB RMS no final (fala ~-15 a -19 dB); volume 9 para ficar perto da fala (regra 11/12, medir no final)."
+  "piii: com volume 1 o bipe saiu a -36,9 dB RMS no final (fala ~-15 a -19 dB); volume 9 para ficar perto da fala (regra 11/12, medir no final).",
+  "manter 0,60-0,80: o 1º trecho começava em 0,717 s e o /v/ de 'Você' começa ~0,64-0,68 s (energia); portão avisou 'inicio'."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
  "headline": null,
  "cortar": [],
  "manter": [
+  [
+   0.6,
+   0.8
+  ],
   [
    10.08,
    10.22
