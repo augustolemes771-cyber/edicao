@@ -1,0 +1,139 @@
+{
+ "projeto": "v1412-ad07",
+ "fonteQ": "public/projetos/v1412-ad07/bruto.mov",
+ "fonteR": "public/projetos/v1412-ad07/bruto.mov",
+ "mascara": "public/projetos/mk-v1412-ad07/mascara.mp4",
+ "pares": [
+  {
+   "q": [
+    1.12,
+    5.73
+   ],
+   "falaQ": [
+    1.23,
+    5.58
+   ],
+   "pergunta": "Meu cabelo e minhas unhas estão tão fracos, quebrando por qualquer coisinha.",
+   "r": [
+    17.88,
+    21.85
+   ],
+   "falaR": [
+    18.07,
+    21.7
+   ],
+   "resposta": "Minha imunidade está lá embaixo, qualquer ventinho eu já fico mal.",
+   "idleR": [
+    [
+     5.73,
+     17.88
+    ]
+   ],
+   "idleQ": [
+    [
+     5.73,
+     17.93
+    ]
+   ]
+  },
+  {
+   "q": [
+    32.5,
+    36.0
+   ],
+   "falaQ": [
+    32.6,
+    35.85
+   ],
+   "pergunta": "Eu acordo cansada, mesmo dormindo 8 horas.",
+   "r": [
+    48.75,
+    51.9
+   ],
+   "falaR": [
+    48.95,
+    51.75
+   ],
+   "resposta": "eu tô sem energia, sem ânimo pra nada.",
+   "idleR": [
+    [
+     36.0,
+     48.75
+    ]
+   ],
+   "idleQ": [
+    [
+     36.0,
+     48.8
+    ]
+   ]
+  },
+  {
+   "q": [
+    63.8,
+    65.8
+   ],
+   "falaQ": [
+    63.9,
+    65.65
+   ],
+   "pergunta": "Vitamina B7.",
+   "r": [
+    76.0,
+    77.78
+   ],
+   "falaR": [
+    76.2,
+    77.62
+   ],
+   "resposta": "Vitamina B6.",
+   "idleR": [
+    [
+     65.8,
+     76.0
+    ]
+   ],
+   "idleQ": [
+    [
+     65.8,
+     76.05
+    ]
+   ]
+  },
+  {
+   "q": [
+    87.35,
+    89.18
+   ],
+   "falaQ": [
+    87.45,
+    89.03
+   ],
+   "pergunta": "Vitamina B12.",
+   "r": [
+    98.25,
+    99.88
+   ],
+   "falaR": [
+    98.45,
+    99.73
+   ],
+   "resposta": "Vitamina B3.",
+   "idleR": [
+    [
+     89.18,
+     98.25
+    ]
+   ],
+   "idleQ": [
+    [
+     89.18,
+     98.3
+    ]
+   ]
+  }
+ ],
+ "resto": 99.88,
+ "_nota": "RASCUNHO do duplas-medir.py: confira cada fala com a copy (pergunta/resposta = TEXTO DA COPY), o lado (x por par), se ela fica no lugar e calada nas esperas (folha/--stills), \"resto\"/\"restoFonte\"/\"restoTrechos\" e, se a mão passa por cima de quem responde, \"mascaraR\". Depois: duplas-lado.py <config> --checar e --mascaras.",
+ "_avisos": []
+}

@@ -1,0 +1,48 @@
+{
+ "projeto": "v1412-ad05",
+ "fonteQ": "public/projetos/v1412-ad05/orig.mov",
+ "fonteR": "public/projetos/v1412-ad05/orig.mov",
+ "mascara": "public/projetos/mk-v1412-ad05/mascara.mp4",
+ "pares": [
+  {
+   "q": [
+    0.85,
+    4.28
+   ],
+   "falaQ": [
+    0.95,
+    4.12
+   ],
+   "pergunta": "Eu acordo cansada, mesmo dormindo 8 horas.",
+   "r": [
+    86.92,
+    164.15
+   ],
+   "falaR": [
+    87.12,
+    164.0
+   ],
+   "resposta": "O problema é que pra conseguir todas essas vitaminas, eu ia ter que comprar cada uma separada. Sairia caríssimo. E eu ia virar ainda um porta-comprimento ambulante tomando cápsula o dia inteiro. E foi justamente por isso que eu pesquisei e descobri que existe um suplemento com complexo B completo. Tudo numa cápsula só. Mas antes de comprar o seu, você precisa verificar se a fórmula traz a B12 e a B9 na forma ativa. Que é a forma que o corpo consegue reconhecer e absorver. Elas aparecem como metilcobalamina e metilfolato. E vê se não tem glúten, tá? Isso é importante porque quanto mais simples a fórmula, mais fácil fica a sua rotina. E tudo isso eu encontrei nesse suplemento aqui, ó. Ele é o complexo B da Revita Beauty. Olha só. Ele traz todas as vitaminas da B1 a B12 juntas. Só não cometa o erro que eu cometi, tá? Comprei e paguei preço cheio. E ele acabou de entrar na promoção. Dá pra levar um, dois, três potes. E quem leva mais de um, já deixa a rotina garantida por meses. Mas é uma oferta relâmpago e ela pode acabar a qualquer momento, tá? Então se o link ainda estiver aparecendo aqui embaixo pra você, significa que ainda restam algumas unidades em estoque. Mas elas não duram muito, tá? Então corre.",
+   "idleR": [
+    [
+     86.77,
+     86.92
+    ]
+   ],
+   "idleQ": [
+    [
+     4.28,
+     10.33
+    ]
+   ]
+  }
+ ],
+ "resto": 164.15,
+ "_nota": "RASCUNHO do duplas-medir.py: confira cada fala com a copy (pergunta/resposta = TEXTO DA COPY), o lado (x por par), se ela fica no lugar e calada nas esperas (folha/--stills), \"resto\"/\"restoFonte\"/\"restoTrechos\" e, se a mão passa por cima de quem responde, \"mascaraR\". Depois: duplas-lado.py <config> --checar e --mascaras.",
+ "_avisos": [
+  "tomada com 8 falas (usei a 1ª, 0.95-4.12; outras: 10.48-12.93, 22.00-25.85): confira",
+  "a ficha pede 4 pares e a energia achou 1",
+  "par 1: quem pergunta (idleQ) só tem 6.05 s calada para 77.23 s: CONGELA mesmo a 6x; procure outra espera contínua (ela saindo e voltando ao quadro serve, la-2211-ad05) ou mude o formato (tela cheia alternada)",
+  "par 1: quem responde (idleR) só tem 0.15 s calada para 3.43 s: CONGELA mesmo a 6x; procure outra espera contínua (ela saindo e voltando ao quadro serve, la-2211-ad05) ou mude o formato (tela cheia alternada)"
+ ]
+}

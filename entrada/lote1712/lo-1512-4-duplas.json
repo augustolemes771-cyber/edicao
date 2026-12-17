@@ -1,0 +1,21 @@
+{
+ "projeto": "lo-1512-4",
+ "fonteQ": "public/projetos/lo-1512-4/bruto-orig.mov",
+ "fonteR": "public/projetos/lo-1512-4/bruto-orig.mov",
+ "mascara": "public/projetos/mk-lo-1512-4/mascara.mp4",
+ "mascaraR": "public/projetos/mk-lo-1512-4r/mascara.mp4",
+ "recorte": {"espelhar": false, "x": 0, "y": 0, "escala": 1.0},
+ "saiEntra": {"dur": 0.35},
+ "pares": [
+  {"q": [0.30, 5.40], "falaQ": [0.45, 5.22], "pergunta": "Olha, eu passo creme na minha pele, mas continuo parecendo velho do mesmo jeito.",
+   "r": [57.00, 59.60], "falaR": [57.20, 59.23], "resposta": "Toma colágeno hidrolisado.", "idleR": [[49.70, 57.00]], "idleQ": [[5.40, 7.0]]},
+  {"q": [13.60, 19.00], "falaQ": [13.82, 18.82], "pergunta": "O meu bigodinho chinês já não dava mais pra esconder, e o meu olho tava caindo.",
+   "r": [65.40, 68.00], "falaR": [65.62, 67.55], "resposta": "Toma ácido hialurônico.", "idleR": [[59.60, 65.40]], "idleQ": [[19.0, 20.0]]},
+  {"q": [27.20, 37.50], "falaQ": [27.38, 37.35], "pergunta": "A minha mão, olha, o tchauzinho do braço, o colo e o pescoço, tudo com aspecto de mexerica velha. A pele, ó, mole e sem sustentação.",
+   "r": [75.80, 78.40], "falaR": [76.00, 77.72], "resposta": "Toma resveratrol.", "idleR": [[68.00, 75.80]], "idleQ": [[37.5, 38.5]]},
+  {"q": [42.45, 46.95], "falaQ": [42.62, 46.80], "pergunta": "Eu sentia que o tempo tava me cobrando mais rápido do que deveria.",
+   "r": [83.10, 83.65], "falaR": [83.10, 83.12], "resposta": "x", "idleR": [[78.40, 83.10]], "idleQ": [[46.95, 47.5]]}
+ ],
+ "resto": 83.80,
+ "_nota": "17/12: 1 arquivo (15.12 4.mp4), os 2 lados gravados como a ref ssstik.io_1795281074632 (mesma solução de lo-1512-1/2). Quem pergunta = Lorena de blusa marrom em pé à esquerda, de perfil (0-48,7 s); quem responde = Lorena de blazer claro sentada no centro-direita com o copo, 'Toma X' + comprimido no copo (48,8-83,7 s). Par 4 = 'Eu sentia que o tempo...' (copy: fala de quem pergunta depois de 'Toma resveratrol', sem resposta): r = 0,55 s calada do fim da tomada de quem responde, só para quem pergunta sair deslizando antes do corpo. Corpo = selfie a partir de 83,8 s."
+}
