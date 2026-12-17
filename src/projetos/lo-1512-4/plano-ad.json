@@ -1,0 +1,56 @@
+{
+ "_roteiro": "Lorena: 15/12 AD 04 - Rejuvex Ultra da Life In Suplementos (não mostra o produto: B-roll em tela dividida de 'E tudo isso, gente, eu encontrei nesse suplemento' até 'Life In Suplementos.' e no CTA do link até o fim); duplas/2 personagens LADO A LADO como a ref ssstik.io_1795281074632 (1 arquivo, os 2 lados gravados), mesma solução de lo-1512-1/2: quem pergunta = Lorena de blusa marrom em pé à esquerda (queixas), recortada com máscara RVM sobre a cena de quem responde = Lorena de blazer claro sentada à direita com o copo ('Toma X' + comprimido no copo) -> scripts/duplas-lado.py entrada/lote1712/lo-1512-4-duplas.json (recorte x 0, escala 1.0, sem espelho, saiEntra 0,35 s, mascaraR); gancho 0-34,13 s (manter inteiro); corpo = selfie a partir de 83,8 s do original; seta até o fim; sem headline; produto físico sem música",
+ "_copy": "Copy: Eu passo creme e a minha pele continua parecendo velha do mesmo jeito. Toma colágeno hidrolisado. Meu bigodinho chinês já não dava mais pra esconder, e o meu olho tava caindo. Toma ácido hialurônico. Minha mão, o tchauzinho do braço, o colo e o pescoço, tudo com aspecto de mexerica velha. A pele mole, sem sustentação. Toma resveratrol. Eu sentia que o tempo tava me cobrando mais rápido do que deveria. O problema é que, pra conseguir tudo isso, eu ia ter que comprar cada um separado: colágeno num pote, ácido hialurônico em outro, resveratrol em outro, retinol em outro, biotina em outro. Sai caríssimo, e eu ia virar uma porta-potes ambulante, tomando um monte de coisa o dia inteiro. E foi justamente por isso que eu pesquisei e descobri que existe um suplemento com tudo isso numa cápsula só. Mas antes de comprar o teu, tu precisa verificar se a fórmula traz mais do que só colágeno, como ácido hialurônico, resveratrol, retinol e biotina. O colágeno hidrolisado dá suporte estrutural à pele, o ácido hialurônico ajuda na retenção de água, a biotina atua também em cabelos e unhas, e o resveratrol e o retinol são antioxidantes que combatem os radicais livres. E tudo isso eu encontrei nesse suplemento aqui. O Rejuvex Ultra, da Life In Suplementos. Só não comete o erro que eu cometi. Eu comprei e paguei o preço cheio, e ele acabou de entrar em promoção.Dá pra levar 1, 2 ou 3 potes, e quem leva mais de um já deixa a rotina garantida por meses. Mas é uma oferta relâmpago e pode acabar a qualquer momento. Então, se o link ainda estiver aparecendo aqui embaixo pra ti, significa que ainda restam algumas unidades em estoque. Mas elas não duram muito. Então corre.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "_avisos": [
+  "formato: duplas-lado (roteiro e ref pedem as duas lado a lado; mesma solução aprovada em lo-1512-1/2). Câmera lenta interpolada só em quem responde esperando no par 3 (x1,35, idleR 68,0-75,8 s do original); pares 1, 2 e 4 x1,00. Quem pergunta sai/entra deslizando pela esquerda (saiEntra 0,35 s, 698 px) enquanto a outra responde. Nada acima de 1,85x: sem 'AVISAR O USUÁRIO' em duplas.json",
+  "par 4 = 'Eu sentia que o tempo tava me cobrando...' (fala de quem pergunta depois de 'Toma resveratrol', sem resposta na copy): quem responde fica ouvindo (idleR contínuo 78,4-83,1 s) e o 'r' do par é 0,55 s calada do fim da tomada dela (83,1-83,65 s), só para quem pergunta sair deslizando antes do corpo; resposta 'x' no config (o duplas-lado não aceita texto vazio), sem palavra na transcrição",
+  "gancho com manter inteiro [0, 34.13] (como lo-1512-1/2): não há corte de pausa dentro da conversa e o comprimido caindo no copo depois de cada 'Toma X' fica inteiro",
+  "transcrição: texto pelo literal/whisper-janela do original, tempos por alinhamento forçado MMS_FA por trecho no bruto novo (out/lo-1512-4-alinhar.py); 'Regiovex' -> 'Rejuvex', 'Life nos suplementos' -> 'Life In Suplementos', 'biotin' -> 'biotina', 'porta-pote estambulante' -> 'porta-potes ambulante', 'aneurônico' -> 'hialurônico'; 'velho' (MMS: velho 0,37 x velha 0,23; o literal também ouviu 'velho')",
+  "cortar (tempos do bruto novo): [34.3, 37.95] som/fala solta fora da copy no começo do corpo (whisper-janela 34,4-35,8 ouve 'Obrigado', energia 34,65-35,2 s), placeholder 'x' inserido para o cortar valer; [88.6, 92.05] duas tomadas falsas 'E a biotina...' engolidas pelo Whisper e pelo literal (whisper-janela 88,3-92,3: 'E a biotina... E a biotina...'; energia 88,68-89,78 e 90,38-91,40 s), palavras inseridas (_inserida) para o cortar valer; fica a última, 'E a biotina atua também em cabelos e unhas' (92,12 s)",
+  "REPETIÇÃO SUSPEITA do ads-literal 45,11-49,42 ('em outro... em outro') e 75,76-86,46 ('ácido hialurônico... O ácido hialurônico') = enumeração da própria copy, não tomada",
+  "copy x gravado (legenda segue a fala): 'Olha, eu passo creme na minha pele, mas continuo parecendo velho', 'O meu bigodinho', 'A minha mão, olha,', 'A pele, ó, mole e sem sustentação', 'Olha, o problema', 'Colágeno em um pote... e resveratrol em outro. Retinol em outro e a biotina em outro, né?', 'Gente, sai caríssimo. E a gente ainda vira um porta-potes ambulante, tomando cápsulas', 'Gente, foi justamente', 'Mas antes de você comprar o seu, você precisa', 'Gente, o colágeno hidrolisado, ele dá um suporte', 'O ácido hialurônico, ele ajuda', 'E tudo isso, gente, eu encontrei nesse suplemento aqui embaixo, o Rejuvex Ultra da Life In Suplementos', 'Só não comete o mesmo erro que eu cometi, tá?', 'um, dois ou três potes, tá?', 'por meses, tá? Olha, mas essa é uma oferta relâmpago, então ela pode', 'se o link estiver aparecendo aqui embaixo pra você', 'Mas olha, elas não duram muito, viu? Então, corre e aproveita. Garante o seu!'",
+  "marca: Rejuvex Ultra (copy, fala e pasta batem); B-roll com public/projetos/lo-1512-4/rejuvex-ultra.png (cópia de .painel/mcf/ref/rejuvex-ultra.png, RGB sem transparência: entra pelo próprio montar-ads em modo topo)",
+  "música: produto físico sem trilha no vídeo; roteiro/ref não pedem música -> 'Espresso - Sabrina Carpenter' (a mesma de lo-1512-1/2) só no nome do arquivo"
+ ],
+ "_pendenciasUsuario": [],
+ "split": [],
+ "fotos": [],
+ "fundo": [],
+ "produto": [
+  {
+   "de": 103.45,
+   "ate": 109.85,
+   "img": "public/projetos/lo-1512-4/rejuvex-ultra.png",
+   "modo": "topo"
+  },
+  {
+   "de": 131.47,
+   "ate": 146.2,
+   "img": "public/projetos/lo-1512-4/rejuvex-ultra.png",
+   "modo": "topo"
+  }
+ ],
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "manter": [
+  [
+   0,
+   34.13
+  ]
+ ],
+ "cortar": [
+  [
+   34.3,
+   37.95
+  ],
+  [
+   88.6,
+   92.05
+  ]
+ ],
+ "rostoY": 984,
+ "olhosY": 905
+}
