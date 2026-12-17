@@ -9,6 +9,58 @@
   [
    0,
    23.04
+  ],
+  [
+   29.797,
+   29.897
+  ],
+  [
+   35.397,
+   35.457
+  ],
+  [
+   50.163,
+   50.253
+  ],
+  [
+   53.397,
+   53.567
+  ],
+  [
+   58.863,
+   58.943
+  ],
+  [
+   70.497,
+   70.597
+  ],
+  [
+   77.397,
+   77.537
+  ],
+  [
+   81.363,
+   81.523
+  ],
+  [
+   83.897,
+   83.967
+  ],
+  [
+   88.163,
+   88.223
+  ],
+  [
+   92.363,
+   92.453
+  ],
+  [
+   95.363,
+   95.453
+  ],
+  [
+   98.83,
+   99.003
   ]
  ],
  "semRegravacao": true,
@@ -23,7 +75,8 @@
   "Produto físico (regra 13): sem trilha no vídeo; música sem pedido no roteiro/ref -> 'Espresso - Sabrina Carpenter' (a mesma dos outros ADs de Complexo B da Vanessa 14/12, v1412-ad02/ad04/ad05/ad06), só no nome do arquivo.",
   "Duplas de 1 arquivo (bruto original guardado em public/projetos/v1412-ad07/orig.mov): 4 pares, todas as esperas em velocidade normal (x1,00, nenhuma câmera lenta, nenhum congelamento); duplas.json sem 'AVISAR O USUÁRIO'. Ordem dos pares = a da copy (cabelo/unha->B7, imunidade->B6, cansada->B12, energia->B3).",
   "Transcrição: bruto novo retranscrito; gancho com os textos do duplas-gancho.json; 'Só' de 'Só não cometa' inserido (o Whisper do bruto novo pulou; whisper-janela 75,35 s confirma); todas as palavras encaixadas por alinhamento forçado MMS_FA (out/v1412-ad07-alinhar.py + aplicar-alinhado.py): o Whisper adiantava ~0,2-0,4 s os inícios de frase. No bruto original o Whisper tinha inventado um 2º 'Vitamina B3' no silêncio (só 1 gravado, pela energia).",
-  "Copy x fala (legenda segue a fala): 'minhas unhas estão', 'pra você conseguir', 'Sairia caríssimo e ainda iria virar', 'porta-comprimido', 'cápsulas', 'glúten, tá?', 'fica na sua rotina', 'aqui, ó. Ele é o complexo B da Revita Beauty', 'o mesmo erro', 'cometi, tá?', 'paguei preço cheio', 'na promoção', 'um, dois, três potes', 'relâmpago, tá?', 'pra você aqui embaixo', 'no estoque, tá?', 'corre lá'."
+  "Copy x fala (legenda segue a fala): 'minhas unhas estão', 'pra você conseguir', 'Sairia caríssimo e ainda iria virar', 'porta-comprimido', 'cápsulas', 'glúten, tá?', 'fica na sua rotina', 'aqui, ó. Ele é o complexo B da Revita Beauty', 'o mesmo erro', 'cometi, tá?', 'paguei preço cheio', 'na promoção', 'um, dois, três potes', 'relâmpago, tá?', 'pra você aqui embaixo', 'no estoque, tá?', 'corre lá'.",
+  "manter nas bordas dos cortes de pausa (medidas em blocos de 10 ms, out/v1412-ad07-bordas.py, regra 14/12): fins de palavra fracos em 29,8/35,4/50,2/53,4/58,9/70,5/77,4/81,4/83,9/88,2/92,4/95,4 e 98,83-99,00 (pausa toda com voz)."
  ],
  "_pendenciasUsuario": []
 }
