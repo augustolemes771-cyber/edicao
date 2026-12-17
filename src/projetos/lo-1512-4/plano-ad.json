@@ -13,7 +13,9 @@
   "copy x gravado (legenda segue a fala): 'Olha, eu passo creme na minha pele, mas continuo parecendo velho', 'O meu bigodinho', 'A minha mão, olha,', 'A pele, ó, mole e sem sustentação', 'Olha, o problema', 'Colágeno em um pote... e resveratrol em outro. Retinol em outro e a biotina em outro, né?', 'Gente, sai caríssimo. E a gente ainda vira um porta-potes ambulante, tomando cápsulas', 'Gente, foi justamente', 'Mas antes de você comprar o seu, você precisa', 'Gente, o colágeno hidrolisado, ele dá um suporte', 'O ácido hialurônico, ele ajuda', 'E tudo isso, gente, eu encontrei nesse suplemento aqui embaixo, o Rejuvex Ultra da Life In Suplementos', 'Só não comete o mesmo erro que eu cometi, tá?', 'um, dois ou três potes, tá?', 'por meses, tá? Olha, mas essa é uma oferta relâmpago, então ela pode', 'se o link estiver aparecendo aqui embaixo pra você', 'Mas olha, elas não duram muito, viu? Então, corre e aproveita. Garante o seu!'",
   "marca: Rejuvex Ultra (copy, fala e pasta batem); B-roll com public/projetos/lo-1512-4/rejuvex-ultra.png (cópia de .painel/mcf/ref/rejuvex-ultra.png, RGB sem transparência: entra pelo próprio montar-ads em modo topo)",
   "música: produto físico sem trilha no vídeo; roteiro/ref não pedem música -> 'Espresso - Sabrina Carpenter' (a mesma de lo-1512-1/2) só no nome do arquivo",
-  "manter de borda no corpo (regra 14/12, razão >4,5 kHz): [101.15, 101.34] /s/ final de 'livres' (out/lo-1512-4-bordas2.py)"
+  "manter de borda no corpo (regra 14/12, razão >4,5 kHz): [101.15, 101.34] /s/ final de 'livres'; [124.28, 124.5] /s/ final de 'meses' (o corte de 0,07 s em 124,38 comia a cauda; o rev do 1º final ouviu 'mês'); [65.12,65.3], [82.16,82.33], [114.9,115.07], [127.37,127.53] = micro-cortes de 0,07 s dentro de fala corrida ('isso em', 'hidrolisado, ele', 'cheio e', 'relâmpago, então') que só picotavam (out/lo-1512-4-bordas2.py)",
+  "PORTÃO 17/12: REPROVA congelado topo-esq/topo-dir no gancho (5,9-26 s) = ALARME FALSO, rebaixado com --aviso congelado (regra de duplas de 1 arquivo, 03/12, como lo-1512-2). topo-esq = canto vazio depois que quem pergunta sai deslizando (saiEntra) enquanto a outra responde; topo-dir = parede acima de quem responde. Medido no final (out/lo-1512-1-movimento.py, região do rosto de quem responde 400x500+600+700): 5,8-6,5 média 4,69 mín 1,86; 12,6-14,9 média 4,52 mín 0,50; 17,2-17,8 média 1,21 mín 0,33; 18,7-20,1 média 0,66 mín 0,26; 24-26 média 4,56 mín 0,99; nenhum quadro igual. Quadro inteiro 0-31,1 s: só 2 quadros isolados repetidos (26,30 e 31,07 s, emendas do grafo), nenhum congelamento.",
+  "PORTÃO 17/12 avisos legenda-sincronia no gancho (12,3-16,7 / 22,7-23,9 / 27,4-33,3 s, até 0,9 s) = Whisper do final (rev) colando as palavras sem pausa: rev 'A minha mão' em 13,82 s do final (= 15,20 do bruto), mas a fala de quem pergunta começa pela energia em 16,18 s do bruto (falaQ do par 3; quem pergunta ainda está entrando deslizando) e o MMS_FA põe 'A' em 16,29; mesmo padrão de lo-1512-2 (regra 11/12, lo-0912-3). transcricao-suspeita: 'velho' (MMS velho 0,37 x velha 0,23), 'x' = placeholder cortado (34,65 s), 'cápsulas'/'viu?' = falas dela (whisper-janela 46-58 e 138-146,3 confirma)."
  ],
  "_pendenciasUsuario": [],
  "split": [],
@@ -44,6 +46,26 @@
   [
    101.15,
    101.34
+  ],
+  [
+   124.28,
+   124.5
+  ],
+  [
+   65.12,
+   65.3
+  ],
+  [
+   82.16,
+   82.33
+  ],
+  [
+   114.9,
+   115.07
+  ],
+  [
+   127.37,
+   127.53
   ]
  ],
  "cortar": [
