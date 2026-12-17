@@ -5,7 +5,7 @@
  "_musica": "Espresso - Sabrina Carpenter",
  "_avisos": [
   "formato: duplas-lado (roteiro e ref pedem as duas lado a lado, como lo-1512-1/2 aprovados). Quem pergunta sai/entra deslizando pela direita (saiEntra 0,35 s, 630 px) enquanto a outra responde (regra de duplas de 1 arquivo, 03/12). Câmera lenta interpolada em quem responde esperando: par 1 x4,51 (AVISAR O USUÁRIO: ela só senta em 61,8 s do original e fala 'Toma biotina' em 64,05 s: 2,05 s gravados para 9,1 s de fala da outra), pares 2 e 3 x1,00",
-  "gancho com manter inteiro [0, 30.85] (como lo-1512-2): o comprimido caindo no copo depois de cada 'Toma X' fica inteiro",
+  "gancho com manter inteiro [0.62, 30.85] (como lo-1512-2): o comprimido caindo no copo depois de cada 'Toma X' fica inteiro; os 0,62 s iniciais (silêncio antes do 'Olha', ataque em 0,72 s) saem pelo corte de pausa para o vídeo começar na fala",
   "falas fora da copy que ficaram de fora do gancho: 'A gente acabou tudo' (42,1 s do original, ela andando até a câmera) e 'Se quiser ficar rindo da gente aí, né?' (58,7 s, perto da câmera)",
   "transcrição: texto pelo whisper-janela/literal do bruto-orig, tempos por alinhamento forçado MMS_FA por trecho no bruto novo (out/lo-1512-3-alinhar.py, lê os q/r do duplas.json); 'Olha,' do início do corpo inserido (o literal tinha posto antes, dentro da pausa); 'Isso sai' -> 'Sai' e 'A gente tomando' -> 'gente, tomando', 'uma cápsula' -> 'numa cápsula' (whisper-janela 41,8-49,5 e 56,5-60 do bruto novo)",
   "cortar (tempos do bruto novo): [95.2, 97.0] tomada falsa 'Gente, tudo eu...' engolida pelo Whisper e pelo literal (whisper-janela 95-99 s: 'Gente, tudo eu... Gente, tudo isso eu encontrei'; energia 95,22-96,40 s, recomeço com o /ʒ/ em 97,04 s), palavras inseridas na transcrição (_inserida) para o cortar valer; [106.75, 108.12] tomada errada 'Eu comprei,' (recomeço 'eu comprei e paguei o preço cheio'; 174,9-176,6 s do original)",
@@ -25,7 +25,7 @@
  "semRegravacao": true,
  "manter": [
   [
-   0,
+   0.62,
    30.85
   ],
   [
