@@ -1,0 +1,125 @@
+{
+ "_roteiro": "Vanessa: 16/12 AD 04 - Rejuvex Ultra da Life In (MOSTRA o produto: pote Rejuvex nas mãos de 'nesse suplemento aqui, ó' até o fim -> sem B-roll); duplas/2 personagens como a ref ssstik.io_1795281074632: um arquivo só com os 2 lados gravados (quem reclama de camisa rosa listrada, inclinada entrando pela DIREITA = voz do lado; quem responde de vinho sentada com a xícara de vidro, joga o comprimido e diz 'Toma ...') -> scripts/duplas-lado.py entrada/lote1812/v1612-ad04-duplas.json (recorte no lugar gravado +100 px para fora, sem espelho, escala 1.0, fundo 1,15x, quem responde na frente, saiEntra 0,35 s pela direita); 2 pares porque 'Toma ácido hialurônico' não foi gravado; gancho 0-22,56 s; corpo em close; seta até o fim; sem headline (o roteiro não pede)",
+ "_copy": "Copy: Eu passo creme e a minha pele continua parecendo velha do mesmo jeito. Toma colágeno hidrolisado. \u000bMeu bigodinho chinês já não dava mais pra esconder, e o meu olho tava caindo. Toma ácido hialurônico. \u000bMinha mão, o tchauzinho do braço, o colo e o pescoço, tudo com aspecto de mexerica velha. A pele mole, sem sustentação. Toma resveratrol. Eu sentia que o tempo tava me cobrando mais rápido do que deveria. O problema é que, pra conseguir tudo isso, eu ia ter que comprar cada um separado: colágeno num pote, ácido hialurônico em outro, resveratrol em outro, retinol em outro, biotina em outro.\u000b Sai caríssimo, e eu ia virar uma porta-potes ambulante, tomando um monte de coisa o dia inteiro. E foi justamente por isso que eu pesquisei e descobri que existe um suplemento com tudo isso numa cápsula só.\u000b Mas antes de comprar o teu, tu precisa verificar se a fórmula traz mais do que só colágeno, como ácido hialurônico, resveratrol, retinol e biotina. O colágeno hidrolisado dá suporte estrutural à pele, o ácido hialurônico ajuda na retenção de água, a biotina atua também em cabelos e unhas, e o resveratrol e o retinol são antioxidantes que combatem os radicais livres. E tudo isso eu encontrei nesse suplemento aqui. O Rejuvex Ultra, da Life In Suplementos. Só não comete o erro que eu cometi. Eu comprei e paguei o preço cheio, e ele acabou de entrar em promoção.\u000bDá pra levar 1, 2 ou 3 potes, e quem leva mais de um já deixa a rotina garantida por meses. Mas é uma oferta relâmpago e pode acabar a qualquer momento. Então, se o link ainda estiver aparecendo aqui embaixo pra ti, significa que ainda restam algumas unidades em estoque.\u000b Mas elas não duram muito. Então corre.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "_avisos": [
+  "gancho montado com duplas-lado (bruto novo = gancho 22,56 s + corpo do original 52,7-140,85 s); transcrição = textos do duplas-gancho.json + corpo do Whisper original deslocado, realinhada palavra a palavra por MMS_FA (out/v1612-ad03-alinhar.py + aplicar-alinhado.py)",
+  "COPY NÃO GRAVADA: a resposta 'Toma ácido hialurônico.' não está no bruto (só 'Toma colágeno hidrolisado' 39,6 s e 'Toma resveratrol' 49,7 s do original; energia e whisper-janela). Montado com 2 pares: reclamação 1 -> 'Toma colágeno hidrolisado'; reclamações 2 e 3 juntas -> 'Toma resveratrol'. Para não deixar 5,7 s de silêncio de quem reclama entre a reclamação 2 e a 3, a fonte de quem pergunta é orig-q.mov = original [0-14,35] + [19,6-36,0] (um corte seco no meio do recorte dela, numa pausa entre frases). Pendência registrada.",
+  "par 2: quem responde espera em câmera lenta 1,80x (7,9 s gravados para 14,2 s de fala da outra), abaixo do limite de 1,85x do duplas-lado; sem congelamento",
+  "REPETIÇÃO SUSPEITA 35-40 s e 59-72 s: enumeração da própria copy ('em outro' x5; ácido hialurônico/resveratrol/retinol/biotina em duas frases diferentes), não é tomada",
+  "a criadora falou 'pra eu conseguir tudo isso aqui', 'Sairia caríssimo', 'pesquisei muito', 'Ele é o Rejuvex da Life In' (sem 'Ultra' e 'Suplementos'), 'Só não comete o mesmo erro', 'tá?'/'hein?'/'viu?', 'um, dois, três potes', 'aqui abaixo pra você, ó' e 'você' no lugar de 'tu': legenda segue a fala (regra de 16/12)",
+  "'retenção de água' faz parte da copy e o roteiro não pede mudo: não foi mutado (regra 6 só vale quando o roteiro manda)",
+  "_musica: o roteiro não pede música; nome padrão dos ADs da Vanessa só para o nome do arquivo; nenhuma música entra no vídeo (regra 13)"
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "copy-nao-gravada",
+   "pediu": "resposta 'Toma ácido hialurônico.' depois de 'Meu bigodinho chinês... meu olho tava caindo.'",
+   "temos": "só 'Toma colágeno hidrolisado' e 'Toma resveratrol' gravados",
+   "fez": "2 pares em vez de 3: as reclamações 2 e 3 seguidas (corte seco no recorte de quem reclama) e depois 'Toma resveratrol'",
+   "pergunta": "Fica assim ou a criadora grava o 'Toma ácido hialurônico' jogando o comprimido? [fica assim] [regravar a resposta]",
+   "bloqueia": false
+  }
+ ],
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "manter": [
+  [
+   0,
+   22.7
+  ],
+  [
+   26.997,
+   27.237
+  ],
+  [
+   32.663,
+   32.753
+  ],
+  [
+   39.897,
+   39.997
+  ],
+  [
+   43.763,
+   43.873
+  ],
+  [
+   46.297,
+   46.427
+  ],
+  [
+   52.93,
+   53.06
+  ],
+  [
+   54.73,
+   54.79
+  ],
+  [
+   56.397,
+   56.457
+  ],
+  [
+   59.263,
+   59.353
+  ],
+  [
+   63.43,
+   63.5
+  ],
+  [
+   67.83,
+   67.96
+  ],
+  [
+   74.063,
+   74.213
+  ],
+  [
+   76.73,
+   76.86
+  ],
+  [
+   78.73,
+   78.88
+  ],
+  [
+   84.397,
+   84.487
+  ],
+  [
+   88.997,
+   89.17
+  ],
+  [
+   97.23,
+   97.45
+  ],
+  [
+   100.897,
+   101.057
+  ],
+  [
+   101.83,
+   101.92
+  ],
+  [
+   104.497,
+   104.567
+  ],
+  [
+   107.697,
+   107.837
+  ]
+ ],
+ "semRegravacao": true,
+ "cortar": [],
+ "produto": [],
+ "fotos": [],
+ "split": [],
+ "fundo": [],
+ "sons": [],
+ "headline": null
+}
