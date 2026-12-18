@@ -1,0 +1,27 @@
+{
+  "_roteiro": "Letícia: 14/12 AD 07 - Copos de vidro canelados, tirando da caixa (produto físico; mostra o produto o vídeo todo: sem B-roll). Roteiro FÍSICO lote1412 rot/le2.md seção 14/12 AD 07; headline 2 linhas no formato da ref @ocasalcavalcante com 😍✨ (sobreposta depois, out/le-1412-ad07-sobrepor.py); seta até o fim; sem música.",
+  "_copy": "Eu encontrei o copo mais lindo e barato. Esse é o famoso copo canelado. Olha aqui os copos canelados, lindos, de 450 ml. É muito copo. Eles são super resistentes, olha que vidro bem grosso. Sabe aqueles vidros que aguentam uma pancadinha lavando? Ele é bem firme mesmo. Eles vêm super bem embalados, olha aqui no plástico bolha, pra não quebrar no transporte. Eu vi vendendo em loja de decoração por quase cento e cinquenta reais o jogo com seis. Aqui no TikTok, nem cinquenta. Eu vou deixar a loja oficial aí no carrinho laranja pra você garantir o seu.",
+  "_produtoFisico": true,
+  "_musica": "Espresso - Sabrina Carpenter",
+  "_headlinePng": {
+    "linhas": [
+      "O copo mais lindo e barato",
+      "que eu já achei 😍✨"
+    ],
+    "de": 0.0,
+    "ate": "fim da frase do gancho",
+    "estilo": "ref ocasalcavalcante: Segoe UI Semibold branca ~44 px, sem caixa, sombra leve, emoji seguiemj colorido"
+  },
+  "_avisos": [
+    "Roteiro: a ficha casou a seção errada ([24] Rejuvex, 0,03). Pela fala, o roteiro é o FÍSICO da Letícia do lote 1412 (entrada/lote1412/rot/le2.md), seção '14/12 - Copos de vidro canelados', AD 07 (tirando da caixa/da gaveta); copy, headline e instruções vêm de lá.",
+    "Produto aparece o vídeo inteiro (copos na mesa e na mão, folha out/le-1412-ad07-folha.jpg): sem B-roll (regra 4). Não há rosto no vídeo (só as mãos): legenda vermelha no meio da tela.",
+    "Headline: formato da ref @ocasalcavalcante 7649792892789067026 (baixada em public/projetos/le-1412-ad07/ref-7649792892789067026.mp4): texto branco sem caixa, 2 linhas, centralizado no topo (~y 250-300), sombra leve, emoji 😍✨ colorido no fim, do começo até ~3 s (na ref vai de 0 a ~3,2 s). PNG com transparência sobreposto depois do montar-ads (out/le-1412-ad07-sobrepor.py, receita de fe-0512-ad06); entra no 0 e sai no fim da frase do gancho.",
+    "Efeitos sonoros do criativo ref: medi as duas refs separando voz e fundo (demucs, out/le-1412-ad07-ref/): sem música e sem efeito sonoro adicionado; os únicos sons fora da voz são batidas de caixa, toque no vidro e plástico bolha gravados ao vivo (0,07-0,5 s, -27 a -34 dB). A gravação da Letícia já tem os sons do próprio manuseio; nada a acrescentar (regra 13: nunca música).",
+    "Seta laranja do CTA ('Eu vou deixar a loja oficial aí no carrinho laranja') até o fim (padrão do montar-ads).",
+    "Fala a mais da criadora mantida (não é tomada errada): 'Chegou aqui agora na minha casa' (28,2-29,8 s) e 'Esse é o famoso copo canelado' veio da copy do AD 06/08 (está na copy do AD 07 também). Sem tomada repetida (REPETIÇÃO SUSPEITA 6,6-15,7 = os dois 'Olha aqui' de frases diferentes da copy).",
+    "Música: o roteiro e a ref não pedem música (som original da ref = voz); _musica = só o nome para o arquivo (regra 13), escolhida a mesma dos outros físicos da Letícia."
+  ],
+  "_pendenciasUsuario": [],
+  "cortar": [],
+  "manter": []
+}
