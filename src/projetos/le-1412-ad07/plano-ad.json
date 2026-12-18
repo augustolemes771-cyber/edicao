@@ -11,7 +11,7 @@
     "de": 0.0,
     "ate": "fim da frase do gancho (ateBruto, s do bruto)",
     "estilo": "ref ocasalcavalcante: Segoe UI Semibold branca ~44 px, sem caixa, sombra leve, emoji seguiemj colorido",
-    "ateBruto": 4.22
+    "ateBruto": 4.4
   },
   "_avisos": [
     "Roteiro: a ficha casou a seção errada ([24] Rejuvex, 0,03). Pela fala, o roteiro é o FÍSICO da Letícia do lote 1412 (entrada/lote1412/rot/le2.md), seção '14/12 - Copos de vidro canelados', AD 07 (tirando da caixa/da gaveta); copy, headline e instruções vêm de lá.",
@@ -22,11 +22,17 @@
     "Fala a mais da criadora mantida (não é tomada errada): 'Chegou aqui agora na minha casa' (28,2-29,8 s) e 'Esse é o famoso copo canelado' veio da copy do AD 06/08 (está na copy do AD 07 também). Sem tomada repetida (REPETIÇÃO SUSPEITA 6,6-15,7 = os dois 'Olha aqui' de frases diferentes da copy).",
     "Música: o roteiro e a ref não pedem música (som original da ref = voz); _musica = só o nome para o arquivo (regra 13), escolhida a mesma dos outros físicos da Letícia.",
     "manter (lições 12/12 e 14/12, Letícia termina as palavras baixo; medido em out/le-1412-ad07-buracos.py, -hf.py, -voz.py): /s/ final de 'canelados' 8,26-8,50 e 'lindos' 9,36-9,55 e 'resistentes' 14,79-14,96 (o corte comia 0,1 s de cada); /s/ inicial de 'Sabe' 17,70-17,78; ataque vozeado de 'Eu' 30,26-30,34. Os demais pedaços cortados medidos são respiração/manuseio (sem periodicidade de voz).",
-    "Legenda: estiloLegenda vermelho (padrão do lote, regra 2); sem rosto no vídeo, fica na altura padrão (y 1200), abaixo dos copos do meio e acima da seta."
+    "Legenda: estiloLegenda vermelho (padrão do lote, regra 2); sem rosto no vídeo, fica na altura padrão (y 1200), abaixo dos copos do meio e acima da seta.",
+    "manter [4,10-4,40]: o 'to' de 'barato' sai surdo e baixo (fechamento do /t/ 4,12-4,16, soltura 4,17, vogal sem periodicidade até 4,34); o corte começava em 4,22.",
+    "Legenda: transcrição do bruto realinhada palavra a palavra (MMS_FA, out/le-1412-ad07-alinhar.py, lição 12/12): o Whisper do bruto estava 0,3-1,0 s adiantado em quase todo o vídeo; conferido com whisper-janela no início de cada frase depois de pausa (diferença <= 0,1 s). Original em transcricao-orig.json e transcricao-antes-alinhar.json."
   ],
   "_pendenciasUsuario": [],
   "cortar": [],
   "manter": [
+    [
+      4.1,
+      4.4
+    ],
     [
       8.3,
       8.56

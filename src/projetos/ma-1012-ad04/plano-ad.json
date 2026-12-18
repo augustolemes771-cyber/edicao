@@ -14,6 +14,10 @@
  ],
  "manter": [
   [
+   0.76,
+   0.93
+  ],
+  [
    3.7,
    3.95
   ],
@@ -54,7 +58,7 @@
   {
    "img": "public/projetos/ma-1012-ad04/foto1-captura-233047.png",
    "de": 2.94,
-   "ate": 4.6,
+   "ate": 3.93,
    "modo": "canto",
    "box": [
     30,
@@ -65,8 +69,8 @@
   },
   {
    "img": "public/projetos/ma-1012-ad04/foto3-captura-000002.png",
-   "de": 7.3,
-   "ate": 9.18,
+   "de": 8.15,
+   "ate": 9.19,
    "modo": "canto",
    "box": [
     30,
@@ -78,8 +82,8 @@
  ],
  "split": [
   {
-   "de": 4.6,
-   "ate": 7.3,
+   "de": 5.3833,
+   "ate": 6.53,
    "video": "public/projetos/ma-1012-ad04/ref-1796697068521.mp4",
    "inicio": 3.0,
    "crop": "396:220:90:576",

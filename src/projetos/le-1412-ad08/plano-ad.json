@@ -22,7 +22,9 @@
     "A criadora acrescentou 'Esse é o famoso copo canelado' (do AD 07) e 'tá amiga?': mantidos, não são tomada errada. Pontuação da legenda ajustada à frase da copy ('com seis. Aqui no TikTok, nem 50'): só grafia.",
     "Música: o roteiro e a ref não pedem música (som original da ref = voz); _musica = só o nome para o arquivo (regra 13), escolhida a mesma dos outros físicos da Letícia.",
     "manter (lições 12/12 e 14/12; medido com out/le-1412-ad07-buracos.py/-hf.py/-voz.py): final surdo de 'link' (linki) 5,47-5,64; ataque /v/ de 'vidros' 19,88-19,94; ruído contínuo 34,38-34,57 entre 'decoração' e 'por' (o corte de 0,07 s caía no meio). Os demais pedaços cortados medidos são respiração/manuseio (sem periodicidade de voz).",
-    "Legenda: estiloLegenda vermelho (padrão do lote, regra 2); sem rosto no vídeo, fica na altura padrão (y 1200), abaixo dos copos do meio e acima da seta."
+    "Legenda: estiloLegenda vermelho (padrão do lote, regra 2); sem rosto no vídeo, fica na altura padrão (y 1200), abaixo dos copos do meio e acima da seta.",
+    "manter [30,85-31,12]: final 'te' (tchi surdo) de 'transporte' com sibilante 30,90-31,08; o corte começava em 30,98.",
+    "Legenda: transcrição do bruto realinhada palavra a palavra (MMS_FA, out/le-1412-ad08-alinhar.py, lição 12/12): o Whisper do bruto estava 0,3-1,0 s adiantado em quase todo o vídeo; conferido com whisper-janela no início de cada frase depois de pausa (diferença <= 0,1 s). Original em transcricao-orig.json e transcricao-antes-alinhar.json."
   ],
   "_pendenciasUsuario": [],
   "cortar": [],
@@ -34,6 +36,10 @@
     [
       19.84,
       19.95
+    ],
+    [
+      30.85,
+      31.12
     ],
     [
       34.36,

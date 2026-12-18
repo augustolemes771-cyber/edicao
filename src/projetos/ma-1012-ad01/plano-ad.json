@@ -14,6 +14,10 @@
  ],
  "manter": [
   [
+   0.66,
+   0.8
+  ],
+  [
    4.76,
    4.84
   ],
@@ -41,20 +45,20 @@
  "split": [
   {
    "de": 8.5,
-   "ate": 10.5,
+   "ate": 9.4,
    "video": "public/projetos/ma-1012-ad01/ref-split1-7684417982751182098.mp4",
    "inicio": 0,
    "mudoOk": true
   },
   {
-   "de": 10.5,
-   "ate": 13.0,
+   "de": 11.35,
+   "ate": 12.33,
    "video": "public/projetos/ma-1012-ad01/ref-split2-7645299761201024274.mp4",
    "inicio": 0,
    "mudoOk": true
   },
   {
-   "de": 13.0,
+   "de": 13.6167,
    "ate": 14.76,
    "video": "public/projetos/ma-1012-ad01/ref-split3-7678448184955342081.mp4",
    "inicio": 0,
@@ -65,7 +69,7 @@
   {
    "img": "public/projetos/ma-1012-ad01/headline.png",
    "de": 0,
-   "ate": 6.35,
+   "ate": 6.36,
    "modo": "canto",
    "box": [
     20,
