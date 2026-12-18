@@ -247,23 +247,25 @@
  {
   "text": " explicar",
   "startMs": 12993,
-  "endMs": 13654,
+  "endMs": 13392,
   "timestampMs": null,
   "confidence": 0.999979
  },
  {
   "text": " o",
-  "startMs": 13754,
-  "endMs": 13834,
+  "startMs": 13392,
+  "endMs": 13656,
   "timestampMs": null,
-  "confidence": 0.999989
+  "confidence": 0.999989,
+  "_obs": "energia"
  },
  {
   "text": " porquê",
-  "startMs": 13834,
+  "startMs": 13656,
   "endMs": 14234,
   "timestampMs": null,
-  "confidence": 0.998999
+  "confidence": 0.998999,
+  "_obs": "energia"
  },
  {
   "text": " de",
