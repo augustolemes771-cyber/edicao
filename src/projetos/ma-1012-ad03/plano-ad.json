@@ -8,22 +8,96 @@
  "estiloLegenda": "pop",
  "cortar": [
   [
-   123.35,
+   123.32,
    164.38
   ]
  ],
- "manter": [],
- "fotos": [],
+ "manter": [
+  [
+   3.74,
+   4.0
+  ],
+  [
+   6.17,
+   6.45
+  ],
+  [
+   8.5,
+   8.75
+  ],
+  [
+   49.86,
+   50.04
+  ],
+  [
+   50.57,
+   50.66
+  ],
+  [
+   73.28,
+   73.46
+  ],
+  [
+   76.97,
+   77.09
+  ],
+  [
+   95.37,
+   95.46
+  ],
+  [
+   111.7,
+   111.8
+  ]
+ ],
+ "fotos": [
+  {
+   "img": "public/projetos/ma-1012-ad03/foto1-cozy-corner.jpg",
+   "de": 3.12,
+   "ate": 4.6,
+   "modo": "canto",
+   "box": [
+    30,
+    20,
+    360,
+    448
+   ]
+  },
+  {
+   "img": "public/projetos/ma-1012-ad03/foto2-bathroom.jpg",
+   "de": 4.6,
+   "ate": 7.0,
+   "modo": "canto",
+   "box": [
+    690,
+    20,
+    360,
+    449
+   ]
+  },
+  {
+   "img": "public/projetos/ma-1012-ad03/foto3-vision-board.jpg",
+   "de": 7.0,
+   "ate": 8.73,
+   "modo": "canto",
+   "box": [
+    30,
+    20,
+    360,
+    480
+   ]
+  }
+ ],
  "produto": [
   {
    "de": 83.7,
-   "ate": 89.6,
+   "ate": 89.55,
    "img": "public/projetos/ma-1012-ad03/fit-hair.jpg",
    "modo": "topo"
   },
   {
    "de": 176.3,
-   "ate": 189.5,
+   "ate": 200,
    "img": "public/projetos/ma-1012-ad03/fit-hair.jpg",
    "modo": "topo"
   }

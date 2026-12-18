@@ -12,9 +12,87 @@
    108.42
   ]
  ],
- "manter": [],
- "fotos": [],
- "split": [],
+ "manter": [
+  [
+   3.7,
+   3.95
+  ],
+  [
+   6.3,
+   6.55
+  ],
+  [
+   9.0,
+   9.2
+  ],
+  [
+   13.66,
+   13.92
+  ],
+  [
+   55.56,
+   55.8
+  ],
+  [
+   59.46,
+   59.55
+  ],
+  [
+   67.66,
+   67.73
+  ],
+  [
+   80.63,
+   80.73
+  ],
+  [
+   116.44,
+   116.53
+  ]
+ ],
+ "fotos": [
+  {
+   "img": "public/projetos/ma-1012-ad04/foto1-captura-233047.png",
+   "de": 2.94,
+   "ate": 4.6,
+   "modo": "canto",
+   "box": [
+    30,
+    20,
+    600,
+    400
+   ]
+  },
+  {
+   "img": "public/projetos/ma-1012-ad04/foto3-captura-000002.png",
+   "de": 7.3,
+   "ate": 9.18,
+   "modo": "canto",
+   "box": [
+    30,
+    20,
+    480,
+    417
+   ]
+  }
+ ],
+ "split": [
+  {
+   "de": 4.6,
+   "ate": 7.3,
+   "video": "public/projetos/ma-1012-ad04/ref-1796697068521.mp4",
+   "inicio": 3.0,
+   "crop": "396:220:90:576",
+   "modo": "canto",
+   "box": [
+    410,
+    20,
+    640,
+    356
+   ],
+   "mudoOk": true
+  }
+ ],
  "produto": [
   {
    "de": 84.0,
@@ -24,7 +102,7 @@
   },
   {
    "de": 147.0,
-   "ate": 155.5,
+   "ate": 200,
    "img": "public/projetos/ma-1012-ad04/mounjarin-psyllium.webp",
    "modo": "topo"
   }

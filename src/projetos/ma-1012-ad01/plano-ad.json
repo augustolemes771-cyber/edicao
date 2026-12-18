@@ -12,25 +12,50 @@
    148.18
   ]
  ],
- "manter": [],
+ "manter": [
+  [
+   4.76,
+   4.84
+  ],
+  [
+   6.3,
+   6.36
+  ],
+  [
+   9.14,
+   9.4
+  ],
+  [
+   12.1,
+   12.35
+  ],
+  [
+   53.93,
+   54.09
+  ],
+  [
+   122.2,
+   122.34
+  ]
+ ],
  "split": [
   {
    "de": 8.5,
-   "ate": 11.4,
+   "ate": 10.5,
    "video": "public/projetos/ma-1012-ad01/ref-split1-7684417982751182098.mp4",
    "inicio": 0,
    "mudoOk": true
   },
   {
-   "de": 11.4,
-   "ate": 13.7,
+   "de": 10.5,
+   "ate": 13.0,
    "video": "public/projetos/ma-1012-ad01/ref-split2-7645299761201024274.mp4",
    "inicio": 0,
    "mudoOk": true
   },
   {
-   "de": 13.7,
-   "ate": 14.8,
+   "de": 13.0,
+   "ate": 14.76,
    "video": "public/projetos/ma-1012-ad01/ref-split3-7678448184955342081.mp4",
    "inicio": 0,
    "mudoOk": true
@@ -53,13 +78,13 @@
  "produto": [
   {
    "de": 100.5,
-   "ate": 102.7,
+   "ate": 107.62,
    "img": "public/projetos/ma-1012-ad01/composto-meno.jpg",
    "modo": "topo"
   },
   {
    "de": 148.2,
-   "ate": 157.4,
+   "ate": 200,
    "img": "public/projetos/ma-1012-ad01/composto-meno.jpg",
    "modo": "topo"
   }

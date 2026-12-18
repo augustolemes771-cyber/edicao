@@ -7,18 +7,99 @@
  "_pendenciasUsuario": [],
  "estiloLegenda": "pop",
  "cortar": [],
- "manter": [],
- "fotos": [],
+ "manter": [
+  [
+   4.3,
+   4.55
+  ],
+  [
+   7.3,
+   7.55
+  ],
+  [
+   9.17,
+   9.4
+  ],
+  [
+   10.3,
+   10.65
+  ],
+  [
+   24.17,
+   24.26
+  ],
+  [
+   47.46,
+   47.63
+  ],
+  [
+   65.83,
+   65.94
+  ],
+  [
+   80.83,
+   80.9
+  ],
+  [
+   94.23,
+   94.33
+  ],
+  [
+   126.76,
+   126.93
+  ]
+ ],
+ "fotos": [
+  {
+   "img": "public/projetos/ma-1012-ad02/foto1.png",
+   "de": 3.62,
+   "ate": 5.5,
+   "modo": "canto",
+   "crop": "308:182:0:7",
+   "box": [
+    30,
+    40,
+    600,
+    355
+   ]
+  },
+  {
+   "img": "public/projetos/ma-1012-ad02/foto2.png",
+   "de": 5.5,
+   "ate": 8.3,
+   "modo": "canto",
+   "crop": "302:177:0:0",
+   "box": [
+    450,
+    40,
+    600,
+    352
+   ]
+  },
+  {
+   "img": "public/projetos/ma-1012-ad02/foto3.png",
+   "de": 8.3,
+   "ate": 10.63,
+   "modo": "canto",
+   "crop": "297:175:0:1",
+   "box": [
+    30,
+    40,
+    600,
+    354
+   ]
+  }
+ ],
  "produto": [
   {
    "de": 70.8,
-   "ate": 75.7,
+   "ate": 80.85,
    "img": "public/projetos/ma-1012-ad02/magnesio-active7.jpg",
    "modo": "topo"
   },
   {
    "de": 129.2,
-   "ate": 139.2,
+   "ate": 200,
    "img": "public/projetos/ma-1012-ad02/magnesio-active7.jpg",
    "modo": "topo"
   }
