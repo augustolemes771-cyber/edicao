@@ -1,125 +1,125 @@
 {
- "_roteiro": "Mariana: 10/12 AD 02 - Magnésio Active 7 (Revita) (NÃO mostra o produto: B-roll topo/tela dividida, foto magnesio-active7.jpg, na frase 'O magnésio Active reúne sete formas de magnésio numa única fórmula' e do CTA 'É só apertar o link' ao fim); legenda formato da ref tiktok @compraslari 7658629602050411793 = estiloLegenda pop; 3 fotos (Capturas 223158, 223245, 223217, na ordem do roteiro; mesmos arquivos de la-1012-ad02) no tamanho/proporção original, modo canto na parte de cima do lado do dedo (NÃO tela dividida), cada uma no seu 'assim' até o próximo; seta até o fim; sem headline; produto físico: sem música",
- "_copy": "Só fica nesse vídeo se Se você tá assim assim ou assim Você precisa saber da polêmica que a indústria prefere esconder.\u000b Tem uma fórmula de magnésio explodindo na gringa, mas aqui no Brasil quase ninguém fala sobre ela.\u000b Olha só essas 4 coisas que aconteceram comigo depois que eu comecei a usar. Primeiro, minha rotina começou a render diferente, tipo se o meu corpo tivesse subido de nível. Aquele cansaço que bate no meio da tarde e ninguém fala, foi ficando pra trás.\u000b Segundo, a sensação de fadiga no fim do dia foi diminuindo. Aquele corpo pesado que chega do nada, no trabalho, no trânsito, na hora de fazer o que precisa? Foi amenizando.\u000b Terceiro, minha disposição passou a aparecer de forma mais natural, meus músculos passaram a responder melhor ao esforço do dia a dia e até a cabeça foi ficando mais leve. Sabe aquele peso, aquele desânimo do nada? Foi diminuindo. E quarto, que é o último mas não menos importante: o Magnésio Active reúne 7 formas de magnésio numa fórmula só: dimalato, bisglicinato, citrato, taurato, treonato, quelato e óxido. É uma suplementação muito mais completa que um magnésio comum, com uma fórmula pensada pra ter alta absorção.\u000b E ainda tem o magnésio que contribui pro metabolismo energético, pro funcionamento do sistema nervoso e pra manutenção dos ossos e dentes.\u000b Ou seja, um apoio da cabeça aos pés. Olha só, se você fosse comprar cada forma de magnésio separada, dimalato, bisglicinato, citrato, taurato, treonato e quelato, ia sair bem mais caro. Eu não pago isso nunca. Eu sempre compro aqui na loja oficial. \u000bE atenção, só quem ficou até o final do vídeo vai aproveitar uma super campanha de desconto. É só apertar o link aqui abaixo, ó, que vai aparecer aqui embaixo.\u000b Se aparecer para você, hein, porque o estoque acaba super rápido.",
- "_produtoFisico": true,
- "_musica": "Espresso - Sabrina Carpenter",
- "_avisos": [
-  "Transcrição: o Whisper do bruto adiantava 0,3-2 s no vídeo inteiro (rabo das pausas longas do gancho): encaixada palavra a palavra por alinhamento forçado MMS_FA antes do 1º montar (out/ma-1012-ad02-alinhar.py + out/ma-1012-ad02-aplicar-alinhado.py, receita la-1012-ad04); originais em transcricao-orig.json e transcricao-antes-encaixe.json; nenhuma palavra apagada.",
-  "Produto: ela NÃO mostra o produto em nenhum momento (folha do bruto a cada 3 s, out/ma-1012-ad02-folha.jpg): B-roll do produto em tela dividida (modo topo) na 1ª menção e do CTA até o fim (regra 4).",
-  "Produto físico (regra 13): sem música no vídeo; roteiro e ref não pedem música: _musica = 'Espresso - Sabrina Carpenter' (em alta, a mesma dos outros ADs desse roteiro no lote 10/12: la-1012-ad02/ad04), só o nome vai no arquivo.",
-  "Fotos/telas do gancho (regra de 18/12): cada item entra no seu 'assim' (fala que ilustra) e é trocado pelo próximo no 1º quadro do 'assim' seguinte (troca a 0,015 s do fim do trecho, entre dois quadros da grade de 1/30 s: conferido quadro a quadro a 30 fps, sem quadro vazio nem quadro com dois itens); o último sai antes de 'você precisa'. Pausas mudas entre os 'assim' cortadas pelo silêncio; só 0,25 s de cada pausa em que ela ainda aponta ficou (manter), para cada item ficar ~0,8 s no final (o '1 s'/'3 s' do roteiro é teto).",
-  "Bordas de corte medidas pela energia (scratchpad bordas.py: blocos de 10 ms, 80-400/150-1500 Hz e >4,5 kHz; lições 12/12-14/12): manter no /s/ inicial de 'Só' (o 1º trecho começava depois do /s/) e em cada borda com voz/sibilante colada (lista em manter). Relatório das bordas em out/ma-1012-ad02-bordas.txt.",
-  "Gancho: 'Só fica nesse vídeo se você está assim, assim ou assim' (a copy tem o 'Só fica nesse vídeo se' solto; ela emendou certo). Fotos 1-3 (Capturas 223158, 223245, 223217, mesmos arquivos de la-1012-ad02, crop sem a borda) na proporção original, 600 px, no alto do lado do dedo como se vê no vídeo (quadros 4/s: dedo à ESQUERDA do quadro 1,0-5,25 s, à DIREITA 5,5-8,75 s, à ESQUERDA 9,25-11,0 s): foto1 esquerda 3,62-4,53, foto2 direita 6,45-7,53, foto3 esquerda 9,18-10,66 (bruto).",
-  "Sem tomada errada: a REPETIÇÃO SUSPEITA 84,1-90,5 ('E ainda tem o magnésio') é da copy.",
-  "Fala diferente da copy mantida como gravada (legenda segue a fala): 'Dá uma olhada nessas quatro coisas', 'cansaço que bate no meio da madrugada' (copy: 'da tarde'; whisper-janela 31,0-34,4 confirma 'madrugada'), 'O magnésio Active, ele reúne... numa única fórmula', 'Eu mesma não pago isso nunca', 'Se aparecer hoje' (copy: 'hein'; dois Whispers ouvem 'hoje' e a energia mostra a fricativa /ʒ/ no meio da palavra, 135,44 s), 'Então você já aproveita' (fim).",
-  "Grafia: 'ativo' -> 'Active' (nome do produto, 71,55 s).",
-  "Legenda: 'a' de 'que a indústria' (13,37 s) sem tempo próprio (palavra de 30 ms colada): aviso do montar, sem efeito visível.",
-  "Legenda x tela dividida do produto: cada B-roll começa no início exato de uma palavra e a 1ª menção termina no início da palavra seguinte, para nenhuma palavra da legenda atravessar a troca de layout (o montar-ads põe a altura pelo meio do evento: lição la-1012-ad02)."
- ],
- "_pendenciasUsuario": [],
- "estiloLegenda": "pop",
- "cortar": [],
- "manter": [
-  [
-   1.04,
-   1.26
+  "_roteiro": "Mariana: 10/12 AD 02 - Magnésio Active 7 (Revita) (NÃO mostra o produto: B-roll topo/tela dividida, foto magnesio-active7.jpg, na frase 'O magnésio Active reúne sete formas de magnésio numa única fórmula' e do CTA 'É só apertar o link' ao fim); legenda formato da ref tiktok @compraslari 7658629602050411793 = estiloLegenda pop; 3 fotos (Capturas 223158, 223245, 223217, na ordem do roteiro; mesmos arquivos de la-1012-ad02) no tamanho/proporção original, modo canto na parte de cima do lado do dedo (NÃO tela dividida), cada uma no seu 'assim' até o próximo; seta até o fim; sem headline; produto físico: sem música",
+  "_copy": "Só fica nesse vídeo se Se você tá assim assim ou assim Você precisa saber da polêmica que a indústria prefere esconder.\u000b Tem uma fórmula de magnésio explodindo na gringa, mas aqui no Brasil quase ninguém fala sobre ela.\u000b Olha só essas 4 coisas que aconteceram comigo depois que eu comecei a usar. Primeiro, minha rotina começou a render diferente, tipo se o meu corpo tivesse subido de nível. Aquele cansaço que bate no meio da tarde e ninguém fala, foi ficando pra trás.\u000b Segundo, a sensação de fadiga no fim do dia foi diminuindo. Aquele corpo pesado que chega do nada, no trabalho, no trânsito, na hora de fazer o que precisa? Foi amenizando.\u000b Terceiro, minha disposição passou a aparecer de forma mais natural, meus músculos passaram a responder melhor ao esforço do dia a dia e até a cabeça foi ficando mais leve. Sabe aquele peso, aquele desânimo do nada? Foi diminuindo. E quarto, que é o último mas não menos importante: o Magnésio Active reúne 7 formas de magnésio numa fórmula só: dimalato, bisglicinato, citrato, taurato, treonato, quelato e óxido. É uma suplementação muito mais completa que um magnésio comum, com uma fórmula pensada pra ter alta absorção.\u000b E ainda tem o magnésio que contribui pro metabolismo energético, pro funcionamento do sistema nervoso e pra manutenção dos ossos e dentes.\u000b Ou seja, um apoio da cabeça aos pés. Olha só, se você fosse comprar cada forma de magnésio separada, dimalato, bisglicinato, citrato, taurato, treonato e quelato, ia sair bem mais caro. Eu não pago isso nunca. Eu sempre compro aqui na loja oficial. \u000bE atenção, só quem ficou até o final do vídeo vai aproveitar uma super campanha de desconto. É só apertar o link aqui abaixo, ó, que vai aparecer aqui embaixo.\u000b Se aparecer para você, hein, porque o estoque acaba super rápido.",
+  "_produtoFisico": true,
+  "_musica": "Espresso - Sabrina Carpenter",
+  "_avisos": [
+    "Transcrição: o Whisper do bruto adiantava 0,3-2 s no vídeo inteiro (rabo das pausas longas do gancho): encaixada palavra a palavra por alinhamento forçado MMS_FA antes do 1º montar (out/ma-1012-ad02-alinhar.py + out/ma-1012-ad02-aplicar-alinhado.py, receita la-1012-ad04); originais em transcricao-orig.json e transcricao-antes-encaixe.json; nenhuma palavra apagada.",
+    "Produto: ela NÃO mostra o produto em nenhum momento (folha do bruto a cada 3 s, out/ma-1012-ad02-folha.jpg): B-roll do produto em tela dividida (modo topo) na 1ª menção e do CTA até o fim (regra 4).",
+    "Produto físico (regra 13): sem música no vídeo; roteiro e ref não pedem música: _musica = 'Espresso - Sabrina Carpenter' (em alta, a mesma dos outros ADs desse roteiro no lote 10/12: la-1012-ad02/ad04), só o nome vai no arquivo.",
+    "Fotos/telas do gancho (regra de 18/12): cada item entra no seu 'assim' (fala que ilustra) e é trocado pelo próximo no 1º quadro do 'assim' seguinte (troca a 0,015 s do fim do trecho, entre dois quadros da grade de 1/30 s: conferido quadro a quadro a 30 fps, sem quadro vazio nem quadro com dois itens); o último sai antes de 'você precisa'. Pausas mudas entre os 'assim' cortadas pelo silêncio; só 0,25 s de cada pausa em que ela ainda aponta ficou (manter), para cada item ficar ~0,8 s no final (o '1 s'/'3 s' do roteiro é teto).",
+    "Bordas de corte medidas pela energia (scratchpad bordas.py: blocos de 10 ms, 80-400/150-1500 Hz e >4,5 kHz; lições 12/12-14/12): manter no /s/ inicial de 'Só' (o 1º trecho começava depois do /s/) e em cada borda com voz/sibilante colada (lista em manter). Relatório das bordas em out/ma-1012-ad02-bordas.txt.",
+    "Gancho: 'Só fica nesse vídeo se você está assim, assim ou assim' (a copy tem o 'Só fica nesse vídeo se' solto; ela emendou certo). Fotos 1-3 (Capturas 223158, 223245, 223217, mesmos arquivos de la-1012-ad02, crop sem a borda) na proporção original, 600 px, no alto do lado do dedo como se vê no vídeo (quadros 4/s: dedo à ESQUERDA do quadro 1,0-5,25 s, à DIREITA 5,5-8,75 s, à ESQUERDA 9,25-11,0 s): foto1 esquerda 3,62-4,53, foto2 direita 6,45-7,53, foto3 esquerda 9,18-10,66 (bruto).",
+    "Sem tomada errada: a REPETIÇÃO SUSPEITA 84,1-90,5 ('E ainda tem o magnésio') é da copy.",
+    "Fala diferente da copy mantida como gravada (legenda segue a fala): 'Dá uma olhada nessas quatro coisas', 'cansaço que bate no meio da madrugada' (copy: 'da tarde'; whisper-janela 31,0-34,4 confirma 'madrugada'), 'O magnésio Active, ele reúne... numa única fórmula', 'Eu mesma não pago isso nunca', 'Se aparecer hoje' (copy: 'hein'; dois Whispers ouvem 'hoje' e a energia mostra a fricativa /ʒ/ no meio da palavra, 135,44 s), 'Então você já aproveita' (fim).",
+    "Grafia: 'ativo' -> 'Active' (nome do produto, 71,55 s).",
+    "Legenda: 'a' de 'que a indústria' (13,37 s) sem tempo próprio (palavra de 30 ms colada): aviso do montar, sem efeito visível.",
+    "Legenda x tela dividida do produto: cada B-roll começa no início exato de uma palavra e a 1ª menção termina no início da palavra seguinte, para nenhuma palavra da legenda atravessar a troca de layout (o montar-ads põe a altura pelo meio do evento: lição la-1012-ad02)."
   ],
-  [
-   4.3,
-   4.55
+  "_pendenciasUsuario": [],
+  "estiloLegenda": "pop",
+  "cortar": [],
+  "manter": [
+    [
+      1.04,
+      1.26
+    ],
+    [
+      4.3,
+      4.55
+    ],
+    [
+      7.3,
+      7.37
+    ],
+    [
+      9.3,
+      9.4
+    ],
+    [
+      10.3,
+      10.65
+    ],
+    [
+      24.17,
+      24.26
+    ],
+    [
+      47.46,
+      47.63
+    ],
+    [
+      65.83,
+      65.94
+    ],
+    [
+      80.83,
+      80.9
+    ],
+    [
+      94.23,
+      94.33
+    ],
+    [
+      126.76,
+      126.93
+    ]
   ],
-  [
-   7.3,
-   7.55
+  "fotos": [
+    {
+      "img": "public/projetos/ma-1012-ad02/foto1.png",
+      "de": 3.62,
+      "ate": 4.535,
+      "modo": "canto",
+      "crop": "308:182:0:7",
+      "box": [
+        30,
+        40,
+        600,
+        355
+      ]
+    },
+    {
+      "img": "public/projetos/ma-1012-ad02/foto2.png",
+      "de": 4.536,
+      "ate": 9.459,
+      "modo": "canto",
+      "crop": "302:177:0:0",
+      "box": [
+        450,
+        40,
+        600,
+        352
+      ]
+    },
+    {
+      "img": "public/projetos/ma-1012-ad02/foto3.png",
+      "de": 9.46,
+      "ate": 10.555,
+      "modo": "canto",
+      "crop": "297:175:0:1",
+      "box": [
+        30,
+        40,
+        600,
+        354
+      ]
+    }
   ],
-  [
-   9.17,
-   9.4
+  "produto": [
+    {
+      "de": 70.853,
+      "ate": 81.584,
+      "img": "public/projetos/ma-1012-ad02/magnesio-active7.jpg",
+      "modo": "topo"
+    },
+    {
+      "de": 129.573,
+      "ate": 200,
+      "img": "public/projetos/ma-1012-ad02/magnesio-active7.jpg",
+      "modo": "topo"
+    }
   ],
-  [
-   10.3,
-   10.65
-  ],
-  [
-   24.17,
-   24.26
-  ],
-  [
-   47.46,
-   47.63
-  ],
-  [
-   65.83,
-   65.94
-  ],
-  [
-   80.83,
-   80.9
-  ],
-  [
-   94.23,
-   94.33
-  ],
-  [
-   126.76,
-   126.93
-  ]
- ],
- "fotos": [
-  {
-   "img": "public/projetos/ma-1012-ad02/foto1.png",
-   "de": 3.62,
-   "ate": 4.535,
-   "modo": "canto",
-   "crop": "308:182:0:7",
-   "box": [
-    30,
-    40,
-    600,
-    355
-   ]
-  },
-  {
-   "img": "public/projetos/ma-1012-ad02/foto2.png",
-   "de": 4.536,
-   "ate": 7.535,
-   "modo": "canto",
-   "crop": "302:177:0:0",
-   "box": [
-    450,
-    40,
-    600,
-    352
-   ]
-  },
-  {
-   "img": "public/projetos/ma-1012-ad02/foto3.png",
-   "de": 7.536,
-   "ate": 10.668,
-   "modo": "canto",
-   "crop": "297:175:0:1",
-   "box": [
-    30,
-    40,
-    600,
-    354
-   ]
-  }
- ],
- "produto": [
-  {
-   "de": 70.853,
-   "ate": 81.584,
-   "img": "public/projetos/ma-1012-ad02/magnesio-active7.jpg",
-   "modo": "topo"
-  },
-  {
-   "de": 129.573,
-   "ate": 200,
-   "img": "public/projetos/ma-1012-ad02/magnesio-active7.jpg",
-   "modo": "topo"
-  }
- ],
- "rostoY": 871,
- "olhosY": 822
+  "rostoY": 871,
+  "olhosY": 822
 }
