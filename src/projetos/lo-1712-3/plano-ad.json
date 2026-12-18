@@ -1,0 +1,68 @@
+{
+ "_roteiro": "Lorena: 17/12 3 = AD 03 - Nac - Always Fit (seção [362] de entrada/lote1812/rot/lo.md; ela FALA 'NAC da Always Fit'). MOSTRA o produto (pote preto do NAC na mão de ~45 s, 'o NAC da Always Fit', até o fim) -> sem B-roll. Gravado ao ar livre (jardim). piii em 'inchaço', 'gordura', 'inflamado' e 'desinflamou' (legenda censurada com @). Legenda padrão vermelho; seta do CTA até o fim; sem headline (o roteiro não pede); sem música.",
+ "_copy": "Tomem cuidado com essa bactéria que quase 80% da população brasileira tem, e é a H. pylori. Fica comigo que eu vou te mostrar os sintomas dela e confere para ver se está tudo certo com você. Essa bactéria causa aquela disposição que some do nada, aquele inchaço que não sai, o intestino travado, e aquela sensação de cansaço mesmo depois de dormir a noite toda. Quando ela avança, ela atrapalha até a digestão, o fígado começa a trabalhar mal, a gordura abdominal fica mais resistente, e a imunidade vai lá pra baixo, porque um corpo inflamado fica vulnerável a qualquer coisa. E se você percebeu que tem alguns desses sintomas que eu acabei de citar, é esse daqui que você tá precisando: o NAC da Always Fit. Não é remédio, é um suplemento natural. E como você vai encontrar o original? Procura o NAC da Always Fit direto aqui no link abaixo. Depois que eu passei a tomar esse daqui, o meu corpo desinflamou, melhorou muito a minha disposição, o meu sono, até mesmo a minha respiração. O NAC faz o seu corpo produzir glutationa, que é o melhor antioxidante que a gente tem, e é famoso por limpar o sistema respiratório. Aquele catarro, aquela sinusite, aquela bronquite, aquela respiração pesada? Vai embora. A fórmula ainda tem selênio, que, segundo a Anvisa, ajuda a proteger as células contra os radicais livres e apoia a manutenção do sistema imune. E nesse link aqui embaixo, o preço tá excelente. Uma cápsula ao dia, depois da refeição principal, já dão esse efeito mais duradouro, você vai se sentir bem melhor mesmo. Aproveita porque é oferta relâmpago que pode acabar a qualquer momento.",
+ "_avisos": [
+  "Tomada errada cortada: 78,15-85,85 s do bruto = 'A fórmula ainda tem selênio, que segundo a Anvisa, ajuda a proteser as células contra os radicais. Vou lá, deixa eu falar de novo.' (o Whisper engoliu a tomada numa cópia só: TOMADA ENGOLIDA do ads-literal; palavras inseridas do literal.json com _inserida por out/lo-1712-3-inserir.py; confirmado por whisper-janela 77-86). Fica a 2ª tomada (85,9 s).",
+  "Whisper do bruto adiantado 0,3-1,7 s em vários trechos ('essa bactéria' dentro da pausa 13,2-14,9; 'O NAC da Always Fit' dentro da pausa 45,1-46,9): transcrição encaixada por alinhamento forçado MMS_FA (out/lo-1712-3-alinhar.py + out/lo-1712-3-aplicar-alinhado.py; original em transcricao-orig.json e transcricao-antes-encaixe.json).",
+  "EDITOR 'formato das legendas igual ao desse vídeo (ssstik.io_1789378895428)' = instrução genérica de legenda -> estilo padrão 'vermelho' (regra 1).",
+  "ads-literal 43,45-53,62 'NAC da Always Fit' 2x = as duas menções da copy ('o NAC da Always Fit' / 'Procura o NAC da Always Fit'), não é tomada.",
+  "piii: mudos medidos pela energia (out/lo-1712-3-energia.py), começando ~0,03-0,05 s antes do ataque; piii-longo.wav (1000 Hz, 1,2 s, mesmo nível do piii.wav de v1612-ad05) para cobrir o mudo mais longo (desinflamou 0,78 s) sem buraco.",
+  "Fala x copy (legenda segue a fala): 'Olha,' no início; 'é isso daqui' (copy: esse daqui); 'Depois que eu comecei a tomar, gente' (copy: passei a tomar esse daqui); 'Aquele catarro, sinusite, bronquite, respiração pesada, vai tudo embora'; 'Aproveita!' extra no fim."
+ ],
+ "_pendenciasUsuario": [],
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "cortar": [
+  [
+   78.15,
+   85.85
+  ]
+ ],
+ "manter": [],
+ "mudosBruto": [
+  [
+   18.32,
+   18.87
+  ],
+  [
+   30.49,
+   30.93
+  ],
+  [
+   36.0,
+   36.66
+  ],
+  [
+   58.69,
+   59.47
+  ]
+ ],
+ "sons": [
+  {
+   "de": 18.32,
+   "arquivo": "public/projetos/lo-1712-3/piii-longo.wav",
+   "dur": 0.55,
+   "volume": 9.0
+  },
+  {
+   "de": 30.49,
+   "arquivo": "public/projetos/lo-1712-3/piii-longo.wav",
+   "dur": 0.44,
+   "volume": 9.0
+  },
+  {
+   "de": 36.0,
+   "arquivo": "public/projetos/lo-1712-3/piii-longo.wav",
+   "dur": 0.66,
+   "volume": 9.0
+  },
+  {
+   "de": 58.69,
+   "arquivo": "public/projetos/lo-1712-3/piii-longo.wav",
+   "dur": 0.78,
+   "volume": 9.0
+  }
+ ],
+ "fotos": [],
+ "produto": []
+}
