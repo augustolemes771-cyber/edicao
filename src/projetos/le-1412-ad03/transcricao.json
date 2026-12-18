@@ -1009,6 +1009,22 @@
  },
  {
   "text": " Clica",
+  "startMs": 64040,
+  "endMs": 64270,
+  "timestampMs": null,
+  "confidence": 0.9,
+  "_inserida": "tomada falsa engolida pelo Whisper (whisper-janela 62,5-68,0: clica 63,73 na 64,30 clica 64,64); tempos pela energia"
+ },
+ {
+  "text": " na",
+  "startMs": 64280,
+  "endMs": 64960,
+  "timestampMs": null,
+  "confidence": 0.9,
+  "_inserida": "idem"
+ },
+ {
+  "text": " Clica",
   "startMs": 66452,
   "endMs": 66772,
   "timestampMs": null,

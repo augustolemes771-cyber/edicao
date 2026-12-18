@@ -21,7 +21,8 @@
     "Seta laranja do CTA ('Eu vou deixar a loja oficial aí no carrinho laranja') até o fim (padrão do montar-ads).",
     "A criadora acrescentou 'Esse é o famoso copo canelado' (do AD 07) e 'tá amiga?': mantidos, não são tomada errada. Pontuação da legenda ajustada à frase da copy ('com seis. Aqui no TikTok, nem 50'): só grafia.",
     "Música: o roteiro e a ref não pedem música (som original da ref = voz); _musica = só o nome para o arquivo (regra 13), escolhida a mesma dos outros físicos da Letícia.",
-    "manter (lições 12/12 e 14/12; medido com out/le-1412-ad07-buracos.py/-hf.py/-voz.py): final surdo de 'link' (linki) 5,47-5,64; ataque /v/ de 'vidros' 19,88-19,94; ruído contínuo 34,38-34,57 entre 'decoração' e 'por' (o corte de 0,07 s caía no meio). Os demais pedaços cortados medidos são respiração/manuseio (sem periodicidade de voz)."
+    "manter (lições 12/12 e 14/12; medido com out/le-1412-ad07-buracos.py/-hf.py/-voz.py): final surdo de 'link' (linki) 5,47-5,64; ataque /v/ de 'vidros' 19,88-19,94; ruído contínuo 34,38-34,57 entre 'decoração' e 'por' (o corte de 0,07 s caía no meio). Os demais pedaços cortados medidos são respiração/manuseio (sem periodicidade de voz).",
+    "Legenda: estiloLegenda vermelho (padrão do lote, regra 2); sem rosto no vídeo, fica na altura padrão (y 1200), abaixo dos copos do meio e acima da seta."
   ],
   "_pendenciasUsuario": [],
   "cortar": [],
@@ -38,5 +39,6 @@
       34.36,
       34.6
     ]
-  ]
+  ],
+  "estiloLegenda": "vermelho"
 }
