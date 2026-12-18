@@ -1,0 +1,34 @@
+{
+ "_roteiro": "Lívia: 07/12 AD 06 - Mounjarin Psyllium (NÃO mostra o produto: nenhum pote nos quadros do bruto, nem em 'esse aqui é o psyllium Mounjarin' nem em 'isso aqui, ó' nem no CTA -> B-roll do pote SEM FUNDO no canto de cima à direita, sem tela dividida, na 1ª menção 'Então, esse aqui é o psyllium Mounjarin ... forma um gel no estômago' e do CTA 'Aperta o link' até o fim); headline 'P@nça de baiacu 🐡🐡🐡' / 'NUNCA MAIS' em 2 linhas, tipografia da captura, do início ao fim, logo abaixo da legenda; piii em 'inchada' (legenda 'inch@da'); legenda padrão vermelho; seta do CTA até o fim. 'Voz de IA para ter como ref' = referência de voz para a criadora (nada a editar; precedente lo-0612-4).",
+ "_copy": "Copy: Eu não sei vocês, mas baiacu esse final de ano... Ahn, ahn, ahn, ahn! Não sei se você sofre disso também, amiga. Mas assim, eu até acordo com a barriguinha ok. Mas eu como uma coisa diferente, e aí já vira um baiacu. Eu fico muito inchada, intestino preso, e ainda dá aquela vontade de beliscar o dia inteiro. Então esse é o Mounjarin Psyllium, e ele é sem glúten, tá? É psyllium puro, minha filha, aquela fibra vegetal que pega água e forma um gel no estômago. Sem lactose, sem corante artificial, produto nacional, regularizado na ANVISA. Ele entra na minha rotina do dia a dia, e principalmente pra quem é constipada, ter a fibra do dia a dia faz toda a diferença. E de quebra eu sinto mais saciedade e não fico beliscando toda hora. Então, meu amor, isso aqui, ó, nas viagens de fim de ano, como é prático, né, que é cápsula. Sem misturar nada, sem sujeira, joga na bolsa e pronto. Vai ser meu melhor amigo. E é difícil confiar nessas coisas da internet, então eu fiquei meio receosa quando eu peguei pra mim. Inclusive, eu tô aproveitando a promoção que tá tendo agora pra repor o meu estoque daqui pro fim do ano, tá? E aproveita agora que ela tá com promoção, porque eu nunca vi por esse preço, sério. Essa aqui vai ser nossa melhor amiga nas viagens. Aperte no link abaixo e pegue o seu.",
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "produto": [],
+ "fotos": [],
+ "split": [],
+ "cortar": [],
+ "manter": [],
+ "mudosBruto": [
+  [
+   14.28,
+   15.02
+  ]
+ ],
+ "sons": [
+  {
+   "de": 14.28,
+   "arquivo": "public/projetos/li-0712-06/piii.wav",
+   "dur": 0.74,
+   "volume": 9.0
+  }
+ ],
+ "_avisos": [
+  "Sem tomada errada: a REPETIÇÃO SUSPEITA 35,30-40,58 ('do dia a dia ... fibra do dia a dia') é da copy.",
+  "Gancho: depois de 'esse fim de ano, eu não.' (fala dela, com o dedo fazendo 'não, não', quadros out/li-0712-06-q3.jpg) vêm as risadas 'Ahn, ahn, ahn, ahn, ahn!' da copy (3,99-5,06 s, whisper-janela + energia), que o Whisper não transcreveu e por cima delas punha 'Não sei se você sofre' 1,7 s adiantado. Risadas inseridas no transcricao.json (_inserida).",
+  "Transcrição inteira realinhada palavra a palavra (alinhamento forçado MMS_FA; Whisper ~0,26 s adiantado na mediana e até 2,3 s depois das pausas longas de 61,4-63,0 e 69,2-71,4 s). Pontos conferidos por whisper-janela/energia: 'Não sei se' 5,39; 'a fibra do dia a dia' depois da pausa 38,8-39,7; original em transcricao-orig.json e transcricao-antes-alinhar.json; nada da copy apagado. Grafia: 'contispada' -> 'constipada', 'receiosa' -> 'receosa'. Ela fala 'psyllium Mounjarin' (ordem invertida da copy): a legenda segue a fala.",
+  "piii: 'inchada' medido pela energia (fim de 'muito' 14,26; /ʃ/ 14,38-14,52; fim 15,00; 'intestino' começa 15,03) = 14,28-15,02 s do bruto: mudosBruto + piii.wav (do lo-0612-3) volume 9 (lição 17/12); legenda 'inch@da'.",
+  "Headline e pote sem fundo entram por sobreposição com alfa DEPOIS do render (PNG transparente com emoji colorido; mesmo headline.png do lo-0612-3 e pote do fe-0711-ad06): out/li-0712-06-sobrepor.py, base out/li-0712-06-final-base.mp4. Headline com centro y 1500 (o centro exato cai na boca); no CTA encolhe e vai para a direita da seta. Pote no canto de cima à direita (caixa 770,60 270x430), acima da cabeça (topo da cabeça ~660 px); ela não aponta para nenhum lado nesses trechos (as duas mãos para cima, out/li-0712-06-aponta.jpg).",
+  "'Ahn, ahn, ahn, ahn!' da copy: gravado como 'eu não.' + 5 risadas; o resto da copy gravado (ela troca 'Essa aqui vai ser' por 'Essa vai ser ... nas viagens de férias' e 'que é cápsula' por 'que é em cápsula')."
+ ],
+ "_pendenciasUsuario": []
+}
