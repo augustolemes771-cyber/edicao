@@ -64,7 +64,8 @@
   "'Ahn, ahn, ahn, ahn!' da copy: gravado como 'eu não.' + 5 risadas; o resto da copy gravado (ela troca 'Essa aqui vai ser' por 'Essa vai ser ... nas viagens de férias' e 'que é cápsula' por 'que é em cápsula').",
   "manter: risadas do gancho (3,9-5,12; o montar-ads as tomava por regravação 'Ahn, ahn,' e cortava) e bordas de corte medidas pela energia (blocos de 20 ms; fins de palavra a -23/-31 dB que o corte de pausas comia): fim de 'baiacu,' (1,9-2,2) e 'baiacu.' (13,3-13,6), fim de 'beliscar' (16,95-17,14), fim de 'filha.' (24,4-24,64), 'de' de 'viagens de fim de ano' (48,75-48,97), 'V' de 'Vai ser' (55,18-55,3).",
   "semRegravacao: true: a única 'regravação' que o montar-ads achava eram as risadas 'Ahn, ahn,' (repetição proposital da copy); o ads-literal não acusou nenhuma tomada errada neste vídeo.",
-  "manter 0,15-0,3: o 'Eu' do começo ataca em 0,23 s do bruto e o vídeo começava em 0,25 (2º portão: aviso início 0,00 s; energia do final mostrava a fala já no 1º quadro)."
+  "manter 0,15-0,3: o 'Eu' do começo ataca em 0,23 s do bruto e o vídeo começava em 0,25 (2º portão: aviso início 0,00 s; energia do final mostrava a fala já no 1º quadro).",
+  "ALARME FALSO do portão (REPROVA legenda-sincronia 2,8-5,9 s, 'EU NÃO NÃO SEI SE', até 1,2 s): o Whisper do portão não ouve as 5 risadas 'ahn' (3,43-4,40 s do final) e puxa 'não sei se você' para cima delas. Prova no FINAL: whisper-janela out/li-0712-06-final.mp4 3,3-4,45 -> 'Ah, ah, ah, ah, ah, ah' (3,38-4,42); janela 4,5-6,3 -> 'Não 4,57 sei 4,69 se 4,83 você 4,92' = legenda 'NÃO' em 4,6 s. No bruto: janela 3,9-5,3 só 'ah'; janela 5,34 começa em 'Não 5,39'. Mesmo caso das lições 12/12 (v0712-ad05/ad06). Fora desse trecho a legenda bate com os ataques medidos pela energia ('toda' 41,18 s, 'estômago' /s/ 27,88 s do bruto); o rev do portão fica 0,3-0,5 s adiantado no vídeo inteiro."
  ],
  "_pendenciasUsuario": [],
  "semRegravacao": true

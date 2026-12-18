@@ -3,8 +3,30 @@
  "_copy": "Só fica nesse vídeo se lá embaixo está seco igual um deserto do Saara, se não passa! Se você tá assim assim ou assim Você precisa saber da polêmica que a indústria prefere esconder. Esse composto tá explodindo na gringa, mas aqui no Brasil quase ninguém fala sobre ele. Olha só essas 4 coisas que aconteceram com a mãe da minha amiga depois que ela começou a usar. Primeiro, seu corpo começou a responder diferente, tipo se a imunidade tivesse subido de nível. Segundo, os sintomas da menopausa e da TPM começaram a diminuir. Aquele ressecamento que ninguém fala, foi ficando pra trás. Os fogachos que surgem do nada, de madrugada, no trabalho, no carro? Foram amenizando. Terceiro, a lubrificação íntima voltou a fluir naturalmente, a pele passou a hidratar de dentro pra fora e até o humor foi estabilizando. Sabe aquela irritação sem motivo, aquele nervoso do nada? Foi diminuindo. E quarto, que é o último mas não menos importante: o óleo de prímula e o óleo de borragem são riquíssimos em GLA, um tipo de ômega que atua como um apoio natural pro corpo. E ainda tem o óleo de linhaça com ômega-3 vegetal e a vitamina E, que ajuda a proteger suas células contra os radicais livres. Ou seja, um apoio da cabeça aos pés. Eu sei que parece bom demais pra ser verdade, mas é isso que o Composto Meno entrega: mais leveza no dia a dia, sem ter que gastar rios de dinheiro com tratamentos complicados. Só pra pensar: você já ouviu falar nele? Olha só, se você fosse comprar cada ativo separado, óleo de prímula, linhaça, ômega 3 e borragem, ia sair bem mais caro que R$150. Eu não pago isso nunca. Eu sempre compro aqui no TikTok Shop, na loja oficial. Já são milhares de avaliações 5 estrelas de pessoas que usaram e aprovaram, inclusive eu. E atenção, só quem ficou até o final do vídeo vai aproveitar uma super campanha de desconto. É só apertar o link aqui abaixo, ó, que vai aparecer aqui embaixo. Se aparecer para você, hein, porque o estoque acaba super rápido.",
  "_produtoFisico": true,
  "_musica": "Espresso - Sabrina Carpenter",
- "_avisos": [],
- "_pendenciasUsuario": [],
+ "_avisos": [
+  "Transcrição: o Whisper do bruto adiantava 0,3-2 s no vídeo inteiro (rabo das pausas longas do gancho): encaixada palavra a palavra por alinhamento forçado MMS_FA antes do 1º montar (out/ma-1012-ad01-alinhar.py + out/ma-1012-ad01-aplicar-alinhado.py, receita la-1012-ad04); originais em transcricao-orig.json e transcricao-antes-encaixe.json; nenhuma palavra apagada.",
+  "Produto: ela NÃO mostra o produto em nenhum momento (folha do bruto a cada 3 s, out/ma-1012-ad01-folha.jpg): B-roll do produto em tela dividida (modo topo) na 1ª menção e do CTA até o fim (regra 4).",
+  "Produto físico (regra 13): sem música no vídeo; roteiro e ref não pedem música: _musica = 'Espresso - Sabrina Carpenter' (em alta, a mesma dos outros ADs desse roteiro no lote 10/12: la-1012-ad02/ad04), só o nome vai no arquivo.",
+  "Fotos/telas do gancho (regra de 18/12): cada item entra no trecho do seu 'assim' (fala que ilustra) e sai no último quadro desse trecho, quando entra o próximo (nenhum quadro com dois itens; 'ate' = fim do trecho - 1/60 s); o último sai antes de 'você precisa'. Pausas mudas entre os 'assim' cortadas pelo silêncio; só 0,25 s de cada pausa em que ela ainda aponta ficou (manter), para cada item ficar ~0,8 s no final (o '1 s'/'3 s' do roteiro é teto).",
+  "Bordas de corte medidas pela energia (scratchpad bordas.py: blocos de 10 ms, 80-400/150-1500 Hz e >4,5 kHz; lições 12/12-14/12): manter no /s/ inicial de 'Só' (o 1º trecho começava depois do /s/) e em cada borda com voz/sibilante colada (lista em manter). Relatório das bordas em out/ma-1012-ad01-bordas.txt.",
+  "Gancho falado gravado ('Só fica nesse vídeo se lá embaixo está igual um deserto do Saara. Se não, você passa.'; sem a palavra 'seco'): headline (mesma headline.png 1 linha de la/fe-1012-ad01) de 0 até o fim de 'você passa' (6,38 s do bruto).",
+  "Telas divididas: clipes de cima das 3 refs (recortes já usados em la/fe-1012-ad01, mudos de propósito: mudoOk) nos 3 'assim' em que ela aponta pra cima (quadros 4/s: dedo erguido 7,25-14 s), um emendado no outro: split1 8,5-9,40 / split2 11,35-12,33 / split3 13,62-14,76 (bruto).",
+  "Tomada errada cortada: 'É só apretar de novo.' (145,17-147,31 s; ela erra 'apertar' e diz 'de novo') -> fica 'É só apertar o link aqui embaixo...' (148,22 s). cortar [145,10-148,18].",
+  "Grafia (Whisper): 'prima' -> 'prímula' (75,2 s); 'composto meno' -> 'Composto Meno'; 'E é passado uns 150 reais' -> 'ia passar de uns 150 reais' (whisper-janela 120,9-125,0: 'ia passar de uns 150 reais', tempos 123,28/123,54/123,78); 'Só para para pensar' -> 'Só para pra pensar' (fala corrida, sem pausa, mantida como em fe-1012-ad01).",
+  "Falas a mais da criadora mantidas (não são tomada): 'É, eu sei', 'né?', 'Então, olha só', 'esse aí, ó', 'Inclusive, euzinha', 'E atenção, tá?', 'Então, você aproveita.' (fim).",
+  "REPETIÇÕES SUSPEITAS do ads-literal (29,4-33,1 'começou a usar. Primeiro, seu corpo começou a'; 74,2-84,8 'o óleo de ... o óleo de') são da copy: mantidas.",
+  "Portão (1º render): aviso legenda-sincronia 74,1-77,6 s do final ('PÉS É EU SEI PARECE', até 0,8 s) é do Whisper do rev, que põe 'É, eu sei' 0,3-0,7 s cedo. Energia do final: 'aos' 73,80 (leg. 73,87), 'pés' 74,16 (leg. 74,15), 'É' 74,68 (leg. 74,76), 'eu' 75,40 (leg. 75,45), /s/ de 'sei' 75,62 (leg. 75,72). No bruto: pausa 97,0-97,43 entre 'É' e 'eu sei' (silencios.json), /s/ de 'sei' 97,68-97,80 = alinhamento."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "copy-nao-gravada",
+   "pediu": "Gancho: 'Só fica nesse vídeo se lá embaixo está seco igual um deserto do Saara'",
+   "temos": "Ela falou 'se lá embaixo está igual um deserto do Saara' (sem 'seco')",
+   "fez": "Mantido como gravado; a headline na tela diz 'Só f!ca se tá um d3sert0 do SAARA la em baixo!'",
+   "pergunta": "Pode ficar sem a palavra 'seco'? [manter assim] [pedir regravação do gancho]",
+   "bloqueia": false
+  }
+ ],
  "estiloLegenda": "pop",
  "cortar": [
   [
