@@ -10,7 +10,8 @@
   "Mostra o produto o vídeo inteiro (copos na mão/bancada, sem rosto): sem B-roll. Legenda vermelho padrão em y 620 (sem rosto no quadro). Seta do CTA até o fim. 1,1x.",
   "Transcrição realinhada por alinhamento forçado MMS_FA (out/le-1412-ad09-alinhar.py <p>); Whisper original em transcricao-whisper.json, nenhuma palavra apagada.",
   "Pausas refeitas sem quadro de voz (out/<p>-pausas.py; silencios-adiantar.json guardado), regra de 12/12 da Letícia.",
-  "Fala fora da copy mantida (legenda segue a fala): 'esse é o famoso copo canelado', 'o meu jogo vem com 6', 'é bem grosso', 'amigas'. Sem tomada errada (ads-literal: 0 repetições, 0 engolidas)."
+  "Fala fora da copy mantida (legenda segue a fala): 'esse é o famoso copo canelado', 'o meu jogo vem com 6', 'é bem grosso', 'amigas'. Sem tomada errada (ads-literal: 0 repetições, 0 engolidas).",
+  "Bordas medidas em blocos de 10-20 ms (out/le-1412-ad09-bordas.py le-1412-ad10 e -detalhe.py): os pedaços cortados com energia (6,38; 11,86-12,15; 17,38-17,70; 21,08-21,36; 23,34-23,56; 28,30-28,45; 38,22-38,44) são respiração/estalo sem periodicidade (grave < -47 dB, per < 0,3); nenhum fim/início de palavra comido; nenhum manter necessário."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",

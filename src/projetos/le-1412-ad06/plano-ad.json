@@ -1,0 +1,32 @@
+{
+ "_roteiro": "Letícia: 14/12 AD 06 - Copos de vidro canelados, tirando da caixa/da gaveta (roteiro entrada/lote1412/rot/le2.md, seção 14/12 AD 06). Mostra o produto o vídeo inteiro (sem B-roll). Headline 'Pra quem tá procurando copos bons, chiquíssimos e baratos 😍✨' exatamente no formato da ref @ocasalcavalcante 7649792892789067026 (2 linhas, texto branco fino com sombra, sem tarja, no alto, emojis no fim), durante o gancho. Seta para o carrinho laranja do CTA até o fim. 1,1x.",
+ "_copy": "Se você tá procurando copos bons, bonitos e baratos, amiga, você precisa conhecer essa loja. Olha aqui os copos canelados, lindos, de 450 ml. É muito copo. Eles são super resistentes, olha que vidro bem grosso. Sabe aqueles vidros que aguentam uma pancadinha lavando? Ele é bem firme mesmo. Eles vêm super bem embalados, olha aqui no plástico bolha, pra não quebrar no transporte. Eu vi vendendo em loja de decoração por quase cento e cinquenta reais o jogo com seis. Aqui no TikTok, nem cinquenta. Eu vou deixar a loja oficial aí no carrinho laranja pra você garantir o seu.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "_avisos": [
+  "Ficha errada: o lote casou a seção [2]/[6]/[3] do roteiro Rejuvex (entrada/lote1812/rot/le.md, casamento 0,03-0,04). A fala é dos copos canelados: roteiro certo = entrada/lote1412/rot/le2.md, seção '14/12 - Copos de vidro canelados' (procurado pela fala 'copos canelados' em todos os roteiros). É AD (produto físico), não SUP.",
+  "Produto físico (regra 13): nenhuma música no vídeo; roteiro e ref não pedem música (as refs têm só 'original sound' com a voz da criadora); _musica = 'Espresso - Sabrina Carpenter' (a mesma dos outros ADs de produto físico dos lotes), só no nome do arquivo.",
+  "Vídeo todo em voz sobre os copos (sem rosto): o produto aparece o tempo todo, sem B-roll. rosto.json com detecções falsas (mão/copo como queixo) zerado (rosto-orig.json guardado); legenda vermelho padrão fixa em y 1250 (os copos ocupam o meio e o pé da tela; a headline fica no meio-alto no gancho).",
+  "Transcrição realinhada por alinhamento forçado MMS_FA (out/le-1412-ad04-alinhar.py <p>): o Whisper do bruto estava adiantado ~0,3-0,5 s no vídeo inteiro (e atrasado até 1 s no CTA do ad05, conferido com whisper-janela). Original em transcricao-orig.json, nenhuma palavra apagada.",
+  "Pausas refeitas sem quadro de voz (out/le-1412-ad04-pausas.py <p>, receita le-1212-ad04/le-1312-ad10; silencios-adiantar.json guardado): a Letícia termina as palavras baixo.",
+  "Headline desenhada por out/le-1412-ad04-sobrepor.py por cima de out/<p>-final-base.mp4 (o montar-ads não tem o estilo da ref): por isso 'headline' fica fora do plano.",
+  "Duração: o roteiro pede 32-46 s; a fala gravada (~43 s) sem pausas e a 1,1x fica dentro.",
+  "Copy não gravada pequena: 'É muito copo.' e 'olha aqui' (plástico bolha); ela gravou 'pra não correr risco de quebrar' no lugar de 'pra não quebrar no transporte' e 'Pois é' a mais. Legenda segue a fala. Sem pedido de regravação (copy pequena, regra 11/12).",
+  "'Mesmos efeitos sonoros do criativo ref': as duas refs (@ocasalcavalcante 7649792892789067026 e @laissossai 7695491842686586130, baixadas em public/projetos/le-1412-ad06/) são voz contínua com o som do próprio vidro na gravação; whisper-janela ouve só a fala da criadora da ref, sem pausa com efeito. Não há efeito sonoro separável para copiar; nada foi acrescentado (e música nunca entra).",
+  "'450 ml': o MMS_FA deu confiança ~0 (número); tempos acertados pela energia: '450' 10,16-11,00 s, 'ml' 11,00-11,62 s (whisper-janela: 9,80-11,18 / 11,18-11,50)."
+ ],
+ "_pendenciasUsuario": [],
+ "_headlineRef": {
+  "linhas": [
+   "Pra quem tá procurando",
+   "copos bons, chiquíssimos e baratos 😍✨"
+  ],
+  "de": 0.0,
+  "ate": 7.66
+ },
+ "estiloLegenda": "vermelho",
+ "legendaY": 1250,
+ "seta": 39.07,
+ "cortar": [],
+ "manter": []
+}

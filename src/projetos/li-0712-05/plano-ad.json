@@ -1,0 +1,33 @@
+{
+ "_roteiro": "Lívia: 07/12 AD 05 - Super Fibras Soufit (mostra o pote Super Fibras do gancho ao fim: sem B-roll); headline 'P@nça de baiacu 🐡🐡🐡' / 'NUNCA MAIS' em 2 linhas, tipografia da captura (branca, contorno escuro, estilo TikTok), do início ao fim, logo abaixo da legenda (o centro exato cai na boca); piii em 'inchada' (legenda 'inch@da'); legenda padrão vermelho; seta do CTA até o fim.",
+ "_copy": "Copy: Eu não sei vocês, mas baiacu esse final de ano... Ahn, ahn, ahn, ahn! Não sei se você sofre disso também, amiga. Mas assim, eu até acordo com a barriguinha ok. Mas eu como uma coisa diferente, e aí já vira um baiacu. Eu fico muito inchada, principalmente com glúten. Então essa é a Super Fibras da Soufit, e ela é sem glúten, tá? Tem tudo quanto é tipo de fibra aqui dentro, minha filha. Tem psyllium, tem inulina e ainda vem com magnésio, L-glutamina e cúrcuma. Ela entra na minha rotina do dia a dia, e principalmente pra quem é constipado, ter a fibra do dia a dia faz toda a diferença. Então, meu amor, isso aqui, ó, nas viagens de fim de ano, como é prático, né, que você só mistura 1 dosador com água. Vai ser meu melhor amigo. E é difícil confiar nessas coisas da internet, então eu fiquei meio receosa quando eu peguei pra mim. Mas eles têm uma política de devolução que se você não tiver os resultados que você espera, enfim... Porque eles se garantem, entendeu? Você podia devolver. Mas óbvio que eu não quis devolver. Inclusive, eu tô aproveitando promoção que tá tendo agora pra repor o meu estoque daqui pro fim do ano, tá? E aproveita agora que ela tá com promoção, porque eu nunca vi por esse preço, sério. Essa aqui vai ser nossa melhor amiga nas viagens. Aperte no link abaixo e pegue o seu.",
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "produto": [],
+ "fotos": [],
+ "split": [],
+ "cortar": [],
+ "manter": [],
+ "mudosBruto": [
+  [
+   13.77,
+   14.38
+  ]
+ ],
+ "sons": [
+  {
+   "de": 13.77,
+   "arquivo": "public/projetos/li-0712-05/piii.wav",
+   "dur": 0.61,
+   "volume": 9.0
+  }
+ ],
+ "_avisos": [
+  "Sem tomada errada: a REPETIÇÃO SUSPEITA 0,06-4,43 ('Eu não sei vocês... Não sei se você sofre') é da copy.",
+  "Gancho: os 'Ahn, ahn, ahn, ahn!' da copy estão gravados (3,54-4,86 s, 5 risadas medidas pela energia); o Whisper tinha escrito 'eu...' e adiantado 'Não sei se você sofre' 1,3 s para cima das risadas. Texto trocado/inserido no transcricao.json (risadas marcadas _inserida) e tempos pela energia.",
+  "Transcrição inteira realinhada palavra a palavra (alinhamento forçado MMS_FA; Whisper estava ~0,35 s adiantado na mediana, até 1,3 s); original em transcricao-orig.json e transcricao-antes-alinhar.json; nada da copy apagado. 'Soul Fit.' -> 'Soufit.' (uma palavra), 'contispado' -> 'constipado', 'receiosa' -> 'receosa' (grafia).",
+  "piii: 'inchada' medido pela energia (fim de 'muito' 13,76; /ʃ/ 13,88-14,06; fim 14,36; silêncio até 14,50; 'principalmente' em 14,52) = 13,77-14,38 s do bruto: mudosBruto + piii.wav (do lo-0612-3) volume 9 (lição 17/12); na legenda 'inch@da'.",
+  "Headline entra por sobreposição com alfa DEPOIS do render (PNG transparente com emoji colorido, mesmo headline.png do lo-0612-3/v0712-ad06): out/li-0712-05-sobrepor.py, base out/li-0712-05-final-base.mp4. 'No centro do vídeo' (y 960) cai em cima da boca/queixo da Lívia (queixo 1070-1200 px): headline logo abaixo da legenda (centro y 1500); no CTA, com a seta (x 150-330, y 1430-1690), a headline encolhe e vai para a direita da seta."
+ ],
+ "_pendenciasUsuario": []
+}

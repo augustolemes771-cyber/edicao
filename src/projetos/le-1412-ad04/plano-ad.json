@@ -1,0 +1,29 @@
+{
+ "_roteiro": "Letícia: 14/12 AD 04 - Copos de vidro canelados, voz + takes (roteiro entrada/lote1412/rot/le2.md, seção 14/12 AD 04). Mostra o produto o vídeo inteiro (sem B-roll). Headline 'Quem deixou pra comprar agora se deu bem' = o próprio gancho, no formato da ref @laissossai 7697263927196978440 (texto branco serifado com sombra, sem tarja, centralizado sobre os copos, aparecendo letra a letra), durante a frase do gancho. Seta para o carrinho laranja do CTA até o fim. 1,1x.",
+ "_copy": "Quem deixou pra comprar agora se deu bem, porque o jogo de copos canelados baixou de novo. Eu tava querendo renovar meus copos, mas queria um conjunto bonito, resistente e que não custasse uma fortuna. Aí encontrei esse aqui e fiquei apaixonada. O kit vem com seis ou doze copos de vidro grosso, com esse detalhe todo canelado por fora, super chique, e por dentro são lisinhos, então é bem fácil de lavar. Sabe o que eu mais gostei? É aquele copo bonito que eu não tenho dó de usar todos os dias, porque o vidro é resistente e não quebra fácil. Agora, o custo-benefício me ganhou de vez: cada copo sai por menos de dez reais. Então dá pra deixar a mesa muito mais elegante gastando pouco. Você também tá querendo renovar seus copos? Clica no carrinho laranja aqui em cima da legenda e já garante o seu kit na oferta, antes que acabe.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "_avisos": [
+  "Ficha errada: o lote casou a seção [2]/[6]/[3] do roteiro Rejuvex (entrada/lote1812/rot/le.md, casamento 0,03-0,04). A fala é dos copos canelados: roteiro certo = entrada/lote1412/rot/le2.md, seção '14/12 - Copos de vidro canelados' (procurado pela fala 'copos canelados' em todos os roteiros). É AD (produto físico), não SUP.",
+  "Produto físico (regra 13): nenhuma música no vídeo; roteiro e ref não pedem música (as refs têm só 'original sound' com a voz da criadora); _musica = 'Espresso - Sabrina Carpenter' (a mesma dos outros ADs de produto físico dos lotes), só no nome do arquivo.",
+  "Vídeo todo em voz sobre os copos (sem rosto): o produto aparece o tempo todo, sem B-roll. rosto.json com detecções falsas (mão/copo como queixo) zerado (rosto-orig.json guardado); legenda vermelho padrão fixa em y 1250 (os copos ocupam o meio e o pé da tela; a headline fica no meio-alto no gancho).",
+  "Transcrição realinhada por alinhamento forçado MMS_FA (out/le-1412-ad04-alinhar.py <p>): o Whisper do bruto estava adiantado ~0,3-0,5 s no vídeo inteiro (e atrasado até 1 s no CTA do ad05, conferido com whisper-janela). Original em transcricao-orig.json, nenhuma palavra apagada.",
+  "Pausas refeitas sem quadro de voz (out/le-1412-ad04-pausas.py <p>, receita le-1212-ad04/le-1312-ad10; silencios-adiantar.json guardado): a Letícia termina as palavras baixo.",
+  "Headline desenhada por out/le-1412-ad04-sobrepor.py por cima de out/<p>-final-base.mp4 (o montar-ads não tem o estilo da ref): por isso 'headline' fica fora do plano.",
+  "Duração: o roteiro pede ~33 s (instrução para a criadora); ela gravou ~70 s de fala. Roteiro à risca: só pausas saem, nenhuma frase gravada da copy foi cortada."
+ ],
+ "_pendenciasUsuario": [],
+ "_headlineRef": {
+  "linhas": [
+   "Quem deixou pra comprar",
+   "agora se deu bem"
+  ],
+  "de": 0.0,
+  "ate": 9.7
+ },
+ "estiloLegenda": "vermelho",
+ "legendaY": 1250,
+ "seta": 67.42,
+ "cortar": [],
+ "manter": []
+}

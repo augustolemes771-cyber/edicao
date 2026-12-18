@@ -19,9 +19,31 @@
     "Efeitos sonoros do criativo ref: medi as duas refs separando voz e fundo (demucs, out/le-1412-ad07-ref/): sem música e sem efeito sonoro adicionado; os únicos sons fora da voz são batidas de caixa, toque no vidro e plástico bolha gravados ao vivo (0,07-0,5 s, -27 a -34 dB). A gravação da Letícia já tem os sons do próprio manuseio; nada a acrescentar (regra 13: nunca música).",
     "Seta laranja do CTA ('Eu vou deixar a loja oficial aí no carrinho laranja') até o fim (padrão do montar-ads).",
     "Fala a mais da criadora mantida (não é tomada errada): 'Chegou aqui agora na minha casa' (28,2-29,8 s) e 'Esse é o famoso copo canelado' veio da copy do AD 06/08 (está na copy do AD 07 também). Sem tomada repetida (REPETIÇÃO SUSPEITA 6,6-15,7 = os dois 'Olha aqui' de frases diferentes da copy).",
-    "Música: o roteiro e a ref não pedem música (som original da ref = voz); _musica = só o nome para o arquivo (regra 13), escolhida a mesma dos outros físicos da Letícia."
+    "Música: o roteiro e a ref não pedem música (som original da ref = voz); _musica = só o nome para o arquivo (regra 13), escolhida a mesma dos outros físicos da Letícia.",
+    "manter (lições 12/12 e 14/12, Letícia termina as palavras baixo; medido em out/le-1412-ad07-buracos.py, -hf.py, -voz.py): /s/ final de 'canelados' 8,26-8,50 e 'lindos' 9,36-9,55 e 'resistentes' 14,79-14,96 (o corte comia 0,1 s de cada); /s/ inicial de 'Sabe' 17,70-17,78; ataque vozeado de 'Eu' 30,26-30,34. Os demais pedaços cortados medidos são respiração/manuseio (sem periodicidade de voz)."
   ],
   "_pendenciasUsuario": [],
   "cortar": [],
-  "manter": []
+  "manter": [
+    [
+      8.3,
+      8.56
+    ],
+    [
+      9.4,
+      9.62
+    ],
+    [
+      14.74,
+      15.0
+    ],
+    [
+      17.58,
+      17.8
+    ],
+    [
+      30.22,
+      30.4
+    ]
+  ]
 }

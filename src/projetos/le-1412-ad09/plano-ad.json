@@ -10,8 +10,9 @@
   "Mostra o produto o vídeo inteiro (copos na mão/bancada, sem rosto): sem B-roll. Legenda vermelho padrão em y 620 (sem rosto no quadro). Seta do CTA até o fim. 1,1x.",
   "Transcrição realinhada por alinhamento forçado MMS_FA (out/le-1412-ad09-alinhar.py <p>); Whisper original em transcricao-whisper.json, nenhuma palavra apagada.",
   "Pausas refeitas sem quadro de voz (out/<p>-pausas.py; silencios-adiantar.json guardado), regra de 12/12 da Letícia.",
-  "Tomada errada cortada: 'Sabe aqueles vidros que aguentam apagar... Errei.' (20,12-23,6 s do bruto; o Whisper tinha engolido essa tomada numa cópia só; palavras inseridas com _inserida e alinhadas; energia: voz 20,1-22,0 e 22,6-23,6, silêncio 23,6-25,9, recomeço 25,9). cortar [20,12, 25,86]; fica a última tomada.",
-  "Fala fora da copy mantida (legenda segue a fala): 'esse é o famoso copo canelado', 'aqui tem somente 3, mas são 6', 'firme', 'amigas'. Não são tomada errada."
+  "Tomada errada cortada: 'Sabe aqueles vidros que aguentam apagar... Errei.' (20,12-23,6 s do bruto; o Whisper tinha engolido essa tomada numa cópia só; palavras inseridas com _inserida e alinhadas; energia: voz 20,1-22,0 e 22,6-23,6, silêncio 23,6-25,9, recomeço 25,9). cortar [20,12, 25,74] (o /s/ de 'Sabe' começa em 25,80); fica a última tomada.",
+  "Fala fora da copy mantida (legenda segue a fala): 'esse é o famoso copo canelado', 'aqui tem somente 3, mas são 6', 'firme', 'amigas'. Não são tomada errada.",
+  "Bordas medidas em blocos de 10-20 ms (out/le-1412-ad09-bordas.py e -detalhe.py): manter [4,36, 4,48] (/s/ final de 'amigas' até 4,46), [9,13, 9,20] (/s/ de 'canelados'), [25,74, 25,86] (/s/ de 'Sabe' em 25,80). Os outros pedaços cortados são respiração/estalo sem periodicidade (grave < -60 dB)."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
@@ -19,8 +20,21 @@
  "cortar": [
   [
    20.12,
-   25.86
+   25.74
   ]
  ],
- "manter": []
+ "manter": [
+  [
+   4.36,
+   4.48
+  ],
+  [
+   9.13,
+   9.2
+  ],
+  [
+   25.74,
+   25.86
+  ]
+ ]
 }

@@ -18,12 +18,14 @@
   "Transcrição: o Whisper do bruto estava adiantado ~0,3-0,4 s (mediana) no vídeo inteiro (ex.: ad04 'muita' 5,90 no Whisper, ataque do /m/ em ~6,46 pela energia). Encaixe palavra a palavra por alinhamento forçado MMS_FA (out/mc-0512-ad06-alinhar.py + out/mc-0512-ad06-aplicar-alinhado.py, base transcricao-antes-encaixe.json; original em transcricao-orig.json, nada apagado).",
   "Selo BIGVU do app de gravação coberto por retângulo preto (drawbox x=925 y=1785 155x135) no vídeo inteiro, aplicado no out/mc-0512-ad06-sobrepor.py (regra 17/12).",
   "Produto sem fundo (PNG com alfa) entra por sobreposição depois do render do montar-ads (o montar-ads achata PNG transparente; regra 04/12): render em out/mc-0512-ad06-final-base.mp4 -> out/mc-0512-ad06-sobrepor.py -> out/mc-0512-ad06-final.mp4.",
-  "Música: nenhuma (regra 13). Produto físico: _musica vazio, a música entra na plataforma (mesma decisão de mc-1312-ad02)."
+  "Música: nenhuma (regra 13). Produto físico: _musica vazio, a música entra na plataforma (mesma decisão de mc-1312-ad02).",
+  "seta em 84,85 s do bruto (início de 'É só você apertar aqui o link abaixo'): sem o campo o montar punha a seta em 78,45 ('E eu comprei a primeira...'), que não é o CTA."
  ],
  "_copy": "Sabe essas propagandas de TikTok Shop que aparecem toda hora? Pois é, aí você fala, nossa, deve ser mó golpe, porque toda hora alguém posta e isso não deve ser bom pro intestino, nem bom de engolir, nem bom de nada. Paguei minha língua, comprei essa CREATINA 3 EM 1 da Soufit e acabei com o pote e pedi outro porque eu gostei. Eu sempre fui a falsa magra, a tabarreta das minhas amigas, e queria ver meu corpo ganhando forma. Simplesmente estou fazendo a minha rotina de todo dia, que eu faço todo dia de manhã. Eu coloco 2 scoops da CREATINA 3 EM 1 em 200ml de água gelada, que é creatina monohidratada com GABA e L-teanina, e lá na gringa já é febre. E como eu não posso acordar e já tomar o café, que é esse meu cafezinho, eu tomo primeiro a minha creatina e depois eu tomo o café. Ela não tem cafeína, então ajuda no foco sem me deixar acelerada. E tava na promoção, eu comprei por uma fração do preço. Não sei se ainda tá nessa promoção. Só apertar aqui no link abaixo e pegar o seu.",
  "_produtoFisico": true,
  "_musica": "",
  "estiloLegenda": "vermelho",
  "split": [],
- "_pendenciasUsuario": []
+ "_pendenciasUsuario": [],
+ "seta": 84.85
 }
