@@ -8,7 +8,11 @@
   "Piii medido pela energia (150-1500 Hz e >4,5 kHz, blocos de 20 ms), mudo começando ~0,05 s antes do ataque: inchaço 13,65-14,27 (ataque 'in' 13,70; /k/ de 'que' 14,32), gordura 31,74-32,27, inflamado 38,74-39,58, desinflamou 75,27-76,38. piii.wav próprio de 1,4 s (1 kHz), mais longo que o maior mudo.",
   "Volume do piii medido no final: com volume 1,0 saiu -26 dB (RMS 50 ms) x fala mediana -19 dB; volume 2,0 para ficar no nível da fala.",
   "rosto.json: o queixo em 5,25 s do bruto (1919, mão tomada por queixo) jogava a legenda para pos(540,1700); trocado pela mediana dos vizinhos (original em rosto-orig.json).",
-  "Regravação cortada pelo montar-ads: 'Ó,' (52,31-53,31 s do bruto), interjeição fora da copy antes de 'o NAC da Always Fit'; nada da copy sai."
+  "Regravação cortada pelo montar-ads: 'Ó,' (52,31-53,31 s do bruto), interjeição fora da copy antes de 'o NAC da Always Fit'; nada da copy sai.",
+  "Portão: REPROVA transcricao-editada FALSA (regra 14/12: palavra bipada sempre dá): 'inchaço', 'gordura', 'inflamado', 'desinflamou' só trocaram de grafia para a legenda censurada (inch@ço, gord@ra, infl@mado, desinfl@mou); 'aproveita' é o 2º 'Aproveita!' alucinado no silêncio final (136,46-138,00 do bruto). Nenhuma palavra falada saiu.",
+  "Portão: aviso legenda-sincronia 50,0-53,6 s do final ('CORPO ELE MELHOROU MUITO A') = Whisper do rev põe 'Melhorou' em 51,36 DENTRO do bipe (piii 50,95-51,95 pelo tom de 1 kHz); energia do final: fala volta em 52,10 (legenda MELHOROU 52,06); whisper-janela do final 51,97-53,5 ouve 'melhorou' em 52,10. Legenda certa, rev adiantado ~0,5 s.",
+  "Portão: aviso legenda-relampago 'QUE É O' 0,22 s (60,6 s do final) = a fala é rápida mesmo (88,29-88,53 do bruto, energia); grupo de 3 palavras do padrão, sem pontuação para regrupar.",
+  "Bipes conferidos no final por whisper-janela antes/depois de cada piii: nenhum pedaço das palavras mutadas audível ('aquele'|piii|'que não sai', 'mal'|piii|'abdominal', 'baixo porque um corpo'|piii|'ele fica', 'corpo, ele'|piii|'melhorou')."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
