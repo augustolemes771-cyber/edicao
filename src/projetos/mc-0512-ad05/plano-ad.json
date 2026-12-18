@@ -1,0 +1,29 @@
+{
+ "_roteiro": "Maria Clara: 05/12 AD 05 - Mounjarin Psyllium. Não mostra o produto (nenhum pote nos quadros; em 'comprei esse aqui, ó' aponta com o indicador do lado ESQUERDO do quadro): B-roll do pote SEM FUNDO à ESQUERDA (lado do dedo) de 'comprei esse aqui, ó. Ele é um Mounjarin' até o início de 'Eu acabei com um pote' e do CTA 'Só você apertar aqui no link' ao fim; headline '💫 PAGUEI MINHA LÍNGUA 💫' em 1 linha ACIMA DA CABEÇA, do início ao fim, branca com contorno fino como a ref ssstik.io_1796325227012 (sobreposta com alfa); legenda vermelha padrão; seta do CTA até o fim; sem música.",
+ "produto": [],
+ "fotos": [],
+ "cortar": [],
+ "manter": [
+  [
+   61.8,
+   62.48
+  ]
+ ],
+ "_avisos": [
+  "Repetições do ads-literal 3,5-10,2 ('toda hora ... toda hora'), 11,3-13,0 ('nem bom de ... nem bom') e 25,1-27,3 ('todos os dias ... todos os dias') são da copy: uma tomada só, nada cortado.",
+  "manter [61,80, 62,48]: o 'seu' final (/s/ 61,80-61,96, 'eu' até 62,14) fica inteiro até o fim do bruto (62,49).",
+  "'maior golpe': whisper-janela 5,4-7,4 ouve 'maior' (copy 'mó'); legenda segue a fala.",
+  "Ângulo: o roteiro pede gravar de baixo para cima como a ref; ela gravou de baixo (celular abaixo do rosto), como pedido.",
+  "Headline 'acima da cabeça da creator': centro em y ~330 (topo da cabeça dela em y ~420-560 nos quadros), sobre o teto/parede, do início ao fim. Mesma headline.png gerada como em out/la-0512-ad05-sobrepor.py (Segoe UI Semibold 70 px, branca, contorno escuro fino, emoji colorido).",
+  "Transcrição: o Whisper do bruto estava adiantado ~0,3-0,4 s (mediana) no vídeo inteiro (ex.: ad04 'muita' 5,90 no Whisper, ataque do /m/ em ~6,46 pela energia). Encaixe palavra a palavra por alinhamento forçado MMS_FA (out/mc-0512-ad05-alinhar.py + out/mc-0512-ad05-aplicar-alinhado.py, base transcricao-antes-encaixe.json; original em transcricao-orig.json, nada apagado).",
+  "Selo BIGVU do app de gravação coberto por retângulo preto (drawbox x=925 y=1785 155x135) no vídeo inteiro, aplicado no out/mc-0512-ad05-sobrepor.py (regra 17/12).",
+  "Produto sem fundo (PNG com alfa) entra por sobreposição depois do render do montar-ads (o montar-ads achata PNG transparente; regra 04/12): render em out/mc-0512-ad05-final-base.mp4 -> out/mc-0512-ad05-sobrepor.py -> out/mc-0512-ad05-final.mp4.",
+  "Música: nenhuma (regra 13). Produto físico: _musica vazio, a música entra na plataforma (mesma decisão de mc-1312-ad02)."
+ ],
+ "_copy": "Sabe essas propagandas de TikTok Shop que aparecem toda hora?\u000b Pois é, aí você fala, nossa, deve ser mó golpe, porque toda hora alguém posta e isso não deve ser bom pro intestino, nem bom de engolir, nem bom de nada. Paguei minha língua, comprei esse MOUNJARIN e acabei com o pote e pedi outro porque eu gostei. Simplesmente estou fazendo a minha rotina de todo dia, que eu faço todo dia de manhã.\u000b Tomo as minhas cápsulas do MOUNJARIN, que é de psyllium, uma fibra de origem vegetal.\u000b E como eu não posso acordar e já tomar o café, que é esse meu cafezinho, então eu tomo primeiro o MOUNJARIN e depois eu tomo o café.\u000b E tava na promoção, eu comprei por uma fração do preço. Não sei se ainda tá nessa promoção.\u000b Só apertar aqui no link abaixo e pegar o seu.",
+ "_produtoFisico": true,
+ "_musica": "",
+ "estiloLegenda": "vermelho",
+ "split": [],
+ "_pendenciasUsuario": []
+}

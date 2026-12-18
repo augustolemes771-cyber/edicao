@@ -1,0 +1,29 @@
+{
+ "_roteiro": "Maria Clara: 05/12 AD 06 - Creatina 3 em 1 da Soufit. Não mostra o pote (só scoop e copo d'água; precedente fe-0512-ad06/la-0812-ad06): B-roll do pote SEM FUNDO no canto de cima à DIREITA (lado em que ela segura o scoop) de 'Quando eu comprei essa creatina aqui, 3 em 1 da Soufit' até o início de 'Gente, eu sempre fui' e do CTA 'É só você apertar aqui o link' ao fim; headline '💫 PAGUEI MINHA LÍNGUA 💫' em 1 linha ACIMA DA CABEÇA, do início ao fim (sobreposta com alfa); legenda vermelha padrão; seta do CTA até o fim; sem música.",
+ "produto": [],
+ "fotos": [],
+ "cortar": [
+  [
+   88.3,
+   94.78
+  ]
+ ],
+ "manter": [],
+ "_avisos": [
+  "Corte 88,30-94,78: depois do CTA ('E já pegar o seu', 'seu' termina 87,98 pela energia) ela pega o celular e fala fora da copy 'Tá, o que que eu fiz? Ah tá' (câmera virando para o teto em 93 s).",
+  "Repetições do ads-literal 3,2-9,7, 11,0-13,1, 38,5-40,3, 67,9-76,5 ('Detalhe ... E detalhe') e 77,0-84,9 ('promoção ... promoção') são da copy ou frases diferentes: uma tomada só, nada cortado.",
+  "'E eu acabo e eu pedi outro pote' (22,1-24,4): whisper-janela ouve 'acabou e eu pedi outro pote', uma leitura só (deslize dela), mantida.",
+  "32,5-35,5 s: ela anda até a bancada enquanto fala 'Mas nunca ganhava' (material dela), mantido.",
+  "Headline 'acima da cabeça': centro y ~290 (topo da cabeça em y ~360-520), do início ao fim.",
+  "Transcrição: o Whisper do bruto estava adiantado ~0,3-0,4 s (mediana) no vídeo inteiro (ex.: ad04 'muita' 5,90 no Whisper, ataque do /m/ em ~6,46 pela energia). Encaixe palavra a palavra por alinhamento forçado MMS_FA (out/mc-0512-ad06-alinhar.py + out/mc-0512-ad06-aplicar-alinhado.py, base transcricao-antes-encaixe.json; original em transcricao-orig.json, nada apagado).",
+  "Selo BIGVU do app de gravação coberto por retângulo preto (drawbox x=925 y=1785 155x135) no vídeo inteiro, aplicado no out/mc-0512-ad06-sobrepor.py (regra 17/12).",
+  "Produto sem fundo (PNG com alfa) entra por sobreposição depois do render do montar-ads (o montar-ads achata PNG transparente; regra 04/12): render em out/mc-0512-ad06-final-base.mp4 -> out/mc-0512-ad06-sobrepor.py -> out/mc-0512-ad06-final.mp4.",
+  "Música: nenhuma (regra 13). Produto físico: _musica vazio, a música entra na plataforma (mesma decisão de mc-1312-ad02)."
+ ],
+ "_copy": "Sabe essas propagandas de TikTok Shop que aparecem toda hora? Pois é, aí você fala, nossa, deve ser mó golpe, porque toda hora alguém posta e isso não deve ser bom pro intestino, nem bom de engolir, nem bom de nada. Paguei minha língua, comprei essa CREATINA 3 EM 1 da Soufit e acabei com o pote e pedi outro porque eu gostei. Eu sempre fui a falsa magra, a tabarreta das minhas amigas, e queria ver meu corpo ganhando forma. Simplesmente estou fazendo a minha rotina de todo dia, que eu faço todo dia de manhã. Eu coloco 2 scoops da CREATINA 3 EM 1 em 200ml de água gelada, que é creatina monohidratada com GABA e L-teanina, e lá na gringa já é febre. E como eu não posso acordar e já tomar o café, que é esse meu cafezinho, eu tomo primeiro a minha creatina e depois eu tomo o café. Ela não tem cafeína, então ajuda no foco sem me deixar acelerada. E tava na promoção, eu comprei por uma fração do preço. Não sei se ainda tá nessa promoção. Só apertar aqui no link abaixo e pegar o seu.",
+ "_produtoFisico": true,
+ "_musica": "",
+ "estiloLegenda": "vermelho",
+ "split": [],
+ "_pendenciasUsuario": []
+}

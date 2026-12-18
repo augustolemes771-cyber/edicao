@@ -1,0 +1,22 @@
+{
+ "_roteiro": "Maria Clara: 05/12 AD 04 - Magnésio Active 7 da Revita Beauty (pasta/ficha diz Revita Complexo B; ela FALA Magnésio Active 7: regra 8). Não mostra o produto (só copo d'água; folha 1/6 s e 116-128 s): B-roll do pote SEM FUNDO no canto de cima à DIREITA (lado do gesto 'esse produto aqui', dedo da mão do lado direito do quadro) de 'Esse produto aqui, ele é o Magnésio Active 7' até o início de 'Então, ele tem o dimalato' e do CTA 'Então, eu já deixei o link' ao fim; legenda vermelha padrão (branca, borda preta, marcação vermelha = captura 2026-12-04 114837); seta do CTA até o fim; sem headline (a seção não tem); sem música.",
+ "produto": [],
+ "fotos": [],
+ "cortar": [],
+ "manter": [],
+ "_avisos": [
+  "Tomada única: REPETIÇÃO SUSPEITA 14,4-20,2 ('o problema não é tomar ... Só que o problema') e 121,2-128,8 ('esse produto aqui ... esse aqui, ele já é') são frases da copy; nada cortado.",
+  "Roupa: começa de regata rosa (dúvida, roupa normal) e veste a camisa branca enquanto fala 'Bom, muita gente toma magnésio' (6-14 s) = troca para o visual de especialista pedido no roteiro, gravada sem pausa; fica como gravado.",
+  "Fim: a copy termina em 'É só apertar, garantir o seu e começar a cuidar de você'; ela gravou até 'é porque você deu sorte, tá?' (copy-nao-gravada pequena, aviso).",
+  "Transcrição: o Whisper do bruto estava adiantado ~0,3-0,4 s (mediana) no vídeo inteiro (ex.: ad04 'muita' 5,90 no Whisper, ataque do /m/ em ~6,46 pela energia). Encaixe palavra a palavra por alinhamento forçado MMS_FA (out/mc-0512-ad04-alinhar.py + out/mc-0512-ad04-aplicar-alinhado.py, base transcricao-antes-encaixe.json; original em transcricao-orig.json, nada apagado).",
+  "Selo BIGVU do app de gravação coberto por retângulo preto (drawbox x=925 y=1785 155x135) no vídeo inteiro, aplicado no out/mc-0512-ad04-sobrepor.py (regra 17/12).",
+  "Produto sem fundo (PNG com alfa) entra por sobreposição depois do render do montar-ads (o montar-ads achata PNG transparente; regra 04/12): render em out/mc-0512-ad04-final-base.mp4 -> out/mc-0512-ad04-sobrepor.py -> out/mc-0512-ad04-final.mp4.",
+  "Música: nenhuma (regra 13). Produto físico: _musica vazio, a música entra na plataforma (mesma decisão de mc-1312-ad02)."
+ ],
+ "_copy": "Compro magnésio na farmácia, pago 15 reais, bem baratinho, será que é a mesma coisa? Bom, muita gente toma magnésio e fala que depois não vê efeito nenhum, e eu vou te explicar o porquê de uma forma bem direta. O que eu vejo é que o problema não é tomar. A pessoa até vai na boa intenção, mas o problema é o tipo de magnésio que ela escolhe. O magnésio, a gente sabe, é essencial pro nosso corpo. Ele auxilia no funcionamento dos músculos, do sistema nervoso, na produção de energia e na saúde dos ossos e dos dentes. Por isso ele é tão procurado por quem vive naquele cansaço, aquela fadiga, aquele corpo pesado, que chega no fim do dia sem pique pra nada. Só que o erro começa na forma do magnésio. Muitas dessas versões mais baratas trazem só o óxido de magnésio. E essa é uma forma que o nosso corpo costuma absorver pouco. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. Magnésio não é tudo igual. Existe o dimalato, o bisglicinato, o citrato, o taurato, o treonato, e cada um é uma forma diferente de levar magnésio pro nosso corpo. E é por isso que não dá pra escolher só pelo preço, sem olhar o que tem dentro do pote. Mas agora vem a parte prática. Em vez de sair comprando tudo separado, que sai caríssimo, e virar um porta-comprimidos ambulante tomando várias cápsulas o dia todo, esse produto aqui, o Magnésio Active 7 da Revita Beauty, me chamou muito a atenção. Esse aqui é um magnésio já completo. Ele tem o dimalato, o bisglicinato, o citrato, o taurato, o treonato, o quelato e o óxido.\u000b São 7 formas de magnésio numa fórmula só. Ou seja, você não precisa montar a fórmula sozinha. Já vem tudo junto, num pote só. Outra coisa que eu gosto nesse da Revita Beauty é que é prático, vem em cápsulas, são 60 no pote, e tem um ótimo custo-benefício, diferente de ficar montando um monte de potinho em casa. Já deixei o link aqui abaixo. Se ele estiver aparecendo pra você, deu sorte, viu? É só apertar, garantir o seu e começar a cuidar de você.",
+ "_produtoFisico": true,
+ "_musica": "",
+ "estiloLegenda": "vermelho",
+ "split": [],
+ "_pendenciasUsuario": []
+}
