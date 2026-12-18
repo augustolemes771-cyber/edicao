@@ -24,7 +24,8 @@
     "manter (lições 12/12 e 14/12; medido com out/le-1412-ad07-buracos.py/-hf.py/-voz.py): final surdo de 'link' (linki) 5,47-5,64; ataque /v/ de 'vidros' 19,88-19,94; ruído contínuo 34,38-34,57 entre 'decoração' e 'por' (o corte de 0,07 s caía no meio). Os demais pedaços cortados medidos são respiração/manuseio (sem periodicidade de voz).",
     "Legenda: estiloLegenda vermelho (padrão do lote, regra 2); sem rosto no vídeo, fica na altura padrão (y 1200), abaixo dos copos do meio e acima da seta.",
     "manter [30,85-31,12]: final 'te' (tchi surdo) de 'transporte' com sibilante 30,90-31,08; o corte começava em 30,98.",
-    "Legenda: transcrição do bruto realinhada palavra a palavra (MMS_FA, out/le-1412-ad08-alinhar.py, lição 12/12): o Whisper do bruto estava 0,3-1,0 s adiantado em quase todo o vídeo; conferido com whisper-janela no início de cada frase depois de pausa (diferença <= 0,1 s). Original em transcricao-orig.json e transcricao-antes-alinhar.json."
+    "Legenda: transcrição do bruto realinhada palavra a palavra (MMS_FA, out/le-1412-ad08-alinhar.py, lição 12/12): o Whisper do bruto estava 0,3-1,0 s adiantado em quase todo o vídeo; conferido com whisper-janela no início de cada frase depois de pausa (diferença <= 0,1 s). Original em transcricao-orig.json e transcricao-antes-alinhar.json.",
+    "Depois do alinhamento, conferido pela energia (out/le-1412-ad07-voz.py) e whisper-janela onde a legenda divergia > 0,3 s do Whisper do final: corrigidos à mão 'mundo' 4.18->3.97, 'pedindo' 4.58->4.52, 'nem' 39.55->39.36, 'tá' 40.43->40.30, 'amiga?' 40.53->40.44; nos demais pontos o Whisper do final é que estava errado (ex.: ad08 'por quase' 33,65/33,87 batem com a energia e com o whisper-janela)."
   ],
   "_pendenciasUsuario": [],
   "cortar": [],
