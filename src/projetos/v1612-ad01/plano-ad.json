@@ -1,0 +1,30 @@
+{
+ "_roteiro": "Vanessa: 16/12 AD 01 - Composto Meno (Always Fit) (MOSTRA o produto: frasco conta-gotas rosa do Composto Meno nas mãos de 'nesse suplemento aqui, ó' até o fim -> sem B-roll); duplas/2 personagens como a ref ssstik.io_1795281074632: um arquivo só com os 2 lados gravados (quem pergunta de blusa vinho, inclinada entrando pela DIREITA = voz do lado; quem responde de blazer verde sentada com a xícara de vidro, pinga gotas e diz o ativo) -> scripts/duplas-lado.py entrada/lote1812/v1612-ad01-duplas.json (recorte no lugar gravado +60 px para fora, sem espelho, escala 1.0, fundo 1,15x, quem responde na frente, saiEntra 0,35 s pela direita); gancho 0-28,42 s; corpo em tela cheia; seta até o fim; sem headline (o roteiro não pede)",
+ "_copy": "Copy: Eu acordo de madrugada suando, com calor no rosto, e não consigo mais dormir. Óleo de prímula. Se lá embaixo está seco igual um deserto do Saara. Óleo de borragem. Eu vivo com o corpo dolorido, as articulações doendo, sem disposição pra nada. Óleo de linhaça. Eu tô sem ânimo, sem vontade nem de namorar, e meu marido acha que eu não gosto mais dele. Vitamina E. O problema é que, pra conseguir todos esses ativos, eu ia ter que comprar cada um separado. Sai caríssimo, e eu ia virar um porta-frascos ambulante, tomando um monte de coisa o dia inteiro. E foi justamente por isso que eu pesquisei e descobri que existe um suplemento com esses quatro ativos, tudo num frasco só, em gotas. Mas antes de comprar o seu, você precisa verificar se a fórmula traz os óleos vegetais, que são fontes naturais de ácidos graxos essenciais, como o GLA da prímula e da borragem e o ômega-3 vegetal da linhaça, e a vitamina E, que é um antioxidante. E tudo isso eu encontrei nesse suplemento aqui. O Composto Meno. Olha só, ele traz óleo de prímula, óleo de borragem, óleo de linhaça e vitamina E, tudo juntos. Só não cometa o erro que eu cometi. Eu comprei e paguei o preço cheio, e ele acabou de entrar em promoção. Dá pra levar 1, 2 ou 3 frascos, e quem leva mais de um já deixa a rotina garantida por meses. Mas é uma oferta relâmpago e pode acabar a qualquer momento. Então, se o link ainda estiver aparecendo aqui embaixo pra você, significa que ainda restam algumas unidades em estoque. Mas elas não duram muito. Então corre.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "_avisos": [
+  "gancho montado com duplas-lado (bruto novo 108,17 s = gancho 28,42 s + corpo do original 83,15-162,83 s); transcrição: gancho = textos do duplas-gancho.json, corpo = Whisper do bruto original deslocado -54,73 s; tudo realinhado palavra a palavra por MMS_FA no bruto novo (out/v1612-ad01-alinhar.py + aplicar-alinhado.py)",
+  "a criadora falou 'Sairia caríssimo', 'pesquisei muito', 'tá?' em várias frases, 'Ele é o composto meno da Always Fit', 'um, dois, três frascos', 'disponíveis no estoque', 'não duram para sempre', 'Então corre, vai lá': legenda segue a fala (regra de 16/12)",
+  "marca: a pasta/título diz Always Fit e a copy diz Composto Meno; ela fala 'Composto Meno da Always Fit' e mostra o frasco: sem B-roll (regra 4)",
+  "_musica: o roteiro não pede música; nome padrão dos ADs da Vanessa só para o nome do arquivo; nenhuma música entra no vídeo (regra 13)"
+ ],
+ "_pendenciasUsuario": [],
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "manter": [
+  [
+   0,
+   28.5
+  ]
+ ],
+ "semRegravacao": true,
+ "cortar": [],
+ "produto": [],
+ "fotos": [],
+ "split": [],
+ "fundo": [],
+ "sons": [],
+ "headline": null,
+ "rostoY": 912
+}
