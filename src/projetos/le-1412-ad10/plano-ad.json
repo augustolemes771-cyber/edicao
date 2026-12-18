@@ -1,0 +1,20 @@
+{
+ "_roteiro": "Letícia: 14/12 AD 10 - Copos de vidro canelados (roteiro FISICO, entrada/lote1412/rot/le2.md, 14/12 AD 10 'tirando da caixa / da gaveta'; mostra: sem B-roll); headline 'Copo canelado baixou de preço 😍✨' no formato da ref @ocasalcavalcante no gancho; seta do CTA até o fim.",
+ "_copy": "Abaixou o preço do jogo de copos canelados aqui no TikTok Shop. Olha aqui os copos canelados, lindos, de 450 ml. É muito copo. Eles são super resistentes, olha que vidro bem grosso. Sabe aqueles vidros que aguentam uma pancadinha lavando? Ele é bem firme mesmo. Eles vêm super bem embalados, olha aqui no plástico bolha, pra não quebrar no transporte. Eu vi vendendo em loja de decoração por quase cento e cinquenta reais o jogo com seis. Aqui no TikTok, nem cinquenta. Eu vou deixar a loja oficial aí no carrinho laranja pra você garantir o seu.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "_avisos": [
+  "Roteiro casado pela fala: entrada/lote1412/rot/le2.md, seção '14/12 - Copos de vidro canelados' (produto físico). A ficha do lote1812 casou um roteiro errado (casamento 0,03): ignorada.",
+  "Ref de formato @ocasalcavalcante 7649792892789067026 baixada em public/projetos/le-1412-ad09/ref-7649792892789067026.mp4 (e a 2ª ref @laissossai 7695491842686586130). Headline da ref: texto BRANCO pequeno com sombra, 2 linhas centradas no topo (y ~250-300 em 1920), emoji no fim da 2ª linha, só nos primeiros ~3 s (lida a 4 fps). Reproduzida em PNG (emoji colorido não passa pelo montar-ads): render em -final-base.mp4 e sobreposição em out/<p>-sobrepor.py.",
+  "'Mesmos efeitos sonoros do criativo ref': a ref não tem efeito sonoro adicionado nem música (demucs: no_vocals a -60/-75 dB, só 10 transientes de 40-120 ms = vidro/plástico manuseado ao vivo, ex. 14,76 s, 44,30 s). Os sons naturais do vidro já estão gravados no bruto da criadora: nenhum som acrescentado. Regra 13: nenhuma música.",
+  "Mostra o produto o vídeo inteiro (copos na mão/bancada, sem rosto): sem B-roll. Legenda vermelho padrão em y 620 (sem rosto no quadro). Seta do CTA até o fim. 1,1x.",
+  "Transcrição realinhada por alinhamento forçado MMS_FA (out/le-1412-ad09-alinhar.py <p>); Whisper original em transcricao-whisper.json, nenhuma palavra apagada.",
+  "Pausas refeitas sem quadro de voz (out/<p>-pausas.py; silencios-adiantar.json guardado), regra de 12/12 da Letícia.",
+  "Fala fora da copy mantida (legenda segue a fala): 'esse é o famoso copo canelado', 'o meu jogo vem com 6', 'é bem grosso', 'amigas'. Sem tomada errada (ads-literal: 0 repetições, 0 engolidas)."
+ ],
+ "_pendenciasUsuario": [],
+ "estiloLegenda": "vermelho",
+ "legendaY": 620,
+ "cortar": [],
+ "manter": []
+}
