@@ -7,27 +7,59 @@
   "Whisper do bruto adiantado 0,3-1,0 s no vídeo inteiro ('Ele não é um remédio' 34,60 dentro da pausa 34,58-34,92; 'E como' 38,64 dentro da pausa 38,70-39,58; 'Aproveita' 90,88 dentro da pausa 90,95-91,33): transcrição encaixada por alinhamento forçado MMS_FA (out/ma-1812-ad01-alinhar.py + out/ma-1812-ad01-aplicar-alinhado.py, receita lo-1712-4); Whisper original em transcricao-orig.json, antes do encaixe em transcricao-antes-encaixe.json; nenhuma palavra apagada.",
   "Grafia (Whisper): 'múcleo' -> 'muco'. Falas a mais da criadora mantidas (naturais, não são tomada): 'seguintes', 'nossa gente', 'sabe?', 'Então, ó', 'ó', 'Você não pode perder', 'viu?'.",
   "Piii medido pela energia (out/ma-1812-ad01-perfil.py, blocos de 20 ms 150-4000 Hz + razão >4,5 kHz): 'inflamado' depois do /p/ de 'corpo' (oclusão 23,04-23,06, 'o' até ~23,14, /f/ 23,18) até 24,02, /d/ de 'derruba' 24,14 -> mudo 23,12-24,06; 'desinflamou' /dʒ/ 51,16 até 51,90 (silêncio 51,92-52,06) -> mudo 51,11-51,94. piii-longo.wav (seno 1 kHz, 1,3 s, de lo-1712-4) mais longo que os mudos.",
-  "Produto: ela não segura o NAC em nenhum momento (só caneta e caderno): B-roll nac-cheia.jpg (nac-nacaoverde.png em 1080x1920, de lo-1712-4) em TELA CHEIA ('sem tela dividida') de 'é esse aqui' (30,45) até o fim de 'Verde' (34,70; a pausa seguinte é cortada). O portão acusa 'congelado' falso em B-roll de tela cheia (só desconta modo topo)."
+  "Produto: ela não segura o NAC em nenhum momento (só caneta e caderno): B-roll nac-nacaoverde-cheia.jpg (nac-nacaoverde.png em 1080x1920, de lo-1712-4) em TELA CHEIA ('sem tela dividida') de 'é esse aqui' (30,45) até o fim de 'Verde' (34,70; a pausa seguinte é cortada). O portão acusa 'congelado' falso em B-roll de tela cheia (só desconta modo topo).",
+  "Pausas: silencios.json refeito tirando das pausas todo quadro de fala (receita le-1212-ad04, out/ma-1812-ad01-pausas.py; original em silencios-adiantar.json). Bordas medidas em dB absolutos com 80-400 Hz (out/ma-1812-ad01-bordas2.py): manter no ataque de 'Existe' (0,96), no 'que fica' surdo entre 'chato' e 'enchendo' (11,55-11,68, sem pausa real), no /s/ de 'sensação' (17,89), no /p/ de 'Procura' (41,41), no /dʒ/ de 'direto' colado em 'Verde' (43,52-43,61) e na cauda surda de 'perder' (82,58-82,73). Os demais ruídos surdos nas pausas (sem 80-400 Hz) são respiração e saem."
  ],
  "_pendenciasUsuario": [],
  "legenda": "meio",
  "estiloLegenda": "vermelho",
  "headline": null,
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   0.92,
+   1.0
+  ],
+  [
+   11.5,
+   11.82
+  ],
+  [
+   17.84,
+   17.92
+  ],
+  [
+   41.37,
+   41.46
+  ],
+  [
+   43.5,
+   43.7
+  ],
+  [
+   82.58,
+   82.76
+  ]
+ ],
  "fotos": [],
  "split": [],
  "produto": [
   {
    "de": 30.45,
    "ate": 34.7,
-   "img": "public/projetos/ma-1812-ad01/nac-cheia.jpg",
+   "img": "public/projetos/ma-1812-ad01/nac-nacaoverde-cheia.jpg",
    "modo": "cheia"
   }
  ],
  "mudosBruto": [
-  [23.12, 24.06],
-  [51.11, 51.94]
+  [
+   23.12,
+   24.06
+  ],
+  [
+   51.11,
+   51.94
+  ]
  ],
  "sons": [
   {
