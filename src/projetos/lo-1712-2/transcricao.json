@@ -826,8 +826,29 @@
   "confidence": 0.996244
  },
  {
-  "text": " NACDAW-SFIT,",
+  "text": " NAC",
   "startMs": 52430,
+  "endMs": 52800,
+  "timestampMs": null,
+  "confidence": 0.390409
+ },
+ {
+  "text": " da",
+  "startMs": 52800,
+  "endMs": 53170,
+  "timestampMs": null,
+  "confidence": 0.390409
+ },
+ {
+  "text": " Always",
+  "startMs": 53170,
+  "endMs": 53540,
+  "timestampMs": null,
+  "confidence": 0.390409
+ },
+ {
+  "text": " Fit,",
+  "startMs": 53540,
   "endMs": 53910,
   "timestampMs": null,
   "confidence": 0.390409
@@ -973,8 +994,29 @@
   "confidence": 0.97529
  },
  {
-  "text": " NACDAW-SFIT",
+  "text": " NAC",
   "startMs": 62780,
+  "endMs": 63132,
+  "timestampMs": null,
+  "confidence": 0.99927
+ },
+ {
+  "text": " da",
+  "startMs": 63132,
+  "endMs": 63485,
+  "timestampMs": null,
+  "confidence": 0.99927
+ },
+ {
+  "text": " Always",
+  "startMs": 63485,
+  "endMs": 63837,
+  "timestampMs": null,
+  "confidence": 0.99927
+ },
+ {
+  "text": " Fit",
+  "startMs": 63837,
   "endMs": 64190,
   "timestampMs": null,
   "confidence": 0.99927
@@ -2007,12 +2049,5 @@
   "endMs": 136460,
   "timestampMs": null,
   "confidence": 0.996552
- },
- {
-  "text": " Aproveita!",
-  "startMs": 136460,
-  "endMs": 138000,
-  "timestampMs": null,
-  "confidence": 0.490664
  }
 ]
