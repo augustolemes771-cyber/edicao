@@ -14,7 +14,8 @@
   "TOMADA ENGOLIDA 110-120 s do ads-literal = só os artigos 'o' a mais do literal ('o zinco', 'o cobre'); whisper-janela 108,9-120,6 ouve uma tomada só: nada cortado. As outras REPETIÇÕES SUSPEITAS (58,9 'na hora de'; 113,0 'em outro') são da copy.",
   "Grafia (Whisper): 'completo subezo' -> 'complexo B' (whisper-janela 97,0-99,6: 'complexo bebê'); 'formativa' -> 'forma ativa' (duas entradas, tempo dividido ao meio).",
   "Fala diferente da copy mantida (legenda segue a fala): 'Dá uma olhada nessas quatro coisas', 'Eu mesma não pago caro, não' (copy: 'Eu não pago isso nunca'), 'Então, já clica e aproveita' (fim).",
-  "Portão (1º render): aviso legenda-sincronia 5,3-8,1 s do final ('VOCÊ PRECISA SABER DA POLÊMICA', até 0,7 s) é do Whisper do rev (põe 'Você' em 4,92, dentro do fim de 'assim'). Energia do final: 'você' começa 5,28 (leg. 5,33), 'precisa' ~5,60 (leg. 5,76), 'saber' ~6,16 (leg. 6,15). Também aviso audio-video 0,11 s (áudio acaba antes do vídeo; o bruto acaba logo depois da última palavra)."
+  "Portão (1º render): aviso legenda-sincronia 5,3-8,1 s do final ('VOCÊ PRECISA SABER DA POLÊMICA', até 0,7 s) é do Whisper do rev (põe 'Você' em 4,92, dentro do fim de 'assim'). Energia do final: 'você' começa 5,28 (leg. 5,33), 'precisa' ~5,60 (leg. 5,76), 'saber' ~6,16 (leg. 6,15). Também aviso audio-video 0,11 s (áudio acaba antes do vídeo; o bruto acaba logo depois da última palavra).",
+  "Legenda x tela dividida do produto: cada B-roll começa no início exato de uma palavra e a 1ª menção termina no início da palavra seguinte, para nenhuma palavra da legenda atravessar a troca de layout (o montar-ads põe a altura pelo meio do evento: lição la-1012-ad02)."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "pop",
@@ -106,13 +107,13 @@
  ],
  "produto": [
   {
-   "de": 83.7,
-   "ate": 89.55,
+   "de": 84.145,
+   "ate": 89.991,
    "img": "public/projetos/ma-1012-ad03/fit-hair.jpg",
    "modo": "topo"
   },
   {
-   "de": 176.3,
+   "de": 176.879,
    "ate": 200,
    "img": "public/projetos/ma-1012-ad03/fit-hair.jpg",
    "modo": "topo"

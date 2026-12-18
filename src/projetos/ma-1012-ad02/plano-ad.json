@@ -13,7 +13,8 @@
   "Sem tomada errada: a REPETIÇÃO SUSPEITA 84,1-90,5 ('E ainda tem o magnésio') é da copy.",
   "Fala diferente da copy mantida como gravada (legenda segue a fala): 'Dá uma olhada nessas quatro coisas', 'cansaço que bate no meio da madrugada' (copy: 'da tarde'; whisper-janela 31,0-34,4 confirma 'madrugada'), 'O magnésio Active, ele reúne... numa única fórmula', 'Eu mesma não pago isso nunca', 'Se aparecer hoje' (copy: 'hein'; dois Whispers ouvem 'hoje' e a energia mostra a fricativa /ʒ/ no meio da palavra, 135,44 s), 'Então você já aproveita' (fim).",
   "Grafia: 'ativo' -> 'Active' (nome do produto, 71,55 s).",
-  "Legenda: 'a' de 'que a indústria' (13,37 s) sem tempo próprio (palavra de 30 ms colada): aviso do montar, sem efeito visível."
+  "Legenda: 'a' de 'que a indústria' (13,37 s) sem tempo próprio (palavra de 30 ms colada): aviso do montar, sem efeito visível.",
+  "Legenda x tela dividida do produto: cada B-roll começa no início exato de uma palavra e a 1ª menção termina no início da palavra seguinte, para nenhuma palavra da legenda atravessar a troca de layout (o montar-ads põe a altura pelo meio do evento: lição la-1012-ad02)."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "pop",
@@ -107,13 +108,13 @@
  ],
  "produto": [
   {
-   "de": 70.8,
-   "ate": 80.85,
+   "de": 70.853,
+   "ate": 81.584,
    "img": "public/projetos/ma-1012-ad02/magnesio-active7.jpg",
    "modo": "topo"
   },
   {
-   "de": 129.2,
+   "de": 129.573,
    "ate": 200,
    "img": "public/projetos/ma-1012-ad02/magnesio-active7.jpg",
    "modo": "topo"
