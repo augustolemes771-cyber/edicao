@@ -48,8 +48,8 @@
   {
    "de": 0.94,
    "arquivo": "public/projetos/v1212-ad02/ronco-estomago.wav",
-   "inicio": 1.05,
-   "dur": 1.24,
+   "inicio": 0.95,
+   "dur": 1.36,
    "volume": 0.4,
    "modo": "mistura"
   },
@@ -57,7 +57,7 @@
    "de": 2.3,
    "arquivo": "public/projetos/v1212-ad02/ronco-estomago.wav",
    "inicio": 0.1,
-   "dur": 1.05,
+   "dur": 1.16,
    "volume": 1.2,
    "modo": "mistura"
   }
@@ -108,7 +108,8 @@
   "legenda-sincronia do portão (0,8-6,5 s, 34-37,5 s, 72,9-75,7 s) = Whisper do portão esticando palavras na pausa com ronco e em fala corrida; a legenda vem do alinhamento forçado palavra a palavra, conferido pela energia do bruto (ataques de 'E' 3,45, 'Você' 6,65, 'Olha' 10,70, 'em' 40,39, 'geralmente' 85,90 batem com a subida de energia).",
   "manter [0,5, 0,7] no começo: o 'O' começa em 0,60 s do bruto; sem isso o trecho começava 17 ms antes do ataque (aviso 'inicio' do portão).",
   "REEDIÇÃO 18/12 ('fotos não estão sincronizadas'): cada foto agora fica na frase que ilustra. Foto 1 (intestino) de 'intestino' (0,94 s do bruto) até o início de 'E as suas' (3,46), sem repetir em outra caixa; foto 2 (barriga, maior, 440x538) de 'camisetas' (3,85) até o início de 'Você' (6,69), menos de 3 s no final. Ronco junto com a foto 1: baixo (0,4) por baixo de 'intestino ronca assim?' e forte (1,2) na pausa gravada 2,3-3,46 em que ela aponta; sai em 'E as suas' com a foto (o pedido de 3 s de foto e som cede à sincronia que o usuário pediu: ~2,3 s no final).",
-  "Lado das fotos pelos quadros do bruto (grade em out/v1212-ad02-r-grade.jpg): de 0,5 a 3,0 s o dedo dela está à ESQUERDA do quadro (ponta em x 173-247, y 600-650; rosto x 450-800) -> foto 1 no alto à esquerda [40,282,242,340], logo acima da ponta do dedo; de 4,0 a 6,5 s o dedo está à DIREITA (ponta x 780-853, y 683-800; rosto x 200-627) -> foto 2 no alto à direita [620,110,440,538], acima do dedo e fora do rosto. Headline subiu 50 px ([72,180,935,90], ainda acima da cabeça, topo da cabeça ~y 333) para caber a foto 1 acima do dedo; continua nos 3 primeiros s (0-3,85 s do bruto)."
+  "Lado das fotos pelos quadros do bruto (grade em out/v1212-ad02-r-grade.jpg): de 0,5 a 3,0 s o dedo dela está à ESQUERDA do quadro (ponta em x 173-247, y 600-650; rosto x 450-800) -> foto 1 no alto à esquerda [40,282,242,340], logo acima da ponta do dedo; de 4,0 a 6,5 s o dedo está à DIREITA (ponta x 780-853, y 683-800; rosto x 200-627) -> foto 2 no alto à direita [620,110,440,538], acima do dedo e fora do rosto. Headline subiu 50 px ([72,180,935,90], ainda acima da cabeça, topo da cabeça ~y 333) para caber a foto 1 acima do dedo; continua nos 3 primeiros s (0-3,85 s do bruto).",
+  "Ronco: 'dur' do sons conta no tempo do bruto (antes do 1,1x): 0,94->2,30 (dur 1,36, volume 0,4) e 2,30->3,46 (dur 1,16, volume 1,2), contínuo até o 'E' (no 1º render com dur 1,05 sobrava um buraco de 40 ms antes do 'E', aviso audio-buraco 2,6 s). A pausa de 4,6-5,5 s do final (5,5-6,3 s do bruto, ela aponta para a foto da barriga) é silêncio do próprio bruto (-78 dB, redução de ruído do celular), como gravado; vídeo anda (sem quadro parado)."
  ],
  "_pendenciasUsuario": []
 }
