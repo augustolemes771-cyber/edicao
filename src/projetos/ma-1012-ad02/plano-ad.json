@@ -14,7 +14,8 @@
     "Fala diferente da copy mantida como gravada (legenda segue a fala): 'Dá uma olhada nessas quatro coisas', 'cansaço que bate no meio da madrugada' (copy: 'da tarde'; whisper-janela 31,0-34,4 confirma 'madrugada'), 'O magnésio Active, ele reúne... numa única fórmula', 'Eu mesma não pago isso nunca', 'Se aparecer hoje' (copy: 'hein'; dois Whispers ouvem 'hoje' e a energia mostra a fricativa /ʒ/ no meio da palavra, 135,44 s), 'Então você já aproveita' (fim).",
     "Grafia: 'ativo' -> 'Active' (nome do produto, 71,55 s).",
     "Legenda: 'a' de 'que a indústria' (13,37 s) sem tempo próprio (palavra de 30 ms colada): aviso do montar, sem efeito visível.",
-    "Legenda x tela dividida do produto: cada B-roll começa no início exato de uma palavra e a 1ª menção termina no início da palavra seguinte, para nenhuma palavra da legenda atravessar a troca de layout (o montar-ads põe a altura pelo meio do evento: lição la-1012-ad02)."
+    "Legenda x tela dividida do produto: cada B-roll começa no início exato de uma palavra e a 1ª menção termina no início da palavra seguinte, para nenhuma palavra da legenda atravessar a troca de layout (o montar-ads põe a altura pelo meio do evento: lição la-1012-ad02).",
+    "18/12 verificador: foto 3 passava de 1 s e entrava antes do \"ou\". Corrigido: pausa depois do 2º \"assim\" encurtada (manter 7.30-7.37), começo do 3º trecho em 9.32 (o que sai é um murmúrio 25 dB abaixo da fala), foto2 até 9.386 e foto3 de 9.387 a 10.482 (bruto). No final: foto1 2,433-3,233, foto2 3,233-4,167 (0,93 s), foto3 4,167-5,133 (0,97 s); voz do \"ou\" em 4,14 s e do \"você\" em 5,28 s. As trocas acontecem de um quadro para o seguinte, sem quadro vazio ou duplo. Os overlays aparecem cerca de 2 quadros depois do between(): compensei."
   ],
   "_pendenciasUsuario": [],
   "estiloLegenda": "pop",
