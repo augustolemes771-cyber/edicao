@@ -6,7 +6,12 @@
  "legenda": "meio",
  "estiloLegenda": "vermelho",
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   0.75,
+   0.87
+  ]
+ ],
  "mudosBruto": [
   [
    11.2,
@@ -86,6 +91,8 @@
   "Produto: ela NÃO mostra o pote em nenhum quadro (folha do bruto a cada 3 s, out/ma-1812-ad02-folha.jpg; quadros 37-45 s e 93-110 s em out/ma-1812-ad02-gestos.jpg). B-roll do NAC Always Fit (nac-alwaysfit.jpg, rótulo AlwaysFit NAC 600 mg) SEM tela dividida, foto pequena no canto de cima à esquerda [30,60,280,474]: em 'É esse aqui, ó' ela levanta o indicador do lado esquerdo do vídeo, apontando para cima, então a foto fica desse lado (regra 11/12 e 16/12). 1ª menção 36,60-45,66 s do bruto ('É esse aqui, ó ... suplemento natural', sai antes de 'E como você vai encontrar' 45,71) e do CTA final 'Ó, eu vou deixar o link aqui embaixo' (93,30) ao fim.",
   "Seta: no CTA final 'Ó, eu vou deixar o link aqui embaixo' (93,30 s do bruto) até o fim, como em lo-1712-1 (mesma copy NAC).",
   "Copy x fala (legenda segue a fala): 'quase 80% da população tem' (sem 'brasileira'), 'E ela é a H. pylori', 'os seguintes sintomas', 'A gordura abdominal, ela fica', 'E a imunidade, ó, vai lá pra baixo', 'algum desses sintomas', 'É esse aqui, ó', 'Ele não é remédio, tá? Ele é um suplemento natural', 'Direto aqui, ó, nesse link aqui embaixo', 'O meu corpo, ele desinflamou', 'Acredita?', 'Aquele catarro, sabe?', 'Então, ela vai embora', 'Ó, eu vou deixar o link aqui embaixo. O preço tá excelente', 'de verdade' (copy: mesmo). Nenhuma frase da copy deixou de ser gravada.",
-  "Roupa: ela grava de camisa social branca/azul muito clara (item 1 do roteiro, feito pela criadora)."
+  "Roupa: ela grava de camisa social branca/azul muito clara (item 1 do roteiro, feito pela criadora).",
+  "manter [0,75-0,87]: o ataque de 'Existe' começa em 0,80 s do bruto (-38 dB, -28 dB em 0,82) e o 1º trecho começava em 0,85 (comia o 'E'). As demais bordas de corte medidas (out/ma-1812-ad02-bordas.py, depois de refazer o silencios.json com out/ma-1812-ad02-pausas.py) são respiração (sem grave, -55 a -65 dB em 80-400 Hz) ou silêncio.",
+  "silencios.json refeito (out/ma-1812-ad02-pausas.py, receita le-1212-ad04; padrão guardado em silencios-adiantar.json): o padrão marcava como pausa o fim fraco de 'momento' (111,28-111,58, -29 a -38 dB), o 'que' de 'relâmpago que pode' (109,4-109,7) e o começo de 'bem' (105,4-105,57); 51 -> 41 pausas."
  ]
 }
