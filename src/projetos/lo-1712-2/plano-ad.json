@@ -5,7 +5,10 @@
   "ads-literal: REPETIÇÃO SUSPEITA 49,90-64,19 'NAC da Always Fit' x2 = as duas menções da copy (não é tomada). TOMADA ENGOLIDA 60-70 = falsa: o Whisper juntou 'NAC da Always Fit' numa palavra só ('NACDAW-SFIT') e a janela do literal pegou 'Depois que eu' do lado; whisper-janela 59-69 confirma uma tomada só. 'NACDAW-SFIT' dividido em 4 entradas (NAC/da/Always/Fit) nas duas menções.",
   "Whisper do bruto adiantado 1-2,5 s em vários trechos ('E ela causa' 6,64 x fala 8,07; 'Quando ela avança' 22,90 x 25,29; 'E se você' 42,86 x 45,49; 'Procura' 61,80 x 65,07): transcrição encaixada por alinhamento forçado MMS_FA (out/lo-1712-2-alinhar.py + out/lo-1712-2-aplicar-alinhado.py); original em transcricao-orig.json, antes do encaixe (com a divisão do nome) em transcricao-antes-encaixe.json.",
   "Alucinação do Whisper no fim: o 2º 'Aproveita!' (136,46-138,00, silêncio no silencios.json e na energia; whisper-janela 132-138,1 ouve um só) tirado do transcricao.json. Falas fora da copy mantidas (naturais): 'tá?', 'ó', 'sabe', 'olha', 'Agora,' e 'Aproveita!' final.",
-  "Piii medido pela energia (150-1500 Hz e >4,5 kHz, blocos de 20 ms), mudo começando ~0,05 s antes do ataque: inchaço 13,65-14,27 (ataque 'in' 13,70; /k/ de 'que' 14,32), gordura 31,74-32,27, inflamado 38,74-39,58, desinflamou 75,27-76,38. piii.wav próprio de 1,4 s (1 kHz), mais longo que o maior mudo."
+  "Piii medido pela energia (150-1500 Hz e >4,5 kHz, blocos de 20 ms), mudo começando ~0,05 s antes do ataque: inchaço 13,65-14,27 (ataque 'in' 13,70; /k/ de 'que' 14,32), gordura 31,74-32,27, inflamado 38,74-39,58, desinflamou 75,27-76,38. piii.wav próprio de 1,4 s (1 kHz), mais longo que o maior mudo.",
+  "Volume do piii medido no final: com volume 1,0 saiu -26 dB (RMS 50 ms) x fala mediana -19 dB; volume 2,0 para ficar no nível da fala.",
+  "rosto.json: o queixo em 5,25 s do bruto (1919, mão tomada por queixo) jogava a legenda para pos(540,1700); trocado pela mediana dos vizinhos (original em rosto-orig.json).",
+  "Regravação cortada pelo montar-ads: 'Ó,' (52,31-53,31 s do bruto), interjeição fora da copy antes de 'o NAC da Always Fit'; nada da copy sai."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
@@ -35,25 +38,25 @@
    "de": 13.65,
    "arquivo": "public/projetos/lo-1712-2/piii.wav",
    "dur": 0.62,
-   "volume": 1.0
+   "volume": 2.0
   },
   {
    "de": 31.74,
    "arquivo": "public/projetos/lo-1712-2/piii.wav",
    "dur": 0.53,
-   "volume": 1.0
+   "volume": 2.0
   },
   {
    "de": 38.74,
    "arquivo": "public/projetos/lo-1712-2/piii.wav",
    "dur": 0.84,
-   "volume": 1.0
+   "volume": 2.0
   },
   {
    "de": 75.27,
    "arquivo": "public/projetos/lo-1712-2/piii.wav",
    "dur": 1.11,
-   "volume": 1.0
+   "volume": 2.0
   }
  ],
  "fotos": [],
