@@ -1,5 +1,5 @@
 {
- "_roteiro": "Vanessa: 12/12 AD 02 - Mounjar Natural (mostra o produto de ~51 s ao fim: sem B-roll); headline 1 linha 'Gases que cheiram 🥚🥚 podres!' caixa vermelha/texto branco (formato da captura de tela do roteiro, mesma do lo-0912-1) nos 3 primeiros s, acima da cabeça; foto 1 da ref (intestino) + barulho de estômago da ref (demucs, sem voz, recorte do lo-0912-1) por 3 s a partir do fim de 'ronca assim?', na pausa gravada em que ela aponta pra cima; foto 2 da ref (barriga estufada) maior, <= 3 s, em 'marcam assim?' + pausa em que ela aponta; nenhuma é tela dividida; legenda vermelho; seta do CTA até o fim; produto físico: sem música",
+ "_roteiro": "Vanessa: 12/12 AD 02 - Mounjar Natural (mostra o produto de ~51 s ao fim: sem B-roll); headline 1 linha 'Gases que cheiram 🥚🥚 podres!' caixa vermelha/texto branco (formato da captura de tela do roteiro, mesma do lo-0912-1) nos 3 primeiros s, acima da cabeça; foto 1 da ref (intestino) + barulho de estômago da ref (demucs, sem voz, recorte do lo-0912-1) de 'intestino' até 'E as suas' (pausa gravada em que ela aponta pra cima, foto acima do dedo à esquerda); foto 2 da ref (barriga estufada) maior, <= 3 s, de 'camisetas' até 'Você' (pausa em que ela aponta, foto acima do dedo à direita); nenhuma é tela dividida; legenda vermelho; seta do CTA até o fim; produto físico: sem música",
  "_copy": "O seu intestino ronca assim? E as suas camisetas marcam assim? Você tem mau hálito e seus gases cheiram ovo podre? Olha, eu não posso te culpar por isso porque eu também já fui assim. Eu vivia estufada, cheia de gases, constipada. E não é só desconforto, junto vem a memória fraca, dificuldade de concentração, falta de energia. Isso sem contar que ficar com todo esse cocô preso aí dentro pode desencadear problemas mais sérios. Mas foi aí que eu vi um vídeo de um médico explicando a importância que as fibras têm para regular o intestino. Porque estudos mostram que 7 em cada 10 brasileiros não consomem a quantidade ideal de fibras diariamente. E os alimentos ultraprocessados, altos níveis de estresse e maus hábitos pioram ainda mais essa situação. E o que finalmente me ajudou de verdade foi esse Mounjar aqui. Ele me ajudou a colocar o intestino pra funcionar e a tirar tudo que tava preso dentro de mim. É um suplemento em cápsulas que tem Psyllium, uma fibra solúvel de origem vegetal, que forma um gel aqui dentro, ajuda no trânsito intestinal e traz o equilíbrio de volta pra sua rotina. E ainda vem com berberina, garcínia e feno-grego, ativos naturais que completam a fórmula e trabalham em conjunto com a fibra. O único problema é que um suplemento de fibras desse nível geralmente custa mais de R$100, mas a marca tá fazendo uma oferta de lançamento aqui. Então, se o link ainda tiver aparecendo em algum lugar aqui embaixo pra você, significa que ainda restam algumas unidades em estoque. Só clicar no link abaixo e pegar o seu.",
  "_produtoFisico": true,
  "_musica": "Espresso - Sabrina Carpenter",
@@ -12,45 +12,33 @@
    "modo": "canto",
    "box": [
     72,
-    230,
+    180,
     935,
     90
    ]
   },
   {
-   "de": 2.3,
-   "ate": 3.85,
+   "de": 0.94,
+   "ate": 3.46,
    "img": "public/projetos/v1212-ad02/foto1-intestino.png",
    "modo": "canto",
    "box": [
     40,
-    420,
-    340,
-    478
+    282,
+    242,
+    340
    ]
   },
   {
    "de": 3.85,
-   "ate": 5.45,
-   "img": "public/projetos/v1212-ad02/foto1-intestino.png",
-   "modo": "canto",
-   "box": [
-    710,
-    120,
-    330,
-    440
-   ]
-  },
-  {
-   "de": 5.45,
-   "ate": 8.4,
+   "ate": 6.69,
    "img": "public/projetos/v1212-ad02/foto2-barriga.png",
    "modo": "canto",
    "box": [
-    640,
-    20,
-    400,
-    488
+    620,
+    110,
+    440,
+    538
    ]
   }
  ],
@@ -58,19 +46,19 @@
  "headline": null,
  "sons": [
   {
-   "de": 2.3,
+   "de": 0.94,
    "arquivo": "public/projetos/v1212-ad02/ronco-estomago.wav",
-   "inicio": 0,
-   "dur": 1.05,
-   "volume": 1.2,
+   "inicio": 1.05,
+   "dur": 1.24,
+   "volume": 0.4,
    "modo": "mistura"
   },
   {
-   "de": 3.46,
+   "de": 2.3,
    "arquivo": "public/projetos/v1212-ad02/ronco-estomago.wav",
-   "inicio": 1.05,
-   "dur": 1.95,
-   "volume": 0.5,
+   "inicio": 0.1,
+   "dur": 1.05,
+   "volume": 1.2,
    "modo": "mistura"
   }
  ],
@@ -116,11 +104,11 @@
   "Transcrição retemporizada por alinhamento forçado (MMS_FA, out/v1212-ad02-alinhar.py + aplicar-alinhado.py): o Whisper adiantava as frases 0,3-1,3 s (ex.: 'E as suas' 2,20 -> 3,46; 'Você' 5,36 -> 6,69; 'Olha' 9,60 -> 10,77), conferido pela energia do bruto. Original em transcricao-orig.json / transcricao-antes-encaixe.json.",
   "Pausas gravadas mantidas (ela aponta pra cima, pedido do roteiro): 2,30-3,50 s (foto 1 + ronco) e 5,42-6,70 s (foto 2).",
   "manter nas bordas de corte que comiam som (medido em blocos de 20 ms, out/v1212-ad02-buracos.py e bordas): /s/ final de 'gases' + /k/ de 'constipada' (16,80-17,06), /f/ de 'falta' (23,98-24,12), /ʒ/ de 'geralmente' (85,83-85,92), /s/ de 'significa' (95,24-95,45), /s/ de 'Só' (98,65-98,80); os outros pedaços cortados são respiração (periodicidade 0,1-0,3, banda 80-400 Hz < -30 dB da fala).",
-  "Headline, fotos e ronco são os mesmos do lo-0912-1 (mesma ref ssstik 1796772710815 e mesma captura de tela da headline, AD aprovado e entregue em 10/12). Headline 0-3,85 s do bruto = 0-2,97 s no final, box acima da cabeça (topo da cabeça ~350 px); foto 1 = 1,56-4,42 s do final (2,9 s), foto 2 maior = 4,42-7,11 s (2,7 s); ronco 1,56-4,56 s (3,0 s), volume 1,2 na pausa e 0,5 por baixo de 'E as suas camisetas' (a voz da Vanessa no bruto mede -9,7 LUFS, 14 LU acima da Lorena; ronco a -12,2 LUFS no volume 1).",
   "Produto físico (Mounjar Natural aparece na mão dela de ~51 s ao fim): sem B-roll e sem música; _musica para o nome do arquivo.",
-  "Fotos fora do rosto (YuNet no bruto, 5 q/s): ela vai da direita (rosto x 458-836 até 3,6 s) para a esquerda (x 200-600 de 4,0 a 6,4 s) e volta; foto 1 fica no canto esquerdo [40,420,340,478] até o fim da headline (3,85 s do bruto) e passa para o canto de cima à direita [710,120,330,440] (regra 109), onde ela aponta; foto 2 (maior, 400x488) no alto à direita [640,20,400,488], acima da testa (rosto começa em y >= 450), cobertura do rosto < 5%.",
   "legenda-sincronia do portão (0,8-6,5 s, 34-37,5 s, 72,9-75,7 s) = Whisper do portão esticando palavras na pausa com ronco e em fala corrida; a legenda vem do alinhamento forçado palavra a palavra, conferido pela energia do bruto (ataques de 'E' 3,45, 'Você' 6,65, 'Olha' 10,70, 'em' 40,39, 'geralmente' 85,90 batem com a subida de energia).",
-  "manter [0,5, 0,7] no começo: o 'O' começa em 0,60 s do bruto; sem isso o trecho começava 17 ms antes do ataque (aviso 'inicio' do portão)."
+  "manter [0,5, 0,7] no começo: o 'O' começa em 0,60 s do bruto; sem isso o trecho começava 17 ms antes do ataque (aviso 'inicio' do portão).",
+  "REEDIÇÃO 18/12 ('fotos não estão sincronizadas'): cada foto agora fica na frase que ilustra. Foto 1 (intestino) de 'intestino' (0,94 s do bruto) até o início de 'E as suas' (3,46), sem repetir em outra caixa; foto 2 (barriga, maior, 440x538) de 'camisetas' (3,85) até o início de 'Você' (6,69), menos de 3 s no final. Ronco junto com a foto 1: baixo (0,4) por baixo de 'intestino ronca assim?' e forte (1,2) na pausa gravada 2,3-3,46 em que ela aponta; sai em 'E as suas' com a foto (o pedido de 3 s de foto e som cede à sincronia que o usuário pediu: ~2,3 s no final).",
+  "Lado das fotos pelos quadros do bruto (grade em out/v1212-ad02-r-grade.jpg): de 0,5 a 3,0 s o dedo dela está à ESQUERDA do quadro (ponta em x 173-247, y 600-650; rosto x 450-800) -> foto 1 no alto à esquerda [40,282,242,340], logo acima da ponta do dedo; de 4,0 a 6,5 s o dedo está à DIREITA (ponta x 780-853, y 683-800; rosto x 200-627) -> foto 2 no alto à direita [620,110,440,538], acima do dedo e fora do rosto. Headline subiu 50 px ([72,180,935,90], ainda acima da cabeça, topo da cabeça ~y 333) para caber a foto 1 acima do dedo; continua nos 3 primeiros s (0-3,85 s do bruto)."
  ],
  "_pendenciasUsuario": []
 }
