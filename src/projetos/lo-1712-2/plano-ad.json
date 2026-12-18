@@ -1,0 +1,61 @@
+{
+ "_roteiro": "Lorena: 17/12 2 = AD 02 - NAC Always Fit (seção [361] do entrada/lote1812/rot/lo.md, confirmada pela fala: 'o NAC da Always Fit'); ela MOSTRA o pote do NAC (quadros do bruto de ~48 s ao fim): sem B-roll; blusa branca social; legenda vermelho no meio (formato da ref ssstik 1789378895428 = padrão, como al-1311/al-1511); piii em inchaço, gordura, inflamado e desinflamou (legenda com @); seta do CTA até o fim; sem headline; sem música.",
+ "_copy": "Existe uma bactéria que quase 80% da população brasileira tem, e é a H. pylori. E ela causa esses sintomas: aquela disposição que some do nada, aquele inchaço que não sai, o intestino travado, e aquela sensação de cansaço mesmo depois de dormir a noite toda. Quando ela avança, ela atrapalha até a digestão, o fígado começa a trabalhar mal, a gordura abdominal fica mais resistente, e a imunidade vai lá pra baixo, porque um corpo inflamado fica vulnerável a qualquer coisa. E se você percebeu que tem alguns desses sintomas que eu acabei de citar, é esse daqui que você tá precisando: o NAC da Always Fit. Não é remédio, é um suplemento natural. E como você vai encontrar o original? Procura o NAC da Always Fit direto aqui no link abaixo. Depois que eu passei a tomar esse daqui, o meu corpo desinflamou, melhorou muito a minha disposição, o meu sono, até mesmo a minha respiração. O NAC faz o seu corpo produzir glutationa, que é o melhor antioxidante que a gente tem, e é famoso por limpar o sistema respiratório. Aquele catarro, aquela sinusite, aquela bronquite, aquela respiração pesada? Vai embora. A fórmula ainda tem selênio, que, segundo a Anvisa, ajuda a proteger as células contra os radicais livres e apoia a manutenção do sistema imune. E nesse link aqui embaixo, o preço tá excelente. Uma cápsula ao dia, depois da refeição principal, já dão esse efeito mais duradouro, você vai se sentir bem melhor mesmo. Aproveita porque é oferta relâmpago que pode acabar a qualquer momento.",
+ "_avisos": [
+  "ads-literal: REPETIÇÃO SUSPEITA 49,90-64,19 'NAC da Always Fit' x2 = as duas menções da copy (não é tomada). TOMADA ENGOLIDA 60-70 = falsa: o Whisper juntou 'NAC da Always Fit' numa palavra só ('NACDAW-SFIT') e a janela do literal pegou 'Depois que eu' do lado; whisper-janela 59-69 confirma uma tomada só. 'NACDAW-SFIT' dividido em 4 entradas (NAC/da/Always/Fit) nas duas menções.",
+  "Whisper do bruto adiantado 1-2,5 s em vários trechos ('E ela causa' 6,64 x fala 8,07; 'Quando ela avança' 22,90 x 25,29; 'E se você' 42,86 x 45,49; 'Procura' 61,80 x 65,07): transcrição encaixada por alinhamento forçado MMS_FA (out/lo-1712-2-alinhar.py + out/lo-1712-2-aplicar-alinhado.py); original em transcricao-orig.json, antes do encaixe (com a divisão do nome) em transcricao-antes-encaixe.json.",
+  "Alucinação do Whisper no fim: o 2º 'Aproveita!' (136,46-138,00, silêncio no silencios.json e na energia; whisper-janela 132-138,1 ouve um só) tirado do transcricao.json. Falas fora da copy mantidas (naturais): 'tá?', 'ó', 'sabe', 'olha', 'Agora,' e 'Aproveita!' final.",
+  "Piii medido pela energia (150-1500 Hz e >4,5 kHz, blocos de 20 ms), mudo começando ~0,05 s antes do ataque: inchaço 13,65-14,27 (ataque 'in' 13,70; /k/ de 'que' 14,32), gordura 31,74-32,27, inflamado 38,74-39,58, desinflamou 75,27-76,38. piii.wav próprio de 1,4 s (1 kHz), mais longo que o maior mudo."
+ ],
+ "_pendenciasUsuario": [],
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "cortar": [],
+ "manter": [],
+ "mudosBruto": [
+  [
+   13.65,
+   14.27
+  ],
+  [
+   31.74,
+   32.27
+  ],
+  [
+   38.74,
+   39.58
+  ],
+  [
+   75.27,
+   76.38
+  ]
+ ],
+ "sons": [
+  {
+   "de": 13.65,
+   "arquivo": "public/projetos/lo-1712-2/piii.wav",
+   "dur": 0.62,
+   "volume": 1.0
+  },
+  {
+   "de": 31.74,
+   "arquivo": "public/projetos/lo-1712-2/piii.wav",
+   "dur": 0.53,
+   "volume": 1.0
+  },
+  {
+   "de": 38.74,
+   "arquivo": "public/projetos/lo-1712-2/piii.wav",
+   "dur": 0.84,
+   "volume": 1.0
+  },
+  {
+   "de": 75.27,
+   "arquivo": "public/projetos/lo-1712-2/piii.wav",
+   "dur": 1.11,
+   "volume": 1.0
+  }
+ ],
+ "fotos": [],
+ "produto": []
+}
