@@ -7,7 +7,36 @@
  "fotos": [],
  "split": [],
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   1.9,
+   2.2
+  ],
+  [
+   3.9,
+   5.12
+  ],
+  [
+   13.3,
+   13.6
+  ],
+  [
+   16.95,
+   17.14
+  ],
+  [
+   24.4,
+   24.64
+  ],
+  [
+   48.75,
+   48.97
+  ],
+  [
+   55.18,
+   55.3
+  ]
+ ],
  "mudosBruto": [
   [
    14.28,
@@ -28,7 +57,10 @@
   "Transcrição inteira realinhada palavra a palavra (alinhamento forçado MMS_FA; Whisper ~0,26 s adiantado na mediana e até 2,3 s depois das pausas longas de 61,4-63,0 e 69,2-71,4 s). Pontos conferidos por whisper-janela/energia: 'Não sei se' 5,39; 'a fibra do dia a dia' depois da pausa 38,8-39,7; original em transcricao-orig.json e transcricao-antes-alinhar.json; nada da copy apagado. Grafia: 'contispada' -> 'constipada', 'receiosa' -> 'receosa'. Ela fala 'psyllium Mounjarin' (ordem invertida da copy): a legenda segue a fala.",
   "piii: 'inchada' medido pela energia (fim de 'muito' 14,26; /ʃ/ 14,38-14,52; fim 15,00; 'intestino' começa 15,03) = 14,28-15,02 s do bruto: mudosBruto + piii.wav (do lo-0612-3) volume 9 (lição 17/12); legenda 'inch@da'.",
   "Headline e pote sem fundo entram por sobreposição com alfa DEPOIS do render (PNG transparente com emoji colorido; mesmo headline.png do lo-0612-3 e pote do fe-0711-ad06): out/li-0712-06-sobrepor.py, base out/li-0712-06-final-base.mp4. Headline com centro y 1500 (o centro exato cai na boca); no CTA encolhe e vai para a direita da seta. Pote no canto de cima à direita (caixa 770,60 270x430), acima da cabeça (topo da cabeça ~660 px); ela não aponta para nenhum lado nesses trechos (as duas mãos para cima, out/li-0712-06-aponta.jpg).",
-  "'Ahn, ahn, ahn, ahn!' da copy: gravado como 'eu não.' + 5 risadas; o resto da copy gravado (ela troca 'Essa aqui vai ser' por 'Essa vai ser ... nas viagens de férias' e 'que é cápsula' por 'que é em cápsula')."
+  "'Ahn, ahn, ahn, ahn!' da copy: gravado como 'eu não.' + 5 risadas; o resto da copy gravado (ela troca 'Essa aqui vai ser' por 'Essa vai ser ... nas viagens de férias' e 'que é cápsula' por 'que é em cápsula').",
+  "manter: risadas do gancho (3,9-5,12; o montar-ads as tomava por regravação 'Ahn, ahn,' e cortava) e bordas de corte medidas pela energia (blocos de 20 ms; fins de palavra a -23/-31 dB que o corte de pausas comia): fim de 'baiacu,' (1,9-2,2) e 'baiacu.' (13,3-13,6), fim de 'beliscar' (16,95-17,14), fim de 'filha.' (24,4-24,64), 'de' de 'viagens de fim de ano' (48,75-48,97), 'V' de 'Vai ser' (55,18-55,3).",
+  "semRegravacao: true: a única 'regravação' que o montar-ads achava eram as risadas 'Ahn, ahn,' (repetição proposital da copy); o ads-literal não acusou nenhuma tomada errada neste vídeo."
  ],
- "_pendenciasUsuario": []
+ "_pendenciasUsuario": [],
+ "semRegravacao": true
 }
