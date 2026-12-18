@@ -6,7 +6,7 @@
   "Whisper do bruto adiantado 0,3-1,7 s em vários trechos ('essa bactéria' dentro da pausa 13,2-14,9; 'O NAC da Always Fit' dentro da pausa 45,1-46,9): transcrição encaixada por alinhamento forçado MMS_FA (out/lo-1712-3-alinhar.py + out/lo-1712-3-aplicar-alinhado.py; original em transcricao-orig.json e transcricao-antes-encaixe.json).",
   "EDITOR 'formato das legendas igual ao desse vídeo (ssstik.io_1789378895428)' = instrução genérica de legenda -> estilo padrão 'vermelho' (regra 1).",
   "ads-literal 43,45-53,62 'NAC da Always Fit' 2x = as duas menções da copy ('o NAC da Always Fit' / 'Procura o NAC da Always Fit'), não é tomada.",
-  "piii: mudos medidos pela energia (out/lo-1712-3-energia.py), começando ~0,03-0,05 s antes do ataque; piii-longo.wav (1000 Hz, 1,2 s, mesma amplitude do piii.wav de v1612-ad05; volume 2,0 medido no final: com 9,0 o bipe saía ~15 dB acima da fala) para cobrir o mudo mais longo (desinflamou 0,78 s) sem buraco.",
+  "piii: mudos medidos pela energia (out/lo-1712-3-energia.py), começando ~0,03-0,05 s antes do ataque; piii-longo.wav (1000 Hz, 1,2 s, mesma amplitude do piii.wav de v1612-ad05; volume 1,0 medido no final: com 9,0 o bipe saía ~15 dB acima da fala) para cobrir o mudo mais longo (desinflamou 0,78 s) sem buraco.",
   "Fala x copy (legenda segue a fala): 'Olha,' no início; 'é isso daqui' (copy: esse daqui); 'Depois que eu comecei a tomar, gente' (copy: passei a tomar esse daqui); 'Aquele catarro, sinusite, bronquite, respiração pesada, vai tudo embora'; 'Aproveita!' extra no fim.",
   "manter 28,49-28,76: o corte de pausa (silêncio 27,70-28,73) levava o 'O' (28,54) e o /f/ de 'fígado' (28,60-28,72, razão >4,5 kHz). Demais bordas medidas (out/lo-1712-3-bordas.py): respiração/estalo (voz sem grave, hf alto) sem sílaba comida.",
   "manter 0,42-0,62: o 1º trecho começava em 0,517 e comia ~40 ms do ataque de 'Olha' (voz desde 0,48 pela energia)."
@@ -53,25 +53,25 @@
    "de": 18.32,
    "arquivo": "public/projetos/lo-1712-3/piii-longo.wav",
    "dur": 0.55,
-   "volume": 2.0
+   "volume": 1.0
   },
   {
    "de": 30.49,
    "arquivo": "public/projetos/lo-1712-3/piii-longo.wav",
    "dur": 0.44,
-   "volume": 2.0
+   "volume": 1.0
   },
   {
    "de": 36.0,
    "arquivo": "public/projetos/lo-1712-3/piii-longo.wav",
    "dur": 0.66,
-   "volume": 2.0
+   "volume": 1.0
   },
   {
    "de": 58.69,
    "arquivo": "public/projetos/lo-1712-3/piii-longo.wav",
    "dur": 0.78,
-   "volume": 2.0
+   "volume": 1.0
   }
  ],
  "fotos": [],
