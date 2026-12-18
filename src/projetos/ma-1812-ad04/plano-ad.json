@@ -8,7 +8,7 @@
   "Repetição suspeita 32,34-41,84 do ads-literal = 'o NAC da Nação Verde' 2x, que a própria copy repete (não é tomada).",
   "Produto: nenhum pote em nenhum quadro do bruto (folha out/ma-1812-ad04-folha.jpg) -> B-roll nac-cheia.jpg em tela cheia (roteiro: 'sem tela dividida').",
   "Tela dividida: clipe de cima da ref 1797506818475 (mesmo recorte do lo-1712-4: 0,1-3,95 s, crop 576x370 sem a tarja e sem o médico), em loop até o fim de 'pylori' (6,3); a pausa 6,33-6,9 é cortada.",
-  "piii: 'desinflamou' medido pela energia 50,15-51,02 (whisper-janela 48,3-51,33: 'ele' 49,99-50,18); mudo 50,10-51,06 com piii-longo.wav (seno 1 kHz 1,3 s) na duração do mudo.",
+  "piii: 'desinflamou' medido pela energia 50,15-51,02 (whisper-janela 48,3-51,33: 'ele' 49,99-50,18); mudo 50,10-51,06 com piii-longo.wav (seno 1 kHz 1,3 s) na duração do mudo. Volume 3,0: com 1,3 o bipe saiu a -25 dB médio contra -16/-20 dB da fala em volta (volumedetect no final); medido de novo depois do render.",
   "Fim: entrada '...' alucinada do Whisper (confiança 0,17) sobre o silêncio final 100,40-103,02 segurava 2,7 s parados; removida da transcrição (não é palavra falada nem da copy); voz de 'momento' até 100,40 (energia), rabo do montar-ads.",
   "Bordas de corte medidas pela energia (out/ma-1812-ad04-bordas.py + perfil.py): manter onde o corte de pausas comia voz: 'Existe' (ataque 1,78), 'saCO' 14,38-14,44, 'Depois' 45,76, 'corPO' 49,54-49,62, 'faz o seu' 58,32-58,38, 'duradouro. Você' 87,45-87,52, 'de verdade' 89,94. As outras bordas com energia >4,5 kHz são respiração separada da palavra por silêncio (ex.: 85,34-85,50 depois do /s/ de 'refeições' em 85,18-85,28)."
  ],
@@ -38,7 +38,7 @@
  "fotos": [],
  "produto": [
   {
-   "de": 30.22,
+   "de": 30.32,
    "ate": 34.55,
    "img": "public/projetos/ma-1812-ad04/nac-cheia.jpg",
    "modo": "cheia"
@@ -56,7 +56,7 @@
    "de": 50.1,
    "arquivo": "public/projetos/ma-1812-ad04/piii-longo.wav",
    "dur": 0.96,
-   "volume": 1.3
+   "volume": 3.0
   }
  ],
  "rostoY": 778,
