@@ -13,7 +13,8 @@
   "Duração: o roteiro pede 32-46 s; a fala gravada (~43 s) sem pausas e a 1,1x fica dentro.",
   "Copy não gravada pequena: 'É muito copo.' e 'olha aqui' (plástico bolha); ela gravou 'pra não correr risco de quebrar' no lugar de 'pra não quebrar no transporte' e 'Pois é' a mais. Legenda segue a fala. Sem pedido de regravação (copy pequena, regra 11/12).",
   "'Mesmos efeitos sonoros do criativo ref': as duas refs (@ocasalcavalcante 7649792892789067026 e @laissossai 7695491842686586130, baixadas em public/projetos/le-1412-ad06/) são voz contínua com o som do próprio vidro na gravação; whisper-janela ouve só a fala da criadora da ref, sem pausa com efeito. Não há efeito sonoro separável para copiar; nada foi acrescentado (e música nunca entra).",
-  "'450 ml': o MMS_FA deu confiança ~0 (número); tempos acertados pela energia: '450' 10,16-11,00 s, 'ml' 11,00-11,62 s (whisper-janela: 9,80-11,18 / 11,18-11,50)."
+  "'450 ml': o MMS_FA deu confiança ~0 (número); tempos acertados pela energia: '450' 10,16-11,00 s, 'ml' 11,00-11,62 s (whisper-janela: 9,80-11,18 / 11,18-11,50).",
+  "manter (bordas em blocos de 10-20 ms, out/le-1412-ad04-bordas.py + energia.py): /s/ de 'Se' 0,66-0,88 s (HF -37 dB; trecho começava em 0,817, comia 0,15 s) -> [0,62, 0,90]; /s/ final de 'seis' 34,88-35,06 (trecho acabava em 34,95) -> [34,85, 35,08]. As outras bordas com ruído fora do trecho são respiração (grave < -60 dB, separada da palavra por silêncio)."
  ],
  "_pendenciasUsuario": [],
  "_headlineRef": {
@@ -28,5 +29,14 @@
  "legendaY": 1250,
  "seta": 39.07,
  "cortar": [],
- "manter": []
+ "manter": [
+  [
+   0.62,
+   0.9
+  ],
+  [
+   34.85,
+   35.08
+  ]
+ ]
 }

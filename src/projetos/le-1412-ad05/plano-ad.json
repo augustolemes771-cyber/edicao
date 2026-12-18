@@ -10,7 +10,8 @@
   "Transcrição realinhada por alinhamento forçado MMS_FA (out/le-1412-ad04-alinhar.py <p>): o Whisper do bruto estava adiantado ~0,3-0,5 s no vídeo inteiro (e atrasado até 1 s no CTA do ad05, conferido com whisper-janela). Original em transcricao-orig.json, nenhuma palavra apagada.",
   "Pausas refeitas sem quadro de voz (out/le-1412-ad04-pausas.py <p>, receita le-1212-ad04/le-1312-ad10; silencios-adiantar.json guardado): a Letícia termina as palavras baixo.",
   "Headline desenhada por out/le-1412-ad04-sobrepor.py por cima de out/<p>-final-base.mp4 (o montar-ads não tem o estilo da ref): por isso 'headline' fica fora do plano.",
-  "Duração: o roteiro pede ~33 s (instrução para a criadora); ela gravou ~70 s de fala. Roteiro à risca: só pausas saem, nenhuma frase gravada da copy foi cortada."
+  "Duração: o roteiro pede ~33 s (instrução para a criadora); ela gravou ~70 s de fala. Roteiro à risca: só pausas saem, nenhuma frase gravada da copy foi cortada.",
+  "manter (bordas em blocos de 10-20 ms, out/le-1412-ad04-bordas.py + energia.py): /s/ fraco de 'Ser' 0,70-0,88 s (HF -46..-52 dB; trecho começava em 0,783) -> [0,66, 0,90]. As outras bordas com ruído fora do trecho são respiração/estalo (grave < -60 dB, separados da palavra por silêncio)."
  ],
  "_pendenciasUsuario": [],
  "_headlineRef": {
@@ -25,5 +26,10 @@
  "legendaY": 1250,
  "seta": 64.34,
  "cortar": [],
- "manter": []
+ "manter": [
+  [
+   0.66,
+   0.9
+  ]
+ ]
 }

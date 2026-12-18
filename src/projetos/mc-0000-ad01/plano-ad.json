@@ -6,7 +6,12 @@
  "produto": [],
  "fotos": [],
  "split": [],
- "cortar": [],
+ "cortar": [
+  [
+   38.9,
+   40.92
+  ]
+ ],
  "manter": [
   [
    0.15,
@@ -53,5 +58,5 @@
   "manter: começo 'Gente, esses dias eu tô, tipo assim, mais formiga' (0,15-3,0 s) falado baixo (-40 a -50 dB na banda da voz, ~10 dB abaixo do resto) e o corte de pausas picotava a frase em 4 pedaços; idem 'a minha irmã' (4,45-5,55), 'esse bolinho' (9,15-10,3), 'o meu Blessy' (18,15-18,75) e 'porque se você' (43,6-44,0), que o montar-ads listava como palavras sem áudio. Também bordas com /ʒ/ /s/ /d/ fracos (razão >4,5 kHz alta): 'Desde' (25,85-26,06), 'Hoje eu' (29,4-29,8), 'mas assim' (31,28-31,56), 'deixar o' (40,76-40,96)."
  ],
  "_pendenciasUsuario": [],
- "seta": 38.3
+ "seta": 41.0
 }
