@@ -1,0 +1,44 @@
+{
+ "_roteiro": "Vanessa: 16/12 AD 02 - Magnésio Active 7 Revita Beauty (NÃO mostra o pote: em 'nesse suplemento aqui, ó' ela mostra só uma cápsula e a xícara -> B-roll do produto em tela dividida, como o EDITOR pede); duplas/2 personagens como a ref ssstik.io_1795281074632: um arquivo só com os 2 lados gravados (quem pergunta de blusa vinho, inclinada entrando pela ESQUERDA = voz do lado; quem responde de camisa jeans sentada com a xícara de vidro, joga o comprimido e diz o tipo de magnésio) -> scripts/duplas-lado.py entrada/lote1812/v1612-ad02-duplas.json (recorte no lugar gravado, sem espelho, escala 1.0, fundo 1,15x, quem responde na frente, saiEntra 0,35 s pela esquerda); gancho 0-34,3 s; corpo em tela cheia; B-roll topo na 1ª menção e do CTA ao fim; seta até o fim; sem headline (o roteiro não pede)",
+ "_copy": "Copy: Eu chego no fim do dia com a bateria igual a de celular com 1%, sem disposição pra nada. Magnésio dimalato. Eu tô com o corpo pesado, a musculatura cansada, parece que eu carreguei o mundo nas costas. Magnésio citrato. Minha cabeça não desliga, eu vivo no modo automático, esgotada, sem paciência com ninguém. Magnésio bisglicinato. Eu tô sem ânimo, sem vontade de nada, e meu marido já acha que eu tô desanimada com a nossa vida. Magnésio treonato. O problema é que, pra conseguir todos esses tipos de magnésio, eu ia ter que comprar cada um separado. Sai caríssimo, e eu ia virar um porta-potes ambulante, tomando um monte de coisa o dia inteiro. E foi justamente por isso que eu pesquisei e descobri que existe um suplemento com 7 formas de magnésio, tudo num pote só, em cápsulas. Mas antes de comprar o seu, você precisa verificar se a fórmula traz diferentes formas de magnésio, como dimalato, bisglicinato, quelato e etc… O magnésio contribui para o metabolismo energético, para a redução do cansaço e da fadiga e para o funcionamento do sistema nervoso e dos músculos. E tudo isso eu encontrei nesse suplemento aqui. O Magnésio Active 7, da Revita Beauty. Olha só, ele traz 7 formas de magnésio juntas, em 60 cápsulas. Só não cometa o erro que eu cometi. Eu comprei e paguei o preço cheio, e ele acabou de entrar em promoção. Dá pra levar 1, 2 ou 3 potes, e quem leva mais de um já deixa a rotina garantida por meses. Mas é uma oferta relâmpago e pode acabar a qualquer momento. Então, se o link ainda estiver aparecendo aqui embaixo pra você, significa que ainda restam algumas unidades em estoque. Mas elas não duram muito. Então corre.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "_avisos": [
+  "gancho montado com duplas-lado (bruto novo = gancho 34,3 s + corpo do original 110,55-190,17 s); transcrição: gancho = textos do duplas-gancho.json, corpo = Whisper do bruto original deslocado -76,25 s; tudo realinhado palavra a palavra por MMS_FA no bruto novo (out/v1612-ad02-alinhar.py + aplicar-alinhado.py)",
+  "ficha: a MARCA foi casada como 'Revita Complexo B' pela pasta/título, mas a criadora fala 'Magnésio Active 7 da Revita Beauty': B-roll com .painel/mcf/ref/magnesio-active7.jpg (regra 8; não usar a foto do Complexo B, lição 08/12)",
+  "a criadora falou 'Sairia caríssimo', 'pesquisei muito', 'em cápsulas ainda', 'tá?', 'viu?', 'um, dois, três potes', 'garantida por mês', na 1ª pergunta reordenou ('não tenho paciência com ninguém, vivo no modo automático, cansada'): legenda segue a fala (regra de 16/12)",
+  "repetição suspeita do ads-literal 52,27-61,78 s ('formas de magnésio' / 'diferentes fórmulas de magnésio') não é tomada: são duas frases diferentes da copy ('7 formas de magnésio, tudo num pote só' e 'diferentes formas de magnésio, como dimalato'); whisper-janela curto: 'sete formas de magnésio' (51,55-53,30) e 'diferentes fórmulas de magnésio' (59,80-61,80); grafia da 1ª corrigida para 'formas' na transcrição",
+  "_musica: o roteiro não pede música; nome padrão dos ADs da Vanessa só para o nome do arquivo; nenhuma música entra no vídeo (regra 13)"
+ ],
+ "_pendenciasUsuario": [],
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "manter": [
+  [
+   0,
+   34.38
+  ]
+ ],
+ "semRegravacao": true,
+ "cortar": [],
+ "produto": [
+  {
+   "de": 77.0,
+   "ate": 86.7,
+   "img": "public/projetos/v1612-ad02/magnesio-active7.jpg",
+   "modo": "topo"
+  },
+  {
+   "de": 104.3,
+   "ate": 114.2,
+   "img": "public/projetos/v1612-ad02/magnesio-active7.jpg",
+   "modo": "topo"
+  }
+ ],
+ "fotos": [],
+ "split": [],
+ "fundo": [],
+ "sons": [],
+ "headline": null,
+ "rostoY": 981
+}

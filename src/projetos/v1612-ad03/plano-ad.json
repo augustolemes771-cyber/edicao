@@ -1,0 +1,32 @@
+{
+ "_roteiro": "Vanessa: 16/12 AD 03 - Fit Hair da Always Fit (MOSTRA o produto: pote Fit Hair nas mãos de 'nesse suplemento aqui, ó' até o fim -> sem B-roll); duplas/2 personagens como a ref ssstik.io_1795281074632: um arquivo só com os 2 lados gravados (quem reclama de camisa jeans, inclinada entrando pela ESQUERDA = voz do lado; quem responde de rosa listrado sentada com a xícara de vidro, joga o comprimido e diz 'Toma ...') -> scripts/duplas-lado.py entrada/lote1812/v1612-ad03-duplas.json (recorte no lugar gravado, sem espelho, escala 1.0, fundo 1,1x, quem responde na frente, saiEntra 0,35 s pela esquerda); gancho 0-22,28 s; corpo em close; seta até o fim; sem headline (o roteiro não pede)",
+ "_copy": "Copy: Eu passo ampola, máscara, shampoo antiqueda e o cabelo continua caindo no ralo do mesmo jeito. Toma biotina. Eu via meu cabelo indo pro ralo, literalmente tufos caião da minha cabeça na hora do banho. Toma B12 metilcobalamina. Meu fios estão fracos, quebradiços, sem vida. Toma zinco O problema é que, pra conseguir tudo isso, eu ia ter que comprar cada um separado: ferro num pote, zinco em outro, cobre em outro, cisteína em outro, B12 em outro. Sai caríssimo, e eu ia virar um porta-potes ambulante, tomando um monte de coisa o dia inteiro.\u000b E foi justamente por isso que eu pesquisei e descobri que existe um suplemento com tudo isso numa cápsula só. Mas antes de comprar o teu, tu precisa verificar se a fórmula traz mais do que só biotina, como ferro, zinco, cobre, selênio, cisteína e B12 na forma metilada, a metilcobalamina. \u000bA biotina, o zinco e o selênio contribuem para a manutenção de cabelos, pele e unhas normais. O ferro contribui para o transporte normal de oxigênio no organismo, e a vitamina C e o complexo B completam a fórmula. E tudo isso eu encontrei nesse suplemento aqui. O Fit Hair, da Always Fit. Só não comete o erro que eu cometi. \u000bEu comprei e paguei o preço cheio, e ele acabou de entrar em promoção.\u000bDá pra levar 1, 2 ou 3 potes, e quem leva mais de um já deixa a rotina garantida por meses. \u000bMas é uma oferta relâmpago e pode acabar a qualquer momento. Então, se o link ainda estiver aparecendo aqui embaixo pra ti, significa que ainda restam algumas unidades em estoque.\u000bMas elas não duram muito. Então corre.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "_avisos": [
+  "gancho montado com duplas-lado (bruto novo 111,65 s = gancho 22,28 s + corpo do original 75,95-165,3 s); transcrição = textos do duplas-gancho.json + corpo do Whisper original deslocado (-53,67 s), realinhada palavra a palavra por MMS_FA (out/v1612-ad03-alinhar.py + aplicar-alinhado.py)",
+  "Whisper do bruto original repetia 'Meus fios estão fracos, quebradiços, sem vida' 3x espalhado em silêncio longo (alucinação): pela energia (duplas-medir) e whisper-janela foi dito 1x (26,4-29,7 s do original)",
+  "TOMADA ENGOLIDA 50-60 s do ads-literal é falsa: são os artigos ('a biotina', 'o zinco, o ferro, o cobre, o selênio, a cisteína') que o Whisper engoliu; foram postos no texto da palavra seguinte (grafia), sem palavra nova",
+  "REPETIÇÃO SUSPEITA 3-14 s, 29-34 s e 52-63 s: enumeração e frases da própria copy (ralo/banho em duas frases diferentes; 'em outro' x5; biotina/zinco/selênio em duas frases), não é tomada",
+  "grafia: 'sistema' (Whisper) -> 'cisteína'; 'porta-pote exambulante' -> 'porta-potes ambulante'",
+  "a criadora falou 'Sairia caríssimo', 'pesquisei muito', 'Ele é o Fit Hair', 'tá?'/'viu?' em várias frases, 'um, dois, três potes' e 'você' no lugar de 'tu': legenda segue a fala (regra de 16/12)",
+  "_musica: o roteiro não pede música; nome padrão dos ADs da Vanessa só para o nome do arquivo; nenhuma música entra no vídeo (regra 13)"
+ ],
+ "_pendenciasUsuario": [],
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "manter": [
+  [
+   0,
+   22.4
+  ]
+ ],
+ "semRegravacao": true,
+ "cortar": [],
+ "produto": [],
+ "fotos": [],
+ "split": [],
+ "fundo": [],
+ "sons": [],
+ "headline": null
+}
