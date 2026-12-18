@@ -1,17 +1,11 @@
 [
  {
-  "text": "Eu",
-  "startMs": 541,
-  "endMs": 581,
-  "timestampMs": null,
-  "confidence": 0.715028
- },
- {
-  "text": " compro",
-  "startMs": 581,
+  "text": "Compro",
+  "startMs": 560,
   "endMs": 1001,
   "timestampMs": null,
-  "confidence": 0.994112
+  "confidence": 0.994112,
+  "_obs": "Eu removido: não falado (energia 0-0,56 s só ruído; whisper-janela ouve Compro)"
  },
  {
   "text": " vitamina",

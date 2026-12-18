@@ -1,0 +1,47 @@
+{
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "_pendenciasUsuario": [],
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "cortar": [],
+ "manter": [],
+ "fotos": [],
+ "produto": [],
+ "_roteiro": "Vanessa: 16/12 AD 05 - Creatina 3 em 1 - Soufit (MOSTRA o produto: pote na mão de 'Esse produto aqui' ~105 s até o fim -> sem B-roll); gancho de roupa normal na cozinha, jaleco branco no corpo; piii em 'pochete' (25,18-25,66) e 'bucho' (32,91-33,34), legenda 'POCH@TE'/'BUCH@'; seta do CTA até o fim; sem headline; produto físico: sem música no vídeo.",
+ "_copy": "Bom, hoje é meu quarto dia tomando creatina e tome cuidado com o que você tá comprando, porque tem muita coisa errada por aí. Fica comigo que eu vou te explicar o que você precisa saber antes de começar a usar. Bom, muita gente toma creatina e fala que depois não vê efeito nenhum, e eu vou te explicar o porquê de uma forma bem direta. Eu sempre fui a mais tabarreta das minhas amigas. Reta, com pochete marcando e sem nada de corpo. Eu tentei academia, hipercalórico, treino doido da internet, e eu só ganhava bucho. E o problema não era tomar. Eu até tomava com a melhor das intenções. O problema é o que vem junto. A creatina é a que satura os estoques de energia rápida do músculo. Ela deixa o glúteo e o braço mais cheios. Por isso ela é tão procurada por quem treina e não vê o corpo mudar. Só que o erro começa na forma. A creatina pura, sozinha, normalmente é aquela que tem gosto arenoso e que você enjoa de tomar. E aí você toma um dia, esquece no outro, e nunca satura. E a creatina só funciona quando você toma todo dia, no mesmo horário. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. Treino bom não é só músculo. Se você treina ansiosa, com a cabeça a mil, sem foco, o treino não rende. E se você não relaxa depois, não recupera. A creatina não trabalha sozinha. Ela precisa de duas amigas: a L-Teanina e o GABA. E é exatamente por isso que muita gente treina, treina, treina e não sente diferença nenhuma. Mas agora vem a parte prática. Em vez de comprar tudo separado, que sai caríssimo, e virar um porta-suplementos ambulante, esse produto aqui, a Creatina 3 em 1 da Soufit, me chamou muito a atenção. Ela tem 5g de creatina monohidratada, a dose-padrão validada pela ciência, mais 200mg de L-Teanina e 300mg de GABA. Tudo numa dose só, no sabor Pink Lemonade. Ou seja, você não precisa montar a fórmula sozinha. A creatina cuida do músculo. Foi o que a minha amiga me indicou, e é um suplemento muito usado lá fora. Já deixei o link aqui embaixo. Se estiver aparecendo, é porque ainda tem estoque disponível.",
+ "_avisos": [
+  "Produto físico (regra 13): sem trilha no vídeo; música sem pedido no roteiro/ref -> 'Espresso - Sabrina Carpenter' (padrão do pedido), só no nome do arquivo.",
+  "Whisper do bruto adiantado ~0,3 s (mediana; p90 0,5-0,57 s): transcrição encaixada por alinhamento forçado MMS_FA (out/v1612-ad05-alinhar.py + out/v1612-ad05-aplicar-alinhado.py <p>; original em transcricao-orig.json e transcricao-antes-encaixe.json).",
+  "Legenda: o EDITOR pede letras brancas, borda preta e marcação vermelha = estilo padrão 'vermelho'.",
+  "Gravado como a ref: gancho de roupa normal (carro/cozinha) e jaleco branco no corpo (itens da criadora, cumpridos na gravação).",
+  "ads-literal: 5 REPETIÇÕES SUSPEITAS (4,49-11,02, 33,37-38,16, 61,32-67,46, 93,40-94,12, 111,22-117,64) = frases paralelas/anáfora da copy ('o problema... o problema', 'treina, treina e treina', 'gramas... gramas'); transcrição lida inteira: uma tomada só, nenhuma tomada errada.",
+  "Fala x copy: ela diz '200 gramas de L-Teanina' (copy: 200mg; alinhamento: 'gramas' 0,68 x 'miligramas' 0,34) -> legenda segue a fala. Não gravado (pequeno): 'no mesmo horário' (diz 'todos os dias').",
+  "Grafia: 'L-T-Anina' -> 'L-Teanina', 'Gaba' -> 'GABA' (Whisper).",
+  "B-roll: não usado; ela mostra o pote da Creatina Soufit de 'Esse produto aqui' até o fim (folha out/v1612-ad05-folha.jpg)."
+ ],
+ "mudosBruto": [
+  [
+   25.18,
+   25.66
+  ],
+  [
+   32.91,
+   33.34
+  ]
+ ],
+ "sons": [
+  {
+   "de": 25.18,
+   "arquivo": "public/projetos/v1612-ad05/piii.wav",
+   "dur": 0.48,
+   "volume": 9.0
+  },
+  {
+   "de": 32.91,
+   "arquivo": "public/projetos/v1612-ad05/piii.wav",
+   "dur": 0.43,
+   "volume": 9.0
+  }
+ ]
+}

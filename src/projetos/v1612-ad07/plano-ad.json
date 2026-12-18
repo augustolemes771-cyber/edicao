@@ -1,0 +1,38 @@
+{
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "_pendenciasUsuario": [],
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "cortar": [],
+ "manter": [],
+ "fotos": [],
+ "produto": [],
+ "_roteiro": "Vanessa: 16/12 AD 07 - Magnésio 5 em 1 - Soufit (MOSTRA o produto: pote na mão de 'Esse produto aqui' ~117 s até o fim -> sem B-roll); gancho de roupa normal no carro, jaleco branco no corpo; piii em 'perigoso' (6,45-7,32), legenda 'PERIG@SO'; seta do CTA até o fim; sem headline; produto físico: sem música no vídeo.",
+ "_copy": "Bom, hoje é meu quarto dia tomando magnésio e toma cuidado com o que você tá comprando, porque ele é perigoso. Fica comigo que eu vou te explicar o que você precisa saber antes de começar a usar. Bom, muita gente toma magnésio e fala que depois não vê diferença nenhuma, e eu vou te explicar o porquê de uma forma bem direta. Eu sempre fui a que mais se cuida das minhas amigas. Comida certinha, caminhada, tudo em dia, e mesmo assim chegava no fim do dia com o corpo travado, o ombro tenso e a perna pesada. A rotina estressante, a noite mal dormida, aquela sensação de que o corpo não desliga. Eu tentei chá, banho quente, alongamento de internet, e continuava do mesmo jeito. E o problema não era falta de cuidado. Eu até fazia tudo com a melhor das intenções. O problema é o que pode estar faltando no prato. O magnésio é o que auxilia no funcionamento muscular e neuromuscular. Ele ajuda a completar o que a alimentação do dia a dia muitas vezes não entrega. Por isso ele é tão procurado por quem vive na correria e quer cuidar do corpo. Só que o erro começa na forma. O magnésio em pó, normalmente, é aquele que você precisa preparar, tem gosto que nem todo mundo aguenta e você enjoa de tomar. E aí você toma um dia, esquece no outro, e nunca cria constância. E suplemento só faz sentido quando você toma todo dia, de preferência no mesmo horário. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. Magnésio não é tudo igual. Se você pega qualquer um na prateleira sem olhar o rótulo, não sabe o que está levando. E é exatamente por isso que muita gente toma, toma, toma e não sabe nem o que está tomando. Mas agora vem a parte prática. Em vez de comprar tudo separado, que sai caro, e virar um porta-suplementos ambulante, esse produto aqui, o Magnésio 5 em 1 da Soufit, me chamou muito a atenção. Ele tem os 5 magnésios que o corpo humano precisa. Ou seja, você não precisa montar a fórmula sozinha. São 2 cápsulas e pronto. Outra coisa que eu gosto é que é em cápsula: não tem pó, não tem copo pra lavar e não tem gosto ruim pra encarar. Foi o que a minha amiga me indicou, e magnésio é um tipo de suplemento muito usado lá fora. Já deixei o link aqui embaixo. Se estiver aparecendo, é porque ainda tem estoque disponível.",
+ "_avisos": [
+  "Produto físico (regra 13): sem trilha no vídeo; música sem pedido no roteiro/ref -> 'Espresso - Sabrina Carpenter' (padrão do pedido), só no nome do arquivo.",
+  "Whisper do bruto adiantado ~0,3 s (mediana; p90 0,5-0,57 s): transcrição encaixada por alinhamento forçado MMS_FA (out/v1612-ad05-alinhar.py + out/v1612-ad05-aplicar-alinhado.py <p>; original em transcricao-orig.json e transcricao-antes-encaixe.json).",
+  "Legenda: o EDITOR pede letras brancas, borda preta e marcação vermelha = estilo padrão 'vermelho'.",
+  "Gravado como a ref: gancho de roupa normal (carro/cozinha) e jaleco branco no corpo (itens da criadora, cumpridos na gravação).",
+  "ads-literal: 4 REPETIÇÕES SUSPEITAS (4,06-9,42, 42,88-51,96, 69,49-83,71, 97,14-103,62) = frases paralelas/anáfora da copy ('o problema... o problema', 'toma, toma e toma', 'que você... que você'); transcrição lida inteira: uma tomada só, nenhuma tomada errada.",
+  "Copy não gravada (pequena, regra 11/12): 'A rotina estressante,' (ela vai direto para 'A noite mal dormida'). Falas fora da copy mantidas (naturais): 'viu?', 'tá?', 'Vai lá e garante o seu.'",
+  "Marca: a ficha casou 'Creatina Soufit' pelo nome da marca, mas ela fala e mostra o Magnésio 5 em 1 da Soufit (regra 8).",
+  "B-roll: não usado; ela mostra o pote do Magnésio 5 em 1 Soufit de 'Esse produto aqui' até o fim (folha out/v1612-ad07-folha.jpg).",
+  "piii.wav deste projeto: seno 1 kHz de 1,0 s no mesmo nível do piii.wav padrão (-27 dB RMS), porque 'perigoso' (0,87 s com o sopro) é mais longo que o padrão de 0,68 s."
+ ],
+ "mudosBruto": [
+  [
+   6.45,
+   7.32
+  ]
+ ],
+ "sons": [
+  {
+   "de": 6.45,
+   "arquivo": "public/projetos/v1612-ad07/piii.wav",
+   "dur": 0.87,
+   "volume": 9.0
+  }
+ ]
+}

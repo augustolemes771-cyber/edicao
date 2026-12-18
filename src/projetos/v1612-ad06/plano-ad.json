@@ -1,0 +1,48 @@
+{
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "_pendenciasUsuario": [],
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "cortar": [],
+ "manter": [],
+ "fotos": [],
+ "produto": [],
+ "_roteiro": "Vanessa: 16/12 AD 06 - Super Fibras - Soufit (MOSTRA o produto: pote na mão de 'Esse produto aqui' ~108 s até o fim -> sem B-roll); gancho de roupa normal no carro, jaleco branco no corpo; piii em 'perigoso' (6,73-7,50) e 'barriga' (28,38-28,78), legenda 'PERIG@SO'/'BARR@GA'; seta do CTA até o fim; sem headline; produto físico: sem música no vídeo.",
+ "_copy": "Bom, hoje é meu quarto dia tomando um suplemento de fibras e toma cuidado, porque ele é perigoso. Fica comigo que eu vou te explicar o que você precisa saber antes de começar a usar. Bom, muita gente toma fibra e fala que depois não vê diferença nenhuma, e eu vou te explicar o porquê de uma forma bem direta. Eu sempre fui a que come direitinho das minhas amigas. Salada, fruta, tudo certinho, e mesmo assim vivia com a barriga pesada e a rotina toda bagunçada. Eu tentei chá, receita da internet, comer mais verdura, e continuava do mesmo jeito. E o problema não era a comida. Eu até me alimentava com a melhor das intenções. O problema é o que falta no prato. A fibra é a que contribui pro equilíbrio da sua rotina alimentar. Ela ajuda a completar o que a alimentação do dia a dia quase nunca entrega. Por isso ela é tão procurada por quem se cuida e não sente o corpo responder. Só que o erro começa na forma. A fibra pura, sozinha, normalmente é aquela que tem textura grossa e que você enjoa de tomar. E aí você toma um dia, esquece no outro, e nunca cria constância. E a fibra só funciona quando você toma todo dia, no mesmo horário. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. Rotina saudável não é só fibra. Se você joga só uma fibra no copo e o resto fica de fora, a sua rotina não fecha. A fibra não trabalha sozinha. Ela precisa de três amigas: o magnésio, a L-glutamina e a cúrcuma. E é exatamente por isso que muita gente toma, toma, toma e não sente diferença nenhuma. Mas agora vem a parte prática. Em vez de comprar tudo separado, que sai caríssimo, e virar um porta-suplementos ambulante, esse produto aqui, o Super Fibras da Soufit, me chamou muito a atenção. Ele tem 5,7g de fibras por porção, com psyllium, inulina, mais 100mg de magnésio, 1000mg de L-glutamina e cúrcuma. Tudo numa dose só. Ou seja, você não precisa montar a fórmula sozinha. As fibras cuidam da sua ingestão diária. Foi o que a minha amiga me indicou, e fibra é um tipo de suplemento muito usado lá fora. Já deixei o link aqui embaixo. Se estiver aparecendo, é porque ainda tem estoque disponível.",
+ "_avisos": [
+  "Produto físico (regra 13): sem trilha no vídeo; música sem pedido no roteiro/ref -> 'Espresso - Sabrina Carpenter' (padrão do pedido), só no nome do arquivo.",
+  "Whisper do bruto adiantado ~0,3 s (mediana; p90 0,5-0,57 s): transcrição encaixada por alinhamento forçado MMS_FA (out/v1612-ad05-alinhar.py + out/v1612-ad05-aplicar-alinhado.py <p>; original em transcricao-orig.json e transcricao-antes-encaixe.json).",
+  "Legenda: o EDITOR pede letras brancas, borda preta e marcação vermelha = estilo padrão 'vermelho'.",
+  "Gravado como a ref: gancho de roupa normal (carro/cozinha) e jaleco branco no corpo (itens da criadora, cumpridos na gravação).",
+  "ads-literal: 4 REPETIÇÕES SUSPEITAS (36,98-41,94, 64,48-73,65, 96,10-97,22, 120,11-123,03) = frases paralelas/anáfora da copy ('o problema... o problema', 'toma, toma, toma', 'miligramas... miligramas'); transcrição lida inteira: uma tomada só, nenhuma tomada errada.",
+  "Fala x copy: 'quando você toma no mesmo dia, no mesmo horário' (copy: 'todo dia') -> legenda segue a fala. Ficha casou a marca Creatina Soufit também, mas ela fala e mostra o Super Fibras.",
+  "Grafia: 'aqui comer' -> 'a que come' (whisper-janela 20,8-24,0 ouviu 'aqui, come'; copy 'a que come direitinho').",
+  "B-roll: não usado; ela mostra o pote do Super Fibras Soufit de 'Esse produto aqui' até o fim (folha out/v1612-ad06-folha.jpg).",
+  "piii.wav deste projeto: seno 1 kHz de 1,0 s no mesmo nível do piii.wav padrão (-27 dB RMS), porque 'perigoso' (0,77 s) é mais longo que o padrão de 0,68 s."
+ ],
+ "mudosBruto": [
+  [
+   6.73,
+   7.5
+  ],
+  [
+   28.38,
+   28.78
+  ]
+ ],
+ "sons": [
+  {
+   "de": 6.73,
+   "arquivo": "public/projetos/v1612-ad06/piii.wav",
+   "dur": 0.77,
+   "volume": 9.0
+  },
+  {
+   "de": 28.38,
+   "arquivo": "public/projetos/v1612-ad06/piii.wav",
+   "dur": 0.4,
+   "volume": 9.0
+  }
+ ]
+}
