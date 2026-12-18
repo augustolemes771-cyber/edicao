@@ -6,7 +6,7 @@
   "Whisper do bruto adiantado 0,3-2,4 s (ex.: 'Essa bactéria' em 9,5 dentro da pausa 9,5-11,7; 'O NAC' em 49,5 dentro da pausa 49,4-51,8): transcrição encaixada por alinhamento forçado MMS_FA (out/ma-1812-ad03-alinhar.py + aplicar-alinhado.py; Whisper em transcricao-orig.json, com o nome corrigido em transcricao-antes-encaixe.json).",
   "Nome: 'H. finora' do Whisper corrigido para 'H. pylori' (copy).",
   "Produto: ela não segura nenhum pote em todo o bruto (folha out/ma-1812-ad03-folha.jpg e quadros 45,5-54 s: só aponta com o dedo) -> B-roll nac-alwaysfit-cheia.jpg (de .painel/mcf/ref/nac-alwaysfit.jpg, pote AlwaysFit Essencial NAC) em tela cheia, pedido 'sem tela dividida'. A foto da ficha (complexo-b-alwaysfit.jpg) é de outro produto da marca: não usada.",
-  "piii medido pela energia (blocos 20 ms, voz 150-1500 Hz e >4,5 kHz, out/ma-1812-ad03-perfil.py): 'inchaço' 16,24-16,90 (mudo 16,20-16,92), 'gordura' 30,53-30,92 (mudo 30,49-30,94), 'inflamado' 37,04-37,75 (mudo 37,02-37,76), 'desinflamou' 69,60-70,58 (mudo 69,56-70,60); som piii-longo.wav (1,3 s, mais longo que todos os mudos).",
+  "piii medido pela energia (blocos 20 ms, voz 150-1500 Hz e >4,5 kHz, out/ma-1812-ad03-perfil.py): 'inchaço' 16,24-16,90 (mudo 16,20-16,92), 'gordura' 30,53-30,92 (mudo 30,49-30,94), 'inflamado' 37,04-37,75 (mudo 37,02-37,76), 'desinflamou' 69,60-70,58 (mudo 69,56-70,60); som piii-longo.wav (1,3 s, mais longo que todos os mudos). Volume medido no final: com 1,3 o bipe ficou em -22,6 dB RMS contra fala mediana -19,6 dB (p90 -12,3); subido para 2,1 (+4,2 dB).",
   "Portão: 'transcricao-editada' com as palavras bipadas (texto com @) é alarme falso conhecido; 'congelado' no B-roll em tela cheia (foto parada pedida 'sem tela dividida') também.",
   "manter pela energia nas bordas de corte (out/ma-1812-ad03-cortes-voz.py, voz 150-1500 Hz e >4,5 kHz em blocos de 20 ms): /f/ de 'Fica' 5,58; fim de 'resistente' (-te vozeado até 33,32); emenda de 0,03 s dentro de 'sinusite, aquela' 88,55; vozeado do /b/ de 'bem' 117,62. Os demais pedaços cortados com energia alta no perfil 150-4000 Hz são respiração (voz 150-1500 < -5 dB, sem sibilante)."
  ],
@@ -63,25 +63,25 @@
    "de": 16.2,
    "arquivo": "public/projetos/ma-1812-ad03/piii-longo.wav",
    "dur": 0.72,
-   "volume": 1.3
+   "volume": 2.1
   },
   {
    "de": 30.49,
    "arquivo": "public/projetos/ma-1812-ad03/piii-longo.wav",
    "dur": 0.45,
-   "volume": 1.3
+   "volume": 2.1
   },
   {
    "de": 37.02,
    "arquivo": "public/projetos/ma-1812-ad03/piii-longo.wav",
    "dur": 0.74,
-   "volume": 1.3
+   "volume": 2.1
   },
   {
    "de": 69.56,
    "arquivo": "public/projetos/ma-1812-ad03/piii-longo.wav",
    "dur": 1.04,
-   "volume": 1.3
+   "volume": 2.1
   }
  ]
 }
