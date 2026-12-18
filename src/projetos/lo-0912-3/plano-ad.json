@@ -11,7 +11,7 @@
   "Ronco: recorte da ref já validado em lo-0912-6 (2,1-3,8 s da ref, sem voz, repetido com cruzamentos até 3,3 s; cauda já mais baixa, ~-13 dB, por baixo de 'As suas camisetas'); volume 0,45 (com 1,0 o ronco media -14,9 dB na pausa contra -22,8 dB da voz no final: 8 dB acima da fala; 0,45 deixa no nível da voz); dur 3,3 s na linha editada antes do 1,1x = 3,0 s no final (o conferir-ad exige dur).",
   "Headline: caixa opaca (PNG RGB) gerada por out/lo-0912-3-headline.py, entra como foto modo canto; 0-4,1 s do bruto = 0-3,0 s do final.",
   "Produto sem fundo entra por sobreposição com alfa DEPOIS do render do montar-ads (o montar-ads achata PNG transparente; regra 04/12): out/lo-0912-3-sobrepor.py, base out/lo-0912-3-final-base.mp4.",
-  "REEDIÇÃO 18/12: pedido 'inicio está muito lento' (regra 11/12 de lo-0812-2). O gancho segurava as fotos com manter nas pausas mudas em que ela aponta ([2.2,4.6] e [6.85,8.9]): ~4,3 s de silêncio nos 7,4 s iniciais. Tirados os dois manter: as pausas saem; fica só [2.25,3.05] (0,8 s) para o ronco ser ouvido (ronco 0,9 s, trecho 0,4-1,3 s do wav, antes 3,3 s). Fotos encadeadas: foto1 de 'assim?' (1,78) até 'camisetas' (5,15), foto2 de 5,15 até o fim de 'marcam assim?' (7,0); headline até 5,5 s do bruto (= ~3 s do final)."
+  "REEDIÇÃO 18/12, pedido 'inicio está muito lento' (regra 11/12 de lo-0812-2): o gancho segurava as fotos com manter nas pausas mudas em que ela só aponta ([2.2,4.6] e [6.85,8.9] = 3,3 s de pausa no editado, 3,0 s do final). O bruto NÃO existe mais (apagado de public/projetos em 11/12 e ausente do Drive), então o final foi refeito cortando as pausas do final entregue (out/lo-0912-3-reed1812.py; antes em out/lo-0912-3-final-antes.mp4): fica 0,8 s da 1ª pausa (bruto 2,25-3,05) com foto1 + ronco e o resto do ronco segue por baixo de 'As suas camisetas' como já era; foto1 encadeia na foto2 em 'camisetas' (5,6) e a foto2 sai logo depois de 'marcam assim?' (7,05); a 2ª pausa sai inteira; headline reposta até 3,0 s do final. Este plano descreve o resultado (manter/cortar/fotos); o ronco real é 0,8 s + cauda 1,0 s (não dá para escrever em 'sons'). Trechos/.ass/info/render reescritos pelo script."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
@@ -22,7 +22,7 @@
  "fotos": [
   {
    "de": 0,
-   "ate": 5.5,
+   "ate": 5.55,
    "img": "public/projetos/lo-0912-3/headline.png",
    "modo": "canto",
    "box": [
@@ -33,8 +33,8 @@
    ]
   },
   {
-   "de": 1.78,
-   "ate": 5.15,
+   "de": 2.25,
+   "ate": 5.55,
    "img": "public/projetos/lo-0912-3/foto1-intestino.png",
    "modo": "canto",
    "box": [
@@ -45,8 +45,8 @@
    ]
   },
   {
-   "de": 5.15,
-   "ate": 7.0,
+   "de": 5.6,
+   "ate": 7.05,
    "img": "public/projetos/lo-0912-3/foto2-barriga.png",
    "modo": "canto",
    "box": [
@@ -59,18 +59,26 @@
  ],
  "sons": [
   {
-   "de": 2.27,
-   "dur": 0.9,
-   "inicio": 0.4,
+   "de": 2.25,
+   "dur": 3.3,
    "arquivo": "public/projetos/lo-0912-3/ronco-3s3.wav",
    "volume": 0.45
   }
  ],
  "manter": [
   [
-   2.25,
+   2.2,
    3.05
   ]
  ],
- "cortar": []
+ "cortar": [
+  [
+   3.05,
+   4.48
+  ],
+  [
+   7.05,
+   10.28
+  ]
+ ]
 }
