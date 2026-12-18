@@ -3,7 +3,68 @@
  "produto": [],
  "fotos": [],
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   19.4,
+   19.56
+  ],
+  [
+   30.78,
+   31.02
+  ],
+  [
+   32.1,
+   32.32
+  ],
+  [
+   54.03,
+   54.25
+  ],
+  [
+   57.6,
+   57.72
+  ],
+  [
+   67.4,
+   67.72
+  ],
+  [
+   75.84,
+   76.02
+  ],
+  [
+   78.36,
+   78.58
+  ],
+  [
+   99.1,
+   99.3
+  ],
+  [
+   106.18,
+   106.3
+  ],
+  [
+   108.4,
+   108.6
+  ],
+  [
+   138.4,
+   138.6
+  ],
+  [
+   140.5,
+   140.66
+  ],
+  [
+   163.4,
+   163.52
+  ],
+  [
+   171.18,
+   171.46
+  ]
+ ],
  "_avisos": [
   "Tomada única: REPETIÇÃO SUSPEITA 14,4-20,2 ('o problema não é tomar ... Só que o problema') e 121,2-128,8 ('esse produto aqui ... esse aqui, ele já é') são frases da copy; nada cortado.",
   "Roupa: começa de regata rosa (dúvida, roupa normal) e veste a camisa branca enquanto fala 'Bom, muita gente toma magnésio' (6-14 s) = troca para o visual de especialista pedido no roteiro, gravada sem pausa; fica como gravado.",
@@ -11,7 +72,8 @@
   "Transcrição: o Whisper do bruto estava adiantado ~0,3-0,4 s (mediana) no vídeo inteiro (ex.: ad04 'muita' 5,90 no Whisper, ataque do /m/ em ~6,46 pela energia). Encaixe palavra a palavra por alinhamento forçado MMS_FA (out/mc-0512-ad04-alinhar.py + out/mc-0512-ad04-aplicar-alinhado.py, base transcricao-antes-encaixe.json; original em transcricao-orig.json, nada apagado).",
   "Selo BIGVU do app de gravação coberto por retângulo preto (drawbox x=925 y=1785 155x135) no vídeo inteiro, aplicado no out/mc-0512-ad04-sobrepor.py (regra 17/12).",
   "Produto sem fundo (PNG com alfa) entra por sobreposição depois do render do montar-ads (o montar-ads achata PNG transparente; regra 04/12): render em out/mc-0512-ad04-final-base.mp4 -> out/mc-0512-ad04-sobrepor.py -> out/mc-0512-ad04-final.mp4.",
-  "Música: nenhuma (regra 13). Produto físico: _musica vazio, a música entra na plataforma (mesma decisão de mc-1312-ad02)."
+  "Música: nenhuma (regra 13). Produto físico: _musica vazio, a música entra na plataforma (mesma decisão de mc-1312-ad02).",
+  "Bordas de corte medidas (out/mc-0512-ad04-buracos.py + energia 150-4000 Hz / razão >4,5 kHz / periodicidade em blocos de 20 ms; lição 14/12): o corte de pausas comia o /s/ final de 'músculos' (32,14-32,26), o 'co' + /s/ de 'costuma' (67,47-67,63), 70 ms do /s/ de 'Se ele' (171,23-171,40), o fim fraco de 'explicar' (78,42-78,56), de 'treonato' (138,40-138,50), de 'óxido' (140,49-140,57), de 'funcionamento' (30,86), 'erra' (75,82-75,86), 'magnésio' (57,60-57,68), 'comprando' (106,16-106,22) e encostava no ataque de 'Só' (19,45 e 54,09), 'sem' (99,20), 'separado' (108,46), 'diferente' (163,50): manter em todos. Os outros pedaços cortados (-34 a -45 dB, razão >4,5 kHz ~0 dB, periodicidade < 0,6) são respiração e saem."
  ],
  "_copy": "Compro magnésio na farmácia, pago 15 reais, bem baratinho, será que é a mesma coisa? Bom, muita gente toma magnésio e fala que depois não vê efeito nenhum, e eu vou te explicar o porquê de uma forma bem direta. O que eu vejo é que o problema não é tomar. A pessoa até vai na boa intenção, mas o problema é o tipo de magnésio que ela escolhe. O magnésio, a gente sabe, é essencial pro nosso corpo. Ele auxilia no funcionamento dos músculos, do sistema nervoso, na produção de energia e na saúde dos ossos e dos dentes. Por isso ele é tão procurado por quem vive naquele cansaço, aquela fadiga, aquele corpo pesado, que chega no fim do dia sem pique pra nada. Só que o erro começa na forma do magnésio. Muitas dessas versões mais baratas trazem só o óxido de magnésio. E essa é uma forma que o nosso corpo costuma absorver pouco. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. Magnésio não é tudo igual. Existe o dimalato, o bisglicinato, o citrato, o taurato, o treonato, e cada um é uma forma diferente de levar magnésio pro nosso corpo. E é por isso que não dá pra escolher só pelo preço, sem olhar o que tem dentro do pote. Mas agora vem a parte prática. Em vez de sair comprando tudo separado, que sai caríssimo, e virar um porta-comprimidos ambulante tomando várias cápsulas o dia todo, esse produto aqui, o Magnésio Active 7 da Revita Beauty, me chamou muito a atenção. Esse aqui é um magnésio já completo. Ele tem o dimalato, o bisglicinato, o citrato, o taurato, o treonato, o quelato e o óxido.\u000b São 7 formas de magnésio numa fórmula só. Ou seja, você não precisa montar a fórmula sozinha. Já vem tudo junto, num pote só. Outra coisa que eu gosto nesse da Revita Beauty é que é prático, vem em cápsulas, são 60 no pote, e tem um ótimo custo-benefício, diferente de ficar montando um monte de potinho em casa. Já deixei o link aqui abaixo. Se ele estiver aparecendo pra você, deu sorte, viu? É só apertar, garantir o seu e começar a cuidar de você.",
  "_produtoFisico": true,

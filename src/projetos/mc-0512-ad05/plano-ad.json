@@ -15,6 +15,14 @@
   [
    61.8,
    62.48
+  ],
+  [
+   22.77,
+   22.95
+  ],
+  [
+   36.05,
+   36.3
   ]
  ],
  "_avisos": [
@@ -28,7 +36,8 @@
   "Transcrição: o Whisper do bruto estava adiantado ~0,3-0,4 s (mediana) no vídeo inteiro (ex.: ad04 'muita' 5,90 no Whisper, ataque do /m/ em ~6,46 pela energia). Encaixe palavra a palavra por alinhamento forçado MMS_FA (out/mc-0512-ad05-alinhar.py + out/mc-0512-ad05-aplicar-alinhado.py, base transcricao-antes-encaixe.json; original em transcricao-orig.json, nada apagado).",
   "Selo BIGVU do app de gravação coberto por retângulo preto (drawbox x=925 y=1785 155x135) no vídeo inteiro, aplicado no out/mc-0512-ad05-sobrepor.py (regra 17/12).",
   "Produto sem fundo (PNG com alfa) entra por sobreposição depois do render do montar-ads (o montar-ads achata PNG transparente; regra 04/12): render em out/mc-0512-ad05-final-base.mp4 -> out/mc-0512-ad05-sobrepor.py -> out/mc-0512-ad05-final.mp4.",
-  "Música: nenhuma (regra 13). Produto físico: _musica vazio, a música entra na plataforma (mesma decisão de mc-1312-ad02)."
+  "Música: nenhuma (regra 13). Produto físico: _musica vazio, a música entra na plataforma (mesma decisão de mc-1312-ad02).",
+  "Bordas de corte medidas (out/mc-0512-ad05-buracos.py + energia; lição 14/12): o corte comia o /s/ inicial de 'Simplesmente' (22,82-22,94) e o 'a' final fraco de 'amiga' (36,06-36,24): manter."
  ],
  "_copy": "Sabe essas propagandas de TikTok Shop que aparecem toda hora?\u000b Pois é, aí você fala, nossa, deve ser mó golpe, porque toda hora alguém posta e isso não deve ser bom pro intestino, nem bom de engolir, nem bom de nada. Paguei minha língua, comprei esse MOUNJARIN e acabei com o pote e pedi outro porque eu gostei. Simplesmente estou fazendo a minha rotina de todo dia, que eu faço todo dia de manhã.\u000b Tomo as minhas cápsulas do MOUNJARIN, que é de psyllium, uma fibra de origem vegetal.\u000b E como eu não posso acordar e já tomar o café, que é esse meu cafezinho, então eu tomo primeiro o MOUNJARIN e depois eu tomo o café.\u000b E tava na promoção, eu comprei por uma fração do preço. Não sei se ainda tá nessa promoção.\u000b Só apertar aqui no link abaixo e pegar o seu.",
  "_produtoFisico": true,
