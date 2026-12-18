@@ -10,7 +10,8 @@
   "REPETIÇÃO SUSPEITA 35-40 s e 59-72 s: enumeração da própria copy ('em outro' x5; ácido hialurônico/resveratrol/retinol/biotina em duas frases diferentes), não é tomada",
   "a criadora falou 'pra eu conseguir tudo isso aqui', 'Sairia caríssimo', 'pesquisei muito', 'Ele é o Rejuvex da Life In' (sem 'Ultra' e 'Suplementos'), 'Só não comete o mesmo erro', 'tá?'/'hein?'/'viu?', 'um, dois, três potes', 'aqui abaixo pra você, ó' e 'você' no lugar de 'tu': legenda segue a fala (regra de 16/12)",
   "'retenção de água' faz parte da copy e o roteiro não pede mudo: não foi mutado (regra 6 só vale quando o roteiro manda)",
-  "_musica: o roteiro não pede música; nome padrão dos ADs da Vanessa só para o nome do arquivo; nenhuma música entra no vídeo (regra 13)"
+  "_musica: o roteiro não pede música; nome padrão dos ADs da Vanessa só para o nome do arquivo; nenhuma música entra no vídeo (regra 13)",
+  "manter nas bordas de 24 cortes de pausa com voz (fim de palavra fraco / ataque de /s/), medidas pela energia 150-4000 Hz e razão >4,5 kHz em blocos de 10 ms (out/v1612-ad03-bordas.py; lições 12/12 e 14/12)"
  ],
  "_pendenciasUsuario": [
   {
@@ -112,6 +113,18 @@
   [
    107.697,
    107.837
+  ],
+  [
+   63.497,
+   63.557
+  ],
+  [
+   84.497,
+   84.57
+  ],
+  [
+   101.797,
+   101.87
   ]
  ],
  "semRegravacao": true,
