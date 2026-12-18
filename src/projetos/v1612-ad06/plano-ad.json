@@ -37,7 +37,8 @@
   "Grafia: 'aqui comer' -> 'a que come' (whisper-janela 20,8-24,0 ouviu 'aqui, come'; copy 'a que come direitinho').",
   "B-roll: não usado; ela mostra o pote do Super Fibras Soufit de 'Esse produto aqui' até o fim (folha out/v1612-ad06-folha.jpg).",
   "piii.wav deste projeto: seno 1 kHz de 1,0 s no mesmo nível do piii.wav padrão (-27 dB RMS), porque 'perigoso' (0,77 s) é mais longo que o padrão de 0,68 s.",
-  "manter 1,00-1,10 (/b/ de 'Bom' começa 1,05, encostado no 1º corte), 7,10-7,45 (sem corte dentro do bipe de 'perigoso', para o piii não passar por cima de 'Fica'), 24,18-24,33 (/s/ de 'Salada' começa 24,23) e 81,28-81,42 (/s/ de 'Se' começa 81,33): medidos por energia em blocos de 10 ms (out/v1612-ad05-bordas.py). Demais bordas: respiração/estalo."
+  "manter 1,00-1,10 (/b/ de 'Bom' começa 1,05, encostado no 1º corte), 7,10-7,45 (sem corte dentro do bipe de 'perigoso', para o piii não passar por cima de 'Fica'), 24,18-24,33 (/s/ de 'Salada' começa 24,23) e 81,28-81,42 (/s/ de 'Se' começa 81,33): medidos por energia em blocos de 10 ms (out/v1612-ad05-bordas.py). Demais bordas: respiração/estalo.",
+  "rosto.json: queixo pegou a mão (86,0 s: 1730 -> 793, mediana dos vizinhos; original em rosto-orig.json), para a legenda não pular para o pé da tela (lição 12/12)."
  ],
  "mudosBruto": [
   [
