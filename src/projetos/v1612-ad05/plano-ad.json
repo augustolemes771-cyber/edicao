@@ -5,7 +5,12 @@
  "estiloLegenda": "vermelho",
  "headline": null,
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   51.91,
+   52.06
+  ]
+ ],
  "fotos": [],
  "produto": [],
  "_roteiro": "Vanessa: 16/12 AD 05 - Creatina 3 em 1 - Soufit (MOSTRA o produto: pote na mão de 'Esse produto aqui' ~105 s até o fim -> sem B-roll); gancho de roupa normal na cozinha, jaleco branco no corpo; piii em 'pochete' (25,18-25,66) e 'bucho' (32,91-33,34), legenda 'POCH@TE'/'BUCH@'; seta do CTA até o fim; sem headline; produto físico: sem música no vídeo.",
@@ -18,7 +23,8 @@
   "ads-literal: 5 REPETIÇÕES SUSPEITAS (4,49-11,02, 33,37-38,16, 61,32-67,46, 93,40-94,12, 111,22-117,64) = frases paralelas/anáfora da copy ('o problema... o problema', 'treina, treina e treina', 'gramas... gramas'); transcrição lida inteira: uma tomada só, nenhuma tomada errada.",
   "Fala x copy: ela diz '200 gramas de L-Teanina' (copy: 200mg; alinhamento: 'gramas' 0,68 x 'miligramas' 0,34) -> legenda segue a fala. Não gravado (pequeno): 'no mesmo horário' (diz 'todos os dias').",
   "Grafia: 'L-T-Anina' -> 'L-Teanina', 'Gaba' -> 'GABA' (Whisper).",
-  "B-roll: não usado; ela mostra o pote da Creatina Soufit de 'Esse produto aqui' até o fim (folha out/v1612-ad05-folha.jpg)."
+  "B-roll: não usado; ela mostra o pote da Creatina Soufit de 'Esse produto aqui' até o fim (folha out/v1612-ad05-folha.jpg).",
+  "manter 51,91-52,06: o corte de pausa comia o começo do /s/ de 'Só' (ataque 51,97, razão >4,5 kHz em blocos de 10 ms; out/v1612-ad05-bordas.py). Demais bordas medidas: respiração/estalo de lábio (voz sem grave), sem sílaba comida."
  ],
  "mudosBruto": [
   [

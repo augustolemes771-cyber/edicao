@@ -20,6 +20,7 @@
  "_avisos": [
   "Repetições do ads-literal 3,5-10,2 ('toda hora ... toda hora'), 11,3-13,0 ('nem bom de ... nem bom') e 25,1-27,3 ('todos os dias ... todos os dias') são da copy: uma tomada só, nada cortado.",
   "manter [11,50, 13,90]: 'E nem bom de engolir e nem bom pra nada' é anáfora da copy ('nem bom de engolir, nem bom de nada'), o montar tomava como regravação. manter [31,90, 33,10]: 'psyllium' ('pi' vozeado 31,96-32,24, /s/ 32,28-32,58, 'lium' 32,60-33,04 pela energia); o silencios.json marcava o /s/ como pausa e o montar jogava fora o 'pi' como fragmento órfão.",
+  "semRegravacao: true: mesmo com o manter, o detector de regravação cortava 'E nem bom de engolir' (anáfora da copy); o vídeo é uma tomada só (nenhuma tomada errada a cortar à mão).",
   "manter [61,80, 62,48]: o 'seu' final (/s/ 61,80-61,96, 'eu' até 62,14) fica inteiro até o fim do bruto (62,49).",
   "'maior golpe': whisper-janela 5,4-7,4 ouve 'maior' (copy 'mó'); legenda segue a fala.",
   "Ângulo: o roteiro pede gravar de baixo para cima como a ref; ela gravou de baixo (celular abaixo do rosto), como pedido.",
@@ -34,5 +35,6 @@
  "_musica": "",
  "estiloLegenda": "vermelho",
  "split": [],
- "_pendenciasUsuario": []
+ "_pendenciasUsuario": [],
+ "semRegravacao": true
 }

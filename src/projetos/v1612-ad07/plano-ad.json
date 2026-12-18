@@ -5,7 +5,12 @@
  "estiloLegenda": "vermelho",
  "headline": null,
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   81.02,
+   81.14
+  ]
+ ],
  "fotos": [],
  "produto": [],
  "_roteiro": "Vanessa: 16/12 AD 07 - Magnésio 5 em 1 - Soufit (MOSTRA o produto: pote na mão de 'Esse produto aqui' ~117 s até o fim -> sem B-roll); gancho de roupa normal no carro, jaleco branco no corpo; piii em 'perigoso' (6,45-7,32), legenda 'PERIG@SO'; seta do CTA até o fim; sem headline; produto físico: sem música no vídeo.",
@@ -19,7 +24,8 @@
   "Copy não gravada (pequena, regra 11/12): 'A rotina estressante,' (ela vai direto para 'A noite mal dormida'). Falas fora da copy mantidas (naturais): 'viu?', 'tá?', 'Vai lá e garante o seu.'",
   "Marca: a ficha casou 'Creatina Soufit' pelo nome da marca, mas ela fala e mostra o Magnésio 5 em 1 da Soufit (regra 8).",
   "B-roll: não usado; ela mostra o pote do Magnésio 5 em 1 Soufit de 'Esse produto aqui' até o fim (folha out/v1612-ad07-folha.jpg).",
-  "piii.wav deste projeto: seno 1 kHz de 1,0 s no mesmo nível do piii.wav padrão (-27 dB RMS), porque 'perigoso' (0,87 s com o sopro) é mais longo que o padrão de 0,68 s."
+  "piii.wav deste projeto: seno 1 kHz de 1,0 s no mesmo nível do piii.wav padrão (-27 dB RMS), porque 'perigoso' (0,87 s com o sopro) é mais longo que o padrão de 0,68 s.",
+  "manter 81,02-81,14: pré-vozeamento do 'E' (81,05-81,08) encostado no corte. Demais bordas medidas: respiração/estalo, sem sílaba comida (out/v1612-ad05-bordas.py)."
  ],
  "mudosBruto": [
   [

@@ -5,7 +5,24 @@
  "estiloLegenda": "vermelho",
  "headline": null,
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   1.0,
+   1.1
+  ],
+  [
+   7.1,
+   7.45
+  ],
+  [
+   24.18,
+   24.33
+  ],
+  [
+   81.28,
+   81.42
+  ]
+ ],
  "fotos": [],
  "produto": [],
  "_roteiro": "Vanessa: 16/12 AD 06 - Super Fibras - Soufit (MOSTRA o produto: pote na mão de 'Esse produto aqui' ~108 s até o fim -> sem B-roll); gancho de roupa normal no carro, jaleco branco no corpo; piii em 'perigoso' (6,73-7,50) e 'barriga' (28,38-28,78), legenda 'PERIG@SO'/'BARR@GA'; seta do CTA até o fim; sem headline; produto físico: sem música no vídeo.",
@@ -19,7 +36,8 @@
   "Fala x copy: 'quando você toma no mesmo dia, no mesmo horário' (copy: 'todo dia') -> legenda segue a fala. Ficha casou a marca Creatina Soufit também, mas ela fala e mostra o Super Fibras.",
   "Grafia: 'aqui comer' -> 'a que come' (whisper-janela 20,8-24,0 ouviu 'aqui, come'; copy 'a que come direitinho').",
   "B-roll: não usado; ela mostra o pote do Super Fibras Soufit de 'Esse produto aqui' até o fim (folha out/v1612-ad06-folha.jpg).",
-  "piii.wav deste projeto: seno 1 kHz de 1,0 s no mesmo nível do piii.wav padrão (-27 dB RMS), porque 'perigoso' (0,77 s) é mais longo que o padrão de 0,68 s."
+  "piii.wav deste projeto: seno 1 kHz de 1,0 s no mesmo nível do piii.wav padrão (-27 dB RMS), porque 'perigoso' (0,77 s) é mais longo que o padrão de 0,68 s.",
+  "manter 1,00-1,10 (/b/ de 'Bom' começa 1,05, encostado no 1º corte), 7,10-7,45 (sem corte dentro do bipe de 'perigoso', para o piii não passar por cima de 'Fica'), 24,18-24,33 (/s/ de 'Salada' começa 24,23) e 81,28-81,42 (/s/ de 'Se' começa 81,33): medidos por energia em blocos de 10 ms (out/v1612-ad05-bordas.py). Demais bordas: respiração/estalo."
  ],
  "mudosBruto": [
   [
