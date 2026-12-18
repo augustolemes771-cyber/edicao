@@ -1,0 +1,62 @@
+{
+ "_roteiro": "Mariana: 18/12 AD 04 - NAC Nação Verde (seção AD 04 do roteiro ma.md, 'Esse aqui é livre'; NÃO mostra o produto -> B-roll do produto em tela cheia, sem tela dividida, em 'é esse daqui que você tá precisando, o NAC da Nação Verde'); tela dividida com o clipe de cima da ref 1797506818475 do início até o fim de 'pylori'; piii em 'desinflamou' (legenda DESINFL@MOU); legenda vermelho padrão (ref 1789378895428); seta do CTA até o fim; sem headline; sem música.",
+ "_copy": "Existe uma bactéria que quase 80% da população brasileira tem, e é a H. pylori. E ela causa esses sintomas: refluxo, gases acumulados, muco, aquele catarro chato que fica aqui enchendo o saco. Quando ela avança, ela atrapalha até mesmo na digestão, a boca fica com cheiro ruim, sensação de amargo, e leva também a gripes e dores de garganta, porque um corpo inflamado derruba a sua imunidade. E se você percebeu que tem alguns desses sintomas que eu acabei de citar, é esse daqui que você tá precisando: o NAC da Nação Verde. Não é remédio, é um suplemento natural. E como você vai encontrar o original? Procura o NAC da Nação Verde direto aqui no link abaixo. Depois que eu passei a tomar esse daqui, o meu corpo desinflamou, melhorou muito a minha disposição, o meu sono, até mesmo a minha respiração. O NAC faz o seu corpo produzir glutationa, que é o melhor antioxidante que a gente tem, e é famoso por limpar o sistema respiratório. Aquele catarro, aquela sinusite, aquela bronquite, aquela respiração pesada? Vai embora. E nesse link aqui embaixo que eu tô deixando pra você, o preço tá excelente. Duas cápsulas ao dia, depois das principais refeições, já dão esse efeito mais duradouro, você vai se sentir bem melhor mesmo. Aproveita porque é oferta relâmpago que pode acabar a qualquer momento.",
+ "_avisos": [
+  "Seção do roteiro: ma-1812-ad01 e ma-1812-ad04 têm a MESMA copy (AD 01 e AD 04 NAC Nação Verde de ma.md). Desempate pela coluna da criadora: AD 01 pede 'vídeo todo de jaleco ou roupa branca (social)'; AD 04 diz 'Esse aqui é livre'. Este bruto (arquivo '18 12 AD 04') tem regata preta e boné: é o AD 04 (o irmão ad01 está de camisa branca social = AD 01). Ficha mantida.",
+  "Whisper do bruto adiantado até ~1,8 s no começo e 0,4-1,3 s no resto (Existe em 0,15 x voz em 1,79): transcrição encaixada por alinhamento forçado MMS_FA (out/ma-1812-ad04-alinhar.py + out/ma-1812-ad04-aplicar-alinhado.py; Whisper original em transcricao-whisper.json / transcricao-orig.json, antes do encaixe em transcricao-antes-encaixe.json). 'Gapilore' -> 'H.' + 'pylori.' (duas entradas). 'E' inicial alucinado (não falado; whisper-janela começa em 'existe' 1,79) levado para dentro da pausa inicial cortada.",
+  "Tomada errada cortada 91,5-96,55: 'Então aproveita porque a oferta é relâmpago que...' (parou); fica a 2ª tomada 'Então aproveita porque a oferta relâmpago que pode acabar a qualquer momento' (whisper-janela 90,5-96,8 e 96,5-101).",
+  "Repetição suspeita 32,34-41,84 do ads-literal = 'o NAC da Nação Verde' 2x, que a própria copy repete (não é tomada).",
+  "Produto: nenhum pote em nenhum quadro do bruto (folha out/ma-1812-ad04-folha.jpg) -> B-roll nac-cheia.jpg em tela cheia (roteiro: 'sem tela dividida').",
+  "Tela dividida: clipe de cima da ref 1797506818475 (mesmo recorte do lo-1712-4: 0,1-3,95 s, crop 576x370 sem a tarja e sem o médico), em loop até o fim de 'pylori' (6,3); a pausa 6,33-6,9 é cortada.",
+  "piii: 'desinflamou' medido pela energia 50,15-51,02 (whisper-janela 48,3-51,33: 'ele' 49,99-50,18); mudo 50,10-51,06 com piii-longo.wav (seno 1 kHz 1,3 s) na duração do mudo."
+ ],
+ "_pendenciasUsuario": [],
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "cortar": [
+  [
+   0.0,
+   1.77
+  ],
+  [
+   91.5,
+   96.55
+  ]
+ ],
+ "split": [
+  {
+   "de": 0.0,
+   "ate": 6.86,
+   "video": "public/projetos/ma-1812-ad04/ssstik.io_1797506818475.mp4",
+   "inicio": 0.1,
+   "len": 3.85,
+   "crop": "576:370:0:0"
+  }
+ ],
+ "fotos": [],
+ "produto": [
+  {
+   "de": 30.28,
+   "ate": 34.43,
+   "img": "public/projetos/ma-1812-ad04/nac-cheia.jpg",
+   "modo": "cheia"
+  }
+ ],
+ "headline": null,
+ "mudosBruto": [
+  [
+   50.1,
+   51.06
+  ]
+ ],
+ "sons": [
+  {
+   "de": 50.1,
+   "arquivo": "public/projetos/ma-1812-ad04/piii-longo.wav",
+   "dur": 0.96,
+   "volume": 1.3
+  }
+ ],
+ "rostoY": 778,
+ "olhosY": 716
+}

@@ -1,0 +1,37 @@
+{
+ "_roteiro": "Mariana: 18/12 AD 02 - NAC Always Fit (rot/ma.md seção [335] 'AD 02 - Nac - Always Fit'). Não mostra o produto em nenhum quadro: B-roll do pote NAC Always Fit (.painel/mcf/ref/nac-alwaysfit.jpg) SEM tela dividida, foto pequena no canto de cima à esquerda (lado para onde ela aponta o dedo para cima em 'É esse aqui, ó'), na 1ª menção 'É esse aqui, ó, que você tá precisando. É o NAC da Always Fit... suplemento natural' e do CTA final 'Ó, eu vou deixar o link aqui embaixo' até o fim; piii em 'inchaço', 'gordura', 'inflamado' e 'desinflamou' (medidos no bruto pela energia, texto censurado na legenda); legenda vermelho (ref ssstik 1789378895428 = padrão); seta do CTA até o fim; sem headline, sem tela dividida, sem música",
+ "_copy": "Existe uma bactéria que quase 80% da população brasileira tem, e é a H. pylori. E ela causa esses sintomas: aquela disposição que some do nada, aquele inchaço que não sai, o intestino travado, e aquela sensação de cansaço mesmo depois de dormir a noite toda. Quando ela avança, ela atrapalha até a digestão, o fígado começa a trabalhar mal, a gordura abdominal fica mais resistente, e a imunidade vai lá pra baixo, porque um corpo inflamado fica vulnerável a qualquer coisa. E se você percebeu que tem alguns desses sintomas que eu acabei de citar, é esse daqui que você tá precisando: o NAC da Always Fit. Não é remédio, é um suplemento natural. E como você vai encontrar o original? Procura o NAC da Always Fit direto aqui no link abaixo. Depois que eu passei a tomar esse daqui, o meu corpo desinflamou, melhorou muito a minha disposição, o meu sono, até mesmo a minha respiração. O NAC faz o seu corpo produzir glutationa, que é o melhor antioxidante que a gente tem, e é famoso por limpar o sistema respiratório. Aquele catarro, aquela sinusite, aquela bronquite, aquela respiração pesada? Vai embora. A fórmula ainda tem selênio, que, segundo a Anvisa, ajuda a proteger as células contra os radicais livres e apoia a manutenção do sistema imune. E nesse link aqui embaixo, o preço tá excelente. Uma cápsula ao dia, depois da refeição principal, já dão esse efeito mais duradouro, você vai se sentir bem melhor mesmo. Aproveita porque é oferta relâmpago que pode acabar a qualquer momento.",
+ "_pendenciasUsuario": [],
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "cortar": [],
+ "manter": [],
+ "mudosBruto": [
+  [11.2, 11.86],
+  [22.61, 23.22],
+  [28.3, 28.92],
+  [57.67, 58.56]
+ ],
+ "sons": [
+  {"de": 11.2, "arquivo": "public/projetos/ma-1812-ad02/piii.wav", "dur": 0.66, "volume": 3.5},
+  {"de": 22.61, "arquivo": "public/projetos/ma-1812-ad02/piii.wav", "dur": 0.61, "volume": 3.5},
+  {"de": 28.3, "arquivo": "public/projetos/ma-1812-ad02/piii.wav", "dur": 0.62, "volume": 3.5},
+  {"de": 57.67, "arquivo": "public/projetos/ma-1812-ad02/piii.wav", "dur": 0.89, "volume": 3.5}
+ ],
+ "produto": [],
+ "fotos": [
+  {"img": "public/projetos/ma-1812-ad02/nac-alwaysfit.jpg", "de": 36.6, "ate": 45.66, "modo": "canto", "box": [30, 60, 280, 474]},
+  {"img": "public/projetos/ma-1812-ad02/nac-alwaysfit.jpg", "de": 93.3, "ate": 200, "modo": "canto", "box": [30, 60, 280, 474]}
+ ],
+ "seta": 93.3,
+ "_avisos": [
+  "Tomadas: gravação limpa, uma tomada só. A REPETIÇÃO SUSPEITA 39,22-49,74 s do ads-literal é a anáfora da própria copy ('o NAC da Always Fit' 2x: 'É o NAC da Always Fit' e 'Procura o NAC da Always Fit'); nada cortado à mão.",
+  "Transcrição: o Whisper do bruto adiantava ~0,37 s (mediana, até 1,9 s): encaixada palavra a palavra por alinhamento forçado MMS_FA antes do 1º montar (out/ma-1812-ad02-alinhar.py + out/ma-1812-ad02-aplicar-alinhado.py, receita ma-1012-ad01); original em transcricao-orig.json; nenhuma palavra apagada. Grafia: 'pígado' -> 'fígado' (erro do Whisper).",
+  "piii: medidos pela energia (out/ma-1812-ad02-bandas.py): 'inchaço' = 'Aquele' /k/ 11,02, 'le' até ~11,22, /ʃ/ 11,30-11,46, /s/ 11,64-11,80, 'que' 11,88 -> mudo 11,20-11,86; 'gordura' = 'mal' até 22,59, 'gor' 22,63 (whisper-janela 'Algo' 22,56-22,78 = 'A gor'), 'dura' 22,97-23,20 -> mudo 22,61-23,22; 'inflamado' = 'corpo' até 28,30, 'in' 28,34, /f/ 28,46-28,54, 'mado' até 28,91, /f/ de 'fica' 28,92 -> mudo 28,30-28,92; 'desinflamou' = 'ele' 57,51-57,67, /z/ 57,73-57,93, /f/ 58,05-58,13, 'mou' até 58,55, depois respiração -> mudo 57,67-58,56. piii.wav 1 kHz 1,2 s (mais longo que todos os mudos). Legenda censurada 'INCH@ÇO', 'GORD@RA', 'INFL@MADO', 'DESINFL@MOU'. A reprova transcricao-editada do portão com palavras com @ é a falsa conhecida (regra 14/12).",
+  "Produto: ela NÃO mostra o pote em nenhum quadro (folha do bruto a cada 3 s, out/ma-1812-ad02-folha.jpg; quadros 37-45 s e 93-110 s em out/ma-1812-ad02-gestos.jpg). B-roll do NAC Always Fit (nac-alwaysfit.jpg, rótulo AlwaysFit NAC 600 mg) SEM tela dividida, foto pequena no canto de cima à esquerda [30,60,280,474]: em 'É esse aqui, ó' ela levanta o indicador do lado esquerdo do vídeo, apontando para cima, então a foto fica desse lado (regra 11/12 e 16/12). 1ª menção 36,60-45,66 s do bruto ('É esse aqui, ó ... suplemento natural', sai antes de 'E como você vai encontrar' 45,71) e do CTA final 'Ó, eu vou deixar o link aqui embaixo' (93,30) ao fim.",
+  "Seta: no CTA final 'Ó, eu vou deixar o link aqui embaixo' (93,30 s do bruto) até o fim, como em lo-1712-1 (mesma copy NAC).",
+  "Copy x fala (legenda segue a fala): 'quase 80% da população tem' (sem 'brasileira'), 'E ela é a H. pylori', 'os seguintes sintomas', 'A gordura abdominal, ela fica', 'E a imunidade, ó, vai lá pra baixo', 'algum desses sintomas', 'É esse aqui, ó', 'Ele não é remédio, tá? Ele é um suplemento natural', 'Direto aqui, ó, nesse link aqui embaixo', 'O meu corpo, ele desinflamou', 'Acredita?', 'Aquele catarro, sabe?', 'Então, ela vai embora', 'Ó, eu vou deixar o link aqui embaixo. O preço tá excelente', 'de verdade' (copy: mesmo). Nenhuma frase da copy deixou de ser gravada.",
+  "Roupa: ela grava de camisa social branca/azul muito clara (item 1 do roteiro, feito pela criadora)."
+ ]
+}
