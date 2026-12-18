@@ -55,8 +55,11 @@
   "'bless.' (Whisper) corrigido para 'Blessy.' em 18,63 s (grafia, sem apagar palavra).",
   "Selo BIGVU: este arquivo NÃO foi gravado no BIGVU (é um story exportado do Instagram, 720x1280); conferido o canto de baixo à direita em 15 quadros (out/mc-0000-ad01-canto.jpg): não há selo, só a camisa dela. Retângulo preto não aplicado para não criar uma tarja preta sem motivo.",
   "F6 'sem legenda': o aviso vem do roteiro de Creatina (seção [275]) que o casamento escolheu com 0,02; este vídeo não tem roteiro e a regra do usuário de 11/12 para story sem roteiro é legenda simples vermelho padrão. Legenda mantida.",
-  "manter: começo 'Gente, esses dias eu tô, tipo assim, mais formiga' (0,15-3,0 s) falado baixo (-40 a -50 dB na banda da voz, ~10 dB abaixo do resto) e o corte de pausas picotava a frase em 4 pedaços; idem 'a minha irmã' (4,45-5,55), 'esse bolinho' (9,15-10,3), 'o meu Blessy' (18,15-18,75) e 'porque se você' (43,6-44,0), que o montar-ads listava como palavras sem áudio. Também bordas com /ʒ/ /s/ /d/ fracos (razão >4,5 kHz alta): 'Desde' (25,85-26,06), 'Hoje eu' (29,4-29,8), 'mas assim' (31,28-31,56), 'deixar o' (40,76-40,96)."
+  "manter: começo 'Gente, esses dias eu tô, tipo assim, mais formiga' (0,15-3,0 s) falado baixo (-40 a -50 dB na banda da voz, ~10 dB abaixo do resto) e o corte de pausas picotava a frase em 4 pedaços; idem 'a minha irmã' (4,45-5,55), 'esse bolinho' (9,15-10,3), 'o meu Blessy' (18,15-18,75) e 'porque se você' (43,6-44,0), que o montar-ads listava como palavras sem áudio. Também bordas com /ʒ/ /s/ /d/ fracos (razão >4,5 kHz alta): 'Desde' (25,85-26,06), 'Hoje eu' (29,4-29,8), 'mas assim' (31,28-31,56), 'deixar o' (40,76-40,96).",
+  "Transcrição inteira realinhada palavra a palavra (alinhamento forçado MMS_FA; Whisper ~0,3 s adiantado na mediana e até 2,7 s em 'E é isso, eu vou deixar o meu cupom', que ele punha em cima do trecho em que ela só mexe o copo; o 1º portão reprovou legenda-sincronia ali). Original em transcricao-orig.json e transcricao-antes-alinhar.json.",
+  "cortar [38,9-40,92]: depois de 'tomando um mate, ó.' ela fica ~2,5 s calada mexendo o copo com a colher (barulho da colher, sem fala; conferido nos quadros out/mc-0000-ad01-q39.jpg). Pausa cortada; para o cortar valer foi posto um placeholder ' x' (_inserida) no transcricao.json, que não aparece na legenda.",
+  "manter nas bordas 25,85-26,06 / 29,4-29,8 / 31,28-31,56 deixou essas 3 pausas curtas (0,14-0,25 s) inteiras: preferi manter pausa curta a arriscar comer o 'D' de 'Desde', o 'je eu' de 'Hoje eu' e o 'ss' de 'assim' (fala fraca)."
  ],
  "_pendenciasUsuario": [],
- "seta": 41.0
+ "seta": 41.04
 }
