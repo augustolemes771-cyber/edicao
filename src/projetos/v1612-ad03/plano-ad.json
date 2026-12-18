@@ -10,7 +10,8 @@
   "REPETIÇÃO SUSPEITA 3-14 s, 29-34 s e 52-63 s: enumeração e frases da própria copy (ralo/banho em duas frases diferentes; 'em outro' x5; biotina/zinco/selênio em duas frases), não é tomada",
   "grafia: 'sistema' (Whisper) -> 'cisteína'; 'porta-pote exambulante' -> 'porta-potes ambulante'",
   "a criadora falou 'Sairia caríssimo', 'pesquisei muito', 'Ele é o Fit Hair', 'tá?'/'viu?' em várias frases, 'um, dois, três potes' e 'você' no lugar de 'tu': legenda segue a fala (regra de 16/12)",
-  "_musica: o roteiro não pede música; nome padrão dos ADs da Vanessa só para o nome do arquivo; nenhuma música entra no vídeo (regra 13)"
+  "_musica: o roteiro não pede música; nome padrão dos ADs da Vanessa só para o nome do arquivo; nenhuma música entra no vídeo (regra 13)",
+  "manter nas bordas de 13 cortes de pausa com voz (fim de palavra fraco / ataque de /s/), medidas pela energia 150-4000 Hz e razão >4,5 kHz em blocos de 10 ms (out/v1612-ad03-bordas.py; lições 12/12 e 14/12)"
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
@@ -19,6 +20,66 @@
   [
    0,
    22.4
+  ],
+  [
+   28.097,
+   28.267
+  ],
+  [
+   28.327,
+   28.437
+  ],
+  [
+   38.43,
+   38.53
+  ],
+  [
+   47.197,
+   47.377
+  ],
+  [
+   53.73,
+   53.88
+  ],
+  [
+   56.83,
+   56.93
+  ],
+  [
+   68.063,
+   68.273
+  ],
+  [
+   85.397,
+   85.467
+  ],
+  [
+   87.83,
+   87.91
+  ],
+  [
+   90.197,
+   90.307
+  ],
+  [
+   94.93,
+   95.01
+  ],
+  [
+   102.16,
+   102.237
+  ],
+  [
+   104.83,
+   104.94
+  ],
+  [
+   87.797,
+   87.87
+  ],
+  [
+   94.897,
+   94.97
   ]
  ],
  "semRegravacao": true,
