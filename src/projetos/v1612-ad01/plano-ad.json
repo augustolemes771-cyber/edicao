@@ -7,7 +7,8 @@
   "gancho montado com duplas-lado (bruto novo 108,17 s = gancho 28,42 s + corpo do original 83,15-162,83 s); transcrição: gancho = textos do duplas-gancho.json, corpo = Whisper do bruto original deslocado -54,73 s; tudo realinhado palavra a palavra por MMS_FA no bruto novo (out/v1612-ad01-alinhar.py + aplicar-alinhado.py)",
   "a criadora falou 'Sairia caríssimo', 'pesquisei muito', 'tá?' em várias frases, 'Ele é o composto meno da Always Fit', 'um, dois, três frascos', 'disponíveis no estoque', 'não duram para sempre', 'Então corre, vai lá': legenda segue a fala (regra de 16/12)",
   "marca: a pasta/título diz Always Fit e a copy diz Composto Meno; ela fala 'Composto Meno da Always Fit' e mostra o frasco: sem B-roll (regra 4)",
-  "_musica: o roteiro não pede música; nome padrão dos ADs da Vanessa só para o nome do arquivo; nenhuma música entra no vídeo (regra 13)"
+  "_musica: o roteiro não pede música; nome padrão dos ADs da Vanessa só para o nome do arquivo; nenhuma música entra no vídeo (regra 13)",
+  "manter [34.97,35.12] /s/ de 'Sairia', [50.05,50.32] fim de 'gotas' (vogal + /s/), [79.15,79.3] /s/ de 'Só', [89.0,89.16] fim de 'frascos', [97.8,98.0] /s/ de 'Se (o link)': o corte de pausa comia (razão >4,5 kHz sobre 150-1500 Hz em blocos de 20 ms, out/v1612-ad01-buracos.py/hf.py)"
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
@@ -16,6 +17,26 @@
   [
    0,
    28.5
+  ],
+  [
+   34.97,
+   35.12
+  ],
+  [
+   50.05,
+   50.32
+  ],
+  [
+   79.15,
+   79.3
+  ],
+  [
+   89.0,
+   89.16
+  ],
+  [
+   97.8,
+   98.0
   ]
  ],
  "semRegravacao": true,
