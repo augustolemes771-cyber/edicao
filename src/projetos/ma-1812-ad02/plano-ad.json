@@ -34,25 +34,25 @@
   {
    "de": 11.2,
    "arquivo": "public/projetos/ma-1812-ad02/piii.wav",
-   "dur": 0.66,
+   "dur": 0.69,
    "volume": 7
   },
   {
    "de": 22.74,
    "arquivo": "public/projetos/ma-1812-ad02/piii.wav",
-   "dur": 0.4,
+   "dur": 0.43,
    "volume": 7
   },
   {
    "de": 28.3,
    "arquivo": "public/projetos/ma-1812-ad02/piii.wav",
-   "dur": 0.62,
+   "dur": 0.65,
    "volume": 7
   },
   {
    "de": 57.67,
    "arquivo": "public/projetos/ma-1812-ad02/piii.wav",
-   "dur": 0.89,
+   "dur": 0.92,
    "volume": 7
   }
  ],
@@ -93,6 +93,7 @@
   "Copy x fala (legenda segue a fala): 'quase 80% da população tem' (sem 'brasileira'), 'E ela é a H. pylori', 'os seguintes sintomas', 'A gordura abdominal, ela fica', 'E a imunidade, ó, vai lá pra baixo', 'algum desses sintomas', 'É esse aqui, ó', 'Ele não é remédio, tá? Ele é um suplemento natural', 'Direto aqui, ó, nesse link aqui embaixo', 'O meu corpo, ele desinflamou', 'Acredita?', 'Aquele catarro, sabe?', 'Então, ela vai embora', 'Ó, eu vou deixar o link aqui embaixo. O preço tá excelente', 'de verdade' (copy: mesmo). Nenhuma frase da copy deixou de ser gravada.",
   "Roupa: ela grava de camisa social branca/azul muito clara (item 1 do roteiro, feito pela criadora).",
   "manter [0,75-0,87]: o ataque de 'Existe' começa em 0,80 s do bruto (-38 dB, -28 dB em 0,82) e o 1º trecho começava em 0,85 (comia o 'E'). As demais bordas de corte medidas (out/ma-1812-ad02-bordas.py, depois de refazer o silencios.json com out/ma-1812-ad02-pausas.py) são respiração (sem grave, -55 a -65 dB em 80-400 Hz) ou silêncio.",
-  "silencios.json refeito (out/ma-1812-ad02-pausas.py, receita le-1212-ad04; padrão guardado em silencios-adiantar.json): o padrão marcava como pausa o fim fraco de 'momento' (111,28-111,58, -29 a -38 dB), o 'que' de 'relâmpago que pode' (109,4-109,7) e o começo de 'bem' (105,4-105,57); 51 -> 41 pausas."
+  "silencios.json refeito (out/ma-1812-ad02-pausas.py, receita le-1212-ad04; padrão guardado em silencios-adiantar.json): o padrão marcava como pausa o fim fraco de 'momento' (111,28-111,58, -29 a -38 dB), o 'que' de 'relâmpago que pode' (109,4-109,7) e o começo de 'bem' (105,4-105,57); 51 -> 41 pausas.",
+  "Bipe 0,03 s mais longo que cada mudo: com dur = mudo o fim do mudo de 'inflamado' ficou 0,03 s em silêncio digital (portão: audio-buraco 23,55 s, 3º render)."
  ]
 }
