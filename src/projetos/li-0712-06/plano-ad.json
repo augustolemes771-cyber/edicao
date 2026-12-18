@@ -9,6 +9,10 @@
  "cortar": [],
  "manter": [
   [
+   0.15,
+   0.3
+  ],
+  [
    1.9,
    2.2
   ],
@@ -59,7 +63,8 @@
   "Headline e pote sem fundo entram por sobreposição com alfa DEPOIS do render (PNG transparente com emoji colorido; mesmo headline.png do lo-0612-3 e pote do fe-0711-ad06): out/li-0712-06-sobrepor.py, base out/li-0712-06-final-base.mp4. Headline com centro y 1580 (o centro exato cai na boca); no CTA encolhe e vai para a direita da seta. Pote no canto de cima à direita (caixa 770,60 270x430), acima da cabeça (topo da cabeça ~660 px); ela não aponta para nenhum lado nesses trechos (as duas mãos para cima, out/li-0712-06-aponta.jpg). Altura 1580 e não 1500: no 1º render a legenda, que desce para ficar abaixo do queixo (até y 1440 quando ela se inclina para a câmera), encostava na headline.",
   "'Ahn, ahn, ahn, ahn!' da copy: gravado como 'eu não.' + 5 risadas; o resto da copy gravado (ela troca 'Essa aqui vai ser' por 'Essa vai ser ... nas viagens de férias' e 'que é cápsula' por 'que é em cápsula').",
   "manter: risadas do gancho (3,9-5,12; o montar-ads as tomava por regravação 'Ahn, ahn,' e cortava) e bordas de corte medidas pela energia (blocos de 20 ms; fins de palavra a -23/-31 dB que o corte de pausas comia): fim de 'baiacu,' (1,9-2,2) e 'baiacu.' (13,3-13,6), fim de 'beliscar' (16,95-17,14), fim de 'filha.' (24,4-24,64), 'de' de 'viagens de fim de ano' (48,75-48,97), 'V' de 'Vai ser' (55,18-55,3).",
-  "semRegravacao: true: a única 'regravação' que o montar-ads achava eram as risadas 'Ahn, ahn,' (repetição proposital da copy); o ads-literal não acusou nenhuma tomada errada neste vídeo."
+  "semRegravacao: true: a única 'regravação' que o montar-ads achava eram as risadas 'Ahn, ahn,' (repetição proposital da copy); o ads-literal não acusou nenhuma tomada errada neste vídeo.",
+  "manter 0,15-0,3: o 'Eu' do começo ataca em 0,23 s do bruto e o vídeo começava em 0,25 (2º portão: aviso início 0,00 s; energia do final mostrava a fala já no 1º quadro)."
  ],
  "_pendenciasUsuario": [],
  "semRegravacao": true

@@ -8,7 +8,8 @@
   "ficha: a MARCA foi casada como 'Revita Complexo B' pela pasta/título, mas a criadora fala 'Magnésio Active 7 da Revita Beauty': B-roll com .painel/mcf/ref/magnesio-active7.jpg (regra 8; não usar a foto do Complexo B, lição 08/12)",
   "a criadora falou 'Sairia caríssimo', 'pesquisei muito', 'em cápsulas ainda', 'tá?', 'viu?', 'um, dois, três potes', 'garantida por mês', na 1ª pergunta reordenou ('não tenho paciência com ninguém, vivo no modo automático, cansada'): legenda segue a fala (regra de 16/12)",
   "repetição suspeita do ads-literal 52,27-61,78 s ('formas de magnésio' / 'diferentes fórmulas de magnésio') não é tomada: são duas frases diferentes da copy ('7 formas de magnésio, tudo num pote só' e 'diferentes formas de magnésio, como dimalato'); whisper-janela curto: 'sete formas de magnésio' (51,55-53,30) e 'diferentes fórmulas de magnésio' (59,80-61,80); grafia da 1ª corrigida para 'formas' na transcrição",
-  "_musica: o roteiro não pede música; nome padrão dos ADs da Vanessa só para o nome do arquivo; nenhuma música entra no vídeo (regra 13)"
+  "_musica: o roteiro não pede música; nome padrão dos ADs da Vanessa só para o nome do arquivo; nenhuma música entra no vídeo (regra 13)",
+  "manter [86.68,86.84] /s/ de 'Só' (razão >4,5 kHz sobre 150-1500 Hz: -31/-48 dB) e [65.58,65.7] ataque vozeado antes de 'O magnésio'; os outros pedaços de pausa marcados pelo medidor de bordas (38,32 / 44,18 / 46,68 / 48,42 / 62,98 / 71,62 / 74,98 / 85,18 / 93,82 / 96,65 / 100,18 / 104,15 / 107,42 s) são respiração dela depois da frase: energia igual em 150-1500 Hz e acima de 4,5 kHz (-28 a -34 dB), grave 80-400 Hz -37 a -48 dB, sem /s/ dominante; cortados de propósito (out/v1612-ad02-buracos.py, hf.py)"
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
@@ -17,6 +18,14 @@
   [
    0,
    34.38
+  ],
+  [
+   65.58,
+   65.7
+  ],
+  [
+   86.68,
+   86.84
   ]
  ],
  "semRegravacao": true,
