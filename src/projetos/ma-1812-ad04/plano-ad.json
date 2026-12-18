@@ -13,7 +13,9 @@
   "Bordas de corte medidas pela energia (out/ma-1812-ad04-bordas.py + perfil.py): manter onde o corte de pausas comia voz: 'Existe' (ataque 1,78), 'saCO' 14,38-14,44, 'Depois' 45,76, 'corPO' 49,54-49,62, 'faz o seu' 58,32-58,38, 'duradouro. Você' 87,45-87,52, 'de verdade' 89,94. As outras bordas com energia >4,5 kHz são respiração separada da palavra por silêncio (ex.: 85,34-85,50 depois do /s/ de 'refeições' em 85,18-85,28).",
   "Início: o 1º render começava 0,03 s antes do ataque de 'Existe' (portão: 'fala começa em 0,02 s'); cortar [0, 1,55] + manter [1,55, 1,90] deixa ~0,2 s de respiro antes da 1ª palavra.",
   "Portão: 'congelado' 23,8-27,0 s do final = B-roll do produto em TELA CHEIA (foto parada, pedida 'sem tela dividida', bruto 30,32-34,55); o detector só desconta fotos em modo topo: alarme falso (regra 18/12), pedir o verificador.",
-  "Portão: 'transcricao-editada' em 'desinflamou' = a palavra foi grafada 'desinfl@mou' para a legenda sair censurada durante o piii (regra 11/12), não apagada."
+  "Portão: 'transcricao-editada' em 'desinflamou' = a palavra foi grafada 'desinfl@mou' para a legenda sair censurada durante o piii (regra 11/12), não apagada.",
+  "Portão: aviso legenda-sincronia 33,0-35,4 s ('VERDE DIRETO AQUI NO LINK', até 0,7 s) é do Whisper do final, que adianta as palavras para dentro do corte da pausa 42,38-42,52 do bruto (rev põe 'direto' em 33,04 = dentro de 'Verde'). Energia do bruto: pausa 42,42-42,56, /dʒ/ de 'direto' em 42,58 (razão >4,5 kHz +40), 'aqui' 43,22, /ʃ/ de 'embaixo' 44,40-44,50, 'ó' 44,54-44,70; whisper-janela 41,4-44,85 bate (direto 42,59). A legenda segue a energia (direto 33,45 no final).",
+  "piii conferido no final: Whisper do rev ouve 'o meu corpo, ele... Ele melhorou' (sem 'desinflamou'); bipe -17,8 dB médio x fala -16,2 dB em volta."
  ],
  "_pendenciasUsuario": [],
  "legenda": "meio",
