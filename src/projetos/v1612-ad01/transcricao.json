@@ -470,10 +470,24 @@
  },
  {
   "text": " E.",
-  "startMs": 29089,
-  "endMs": 29169,
+  "startMs": 27727,
+  "endMs": 27807,
   "timestampMs": null,
   "confidence": 1
+ },
+ {
+  "text": " O",
+  "startMs": 28708,
+  "endMs": 28768,
+  "timestampMs": null,
+  "confidence": 0.973045
+ },
+ {
+  "text": " problema",
+  "startMs": 28768,
+  "endMs": 29349,
+  "timestampMs": null,
+  "confidence": 0.999952
  },
  {
   "text": " é",
