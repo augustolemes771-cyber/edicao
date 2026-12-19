@@ -1,0 +1,21 @@
+{
+ "_roteiro": "Polishop (apresentador da live): AD 02 - Airfryer 8L iChef MaxSpace (mostra: ligada e em cena o vídeo todo, sem B-roll); edição simples, sem legenda, headline, seta laranja do CTA até o fim, 1,1x",
+ "_copy": "Se você ainda abre a air fryer toda hora pra ver se tá pronto em pleno 2026. Foi por isso que eu comprei essa da Polishop de 8 litros. Ela tem visor com luz por dentro, avisa com um bip na metade do tempo, e a tecnologia gringa deixa crocante por fora e suculento por dentro. Ja clica aqui no link abaixo pra garantir o seu. Se a foto do meu perfil estiver piscando, é porque eu tô ao vivo, com uma super promoção.",
+ "_avisos": [
+  "Velocidade: o roteiro diz 'acelera o vídeo no 1x'; usado o padrão do lote 1,1x.",
+  "Headline: a ficha conta 3 linhas porque juntou 'Criativo Ref:' e 'FORMATO: MOSTRA ELA LIGADA' (rótulos do roteiro, não texto da headline). A headline é só 'POLISHOP IMPLANTOU TECNOLOGIA NA AIRFRYER'; não cabe numa linha a 1080 px, então foi em 2 tarjas (estilo TikTok), no gancho (0 a 7,4 s do bruto).",
+  "Fala improvisada (diferente da copy): editado o que foi gravado; sem tomada errada. A REPETIÇÃO SUSPEITA 16,85-23,52 s ('como está a sua comida' 2x) não é regravação: são frases diferentes (gaveta x visor).",
+  "CTA gravado sem 'link': seta laranja a partir de 'e se essa luzinha... estiver piscando' (26,69 s) até o fim.",
+  "Produto (airfryer ligada, visor aceso) em cena o vídeo inteiro: sem B-roll. Sem música."
+ ],
+ "_pendenciasUsuario": [],
+ "split": [],
+ "fotos": [],
+ "produto": [],
+ "headline": {"linhas": ["POLISHOP IMPLANTOU", "TECNOLOGIA NA AIRFRYER"], "de": 0, "ate": 7.4, "y": 200},
+ "semLegenda": true,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "cortar": [],
+ "seta": 26.69
+}

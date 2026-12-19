@@ -1,0 +1,46 @@
+{
+ "_roteiro": "Polishop (apresentador da live): AD 01 - Air fryer 8L Max Space (mostra o produto: sem B-roll); edição simples, sem legenda, headline 1 linha, seta laranja até o fim, 1,1x",
+ "_copy": "Olha o tamanho dessa air fryer, gente! 8 litros! Faz a janta da família toda de uma vez só. E olha isso: acendeu a luz, você vê a comida sem abrir a gaveta. Ainda tem trava de segurança, criança não abre com ela ligada. É a Max Space, da Polishop. Se a foto do meu perfil está piscando, é porque eu estou ao vivo. Já clica no meu perfil e vem pra live.",
+ "_avisos": [
+  "Roteiro pede 'acelera o vídeo no 1x': usado o padrão 1,1x (regra 2 do lote).",
+  "Casamento com o roteiro deu score baixo (0,08) porque o apresentador improvisou a fala; é o AD 01 pela ordem (air fryer 8L). Editado o que foi gravado (legenda segue a fala; aqui sem legenda).",
+  "REPETIÇÃO SUSPEITA 8.79-13.68 s do ads-literal é falsa: 'luz na gaveta' e 'trava na gaveta' são frases diferentes, não regravação.",
+  "'E aí' em 27,04-28,78 s é alucinação do Whisper dentro do silêncio final (confiança 0,09, silencios.json 26,58-28,78): cortado.",
+  "Whisper escreveu 'fraia': corrigido para 'airfryer' (grafia).",
+  "Produto aparece o vídeo todo (air fryer em cima da caixa): sem B-roll (regra 4).",
+  "Headline em 1 linha como na ficha; fonte reduzida no próprio texto ({\\fs}) para caber em uma linha.",
+  "Seta laranja a partir do CTA ('e se essa luzinha estiver piscando', 16,6 s) até o fim."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "UNBOXING - gravação tirando a air fryer da embalagem",
+   "temos": "a air fryer já fora da caixa, em cima dela, o vídeo todo",
+   "fez": "editado como gravado",
+   "pergunta": "O AD sem o unboxing serve? [usar assim] [pedir regravação com unboxing]",
+   "bloqueia": false
+  }
+ ],
+ "split": [],
+ "fotos": [],
+ "produto": [],
+ "headline": {
+  "linhas": [
+   "{\\fs44}POLISHOP TRAZENDO NOVIDADE! AIRFRYER 8L"
+  ],
+  "de": 0,
+  "ate": 28.8,
+  "y": 330
+ },
+ "semLegenda": true,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "velocidade": 1.1,
+ "cortar": [
+  [
+   26.9,
+   28.8
+  ]
+ ],
+ "seta": 16.6
+}
