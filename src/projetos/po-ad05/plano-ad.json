@@ -8,7 +8,8 @@
   "REPETICAO SUSPEITA 8,14-14,72 ('e so voce') e falsa: sao duas frases diferentes ('e so voce clicar no link' / 'e so voce correr pra ca'), sem tomada errada.",
   "Sem legenda (semLegenda) conforme o roteiro; sem musica.",
   "Seta posta a mao em 8,1 s do bruto (inicio de 'e so voce clicar no link abaixo'): o montar-ads nao achou palavra-chave do CTA.",
-  "'sua' final (19,85-20,0 s) tem voz medida (-13 a -17 dB); o aviso 'palavra sem audio' vem do tempo de 0 ms do Whisper."
+  "'sua' final (19,85-20,0 s) tem voz medida (-13 a -17 dB); o aviso 'palavra sem audio' vem do tempo de 0 ms do Whisper.",
+  "manter 0,78-1,0 s: folga antes do 'Galera' (ataque em 0,90 s no bruto) para o onset nao sair cortado."
  ],
  "_pendenciasUsuario": [],
  "split": [],
@@ -28,6 +29,10 @@
  "velocidade": 1.1,
  "cortar": [],
  "manter": [
+  [
+   0.78,
+   1.0
+  ],
   [
    19.5,
    20.35
