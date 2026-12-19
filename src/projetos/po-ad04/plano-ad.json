@@ -6,8 +6,10 @@
   "Headline: a ficha lista 2 linhas, mas a 2a ('Criativo Ref:') é só o rótulo vazio da linha de referência do roteiro, não texto da headline; headline em 1 linha 'PARECEU GOLPE DA POLISHOP' (estilo TikTok padrão: tarja preta, linha única amarela), do início ao fim, acima da cabeça dele e da air fryer (y 330).",
   "Fala improvisada (diferente da copy, editada como gravada): 'apareceu centenas de receitas de chefes de cozinha' no lugar da IA sugerindo o prato; CTA 'se essa luzinha estiver piscando acima da minha cabeça, vem pra cá agora, porque eu estou ao vivo com 50% de desconto... vem pra cá e garanta a sua' no lugar de 'clica aqui no link abaixo'.",
   "ads-literal: REPETIÇÃO SUSPEITA 28,95-34,18 'vem pra cá ... vem pra cá' = fala natural do CTA ('vem pra cá agora ... vem pra cá e garanta a sua'), frases diferentes, sem tomada errada; 0 tomadas engolidas. Nenhum corte de tomada.",
-  "Seta: o CTA não tem 'link/clica'; seta posta no início do CTA ('e se essa luzinha estiver piscando', 25,86 s do bruto) até o fim.",
-  "Sem legenda (semLegenda) por pedido do roteiro; transcrição sem correção de grafia necessária para legenda."
+  "Sem legenda (semLegenda) por pedido do roteiro; transcrição sem correção de grafia necessária para legenda.",
+  "Seta: o 1o plano (25,86) caía na pausa cortada; seta no ataque de 'e se essa luzinha' (25,93 s do bruto, energia).",
+  "manter nas bordas de corte medidas pela energia (blocos de 10 ms, 80-1500 Hz e >4,5 kHz): /s/ de 'centenas' (11,38-11,50; o corte comia 11,42-11,48), cauda fraca de 'galera' antes de 'é uma Max Space' (17,36-17,50), ataque de 'vem pra cá agora' (29,07-29,20; voz desde 29,12, o corte começava 29,18).",
+  "Transcrição: 'galera' inicial retemporizada de 0,10 para 0,60 s (voz começa em 0,62 pela energia; antes o montar guardava um fragmento de 0,1 s de ruído no início). Original em transcricao-orig.json; nenhuma palavra apagada."
  ],
  "_pendenciasUsuario": [],
  "velocidade": 1.1,
@@ -21,9 +23,22 @@
   "ate": 37.6,
   "y": 330
  },
- "seta": 25.86,
+ "seta": 25.93,
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   11.38,
+   11.5
+  ],
+  [
+   17.36,
+   17.5
+  ],
+  [
+   29.07,
+   29.2
+  ]
+ ],
  "fotos": [],
  "split": [],
  "produto": [],

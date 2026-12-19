@@ -4,7 +4,7 @@
  "_avisos": [
   "Roteiro pede 'acelera o video no 1x': usado o padrao do lote 1,1x (regra 2).",
   "Casamento com o roteiro saiu 0,20 porque o apresentador improvisa ('luzinha acima da minha cabeca', '50% de desconto'); a ordem confirma que e o AD 05 (air fryer 8L, Ferrari das AirFryers). Editado o que foi gravado.",
-  "Headline em 1 linha: a 2a 'linha' da ficha ('Criativo Ref:') e o rotulo vazio da ref, nao texto da headline.",
+  "Headline em 1 linha (fonte 52 sem quebra automatica; em 62 o texto quebrava em 2): a 2a 'linha' da ficha ('Criativo Ref:') e o rotulo vazio da ref, nao texto da headline.",
   "REPETICAO SUSPEITA 8,14-14,72 ('e so voce') e falsa: sao duas frases diferentes ('e so voce clicar no link' / 'e so voce correr pra ca'), sem tomada errada.",
   "Sem legenda (semLegenda) conforme o roteiro; sem musica.",
   "Seta posta a mao em 8,1 s do bruto (inicio de 'e so voce clicar no link abaixo'): o montar-ads nao achou palavra-chave do CTA.",
@@ -16,7 +16,7 @@
  "produto": [],
  "headline": {
   "linhas": [
-   "ACHEI QUE FOSSE GOLPE DA POLISHOP"
+   "{\\fs52\\q2}ACHEI QUE FOSSE GOLPE DA POLISHOP"
   ],
   "de": 0,
   "ate": 5.7,
