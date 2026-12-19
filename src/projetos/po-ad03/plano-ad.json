@@ -11,6 +11,8 @@
  ],
  "_pendenciasUsuario": [],
  "cortar": [],
+ "manter": [[0.15, 0.4], [6.33, 6.76], [19.15, 19.44]],
+ "_manter": "Medido pela energia (blocos de 40 ms): 6,38-6,66 e 19,22-19,38 são o /s/ de 'sem' (>4,5 kHz -28/-30 dB com a banda da voz a -40/-44 dB), que o silencios.json marcou como pausa; 0,15-0,40 protege o 'G' de 'Galera'.",
  "semLegenda": true,
  "velocidade": 1.1,
  "seta": 23.35,
