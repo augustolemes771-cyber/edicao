@@ -6,17 +6,32 @@
   "Casamento com o roteiro saiu 0,20 porque o apresentador improvisa ('luzinha acima da minha cabeca', '50% de desconto'); a ordem confirma que e o AD 05 (air fryer 8L, Ferrari das AirFryers). Editado o que foi gravado.",
   "Headline em 1 linha: a 2a 'linha' da ficha ('Criativo Ref:') e o rotulo vazio da ref, nao texto da headline.",
   "REPETICAO SUSPEITA 8,14-14,72 ('e so voce') e falsa: sao duas frases diferentes ('e so voce clicar no link' / 'e so voce correr pra ca'), sem tomada errada.",
-  "Sem legenda (semLegenda) conforme o roteiro; sem musica."
+  "Sem legenda (semLegenda) conforme o roteiro; sem musica.",
+  "Seta posta a mao em 8,1 s do bruto (inicio de 'e so voce clicar no link abaixo'): o montar-ads nao achou palavra-chave do CTA.",
+  "'sua' final (19,85-20,0 s) tem voz medida (-13 a -17 dB); o aviso 'palavra sem audio' vem do tempo de 0 ms do Whisper."
  ],
  "_pendenciasUsuario": [],
  "split": [],
  "fotos": [],
  "produto": [],
- "headline": {"linhas": ["ACHEI QUE FOSSE GOLPE DA POLISHOP"], "de": 0, "ate": 5.7, "y": 90},
+ "headline": {
+  "linhas": [
+   "ACHEI QUE FOSSE GOLPE DA POLISHOP"
+  ],
+  "de": 0,
+  "ate": 5.7,
+  "y": 90
+ },
  "semLegenda": true,
  "legenda": "meio",
  "estiloLegenda": "vermelho",
  "velocidade": 1.1,
  "cortar": [],
- "manter": [[19.5, 20.66]]
+ "manter": [
+  [
+   19.5,
+   20.35
+  ]
+ ],
+ "seta": 8.1
 }

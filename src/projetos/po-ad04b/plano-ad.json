@@ -1,0 +1,22 @@
+{
+  "_roteiro": "Polishop: AD 04 (segundo, seção [6] 'Não sei se a Polishop ficou maluca') - airfryer 8L (mostra: sem B-roll); edição simples, sem legenda, headline 'PARECEU GOLPE DA POLISHOP', seta laranja até o fim",
+  "_copy": "Não sei se a Polishop ficou maluca ou se é promoção de fim de ano, mas olha o que vai acontecer aqui na nossa live super promoção dessa fritadeira elétrica, airfryer tecnológica, não gruda, não queima, fácil pra limpar, crocante por fora, suculento por dentro. Já clica aqui no link abaixo pra garantir o seu. Se a foto do meu perfil estiver piscando, é porque eu tô ao vivo, com uma super promoção.",
+  "semLegenda": true,
+  "velocidade": 1.1,
+  "headline": {
+    "linhas": ["PARECEU GOLPE DA POLISHOP"],
+    "de": 0.0,
+    "ate": 10.45,
+    "y": 330
+  },
+  "cortar": [[29.72, 30.1]],
+  "_avisos": [
+    "Velocidade 1,1x (padrão do lote): o roteiro diz 'acelera o vídeo no 1x', lido como acelerar no padrão 1,1x.",
+    "Seção [6] do roteiro (segundo 'AD 04', 'Não sei se a Polishop ficou maluca'); casamento 0,20 porque o apresentador improvisa a fala (live, 'galera', '50% de desconto'); editado o que foi gravado. O irmão po-ad04 é a seção [3].",
+    "Headline em 1 linha: a ficha lista '2) Criativo Ref:', mas isso é o rótulo vazio da ref do roteiro, não texto da headline; a headline do roteiro é só 'PARECEU GOLPE DA POLISHOP'. Fica no gancho (0 a 10,45 s do bruto, até 'nossa live galera'), em tarja amarela no topo (y=330, sobre a parede, longe do rosto).",
+    "Produto (airfryer e caixa) aparece o vídeo inteiro: sem B-roll.",
+    "'Obrigado.' final (29,46-30,08 s, confiança 0,27, dentro do silêncio 29,35-30,08) é alucinação do Whisper: cortado.",
+    "'dessa airfryer, uma airfryer super tecnológica' é ênfase natural, não tomada errada (ads-literal: 0 repetições)."
+  ],
+  "_pendenciasUsuario": []
+}

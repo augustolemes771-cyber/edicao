@@ -1,0 +1,25 @@
+{
+ "_roteiro": "Polishop (apresentador da live): AD 03 - airfryer 8L Max Space com IA/QR code (mostra: a air fryer aparece o vídeo inteiro sobre a caixa, sem B-roll); edição simples, sem legenda, headline do roteiro no gancho, seta laranja do CTA até o fim, 1,1x",
+ "_copy": "Minha air fryer tem inteligência artificial. E não, não é piada. Abri a geladeira, só tinha frango, batata e cebola. essa é a, da Polishop, e ela tem inteligência artificial. Aponto o celular pro QR code, falo o que eu tenho, e eles me dão a receita, o tempo e a temperatura. Colocou na gaveta de 8 litros, acendeu a luz, e eu acompanho pelo visor sem abrir. Ja clica aqui no link abaixo pra garantir o seu. Se a foto do meu perfil estiver piscando, é porque eu tô ao vivo, com uma super promoção.",
+ "_avisos": [
+  "Acelerar: o roteiro diz 'acelera o vídeo no 1x'; usado o padrão do AD, 1,1x (regra 2).",
+  "Casamento fala x roteiro baixo (0,09) porque o apresentador improvisou a fala inteira; a seção é a do AD 03 pela ordem (gancho 'minha air fryer tem inteligência artificial, e não, não é piada' bate). Editado o que foi gravado.",
+  "Headline: o roteiro tem UMA linha ('POLISHOP IMPLANTOU TECNOLOGIA NA AIRFRYER'); o 'HEADLINE em 3 linhas' da ficha pegou os campos 'Criativo Ref' e 'FORMATO', que não são headline. Vai numa tarja só (o libass quebra pela largura da tela), no gancho até 'não é piada'.",
+  "Seta no início da frase do CTA improvisado ('E se essa luzinha estiver piscando...', 23,38 s do bruto), que corresponde ao CTA da copy (perfil piscando = ao vivo); fica até o fim.",
+  "Sem tomada repetida nem gaguejo (ads-literal: 0 repetições, 0 tomadas engolidas); 'Galera,' do início é fala dele e fica.",
+  "Copy não gravada como escrita: geladeira/frango/batata/cebola, 'falo o que eu tenho... receita, tempo e temperatura', 'acompanho pelo visor', 'clica no link abaixo'. Ele falou QR code com centenas de receitas de chefs, gaveta de 8 litros sem abrir, luzinha piscando acima da cabeça, 50% de desconto."
+ ],
+ "_pendenciasUsuario": [],
+ "cortar": [],
+ "semLegenda": true,
+ "velocidade": 1.1,
+ "seta": 23.35,
+ "headline": {
+  "linhas": [
+   "POLISHOP IMPLANTOU TECNOLOGIA NA AIRFRYER"
+  ],
+  "de": 0,
+  "ate": 5.62,
+  "y": 380
+ }
+}
