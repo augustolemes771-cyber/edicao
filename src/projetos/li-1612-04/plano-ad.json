@@ -6,7 +6,8 @@
   "Tomada falsa ENGOLIDA pelo Whisper (achada pela voz sem palavra 34,15-36,05 e pelo alinhamento, que empurrou 'Por isso' 3 s): 'Por isso ela é procurada' 34,11-36,03 (sem o 'tão'), recomeço 'Por isso ela é tão procurada' com /p/ em 36,71 (whisper-janela 29-39,5 ouviu as duas). Palavras inseridas no transcricao.json (_inserida) e cortar [34,08, 36,69].",
   "Whisper do bruto adiantado ~0,3 s (mediana) e até 1,2 s ('Hoje' 4,02 dentro da pausa 3,65-5,20): transcrição encaixada por alinhamento forçado MMS_FA (out/li-1612-04-alinhar.py + out/li-1612-04-aplicar-alinhado.py; Whisper em transcricao-orig.json / transcricao-antes-encaixe.json).",
   "Falas fora da copy mantidas (naturais): 'pra você' no CTA; 'ajuda' do 'ajuda na disposição' não foi gravado (copy-nao-gravada pequena).",
-  "manter [3,40, 4,14]: o silencios.json marca pausa desde 3,65 (o 'gosa' de 'perigosa' é mais fraco) e o corte encurtava a palavra sob o piii; a palavra inteira (3,47-4,11 pela energia) fica com o bipe por cima."
+  "manter [3,40, 4,14]: o silencios.json marca pausa desde 3,65 (o 'gosa' de 'perigosa' é mais fraco) e o corte encurtava a palavra sob o piii; a palavra inteira (3,47-4,11 pela energia) fica com o bipe por cima.",
+  "Bordas dos cortes de pausa medidas (out/li-1612-04-buracos.py + energia 150-4000/80-400 Hz e razão >4,5 kHz/150-1500 Hz em blocos de 10 ms): os pedaços cortados são respiração; manter no /s/ final de 'nervos' (29,46-29,60), fim de 'mãos' (41,80-41,90), /f/ de 'forma' (44,88-45,10) e /s/ de 'cianocobalamina' (49,40-49,70), que o corte de pausa encurtava."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
@@ -21,6 +22,22 @@
   [
    3.4,
    4.14
+  ],
+  [
+   29.46,
+   29.6
+  ],
+  [
+   41.8,
+   41.9
+  ],
+  [
+   44.88,
+   45.1
+  ],
+  [
+   49.4,
+   49.7
   ]
  ],
  "mudosBruto": [

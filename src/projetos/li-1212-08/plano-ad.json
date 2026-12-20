@@ -10,7 +10,80 @@
  "sons": [],
  "headline": null,
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   2.1,
+   2.34
+  ],
+  [
+   4.76,
+   4.97
+  ],
+  [
+   6.05,
+   6.32
+  ],
+  [
+   7.1,
+   7.34
+  ],
+  [
+   26.53,
+   26.7
+  ],
+  [
+   27.83,
+   28.0
+  ],
+  [
+   33.5,
+   33.67
+  ],
+  [
+   36.5,
+   36.74
+  ],
+  [
+   40.9,
+   41.0
+  ],
+  [
+   43.76,
+   44.05
+  ],
+  [
+   50.34,
+   50.5
+  ],
+  [
+   57.44,
+   57.74
+  ],
+  [
+   66.3,
+   66.44
+  ],
+  [
+   71.53,
+   71.74
+  ],
+  [
+   94.36,
+   94.56
+  ],
+  [
+   106.93,
+   107.1
+  ],
+  [
+   113.76,
+   113.9
+  ],
+  [
+   117.9,
+   118.1
+  ]
+ ],
  "semGrafia": true,
  "_avisos": [
   "Tomadas: gravação numa tomada só. REPETIÇÃO SUSPEITA 16,60-20,84 ('o problema não é tomar ... mas o problema') = frase paralela da copy; 81,30-85,38 ('em outro, cobre em outro, cisteína em outro e B12 em outro') = anáfora da copy; 111,80-120,57 ('link aqui embaixo ... o link aqui embaixo') = as duas frases do CTA da copy (mais 'Porque ele vive esgotando', improviso dela). Nada cortado como tomada; 0 tomadas engolidas.",
@@ -19,7 +92,8 @@
   "Sincronia: Whisper do bruto adiantado no vídeo inteiro (mediana 0,27 s, até 2,1 s: 'Bom' 7,58 -> 9,37): transcrição encaixada por alinhamento forçado MMS_FA (out/li-1212-08-alinhar.py + aplicar-alinhado.py, base transcricao-antes-encaixe.json); conferido pela energia (out/li-1212-08-perfil.py) em 5,6-7,2 s, 85,6-87,7 s, 101,5-102,8 s (também com whisper-janela).",
   "semGrafia: a legenda segue a fala ('pra o'/'pro', 'você'/'tu', 'seu'/'teu' são da copy contra a fala).",
   "Música: produto físico (cápsulas) -> sem trilha no criativo (regra 13); roteiro e ref não pedem música: _musica = 'Espresso - Sabrina Carpenter', a mesma dos outros AD 08 Fit Hair (fe-1212-ad08, v1212-ad08); só vai no nome do arquivo.",
-  "Roupa (itens 3 e 4, pedidos à criadora): gancho 'Compro biotina... mesma coisa?' de camiseta cinza com fone (roupa normal) e o resto de camisa branca social (aspecto de especialista). Cumprido pela gravação."
+  "Roupa (itens 3 e 4, pedidos à criadora): gancho 'Compro biotina... mesma coisa?' de camiseta cinza com fone (roupa normal) e o resto de camisa branca social (aspecto de especialista). Cumprido pela gravação.",
+  "Bordas de corte medidas (out/li-1212-08-bordas.py, buracos.py, manter.py; receita 14/12): o corte de pausas comia o fim fraco de 'farmácia' (2,15-2,30), o /s/ de 'Será' (6,10), o fim de 'mesma' + /k/ de 'coisa' (7,18-7,28), o /s/ de 'Só' (27,9 e 50,4), o /ʃ/ de 'Chega' (43,80), a palavra 'que' inteira em 'aqui que quase' (57,48-57,60), o /s/ final de 'potes' (94,47) e o /s/ de 'estiver' (118,0), além de finais fracos em cortes curtos (4,8; 26,5; 33,5; 36,5; 40,9; 66,3; 71,5; 107,0; 113,8): manter começando ~0,05 s antes do ataque. O resto dos pedaços cortados é pausa/respiração (18,5-18,7 = inspiração, razão >4,5 kHz alta e sem vozeado)."
  ],
  "_pendenciasUsuario": []
 }
