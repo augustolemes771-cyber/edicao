@@ -5,20 +5,37 @@
   "ads-literal: 5 REPETIÇÕES SUSPEITAS (20,44-24,69 'o problema'; 44,64-49,46 'na forma'; 72,70-74,22 'toma, toma, toma'; 86,39-92,21 'complexo B'; 94,74-97,67 'na forma') = frases paralelas/anáfora da copy; 0 TOMADA ENGOLIDA.",
   "Tomada falsa ENGOLIDA pelo Whisper (achada pela voz sem palavra 34,15-36,05 e pelo alinhamento, que empurrou 'Por isso' 3 s): 'Por isso ela é procurada' 34,11-36,03 (sem o 'tão'), recomeço 'Por isso ela é tão procurada' com /p/ em 36,71 (whisper-janela 29-39,5 ouviu as duas). Palavras inseridas no transcricao.json (_inserida) e cortar [34,08, 36,69].",
   "Whisper do bruto adiantado ~0,3 s (mediana) e até 1,2 s ('Hoje' 4,02 dentro da pausa 3,65-5,20): transcrição encaixada por alinhamento forçado MMS_FA (out/li-1612-04-alinhar.py + out/li-1612-04-aplicar-alinhado.py; Whisper em transcricao-orig.json / transcricao-antes-encaixe.json).",
-  "Falas fora da copy mantidas (naturais): 'pra você' no CTA; 'ajuda' do 'ajuda na disposição' não foi gravado (copy-nao-gravada pequena)."
+  "Falas fora da copy mantidas (naturais): 'pra você' no CTA; 'ajuda' do 'ajuda na disposição' não foi gravado (copy-nao-gravada pequena).",
+  "manter [3,40, 4,14]: o silencios.json marca pausa desde 3,65 (o 'gosa' de 'perigosa' é mais fraco) e o corte encurtava a palavra sob o piii; a palavra inteira (3,47-4,11 pela energia) fica com o bipe por cima."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
  "headline": null,
  "cortar": [
-  [34.08, 36.69]
+  [
+   34.08,
+   36.69
+  ]
  ],
- "manter": [],
+ "manter": [
+  [
+   3.4,
+   4.14
+  ]
+ ],
  "mudosBruto": [
-  [3.42, 4.12]
+  [
+   3.42,
+   4.12
+  ]
  ],
  "sons": [
-  {"de": 3.42, "arquivo": "public/projetos/li-1612-04/piii.wav", "dur": 0.70, "volume": 2.0}
+  {
+   "de": 3.42,
+   "arquivo": "public/projetos/li-1612-04/piii.wav",
+   "dur": 0.7,
+   "volume": 2.0
+  }
  ],
  "fotos": [],
  "produto": [],
