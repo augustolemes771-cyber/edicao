@@ -7,7 +7,8 @@
   "Whisper do bruto adiantado ~0,3 s (mediana) e até 1,2 s ('Hoje' 4,02 dentro da pausa 3,65-5,20): transcrição encaixada por alinhamento forçado MMS_FA (out/li-1612-04-alinhar.py + out/li-1612-04-aplicar-alinhado.py; Whisper em transcricao-orig.json / transcricao-antes-encaixe.json).",
   "Falas fora da copy mantidas (naturais): 'pra você' no CTA; 'ajuda' do 'ajuda na disposição' não foi gravado (copy-nao-gravada pequena).",
   "manter [3,40, 4,14]: o silencios.json marca pausa desde 3,65 (o 'gosa' de 'perigosa' é mais fraco) e o corte encurtava a palavra sob o piii; a palavra inteira (3,47-4,11 pela energia) fica com o bipe por cima.",
-  "Bordas dos cortes de pausa medidas (out/li-1612-04-buracos.py + energia 150-4000/80-400 Hz e razão >4,5 kHz/150-1500 Hz em blocos de 10 ms): os pedaços cortados são respiração; manter no /s/ final de 'nervos' (29,46-29,60), fim de 'mãos' (41,80-41,90), /f/ de 'forma' (44,88-45,10) e /s/ de 'cianocobalamina' (49,40-49,70), que o corte de pausa encurtava."
+  "Bordas dos cortes de pausa medidas (out/li-1612-04-buracos.py + energia 150-4000/80-400 Hz e razão >4,5 kHz/150-1500 Hz em blocos de 10 ms): os pedaços cortados são respiração; manter no /s/ final de 'nervos' (29,46-29,60), fim de 'mãos' (41,80-41,90), /f/ de 'forma' (44,88-45,10) e /s/ de 'cianocobalamina' (49,40-49,70), que o corte de pausa encurtava.",
+  "Bipe: piii-longo (1,2 s) cortado em 0,73 s (até o fim do trecho 4,15 do bruto, sem silêncio digital no fim do mudo); volume 2,0 deu -19,3 dB RMS no final contra ~-16 dB da fala: volume 2,8 (+3 dB)."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
@@ -50,8 +51,8 @@
   {
    "de": 3.42,
    "arquivo": "public/projetos/li-1612-04/piii.wav",
-   "dur": 0.7,
-   "volume": 2.0
+   "dur": 0.73,
+   "volume": 2.8
   }
  ],
  "fotos": [],
