@@ -56,9 +56,9 @@
   "confidence": 0.999985
  },
  {
-  "text": " perigosa.",
-  "startMs": 3464,
-  "endMs": 4084,
+  "text": " perig@sa.",
+  "startMs": 3470,
+  "endMs": 4110,
   "timestampMs": null,
   "confidence": 0.999952
  },
@@ -754,6 +754,46 @@
   "endMs": 33835,
   "timestampMs": null,
   "confidence": 0.999968
+ },
+ {
+  "text": " Por",
+  "startMs": 34110,
+  "endMs": 34400,
+  "timestampMs": null,
+  "confidence": 0.5,
+  "_inserida": true
+ },
+ {
+  "text": " isso",
+  "startMs": 34400,
+  "endMs": 34700,
+  "timestampMs": null,
+  "confidence": 0.5,
+  "_inserida": true
+ },
+ {
+  "text": " ela",
+  "startMs": 34700,
+  "endMs": 34950,
+  "timestampMs": null,
+  "confidence": 0.5,
+  "_inserida": true
+ },
+ {
+  "text": " é",
+  "startMs": 34950,
+  "endMs": 35100,
+  "timestampMs": null,
+  "confidence": 0.5,
+  "_inserida": true
+ },
+ {
+  "text": " procurada",
+  "startMs": 35100,
+  "endMs": 36030,
+  "timestampMs": null,
+  "confidence": 0.5,
+  "_inserida": true
  },
  {
   "text": " Por",
