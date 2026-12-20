@@ -1,205 +1,184 @@
 [
  {
-  "text": "É",
+  "text": " É",
   "startMs": 0,
-  "endMs": 150,
-  "timestampMs": null,
-  "confidence": 0.733183
+  "endMs": 160,
+  "timestampMs": 80,
+  "confidence": 0.9
  },
  {
   "text": " da",
-  "startMs": 150,
-  "endMs": 300,
-  "timestampMs": null,
-  "confidence": 0.998891
+  "startMs": 160,
+  "endMs": 400,
+  "timestampMs": 280,
+  "confidence": 0.9
  },
  {
-  "text": " Polishop,",
-  "startMs": 300,
-  "endMs": 1100,
-  "timestampMs": null,
-  "confidence": 0.855754
+  "text": " Polishop.",
+  "startMs": 400,
+  "endMs": 1200,
+  "timestampMs": 800,
+  "confidence": 0.9
  },
  {
-  "text": " vai",
-  "startMs": 1100,
-  "endMs": 1560,
-  "timestampMs": null,
-  "confidence": 0.888069
+  "text": " Vai",
+  "startMs": 1550,
+  "endMs": 1796,
+  "timestampMs": 1673,
+  "confidence": 0.9
  },
  {
   "text": " pagar",
-  "startMs": 1560,
-  "endMs": 2060,
-  "timestampMs": null,
-  "confidence": 0.997337
+  "startMs": 1796,
+  "endMs": 2165,
+  "timestampMs": 1981,
+  "confidence": 0.9
  },
  {
   "text": " menos",
-  "startMs": 2060,
-  "endMs": 2370,
-  "timestampMs": null,
-  "confidence": 0.958109
+  "startMs": 2165,
+  "endMs": 2535,
+  "timestampMs": 2350,
+  "confidence": 0.9
  },
  {
   "text": " de",
-  "startMs": 2370,
-  "endMs": 2480,
-  "timestampMs": null,
-  "confidence": 0.995513
+  "startMs": 2535,
+  "endMs": 2719,
+  "timestampMs": 2627,
+  "confidence": 0.9
  },
  {
-  "text": " R$",
-  "startMs": 2480,
-  "endMs": 2610,
-  "timestampMs": null,
-  "confidence": 0.501552
+  "text": " R$500.",
+  "startMs": 2719,
+  "endMs": 3150,
+  "timestampMs": 2935,
+  "confidence": 0.9
  },
  {
-  "text": " 500,",
-  "startMs": 2610,
-  "endMs": 3500,
-  "timestampMs": null,
-  "confidence": 0.625397
- },
- {
-  "text": " tá",
+  "text": " Tá",
   "startMs": 3500,
-  "endMs": 3640,
-  "timestampMs": null,
-  "confidence": 0.334097
+  "endMs": 3765,
+  "timestampMs": 3632,
+  "confidence": 0.9
  },
  {
   "text": " barato",
-  "startMs": 3640,
-  "endMs": 4170,
-  "timestampMs": null,
-  "confidence": 0.999199
+  "startMs": 3765,
+  "endMs": 4383,
+  "timestampMs": 4074,
+  "confidence": 0.9
  },
  {
   "text": " demais,",
-  "startMs": 4170,
-  "endMs": 4880,
-  "timestampMs": null,
-  "confidence": 0.99991
+  "startMs": 4383,
+  "endMs": 5090,
+  "timestampMs": 4737,
+  "confidence": 0.9
  },
  {
   "text": " cara.",
-  "startMs": 4880,
-  "endMs": 5540,
-  "timestampMs": null,
-  "confidence": 0.99263
+  "startMs": 5090,
+  "endMs": 5620,
+  "timestampMs": 5355,
+  "confidence": 0.9
  },
  {
   "text": " Ó,",
-  "startMs": 5540,
-  "endMs": 5780,
-  "timestampMs": null,
-  "confidence": 0.973004
+  "startMs": 5920,
+  "endMs": 6200,
+  "timestampMs": 6060,
+  "confidence": 0.9
  },
  {
   "text": " na",
-  "startMs": 5780,
-  "endMs": 5900,
-  "timestampMs": null,
-  "confidence": 0.999914
+  "startMs": 7080,
+  "endMs": 7213,
+  "timestampMs": 7146,
+  "confidence": 0.9
  },
  {
   "text": " loja",
-  "startMs": 5900,
-  "endMs": 6140,
-  "timestampMs": null,
-  "confidence": 0.999376
+  "startMs": 7213,
+  "endMs": 7433,
+  "timestampMs": 7323,
+  "confidence": 0.9
  },
  {
-  "text": " física",
-  "startMs": 6140,
-  "endMs": 6580,
-  "timestampMs": null,
-  "confidence": 0.996462
+  "text": " física,",
+  "startMs": 7433,
+  "endMs": 7787,
+  "timestampMs": 7610,
+  "confidence": 0.9
  },
  {
   "text": " vai",
-  "startMs": 6580,
-  "endMs": 6780,
-  "timestampMs": null,
-  "confidence": 0.998102
+  "startMs": 7787,
+  "endMs": 7964,
+  "timestampMs": 7875,
+  "confidence": 0.9
  },
  {
   "text": " custar",
-  "startMs": 6780,
-  "endMs": 7150,
-  "timestampMs": null,
-  "confidence": 0.996278
+  "startMs": 7964,
+  "endMs": 8273,
+  "timestampMs": 8118,
+  "confidence": 0.9
  },
  {
-  "text": " R$",
-  "startMs": 7150,
-  "endMs": 7330,
-  "timestampMs": null,
-  "confidence": 0.501279
+  "text": " R$1.000.",
+  "startMs": 8273,
+  "endMs": 8670,
+  "timestampMs": 8472,
+  "confidence": 0.9
  },
  {
-  "text": " 1.000,",
-  "startMs": 7330,
-  "endMs": 8440,
-  "timestampMs": null,
-  "confidence": 0.892974
+  "text": " Comigo",
+  "startMs": 8670,
+  "endMs": 8980,
+  "timestampMs": 8825,
+  "confidence": 0.9
  },
  {
-  "text": " comigo",
-  "startMs": 8440,
-  "endMs": 8780,
-  "timestampMs": null,
-  "confidence": 0.38908
- },
- {
-  "text": " e",
-  "startMs": 8780,
-  "endMs": 9040,
-  "timestampMs": null,
-  "confidence": 0.783805
- },
- {
-  "text": " agora",
-  "startMs": 9040,
-  "endMs": 9110,
-  "timestampMs": null,
-  "confidence": 0.999752
+  "text": " agora,",
+  "startMs": 8980,
+  "endMs": 9289,
+  "timestampMs": 9134,
+  "confidence": 0.9
  },
  {
   "text": " você",
-  "startMs": 9110,
-  "endMs": 9460,
-  "timestampMs": null,
-  "confidence": 0.998692
+  "startMs": 9289,
+  "endMs": 9510,
+  "timestampMs": 9399,
+  "confidence": 0.9
  },
  {
   "text": " vai",
-  "startMs": 9460,
-  "endMs": 9560,
-  "timestampMs": null,
-  "confidence": 0.999928
+  "startMs": 9510,
+  "endMs": 9686,
+  "timestampMs": 9598,
+  "confidence": 0.9
  },
  {
-  "text": " pagar",
-  "startMs": 9560,
-  "endMs": 9840,
-  "timestampMs": null,
-  "confidence": 0.999594
+  "text": " pagar,",
+  "startMs": 9686,
+  "endMs": 9996,
+  "timestampMs": 9841,
+  "confidence": 0.9
  },
  {
   "text": " sabe",
-  "startMs": 9840,
-  "endMs": 10110,
-  "timestampMs": null,
-  "confidence": 0.953184
+  "startMs": 9996,
+  "endMs": 10217,
+  "timestampMs": 10106,
+  "confidence": 0.9
  },
  {
   "text": " quanto?",
-  "startMs": 10110,
-  "endMs": 10620,
-  "timestampMs": null,
-  "confidence": 0.995683
+  "startMs": 10217,
+  "endMs": 10570,
+  "timestampMs": 10393,
+  "confidence": 0.9
  }
 ]

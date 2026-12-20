@@ -1,205 +1,240 @@
 [
  {
-  "text": "Vem",
+  "text": " galera,",
   "startMs": 0,
-  "endMs": 450,
-  "timestampMs": null,
-  "confidence": 0.428152
+  "endMs": 530,
+  "timestampMs": 265,
+  "confidence": 0.9
+ },
+ {
+  "text": " vem",
+  "startMs": 880,
+  "endMs": 1099,
+  "timestampMs": 989,
+  "confidence": 0.9
  },
  {
   "text": " com",
-  "startMs": 450,
-  "endMs": 910,
-  "timestampMs": null,
-  "confidence": 0.995809
+  "startMs": 1099,
+  "endMs": 1317,
+  "timestampMs": 1208,
+  "confidence": 0.9
  },
  {
-  "text": " visor",
-  "startMs": 910,
+  "text": " visor.",
+  "startMs": 1317,
   "endMs": 1700,
-  "timestampMs": null,
-  "confidence": 0.735324
+  "timestampMs": 1509,
+  "confidence": 0.9
  },
  {
-  "text": " Vem",
-  "startMs": 1700,
-  "endMs": 2570,
-  "timestampMs": null,
-  "confidence": 0.833568
+  "text": " Galera,",
+  "startMs": 2080,
+  "endMs": 2380,
+  "timestampMs": 2230,
+  "confidence": 0.9
+ },
+ {
+  "text": " ó,",
+  "startMs": 2700,
+  "endMs": 2950,
+  "timestampMs": 2825,
+  "confidence": 0.9
+ },
+ {
+  "text": " vem",
+  "startMs": 3250,
+  "endMs": 3449,
+  "timestampMs": 3350,
+  "confidence": 0.9
  },
  {
   "text": " com",
-  "startMs": 2570,
-  "endMs": 2920,
-  "timestampMs": null,
-  "confidence": 0.999781
+  "startMs": 3449,
+  "endMs": 3648,
+  "timestampMs": 3549,
+  "confidence": 0.9
  },
  {
   "text": " QR",
-  "startMs": 2920,
-  "endMs": 3330,
-  "timestampMs": null,
-  "confidence": 0.98026
+  "startMs": 3648,
+  "endMs": 3798,
+  "timestampMs": 3723,
+  "confidence": 0.9
  },
  {
-  "text": " Code",
-  "startMs": 3330,
-  "endMs": 4340,
-  "timestampMs": null,
-  "confidence": 0.844669
+  "text": " Code,",
+  "startMs": 3798,
+  "endMs": 4096,
+  "timestampMs": 3947,
+  "confidence": 0.9
  },
  {
   "text": " acima",
-  "startMs": 4340,
-  "endMs": 4580,
-  "timestampMs": null,
-  "confidence": 0.694957
+  "startMs": 4096,
+  "endMs": 4395,
+  "timestampMs": 4246,
+  "confidence": 0.9
  },
  {
-  "text": " também",
-  "startMs": 4580,
-  "endMs": 4840,
-  "timestampMs": null,
-  "confidence": 0.751959
+  "text": " também,",
+  "startMs": 4395,
+  "endMs": 4793,
+  "timestampMs": 4594,
+  "confidence": 0.9
  },
  {
-  "text": " Para",
-  "startMs": 4840,
-  "endMs": 5040,
-  "timestampMs": null,
-  "confidence": 0.590829
+  "text": " para",
+  "startMs": 4793,
+  "endMs": 5042,
+  "timestampMs": 4918,
+  "confidence": 0.9
  },
  {
   "text": " você",
-  "startMs": 5040,
-  "endMs": 5290,
-  "timestampMs": null,
-  "confidence": 0.997843
+  "startMs": 5042,
+  "endMs": 5291,
+  "timestampMs": 5167,
+  "confidence": 0.9
  },
  {
   "text": " criar",
-  "startMs": 5290,
-  "endMs": 5710,
-  "timestampMs": null,
-  "confidence": 0.999847
+  "startMs": 5291,
+  "endMs": 5590,
+  "timestampMs": 5441,
+  "confidence": 0.9
  },
  {
   "text": " receitas",
-  "startMs": 5710,
-  "endMs": 5940,
-  "timestampMs": null,
-  "confidence": 0.998144
+  "startMs": 5590,
+  "endMs": 6038,
+  "timestampMs": 5814,
+  "confidence": 0.9
  },
  {
   "text": " de",
-  "startMs": 5940,
-  "endMs": 6060,
-  "timestampMs": null,
-  "confidence": 0.991815
+  "startMs": 6038,
+  "endMs": 6187,
+  "timestampMs": 6113,
+  "confidence": 0.9
  },
  {
   "text": " café",
-  "startMs": 6060,
-  "endMs": 6290,
-  "timestampMs": null,
-  "confidence": 0.995304
+  "startMs": 6187,
+  "endMs": 6436,
+  "timestampMs": 6312,
+  "confidence": 0.9
  },
  {
   "text": " da",
-  "startMs": 6290,
-  "endMs": 6390,
-  "timestampMs": null,
-  "confidence": 0.941436
+  "startMs": 6436,
+  "endMs": 6586,
+  "timestampMs": 6511,
+  "confidence": 0.9
  },
  {
-  "text": " manhã",
-  "startMs": 6390,
-  "endMs": 6700,
-  "timestampMs": null,
-  "confidence": 0.999462
- },
- {
-  "text": " Receita",
-  "startMs": 6700,
-  "endMs": 7210,
-  "timestampMs": null,
-  "confidence": 0.997488
- },
- {
-  "text": " de",
-  "startMs": 7210,
-  "endMs": 7370,
-  "timestampMs": null,
-  "confidence": 0.997645
- },
- {
-  "text": " almoço",
-  "startMs": 7370,
-  "endMs": 7880,
-  "timestampMs": null,
-  "confidence": 0.99984
- },
- {
-  "text": " Receita",
-  "startMs": 7880,
-  "endMs": 8700,
-  "timestampMs": null,
-  "confidence": 0.997077
- },
- {
-  "text": " do",
-  "startMs": 8700,
-  "endMs": 8750,
-  "timestampMs": null,
-  "confidence": 0.996428
- },
- {
-  "text": " seu",
-  "startMs": 8750,
-  "endMs": 8980,
-  "timestampMs": null,
-  "confidence": 0.999912
- },
- {
-  "text": " lanche",
-  "startMs": 8980,
-  "endMs": 9560,
-  "timestampMs": null,
-  "confidence": 0.998167
- },
- {
-  "text": " E",
-  "startMs": 9560,
-  "endMs": 9660,
-  "timestampMs": null,
-  "confidence": 0.997577
+  "text": " manhã,",
+  "startMs": 6586,
+  "endMs": 6934,
+  "timestampMs": 6760,
+  "confidence": 0.9
  },
  {
   "text": " receita",
-  "startMs": 9660,
-  "endMs": 10430,
-  "timestampMs": null,
-  "confidence": 0.998917
+  "startMs": 6934,
+  "endMs": 7332,
+  "timestampMs": 7133,
+  "confidence": 0.9
+ },
+ {
+  "text": " de",
+  "startMs": 7332,
+  "endMs": 7482,
+  "timestampMs": 7407,
+  "confidence": 0.9
+ },
+ {
+  "text": " almoço,",
+  "startMs": 7482,
+  "endMs": 7880,
+  "timestampMs": 7681,
+  "confidence": 0.9
+ },
+ {
+  "text": " receita",
+  "startMs": 8180,
+  "endMs": 8650,
+  "timestampMs": 8415,
+  "confidence": 0.9
+ },
+ {
+  "text": " do",
+  "startMs": 8650,
+  "endMs": 8826,
+  "timestampMs": 8738,
+  "confidence": 0.9
+ },
+ {
+  "text": " seu",
+  "startMs": 8826,
+  "endMs": 9060,
+  "timestampMs": 8943,
+  "confidence": 0.9
+ },
+ {
+  "text": " lanche,",
+  "startMs": 9060,
+  "endMs": 9530,
+  "timestampMs": 9295,
+  "confidence": 0.9
+ },
+ {
+  "text": " e",
+  "startMs": 9900,
+  "endMs": 10029,
+  "timestampMs": 9965,
+  "confidence": 0.9
+ },
+ {
+  "text": " receita",
+  "startMs": 10029,
+  "endMs": 10546,
+  "timestampMs": 10288,
+  "confidence": 0.9
  },
  {
   "text": " da",
-  "startMs": 10430,
-  "endMs": 10630,
-  "timestampMs": null,
-  "confidence": 0.998811
+  "startMs": 10546,
+  "endMs": 10740,
+  "timestampMs": 10643,
+  "confidence": 0.9
  },
  {
   "text": " sua",
-  "startMs": 10630,
-  "endMs": 10970,
-  "timestampMs": null,
-  "confidence": 0.999884
+  "startMs": 10740,
+  "endMs": 10998,
+  "timestampMs": 10869,
+  "confidence": 0.9
  },
  {
-  "text": " janta",
-  "startMs": 10970,
-  "endMs": 11480,
-  "timestampMs": null,
-  "confidence": 0.999401
+  "text": " janta.",
+  "startMs": 10998,
+  "endMs": 11450,
+  "timestampMs": 11224,
+  "confidence": 0.9
+ },
+ {
+  "text": " Galera,",
+  "startMs": 11450,
+  "endMs": 11967,
+  "timestampMs": 11709,
+  "confidence": 0.9
+ },
+ {
+  "text": " top!",
+  "startMs": 11967,
+  "endMs": 12290,
+  "timestampMs": 12129,
+  "confidence": 0.9
  }
 ]
