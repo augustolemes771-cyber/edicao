@@ -12,7 +12,10 @@
   "Legenda segue a fala ('amigas', 'gente', 'assim', 'Monjari' -> grafia Mounjarin), não a copy.",
   "Música: produto físico -> sem música (regra 13); _musica = 'Espresso - Sabrina Carpenter' (mesma da copy irmã li-1212-07), só vai no nome do arquivo.",
   "Grafia: semGrafia (o montar trocava a fala 'muita atenção' pela copy 'muito a atenção'); nome corrigido à mão no transcricao.json: 'Monjari' -> 'Mounjarin'.",
-  "Pausas: silencios.json refeito sem quadros de fala (receita le-1212-ad04-pausas.py -> out/le-1312-ad06n-pausas.py; original em silencios-adiantar.json): a Letícia termina as palavras baixo e o padrão comia sílabas (buracos com voz em 15,9 'assim', 22,2 'intenção', 38,4 'do', 42,2 'vive', 71,0 'isso', 109,3 'Psyllium'...). manter [36.98, 37.2] no fim de 'saciedade'."
+  "Pausas: silencios.json refeito sem quadros de fala (receita le-1212-ad04-pausas.py -> out/le-1312-ad06n-pausas.py; original em silencios-adiantar.json): a Letícia termina as palavras baixo e o padrão comia sílabas (buracos com voz em 15,9 'assim', 22,2 'intenção', 38,4 'do', 42,2 'vive', 71,0 'isso', 109,3 'Psyllium'...). manter [36.98, 37.2] no fim de 'saciedade'.",
+  "CTA: grupos da legenda quebrados com vírgula de grafia (link, vocês, aparecendo, deu, começar, de) porque a seta cobria a 1ª letra ('APARECENDO PRA VOCÊ', 'COMEÇAR A CUIDAR', 'PRA VOCÊS AQUI', 'VOCÊ DEU SORTE'); CTA lido a 4 qps de 106,8 s ao fim: nenhuma letra sob a seta.",
+  "Portão: legenda-sincronia 29,4/72,3/103,6 s = alarme falso (alinhamento forçado no FINAL, out/le-1312-ad06n-conferir-ass.py: 346 palavras, mediana +0,016 s, nenhuma > 0,3 s); audio-buraco = ruído de sala ~-60 dB, não silêncio digital (amostras medidas em 2,72/5,62/9,99 s); inicio 0,01 s = ataque de 'Tomei' (0,62 s no bruto) inteiro.",
+  "B-roll: entra no quadro 2694, o mesmo em que a legenda troca para ESSE PRODUTO AQUI (quadros 89,7-90,0 s lidos)."
  ],
  "_pendenciasUsuario": [],
  "cortar": [
