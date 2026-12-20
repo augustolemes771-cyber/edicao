@@ -10,15 +10,32 @@
   "Produto: ela NÃO mostra o pote (folha 1/3 s do bruto inteiro e 2 qps em 104-118 s e 128-142 s: só mãos e dedo indicador levantado, sem apontar para um lado). B-roll SEM FUNDO no canto de cima à direita, sem tela dividida; render em out/le-1312-ad06n-final-base.mp4 e sobreposição com alfa -> out/le-1312-ad06n-final.mp4.",
   "Roupa (itens 3 e 4): ela grava tudo com a mesma blusa escura de alça (gancho em outro cenário, com plantas); não usou jaleco nem blusa clara na parte de especialista. É da gravação, não dá para corrigir na edição.",
   "Legenda segue a fala ('amigas', 'gente', 'assim', 'Monjari' -> grafia Mounjarin), não a copy.",
-  "Música: produto físico -> sem música (regra 13); _musica = 'Espresso - Sabrina Carpenter' (mesma da copy irmã li-1212-07), só vai no nome do arquivo."
+  "Música: produto físico -> sem música (regra 13); _musica = 'Espresso - Sabrina Carpenter' (mesma da copy irmã li-1212-07), só vai no nome do arquivo.",
+  "Grafia: semGrafia (o montar trocava a fala 'muita atenção' pela copy 'muito a atenção'); nome corrigido à mão no transcricao.json: 'Monjari' -> 'Mounjarin'.",
+  "Pausas: silencios.json refeito sem quadros de fala (receita le-1212-ad04-pausas.py -> out/le-1312-ad06n-pausas.py; original em silencios-adiantar.json): a Letícia termina as palavras baixo e o padrão comia sílabas (buracos com voz em 15,9 'assim', 22,2 'intenção', 38,4 'do', 42,2 'vive', 71,0 'isso', 109,3 'Psyllium'...). manter [36.98, 37.2] no fim de 'saciedade'."
  ],
  "_pendenciasUsuario": [],
- "cortar": [[127.15, 129.9]],
- "manter": [[141.35, 142.25]],
+ "cortar": [
+  [
+   127.15,
+   129.9
+  ]
+ ],
+ "manter": [
+  [
+   36.98,
+   37.2
+  ],
+  [
+   141.35,
+   142.25
+  ]
+ ],
  "produto": [],
  "fotos": [],
  "split": [],
  "sons": [],
  "headline": null,
- "estiloLegenda": "vermelho"
+ "estiloLegenda": "vermelho",
+ "semGrafia": true
 }
