@@ -1,0 +1,27 @@
+{
+ "_roteiro": "Lívia: 16/12 AD 04 - Complexo B Revita Beauty (seção [347] do rot/li.md; NÃO mostra o produto em nenhum quadro: B-roll do pote SEM FUNDO .painel/mcf/ref/revita-complexo-b-sem-fundo.png sobreposto com alfa depois do montar-ads por out/li-1612-04-sobrepor.py, final-base -> final, canto de cima à ESQUERDA (lado para onde o dedo aponta em 'esse produto aqui', como se vê no vídeo), de 'esse produto aqui' até o fim, como lo-1212-1); legenda no formato da captura do EDITOR (letras brancas, borda preta, marcação AZUL = estilo 'vermelho' com caixa azul e Arial Black, render por out/li-1612-04-montar-azul.py, receita de lo-1212-1/v1412-ad03/ma-1612-ad04); piii em 'perigosa' (3,42-4,12 s do bruto, legenda 'PERIG@SA'); seta do CTA até o fim; sem headline (a seção não pede). Camisa branca o vídeo todo (o roteiro pedia jaleco: material gravado).",
+ "_copy": "Tomem cuidado com a vitamina B12, ela é perigosa. Hoje é meu quarto dia tomando a B12 e fica comigo que eu vou te explicar o que você precisa saber antes de começar a usar. Bom, muita gente toma B12 e fala que depois não vê efeito nenhum, e eu vou te explicar o porquê de uma forma bem direta. Como especialista, eu vejo que o problema não é tomar. A pessoa até vai na boa intenção, mas o problema é a absorção. A B12, a gente sabe, é essencial pra proteger os nossos nervos. Ela ajuda na memória, ajuda na disposição, na saúde do nosso cérebro. Por isso ela é tão procurada por quem sente aquele formigamento, aquele choquezinho nas mãos, aquela neuropatia. Só que o erro começa na forma da vitamina. Essas versões mais baratas normalmente estão na forma de cianocobalamina. Isso significa que o nosso corpo ainda precisa converter essa vitamina pra forma ativa. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. A B12 não trabalha sozinha. Ela depende de duas amigas, a B6 e a B9, pra funcionar de verdade no nosso corpo. E é exatamente por isso que muita gente toma, toma, toma e não sente diferença nenhuma. Mas agora vem a parte prática. Em vez de sair comprando tudo separado, que sai caríssimo, e virar um porta-comprimidos ambulante tomando várias cápsulas ao dia, esse produto aqui, o Complexo B Revita Beauty, me chamou muito a atenção. Esse aqui é um complexo B já completo. Ele tem a B12 na forma de metilcobalamina, a B9 na forma de metilfolato e a B6 junto. E ainda vem com as 8 vitaminas do complexo B numa cápsula só. Ou seja, você não precisa montar a fórmula sozinha. Já vem tudo junto, e as duas principais, a B12 e a B9, já vêm na forma ativa. Outra coisa que eu gosto na Revita Beauty é que a fórmula é bem estruturada e não contém glúten, diferente de muito produto genérico que a gente encontra por aí. É produto original, bem embalado e com pronta entrega. Já deixei o link aqui abaixo. É só apertar e pegar a sua.",
+ "_avisos": [
+  "ads-literal: 5 REPETIÇÕES SUSPEITAS (20,44-24,69 'o problema'; 44,64-49,46 'na forma'; 72,70-74,22 'toma, toma, toma'; 86,39-92,21 'complexo B'; 94,74-97,67 'na forma') = frases paralelas/anáfora da copy; 0 TOMADA ENGOLIDA.",
+  "Tomada falsa ENGOLIDA pelo Whisper (achada pela voz sem palavra 34,15-36,05 e pelo alinhamento, que empurrou 'Por isso' 3 s): 'Por isso ela é procurada' 34,11-36,03 (sem o 'tão'), recomeço 'Por isso ela é tão procurada' com /p/ em 36,71 (whisper-janela 29-39,5 ouviu as duas). Palavras inseridas no transcricao.json (_inserida) e cortar [34,08, 36,69].",
+  "Whisper do bruto adiantado ~0,3 s (mediana) e até 1,2 s ('Hoje' 4,02 dentro da pausa 3,65-5,20): transcrição encaixada por alinhamento forçado MMS_FA (out/li-1612-04-alinhar.py + out/li-1612-04-aplicar-alinhado.py; Whisper em transcricao-orig.json / transcricao-antes-encaixe.json).",
+  "Falas fora da copy mantidas (naturais): 'pra você' no CTA; 'ajuda' do 'ajuda na disposição' não foi gravado (copy-nao-gravada pequena)."
+ ],
+ "_pendenciasUsuario": [],
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "cortar": [
+  [34.08, 36.69]
+ ],
+ "manter": [],
+ "mudosBruto": [
+  [3.42, 4.12]
+ ],
+ "sons": [
+  {"de": 3.42, "arquivo": "public/projetos/li-1612-04/piii.wav", "dur": 0.70, "volume": 2.0}
+ ],
+ "fotos": [],
+ "produto": [],
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter"
+}
