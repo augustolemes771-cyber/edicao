@@ -1,9 +1,10 @@
 {
  "_roteiro": "Polishop AD 01 (modelo novo, 20/12): legenda simples em letra moderna, headline de fundo branco no centro, seta até o fim, 1,1x; um vídeo por clipe",
- "_copy": "galera, vem com visor. Galera, ó, vem com QR Code, acima também, para você criar receitas de café da manhã, receita de almoço, receita do seu lanche, e receita da sua janta. Galera, top!",
+ "_copy": "galera, vem com visor. Galera, ó, vem com QR Code, acima também, para você criar receitas de café da manhã, receita de almoço, receita do seu lanche, e receita da sua janta. galera.",
  "_avisos": [
   "Fala improvisada de live, diferente da copy: legenda segue a fala.",
-  "Sem unboxing: o produto já está fora da caixa."
+  "Sem unboxing: o produto já está fora da caixa.",
+  "\"top!\" do fim do bruto cai no último 0,2 s e é cortado pelo fim da gravação: deixado de fora."
  ],
  "split": [],
  "fotos": [],
@@ -23,10 +24,10 @@
  "legendaY": 1240,
  "velocidade": 1.1,
  "seta": 0,
- "manter": [
+ "cortar": [
   [
-   11.9,
-   12.3
+   12.04,
+   12.31
   ]
  ]
 }
