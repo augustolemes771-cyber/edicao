@@ -9,7 +9,8 @@
   "Transcrição INTEIRA encaixada por alinhamento forçado (MMS_FA, receita li-1212-01-alinhar.py + aplicar-alinhado.py): o Whisper do bruto estava adiantado ~0,3 s na mediana e até 1,6 s (gancho 'Essa sou eu' em 0,19 s dentro do silêncio 0-1,62; 'E depois de oito meses' 50,9 -> 52,54, silêncio 50,93-52,50); conferido com whisper-janela 1,5-6 e 76-92. '28' (não alinhável) posto à mão em 32,62-33,44 entre 'uns' e 'anos'. Original em transcricao-orig.json.",
   "piii: 'inflamado' medido pela energia (150-1500 Hz / >4,5 kHz): 'va' de 'estava' até 24,64 (vale), 'in' 24,68, /f/ 24,74-24,83, 'fla-ma-do' até 25,42, vale 25,42-25,46, 'e a oxidação' 25,47+. mudosBruto 24,63-25,44 (0,05 s antes do ataque) + piii.wav de 0,9 s (mais longo que o mudo, sem silêncio digital). Legenda 'infl@mado'.",
   "Foto cansada no canto de CIMA à ESQUERDA (box padrão [40,300,330,440]): a Lívia aponta para cima com o dedo do lado esquerdo da tela (quadros 1,5-3,5 s do bruto); o rosto fica no meio (x>=510), sem sobreposição. O roteiro diz 'pode fazer na IA', mas a regra de 03/12 proíbe SD (troca o rosto): edição local sobre a foto real.",
-  "Foto até 'colo' (4,85 s do bruto) e não só até o fim de 'Essa sou eu há uns oito meses atrás' (3,66 s): a fala continua na mesma frase listando o que despencou ('rosto, pescoço, colo...'), e assim a foto fica ~2,9 s no final, perto dos 3 s pedidos (teto), saindo numa fronteira de palavra."
+  "Foto até 'colo' (4,85 s do bruto) e não só até o fim de 'Essa sou eu há uns oito meses atrás' (3,66 s): a fala continua na mesma frase listando o que despencou ('rosto, pescoço, colo...'), e assim a foto fica ~2,9 s no final, perto dos 3 s pedidos (teto), saindo numa fronteira de palavra.",
+  "manter 1,55-1,70: ataque do 'Essa' em 1,60 (o 1º trecho começava em 1,65); manter 23,40-23,53: /s/ final de 'constatações' (>4,5 kHz +15 dB até 23,50) ficava fora do trecho."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
@@ -19,7 +20,16 @@
    85.68
   ]
  ],
- "manter": [],
+ "manter": [
+  [
+   1.55,
+   1.7
+  ],
+  [
+   23.4,
+   23.53
+  ]
+ ],
  "mudosBruto": [
   [
    24.63,
