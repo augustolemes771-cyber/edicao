@@ -8,11 +8,25 @@
   "2 PERSONAGENS: conferido na folha 1/3 s do bruto (out/v1912-ad03-folha.jpg) e em 5 qps de 2,8-6,0 s: os dois aparecem no MESMO quadro (homem à esquerda falando as queixas, ela de jaleco com o copo de vidro), exatamente o modelo da ref ssstik.io_1797629428816 (duas pessoas no mesmo quadro). Não há segundo lado gravado separado: sem duplas-lado; o vídeo segue o take como gravado.",
   "Transcrição: Whisper do bruto adiantado 0,3-1,3 s no vídeo inteiro (ex.: 'O problema' 24,82 x pausa até 26,10). Retemporizada palavra a palavra por alinhamento forçado MMS_FA (out/v1912-ad03-alinhar.py; original em transcricao-whisper.json); os inícios batem com o fim das pausas do silencios.json (Meu 12,73 x 12,725; O 26,16 x 26,10; Eu 6,45 x 6,425).",
   "Tomadas: ads-literal só acusou REPETIÇÃO SUSPEITA 3,52-24,82 = a anáfora 'Mounjarin Psyllium' da copy (4x), mantida. 0 tomadas engolidas.",
-  "Fala x copy: ela diz 'comprar uma montanha' (copy: comer), 'um da Etron' (marca no pote: etron) e omite 'o Plantago ovata'/'E o diferencial...' que não estão nesta seção; legenda segue a fala."
+  "Fala x copy: ela diz 'comprar uma montanha' (copy: comer), 'um da Etron' (marca no pote: etron) e omite 'o Plantago ovata'/'E o diferencial...' que não estão nesta seção; legenda segue a fala.",
+  "Bordas de corte medidas (out/v1912-ad03-bordas.py, blocos de 10 ms): manter em 9,55-9,70 (/s/ final de 'refeições'), 12,60-12,76 (/m/ de 'Meu') e 88,99-89,20 (/s/ inicial de 'significa', ataque em 89,04 a -32 dB); os outros cortes curtos (0,1 s) são respiração (hi/lo +15 a +30 entre palavras)."
  ],
  "_pendenciasUsuario": [],
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   9.55,
+   9.7
+  ],
+  [
+   12.6,
+   12.76
+  ],
+  [
+   88.99,
+   89.2
+  ]
+ ],
  "produto": [],
  "fotos": [],
  "split": [],
