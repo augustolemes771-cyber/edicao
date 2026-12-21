@@ -5,3 +5,4 @@ Regras aprendidas nos vídeos deste tema. O Claude lê isto antes de editar e ac
 
 - 2026-12-21 (festa-2112-0122): aftermovie de DJ = vídeo base cortado na grade (montar.py) + remix (mix.py, transições de DJ) + peças por cima em batidas; DJ em ~65% do tempo, sem legenda, texto só o nome (GABRIEL ALLVES, dois L) e a logo do evento.
 - 2026-12-21 (festa-2112-0122): peça que usa mix-blend "screen" precisa de dados.mistura=true na cena, senão o fundo preto fica opaco.
+- 2026-12-21 (festa-2112-0122): REPROVADO o pacote ouro/prata (coroa, confete metálico, lasers dourados, nome cromado, poeira, equalizador, ondas): 'muito anos 80, nada jovem'. A animação da logo do evento foi aprovada. Festa = linguagem de edit jovem atual (recorte com contorno neon, rastros, figurinha, rabiscos animados, tela dividida, cores elétricas).
