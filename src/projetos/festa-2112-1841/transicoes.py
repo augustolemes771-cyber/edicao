@@ -65,15 +65,15 @@ def iris(a, b, u, cx, cy, r0):
 
 def fumaca(a, b, u):
     """A cena seguinte aparece primeiro onde está claro (fumaça e luzes) e toma conta."""
-    p = cv2.GaussianBlur(cv2.cvtColor(cv2.resize(a, (270, 480), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2GRAY), (0, 0), 6).astype(np.float32) / 255
-    ruido = cv2.resize(np.random.default_rng(7).random((24, 14)).astype(np.float32), (270, 480), interpolation=cv2.INTER_CUBIC)
+    p = cv2.GaussianBlur(cv2.cvtColor(cv2.resize(a, (270, 480), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2GRAY), (0, 0), 14).astype(np.float32) / 255
+    ruido = cv2.resize(np.random.default_rng(7).random((9, 5)).astype(np.float32), (270, 480), interpolation=cv2.INTER_CUBIC)
     ruido = zoom(ruido, 1.0 + 0.5 * u, 0.5, 0.8, 0, -0.12 * u)            # a fumaça sobe
     lum = (p - p.min()) / max(0.05, float(p.max() - p.min()))
     campo = 0.55 * lum + 0.45 * np.clip(ruido, 0, 1)
-    th = 1.15 - 1.45 * suave(u)
-    m = np.clip((campo - th) / 0.22 + 0.5, 0, 1)
+    th = 1.4 - 1.8 * suave(u)
+    m = np.clip((campo - th) / 0.75 + 0.5, 0, 1)
     out = mistura(zoom(a, 1 + 0.12 * u, 0.5, 0.5), zoom(b, 1.14 - 0.14 * suave(u), 0.5, 0.5), m)
-    veu = np.clip(m * (1 - m) * 4, 0, 1) * 0.55 * np.sin(np.pi * u)
+    veu = np.clip(m * (1 - m) * 4, 0, 1) * 0.28 * np.sin(np.pi * u)
     H, W = out.shape[:2]
     v8 = cv2.resize((veu * 255).astype(np.uint8), (W, H))
     return cv2.add(out, cv2.merge([v8, (v8 * 0.82).astype(np.uint8), (v8 * 0.9).astype(np.uint8)]))
@@ -114,7 +114,7 @@ def dj_fica(a, b, u, alfa_a):
 # plano que ENTRA -> (tipo, meia duração em quadros, parâmetros)
 ESPECIAIS = {
     1: ('iris', 9, (0.50, 0.80, 0.30)), 44: ('iris', 6, (0.50, 0.62, 0.16)), 52: ('iris', 4, (0.50, 0.60, 0.16)),
-    5: ('iris', 7, (0.36, 0.76, 0.17)), 9: ('iris', 4, (0.30, 0.42, 0.20)),
+    5: ('iris', 7, (0.33, 0.62, 0.20)), 9: ('iris', 4, (0.30, 0.42, 0.20)),
     3: ('fumaca', 7, ()), 8: ('fumaca', 7, ()), 31: ('fumaca', 4, ()), 40: ('fumaca', 8, ()),
     6: ('dj_chega', 8, ()), 25: ('dj_chega', 4, ()), 36: ('dj_chega', 8, ()), 55: ('dj_chega', 8, ()), 20: ('dj_chega', 5, ()),
     18: ('dj_fica', 4, ()), 21: ('dj_fica', 6, ()), 29: ('dj_fica', 6, ()), 37: ('dj_fica', 6, ()), 56: ('dj_fica', 8, ()),
