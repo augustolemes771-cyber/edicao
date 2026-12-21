@@ -1,0 +1,56 @@
+{
+ "_roteiro": "Vanessa: 17/12 AD 04 - NAC Nação Verde (seção 'AD 04 - Nac - Nação Verde' do roteiro do dia 17/12, em entrada/lote2112/rot/fe.md linha ~3020, igual em le.md/li.md; NÃO a seção [237] de v.md que a ficha casou: aquela é outra copy). Ela FALA 'NAC da Nação Verde', copy de refluxo/gases/muco. Desempate AD 01 x AD 04 (mesma copy): aqui ela grava de blusa vermelha na cozinha = AD 04 'Esse aqui é livre' (o irmão v1712-ad01, de jaleco branco no carro, é o AD 01). Tela dividida com o clipe de cima da ref 1797506818475 do início até o fim de 'pylori', depois só a criadora. NÃO mostra o produto (só uma xícara de café) -> B-roll do NAC Nação Verde em TELA CHEIA, sem tela dividida, em 'é desse cara aqui que você tá precisando, tá? Ele é o NAC da Nação Verde'; piii só em 'desinflamou' (legenda DESINFL@MOU; o AD 04 não pede piii em 'inflamado'); legenda vermelho padrão (ref 1789378895428); seta do CTA final até o fim; sem headline; sem música.",
+ "_copy": "Existe uma bactéria que quase 80% da população brasileira tem, e é a H. pylori. E ela causa esses sintomas: refluxo, gases acumulados, muco, aquele catarro chato que fica aqui enchendo o saco. Quando ela avança, ela atrapalha até mesmo na digestão, a boca fica com cheiro ruim, sensação de amargo, e leva também a gripes e dores de garganta, porque um corpo inflamado derruba a sua imunidade. E se você percebeu que tem alguns desses sintomas que eu acabei de citar, é esse daqui que você tá precisando: o NAC da Nação Verde. Não é remédio, é um suplemento natural. E como você vai encontrar o original? Procura o NAC da Nação Verde direto aqui no link abaixo. Depois que eu passei a tomar esse daqui, o meu corpo desinflamou, melhorou muito a minha disposição, o meu sono, até mesmo a minha respiração. O NAC faz o seu corpo produzir glutationa, que é o melhor antioxidante que a gente tem, e é famoso por limpar o sistema respiratório. Aquele catarro, aquela sinusite, aquela bronquite, aquela respiração pesada? Vai embora. E nesse link aqui embaixo que eu tô deixando pra você, o preço tá excelente. Duas cápsulas ao dia, depois das principais refeições, já dão esse efeito mais duradouro, você vai se sentir bem melhor mesmo. Aproveita porque é oferta relâmpago que pode acabar a qualquer momento.",
+ "_avisos": [
+  "Seção do roteiro: a ficha casou v.md [237] (casamento baixo), copy errada. A seção certa é 'AD 04 - Nac - Nação Verde' do bloco de 17/12 baixado em fe.md/le.md/li.md (idêntico nos três); o doc da Vanessa (v.md) não tem esse bloco.",
+  "Transcrição: o Whisper do bruto adiantava as palavras para dentro das pausas (mediana -0,29 s, 46% com erro > 0,3 s, até -1,0 s). Encaixada palavra a palavra por alinhamento forçado MMS_FA antes do 1º montar (out/v1712-ad01-alinhar.py v1712-ad04); nenhuma palavra trocada ou apagada; original em transcricao-orig.json/transcricao-whisper.json.",
+  "Tomadas: gravação de uma tomada só. A REPETIÇÃO SUSPEITA 31,20-39,78 do ads-literal é a anáfora da copy ('o NAC da Nação Verde' em 'Ele é o NAC da Nação Verde' e 'Procura o NAC da Nação Verde'); nada cortado.",
+  "Tela dividida: clipe de cima da ref 1797506818475 (cópia de public/projetos/ma-1812-ad04; mesmo recorte de lo-1712-4/ma-1812-ad04: 0,1-3,95 s, crop 576x370 sem a tarja e sem o médico), em loop do início até o fim de 'pylori' (voz até 6,22 s do bruto, respiração 6,26-6,44, 'E ela' em 6,50): ate 6,42 (adiantado pelo atraso do between()).",
+  "piii medido pela energia (out/v1712-ad01-bandas.py, blocos de 20 ms): 'desinflamou' = 'corpo' com /p/ 43,96-44,02 e 'po' até 44,18, 'de'+/z/ 44,20-44,38, 'in' 44,40-44,48, /f/ 44,72-44,82, 'la' 44,84-45,04, 'mou' até 45,20, 'Melhorou' 45,24 -> mudo 44,17-45,21. piii.wav = seno 1 kHz 1,4 s gerado a -13 dB RMS, volume 1,3 (nível da fala medido nos irmãos), mais longo que o mudo.",
+  "Produto: ela não segura o NAC em nenhum quadro (folha a cada 3 s, out/v1712-ad04-folha.jpg: só uma xícara de café). B-roll do NAC Nação Verde em tela cheia (nac-nacaoverde-cheia.jpg, rótulo AME SSE N.A.C. = produto da Nação Verde segundo marcas.json) de 'é desse cara aqui' (30,55) até o fim de 'Nação Verde' (34,30, pausa antes de 'Ele não é remédio'). O portão costuma dar 'congelado' falso em B-roll de TELA CHEIA (só desconta modo topo).",
+  "Seta: no CTA final 'E nesse link aqui embaixo' (63,25 s do bruto) até o fim, como nos irmãos da mesma copy.",
+  "Copy x fala (legenda segue a fala): 'é a H. pylori', 'aquele catarro chato que fica aqui, ó, enchendo o saco', 'na sua digestão', 'uma sensação de amargo', 'viu?', 'algum desses sintomas que eu acabei de falar, é desse cara aqui que você tá precisando, tá? Ele é o NAC', 'Ele não é remédio, ele é um suplemento natural', 'E como que você vai encontrar', 'até a minha respiração', 'Duas cápsulas por dia, depois das suas principais refeições. Já vão dar um efeito muito mais duradouro', 'Você vai se sentir, ó, muito melhor mesmo', 'Aproveita porque a oferta relâmpago, tá? Ela pode acabar a qualquer momento'. Nenhuma frase da copy deixou de ser gravada."
+ ],
+ "_pendenciasUsuario": [],
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "cortar": [],
+ "manter": [],
+ "split": [
+  {
+   "de": 0.0,
+   "ate": 6.42,
+   "video": "public/projetos/v1712-ad04/ssstik.io_1797506818475.mp4",
+   "inicio": 0.1,
+   "len": 3.85,
+   "crop": "576:370:0:0"
+  }
+ ],
+ "mudosBruto": [
+  [
+   44.17,
+   45.21
+  ]
+ ],
+ "sons": [
+  {
+   "de": 44.17,
+   "arquivo": "public/projetos/v1712-ad04/piii.wav",
+   "dur": 1.07,
+   "volume": 1.3
+  }
+ ],
+ "produto": [
+  {
+   "de": 30.55,
+   "ate": 34.3,
+   "img": "public/projetos/v1712-ad04/nac-nacaoverde-cheia.jpg",
+   "modo": "cheia"
+  }
+ ],
+ "fotos": [],
+ "seta": 63.25,
+ "rostoY": 477,
+ "olhosY": 435
+}
