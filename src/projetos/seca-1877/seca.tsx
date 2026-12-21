@@ -8,7 +8,7 @@ import type {Busca} from '../../motor/palavras';
 import type {Cena, Som} from '../../motor/plano';
 import {anton, poppins} from '../../motor/tema';
 import type {CenaPeca} from '../../pecas/peca';
-import {AMARELO, CIANO, D, Diretor, Estrelas, L, LARANJA, Trecho3D, VERM, chave, eio, eo} from './base';
+import {AMARELO, CIANO, D, Diretor, Estrelas, Particulas, L, LARANJA, Trecho3D, VERM, chave, eio, eo} from './base';
 import {Fortaleza, Sertao, XS} from './mundos-a';
 import {GLOBO, Globo, Pacifico, XO} from './mundos-b';
 
@@ -52,7 +52,7 @@ const trechos = (T: D): Trecho3D[] => {
 			{t: T.dia, p: [0, 15, -34], a: [0, 0, -72], f: 54},
 			{t: T.so - 0.55, p: [0, 12.5, -46], a: [0, 6, -100], f: 52},
 			{t: T.so + 0.15, p: [0, 130, -62], a: [0, 300, -110], f: 60},
-			{t: T.so + 0.95, p: [0, G[1] + 1, G[2] + 60], a: G, f: 42},
+			{t: T.so + 0.75, p: [0, G[1] + 1, G[2] + 60], a: G, f: 42},
 			{t: T.africa, p: [2, G[1] + 3, G[2] + 57], a: [0, G[1] + 1.5, G[2]], f: 42},
 			{t: T.cinquenta + 0.8, p: [3.5, G[1] + 5, G[2] + 52], a: [0, G[1] + 2.5, G[2]], f: 42},
 			{t: T.resposta, p: [-2, G[1] + 2, G[2] + 57], a: [0, G[1] + 1.5, G[2]], f: 42},
@@ -174,6 +174,8 @@ export const seca1877: React.FC<{cena: CenaPeca}> = ({cena}) => {
 		<div style={{position: 'absolute', inset: 0, overflow: 'hidden', background: '#090713'}}>
 			<ThreeCanvas width={width} height={height} gl={{antialias: false, preserveDrawingBuffer: true, powerPreference: 'high-performance'}} camera={{fov: 52, near: 0.1, far: 900}} style={{position: 'absolute', inset: 0}}>
 				{(i === 0 || i === 4 || (i === 2 && s < T.so + 0.6)) && <Fortaleza s={s} T={T} fog={tr[i].fog} dens={dens} acesas={acesas} />}
+				{/* as chamas das velas sobem com a câmera até o mundo (a subida não fica vazia) */}
+				{i === 2 && s > T.dia + 0.2 && s < T.so + 1.4 && <Particulas s={s} n={1500} caixa={[[-24, 10, -128], [24, 330, -48]]} cor="#ff9a3c" tam={1.5} vel={[0, 26, 0]} op={0.95 * L((s - T.dia - 0.2) / 0.5) * L((T.so + 1.4 - s) / 0.6)} />}
 				{i === 1 && <Sertao s={s} T={T} />}
 				{i === 2 && s > T.so - 0.5 && <Globo s={s} T={T} />}
 				{i === 3 && <Pacifico s={s} T={T} fog={tr[i].fog} dens={dens} />}
