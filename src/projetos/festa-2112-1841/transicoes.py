@@ -63,6 +63,27 @@ def iris(a, b, u, cx, cy, r0):
     anel = np.exp(-((d - r) / 4.0) ** 2) * (r > 3)
     return brilho_borda(mistura(A, B, m), anel, 1.0 * (1 - suave((u - 0.7) / 0.3)))
 
+def mesa(a, b, u, cx, cy, r0):
+    """A mesa do DJ é recortada num círculo, a câmera entra nele e a cena seguinte abre lá dentro."""
+    mergulho = suave((u - 0.22) / 0.55)
+    e = 1 + 2.3 * mergulho
+    px, py = cx + (0.5 - cx) * mergulho, cy + (0.5 - cy) * mergulho
+    A = zoom(a, e, cx, cy, px - cx, py - cy)
+    h, w = 480, 270
+    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+    d = np.hypot(xx - px * w, yy - py * h)
+    r = r0 * w * e
+    fora = np.clip((d - r) / 3 + 0.5, 0, 1)
+    A = mistura(A, cv2.convertScaleAbs(cv2.GaussianBlur(A, (0, 0), 9), alpha=0.16), fora * suave(u / 0.2))
+    A = brilho_borda(A, np.exp(-((d - r) / 4.0) ** 2), suave(u / 0.15) * (1 - suave((u - 0.75) / 0.2)))
+    abre = suave((u - 0.58) / 0.42)
+    if abre <= 0:
+        return A
+    B = zoom(b, 0.7 + 0.3 * abre, 0.5, 0.5)
+    q = abre * np.hypot(w, h) * 0.62
+    dentro = np.clip((q - np.hypot(xx - w / 2, yy - h / 2)) / 14 + 0.5, 0, 1)
+    return mistura(A, B, dentro)
+
 def fumaca(a, b, u):
     """A cena seguinte aparece primeiro onde está claro (fumaça e luzes) e toma conta."""
     p = cv2.GaussianBlur(cv2.cvtColor(cv2.resize(a, (270, 480), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2GRAY), (0, 0), 14).astype(np.float32) / 255
@@ -114,9 +135,9 @@ def dj_fica(a, b, u, alfa_a):
 # plano que ENTRA -> (tipo, meia duração em quadros, parâmetros)
 ESPECIAIS = {
     1: ('iris', 9, (0.50, 0.80, 0.30)), 53: ('iris', 6, (0.50, 0.62, 0.16)), 61: ('iris', 4, (0.50, 0.60, 0.16)),
-    5: ('iris', 7, (0.18, 0.49, 0.18)), 
+    5: ('mesa', 12, (0.11, 0.55, 0.29)), 
     3: ('fumaca', 7, ()), 8: ('fumaca', 7, ()), 40: ('fumaca', 4, ()), 49: ('fumaca', 8, ()),
     6: ('dj_chega', 8, ()), 34: ('dj_chega', 4, ()), 45: ('dj_chega', 8, ()), 64: ('dj_chega', 8, ()), 29: ('dj_chega', 5, ()),
     27: ('dj_fica', 4, ()), 30: ('dj_fica', 6, ()), 38: ('dj_fica', 6, ()), 46: ('dj_fica', 6, ()), 65: ('dj_fica', 8, ()),
 }
-FUNCOES = {'iris': iris, 'fumaca': fumaca, 'dj_chega': dj_chega, 'dj_fica': dj_fica}
+FUNCOES = {'mesa': mesa, 'iris': iris, 'fumaca': fumaca, 'dj_chega': dj_chega, 'dj_fica': dj_fica}

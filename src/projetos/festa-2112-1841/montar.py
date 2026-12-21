@@ -284,8 +284,8 @@ def aplica(f, masc, sombra, op, pessoa=None):
 _cache = {}
 def nome_atras(f, k):
     if 'atras' not in _cache:
-        gab, allv = linha('GABRIEL', W * 0.56, 0.16), linha('ALLVES', W * 0.90, 0.01)
-        base = int(H * 0.268)
+        gab, allv = linha('GABRIEL', W * 0.56, 0.16), linha('ALLVES', W * 0.80, 0.01)
+        base = int(H * 0.276)
         _cache['atras'] = (camada([(allv, W / 2, base - allv.height)]), camada([(gab, W / 2, base - allv.height - gab.height - 60)]))
     a = cv2.imread(os.path.join(RAIZ, f'out/trailer/alfa/{max(0, k)}.png'), 0)
     pessoa = np.zeros((H, W), np.float32)
