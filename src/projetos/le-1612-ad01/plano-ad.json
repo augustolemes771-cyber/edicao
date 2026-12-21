@@ -11,7 +11,8 @@
   "semGrafia: a correção automática de grafia pela copy trocaria 'muita atenção' (falado) por 'muito a atenção'; legenda segue a fala (regra 16/12).",
   "Sem música: suplemento (roteiro de suplementos) e regra 13 (nunca música nas criadoras).",
   "Bordas dos cortes de pausa medidas (out/le-1612-ad01-bordas.py, regras 12/12 e 14/12: corrida contínua de vozeado 80-400 Hz ou /s/ >4,5 kHz a partir da borda, blocos de 10 ms): manter nos 25 pontos em que o corte comia fim de palavra fraco ('assim', 'vitamina', 'gente.' em 122,75) ou /s/ de início ('sai' em 103,6) e nos cortes curtos que caíam dentro de fala contínua.",
-  "Volume do piii medido no 1º final: -10,3 dB RMS contra fala mediana -21,2 / p90 -13,6 (blocos de 50 ms): volume 1,0 -> 0,5 (~-16 dB, no nível da fala). manter [0,42, 0,60] para o início não começar colado no ataque do 'Bom' (aviso inicio do portão: pré-sonorização do /b/ em 0,48 s)."
+  "Volume do piii medido no 1º final: -10,3 dB RMS contra fala mediana -21,2 / p90 -13,6 (blocos de 50 ms): volume 1,0 -> 0,5 (~-16 dB, no nível da fala). manter [0,42, 0,60] para o início não começar colado no ataque do 'Bom' (aviso inicio do portão: pré-sonorização do /b/ em 0,48 s).",
+  "Correção do verificador: (1) rosto.json pegou a mão como queixo (valores > 1700) e a legenda de 'Outra coisa que eu gosto na' (120,5-121,8 s do final) saltou para y=1700; trocados pela mediana dos vizinhos (original em rosto-orig.json). (2) '-te' de 'gente' (122,8-123,1 s do bruto) cortado: manter estendido até 123,17."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
@@ -81,7 +82,7 @@
   ],
   [
    122.73,
-   123.02
+   123.17
   ],
   [
    126.7,

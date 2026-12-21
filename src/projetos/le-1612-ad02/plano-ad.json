@@ -10,7 +10,8 @@
   "semGrafia: a correção automática de grafia pela copy trocaria 'muita atenção' (falado) por 'muito a atenção'; legenda segue a fala (regra 16/12).",
   "Sem música: suplemento (roteiro de suplementos) e regra 13.",
   "Bordas dos cortes de pausa medidas (out/le-1612-ad01-bordas.py le-1612-ad02, regras 12/12 e 14/12): manter em 26 pontos em que o corte comia fim de palavra fraco ou /s/ /f/ de início ('Fica' 11,16; 'no seu' 4,15) e nos cortes curtos dentro de fala contínua (out/le-1612-ad01-manter-bordas.py). Sobras de 'sss' depois de 65,62/127,08/149,82 são respiração.",
-  "Volume do piii medido no 1º final: -9,3 dB RMS contra fala mediana -20,0 / p90 -13,4: volume 1,0 -> 0,45. O 1º trecho começava em 0,683 s e comia o /v/ de 'Você' (ataque em 0,62 s pela energia): manter [0,52, 0,75]."
+  "Volume do piii medido no 1º final: -9,3 dB RMS contra fala mediana -20,0 / p90 -13,4: volume 1,0 -> 0,45. O 1º trecho começava em 0,683 s e comia o /v/ de 'Você' (ataque em 0,62 s pela energia): manter [0,52, 0,75].",
+  "Correção do verificador: a seta do CTA cobria a 1ª letra da legenda ('INK AQUI EMBAIXO', 'PERTAR'); grupos do CTA quebrados com vírgula de grafia no transcricao.json ('deixei,', 'link,', 'embaixo,', 'você,', 'apertar,', 'pegar,'), máximo 12 caracteres por grupo (regra 18/12)."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
