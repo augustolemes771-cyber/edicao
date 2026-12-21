@@ -600,7 +600,7 @@
   "_alinhado": 0.931
  },
  {
-  "text": " porta-compromido",
+  "text": " porta-comprimido",
   "startMs": 39112,
   "endMs": 39873,
   "timestampMs": null,
@@ -1008,8 +1008,16 @@
   "_alinhado": 0.984
  },
  {
-  "text": " formativa.",
+  "text": " forma",
   "startMs": 57047,
+  "endMs": 57380,
+  "timestampMs": null,
+  "confidence": 0.989306,
+  "_alinhado": 0.998
+ },
+ {
+  "text": " ativa.",
+  "startMs": 57380,
   "endMs": 57788,
   "timestampMs": null,
   "confidence": 0.989306,
