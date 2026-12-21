@@ -6,6 +6,16 @@ import {fe1612Ad07} from './fe-1612-ad07/edit';
 import {fe1612Ad05} from './fe-1612-ad05/edit';
 import {le1612Ad02} from './le-1612-ad02/edit';
 import {edicaoSimples21120629} from './edicao-simples-2112-0629/edit';
+import {li101202r} from './li-1012-02r/edit';
+import {li120204} from './li-1202-04/edit';
+import {li121201} from './li-1212-01/edit';
+import {li121203} from './li-1212-03/edit';
+import {li121205} from './li-1212-05/edit';
+import {li12121} from './li-1212-1/edit';
+import {li12122} from './li-1212-2/edit';
+import {lo17125} from './lo-1712-5/edit';
+import {lo17126} from './lo-1712-6/edit';
+import {v1712Ad01} from './v1712-ad01/edit';
 
 export const projetos: Record<string, Edit> = {
 	'festa-2112-0122': festa21120122,
@@ -15,4 +25,14 @@ export const projetos: Record<string, Edit> = {
 	'fe-1612-ad05': fe1612Ad05,
 	'le-1612-ad02': le1612Ad02,
 	'edicao-simples-2112-0629': edicaoSimples21120629,
+	'li-1012-02r': li101202r,
+	'li-1202-04': li120204,
+	'li-1212-01': li121201,
+	'li-1212-03': li121203,
+	'li-1212-05': li121205,
+	'li-1212-1': li12121,
+	'li-1212-2': li12122,
+	'lo-1712-5': lo17125,
+	'lo-1712-6': lo17126,
+	'v1712-ad01': v1712Ad01,
 };
