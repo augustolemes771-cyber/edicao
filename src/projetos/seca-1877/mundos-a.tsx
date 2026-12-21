@@ -344,7 +344,7 @@ export const Sertao: React.FC<{s: number; T: D}> = ({s, T}) => {
 			{Array.from({length: 40}).map((_, i) => {
 				const v = 1.5, x = -11 + i * 1.05 + rnd(i, 1) * 0.6 - (s - T.sertao) * v;
 				const crianca = i % 5 === 3;
-				return <Gente key={i} tipo={crianca ? 2 : i % 3 === 0 ? 0 : i % 2 ? 1 : 2} pos={[x, 0, -43 + rnd(i, 2) * 5]} rot={-Math.PI / 2} esc={crianca ? 0.95 : 1.35 + rnd(i, 3) * 0.2} fase={s * 6 + i * 1.7} />;
+				return <Gente key={i} tipo={crianca ? 2 : i % 3 === 0 ? 0 : i % 2 ? 1 : 2} pos={[x, 0, -43 + rnd(i, 2) * 5]} rot={-Math.PI / 2} esc={crianca ? 0.95 : 1.35 + rnd(i, 3) * 0.2} fase={s * 6 + i * 1.7} cor="#120806" />;
 			})}
 			<Particulas s={s} n={150} caixa={[[-26, 0.2, -70], [26, 14, 8]]} cor="#ff9a4a" tam={0.17} vel={[2.4, 0.5, 0]} op={0.75} />
 		</group>

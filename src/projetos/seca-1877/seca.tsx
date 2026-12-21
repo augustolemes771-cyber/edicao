@@ -34,8 +34,8 @@ const trechos = (T: D): Trecho3D[] => {
 			{t: T.gado - 0.25, p: x([0.5, 3, -4], XS), a: x([2, 9, -50], XS), f: 52},
 			{t: T.cai - 0.1, p: x([1.2, 2.2, -7.6], XS), a: x([3.7, 1.6, -17], XS), f: 50},
 			{t: T.cai + 0.6, p: x([1.6, 2.1, -8.4], XS), a: x([3.6, 1.1, -17], XS), f: 50},
-			{t: T.sertao + 0.6, p: x([5, 2.6, -25], XS), a: x([2, 5, -60], XS), f: 50},
-			{t: T.rumo, p: x([-1, 3, -27], XS), a: x([-1, 7, -70], XS), f: 46},
+			{t: T.sertao + 0.6, p: x([4, 1.5, -26], XS), a: x([1.5, 5.4, -60], XS), f: 50},
+			{t: T.rumo, p: x([-1, 1.3, -29], XS), a: x([-0.5, 6.4, -60], XS), f: 50},
 			{t: T.fortaleza, p: x([0, 15, -122], XS), a: x([0, 17, -150], XS), f: 40},
 		]},
 		// 2 · a cidade → o campo → sobe para o céu → 3 · o mundo → 4 · o culpado (tudo sem corte)
