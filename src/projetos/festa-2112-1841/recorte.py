@@ -10,7 +10,7 @@ import montar as m
 D = os.path.join(m.RAIZ, 'out/trailer/alfa'); os.makedirs(D, exist_ok=True)
 so = ort.SessionOptions(); so.enable_mem_pattern = False; so.enable_cpu_mem_arena = False
 so.execution_mode = ort.ExecutionMode.ORT_SEQUENTIAL; so.graph_optimization_level = ort.GraphOptimizationLevel.ORT_ENABLE_BASIC
-s = ort.InferenceSession(os.path.expanduser('~/.cache/edicao/birefnet-portrait.onnx'), so, providers=['DmlExecutionProvider', 'CPUExecutionProvider'])
+s = ort.InferenceSession(os.path.expanduser('~/.cache/edicao/birefnet-portrait.onnx'), so, providers=['CPUExecutionProvider'])
 media = np.array([0.485, 0.456, 0.406], np.float32); desvio = np.array([0.229, 0.224, 0.225], np.float32)
 i = next(i for i, c in enumerate(m.PLANO) if c.get('nome') == 'atras')
 c = m.PLANO[i]; mt = m.meta()[i]; n = mt['q1'] - mt['q0']
