@@ -105,7 +105,7 @@ const Casario: React.FC<{s: number; T: D}> = ({s, T}) => {
 			// a varíola toma as janelas da entrada da rua até a igreja
 			const doente = L((ref.current - (T.chegaV - 0.15 + ((62 - casa.z) / 86) * 0.75 + rnd(i, 9) * 0.2)) / 0.12);
 			const pisca = 0.85 + 0.15 * Math.sin(ref.current * 7 + i);
-			c.setRGB(lerp(1.15 * acesa, 1.7 * pisca, doente), lerp(0.52 * acesa, 0.03, doente), lerp(0.12 * acesa, 0.025, doente));
+			c.setRGB(lerp(1.15 * acesa, 3.1 * pisca, doente), lerp(0.52 * acesa, 0.05, doente), lerp(0.12 * acesa, 0.025, doente));
 			obj.jan.setColorAt(i, c);
 		}
 		if (obj.jan.instanceColor) obj.jan.instanceColor.needsUpdate = true;
@@ -118,7 +118,7 @@ const Casario: React.FC<{s: number; T: D}> = ({s, T}) => {
 };
 
 const Igreja: React.FC<{vermelho: number}> = ({vermelho}) => {
-	const luz = new THREE.Color(lerp(1.2, 1.8, vermelho), lerp(0.55, 0.03, vermelho), lerp(0.13, 0.025, vermelho));
+	const luz = new THREE.Color(lerp(1.2, 3.1, vermelho), lerp(0.55, 0.05, vermelho), lerp(0.13, 0.025, vermelho));
 	return (
 		<group position={[0, 0, -26]}>
 			<mesh position={[0, 4.6, -4]}><boxGeometry args={[9, 9.2, 10]} /><meshStandardMaterial color="#6a6070" roughness={0.9} /></mesh>
@@ -278,16 +278,18 @@ const Boi: React.FC<{cai: number; s: number}> = ({cai, s}) => {
 		<group position={[4.6, 0, -17]} rotation={[0, -0.55, 0]}>
 			<pointLight position={[-0.5, 4.5, 5]} intensity={70} distance={16} color="#ffb27a" />
 			<group position={[0, 0.38 * cai, 0]} rotation={[1.42 * cai, 0, 0]}>
-				<mesh position={[0, 1.62, 0]} scale={[1.35, 0.62, 0.5]}><icosahedronGeometry args={[1, 2]} />{m}</mesh>
-				<mesh position={[-0.75, 2.2, 0]} scale={[0.42, 0.42, 0.3]}><icosahedronGeometry args={[1, 1]} />{m}</mesh>
+				<mesh position={[0, 1.62, 0]} scale={[1.3, 0.56, 0.42]}><icosahedronGeometry args={[1, 3]} />{m}</mesh>
+				<mesh position={[-0.72, 2.08, 0]} scale={[0.34, 0.27, 0.2]}><icosahedronGeometry args={[1, 1]} />{m}</mesh>
 				{/* costelas aparentes */}
-				{[-0.35, -0.1, 0.15, 0.4, 0.65].map((x) => <mesh key={x} position={[x, 1.62, 0]} rotation={[0, Math.PI / 2, 0]} scale={[0.475 * Math.sqrt(1 - Math.pow(x / 1.42, 2)), 0.6 * Math.sqrt(1 - Math.pow(x / 1.42, 2)), 1]}><torusGeometry args={[1, 0.055, 6, 22]} /><meshStandardMaterial color="#d8b698" roughness={0.8} /></mesh>)}
-				<group position={[-1.35, 1.85 - 0.25 * L(cai * 2 + 0.6), 0]} rotation={[0, 0, 0.35 + passo]}>
+				{[-0.35, -0.1, 0.15, 0.4, 0.65].map((x) => <mesh key={x} position={[x, 1.62, 0]} rotation={[0, Math.PI / 2, 0]} scale={[0.41 * Math.sqrt(1 - Math.pow(x / 1.42, 2)), 0.55 * Math.sqrt(1 - Math.pow(x / 1.42, 2)), 1]}><torusGeometry args={[1, 0.045, 6, 26]} /><meshStandardMaterial color="#b8937a" roughness={0.8} /></mesh>)}
+				<group position={[-1.3, 1.95, 0]} rotation={[0, 0.35, 0.12 + passo]}>
 					<mesh position={[-0.1, 0, 0]} rotation={[0, 0, 0.9]}><cylinderGeometry args={[0.2, 0.3, 0.9, 8]} />{m}</mesh>
-					<mesh position={[-0.6, 0, 0]} scale={[0.46, 0.24, 0.2]}><icosahedronGeometry args={[1, 1]} />{m}</mesh>
+					<mesh position={[-0.42, 0.12, 0]} scale={[0.27, 0.27, 0.23]}><icosahedronGeometry args={[1, 1]} />{m}</mesh>
+					<mesh position={[-0.72, -0.12, 0]} rotation={[0, 0, 2.15]}><cylinderGeometry args={[0.13, 0.2, 0.62, 8]} />{m}</mesh>
+					<mesh position={[-0.95, -0.28, 0]} scale={[0.14, 0.13, 0.15]}><icosahedronGeometry args={[1, 1]} /><meshStandardMaterial color="#3a2620" /></mesh>
 					{[-1, 1].map((d) => (
 						<group key={d}>
-							<mesh position={[-0.38, 0.36, d * 0.26]} rotation={[d * 0.55, 0, 0.1]}><coneGeometry args={[0.065, 0.62, 7]} /><meshStandardMaterial color="#e0d2b8" /></mesh>
+							<mesh position={[-0.36, 0.52, d * 0.36]} rotation={[d * 0.75, 0, 0.1]}><coneGeometry args={[0.07, 0.85, 7]} /><meshStandardMaterial color="#e0d2b8" /></mesh>
 							<mesh position={[-0.28, 0.02, d * 0.33]} rotation={[d * 1.9, 0, 0]}><coneGeometry args={[0.1, 0.36, 6]} />{m}</mesh>
 						</group>
 					))}
@@ -339,10 +341,10 @@ export const Sertao: React.FC<{s: number; T: D}> = ({s, T}) => {
 			{s > T.gado - 1.2 && <Boi s={s} cai={Math.pow(L((s - T.cai + 0.12) / 0.42), 2)} />}
 			{s > T.cai && s < T.cai + 1.2 && <Brilho pos={[4.8, 0.4, -16]} tam={9 * eo((s - T.cai - 0.25) / 0.7)} cor="#c06a30" op={0.35 * L(1 - (s - T.cai - 0.25) / 0.9)} />}
 			{/* retirantes atravessando na frente do sol */}
-			{Array.from({length: 22}).map((_, i) => {
-				const v = 1.5, x = -9 + i * 1.75 + rnd(i, 1) * 0.6 - (s - T.sertao) * v;
+			{Array.from({length: 40}).map((_, i) => {
+				const v = 1.5, x = -11 + i * 1.05 + rnd(i, 1) * 0.6 - (s - T.sertao) * v;
 				const crianca = i % 5 === 3;
-				return <Gente key={i} tipo={crianca ? 2 : i % 3 === 0 ? 0 : i % 2 ? 1 : 2} pos={[x, 0, -40 + rnd(i, 2) * 3.4]} rot={-Math.PI / 2} esc={crianca ? 0.95 : 1.35 + rnd(i, 3) * 0.2} fase={s * 6 + i * 1.7} />;
+				return <Gente key={i} tipo={crianca ? 2 : i % 3 === 0 ? 0 : i % 2 ? 1 : 2} pos={[x, 0, -43 + rnd(i, 2) * 5]} rot={-Math.PI / 2} esc={crianca ? 0.95 : 1.35 + rnd(i, 3) * 0.2} fase={s * 6 + i * 1.7} />;
 			})}
 			<Particulas s={s} n={150} caixa={[[-26, 0.2, -70], [26, 14, 8]]} cor="#ff9a4a" tam={0.17} vel={[2.4, 0.5, 0]} op={0.75} />
 		</group>

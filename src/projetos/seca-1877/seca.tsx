@@ -32,8 +32,8 @@ const trechos = (T: D): Trecho3D[] => {
 			{t: T.mil + 1.2, p: x([-1.5, 6.5, 9], XS), a: x([0, 9, -60], XS), f: 54},
 			{t: T.chuva1 + 0.1, p: x([-1, 4.6, 5], XS), a: x([0, 21, -62], XS), f: 54},
 			{t: T.gado - 0.25, p: x([0.5, 3, -4], XS), a: x([2, 9, -50], XS), f: 52},
-			{t: T.cai - 0.1, p: x([2.2, 2.0, -8.6], XS), a: x([4.4, 1.5, -17], XS), f: 50},
-			{t: T.cai + 0.6, p: x([2.6, 1.7, -9.6], XS), a: x([4.6, 0.9, -17], XS), f: 48},
+			{t: T.cai - 0.1, p: x([1.2, 2.2, -7.6], XS), a: x([3.7, 1.6, -17], XS), f: 50},
+			{t: T.cai + 0.6, p: x([1.6, 2.1, -8.4], XS), a: x([3.6, 1.1, -17], XS), f: 50},
 			{t: T.sertao + 0.6, p: x([5, 2.6, -25], XS), a: x([2, 5, -60], XS), f: 50},
 			{t: T.rumo, p: x([-1, 3, -27], XS), a: x([-1, 7, -70], XS), f: 46},
 			{t: T.fortaleza, p: x([0, 15, -122], XS), a: x([0, 17, -150], XS), f: 40},
@@ -216,7 +216,7 @@ export const cenasSeca = (b: Busca): Cena[] => {
 		[T.cta - 0.3, 'pro_whoosh', 0.55], [T.handle, 'pro_pop', 0.6], [T.esquece, 'vento', 0.45],
 	];
 	const ok = sons.map(([em, som, ganho]) => ({em, som, ganho}));
-	const base = {tipo: 'peca' as const, nome: 'seca1877', modo: 'cheia' as const, dados: {T}, som: null};
+	const base = {tipo: 'peca' as const, nome: 'seca1877', modo: 'cheia' as const, dados: {T, mistura: true}, som: null, sai: 'corte' as const};
 	return [
 		{...base, de: 0, ate: T.cta - 0.06, sons: ok.filter((x) => x.em < T.cta - 0.06)} as Cena,
 		{...base, de: T.cta - 0.06, ate: T.fim, esconderLegenda: true, sons: ok.filter((x) => x.em >= T.cta - 0.06)} as Cena,

@@ -121,7 +121,7 @@ export const Globo: React.FC<{s: number; T: D}> = ({s, T}) => {
 				const k = eo((s - l.t(T) - 0.02) / 0.35) * L((T.cinquenta + 0.2 - s) / 0.25);
 				const p = xyz(l.lon, l.lat, R + 2.9).applyAxisAngle(new THREE.Vector3(0, 1, 0), (-nLon * Math.PI) / 180).applyAxisAngle(new THREE.Vector3(1, 0, 0), (lat * Math.PI) / 180);
 				if (k <= 0 || p.z < 1) return null;
-				return <Letreiro key={l.nome} texto={l.nome} tam={1.25} prof={0.04} pos={[p.x * 0.86, p.y + 0.6, p.z + 1.5]} cor="#ffffff" forca={0.6} escala={k} />;
+				return <Letreiro key={l.nome} texto={l.nome} tam={1.25} prof={0.04} pos={[Math.max(-7, Math.min(7, p.x * 0.86)), p.y + 0.6, p.z + 1.5]} cor="#ffffff" forca={0.5} escala={k} />;
 			})}
 			<mesh scale={1.13}><sphereGeometry args={[R, 48, 32]} /><shaderMaterial transparent depthWrite={false} side={THREE.BackSide} blending={THREE.AdditiveBlending} uniforms={{}} vertexShader="varying vec3 n; void main(){ n=normalize(normalMatrix*normal); gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }" fragmentShader="varying vec3 n; void main(){ float i=pow(max(0.,-n.z)*1.55,3.); gl_FragColor=vec4(vec3(.16,.55,1.)*i*.55,1.); }" /></mesh>
 		</group>
@@ -182,7 +182,7 @@ export const Pacifico: React.FC<{s: number; T: D; fog: string; dens: number}> = 
 			<Oceano s={s} pos={[0, -1.6, -70]} lado={[300, 230, 230]} fog={fog} dens={dens} calor={1} foco={[XO, 0, -70]} raio={chave(s, [[T.elnino - 0.3, 40], [T.elnino + 0.6, 95], [T.voltou2, 110]])} alt={1} swell={onda} swellZ={z} scan={vista > 0 ? lerp(-10, -110, ((s - T.desta) * 0.55) % 1) : 9999} />
 			<Brilho pos={[0, 6, -150]} tam={190} cor={VERM} op={0.4} />
 			<pointLight position={[0, 14, 2]} intensity={500} distance={60} color="#bfe6ff" />
-			<Letreiro texto="EL NIÑO" tam={3.0} pos={[0, lerp(-7, 6.2, sobe) - some * 15, -27]} rot={[lerp(-0.6, 0, sobe), Math.sin(s * 1.3) * 0.05, 0]} cor="#ff4a22" forca={1.7} prof={0.3} />
+			<Letreiro texto="EL NIÑO" tam={3.0} pos={[0, lerp(-7, 6.2, sobe) - some * 15, -27]} rot={[lerp(-0.6, 0, sobe), Math.sin(s * 1.3) * 0.05, 0]} cor="#ff3a18" forca={3} prof={0.3} />
 			{sobe > 0.02 && some < 1 && <Brilho pos={[0, 3, -29]} tam={40} cor="#ff3a14" op={0.25 * sobe * (1 - some)} />}
 			{s > T.em2026 - 0.3 && (
 				<>
