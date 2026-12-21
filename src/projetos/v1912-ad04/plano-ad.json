@@ -7,11 +7,33 @@
   "SEÇÃO: a ficha casou com v.md [278] ('AD 05 - Mounjarin Psyllium', casamento 0,63; gancho fome/intestino/pesada/beliscando). A fala casa 0,90 com 'AD 04 - Mounjarin Psyllium' (fe.md [343]; ordem intestino/fome/pesada/beliscando, igual à gravação); 0,83 com o AD 03. _copy = a do AD 04. Instruções do EDITOR iguais nas duas seções.",
   "2 PERSONAGENS: conferido na folha 1/3 s do bruto (out/v1912-ad04-folha.jpg): os dois no MESMO quadro (homem à esquerda falando as queixas, ela de jaleco com o copo de vidro), o modelo da ref ssstik.io_1797629428816. Sem segundo lado separado: sem duplas-lado; o take segue como gravado.",
   "Transcrição: 'piscilho' (Whisper) trocado por 'psyllium' em 10 palavras (o nomes.json não cobre a grafia 'piscilho'; original em transcricao-orig.json). Whisper adiantado 0,3-1,1 s no vídeo inteiro: retemporizado por alinhamento forçado MMS_FA (out/v1912-ad04-alinhar.py; transcricao-whisper.json guardada); inícios batem com as pausas do silencios.json (Mounjarin 5,42 x 5,35; Eu 7,53 x 7,50). Confiança baixa em 26,7-30,3 ('O problema... possui') conferida com whisper-janela 25,5-31,5: mesma frase, sem tomada escondida.",
-  "Tomadas: ads-literal só acusou REPETIÇÃO SUSPEITA 4,42-25,88 = a anáfora 'Mounjarin Psyllium' da copy (4x), mantida. 0 tomadas engolidas."
+  "Tomadas: ads-literal só acusou REPETIÇÃO SUSPEITA 4,42-25,88 = a anáfora 'Mounjarin Psyllium' da copy (4x), mantida. 0 tomadas engolidas.",
+  "Bordas de corte medidas (out/v1912-ad04-bordas.py, blocos de 10 ms): manter em 10,75-10,95 (fim vozeado de 'novo', -11 dB), 23,75-23,95 (/s/ final de 'refeições'), 46,33-46,60 (/s/ de 'se', ataque 46,38), 75,71-75,90 (/s/ de 'Só', ataque 75,76) e 90,50-90,70 (/s/ de 'significa', ataque 90,58); os demais cortes curtos são respiração."
  ],
  "_pendenciasUsuario": [],
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   10.75,
+   10.95
+  ],
+  [
+   23.75,
+   23.95
+  ],
+  [
+   46.33,
+   46.6
+  ],
+  [
+   75.71,
+   75.9
+  ],
+  [
+   90.5,
+   90.7
+  ]
+ ],
  "produto": [],
  "fotos": [],
  "split": [],
