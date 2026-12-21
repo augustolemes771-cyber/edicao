@@ -432,4 +432,11 @@ if __name__ == '__main__':
     print('quadros', total)
     assert total == q(132), total
     assert enc.returncode == 0
-    os.replace(SAIDA + '.novo.mp4', SAIDA)
+    import time
+    for _ in range(30):                     # o Studio pode estar lendo o arquivo antigo: tenta de novo
+        try:
+            os.replace(SAIDA + '.novo.mp4', SAIDA); break
+        except PermissionError:
+            time.sleep(5)
+    else:
+        sys.exit('video novo pronto em ' + SAIDA + '.novo.mp4, mas o antigo está aberto: troque quando o Studio soltar')
