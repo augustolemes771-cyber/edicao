@@ -525,7 +525,7 @@ const Base: React.FC<{cena: CenaPeca}> = ({cena}) => {
 			const rec = staticFile(`${PASTA}/recorte-dj.webm`);
 			const de = s.j0 - inicio;
 			const clip = `polygon(${s.clip.map(([x, y]) => `${(x * 100).toFixed(1)}% ${(y * 100).toFixed(1)}%`).join(', ')})`;
-			const e = 0.075 * forca; // quanto o DJ cresce
+			const e = 0.085 * forca; // quanto o DJ cresce
 			const ox = c.foco[0];
 			const contorno = s.contorno ? lim(Math.min((f + 1) / 2, (d - 1 - f) / 4)) : 0;
 			const rastro = (k: number) => saltoP(f - k, d);
@@ -538,16 +538,18 @@ const Base: React.FC<{cena: CenaPeca}> = ({cena}) => {
 					<svg width={0} height={0} style={{position: 'absolute'}}>
 						{/* tira a fumaça e as franjas semitransparentes do RVM (alfa < ~0,3 some) */}
 						<filter id="alfa-dj" colorInterpolationFilters="sRGB">
-							<feComponentTransfer>
-								<feFuncA type="table" tableValues="0 0 0.15 0.7 1 1" />
+							<feGaussianBlur in="SourceAlpha" stdDeviation={1.4} result="b" />
+							<feComponentTransfer in="b" result="a">
+								<feFuncA type="table" tableValues="0 0 0.2 0.8 1 1" />
 							</feComponentTransfer>
+							<feComposite in="SourceGraphic" in2="a" operator="in" />
 						</filter>
 					</svg>
 					{/* rastro curto: duas cópias atrasadas e apagadas, só enquanto ele se move */}
 					{[2, 1].map((k) => {
 						const pk = rastro(k);
 						const op = Math.abs(P - pk) > 0.05 ? (k === 1 ? 0.38 : 0.18) : 0;
-						return op > 0 ? <RecorteDJ key={k} src={rec} idx={idx} de={de} escala={1 + e * pk} ox={ox} oy={s.ancoraY} opacidade={op} clip={clip} filtro="brightness(1.25)" /> : null;
+						return op > 0 ? <RecorteDJ key={k} src={rec} idx={idx} de={de} escala={1 + e * pk} ox={ox} oy={s.ancoraY} opacidade={op} clip={clip} filtro={undefined} /> : null;
 					})}
 					<RecorteDJ
 						src={rec}
@@ -566,8 +568,10 @@ const Base: React.FC<{cena: CenaPeca}> = ({cena}) => {
 								<feComponentTransfer in="SourceAlpha" result="a">
 									<feFuncA type="discrete" tableValues="0 0 0 1 1" />
 								</feComponentTransfer>
-								<feMorphology in="a" operator="dilate" radius={3} result="d" />
-								<feFlood floodColor="#FFFFFF" floodOpacity={contorno * 0.95} />
+								<feGaussianBlur in="a" stdDeviation={1.2} result="as" />
+								<feMorphology in="as" operator="dilate" radius={1.6} result="d0" />
+								<feGaussianBlur in="d0" stdDeviation={0.9} result="d" />
+								<feFlood floodColor="#FFFFFF" floodOpacity={contorno * 0.8} />
 								<feComposite in2="d" operator="in" result="o" />
 								<feMerge>
 									<feMergeNode in="o" />
