@@ -66,6 +66,9 @@ def variavel(x, kind, fc_ini, fc_fim, curva=1.0, bloco=128):
     """Filtro de 4ª ordem (2 biquads) com corte deslizando em escala log de fc_ini a fc_fim ao longo de x."""
     y = np.empty_like(x)
     zi = np.zeros((2, 2, x.shape[1]))
+    if kind == 'lp':  # parte do estado estacionário: sem degrau quando o filtro entra no meio da música
+        b, a = biquad(kind, fc_ini)
+        zi[:] = signal.lfilter_zi(b, a)[None, :, None] * x[0][None, None, :]
     n = len(x)
     for i in range(0, n, bloco):
         f = (i + bloco / 2) / n
@@ -289,7 +292,8 @@ def montar():
     musica = np.zeros((N + SR, 2))
     sfx = np.zeros((N + 3 * SR, 2))
     envio_rev = np.zeros((N + SR, 2))
-    AJ = {}  # ajuste fino de fase (s) por bloco, se a medição pedir
+    # ajuste fino de fase (s) por bloco, pela dobra na grade medida no mix (1860 do drop 2 e 1851 chegavam 12-13 ms cedo)
+    AJ = {4: 0.038, 6: 0.035, 7: 0.035, 8: 0.035}
 
     def blk(i, ba, bb):
         m = mx[i]
@@ -408,20 +412,23 @@ def montar():
     pre = blk(6, 100, 104)
     pre = fixo(pre, 'hp', 150) * rampa(len(pre), 0, 0.9, 'pot_in')[:, None] * G[6]
     put(musica, 100, pre)
-    x6 = blk(6, 104, 120) * G[6]
+    h = 240 / (T * SR)                  # 5 ms em batidas: emenda 6->7 (continuação sem corte) em 10 ms
+    x6 = blk(6, 104, 120 + h) * G[6]
+    x6[-480:] *= np.linspace(1, 0, 480)[:, None]
     put(musica, 104, x6)
     put(sfx, 104, impacto(0.55))
 
     # --- 7) batidas 120-124: continuação direta; sub-boom; envio para delay + reverb
-    x = blk(7, 120, 124) * G[7]
-    put(musica, 120, x)
+    x = blk(7, 120 - h, 124) * G[7]
+    x[:480] *= np.linspace(0, 1, 480)[:, None]
+    put(musica, 120 - h, fade(x, 0, 240))
     put(sfx, 120, sub_boom(85, 40, 1.4, 0.6) * 0.9)
     env7 = x * rampa(len(x), 0.1, 0.6)[:, None]
 
     # --- 8) batidas 124-128: mesmo compasso a -9 dB como material do eco; passa-baixas 8k->400; reverb; brilho; fade
     x8 = blk(8, 124, 128) * G[8] * db(-9)
     x8 = variavel(x8, 'lp', 8000, 400, curva=0.8)
-    put(musica, 124, x8)
+    put(musica, 124, fade(x8, 240, 0))
     env = np.concatenate([env7, x8 * 1.4])
     e = eco(env, T / 2, 0.55, len(env) + s(2))
     e[s(4):] = variavel(e[s(4):], 'lp', 8000, 400, curva=0.8)
