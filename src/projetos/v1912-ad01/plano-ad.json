@@ -1,8 +1,35 @@
 {
  "_roteiro": "Vanessa: 19/12 AD 01 = roteiro AD 03 - Complexo B Revita Beauty (seção [348] do rot/v.md, casada pela fala 0,71; a fala não tem o gancho, então AD 02 e AD 03 ficam iguais: valeu a ficha). MOSTRA o produto: pote nas mãos de 'Esse produto aqui' (~58 s) até o fim -> sem B-roll. Legenda no formato da captura do EDITOR (letras brancas caixa alta, borda preta, marcação AZUL na palavra falada) = estilo 'vermelho' com caixa azul e Arial Black, render por out/v1912-ad01-montar-azul.py. Piii em 'perigosa'. Seta do CTA até o fim. Sem headline (a seção não pede). Roupa: blusa verde casual no gancho, jaleco branco do 'Bom, muita gente' em diante (como o roteiro pede).",
  "_copy": "Esse é o jeito correto de tomar a vitamina B12? Bom, hoje é meu quarto dia tomando vitamina B12 e tome cuidado, ele é perigoso. Fica comigo que eu vou te explicar o que você precisa saber antes de começar a usar. Bom, muita gente toma B12 e fala que depois não vê efeito nenhum, e eu vou te explicar o porquê de uma forma bem direta. Como especialista, eu vejo que o problema não é tomar. A pessoa até vai na boa intenção, mas o problema é a absorção. A B12, a gente sabe, é essencial pra proteger os nossos nervos. Ela ajuda na memória, ajuda na disposição, na saúde do nosso cérebro. Por isso ela é tão procurada por quem sente aquele formigamento, aquele choquezinho nas mãos, aquela neuropatia. Só que o erro começa na forma da vitamina. Essas versões mais baratas normalmente estão na forma de cianocobalamina. Isso significa que o nosso corpo ainda precisa converter essa vitamina pra forma ativa. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. A B12 não trabalha sozinha. Ela depende de duas amigas, a B6 e a B9, pra funcionar de verdade no nosso corpo. E é exatamente por isso que muita gente toma, toma, toma e não sente diferença nenhuma. Mas agora vem a parte prática. Em vez de sair comprando tudo separado, que sai caríssimo, e virar um porta-comprimidos ambulante tomando várias cápsulas ao dia, esse produto aqui, o Complexo B Revita Beauty, me chamou muito a atenção. Esse aqui é um complexo B já completo. Ele tem a B12 na forma de metilcobalamina, a B9 na forma de metilfolato e a B6 junto. E ainda vem com as 8 vitaminas do complexo B numa cápsula só. Ou seja, você não precisa montar a fórmula sozinha. Já vem tudo junto, e as duas principais, a B12 e a B9, já vêm na forma ativa. Outra coisa que eu gosto na Revita Beauty é que a fórmula é bem estruturada e não contém glúten, diferente de muito produto genérico que a gente encontra por aí. É produto original, bem embalado e com pronta entrega. Já deixei o link aqui abaixo. É só apertar e pegar a sua.",
- "_avisos": [],
- "_pendenciasUsuario": [],
+ "_avisos": [
+  "Seção: a fala casa com AD 02 e AD 03 de Complexo B Revita Beauty do rot/v.md (as duas só diferem no gancho, que ela não gravou); fiquei com a [348] AD 03 da ficha (0,71). Já existe v1412-ad03 (14/12) da mesma seção: esta é uma gravação NOVA (fala diferente, sem gancho e sem o miolo), não cópia.",
+  "ads-literal: 4 REPETIÇÕES SUSPEITAS (20,40-25,25 'o problema'; 31,72-33,65 'ela ajuda na'; 59,97-65,47 'Complexo B'; 67,71-70,98 'na forma') = frases paralelas da copy, mantidas. 0 TOMADA ENGOLIDA pelo ads-literal.",
+  "TOMADA ENGOLIDA achada pelo alinhamento forçado e confirmada com whisper-janela 97,2-104,2: 'É produto original,' (97,62-99,15) parado e recomeçado em 100,07 ('É produto original, bem embalado...'). Palavras inseridas (_inserida) e cortadas: cortar [97,55, 100,0], fica a última.",
+  "semRegravacao: true porque a detecção automática tirava da LEGENDA 'Ela ajuda na memória,' (frase paralela da copy 'ela ajuda na memória, ela ajuda na disposição'; portão reprovou legenda-falta na 1ª montagem). A única tomada errada está cortada à mão acima.",
+  "Whisper do bruto adiantado 0,3-0,8 s no vídeo inteiro (ex.: 'Fica' 5,54 com a voz em 5,98; 'e fala que depois' 12,72 x 13,37): transcrição encaixada por alinhamento forçado MMS_FA (out/v1912-ad01-alinhar.py + out/v1912-ad01-aplicar-alinhado.py; Whisper em transcricao-orig.json/transcricao-antes-alinhar.json). 'nas mãos' acertado à mão pela energia (41,78-42,36).",
+  "Grafia: 'porta comprimida' -> 'porta comprimidos' (montar junta com hífen); 'muita atenção' -> 'muito a atenção' (grafia da copy pelo montar).",
+  "Piii em 'perigosa': mudosBruto [4,79, 5,57] medido pela energia (oclusão do /p/ em 4,76-4,84, fim do 'sa' em 5,54); piii-longo.wav (piii.wav do v1412-ad03 esticado com atempo 0,85 para 0,80 s, sem silêncio digital no mudo); volume 12 -> bipe -16 dB RMS no final contra fala -17 dB. Legenda 'PERIG@SA'.",
+  "Bordas dos cortes de pausa medidas (out/v1912-ad01-buracos.py): pedaços cortados ficam 16-34 dB abaixo do p90 da voz e sem vozeado (80-400 Hz a -35/-50 dB): respiração/ruído, nenhuma sílaba comida. manter [0,2, 0,45] no 'Bom' inicial.",
+  "Legenda: estilo 'vermelho' do montar-ads com a caixa trocada para AZUL (#1C76E0) e fonte Arial Black 56 (captura do EDITOR 'Captura de tela 2026-12-13 105041.png': letras brancas, borda preta, marcação azul), por out/v1912-ad01-montar-azul.py (troca só os 2 estilos na memória; não mexe em scripts/). Render: python scripts/gpu-vez.py -- python out/v1912-ad01-montar-azul.py v1912-ad01."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "copy-nao-gravada",
+   "pediu": "Gancho 'Esse é o jeito correto de tomar a vitamina B12?'",
+   "temos": "o bruto começa em 'Bom, hoje é o meu quarto dia...'",
+   "fez": "vídeo começa no 'Bom, hoje...', sem o gancho",
+   "pergunta": "Entregar sem o gancho ou pedir à Vanessa para gravar só a pergunta do gancho? [entregar assim] [pedir o gancho]",
+   "bloqueia": false
+  },
+  {
+   "tipo": "copy-nao-gravada",
+   "pediu": "Trecho 'Essas versões mais baratas... cianocobalamina... A B12 não trabalha sozinha... toma, toma, toma e não sente diferença nenhuma.'",
+   "temos": "ela pula de 'Só que o erro começa na forma da vitamina.' direto para 'Mas agora vem a parte prática.' (confirmado com whisper-janela 43-49 s)",
+   "fez": "emenda natural entre as duas frases gravadas",
+   "pergunta": "Entregar sem esse trecho ou pedir a regravação dele? [entregar assim] [pedir regravação]",
+   "bloqueia": false
+  }
+ ],
  "estiloLegenda": "vermelho",
  "headline": null,
  "cortar": [
