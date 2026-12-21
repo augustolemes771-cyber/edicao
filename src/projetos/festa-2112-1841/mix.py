@@ -386,8 +386,12 @@ def masterizar(x):
         if abs(l + 14) < 0.05 and tp <= -1.0:
             break
         G += -14 - l
-    while tp > -1.0:
+    for _ in range(4):
+        if tp <= -1.0:
+            break
         y = limitar(y, -1.6 - (tp + 1.0) - 0.15); tp = pico_verdadeiro(y)
+    if tp > -1.0:  # o limitador pode estacionar acima do teto: o ganho final garante o pico e sempre termina
+        y = y * db(-1.01 - tp); tp = pico_verdadeiro(y)
     l = lufs(y)
     return y, l, tp
 
