@@ -600,11 +600,11 @@ const TransicoesBatida: React.FC<{cena: CenaPeca}> = ({cena}) => {
 	// (3) vácuo: as bordas escurecem e fecham sobre o DJ congelado
 	if (dentro(G, VACUO[0], VACUO[1])) {
 		const t = saiCubica((G - VACUO[0] + 1) / (VACUO[1] - VACUO[0]));
-		const r = lerp(72, 30, t);
+		const r = lerp(80, 46, t);
 		camadas.push(
 			<AbsoluteFill
 				key="vc"
-				style={{background: `radial-gradient(ellipse ${r}% ${r * 0.62}% at 50% 36%, rgba(0,0,0,0) 40%, rgba(0,0,0,${0.55 + 0.4 * t}) 100%)`}}
+				style={{background: `radial-gradient(ellipse ${r}% ${r * 0.62}% at 50% 36%, rgba(0,0,0,0) 35%, rgba(0,0,0,${0.45 + 0.4 * t}) 100%)`}}
 			/>,
 		);
 	}
