@@ -41,14 +41,6 @@
   }
  ],
  "fotos": [],
- "produto": [
-  {
-   "de": 30.32,
-   "ate": 34.55,
-   "img": "public/projetos/ma-1812-ad04/nac-cheia.jpg",
-   "modo": "cheia"
-  }
- ],
  "headline": null,
  "mudosBruto": [
   [
@@ -95,5 +87,14 @@
    89.9,
    90.0
   ]
+ ],
+ "produto": [],
+ "produtoSobreposto": [
+  {
+   "de": 30.32,
+   "ate": 34.55,
+   "img": "public/projetos/ma-1812-ad04/nac-nacaoverde-sem-fundo.png",
+   "antes": "public/projetos/ma-1812-ad04/nac-cheia.jpg"
+  }
  ]
 }

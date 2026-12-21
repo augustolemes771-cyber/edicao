@@ -51,14 +51,6 @@
  ],
  "fotos": [],
  "split": [],
- "produto": [
-  {
-   "de": 30.5,
-   "ate": 34.7,
-   "img": "public/projetos/ma-1812-ad01/nac-nacaoverde-cheia.jpg",
-   "modo": "cheia"
-  }
- ],
  "mudosBruto": [
   [
    23.12,
@@ -81,6 +73,15 @@
    "arquivo": "public/projetos/ma-1812-ad01/piii-longo.wav",
    "dur": 0.83,
    "volume": 1.7
+  }
+ ],
+ "produto": [],
+ "produtoSobreposto": [
+  {
+   "de": 30.5,
+   "ate": 34.7,
+   "img": "public/projetos/ma-1812-ad01/nac-nacaoverde-sem-fundo.png",
+   "antes": "public/projetos/ma-1812-ad01/nac-nacaoverde-cheia.jpg"
   }
  ]
 }
