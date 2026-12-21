@@ -99,20 +99,25 @@ def fps_de(clipe):
     a, b = r.split('/')
     return int(a) / int(b)
 
-def tempos(n, vel):
-    # posição na fonte (s) de cada quadro de saída, com rampa suave de v0 a v1
+def tempos(n, vel, antes=0, depois=0):
+    # posição na fonte (s) de cada quadro de saída, com rampa suave de v0 a v1; antes/depois = alças na velocidade da borda
     v0, v1 = vel if isinstance(vel, tuple) else (vel, vel)
     u = (np.arange(n) + 0.5) / max(1, n)
     v = v0 + (v1 - v0) * u * u * (3 - 2 * u)
-    return np.r_[0, np.cumsum(v)[:-1]] / FPS
+    meio = np.r_[0, np.cumsum(v)[:-1]] / FPS
+    ini = np.arange(-antes, 0) * v0 / FPS
+    fim = meio[-1] + np.arange(1, depois + 1) * v1 / FPS
+    return np.r_[ini, meio, fim]
 
-def ler(clipe, ini, n, vel, cor, w, h):
+def ler(clipe, ini, n, vel, cor, w, h, antes=0, depois=0):
     fps = fps_de(clipe)
-    idx = np.round(tempos(n, vel) * fps).astype(int)
-    vf = f'scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos,crop={w}:{h},{GRADE[cor]},format=yuv420p'
-    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-hwaccel', 'auto', '-ss', f'{ini:.4f}', '-i', arquivo(clipe), '-vf', vf, '-fps_mode', 'passthrough',
+    ts = tempos(n, vel, antes, depois)
+    base = max(0.0, ini + ts[0])
+    idx = np.maximum(0, np.round((ini + ts - base) * fps)).astype(int)
+    vf = f'scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos,crop={w}:{h},{GRADE[cor]},format=bgr24'
+    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-hwaccel', 'auto', '-ss', f'{base:.4f}', '-i', arquivo(clipe), '-vf', vf, '-fps_mode', 'passthrough',
                           '-frames:v', str(int(idx[-1]) + 1), '-f', 'rawvideo', '-'], stdout=subprocess.PIPE)
-    tam = w * h * 3 // 2
+    tam = w * h * 3
     atual, buf = -1, None
     for i in idx:
         while atual < i:
@@ -121,22 +126,19 @@ def ler(clipe, ini, n, vel, cor, w, h):
                 break
             buf, atual = d, atual + 1
         assert buf is not None, (clipe, ini)
-        yield buf
+        yield np.frombuffer(buf, np.uint8).reshape(h, w, 3)
     p.stdout.close(); p.kill(); p.wait()
 
-def planos(c, n):
+def planos(c, n, antes=0, depois=0):
     if 'split' not in c:
-        yield from ler(c['clipe'], c['ini'], n, c['vel'], c['cor'], W, H)
+        yield from ler(c['clipe'], c['ini'], n, c['vel'], c['cor'], W, H, antes, depois)
         return
     h = H // 3
-    fontes = [ler(cl, ini, n, 0.7, 'escuro', W, h) for cl, ini in c['split']]
+    fontes = [ler(cl, ini, n, 0.7, 'escuro', W, h, antes, depois) for cl, ini in c['split']]
     for trio in zip(*fontes):
-        ys, us, vs = [], [], []
-        for f in trio:
-            a = np.frombuffer(f, np.uint8)
-            ys.append(a[:W * h].reshape(h, W).copy()); us.append(a[W * h:W * h * 5 // 4]); vs.append(a[W * h * 5 // 4:])
-        ys[1][:8] = ys[1][-8:] = 16
-        yield b''.join(x.tobytes() for x in ys + us + vs)
+        f = np.vstack(trio)
+        f[h - 6:h + 6] = 0; f[2 * h - 6:2 * h + 6] = 0
+        yield f
 
 def meta():
     b, out = 0, []
