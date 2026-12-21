@@ -1,1948 +1,2226 @@
 [
  {
   "text": "Existe",
-  "startMs": 680,
-  "endMs": 700,
+  "startMs": 861,
+  "endMs": 1262,
   "timestampMs": null,
-  "confidence": 0.999504
+  "confidence": 0.999504,
+  "_alinhado": 0.5
  },
  {
   "text": " uma",
-  "startMs": 700,
-  "endMs": 740,
+  "startMs": 1302,
+  "endMs": 1402,
   "timestampMs": null,
-  "confidence": 0.999985
+  "confidence": 0.999985,
+  "_alinhado": 0.5
  },
  {
   "text": " bactéria",
-  "startMs": 740,
-  "endMs": 1510,
+  "startMs": 1442,
+  "endMs": 1963,
   "timestampMs": null,
-  "confidence": 0.999926
+  "confidence": 0.999926,
+  "_alinhado": 0.5
  },
  {
   "text": " que",
-  "startMs": 1510,
-  "endMs": 1730,
+  "startMs": 2003,
+  "endMs": 2083,
   "timestampMs": null,
-  "confidence": 0.999992
+  "confidence": 0.999992,
+  "_alinhado": 0.5
  },
  {
   "text": " quase",
-  "startMs": 1730,
-  "endMs": 2140,
+  "startMs": 2163,
+  "endMs": 2424,
   "timestampMs": null,
-  "confidence": 0.999966
+  "confidence": 0.999966,
+  "_alinhado": 0.48
  },
  {
   "text": " 80%",
-  "startMs": 2140,
-  "endMs": 2730,
+  "startMs": 2504,
+  "endMs": 3685,
   "timestampMs": null,
-  "confidence": 0.994843
+  "confidence": 0.994843,
+  "_alinhado": 0.3
  },
  {
   "text": " da",
-  "startMs": 2730,
-  "endMs": 2880,
+  "startMs": 3725,
+  "endMs": 3786,
   "timestampMs": null,
-  "confidence": 0.999809
+  "confidence": 0.999809,
+  "_alinhado": 0.5
  },
  {
   "text": " população",
-  "startMs": 2880,
-  "endMs": 3800,
+  "startMs": 3826,
+  "endMs": 4346,
   "timestampMs": null,
-  "confidence": 0.99967
+  "confidence": 0.99967,
+  "_alinhado": 0.43
  },
  {
   "text": " brasileira",
-  "startMs": 3800,
-  "endMs": 4640,
+  "startMs": 4366,
+  "endMs": 4827,
   "timestampMs": null,
-  "confidence": 0.999914
+  "confidence": 0.999914,
+  "_alinhado": 0.5
  },
  {
   "text": " tem,",
-  "startMs": 4640,
-  "endMs": 5100,
+  "startMs": 4927,
+  "endMs": 5108,
   "timestampMs": null,
-  "confidence": 0.999886
+  "confidence": 0.999886,
+  "_alinhado": 0.5
  },
  {
   "text": " ela",
-  "startMs": 5100,
-  "endMs": 5380,
+  "startMs": 5288,
+  "endMs": 5488,
   "timestampMs": null,
-  "confidence": 0.985083
+  "confidence": 0.985083,
+  "_alinhado": 0.5
  },
  {
   "text": " é",
-  "startMs": 5380,
-  "endMs": 5640,
+  "startMs": 5588,
+  "endMs": 5608,
   "timestampMs": null,
-  "confidence": 0.999556
+  "confidence": 0.999556,
+  "_alinhado": 0.5
  },
  {
   "text": " a",
-  "startMs": 5640,
-  "endMs": 5660,
+  "startMs": 5728,
+  "endMs": 5748,
   "timestampMs": null,
-  "confidence": 0.960102
+  "confidence": 0.960102,
+  "_alinhado": 0.0
  },
  {
   "text": " H.",
-  "startMs": 5660,
-  "endMs": 6060,
+  "startMs": 5768,
+  "endMs": 6069,
   "timestampMs": null,
-  "confidence": 0.915259
+  "confidence": 0.915259,
+  "_alinhado": 0.49
  },
  {
   "text": " pylori",
-  "startMs": 6060,
-  "endMs": 6650,
+  "startMs": 6209,
+  "endMs": 6690,
   "timestampMs": null,
-  "confidence": 0.917597
+  "confidence": 0.917597,
+  "_alinhado": 0.35
  },
  {
   "text": " e",
-  "startMs": 6650,
-  "endMs": 6810,
+  "startMs": 7010,
+  "endMs": 7030,
   "timestampMs": null,
-  "confidence": 0.697571
+  "confidence": 0.697571,
+  "_alinhado": 0.5
  },
  {
   "text": " ela",
-  "startMs": 6810,
-  "endMs": 7250,
+  "startMs": 7090,
+  "endMs": 7251,
   "timestampMs": null,
-  "confidence": 0.999542
+  "confidence": 0.999542,
+  "_alinhado": 0.5
  },
  {
   "text": " causa",
-  "startMs": 7250,
-  "endMs": 7680,
+  "startMs": 7331,
+  "endMs": 7651,
   "timestampMs": null,
-  "confidence": 0.984573
+  "confidence": 0.984573,
+  "_alinhado": 0.5
  },
  {
   "text": " esses",
-  "startMs": 7680,
-  "endMs": 7910,
+  "startMs": 7811,
+  "endMs": 8072,
   "timestampMs": null,
-  "confidence": 0.940634
+  "confidence": 0.940634,
+  "_alinhado": 0.48
  },
  {
   "text": " sintomas.",
-  "startMs": 7910,
-  "endMs": 8560,
+  "startMs": 8112,
+  "endMs": 8633,
   "timestampMs": null,
-  "confidence": 0.995503
+  "confidence": 0.995503,
+  "_alinhado": 0.5
  },
  {
   "text": " Aquela",
-  "startMs": 8560,
-  "endMs": 9370,
+  "startMs": 8893,
+  "endMs": 9173,
   "timestampMs": null,
-  "confidence": 0.999222
+  "confidence": 0.999222,
+  "_alinhado": 0.5
  },
  {
   "text": " disposição",
-  "startMs": 9370,
-  "endMs": 9780,
+  "startMs": 9214,
+  "endMs": 9854,
   "timestampMs": null,
-  "confidence": 0.932718
+  "confidence": 0.932718,
+  "_alinhado": 0.44
  },
  {
   "text": " que",
-  "startMs": 9780,
-  "endMs": 9970,
+  "startMs": 9915,
+  "endMs": 9975,
   "timestampMs": null,
-  "confidence": 0.999996
+  "confidence": 0.999996,
+  "_alinhado": 0.5
  },
  {
   "text": " some",
-  "startMs": 9970,
-  "endMs": 10290,
+  "startMs": 10055,
+  "endMs": 10255,
   "timestampMs": null,
-  "confidence": 0.997236
+  "confidence": 0.997236,
+  "_alinhado": 0.5
  },
  {
   "text": " do",
-  "startMs": 10290,
-  "endMs": 10380,
+  "startMs": 10315,
+  "endMs": 10395,
   "timestampMs": null,
-  "confidence": 0.999933
+  "confidence": 0.999933,
+  "_alinhado": 0.49
  },
  {
   "text": " nada,",
-  "startMs": 10380,
-  "endMs": 10780,
+  "startMs": 10475,
+  "endMs": 10836,
   "timestampMs": null,
-  "confidence": 0.999983
+  "confidence": 0.999983,
+  "_alinhado": 0.5
  },
  {
   "text": " aquele",
-  "startMs": 10780,
-  "endMs": 11260,
+  "startMs": 11096,
+  "endMs": 11337,
   "timestampMs": null,
-  "confidence": 0.99995
+  "confidence": 0.99995,
+  "_alinhado": 0.49
  },
  {
   "text": " inchaço",
-  "startMs": 11260,
-  "endMs": 11720,
+  "startMs": 11377,
+  "endMs": 11918,
   "timestampMs": null,
-  "confidence": 0.990909
+  "confidence": 0.990909,
+  "_alinhado": 0.34
  },
  {
   "text": " que",
-  "startMs": 11720,
-  "endMs": 11920,
+  "startMs": 11958,
+  "endMs": 12038,
   "timestampMs": null,
-  "confidence": 1
+  "confidence": 1,
+  "_alinhado": 0.5
  },
  {
   "text": " não",
-  "startMs": 11920,
-  "endMs": 12200,
+  "startMs": 12078,
+  "endMs": 12198,
   "timestampMs": null,
-  "confidence": 0.999998
+  "confidence": 0.999998,
+  "_alinhado": 0.5
  },
  {
   "text": " sai,",
-  "startMs": 12200,
-  "endMs": 12520,
+  "startMs": 12298,
+  "endMs": 12538,
   "timestampMs": null,
-  "confidence": 0.999943
+  "confidence": 0.999943,
+  "_alinhado": 0.5
  },
  {
   "text": " o",
-  "startMs": 12520,
-  "endMs": 12580,
+  "startMs": 12779,
+  "endMs": 12799,
   "timestampMs": null,
-  "confidence": 0.999794
+  "confidence": 0.999794,
+  "_alinhado": 0.49
  },
  {
   "text": " intestino",
-  "startMs": 12580,
-  "endMs": 13190,
+  "startMs": 12879,
+  "endMs": 13300,
   "timestampMs": null,
-  "confidence": 0.998923
+  "confidence": 0.998923,
+  "_alinhado": 0.4
  },
  {
   "text": " travado",
-  "startMs": 13190,
-  "endMs": 13830,
+  "startMs": 13340,
+  "endMs": 13840,
   "timestampMs": null,
-  "confidence": 0.995118
+  "confidence": 0.995118,
+  "_alinhado": 0.49
  },
  {
   "text": " e",
-  "startMs": 13830,
-  "endMs": 13880,
+  "startMs": 14061,
+  "endMs": 14081,
   "timestampMs": null,
-  "confidence": 0.982405
+  "confidence": 0.982405,
+  "_alinhado": 0.5
  },
  {
   "text": " aquela",
-  "startMs": 13880,
-  "endMs": 14260,
+  "startMs": 14141,
+  "endMs": 14361,
   "timestampMs": null,
-  "confidence": 0.999779
+  "confidence": 0.999779,
+  "_alinhado": 0.49
  },
  {
   "text": " sensação",
-  "startMs": 14260,
-  "endMs": 14890,
+  "startMs": 14421,
+  "endMs": 14842,
   "timestampMs": null,
-  "confidence": 0.999577
+  "confidence": 0.999577,
+  "_alinhado": 0.44
  },
  {
   "text": " de",
-  "startMs": 14890,
-  "endMs": 15010,
+  "startMs": 14862,
+  "endMs": 14922,
   "timestampMs": null,
-  "confidence": 0.999253
+  "confidence": 0.999253,
+  "_alinhado": 0.5
  },
  {
   "text": " cansaço",
-  "startMs": 15010,
-  "endMs": 15560,
+  "startMs": 14982,
+  "endMs": 15563,
   "timestampMs": null,
-  "confidence": 0.998266
+  "confidence": 0.998266,
+  "_alinhado": 0.43
  },
  {
   "text": " mesmo",
-  "startMs": 15560,
-  "endMs": 15930,
+  "startMs": 15643,
+  "endMs": 15984,
   "timestampMs": null,
-  "confidence": 0.281052
+  "confidence": 0.281052,
+  "_alinhado": 0.5
  },
  {
   "text": " dormindo",
-  "startMs": 15930,
-  "endMs": 16280,
+  "startMs": 16044,
+  "endMs": 16364,
   "timestampMs": null,
-  "confidence": 0.984711
+  "confidence": 0.984711,
+  "_alinhado": 0.41
  },
  {
   "text": " a",
-  "startMs": 16280,
-  "endMs": 16300,
+  "startMs": 16404,
+  "endMs": 16424,
   "timestampMs": null,
-  "confidence": 0.999298
+  "confidence": 0.999298,
+  "_alinhado": 0.5
  },
  {
   "text": " noite",
-  "startMs": 16300,
-  "endMs": 16560,
+  "startMs": 16484,
+  "endMs": 16705,
   "timestampMs": null,
-  "confidence": 0.999929
+  "confidence": 0.999929,
+  "_alinhado": 0.5
  },
  {
   "text": " inteira.",
-  "startMs": 16560,
-  "endMs": 17120,
+  "startMs": 16745,
+  "endMs": 17145,
   "timestampMs": null,
-  "confidence": 0.999834
+  "confidence": 0.999834,
+  "_alinhado": 0.48
  },
  {
   "text": " Quando",
-  "startMs": 17120,
-  "endMs": 17520,
+  "startMs": 17486,
+  "endMs": 17786,
   "timestampMs": null,
-  "confidence": 0.999912
+  "confidence": 0.999912,
+  "_alinhado": 0.5
  },
  {
   "text": " ela",
-  "startMs": 17520,
-  "endMs": 17700,
+  "startMs": 17806,
+  "endMs": 17946,
   "timestampMs": null,
-  "confidence": 0.99999
+  "confidence": 0.99999,
+  "_alinhado": 0.49
  },
  {
   "text": " avança,",
-  "startMs": 17700,
-  "endMs": 18280,
+  "startMs": 18006,
+  "endMs": 18447,
   "timestampMs": null,
-  "confidence": 0.999924
+  "confidence": 0.999924,
+  "_alinhado": 0.42
  },
  {
   "text": " ela",
-  "startMs": 18280,
-  "endMs": 18470,
+  "startMs": 18547,
+  "endMs": 18687,
   "timestampMs": null,
-  "confidence": 0.999975
+  "confidence": 0.999975,
+  "_alinhado": 0.5
  },
  {
   "text": " atrapalha",
-  "startMs": 18470,
-  "endMs": 19050,
+  "startMs": 18708,
+  "endMs": 19208,
   "timestampMs": null,
-  "confidence": 0.999886
+  "confidence": 0.999886,
+  "_alinhado": 0.44
  },
  {
   "text": " até",
-  "startMs": 19050,
-  "endMs": 19320,
+  "startMs": 19348,
+  "endMs": 19549,
   "timestampMs": null,
-  "confidence": 0.999989
+  "confidence": 0.999989,
+  "_alinhado": 0.5
  },
  {
   "text": " na",
-  "startMs": 19320,
-  "endMs": 19440,
+  "startMs": 19609,
+  "endMs": 19669,
   "timestampMs": null,
-  "confidence": 0.999823
+  "confidence": 0.999823,
+  "_alinhado": 0.5
  },
  {
   "text": " sua",
-  "startMs": 19440,
-  "endMs": 19630,
+  "startMs": 19729,
+  "endMs": 19849,
   "timestampMs": null,
-  "confidence": 0.999969
+  "confidence": 0.999969,
+  "_alinhado": 0.5
  },
  {
   "text": " digestão,",
-  "startMs": 19630,
-  "endMs": 20340,
+  "startMs": 19869,
+  "endMs": 20350,
   "timestampMs": null,
-  "confidence": 0.999914
+  "confidence": 0.999914,
+  "_alinhado": 0.45
  },
  {
   "text": " o",
-  "startMs": 20340,
-  "endMs": 20400,
+  "startMs": 20670,
+  "endMs": 20690,
   "timestampMs": null,
-  "confidence": 1
+  "confidence": 1,
+  "_alinhado": 0.5
  },
  {
   "text": " fígado",
-  "startMs": 20400,
-  "endMs": 20850,
+  "startMs": 20791,
+  "endMs": 21131,
   "timestampMs": null,
-  "confidence": 0.999537
+  "confidence": 0.999537,
+  "_alinhado": 0.49
  },
  {
   "text": " começa",
-  "startMs": 20850,
-  "endMs": 21360,
+  "startMs": 21171,
+  "endMs": 21452,
   "timestampMs": null,
-  "confidence": 0.977911
+  "confidence": 0.977911,
+  "_alinhado": 0.37
  },
  {
   "text": " a",
-  "startMs": 21360,
-  "endMs": 21380,
+  "startMs": 21492,
+  "endMs": 21512,
   "timestampMs": null,
-  "confidence": 0.999992
+  "confidence": 0.999992,
+  "_alinhado": 0.49
  },
  {
   "text": " trabalhar",
-  "startMs": 21380,
-  "endMs": 21950,
+  "startMs": 21532,
+  "endMs": 21912,
   "timestampMs": null,
-  "confidence": 0.999798
+  "confidence": 0.999798,
+  "_alinhado": 0.5
  },
  {
   "text": " mal,",
-  "startMs": 21950,
-  "endMs": 22330,
+  "startMs": 21952,
+  "endMs": 22193,
   "timestampMs": null,
-  "confidence": 0.999853
+  "confidence": 0.999853,
+  "_alinhado": 0.49
  },
  {
   "text": " a",
-  "startMs": 22330,
-  "endMs": 22390,
+  "startMs": 22473,
+  "endMs": 22493,
   "timestampMs": null,
-  "confidence": 0.998241
+  "confidence": 0.998241,
+  "_alinhado": 0.5
  },
  {
   "text": " gordura",
-  "startMs": 22390,
-  "endMs": 22780,
+  "startMs": 22533,
+  "endMs": 22874,
   "timestampMs": null,
-  "confidence": 0.999973
+  "confidence": 0.999973,
+  "_alinhado": 0.46
  },
  {
   "text": " abdominal",
-  "startMs": 22780,
-  "endMs": 23370,
+  "startMs": 22894,
+  "endMs": 23414,
   "timestampMs": null,
-  "confidence": 0.999947
+  "confidence": 0.999947,
+  "_alinhado": 0.47
  },
  {
   "text": " fica",
-  "startMs": 23370,
-  "endMs": 23620,
+  "startMs": 23495,
+  "endMs": 23695,
   "timestampMs": null,
-  "confidence": 0.999956
+  "confidence": 0.999956,
+  "_alinhado": 0.5
  },
  {
   "text": " mais",
-  "startMs": 23620,
-  "endMs": 23980,
+  "startMs": 23755,
+  "endMs": 23935,
   "timestampMs": null,
-  "confidence": 0.999983
+  "confidence": 0.999983,
+  "_alinhado": 0.5
  },
  {
   "text": " resistente",
-  "startMs": 23980,
-  "endMs": 24720,
+  "startMs": 23995,
+  "endMs": 24716,
   "timestampMs": null,
-  "confidence": 0.999977
+  "confidence": 0.999977,
+  "_alinhado": 0.5
  },
  {
   "text": " e",
-  "startMs": 24720,
-  "endMs": 24750,
+  "startMs": 24957,
+  "endMs": 24977,
   "timestampMs": null,
-  "confidence": 0.646468
+  "confidence": 0.646468,
+  "_alinhado": 0.5
  },
  {
   "text": " a",
-  "startMs": 24750,
-  "endMs": 24860,
+  "startMs": 25037,
+  "endMs": 25057,
   "timestampMs": null,
-  "confidence": 0.999992
+  "confidence": 0.999992,
+  "_alinhado": 0.5
  },
  {
   "text": " imunidade",
-  "startMs": 24860,
-  "endMs": 25480,
+  "startMs": 25097,
+  "endMs": 25698,
   "timestampMs": null,
-  "confidence": 0.999697
+  "confidence": 0.999697,
+  "_alinhado": 0.46
  },
  {
   "text": " vai",
-  "startMs": 25480,
-  "endMs": 25700,
+  "startMs": 25718,
+  "endMs": 25838,
   "timestampMs": null,
-  "confidence": 0.999722
+  "confidence": 0.999722,
+  "_alinhado": 0.45
  },
  {
   "text": " lá",
-  "startMs": 25700,
-  "endMs": 26000,
+  "startMs": 25898,
+  "endMs": 25978,
   "timestampMs": null,
-  "confidence": 0.999966
+  "confidence": 0.999966,
+  "_alinhado": 0.5
  },
  {
   "text": " pra",
-  "startMs": 26000,
-  "endMs": 26150,
+  "startMs": 26038,
+  "endMs": 26158,
   "timestampMs": null,
-  "confidence": 0.550588
+  "confidence": 0.550588,
+  "_alinhado": 0.5
  },
  {
   "text": " baixo.",
-  "startMs": 26150,
-  "endMs": 26560,
+  "startMs": 26219,
+  "endMs": 26639,
   "timestampMs": null,
-  "confidence": 0.999969
+  "confidence": 0.999969,
+  "_alinhado": 0.47
  },
  {
   "text": " Porque",
-  "startMs": 26950,
-  "endMs": 27000,
+  "startMs": 26900,
+  "endMs": 27220,
   "timestampMs": null,
-  "confidence": 0.894149
+  "confidence": 0.894149,
+  "_alinhado": 0.5
  },
  {
   "text": " um",
-  "startMs": 27000,
-  "endMs": 27380,
+  "startMs": 27380,
+  "endMs": 27440,
   "timestampMs": null,
-  "confidence": 0.999335
+  "confidence": 0.999335,
+  "_alinhado": 0.5
  },
  {
   "text": " corpo",
-  "startMs": 27380,
-  "endMs": 27500,
+  "startMs": 27541,
+  "endMs": 27801,
   "timestampMs": null,
-  "confidence": 0.999975
+  "confidence": 0.999975,
+  "_alinhado": 0.5
  },
  {
   "text": " inflamado",
-  "startMs": 27500,
-  "endMs": 28160,
+  "startMs": 27841,
+  "endMs": 28462,
   "timestampMs": null,
-  "confidence": 0.999765
+  "confidence": 0.999765,
+  "_alinhado": 0.5
  },
  {
   "text": " fica",
-  "startMs": 28160,
-  "endMs": 28460,
+  "startMs": 28542,
+  "endMs": 28762,
   "timestampMs": null,
-  "confidence": 0.999355
+  "confidence": 0.999355,
+  "_alinhado": 0.5
  },
  {
   "text": " vulnerável",
-  "startMs": 28460,
-  "endMs": 29260,
+  "startMs": 28842,
+  "endMs": 29563,
   "timestampMs": null,
-  "confidence": 0.999861
+  "confidence": 0.999861,
+  "_alinhado": 0.49
  },
  {
   "text": " a",
-  "startMs": 29260,
-  "endMs": 29320,
+  "startMs": 29604,
+  "endMs": 29624,
   "timestampMs": null,
-  "confidence": 0.999914
+  "confidence": 0.999914,
+  "_alinhado": 0.5
  },
  {
   "text": " qualquer",
-  "startMs": 29320,
-  "endMs": 29920,
+  "startMs": 29684,
+  "endMs": 30024,
   "timestampMs": null,
-  "confidence": 0.999968
+  "confidence": 0.999968,
+  "_alinhado": 0.5
  },
  {
   "text": " coisa",
-  "startMs": 29920,
-  "endMs": 30270,
+  "startMs": 30084,
+  "endMs": 30505,
   "timestampMs": null,
-  "confidence": 0.999985
+  "confidence": 0.999985,
+  "_alinhado": 0.5
  },
  {
   "text": " e",
-  "startMs": 30270,
-  "endMs": 30340,
+  "startMs": 30946,
+  "endMs": 30966,
   "timestampMs": null,
-  "confidence": 0.456672
+  "confidence": 0.456672,
+  "_alinhado": 0.5
  },
  {
   "text": " se",
-  "startMs": 30340,
-  "endMs": 30520,
+  "startMs": 31046,
+  "endMs": 31126,
   "timestampMs": null,
-  "confidence": 0.999788
+  "confidence": 0.999788,
+  "_alinhado": 0.5
  },
  {
   "text": " você",
-  "startMs": 30520,
-  "endMs": 30840,
+  "startMs": 31166,
+  "endMs": 31386,
   "timestampMs": null,
-  "confidence": 0.999981
+  "confidence": 0.999981,
+  "_alinhado": 0.5
  },
  {
   "text": " percebeu",
-  "startMs": 30840,
-  "endMs": 31520,
+  "startMs": 31466,
+  "endMs": 32127,
   "timestampMs": null,
-  "confidence": 0.999304
+  "confidence": 0.999304,
+  "_alinhado": 0.5
  },
  {
   "text": " que",
-  "startMs": 31520,
-  "endMs": 31630,
+  "startMs": 32388,
+  "endMs": 32468,
   "timestampMs": null,
-  "confidence": 0.999601
+  "confidence": 0.999601,
+  "_alinhado": 0.49
  },
  {
   "text": " tem",
-  "startMs": 31630,
-  "endMs": 31850,
+  "startMs": 32528,
+  "endMs": 32648,
   "timestampMs": null,
-  "confidence": 0.999933
+  "confidence": 0.999933,
+  "_alinhado": 0.49
  },
  {
   "text": " alguns",
-  "startMs": 31850,
-  "endMs": 32290,
+  "startMs": 32728,
+  "endMs": 33109,
   "timestampMs": null,
-  "confidence": 0.999832
+  "confidence": 0.999832,
+  "_alinhado": 0.5
  },
  {
   "text": " desses",
-  "startMs": 32290,
-  "endMs": 32810,
+  "startMs": 33129,
+  "endMs": 33409,
   "timestampMs": null,
-  "confidence": 0.999436
+  "confidence": 0.999436,
+  "_alinhado": 0.5
  },
  {
   "text": " sintomas",
-  "startMs": 32810,
-  "endMs": 33390,
+  "startMs": 33469,
+  "endMs": 33950,
   "timestampMs": null,
-  "confidence": 0.999956
+  "confidence": 0.999956,
+  "_alinhado": 0.47
  },
  {
   "text": " que",
-  "startMs": 33390,
-  "endMs": 33560,
+  "startMs": 33970,
+  "endMs": 34050,
   "timestampMs": null,
-  "confidence": 0.999962
+  "confidence": 0.999962,
+  "_alinhado": 0.49
  },
  {
   "text": " eu",
-  "startMs": 33560,
-  "endMs": 33670,
+  "startMs": 34070,
+  "endMs": 34110,
   "timestampMs": null,
-  "confidence": 0.999987
+  "confidence": 0.999987,
+  "_alinhado": 0.43
  },
  {
   "text": " acabei",
-  "startMs": 33670,
-  "endMs": 34100,
+  "startMs": 34150,
+  "endMs": 34531,
   "timestampMs": null,
-  "confidence": 0.999676
+  "confidence": 0.999676,
+  "_alinhado": 0.5
  },
  {
   "text": " de",
-  "startMs": 34100,
-  "endMs": 34300,
+  "startMs": 34551,
+  "endMs": 34631,
   "timestampMs": null,
-  "confidence": 0.999989
+  "confidence": 0.999989,
+  "_alinhado": 0.5
  },
  {
   "text": " falar,",
-  "startMs": 34300,
-  "endMs": 34920,
+  "startMs": 34671,
+  "endMs": 35012,
   "timestampMs": null,
-  "confidence": 0.999922
+  "confidence": 0.999922,
+  "_alinhado": 0.5
  },
  {
   "text": " é",
-  "startMs": 34920,
-  "endMs": 35040,
+  "startMs": 35412,
+  "endMs": 35432,
   "timestampMs": null,
-  "confidence": 0.979085
+  "confidence": 0.979085,
+  "_alinhado": 0.5
  },
  {
   "text": " desse",
-  "startMs": 35040,
-  "endMs": 35440,
+  "startMs": 35572,
+  "endMs": 35933,
   "timestampMs": null,
-  "confidence": 0.999773
+  "confidence": 0.999773,
+  "_alinhado": 0.47
  },
  {
   "text": " daqui",
-  "startMs": 35440,
-  "endMs": 35680,
+  "startMs": 35973,
+  "endMs": 36233,
   "timestampMs": null,
-  "confidence": 0.999491
+  "confidence": 0.999491,
+  "_alinhado": 0.49
  },
  {
   "text": " que",
-  "startMs": 35680,
-  "endMs": 35870,
+  "startMs": 36293,
+  "endMs": 36374,
   "timestampMs": null,
-  "confidence": 0.999996
+  "confidence": 0.999996,
+  "_alinhado": 0.47
  },
  {
   "text": " você",
-  "startMs": 35870,
-  "endMs": 36190,
+  "startMs": 36394,
+  "endMs": 36594,
   "timestampMs": null,
-  "confidence": 0.999992
+  "confidence": 0.999992,
+  "_alinhado": 0.49
  },
  {
   "text": " tá",
-  "startMs": 36190,
-  "endMs": 36380,
+  "startMs": 36654,
+  "endMs": 36714,
   "timestampMs": null,
-  "confidence": 0.62962
+  "confidence": 0.62962,
+  "_alinhado": 0.5
  },
  {
   "text": " precisando,",
-  "startMs": 36380,
-  "endMs": 37130,
+  "startMs": 36754,
+  "endMs": 37355,
   "timestampMs": null,
-  "confidence": 0.999983
+  "confidence": 0.999983,
+  "_alinhado": 0.5
  },
  {
   "text": " ó.",
-  "startMs": 37130,
-  "endMs": 37500,
+  "startMs": 37415,
+  "endMs": 37435,
   "timestampMs": null,
-  "confidence": 0.942593
+  "confidence": 0.942593,
+  "_alinhado": 0.41
  },
  {
   "text": " Esse",
-  "startMs": 37500,
-  "endMs": 37900,
+  "startMs": 37856,
+  "endMs": 38076,
   "timestampMs": null,
-  "confidence": 0.999815
+  "confidence": 0.999815,
+  "_alinhado": 0.44
  },
  {
   "text": " daqui,",
-  "startMs": 37900,
-  "endMs": 38330,
+  "startMs": 38116,
+  "endMs": 38376,
   "timestampMs": null,
-  "confidence": 0.99992
+  "confidence": 0.99992,
+  "_alinhado": 0.46
  },
  {
   "text": " ó,",
-  "startMs": 38330,
-  "endMs": 38630,
+  "startMs": 38437,
+  "endMs": 38457,
   "timestampMs": null,
-  "confidence": 0.969085
+  "confidence": 0.969085,
+  "_alinhado": 0.16
  },
  {
   "text": " ele",
-  "startMs": 38630,
-  "endMs": 38860,
+  "startMs": 38597,
+  "endMs": 38717,
   "timestampMs": null,
-  "confidence": 0.999977
+  "confidence": 0.999977,
+  "_alinhado": 0.49
  },
  {
   "text": " é",
-  "startMs": 38860,
-  "endMs": 39010,
+  "startMs": 38757,
+  "endMs": 38777,
   "timestampMs": null,
-  "confidence": 0.999996
+  "confidence": 0.999996,
+  "_alinhado": 0.48
  },
  {
   "text": " o",
-  "startMs": 39010,
-  "endMs": 39100,
+  "startMs": 38817,
+  "endMs": 38837,
   "timestampMs": null,
-  "confidence": 0.998235
+  "confidence": 0.998235,
+  "_alinhado": 0.38
  },
  {
   "text": " NAC",
-  "startMs": 39100,
-  "endMs": 39300,
+  "startMs": 39037,
+  "endMs": 39378,
   "timestampMs": null,
-  "confidence": 0.962876
+  "confidence": 0.962876,
+  "_alinhado": 0.35
  },
  {
   "text": " da",
-  "startMs": 39300,
-  "endMs": 39450,
+  "startMs": 39478,
+  "endMs": 39558,
   "timestampMs": null,
-  "confidence": 0.983891
+  "confidence": 0.983891,
+  "_alinhado": 0.5
  },
  {
   "text": " Always",
-  "startMs": 39450,
-  "endMs": 39910,
+  "startMs": 39738,
+  "endMs": 40099,
   "timestampMs": null,
-  "confidence": 0.655241
+  "confidence": 0.655241,
+  "_alinhado": 0.06
  },
  {
   "text": " Fit.",
-  "startMs": 39910,
-  "endMs": 40460,
+  "startMs": 40179,
+  "endMs": 40439,
   "timestampMs": null,
-  "confidence": 0.909059
+  "confidence": 0.909059,
+  "_alinhado": 0.45
  },
  {
   "text": " Ele",
-  "startMs": 40460,
-  "endMs": 40640,
+  "startMs": 40920,
+  "endMs": 41060,
   "timestampMs": null,
-  "confidence": 0.700858
+  "confidence": 0.700858,
+  "_alinhado": 0.5
  },
  {
   "text": " não",
-  "startMs": 40640,
-  "endMs": 40910,
+  "startMs": 41161,
+  "endMs": 41341,
   "timestampMs": null,
-  "confidence": 0.999996
+  "confidence": 0.999996,
+  "_alinhado": 0.5
  },
  {
   "text": " é",
-  "startMs": 40910,
-  "endMs": 41040,
+  "startMs": 41381,
+  "endMs": 41401,
   "timestampMs": null,
-  "confidence": 0.99999
+  "confidence": 0.99999,
+  "_alinhado": 0.5
  },
  {
   "text": " remédio,",
-  "startMs": 41040,
-  "endMs": 41760,
+  "startMs": 41501,
+  "endMs": 41962,
   "timestampMs": null,
-  "confidence": 0.999514
+  "confidence": 0.999514,
+  "_alinhado": 0.5
  },
  {
   "text": " é",
-  "startMs": 41760,
-  "endMs": 41830,
+  "startMs": 42042,
+  "endMs": 42062,
   "timestampMs": null,
-  "confidence": 0.999981
+  "confidence": 0.999981,
+  "_alinhado": 0.5
  },
  {
   "text": " um",
-  "startMs": 41830,
-  "endMs": 41960,
+  "startMs": 42142,
+  "endMs": 42202,
   "timestampMs": null,
-  "confidence": 0.999985
+  "confidence": 0.999985,
+  "_alinhado": 0.5
  },
  {
   "text": " suplemento",
-  "startMs": 41960,
-  "endMs": 42770,
+  "startMs": 42262,
+  "endMs": 42863,
   "timestampMs": null,
-  "confidence": 0.99999
+  "confidence": 0.99999,
+  "_alinhado": 0.5
  },
  {
   "text": " natural",
-  "startMs": 42770,
-  "endMs": 43090,
+  "startMs": 42923,
+  "endMs": 43344,
   "timestampMs": null,
-  "confidence": 0.999985
+  "confidence": 0.999985,
+  "_alinhado": 0.5
  },
  {
   "text": " e",
-  "startMs": 43090,
-  "endMs": 43150,
+  "startMs": 43684,
+  "endMs": 43704,
   "timestampMs": null,
-  "confidence": 0.754785
+  "confidence": 0.754785,
+  "_alinhado": 0.5
  },
  {
   "text": " como",
-  "startMs": 43150,
-  "endMs": 43420,
+  "startMs": 43804,
+  "endMs": 44065,
   "timestampMs": null,
-  "confidence": 0.999931
+  "confidence": 0.999931,
+  "_alinhado": 0.5
  },
  {
   "text": " você",
-  "startMs": 43420,
-  "endMs": 43760,
+  "startMs": 44105,
+  "endMs": 44345,
   "timestampMs": null,
-  "confidence": 0.999994
+  "confidence": 0.999994,
+  "_alinhado": 0.5
  },
  {
   "text": " vai",
-  "startMs": 43760,
-  "endMs": 43960,
+  "startMs": 44405,
+  "endMs": 44525,
   "timestampMs": null,
-  "confidence": 0.999989
+  "confidence": 0.999989,
+  "_alinhado": 0.44
  },
  {
   "text": " encontrar",
-  "startMs": 43960,
-  "endMs": 44570,
+  "startMs": 44546,
+  "endMs": 44966,
   "timestampMs": null,
-  "confidence": 0.999969
+  "confidence": 0.999969,
+  "_alinhado": 0.5
  },
  {
   "text": " o",
-  "startMs": 44570,
-  "endMs": 44630,
+  "startMs": 44986,
+  "endMs": 45006,
   "timestampMs": null,
-  "confidence": 0.999964
+  "confidence": 0.999964,
+  "_alinhado": 0.46
  },
  {
   "text": " NAC",
-  "startMs": 44630,
-  "endMs": 44870,
+  "startMs": 45026,
+  "endMs": 45247,
   "timestampMs": null,
-  "confidence": 0.999258
+  "confidence": 0.999258,
+  "_alinhado": 0.32
  },
  {
   "text": " original?",
-  "startMs": 44870,
-  "endMs": 45720,
+  "startMs": 45347,
+  "endMs": 45887,
   "timestampMs": null,
-  "confidence": 0.999167
+  "confidence": 0.999167,
+  "_alinhado": 0.49
  },
  {
   "text": " Procura",
-  "startMs": 45720,
-  "endMs": 46250,
+  "startMs": 46248,
+  "endMs": 46649,
   "timestampMs": null,
-  "confidence": 0.998409
+  "confidence": 0.998409,
+  "_alinhado": 0.47
  },
  {
   "text": " o",
-  "startMs": 46250,
-  "endMs": 46320,
+  "startMs": 46689,
+  "endMs": 46709,
   "timestampMs": null,
-  "confidence": 0.999333
+  "confidence": 0.999333,
+  "_alinhado": 0.18
  },
  {
   "text": " NAC",
-  "startMs": 46320,
-  "endMs": 46540,
+  "startMs": 46769,
+  "endMs": 46989,
   "timestampMs": null,
-  "confidence": 0.999905
+  "confidence": 0.999905,
+  "_alinhado": 0.32
  },
  {
   "text": " da",
-  "startMs": 46540,
-  "endMs": 46770,
+  "startMs": 47069,
+  "endMs": 47169,
   "timestampMs": null,
-  "confidence": 0.999697
+  "confidence": 0.999697,
+  "_alinhado": 0.47
  },
  {
   "text": " Always",
-  "startMs": 46770,
-  "endMs": 47140,
+  "startMs": 47270,
+  "endMs": 47490,
   "timestampMs": null,
-  "confidence": 0.981897
+  "confidence": 0.981897,
+  "_alinhado": 0.08
  },
  {
   "text": " Fit",
-  "startMs": 47140,
-  "endMs": 47450,
+  "startMs": 47530,
+  "endMs": 47750,
   "timestampMs": null,
-  "confidence": 0.99959
+  "confidence": 0.99959,
+  "_alinhado": 0.37
  },
  {
   "text": " aqui,",
-  "startMs": 47450,
-  "endMs": 47920,
+  "startMs": 47971,
+  "endMs": 48231,
   "timestampMs": null,
-  "confidence": 0.938315
+  "confidence": 0.938315,
+  "_alinhado": 0.49
  },
  {
   "text": " direto",
-  "startMs": 47920,
-  "endMs": 48280,
+  "startMs": 48351,
+  "endMs": 48732,
   "timestampMs": null,
-  "confidence": 0.999664
+  "confidence": 0.999664,
+  "_alinhado": 0.5
  },
  {
   "text": " no",
-  "startMs": 48280,
-  "endMs": 48430,
+  "startMs": 48772,
+  "endMs": 48832,
   "timestampMs": null,
-  "confidence": 0.999445
+  "confidence": 0.999445,
+  "_alinhado": 0.5
  },
  {
   "text": " link",
-  "startMs": 48430,
-  "endMs": 48730,
+  "startMs": 48892,
+  "endMs": 49032,
   "timestampMs": null,
-  "confidence": 0.999975
+  "confidence": 0.999975,
+  "_alinhado": 0.37
  },
  {
   "text": " abaixo.",
-  "startMs": 48730,
-  "endMs": 49500,
+  "startMs": 49092,
+  "endMs": 49533,
   "timestampMs": null,
-  "confidence": 0.999466
+  "confidence": 0.999466,
+  "_alinhado": 0.5
  },
  {
   "text": " Depois",
-  "startMs": 49570,
-  "endMs": 49900,
+  "startMs": 49873,
+  "endMs": 50174,
   "timestampMs": null,
-  "confidence": 0.875293
+  "confidence": 0.875293,
+  "_alinhado": 0.5
  },
  {
   "text": " que",
-  "startMs": 49900,
-  "endMs": 50070,
+  "startMs": 50194,
+  "endMs": 50254,
   "timestampMs": null,
-  "confidence": 0.999983
+  "confidence": 0.999983,
+  "_alinhado": 0.43
  },
  {
   "text": " eu",
-  "startMs": 50070,
-  "endMs": 50320,
+  "startMs": 50274,
+  "endMs": 50314,
   "timestampMs": null,
-  "confidence": 0.999981
+  "confidence": 0.999981,
+  "_alinhado": 0.01
  },
  {
   "text": " passei",
-  "startMs": 50320,
-  "endMs": 50570,
+  "startMs": 50334,
+  "endMs": 50614,
   "timestampMs": null,
-  "confidence": 0.99983
+  "confidence": 0.99983,
+  "_alinhado": 0.37
  },
  {
   "text": " a",
-  "startMs": 50570,
-  "endMs": 50630,
+  "startMs": 50614,
+  "endMs": 50634,
   "timestampMs": null,
-  "confidence": 0.999952
+  "confidence": 0.999952,
+  "_alinhado": 0.49
  },
  {
   "text": " tomar",
-  "startMs": 50630,
-  "endMs": 50940,
+  "startMs": 50675,
+  "endMs": 50915,
   "timestampMs": null,
-  "confidence": 0.998483
+  "confidence": 0.998483,
+  "_alinhado": 0.49
  },
  {
   "text": " esse",
-  "startMs": 50940,
-  "endMs": 51230,
+  "startMs": 51035,
+  "endMs": 51235,
   "timestampMs": null,
-  "confidence": 0.998784
+  "confidence": 0.998784,
+  "_alinhado": 0.44
  },
  {
   "text": " daqui,",
-  "startMs": 51230,
-  "endMs": 51700,
+  "startMs": 51275,
+  "endMs": 51496,
   "timestampMs": null,
-  "confidence": 0.999756
+  "confidence": 0.999756,
+  "_alinhado": 0.41
  },
  {
   "text": " gente,",
-  "startMs": 51700,
-  "endMs": 52140,
+  "startMs": 51636,
+  "endMs": 51936,
   "timestampMs": null,
-  "confidence": 0.998997
+  "confidence": 0.998997,
+  "_alinhado": 0.5
  },
  {
   "text": " o",
-  "startMs": 52140,
-  "endMs": 52200,
+  "startMs": 51996,
+  "endMs": 52017,
   "timestampMs": null,
-  "confidence": 0.999838
+  "confidence": 0.999838,
+  "_alinhado": 0.49
  },
  {
   "text": " meu",
-  "startMs": 52200,
-  "endMs": 52330,
+  "startMs": 52057,
+  "endMs": 52197,
   "timestampMs": null,
-  "confidence": 0.999987
+  "confidence": 0.999987,
+  "_alinhado": 0.5
  },
  {
   "text": " corpo",
-  "startMs": 52330,
-  "endMs": 52650,
+  "startMs": 52237,
+  "endMs": 52497,
   "timestampMs": null,
-  "confidence": 0.999979
+  "confidence": 0.999979,
+  "_alinhado": 0.5
  },
  {
   "text": " desinflamou,",
-  "startMs": 52650,
-  "endMs": 53460,
+  "startMs": 52557,
+  "endMs": 53579,
   "timestampMs": null,
-  "confidence": 0.993371
+  "confidence": 0.993371,
+  "_alinhado": 0.42
  },
  {
   "text": " melhorou",
-  "startMs": 53460,
-  "endMs": 53950,
+  "startMs": 53919,
+  "endMs": 54260,
   "timestampMs": null,
-  "confidence": 0.999626
+  "confidence": 0.999626,
+  "_alinhado": 0.45
  },
  {
   "text": " muito",
-  "startMs": 53950,
-  "endMs": 54270,
+  "startMs": 54340,
+  "endMs": 54680,
   "timestampMs": null,
-  "confidence": 0.999706
+  "confidence": 0.999706,
+  "_alinhado": 0.48
  },
  {
   "text": " a",
-  "startMs": 54270,
-  "endMs": 54330,
+  "startMs": 54720,
+  "endMs": 54741,
   "timestampMs": null,
-  "confidence": 0.999985
+  "confidence": 0.999985,
+  "_alinhado": 0.5
  },
  {
   "text": " minha",
-  "startMs": 54330,
-  "endMs": 54770,
+  "startMs": 54761,
+  "endMs": 54901,
   "timestampMs": null,
-  "confidence": 0.999971
+  "confidence": 0.999971,
+  "_alinhado": 0.5
  },
  {
   "text": " disposição,",
-  "startMs": 54770,
-  "endMs": 55530,
+  "startMs": 54921,
+  "endMs": 55522,
   "timestampMs": null,
-  "confidence": 0.999556
+  "confidence": 0.999556,
+  "_alinhado": 0.44
  },
  {
   "text": " o",
-  "startMs": 55530,
-  "endMs": 55590,
+  "startMs": 55782,
+  "endMs": 55802,
   "timestampMs": null,
-  "confidence": 0.999964
+  "confidence": 0.999964,
+  "_alinhado": 0.5
  },
  {
   "text": " meu",
-  "startMs": 55590,
-  "endMs": 55780,
+  "startMs": 55842,
+  "endMs": 56002,
   "timestampMs": null,
-  "confidence": 0.99996
+  "confidence": 0.99996,
+  "_alinhado": 0.5
  },
  {
   "text": " sono,",
-  "startMs": 55780,
-  "endMs": 56150,
+  "startMs": 56123,
+  "endMs": 56463,
   "timestampMs": null,
-  "confidence": 0.999266
+  "confidence": 0.999266,
+  "_alinhado": 0.5
  },
  {
   "text": " até",
-  "startMs": 56150,
-  "endMs": 56500,
+  "startMs": 56623,
+  "endMs": 56804,
   "timestampMs": null,
-  "confidence": 0.999985
+  "confidence": 0.999985,
+  "_alinhado": 0.5
  },
  {
   "text": " mesmo",
-  "startMs": 56500,
-  "endMs": 56720,
+  "startMs": 56904,
+  "endMs": 57124,
   "timestampMs": null,
-  "confidence": 0.999977
+  "confidence": 0.999977,
+  "_alinhado": 0.46
  },
  {
   "text": " a",
-  "startMs": 56720,
-  "endMs": 56870,
+  "startMs": 57164,
+  "endMs": 57184,
   "timestampMs": null,
-  "confidence": 0.999998
+  "confidence": 0.999998,
+  "_alinhado": 0.33
  },
  {
   "text": " minha",
-  "startMs": 56870,
-  "endMs": 57100,
+  "startMs": 57184,
+  "endMs": 57324,
   "timestampMs": null,
-  "confidence": 0.999962
+  "confidence": 0.999962,
+  "_alinhado": 0.49
  },
  {
   "text": " respiração.",
-  "startMs": 57100,
-  "endMs": 58300,
+  "startMs": 57424,
+  "endMs": 58286,
   "timestampMs": null,
-  "confidence": 0.999805
+  "confidence": 0.999805,
+  "_alinhado": 0.44
  },
  {
   "text": " Porque",
-  "startMs": 58300,
-  "endMs": 58700,
+  "startMs": 58686,
+  "endMs": 58927,
   "timestampMs": null,
-  "confidence": 0.999268
+  "confidence": 0.999268,
+  "_alinhado": 0.15
  },
  {
   "text": " o",
-  "startMs": 58700,
-  "endMs": 58760,
+  "startMs": 58967,
+  "endMs": 58987,
   "timestampMs": null,
-  "confidence": 0.999752
+  "confidence": 0.999752,
+  "_alinhado": 0.04
  },
  {
   "text": " NAC",
-  "startMs": 58760,
-  "endMs": 59120,
+  "startMs": 59067,
+  "endMs": 59387,
   "timestampMs": null,
-  "confidence": 0.999765
+  "confidence": 0.999765,
+  "_alinhado": 0.11
  },
  {
   "text": " faz",
-  "startMs": 59120,
-  "endMs": 59150,
+  "startMs": 59528,
+  "endMs": 59708,
   "timestampMs": null,
-  "confidence": 0.999274
+  "confidence": 0.999274,
+  "_alinhado": 0.18
  },
  {
   "text": " o",
-  "startMs": 59150,
-  "endMs": 59210,
+  "startMs": 59768,
+  "endMs": 59788,
   "timestampMs": null,
-  "confidence": 0.988342
+  "confidence": 0.988342,
+  "_alinhado": 0.15
  },
  {
   "text": " seu",
-  "startMs": 59210,
-  "endMs": 59410,
+  "startMs": 59848,
+  "endMs": 59968,
   "timestampMs": null,
-  "confidence": 0.999973
+  "confidence": 0.999973,
+  "_alinhado": 0.2
  },
  {
   "text": " corpo",
-  "startMs": 59410,
-  "endMs": 59760,
+  "startMs": 59988,
+  "endMs": 60209,
   "timestampMs": null,
-  "confidence": 0.999924
+  "confidence": 0.999924,
+  "_alinhado": 0.4
  },
  {
   "text": " produzir",
-  "startMs": 59760,
-  "endMs": 60350,
+  "startMs": 60269,
+  "endMs": 60669,
   "timestampMs": null,
-  "confidence": 0.999857
+  "confidence": 0.999857,
+  "_alinhado": 0.48
  },
  {
   "text": " glutationa,",
-  "startMs": 60350,
-  "endMs": 61060,
+  "startMs": 60709,
+  "endMs": 61470,
   "timestampMs": null,
-  "confidence": 0.729185
+  "confidence": 0.729185,
+  "_alinhado": 0.47
  },
  {
   "text": " que",
-  "startMs": 61060,
-  "endMs": 61260,
+  "startMs": 61591,
+  "endMs": 61671,
   "timestampMs": null,
-  "confidence": 0.99995
+  "confidence": 0.99995,
+  "_alinhado": 0.5
  },
  {
   "text": " é",
-  "startMs": 61260,
-  "endMs": 61420,
+  "startMs": 61731,
+  "endMs": 61751,
   "timestampMs": null,
-  "confidence": 0.999998
+  "confidence": 0.999998,
+  "_alinhado": 0.49
  },
  {
   "text": " o",
-  "startMs": 61420,
-  "endMs": 61450,
+  "startMs": 61811,
+  "endMs": 61831,
   "timestampMs": null,
-  "confidence": 0.999992
+  "confidence": 0.999992,
+  "_alinhado": 0.49
  },
  {
   "text": " melhor",
-  "startMs": 61450,
-  "endMs": 61850,
+  "startMs": 61971,
+  "endMs": 62492,
   "timestampMs": null,
-  "confidence": 0.999928
+  "confidence": 0.999928,
+  "_alinhado": 0.49
  },
  {
   "text": " antioxidante",
-  "startMs": 61850,
-  "endMs": 62660,
+  "startMs": 62572,
+  "endMs": 63193,
   "timestampMs": null,
-  "confidence": 0.999786
+  "confidence": 0.999786,
+  "_alinhado": 0.46
  },
  {
   "text": " que",
-  "startMs": 62660,
-  "endMs": 62860,
+  "startMs": 63213,
+  "endMs": 63293,
   "timestampMs": null,
-  "confidence": 1
+  "confidence": 1,
+  "_alinhado": 0.47
  },
  {
   "text": " a",
-  "startMs": 62860,
-  "endMs": 62920,
+  "startMs": 63313,
+  "endMs": 63333,
   "timestampMs": null,
-  "confidence": 0.999996
+  "confidence": 0.999996,
+  "_alinhado": 0.5
  },
  {
   "text": " gente",
-  "startMs": 62920,
-  "endMs": 63260,
+  "startMs": 63353,
+  "endMs": 63553,
   "timestampMs": null,
-  "confidence": 0.999994
+  "confidence": 0.999994,
+  "_alinhado": 0.49
  },
  {
   "text": " tem.",
-  "startMs": 63260,
-  "endMs": 63780,
+  "startMs": 63594,
+  "endMs": 63754,
   "timestampMs": null,
-  "confidence": 0.999985
+  "confidence": 0.999985,
+  "_alinhado": 0.5
  },
  {
   "text": " E",
-  "startMs": 63780,
-  "endMs": 63840,
+  "startMs": 64074,
+  "endMs": 64094,
   "timestampMs": null,
-  "confidence": 0.996867
+  "confidence": 0.996867,
+  "_alinhado": 0.49
  },
  {
   "text": " ele",
-  "startMs": 63840,
-  "endMs": 64150,
+  "startMs": 64154,
+  "endMs": 64255,
   "timestampMs": null,
-  "confidence": 0.99999
+  "confidence": 0.99999,
+  "_alinhado": 0.5
  },
  {
   "text": " é",
-  "startMs": 64150,
-  "endMs": 64250,
+  "startMs": 64315,
+  "endMs": 64335,
   "timestampMs": null,
-  "confidence": 0.999998
+  "confidence": 0.999998,
+  "_alinhado": 0.5
  },
  {
   "text": " famoso",
-  "startMs": 64250,
-  "endMs": 64600,
+  "startMs": 64375,
+  "endMs": 64855,
   "timestampMs": null,
-  "confidence": 0.999987
+  "confidence": 0.999987,
+  "_alinhado": 0.5
  },
  {
   "text": " por",
-  "startMs": 64600,
-  "endMs": 64720,
+  "startMs": 64895,
+  "endMs": 64996,
   "timestampMs": null,
-  "confidence": 0.999977
+  "confidence": 0.999977,
+  "_alinhado": 0.49
  },
  {
   "text": " limpar",
-  "startMs": 64720,
-  "endMs": 65100,
+  "startMs": 65056,
+  "endMs": 65496,
   "timestampMs": null,
-  "confidence": 0.998361
+  "confidence": 0.998361,
+  "_alinhado": 0.41
  },
  {
   "text": " o",
-  "startMs": 65100,
-  "endMs": 65160,
+  "startMs": 65536,
+  "endMs": 65556,
   "timestampMs": null,
-  "confidence": 0.99999
+  "confidence": 0.99999,
+  "_alinhado": 0.49
  },
  {
   "text": " sistema",
-  "startMs": 65160,
-  "endMs": 65610,
+  "startMs": 65617,
+  "endMs": 65937,
   "timestampMs": null,
-  "confidence": 0.999992
+  "confidence": 0.999992,
+  "_alinhado": 0.5
  },
  {
   "text": " respiratório.",
-  "startMs": 65610,
-  "endMs": 66680,
+  "startMs": 66017,
+  "endMs": 66738,
   "timestampMs": null,
-  "confidence": 0.999969
+  "confidence": 0.999969,
+  "_alinhado": 0.5
  },
  {
   "text": " Aquele",
-  "startMs": 66680,
-  "endMs": 67120,
+  "startMs": 66979,
+  "endMs": 67239,
   "timestampMs": null,
-  "confidence": 0.988951
+  "confidence": 0.988951,
+  "_alinhado": 0.49
  },
  {
   "text": " catarro,",
-  "startMs": 67120,
-  "endMs": 67730,
+  "startMs": 67299,
+  "endMs": 67860,
   "timestampMs": null,
-  "confidence": 0.999552
+  "confidence": 0.999552,
+  "_alinhado": 0.47
  },
  {
   "text": " aquela",
-  "startMs": 67730,
-  "endMs": 68160,
+  "startMs": 67900,
+  "endMs": 68140,
   "timestampMs": null,
-  "confidence": 0.999682
+  "confidence": 0.999682,
+  "_alinhado": 0.5
  },
  {
   "text": " sinusite,",
-  "startMs": 68160,
-  "endMs": 68880,
+  "startMs": 68200,
+  "endMs": 68821,
   "timestampMs": null,
-  "confidence": 0.997674
+  "confidence": 0.997674,
+  "_alinhado": 0.36
  },
  {
   "text": " aquela",
-  "startMs": 68880,
-  "endMs": 69380,
+  "startMs": 68861,
+  "endMs": 69062,
   "timestampMs": null,
-  "confidence": 0.99991
+  "confidence": 0.99991,
+  "_alinhado": 0.5
  },
  {
   "text": " bronquite,",
-  "startMs": 69380,
-  "endMs": 70070,
+  "startMs": 69142,
+  "endMs": 69883,
   "timestampMs": null,
-  "confidence": 0.999542
+  "confidence": 0.999542,
+  "_alinhado": 0.49
  },
  {
   "text": " aquela",
-  "startMs": 70070,
-  "endMs": 70530,
+  "startMs": 70183,
+  "endMs": 70444,
   "timestampMs": null,
-  "confidence": 0.999933
+  "confidence": 0.999933,
+  "_alinhado": 0.48
  },
  {
   "text": " respiração",
-  "startMs": 70530,
-  "endMs": 71330,
+  "startMs": 70544,
+  "endMs": 71265,
   "timestampMs": null,
-  "confidence": 0.999735
+  "confidence": 0.999735,
+  "_alinhado": 0.43
  },
  {
   "text": " pesada,",
-  "startMs": 71330,
-  "endMs": 71950,
+  "startMs": 71305,
+  "endMs": 71866,
   "timestampMs": null,
-  "confidence": 0.999903
+  "confidence": 0.999903,
+  "_alinhado": 0.49
  },
  {
   "text": " ixi,",
-  "startMs": 71950,
-  "endMs": 72240,
+  "startMs": 72126,
+  "endMs": 72587,
   "timestampMs": null,
-  "confidence": 0.799735
+  "confidence": 0.799735,
+  "_alinhado": 0.17
  },
  {
   "text": " vai",
-  "startMs": 72240,
-  "endMs": 72450,
+  "startMs": 72607,
+  "endMs": 72727,
   "timestampMs": null,
-  "confidence": 0.999054
+  "confidence": 0.999054,
+  "_alinhado": 0.28
  },
  {
   "text": " embora.",
-  "startMs": 72450,
-  "endMs": 73220,
+  "startMs": 72747,
+  "endMs": 73288,
   "timestampMs": null,
-  "confidence": 0.999971
+  "confidence": 0.999971,
+  "_alinhado": 0.43
  },
  {
   "text": " A",
-  "startMs": 73240,
-  "endMs": 73280,
+  "startMs": 73628,
+  "endMs": 73648,
   "timestampMs": null,
-  "confidence": 0.82577
+  "confidence": 0.82577,
+  "_alinhado": 0.49
  },
  {
   "text": " fórmula",
-  "startMs": 73280,
-  "endMs": 74030,
+  "startMs": 73769,
+  "endMs": 74149,
   "timestampMs": null,
-  "confidence": 0.971677
+  "confidence": 0.971677,
+  "_alinhado": 0.5
  },
  {
   "text": " ainda",
-  "startMs": 74030,
-  "endMs": 74050,
+  "startMs": 74189,
+  "endMs": 74349,
   "timestampMs": null,
-  "confidence": 0.999529
+  "confidence": 0.999529,
+  "_alinhado": 0.49
  },
  {
   "text": " tem",
-  "startMs": 74050,
-  "endMs": 74270,
+  "startMs": 74409,
+  "endMs": 74530,
   "timestampMs": null,
-  "confidence": 0.999935
+  "confidence": 0.999935,
+  "_alinhado": 0.49
  },
  {
   "text": " selênio,",
-  "startMs": 74270,
-  "endMs": 74820,
+  "startMs": 74590,
+  "endMs": 75030,
   "timestampMs": null,
-  "confidence": 0.990458
+  "confidence": 0.990458,
+  "_alinhado": 0.4
  },
  {
   "text": " tá?",
-  "startMs": 74820,
-  "endMs": 75270,
+  "startMs": 75090,
+  "endMs": 75191,
   "timestampMs": null,
-  "confidence": 0.98801
+  "confidence": 0.98801,
+  "_alinhado": 0.48
  },
  {
   "text": " Que",
-  "startMs": 75270,
-  "endMs": 75420,
+  "startMs": 75311,
+  "endMs": 75411,
   "timestampMs": null,
-  "confidence": 0.518831
+  "confidence": 0.518831,
+  "_alinhado": 0.49
  },
  {
   "text": " segundo",
-  "startMs": 75420,
-  "endMs": 75920,
+  "startMs": 75551,
+  "endMs": 76032,
   "timestampMs": null,
-  "confidence": 0.60374
+  "confidence": 0.60374,
+  "_alinhado": 0.48
  },
  {
   "text": " a",
-  "startMs": 75920,
-  "endMs": 75960,
+  "startMs": 76072,
+  "endMs": 76092,
   "timestampMs": null,
-  "confidence": 0.997841
+  "confidence": 0.997841,
+  "_alinhado": 0.05
  },
  {
   "text": " Anvisa,",
-  "startMs": 75960,
-  "endMs": 76490,
+  "startMs": 76112,
+  "endMs": 76653,
   "timestampMs": null,
-  "confidence": 0.99271
+  "confidence": 0.99271,
+  "_alinhado": 0.41
  },
  {
   "text": " ajuda",
-  "startMs": 76490,
-  "endMs": 76860,
+  "startMs": 77033,
+  "endMs": 77414,
   "timestampMs": null,
-  "confidence": 0.999748
+  "confidence": 0.999748,
+  "_alinhado": 0.49
  },
  {
   "text": " a",
-  "startMs": 76860,
-  "endMs": 76910,
+  "startMs": 77454,
+  "endMs": 77474,
   "timestampMs": null,
-  "confidence": 0.999666
+  "confidence": 0.999666,
+  "_alinhado": 0.38
  },
  {
   "text": " proteger",
-  "startMs": 76910,
-  "endMs": 77480,
+  "startMs": 77514,
+  "endMs": 78115,
   "timestampMs": null,
-  "confidence": 0.999866
+  "confidence": 0.999866,
+  "_alinhado": 0.48
  },
  {
   "text": " as",
-  "startMs": 77480,
-  "endMs": 77600,
+  "startMs": 78175,
+  "endMs": 78275,
   "timestampMs": null,
-  "confidence": 0.999935
+  "confidence": 0.999935,
+  "_alinhado": 0.5
  },
  {
   "text": " células",
-  "startMs": 77600,
-  "endMs": 78180,
+  "startMs": 78375,
+  "endMs": 78756,
   "timestampMs": null,
-  "confidence": 0.999981
+  "confidence": 0.999981,
+  "_alinhado": 0.5
  },
  {
   "text": " contra",
-  "startMs": 78180,
-  "endMs": 78560,
+  "startMs": 78836,
+  "endMs": 79056,
   "timestampMs": null,
-  "confidence": 0.999662
+  "confidence": 0.999662,
+  "_alinhado": 0.5
  },
  {
   "text": " os",
-  "startMs": 78560,
-  "endMs": 78700,
+  "startMs": 79096,
+  "endMs": 79136,
   "timestampMs": null,
-  "confidence": 0.999973
+  "confidence": 0.999973,
+  "_alinhado": 0.5
  },
  {
   "text": " radicais",
-  "startMs": 78700,
-  "endMs": 79240,
+  "startMs": 79176,
+  "endMs": 79637,
   "timestampMs": null,
-  "confidence": 0.998329
+  "confidence": 0.998329,
+  "_alinhado": 0.5
  },
  {
   "text": " livres.",
-  "startMs": 79240,
-  "endMs": 79960,
+  "startMs": 79697,
+  "endMs": 80038,
   "timestampMs": null,
-  "confidence": 0.999811
+  "confidence": 0.999811,
+  "_alinhado": 0.49
  },
  {
   "text": " E",
-  "startMs": 79960,
-  "endMs": 80040,
+  "startMs": 80338,
+  "endMs": 80358,
   "timestampMs": null,
-  "confidence": 0.999992
+  "confidence": 0.999992,
+  "_alinhado": 0.5
  },
  {
   "text": " ainda",
-  "startMs": 80040,
-  "endMs": 80360,
+  "startMs": 80418,
+  "endMs": 80659,
   "timestampMs": null,
-  "confidence": 0.999973
+  "confidence": 0.999973,
+  "_alinhado": 0.5
  },
  {
   "text": " apoia",
-  "startMs": 80360,
-  "endMs": 80730,
+  "startMs": 80719,
+  "endMs": 81099,
   "timestampMs": null,
-  "confidence": 0.999098
+  "confidence": 0.999098,
+  "_alinhado": 0.46
  },
  {
   "text": " a",
-  "startMs": 80730,
-  "endMs": 80780,
+  "startMs": 81199,
+  "endMs": 81219,
   "timestampMs": null,
-  "confidence": 0.999992
+  "confidence": 0.999992,
+  "_alinhado": 0.5
  },
  {
   "text": " manutenção",
-  "startMs": 80780,
-  "endMs": 81560,
+  "startMs": 81300,
+  "endMs": 81880,
   "timestampMs": null,
-  "confidence": 0.999981
+  "confidence": 0.999981,
+  "_alinhado": 0.44
  },
  {
   "text": " do",
-  "startMs": 81560,
-  "endMs": 81690,
+  "startMs": 81900,
+  "endMs": 81961,
   "timestampMs": null,
-  "confidence": 0.999979
+  "confidence": 0.999979,
+  "_alinhado": 0.5
  },
  {
   "text": " sistema",
-  "startMs": 81690,
-  "endMs": 82130,
+  "startMs": 82021,
+  "endMs": 82321,
   "timestampMs": null,
-  "confidence": 0.999971
+  "confidence": 0.999971,
+  "_alinhado": 0.47
  },
  {
   "text": " imune.",
-  "startMs": 82130,
-  "endMs": 82680,
+  "startMs": 82361,
+  "endMs": 82702,
   "timestampMs": null,
-  "confidence": 0.999634
+  "confidence": 0.999634,
+  "_alinhado": 0.31
  },
  {
   "text": " E",
-  "startMs": 82680,
-  "endMs": 82740,
+  "startMs": 83122,
+  "endMs": 83142,
   "timestampMs": null,
-  "confidence": 0.999992
+  "confidence": 0.999992,
+  "_alinhado": 0.5
  },
  {
   "text": " nesse",
-  "startMs": 82740,
-  "endMs": 83080,
+  "startMs": 83222,
+  "endMs": 83483,
   "timestampMs": null,
-  "confidence": 0.999922
+  "confidence": 0.999922,
+  "_alinhado": 0.49
  },
  {
   "text": " link",
-  "startMs": 83080,
-  "endMs": 83500,
+  "startMs": 83523,
+  "endMs": 83683,
   "timestampMs": null,
-  "confidence": 0.999973
+  "confidence": 0.999973,
+  "_alinhado": 0.37
  },
  {
   "text": " aqui",
-  "startMs": 83500,
-  "endMs": 83520,
+  "startMs": 83723,
+  "endMs": 83843,
   "timestampMs": null,
-  "confidence": 0.99894
+  "confidence": 0.99894,
+  "_alinhado": 0.37
  },
  {
   "text": " abaixo,",
-  "startMs": 83520,
-  "endMs": 84000,
+  "startMs": 83903,
+  "endMs": 84264,
   "timestampMs": null,
-  "confidence": 0.99818
+  "confidence": 0.99818,
+  "_alinhado": 0.26
  },
  {
   "text": " tá?",
-  "startMs": 84000,
-  "endMs": 84410,
+  "startMs": 84284,
+  "endMs": 84384,
   "timestampMs": null,
-  "confidence": 0.998807
+  "confidence": 0.998807,
+  "_alinhado": 0.5
  },
  {
   "text": " O",
-  "startMs": 84410,
-  "endMs": 84480,
+  "startMs": 84745,
+  "endMs": 84765,
   "timestampMs": null,
-  "confidence": 0.847015
+  "confidence": 0.847015,
+  "_alinhado": 0.5
  },
  {
   "text": " preço",
-  "startMs": 84480,
-  "endMs": 84980,
+  "startMs": 84865,
+  "endMs": 85185,
   "timestampMs": null,
-  "confidence": 0.999952
+  "confidence": 0.999952,
+  "_alinhado": 0.4
  },
  {
   "text": " tá",
-  "startMs": 84980,
-  "endMs": 85230,
+  "startMs": 85245,
+  "endMs": 85326,
   "timestampMs": null,
-  "confidence": 0.999249
+  "confidence": 0.999249,
+  "_alinhado": 0.5
  },
  {
   "text": " excelente.",
-  "startMs": 85230,
-  "endMs": 86260,
+  "startMs": 85586,
+  "endMs": 86307,
   "timestampMs": null,
-  "confidence": 0.999895
+  "confidence": 0.999895,
+  "_alinhado": 0.49
  },
  {
   "text": " Uma",
-  "startMs": 86260,
-  "endMs": 86430,
+  "startMs": 86347,
+  "endMs": 86467,
   "timestampMs": null,
-  "confidence": 0.999758
+  "confidence": 0.999758,
+  "_alinhado": 0.5
  },
  {
   "text": " cápsula",
-  "startMs": 86430,
-  "endMs": 86990,
+  "startMs": 86567,
+  "endMs": 87028,
   "timestampMs": null,
-  "confidence": 0.997628
+  "confidence": 0.997628,
+  "_alinhado": 0.49
  },
  {
   "text": " ao",
-  "startMs": 86990,
-  "endMs": 87080,
+  "startMs": 87068,
+  "endMs": 87128,
   "timestampMs": null,
-  "confidence": 0.999493
+  "confidence": 0.999493,
+  "_alinhado": 0.43
  },
  {
   "text": " dia,",
-  "startMs": 87080,
-  "endMs": 87310,
+  "startMs": 87188,
+  "endMs": 87369,
   "timestampMs": null,
-  "confidence": 0.999975
+  "confidence": 0.999975,
+  "_alinhado": 0.5
  },
  {
   "text": " depois",
-  "startMs": 87310,
-  "endMs": 87610,
+  "startMs": 87429,
+  "endMs": 87729,
   "timestampMs": null,
-  "confidence": 0.999933
+  "confidence": 0.999933,
+  "_alinhado": 0.5
  },
  {
   "text": " da",
-  "startMs": 87610,
-  "endMs": 87710,
+  "startMs": 87769,
+  "endMs": 87829,
   "timestampMs": null,
-  "confidence": 0.999973
+  "confidence": 0.999973,
+  "_alinhado": 0.5
  },
  {
   "text": " sua",
-  "startMs": 87710,
-  "endMs": 87990,
+  "startMs": 87909,
+  "endMs": 88029,
   "timestampMs": null,
-  "confidence": 0.99999
+  "confidence": 0.99999,
+  "_alinhado": 0.5
  },
  {
   "text": " refeição",
-  "startMs": 87990,
-  "endMs": 88460,
+  "startMs": 88070,
+  "endMs": 88490,
   "timestampMs": null,
-  "confidence": 0.998845
+  "confidence": 0.998845,
+  "_alinhado": 0.44
  },
  {
   "text": " principal,",
-  "startMs": 88460,
-  "endMs": 89070,
+  "startMs": 88530,
+  "endMs": 89011,
   "timestampMs": null,
-  "confidence": 0.999821
+  "confidence": 0.999821,
+  "_alinhado": 0.5
  },
  {
   "text": " já",
-  "startMs": 89070,
-  "endMs": 89240,
+  "startMs": 89271,
+  "endMs": 89351,
   "timestampMs": null,
-  "confidence": 0.999964
+  "confidence": 0.999964,
+  "_alinhado": 0.5
  },
  {
   "text": " vai",
-  "startMs": 89240,
-  "endMs": 89410,
+  "startMs": 89412,
+  "endMs": 89552,
   "timestampMs": null,
-  "confidence": 0.999994
+  "confidence": 0.999994,
+  "_alinhado": 0.5
  },
  {
   "text": " dar",
-  "startMs": 89410,
-  "endMs": 89580,
+  "startMs": 89572,
+  "endMs": 89672,
   "timestampMs": null,
-  "confidence": 0.999969
+  "confidence": 0.999969,
+  "_alinhado": 0.39
  },
  {
   "text": " um",
-  "startMs": 89580,
-  "endMs": 89690,
+  "startMs": 89692,
+  "endMs": 89752,
   "timestampMs": null,
-  "confidence": 0.999989
+  "confidence": 0.999989,
+  "_alinhado": 0.5
  },
  {
   "text": " efeito",
-  "startMs": 89690,
-  "endMs": 90020,
+  "startMs": 89772,
+  "endMs": 90093,
   "timestampMs": null,
-  "confidence": 0.999971
+  "confidence": 0.999971,
+  "_alinhado": 0.5
  },
  {
   "text": " muito",
-  "startMs": 90020,
-  "endMs": 90300,
+  "startMs": 90173,
+  "endMs": 90493,
   "timestampMs": null,
-  "confidence": 0.999979
+  "confidence": 0.999979,
+  "_alinhado": 0.5
  },
  {
   "text": " mais",
-  "startMs": 90300,
-  "endMs": 90520,
+  "startMs": 90533,
+  "endMs": 90753,
   "timestampMs": null,
-  "confidence": 0.999968
+  "confidence": 0.999968,
+  "_alinhado": 0.5
  },
  {
   "text": " duradouro.",
-  "startMs": 90520,
-  "endMs": 91280,
+  "startMs": 90794,
+  "endMs": 91294,
   "timestampMs": null,
-  "confidence": 0.999918
+  "confidence": 0.999918,
+  "_alinhado": 0.46
  },
  {
   "text": " Você",
-  "startMs": 91280,
-  "endMs": 91670,
+  "startMs": 91595,
+  "endMs": 91815,
   "timestampMs": null,
-  "confidence": 0.999924
+  "confidence": 0.999924,
+  "_alinhado": 0.5
  },
  {
   "text": " vai",
-  "startMs": 91670,
-  "endMs": 91720,
+  "startMs": 91875,
+  "endMs": 91995,
   "timestampMs": null,
-  "confidence": 0.999996
+  "confidence": 0.999996,
+  "_alinhado": 0.5
  },
  {
   "text": " se",
-  "startMs": 91720,
-  "endMs": 92100,
+  "startMs": 92035,
+  "endMs": 92115,
   "timestampMs": null,
-  "confidence": 0.999962
+  "confidence": 0.999962,
+  "_alinhado": 0.5
  },
  {
   "text": " sentir",
-  "startMs": 92100,
-  "endMs": 92120,
+  "startMs": 92156,
+  "endMs": 92416,
   "timestampMs": null,
-  "confidence": 0.999952
+  "confidence": 0.999952,
+  "_alinhado": 0.48
  },
  {
   "text": " muito",
-  "startMs": 92120,
-  "endMs": 92380,
+  "startMs": 92436,
+  "endMs": 92596,
   "timestampMs": null,
-  "confidence": 0.999987
+  "confidence": 0.999987,
+  "_alinhado": 0.5
  },
  {
   "text": " melhor",
-  "startMs": 92380,
-  "endMs": 92690,
+  "startMs": 92636,
+  "endMs": 92917,
   "timestampMs": null,
-  "confidence": 0.999979
+  "confidence": 0.999979,
+  "_alinhado": 0.49
  },
  {
   "text": " mesmo,",
-  "startMs": 92690,
-  "endMs": 93060,
+  "startMs": 92977,
+  "endMs": 93277,
   "timestampMs": null,
-  "confidence": 0.999998
+  "confidence": 0.999998,
+  "_alinhado": 0.5
  },
  {
   "text": " tá?",
-  "startMs": 93060,
-  "endMs": 93420,
+  "startMs": 93317,
+  "endMs": 93417,
   "timestampMs": null,
-  "confidence": 0.999985
+  "confidence": 0.999985,
+  "_alinhado": 0.5
  },
  {
   "text": " Aproveita",
-  "startMs": 93420,
-  "endMs": 94240,
+  "startMs": 93798,
+  "endMs": 94399,
   "timestampMs": null,
-  "confidence": 0.999771
+  "confidence": 0.999771,
+  "_alinhado": 0.5
  },
  {
   "text": " porque",
-  "startMs": 94240,
-  "endMs": 94470,
+  "startMs": 94439,
+  "endMs": 94659,
   "timestampMs": null,
-  "confidence": 0.760521
+  "confidence": 0.760521,
+  "_alinhado": 0.5
  },
  {
   "text": " é",
-  "startMs": 94470,
-  "endMs": 94520,
+  "startMs": 94779,
+  "endMs": 94799,
   "timestampMs": null,
-  "confidence": 0.999987
+  "confidence": 0.999987,
+  "_alinhado": 0.5
  },
  {
   "text": " oferta",
-  "startMs": 94520,
-  "endMs": 94910,
+  "startMs": 94900,
+  "endMs": 95260,
   "timestampMs": null,
-  "confidence": 0.863677
+  "confidence": 0.863677,
+  "_alinhado": 0.5
  },
  {
   "text": " relâmpago",
-  "startMs": 94910,
-  "endMs": 95590,
+  "startMs": 95320,
+  "endMs": 95921,
   "timestampMs": null,
-  "confidence": 0.981162
+  "confidence": 0.981162,
+  "_alinhado": 0.5
  },
  {
   "text": " que",
-  "startMs": 95590,
-  "endMs": 95740,
+  "startMs": 95961,
+  "endMs": 96061,
   "timestampMs": null,
-  "confidence": 0.819033
+  "confidence": 0.819033,
+  "_alinhado": 0.5
  },
  {
   "text": " pode",
-  "startMs": 95740,
-  "endMs": 96120,
+  "startMs": 96121,
+  "endMs": 96322,
   "timestampMs": null,
-  "confidence": 0.999975
+  "confidence": 0.999975,
+  "_alinhado": 0.5
  },
  {
   "text": " acabar",
-  "startMs": 96120,
-  "endMs": 96390,
+  "startMs": 96362,
+  "endMs": 96662,
   "timestampMs": null,
-  "confidence": 0.999969
+  "confidence": 0.999969,
+  "_alinhado": 0.49
  },
  {
   "text": " a",
-  "startMs": 96390,
-  "endMs": 96450,
+  "startMs": 96782,
+  "endMs": 96802,
   "timestampMs": null,
-  "confidence": 0.999941
+  "confidence": 0.999941,
+  "_alinhado": 0.5
  },
  {
   "text": " qualquer",
-  "startMs": 96450,
-  "endMs": 96970,
+  "startMs": 96903,
+  "endMs": 97263,
   "timestampMs": null,
-  "confidence": 0.999912
+  "confidence": 0.999912,
+  "_alinhado": 0.5
  },
  {
   "text": " momento.",
-  "startMs": 96970,
-  "endMs": 97720,
+  "startMs": 97303,
+  "endMs": 97804,
   "timestampMs": null,
-  "confidence": 0.999956
+  "confidence": 0.999956,
+  "_alinhado": 0.5
  }
 ]

@@ -9,7 +9,8 @@
   "piii: tom de 1 kHz gerado (public/projetos/le-1612-ad01/piii.wav, 0,80 s) no lugar de 'perigoso' medida pela energia (fim de 'é' 6,14; oclusão do /p/ 6,18-6,22; /s/ 6,70-6,76; 'o' até 6,92); manter [6,60, 7,00] para o corte de pausas (silencios.json começava em 6,65) não encurtar o trecho bipado.",
   "Roupa: alça no gancho e blazer preto na parte do especialista (o roteiro pedia jaleco ou blusa branca/clara social, andando como story): material gravado, não é coisa de edição.",
   "semGrafia: a correção automática de grafia pela copy trocaria 'muita atenção' (falado) por 'muito a atenção'; legenda segue a fala (regra 16/12).",
-  "Sem música: suplemento (roteiro de suplementos) e regra 13 (nunca música nas criadoras)."
+  "Sem música: suplemento (roteiro de suplementos) e regra 13 (nunca música nas criadoras).",
+  "Bordas dos cortes de pausa medidas (out/le-1612-ad01-bordas.py, regras 12/12 e 14/12: corrida contínua de vozeado 80-400 Hz ou /s/ >4,5 kHz a partir da borda, blocos de 10 ms): manter nos 25 pontos em que o corte comia fim de palavra fraco ('assim', 'vitamina', 'gente.' em 122,75) ou /s/ de início ('sai' em 103,6) e nos cortes curtos que caíam dentro de fala contínua."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
@@ -17,10 +18,116 @@
  "headline": null,
  "cortar": [],
  "manter": [
-  [6.6, 7.0]
+  [
+   6.6,
+   7.0
+  ],
+  [
+   22.06,
+   22.2
+  ],
+  [
+   27.1,
+   27.3
+  ],
+  [
+   28.26,
+   28.35
+  ],
+  [
+   47.67,
+   47.87
+  ],
+  [
+   49.7,
+   49.86
+  ],
+  [
+   59.76,
+   59.89
+  ],
+  [
+   62.86,
+   63.05
+  ],
+  [
+   67.53,
+   67.66
+  ],
+  [
+   77.06,
+   77.16
+  ],
+  [
+   80.93,
+   81.05
+  ],
+  [
+   87.99,
+   88.09
+  ],
+  [
+   94.4,
+   94.48
+  ],
+  [
+   103.58,
+   103.76
+  ],
+  [
+   122.73,
+   123.02
+  ],
+  [
+   126.7,
+   126.83
+  ],
+  [
+   127.06,
+   127.18
+  ],
+  [
+   130.26,
+   130.36
+  ],
+  [
+   131.5,
+   131.63
+  ],
+  [
+   134.73,
+   134.84
+  ],
+  [
+   139.43,
+   139.55
+  ],
+  [
+   153.06,
+   153.16
+  ],
+  [
+   157.03,
+   157.15
+  ],
+  [
+   157.23,
+   157.35
+  ],
+  [
+   159.34,
+   159.45
+  ],
+  [
+   162.26,
+   162.42
+  ]
  ],
  "mudosBruto": [
-  [6.16, 6.95]
+  [
+   6.16,
+   6.95
+  ]
  ],
  "sons": [
   {
