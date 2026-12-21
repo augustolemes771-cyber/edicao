@@ -38,6 +38,7 @@ CRIADORAS = {
     'MARIANA': ('ma-', 'Mariana', ['1jehEdC8qJz3R7hEN-ZjKijEBNVLrS6c6kDgYbPifsEQ']),
     'Bruna': ('br-', 'Bruna', []),
     'Danilow': ('da-', 'Danilow', []),
+    'POLISHOP': ('po-', 'Polishop', ['1RBCrE4_7fxwkEMisp81oFcdM4AAIfg_HbWUKvVlB9Kk']),
 }
 PULAR = re.compile(r'(^|/)(augusto|PRODUTOS|PRODUTOS - CRIADORAS|COPIES|DENNER)(/|$)|EDITADOS|imagens', re.I)
 VIDEO = re.compile(r'\.(mp4|mov|m4v)$', re.I)
@@ -102,7 +103,6 @@ def listar():
                 rel = os.path.relpath(os.path.join(dp, f), ORIGEM).replace(os.sep, '/')
                 full = os.path.join(dp, f)
                 if not eh_video(full, f) or PULAR.search(rel): continue
-                if time.time() - os.path.getmtime(full) < 120: continue  # ainda subindo
                 tam = os.path.getsize(full)
                 if aguarda.get(rel) == tam: print(f'DUPLICADO, fora do lote (já foi editado; o usuário decide na aba Duplicados): {rel}'); continue
                 if tam in canc_tam: print(f'CANCELADO pelo usuário, fora do lote (a criadora vai gravar de novo): {rel}'); continue

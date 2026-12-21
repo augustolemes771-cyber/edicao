@@ -1,0 +1,107 @@
+{
+ "projeto": "v1612-ad03",
+ "fonteQ": "public/projetos/v1612-ad03/bruto.mov",
+ "fonteR": "public/projetos/v1612-ad03/bruto.mov",
+ "mascara": "public/projetos/mk-v1612-ad03/mascara.mp4",
+ "pares": [
+  {
+   "q": [
+    1.0,
+    7.78
+   ],
+   "falaQ": [
+    1.1,
+    7.62
+   ],
+   "pergunta": "Eu passo máscara, ampola, shampoo antiqueda... E o meu cabelo continua caindo no ralo do banho do mesmo jeito...",
+   "r": [
+    14.23,
+    20.4
+   ],
+   "falaR": [
+    14.43,
+    20.25
+   ],
+   "resposta": "Eu via o meu cabelo indo pro ralo. Literalmente caíam tufos da minha cabeça na hora do banho.",
+   "idleR": [
+    [
+     7.78,
+     14.23
+    ]
+   ],
+   "idleQ": [
+    [
+     7.78,
+     14.28
+    ]
+   ]
+  },
+  {
+   "q": [
+    26.3,
+    29.85
+   ],
+   "falaQ": [
+    26.4,
+    29.7
+   ],
+   "pergunta": "meus fios estão fracos quebradiços, sem vida",
+   "r": [
+    41.42,
+    42.77
+   ],
+   "falaR": [
+    41.62,
+    42.62
+   ],
+   "resposta": "Toma biotina.",
+   "idleR": [
+    [
+     29.85,
+     41.42
+    ]
+   ],
+   "idleQ": [
+    [
+     29.85,
+     41.48
+    ]
+   ]
+  },
+  {
+   "q": [
+    55.93,
+    58.33
+   ],
+   "falaQ": [
+    56.03,
+    58.18
+   ],
+   "pergunta": "Toma B12-metilcobalamina.",
+   "r": [
+    71.1,
+    72.43
+   ],
+   "falaR": [
+    71.3,
+    72.28
+   ],
+   "resposta": "Toma zinco.",
+   "idleR": [
+    [
+     58.33,
+     71.1
+    ]
+   ],
+   "idleQ": [
+    [
+     58.33,
+     71.15
+    ]
+   ]
+  }
+ ],
+ "resto": 72.43,
+ "_nota": "RASCUNHO do duplas-medir.py: confira cada fala com a copy (pergunta/resposta = TEXTO DA COPY), o lado (x por par), se ela fica no lugar e calada nas esperas (folha/--stills), \"resto\"/\"restoFonte\"/\"restoTrechos\" e, se a mão passa por cima de quem responde, \"mascaraR\". Depois: duplas-lado.py <config> --checar e --mascaras.",
+ "_avisos": []
+}

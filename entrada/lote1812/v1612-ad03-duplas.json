@@ -1,0 +1,23 @@
+{
+ "projeto": "v1612-ad03",
+ "fonteQ": "public/projetos/v1612-ad03/orig.mov",
+ "fonteR": "public/projetos/v1612-ad03/orig.mov",
+ "mascara": "public/projetos/mk-v1612-ad03/mascara.mp4",
+ "mascaraR": "public/projetos/mk-v1612-ad03r/mascara.mp4",
+ "recorte": {"espelhar": false, "x": 0, "y": 0, "escala": 1.0},
+ "fundo": {"escala": 1.1, "x": 0, "y": 0},
+ "saiEntra": {"dur": 0.35, "lado": "esquerda"},
+ "pares": [
+  {"q": [1.0, 7.78], "falaQ": [1.1, 7.62], "pergunta": "Eu passo máscara, ampola, shampoo antiqueda e o meu cabelo continua caindo no ralo do banho do mesmo jeito.",
+   "r": [41.42, 42.77], "falaR": [41.62, 42.62], "resposta": "Toma biotina.",
+   "idleR": [[35.3, 41.42]], "idleQ": [[7.78, 10.0]]},
+  {"q": [14.28, 20.4], "falaQ": [14.43, 20.25], "pergunta": "Eu via o meu cabelo indo pro ralo. Literalmente caíam tufos da minha cabeça na hora do banho.",
+   "r": [55.7, 58.4], "falaR": [55.9, 58.2], "resposta": "Toma B12 metilcobalamina.",
+   "idleR": [[49.5, 55.7]], "idleQ": [[20.4, 22.5]]},
+  {"q": [26.25, 29.85], "falaQ": [26.4, 29.7], "pergunta": "Meus fios estão fracos, quebradiços, sem vida.",
+   "r": [71.1, 72.43], "falaR": [71.3, 72.28], "resposta": "Toma zinco.",
+   "idleR": [[66.5, 71.1]], "idleQ": [[29.85, 32.0]]}
+ ],
+ "resto": 75.95,
+ "_nota": "18/12: 1 arquivo. Quem pergunta = Vanessa de camisa jeans inclinada entrando pela ESQUERDA (voz do lado), 0-34 s; quem responde = Vanessa de rosa listrado sentada com a xícara de vidro, 35-72,4 s; corpo em close a partir de 76,2 s (mostra o pote Fit Hair). Fundo 1,1x (x 0) empurra quem responde para a direita; quem responde na frente (mascaraR); saiEntra pela esquerda."
+}

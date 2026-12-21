@@ -1,0 +1,47 @@
+{
+ "projeto": "v1612-ad04",
+ "fonteQ": "public/projetos/v1612-ad04/bruto.mov",
+ "fonteR": "public/projetos/v1612-ad04/bruto.mov",
+ "mascara": "public/projetos/mk-v1612-ad04/mascara.mp4",
+ "pares": [
+  {
+   "q": [
+    0.68,
+    5.08
+   ],
+   "falaQ": [
+    0.78,
+    4.93
+   ],
+   "pergunta": "Eu passo creme e a minha pele continua parecendo velha do mesmo jeito.",
+   "r": [
+    39.35,
+    41.52
+   ],
+   "falaR": [
+    39.55,
+    41.38
+   ],
+   "resposta": "toma colágeno hidrolisado.",
+   "idleR": [
+    [
+     35.93,
+     39.35
+    ]
+   ],
+   "idleQ": [
+    [
+     5.08,
+     10.03
+    ]
+   ]
+  }
+ ],
+ "resto": 41.52,
+ "_nota": "RASCUNHO do duplas-medir.py: confira cada fala com a copy (pergunta/resposta = TEXTO DA COPY), o lado (x por par), se ela fica no lugar e calada nas esperas (folha/--stills), \"resto\"/\"restoFonte\"/\"restoTrechos\" e, se a mão passa por cima de quem responde, \"mascaraR\". Depois: duplas-lado.py <config> --checar e --mascaras.",
+ "_avisos": [
+  "tomada com 3 falas (usei a 1ª, 0.78-4.93; outras: 10.18-14.08, 19.80-29.12): confira",
+  "tomada com 2 falas (usei a 1ª, 39.55-41.38; outras: 49.70-51.15): confira",
+  "a ficha pede 4 pares e a energia achou 1"
+ ]
+}

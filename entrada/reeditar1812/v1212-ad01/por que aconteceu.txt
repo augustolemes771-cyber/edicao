@@ -1,0 +1,23 @@
+Pedido: fotos do inicio não estão sincronizadas
+
+O que estava errado
+Cada foto do começo aparecia depois da frase que ela mostra e ficava na tela durante a frase seguinte.
+- A foto do intestino só entrava no fim de "O seu intestino ronca assim?" e continuava na tela durante "E as suas camisetas marcam assim?".
+- A foto da barriga só entrava depois de "marcam assim?" e continuava na tela durante "Você tem mau hálito e seus gases cheiram ovo podre".
+Quem assiste via a foto do intestino falando de camisetas e a foto da barriga falando de mau hálito.
+
+Por que aconteceu
+Causa provada (no plano da edição antiga): quem editou pôs cada foto na pausa em que a Vanessa aponta para cima, que vem DEPOIS de cada pergunta, e não junto da pergunta. A foto do intestino foi marcada do fim de "ronca assim?" até o fim de "camisetas marcam assim?", e a foto da barriga do fim de "marcam assim?" até o meio de "Você tem mau hálito". A fala e a legenda estavam certas; o erro foi só a hora em que as fotos entravam e saíam. A ideia era seguir o roteiro ("foto junto com o barulho de estômago", "aponta pra cima"), mas o resultado foi cada foto atrasada uma frase.
+
+Por que não foi percebido antes da entrega
+A conferência automática olha se a foto tampa o rosto e se está no lugar, mas não compara a foto com o assunto da frase que está sendo falada. Na revisão, a pessoa que conferiu viu a foto do lado certo (acima do dedo), sem tampar o rosto e dentro dos 3 segundos, e aprovou sem checar se cada foto aparecia na frase certa.
+
+O que foi feito
+- A foto do intestino agora entra na palavra "intestino" e sai quando ela começa "E as suas" (fica cerca de 2,5 segundos). O barulho de estômago toca junto com a foto: baixinho por baixo de "intestino ronca assim?" e mais alto na pausa em que ela aponta. Ele não toca mais por baixo da frase das camisetas.
+- A foto da barriga (um pouco maior) agora entra na palavra "camisetas" e sai quando ela começa "Você tem mau hálito" (cerca de 2 segundos).
+- As fotos continuam acima do dedo, do lado para onde ela aponta (intestino à direita, barriga à esquerda), sem tampar o rosto. A frase no topo continua só nos 3 primeiros segundos, sem música, legenda vermelha e seta até o fim.
+- As pausas continuam curtas como antes, para o começo não ficar lento.
+- O vídeo foi refeito e conferido quadro a quadro na entrada e na saída de cada foto.
+
+O que muda nos próximos vídeos
+Toda foto do gancho tem que aparecer junto com a frase que ela mostra: entra na palavra que ela ilustra e sai quando começa a próxima frase. A pausa em que a criadora aponta pode segurar a foto um pouco mais, mas a foto nunca pode começar só depois da frase nem ficar por cima da frase seguinte. Na conferência, para cada foto, olhar a legenda que está na tela no quadro em que ela entra e no quadro em que ela sai.

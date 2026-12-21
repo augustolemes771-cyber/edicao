@@ -6,6 +6,10 @@ const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const esc = (t) => String(t ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const enc = encodeURIComponent;
+// Aberto dentro da Sala de Controle (holograma do escritório virtual): o proxy da Sala manda só o marcador "#sala" no
+// lugar do código. Ali o painel abre direto na conversa em andamento (só acompanhar), sem tela de tema, sem roubar o
+// teclado da Sala e sem abrir conversa nova sozinho.
+const NA_SALA = T === 'sala';
 const guardar = (k, v) => { try { v == null ? localStorage.removeItem(`painel:${k}`) : localStorage.setItem(`painel:${k}`, v); } catch {} };
 const lembrar = (k) => { try { return localStorage.getItem(`painel:${k}`); } catch { return null; } };
 
@@ -283,7 +287,7 @@ $('#seguir2').onclick = () => irPara(3);
 let versaoPlayer = null, sondaPlayer;
 const carregarPlayer = (versao) => {
 	versaoPlayer = versao;
-	$('#player').src = `/player.html?projeto=${enc(S.projeto)}&v=${enc(versao ?? '')}`;
+	$('#player').src = `/player.html?projeto=${enc((NA_SALA && S.videoSala) || S.projeto)}&v=${enc(versao ?? '')}`;
 };
 const vigiarPlayer = () => {
 	clearInterval(sondaPlayer);
@@ -335,7 +339,22 @@ const iniciarTerminal = () => {
 	});
 	new ResizeObserver(ajustar).observe($('#term'));
 };
-const conectar = () => {
+// Na Sala: só liga numa conversa que já está rodando (ligar o WebSocket abriria um Claude Code novo). Sem conversa,
+// espera e confere de novo a cada 5 s; o botão "Abrir de novo" (clique dela) pode abrir uma nova.
+const esperarConversa = async () => {
+	clearTimeout(tempoReconexao);
+	if (passoAtual !== 3 || !S.projeto) return;
+	let ativo = false;
+	try { ativo = (await api(`/api/terminal/estado?projeto=${enc(S.projeto)}`)).ativo; } catch {}
+	if (passoAtual !== 3) return;
+	if (ativo) conectar(true);
+	else {
+		estado('off', 'Nenhuma conversa rodando neste vídeo agora. Quando começar, aparece aqui sozinha.', 'Abrir de novo');
+		tempoReconexao = setTimeout(esperarConversa, 5000);
+	}
+};
+const conectar = (jaConferido) => {
+	if (NA_SALA && jaConferido !== true && jaConferido !== 'forcar') { esperarConversa(); return; }
 	clearTimeout(tempoReconexao);
 	encerrado = false;
 	try { ws?.close(); } catch {}
@@ -343,16 +362,17 @@ const conectar = () => {
 	estado('', 'Conectando ao Claude Code…');
 	ws = new WebSocket(`ws://${location.host}/api/terminal?projeto=${enc(S.projeto)}&cols=${term.cols}&rows=${term.rows}&t=${enc(T)}`);
 	const meu = ws;
-	meu.onopen = () => { tentativas = 0; term.reset(); estado('on', 'Claude Code conectado'); term.focus(); };
+	meu.onopen = () => { tentativas = 0; term.reset(); estado('on', NA_SALA ? 'Ao vivo · conversa do painel' : 'Claude Code conectado'); if (!NA_SALA) term.focus(); };
 	meu.onmessage = (ev) => {
 		let m;
 		try { m = JSON.parse(ev.data); } catch { return; }
-		if (m.t === 'o') term.write(m.d);
-		else if (m.t === 'x') { encerrado = true; estado('off', 'O Claude Code foi encerrado.', 'Abrir de novo'); }
+		if (m.t === 'o') { term.write(m.d); if (NA_SALA) vigiarVideoDaConversa(); }
+		else if (m.t === 'x') { encerrado = true; estado('off', 'O Claude Code foi encerrado.', 'Abrir de novo'); if (NA_SALA) tempoReconexao = setTimeout(esperarConversa, 5000); }
 		else if (m.t === 'e') { encerrado = true; estado('off', m.msg, 'Tentar de novo'); }
 	};
 	meu.onclose = () => {
 		if (meu !== ws || encerrado) return;
+		if (NA_SALA) { estado('off', 'Conexão perdida. Reconectando…'); tempoReconexao = setTimeout(esperarConversa, 3000); return; }
 		if (tentativas < 5) {
 			tentativas++;
 			estado('off', 'Conexão perdida. Reconectando…');
@@ -360,10 +380,31 @@ const conectar = () => {
 		} else estado('off', 'Não consegui reconectar.', 'Reconectar');
 	};
 };
+// Na Sala: a conversa (ex.: a das Vídeos criadoras) pode estar trabalhando em OUTRO vídeo (ex.: dj-festa). O vídeo
+// mostrado é o último projeto que a conversa citou na tela (comandos, caminhos, código); o título e o player seguem ele.
+let tempoVideo;
+const vigiarVideoDaConversa = () => {
+	clearTimeout(tempoVideo);
+	tempoVideo = setTimeout(() => {
+		if (!term || !S.nomesProjetos?.size) return;
+		const b = term.buffer.active;
+		let ultimo = null;
+		for (let i = Math.max(0, b.length - 1500); i < b.length; i++) {
+			const linha = b.getLine(i)?.translateToString(true) ?? '';
+			for (const m of linha.matchAll(/[a-z0-9]+(?:-[a-z0-9]+)+/g)) if (m[0] !== S.projeto && S.nomesProjetos.has(m[0])) ultimo = m[0];
+		}
+		if (ultimo && ultimo !== S.videoSala) { S.videoSala = ultimo; mostrarTitulo(); carregarPlayer(versaoPlayer); }
+	}, 1200);
+};
+const mostrarTitulo = () => {
+	const v = (NA_SALA && S.videoSala) || S.projeto;
+	const tv = S.temas.find((x) => x.projetoFixo === v) ?? S.temas.find((x) => x.projetos?.some((p) => p.nome === v)) ?? S.temas.find((x) => x.id === S.tema);
+	const tc = S.temas.find((x) => x.projetoFixo === S.projeto);
+	$('#tituloVideo').textContent = v;
+	$('#subVideo').textContent = `${tv ? tv.nome : 'Tema'} · ${S.formato === 'vertical' ? 'vertical 9:16' : 'horizontal 16:9'}${v !== S.projeto ? ` · conversa: ${tc ? tc.nome : S.projeto}` : ''}`;
+};
 const abrirPedido = () => {
-	$('#tituloVideo').textContent = S.projeto;
-	const t = S.temas.find((x) => x.id === S.tema);
-	$('#subVideo').textContent = `${t ? t.nome : 'Tema'} · ${S.formato === 'vertical' ? 'vertical 9:16' : 'horizontal 16:9'}`;
+	mostrarTitulo();
 	$('#palco').classList.toggle('horizontal', S.formato !== 'vertical');
 	$('#subDrive').textContent = '';
 	api(`/api/drive-link/estado?projeto=${enc(S.projeto)}`).then((s) => { if (s.lista?.length) $('#subDrive').textContent = `Drive anexado · ${s.lista.length} arquivo${s.lista.length === 1 ? '' : 's'} · a IA puxa o que precisar`; }).catch(() => {});
@@ -372,7 +413,7 @@ const abrirPedido = () => {
 	desenharAtalhos();
 	if (!term) iniciarTerminal();
 	// Espera o painel aparecer para medir o tamanho certo do terminal antes de conectar.
-	setTimeout(() => { ajustar(); if (!ws || ws.readyState > 1) conectar(); else term.focus(); }, 80);
+	setTimeout(() => { ajustar(); if (!ws || ws.readyState > 1) conectar(); else if (!NA_SALA) term.focus(); }, 80);
 };
 // Botões de pedido pronto (tema.json "atalhos"): digitam o pedido no Claude Code e apertam Enter.
 const temaDoProjeto = () => S.temas.find((t) => t.projetoFixo === S.projeto) ?? S.temas.find((t) => t.projetos?.some((p) => p.nome === S.projeto));
@@ -403,7 +444,7 @@ const mandarPedido = (a) => {
 	toast(`Pedido enviado: ${a.rotulo}`);
 	term?.focus();
 };
-$('#reconectar').onclick = () => { tentativas = 0; if (encerrado) term.reset(); conectar(); };
+$('#reconectar').onclick = () => { tentativas = 0; if (encerrado) term.reset(); conectar('forcar'); };
 $('#maisMidias').onclick = () => irPara(2);
 $('#reiniciar').onclick = async () => {
 	if (!confirm('Encerrar esta conversa e começar uma nova com o Claude Code?')) return;
@@ -422,14 +463,46 @@ $('#trocar').onclick = () => {
 	try { ws?.close(); } catch {}
 	ws = null;
 	encerrado = true;
+	clearTimeout(tempoReconexao);
 	guardar('projeto', null);
 	S.projeto = null;
-	iniciar();
+	S.videoSala = null;
+	iniciar(false);
 };
 
 // ---------- Começo ----------
-const iniciar = async () => {
+// Na Sala: qual conversa mostrar. Primeiro o vídeo que ela escolheu aqui dentro (se a conversa dele está rodando),
+// depois a conversa fixa das Vídeos criadoras (onde o Bob e a revisão mandam os pedidos), depois outro tema fixo rodando.
+// Nada rodando: fica na das Vídeos criadoras, esperando ela começar.
+const projetoDaSala = async () => {
+	let lista = [];
+	try { lista = await api('/api/projetos'); } catch {}
+	const existe = (n) => n && (lista.some((p) => p.nome === n) || S.temas.some((t) => t.projetoFixo === n));
+	const fixos = [...S.temas].sort((a, b) => Number(b.destaque) - Number(a.destaque)).map((t) => t.projetoFixo).filter(Boolean);
+	S.nomesProjetos = new Set([...lista.map((p) => p.nome), ...S.temas.flatMap((t) => (t.projetos ?? []).map((p) => p.nome))]);
+	// A conversa fixa primeiro: é nela que o Bob, a revisão e os pedidos de edição trabalham. Um vídeo aberto à toa aqui
+	// dentro (sessão vazia) não pode tomar o lugar dela.
+	const candidatos = [...new Set([...fixos, lembrar('projeto')])].filter(existe);
+	for (const n of candidatos) {
+		try { if ((await api(`/api/terminal/estado?projeto=${enc(n)}`)).ativo) return {nome: n, lista}; } catch {}
+	}
+	return fixos[0] ? {nome: fixos[0], lista} : null;
+};
+const abrirNaSala = async () => {
+	const achado = await projetoDaSala();
+	if (!achado) return false;
+	const t = S.temas.find((x) => x.projetoFixo === achado.nome) ?? S.temas.find((x) => x.projetos?.some((p) => p.nome === achado.nome));
+	const p = achado.lista.find((x) => x.nome === achado.nome);
+	S.projeto = achado.nome;
+	S.videoSala = null;
+	if (t) S.tema = t.id;
+	S.formato = p?.formato ?? 'vertical';
+	irPara(3);
+	return true;
+};
+const iniciar = async (automatico = true) => {
 	irPara(1);
+	if (NA_SALA && automatico && (await abrirNaSala())) return;
 	const lembrado = lembrar('projeto');
 	const box = $('#continuar');
 	box.hidden = true;

@@ -313,7 +313,6 @@ export const criarRevisar = ({raiz}) => {
 					const rel = path.relative(origem, f).split(path.sep).join('/');
 					if (pular.test(rel) || !ehGravacao(f, n)) continue;
 					const quando = mtime(f);
-					if (Date.now() - quando < 120000) continue; // ainda subindo
 					let feito, enviado, tam;
 					try { const st = statSync(f); tam = st.size; feito = jaFeitos.get(tam); enviado = st.birthtimeMs || st.mtimeMs; } catch { continue; }
 					if (cancel.has(tam)) continue;

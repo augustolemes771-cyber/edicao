@@ -1,0 +1,31 @@
+PROJETO: v1612-ad07
+ARQUIVO DA CRIADORA: Vanessa Aranha/16 12 26/16 12 AD 07.mov
+ROTEIRO: entrada/lote1812/rot/v.md (e .html), seção [359] (casada pela fala, 0.84)
+TÍTULO: AD 07 - Magnésio 5 em 1 - Soufit
+FORMATO (detectado por palavra-chave; regras dele em entrada/lote1812/brief-v1612-ad07.md): simples
+MARCA (copy): Creatina Soufit (foto .painel/mcf/ref/creatina-soufit.png) | PASTA/TÍTULO: Creatina Soufit
+NOTA Creatina Soufit: a pasta do Drive pode dizer Soldiers e a copy/fala Soufit (Aline 16/11 AD 04): o B-roll segue a marca que a criadora FALA.
+
+LINHAS DO AD (headline, ref, instruções soltas):
+  Ref: [ssstik.io_1797427539101.mp4](https://drive.google.com/file/d/1x5KQYed_uiUqAboVXjVOFuW1VejBp-jo/view?usp=sharing)
+
+TABELA:
+  COPY: Copy: Bom, hoje é meu quarto dia tomando magnésio e toma cuidado com o que você tá comprando, porque ele é perigoso. Fica comigo que eu vou te explicar o que você precisa saber antes de começar a usar. Bom, muita gente toma magnésio e fala que depois não vê diferença nenhuma, e eu vou te explicar o porquê de uma forma bem direta. Eu sempre fui a que mais se cuida das minhas amigas. Comida certinha, caminhada, tudo em dia, e mesmo assim chegava no fim do dia com o corpo travado, o ombro tenso e a perna pesada. A rotina estressante, a noite mal dormida, aquela sensação de que o corpo não desliga. Eu tentei chá, banho quente, alongamento de internet, e continuava do mesmo jeito. E o problema não era falta de cuidado. Eu até fazia tudo com a melhor das intenções. O problema é o que pode estar faltando no prato. O magnésio é o que auxilia no funcionamento muscular e neuromuscular. Ele ajuda a completar o que a alimentação do dia a dia muitas vezes não entrega. Por isso ele é tão procurado por quem vive na correria e quer cuidar do corpo. Só que o erro começa na forma. O magnésio em pó, normalmente, é aquele que você precisa preparar, tem gosto que nem todo mundo aguenta e você enjoa de tomar. E aí você toma um dia, esquece no outro, e nunca cria constância. E suplemento só faz sentido quando você toma todo dia, de preferência no mesmo horário. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. Magnésio não é tudo igual. Se você pega qualquer um na prateleira sem olhar o rótulo, não sabe o que está levando. E é exatamente por isso que muita gente toma, toma, toma e não sabe nem o que está tomando. Mas agora vem a parte prática. Em vez de comprar tudo separado, que sai caro, e virar um porta-suplementos ambulante, esse produto aqui, o Magnésio 5 em 1 da Soufit, me chamou muito a atenção. Ele tem os 5 magnésios que o corpo humano precisa. Ou seja, você não precisa montar a fórmula sozinha. São 2 cápsulas e pronto. Outra coisa que eu gosto é que é em cápsula: não tem pó, não tem copo pra lavar e não tem gosto ruim pra encarar. Foi o que a minha amiga me indicou, e magnésio é um tipo de suplemento muito usado lá fora. Já deixei o link aqui embaixo. Se estiver aparecendo, é porque ainda tem estoque disponível.
+  EDITOR: PARA CRIADORES E EDITOR Criadora: Grave o vídeo onde for melhor pra você, pode ser no carro, cozinha, área externa, quarto, etc. Só se atente com o cenário de fundo (não pode ser só uma parede branco, por exemplo) EDITOR: Quero o formato das legendas com letras brancas bordas pretas e marcação vermelha, como nessa imagem aqui [Captura de tela 2026-12-04 114837.png](https://drive.google.com/file/d/1NSHhXBlD_IBJMSiaxTfC5wI4OflyR2Zy/view?usp=sharing) Criadora: Aqui fale com uma roupa normal, veja a ref. EDITOR: Coloca um “piiii” na palavra perigoso Criadora: Se tiver jaleco use nessa parte, caso não tenha use uma blusa branca ou uma blusa clara social, precisa passar um aspecto de especialista Criadora: Se tiver o produto, mostra ele nessa parte EDITOR: Se a criadora não tiver o produto coloca um B-rol do produto aqui sem fundo ao lado da creator mas no meio do vídeo, não pode ser no rosto da creator EDITOR: Seta apontando para o botão laranja deixar até o final do vídeo.
+
+
+CHECKLIST (responda item a item no relatório: feito / não feito e por quê; [padrão] = o montar-ads já faz):
+  1. [padrão] Criadora: Grave o vídeo onde for melhor pra você, pode ser no carro, cozinha, área externa, quarto, etc. Só se atente com o cenário de fundo (não pode ser só uma parede branco, por exemplo)
+  2. EDITOR: Quero o formato das legendas com letras brancas bordas pretas e marcação vermelha, como nessa imagem aqui [Captura de tela 2026-12-04 114837.png](https://drive.google.com/file/d/1NSHhXBlD_IBJMSiaxTfC5wI4OflyR2Zy/view?usp=sharing)
+  3. Criadora: Aqui fale com uma roupa normal, veja a ref.
+  4. EDITOR: Coloca um “piiii” na palavra perigoso
+  5. Criadora: Se tiver jaleco use nessa parte, caso não tenha use uma blusa branca ou uma blusa clara social, precisa passar um aspecto de especialista
+  6. [padrão] Criadora: Se tiver o produto, mostra ele nessa parte
+  7. [padrão] EDITOR: Se a criadora não tiver o produto coloca um B-rol do produto aqui sem fundo ao lado da creator mas no meio do vídeo, não pode ser no rosto da creator
+  8. [padrão] EDITOR: Seta apontando para o botão laranja deixar até o final do vídeo.
+
+DIAGNÓSTICO (gerado pelo lote.py casar):
+  IMAGENS NA PASTA DA CRIADORA NO DRIVE: nenhuma. Se o EDITOR pede foto DA CRIADORA: gerar do quadro e DESTACAR (_pendenciasUsuario tipo foto-criadora). "Captura de tela" com link = baixar o link.
+  REFS/ARQUIVOS CITADOS (cópia local, se já existe):
+    ssstik.io_1797427539101.mp4: sem cópia local -> node scripts/baixar-drive.mjs "https://drive.google.com/file/d/1x5KQYed_uiUqAboVXjVOFuW1VejBp-jo/view?usp=sharing" public/projetos/v1612-ad07
+    Captura de tela 2026-12-04 114837.png: sem cópia local -> node scripts/baixar-drive.mjs "https://drive.google.com/file/d/1NSHhXBlD_IBJMSiaxTfC5wI4OflyR2Zy/view?usp=sharing" public/projetos/v1612-ad07

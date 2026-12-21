@@ -697,7 +697,12 @@ verm = plano.get('estiloLegenda') == 'vermelho'
 # Estilo "pop" (ref tiktok @compraslari 7658629602050411793, 08/12): UMA palavra por vez, Titan One branca com contorno preto,
 # entrando com "pop", e uma pombinha branca atrás da palavra, à esquerda. Fonte em out/ass/fontes (cópia de public/fontes).
 pop = plano.get('estiloLegenda') == 'pop'
+# Estilo "simples" (Polishop AD 01, 20/12): Montserrat branca, contorno preto fino, sem caixa nem cor na palavra falada.
+simples = plano.get('estiloLegenda') == 'simples'
 import shutil
+if simples or (plano.get('headline') or {}).get('estilo') == 'branca':
+    os.makedirs('out/ass/fontes', exist_ok=True)
+    if not os.path.exists('out/ass/fontes/Montserrat.ttf'): shutil.copy('public/fontes/montserrat-black.ttf', 'out/ass/fontes/Montserrat.ttf')
 if pop:
     os.makedirs('out/ass/fontes', exist_ok=True)
     if not os.path.exists('out/ass/fontes/TitanOne.ttf'): shutil.copy('public/fontes/titan-one.ttf', 'out/ass/fontes/TitanOne.ttf')
@@ -776,6 +781,9 @@ for gi, g in enumerate(grupos):
             ev.append(f'Dialogue: 0,{ts(a)},{ts(b)},Pombo,,0,0,0,,{{\pos(478,{y_ - 4})}}{POMBO}')
             ev.append(f'Dialogue: 1,{ts(a)},{ts(b)},Pop,,0,0,0,,{pos_[:-1]}\\fscx35\\fscy35\\t(0,90,\\fscx100\\fscy100)}}{lim(w)}')
             continue
+        if simples:
+            ev.append(f'Dialogue: 0,{ts(a)},{ts(b)},Simples,,0,0,0,,' + POS(a, b) + ' '.join(re.sub(r'[{}]', '', x['t']).rstrip('.,;:') for x in g))
+            continue
         if verm:
             caixa_ = ' '.join((r'{\alpha&H00&}' if x is w else r'{\alpha&HFF&}') + lim(x) for x in g)  # contorno grosso só na palavra falada = caixa
             ev.append(f'Dialogue: 0,{ts(a)},{ts(b)},VermCaixa,,0,0,0,,' + POS(a, b) + caixa_)
@@ -793,7 +801,13 @@ while t < total:
     t += 0.4; up = not up
 # Plano do roteiro (src/projetos/<p>/plano-ad.json): tela dividida, fotos, produto, caixinha de pergunta. Tempos no vídeo bruto.
 hl = plano.get('headline')
-if hl and hl.get('linhas'):
+if hl and hl.get('linhas') and hl.get('estilo') == 'branca':
+    # Headline de fundo branco, texto preto (modelo Polishop AD 01).
+    a, b = editado(hl.get('de', 0)), editado(hl.get('ate', 5))
+    if hl.get('ate', 5) >= 999: b = total + 2  # até o último quadro, inclusive o rabo congelado
+    for k_, lin in enumerate(hl['linhas']):
+        ev.append(f'Dialogue: 2,{ts(a)},{ts(b)},HlBranca,,0,0,0,,{{\\pos(540,{hl.get("y", 960) + k_ * 96})}}{lin}')
+elif hl and hl.get('linhas'):
     # Headline "tiktok" (ref ssstik.io_1795633314842, lote 27/11): linhas brancas em tarja preta; a última em tarja amarela, texto preto.
     a, b = editado(hl.get('de', 0)), editado(hl.get('ate', 5))
     yh = hl.get('y', 380)
@@ -824,6 +838,8 @@ Style: Seta,Arial,10,&H00168CFF,&H00168CFF,&H00FFFFFF,&H00000000,0,0,0,0,100,100
 Style: Caixa,Arial,58,&H00111111,&H00111111,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,3,34,0,5,90,90,0,1
 Style: HlPreta,Arial,62,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,3,16,0,5,60,60,0,1
 Style: HlAmarela,Arial,62,&H00000000,&H00000000,&H0000D8F5,&H00000000,0,0,0,0,100,100,0,0,3,16,0,5,60,60,0,1
+Style: Simples,#9Slide03 Montserrat Black,62,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,6.5,2,5,90,90,0,1
+Style: HlBranca,#9Slide03 Montserrat Black,60,&H00111111,&H00111111,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,3,18,0,5,60,60,0,1
 Style: CaixaTopo,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00573DF0,&H00000000,-1,0,0,0,100,100,0,0,3,26,0,5,90,90,0,1
 
 [Events]
