@@ -1,6 +1,12 @@
 {
  "gancho": 23.32,
  "resto": 64.35,
+ "restoTrechos": [
+  [
+   64.35,
+   139.0
+  ]
+ ],
  "saiEntra": {
   "dur": 0.35,
   "apos": 0.08,
@@ -87,9 +93,7 @@
   }
  ],
  "suave": true,
- "avisos": [
-  "par 1: emenda não contígua no fundo (idleR) (43.30 s -> 36.93 s do original): salto de pose provável em 4.26 s do gancho; conferir na folha"
- ],
+ "avisos": [],
  "congelado": [],
  "permitido": {}
 }
