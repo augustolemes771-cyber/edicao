@@ -1,0 +1,29 @@
+{
+ "_roteiro": "Vanessa: 17/12 AD 06 - Complexo B Revita (seção 'AD 06 - Complexo B - Revita' do bloco 17/12 em entrada/lote2112/rot/fe.md, igual em le.md: 'Eu acordo com as mãos dormentes' B12/B1/B6/B9; a ficha casou errado com v.md [352], casamento 0,33) (MOSTRA o produto: pote Complexo B nas mãos de 'nesse aqui, ó' até o fim -> sem B-roll); duplas/2 personagens como a ref ssstik.io_1795281074632: um arquivo só com os 2 lados gravados (quem pergunta de camisa bege estampada, inclinada ao fundo entrando pela DIREITA = voz do lado; quem responde de verde sentada com a xícara de vidro, joga o comprimido e diz 'Vitamina B..') -> scripts/duplas-lado.py entrada/lote2112/v1712-ad06-duplas.json (recorte no lugar gravado +60 px para fora, sem espelho, escala 1.0, fundo 1,15x deslocado para a esquerda, saiEntra 0,35 s pela direita); gancho 0-23,1 s; corpo em tela cheia; seta até o fim; sem headline (o roteiro não pede)",
+ "_copy": "Copy:  Eu acordo com as mãos dormentes e tenho que ficar sacudindo até voltar ao normal. Vitamina B12. Se de noite o seu pé começa a formigar e não te deixa em paz. Vitamina B1. Eu sinto uma queimação que vai e volta, e não sei mais o que passar. Vitamina B6. Eu tô sempre cansada, sem disposição, e o povo acha que é preguiça. Vitamina B9. O problema é que, pra conseguir todas essas vitaminas, eu ia ter que comprar cada uma separada. Sai caríssimo, e eu ia virar um porta-comprimidos ambulante, tomando cápsula o dia inteiro. E foi justamente por isso que eu pesquisei e descobri que existe um suplemento com o complexo B todo num pote só. Mas antes de comprar o seu, você precisa verificar se a B9 e a B12 vêm na forma metilada, que é a forma ativa, a que o corpo reconhece e absorve com mais facilidade.  Porque muita gente compra qualquer um que vê por aí, usa, usa e não sente diferença nenhuma. E tudo isso eu encontrei nesse aqui: o Complexo B da Revita Beauty. Olha só, ele traz a B12 em metilcobalamina e a B9 em metilfolato que são as formas ativas. Só não cometa o erro que eu cometi. Eu comprei e paguei o preço cheio, e ele acabou de entrar em promoção. Dá pra levar 1, 2 ou 3 potes, e quem leva mais de um já deixa a rotina garantida por meses. Mas é uma oferta relâmpago e pode acabar a qualquer momento é por isso que o estoque vive esgotando. Então, se o link ainda estiver aparecendo aqui embaixo pra você, deu sorte, viu? Significa que ainda restam algumas unidades. Mas elas não duram muito. Então clica e garanta o seu.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "_avisos": [
+  "seção do roteiro: a ficha casou v.md [352] (cabelo/imunidade), mas a fala é a copy do 'AD 06 - Complexo B - Revita' do bloco da Vanessa 17/12 em fe.md (mãos dormentes, pé formigando, queimação, cansada/preguiça; B12, B1, B6, B9). Usada a seção da fala. O EDITOR dessa seção pede B-roll 'sem tela dividida' só se ela não tiver o produto: ela mostra o pote, sem B-roll.",
+  "gancho montado com duplas-lado (bruto novo = gancho 23,1 s + corpo do original 72,13-153,93 s); transcrição = duplas-gancho.json + Whisper do original a partir de 'O problema' (Whisper pôs em 71,90, a voz começa em 74,33) deslocado -49,03 s, realinhado palavra a palavra por MMS_FA (out/v1712-ad05-alinhar.py)",
+  "a criadora falou 'Sairia caríssimo', 'eu ainda ia virar', 'pesquisei muito', 'qualquer um que vem por aí, usa, usa e usa', 'Eu comprei, eu paguei', 'Dá pra você levar', 'já dá um jeito de deixar a rotina garantida aí', 'ó, você deu sorte, viu?', 'disponíveis', 'Então, clica aqui logo, ó, já garante o seu': legenda segue a fala (regra de 16/12); 'usa, usa e usa' é a repetição da copy ('usa, usa'), mantida",
+  "_musica: o roteiro não pede música; nome padrão dos ADs da Vanessa só para o nome do arquivo; nenhuma música entra no vídeo (regra 13)"
+ ],
+ "_pendenciasUsuario": [],
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "manter": [
+  [
+   0,
+   23.25
+  ]
+ ],
+ "semRegravacao": true,
+ "cortar": [],
+ "produto": [],
+ "fotos": [],
+ "split": [],
+ "fundo": [],
+ "sons": [],
+ "headline": null
+}
