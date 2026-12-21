@@ -27,7 +27,7 @@ const trechos = (T: D): Trecho3D[] => {
 			{t: T.mil, p: [0, 6, -372], a: [0, 2, -420], f: 40},
 		]},
 		// 1 · a seca
-		{de: T.mil, fog: FOG_S, dens: [[T.mil, 0.011]], ks: [
+		{de: T.mil, fog: FOG_S, dens: [[T.mil, 0.011]], bloom: 0.5, ks: [
 			{t: T.mil, p: x([0, 24, 14], XS), a: x([0, 4, -40], XS), f: 60},
 			{t: T.mil + 1.2, p: x([-1.5, 6.5, 9], XS), a: x([0, 9, -60], XS), f: 54},
 			{t: T.chuva1 + 0.1, p: x([-1, 4.6, 5], XS), a: x([0, 21, -62], XS), f: 54},
@@ -51,17 +51,17 @@ const trechos = (T: D): Trecho3D[] => {
 			{t: T.dia, p: [0, 15, -34], a: [0, 0, -72], f: 54},
 			{t: T.so - 0.55, p: [0, 12.5, -46], a: [0, 6, -100], f: 52},
 			{t: T.so + 0.15, p: [0, 130, -62], a: [0, 300, -110], f: 60},
-			{t: T.so + 0.95, p: [0, G[1] + 1, G[2] + 46], a: G, f: 42},
-			{t: T.africa, p: [2, G[1] + 3, G[2] + 40], a: [0, G[1] + 1, G[2]], f: 42},
-			{t: T.cinquenta + 0.8, p: [3.5, G[1] + 5, G[2] + 34], a: [0, G[1] + 0.8, G[2]], f: 42},
-			{t: T.resposta, p: [-2, G[1] + 2, G[2] + 42], a: [0, G[1] + 1, G[2]], f: 42},
-			{t: T.agua, p: [0, G[1] + 1, G[2] + 38], a: G, f: 42},
-			{t: T.mudado, p: [2, G[1] + 3, G[2] + 32], a: G, f: 42},
-			{t: T.nome, p: [0, G[1] + 2.5, G[2] + 36], a: G, f: 42},
+			{t: T.so + 0.95, p: [0, G[1] + 1, G[2] + 60], a: G, f: 42},
+			{t: T.africa, p: [2, G[1] + 3, G[2] + 57], a: [0, G[1] + 1.5, G[2]], f: 42},
+			{t: T.cinquenta + 0.8, p: [3.5, G[1] + 5, G[2] + 52], a: [0, G[1] + 2.5, G[2]], f: 42},
+			{t: T.resposta, p: [-2, G[1] + 2, G[2] + 57], a: [0, G[1] + 1.5, G[2]], f: 42},
+			{t: T.agua, p: [0, G[1] + 1, G[2] + 52], a: G, f: 42},
+			{t: T.mudado, p: [2, G[1] + 3, G[2] + 50], a: [0, G[1] + 1, G[2]], f: 42},
+			{t: T.nome, p: [0, G[1] + 2.5, G[2] + 52], a: G, f: 42},
 			{t: T.elnino - 0.12, p: [0, G[1], G[2] + 11.6], a: G, f: 46},
 		]},
 		// 4/5 · o mar do El Niño e o aviso de 2026
-		{de: T.elnino - 0.12, fog: FOG_O, dens: [[T.elnino, 0.008]], bloom: 0.62, ks: [
+		{de: T.elnino - 0.12, fog: FOG_O, dens: [[T.elnino, 0.008]], bloom: 0.5, ks: [
 			{t: T.elnino - 0.12, p: x([0, 1.6, 4], XO), a: x([0, 2, -30], XO), f: 64},
 			{t: T.elnino + 0.5, p: x([-1.5, 4.2, 11], XO), a: x([0, 5.6, -27], XO), f: 56},
 			{t: T.em2026, p: x([1, 5.4, 7.5], XO), a: x([0, 6.5, -30], XO), f: 54},
@@ -133,7 +133,7 @@ const Textos: React.FC<{s: number; T: D}> = ({s, T}) => {
 			<Neon s={s} de={T.dez + 0.1} ate={T.dia - 0.12} topo={330} tam={130} cor={LARANJA} ls={0.04}>10 DEZ 1878</Neon>
 			<Neon s={s} de={T.dia} ate={T.so - 0.25} topo={290} tam={170} cor={LARANJA}>O DIA DOS<br />MIL MORTOS</Neon>
 			<Capitulo s={s} de={T.so + 0.45} n={3} nome="O MUNDO" cor={VERM} />
-			<Neon s={s} de={T.cinquenta - 0.3} ate={T.ninguem - 0.05} topo={225} tam={200} cor={VERM}>
+			<Neon s={s} de={T.cinquenta - 0.3} ate={T.ninguem - 0.05} topo={225} tam={158} cor={VERM}>
 				+{Math.round(chave(s, [[T.cinquenta - 0.3, 1], [T.cinquenta + 0.55, 50]]))} MILHÕES
 				<div style={{fontFamily: poppins, fontWeight: 800, fontSize: 44, letterSpacing: '0.2em'}}>DE MORTOS (ESTIMATIVA)</div>
 			</Neon>

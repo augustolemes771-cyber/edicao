@@ -66,7 +66,7 @@ export const Globo: React.FC<{s: number; T: D}> = ({s, T}) => {
 			focos.forEach((f, j) => (q = Math.max(q, L(1.25 - v.angleTo(f) / (0.42 * ks[j] + 0.001)) * (ks[j] > 0 ? 1 : 0))));
 			const morto = q > 0.05 && rnd(i, 21) < luto * 0.62 ? 0.12 : 1;
 			const p = 0.8 + 0.2 * Math.sin(t * 5 + i);
-			ct.setXYZ(i, lerp(0.32, 2.5 * p, q) * morto, lerp(0.75, 0.3, q) * morto, lerp(1.0, 0.12, q) * morto);
+			ct.setXYZ(i, lerp(0.5, 2.3 * p, q) * morto, lerp(1.15, 0.2, q) * morto, lerp(1.5, 0.08, q) * morto);
 		});
 		// El Niño: a língua de água quente sai da América do Sul e avança pela linha do Equador
 		const calor = eio((t - T.agua) / 1.9), quase = 0.25 * L((t - T.sabia) / 0.8);
@@ -76,7 +76,7 @@ export const Globo: React.FC<{s: number; T: D}> = ({s, T}) => {
 			let q = d < alc + 8 ? Math.exp(-Math.pow(lat / larg, 2)) * L((alc + 8 - d) / 18) : 0;
 			if (calor === 0 && d < 100) q = quase * Math.exp(-Math.pow(lat / 7, 2)) * (0.5 + 0.5 * Math.sin(t * 5));
 			const p = 0.85 + 0.15 * Math.sin(t * 6 + i);
-			cm.setXYZ(i, lerp(0.02, 3.2 * p, q), lerp(0.09, 0.42, q), lerp(0.2, 0.1, q));
+			cm.setXYZ(i, lerp(0.01, 2.6 * p, q), lerp(0.045, 0.3, q), lerp(0.11, 0.05, q));
 		});
 		ct.needsUpdate = true;
 		cm.needsUpdate = true;
@@ -92,8 +92,8 @@ export const Globo: React.FC<{s: number; T: D}> = ({s, T}) => {
 			<group rotation={[(lat * Math.PI) / 180, 0, 0]}>
 				<group rotation={[0, (-nLon * Math.PI) / 180, 0]}>
 					<mesh><sphereGeometry args={[R * 0.985, 64, 48]} /><meshBasicMaterial color="#04101f" fog={false} /></mesh>
-					<points geometry={geo.terra}><pointsMaterial map={brilhoTex()} vertexColors size={0.34} transparent depthWrite={false} toneMapped={false} fog={false} /></points>
-					<points geometry={geo.mar}><pointsMaterial map={brilhoTex()} vertexColors size={0.34} transparent depthWrite={false} toneMapped={false} fog={false} /></points>
+					<points geometry={geo.terra}><pointsMaterial map={brilhoTex()} vertexColors size={0.46} transparent depthWrite={false} toneMapped={false} fog={false} /></points>
+					<points geometry={geo.mar}><pointsMaterial map={brilhoTex()} vertexColors size={0.42} transparent depthWrite={false} toneMapped={false} fog={false} /></points>
 					{LUGARES.map((l) => {
 						const k = eo((s - l.t(T)) / 0.45);
 						if (k <= 0 || s > T.resposta + 1.2) return null;
@@ -109,7 +109,7 @@ export const Globo: React.FC<{s: number; T: D}> = ({s, T}) => {
 					{LUGARES.map((l) => (
 						<React.Fragment key={l.nome}>
 							{/* "estava tudo ligado": ligação apagada; depois, "mudado a chuva": ligação forte */}
-							<Arco a={pac} b={xyz(l.lon, l.lat, 1)} k={arco1} cor="#7a8cff" op={0.5 * (1 - L((s - T.agua) / 0.4))} />
+							<Arco a={pac} b={xyz(l.lon, l.lat, 1)} k={arco1} cor="#7a8cff" op={0.6 * (1 - L((s - T.resposta - 0.1) / 0.4))} />
 							<Arco a={pac} b={xyz(l.lon, l.lat, 1)} k={arco2} cor="#ff7a3a" op={0.95} />
 						</React.Fragment>
 					))}
@@ -121,7 +121,7 @@ export const Globo: React.FC<{s: number; T: D}> = ({s, T}) => {
 				const k = eo((s - l.t(T) - 0.02) / 0.35) * L((T.cinquenta + 0.2 - s) / 0.25);
 				const p = xyz(l.lon, l.lat, R + 2.9).applyAxisAngle(new THREE.Vector3(0, 1, 0), (-nLon * Math.PI) / 180).applyAxisAngle(new THREE.Vector3(1, 0, 0), (lat * Math.PI) / 180);
 				if (k <= 0 || p.z < 1) return null;
-				return <Letreiro key={l.nome} texto={l.nome} tam={1.05} prof={0.04} pos={[p.x * 0.93, p.y + 0.5, p.z + 1.5]} cor="#ffe9dc" forca={1.25} escala={k} />;
+				return <Letreiro key={l.nome} texto={l.nome} tam={1.25} prof={0.04} pos={[p.x * 0.86, p.y + 0.6, p.z + 1.5]} cor="#ffffff" forca={0.6} escala={k} />;
 			})}
 			<mesh scale={1.13}><sphereGeometry args={[R, 48, 32]} /><shaderMaterial transparent depthWrite={false} side={THREE.BackSide} blending={THREE.AdditiveBlending} uniforms={{}} vertexShader="varying vec3 n; void main(){ n=normalize(normalMatrix*normal); gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }" fragmentShader="varying vec3 n; void main(){ float i=pow(max(0.,-n.z)*1.55,3.); gl_FragColor=vec4(vec3(.16,.55,1.)*i*.55,1.); }" /></mesh>
 		</group>
@@ -148,7 +148,7 @@ const Satelite: React.FC<{s: number; pos: V3; feixe: number; alvoZ: number}> = (
 			</group>
 			{feixe > 0 && (
 				<group quaternion={q}>
-					<mesh position={[0, -comp / 2, 0]} scale={[1.6, 1, 0.12]}><coneGeometry args={[14, comp, 40, 1, true]} /><meshBasicMaterial color={CIANO} transparent opacity={0.16 * feixe} blending={THREE.AdditiveBlending} depthWrite={false} side={THREE.DoubleSide} fog={false} /></mesh>
+					<mesh position={[0, -comp / 2, 0]} scale={[1.6, 1, 0.12]}><coneGeometry args={[14, comp, 40, 1, true]} /><meshBasicMaterial color={CIANO} transparent opacity={0.075 * feixe} blending={THREE.AdditiveBlending} depthWrite={false} side={THREE.DoubleSide} fog={false} /></mesh>
 				</group>
 			)}
 			<Brilho pos={[0, -1.5, 0]} tam={5 + 3 * feixe} cor={CIANO} op={0.5 + 0.4 * feixe} />
@@ -180,9 +180,10 @@ export const Pacifico: React.FC<{s: number; T: D; fog: string; dens: number}> = 
 			<directionalLight position={[0, 24, -90]} intensity={2.6} color="#ff5a30" />
 			<directionalLight position={[10, 20, 30]} intensity={1.6} color="#8ad4ff" />
 			<Oceano s={s} pos={[0, -1.6, -70]} lado={[300, 230, 230]} fog={fog} dens={dens} calor={1} foco={[XO, 0, -70]} raio={chave(s, [[T.elnino - 0.3, 40], [T.elnino + 0.6, 95], [T.voltou2, 110]])} alt={1} swell={onda} swellZ={z} scan={vista > 0 ? lerp(-10, -110, ((s - T.desta) * 0.55) % 1) : 9999} />
-			<Brilho pos={[0, 6, -150]} tam={190} cor={VERM} op={0.55} />
-			<Letreiro texto="EL NIÑO" tam={4.3} pos={[0, lerp(-7, 6.2, sobe) - some * 15, -27]} rot={[lerp(-0.6, 0, sobe), Math.sin(s * 1.3) * 0.05, 0]} cor="#ff5a36" forca={2.6} prof={0.28} />
-			{sobe > 0.02 && some < 1 && <Brilho pos={[0, 3, -29]} tam={44} cor="#ff4a24" op={0.4 * sobe * (1 - some)} />}
+			<Brilho pos={[0, 6, -150]} tam={190} cor={VERM} op={0.4} />
+			<pointLight position={[0, 14, 2]} intensity={500} distance={60} color="#bfe6ff" />
+			<Letreiro texto="EL NIÑO" tam={3.0} pos={[0, lerp(-7, 6.2, sobe) - some * 15, -27]} rot={[lerp(-0.6, 0, sobe), Math.sin(s * 1.3) * 0.05, 0]} cor="#ff4a22" forca={1.7} prof={0.3} />
+			{sobe > 0.02 && some < 1 && <Brilho pos={[0, 3, -29]} tam={40} cor="#ff3a14" op={0.25 * sobe * (1 - some)} />}
 			{s > T.em2026 - 0.3 && (
 				<>
 					<Satelite s={s} pos={[lerp(26, 5, eo((s - T.muito) / 2.6)), 31, -40]} feixe={vista} alvoZ={z} />

@@ -200,7 +200,7 @@ void main(){ vec2 g=vP.xz/2.4; vec2 d=fwidth(g); vec2 l=abs(fract(g-.5)-.5)/max(
  linha*=1.-smoothstep(.25,.9,max(d.x,d.y));
  float q=clamp(uCalor*(1.-smoothstep(uRaio*.35,uRaio,distance(vP.xz,uFoco.xz)))+clamp(vH/9.,0.,1.)*step(.5,uSwell),0.,1.);
  vec3 c=mix(uFria,uQuente,q); float crista=smoothstep(.35,1.4,vH/max(uAlt,.3));
- vec3 col=c*.055+c*linha*(.55+.9*q)+c*crista*.16+uQuente*q*.10;
+ vec3 col=c*.035+c*linha*(.55+.9*q)+c*crista*.09+uQuente*q*.03;
  float sc=exp(-pow((vP.z-uScan)/1.6,2.)); col+=vec3(.25,.95,1.)*sc*(.5+linha*1.6);
  float dist=distance(cameraPosition,vP); float f=1.-exp(-uDens*uDens*dist*dist);
  gl_FragColor=vec4(mix(col,uFog,f),1.); }`;
