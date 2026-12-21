@@ -8,7 +8,8 @@
   "piii medidos pela energia (out/v1712-ad01-bandas.py, blocos de 20 ms): 'inchaço' = 'le' de 'aquele' até 17,14, 'in' 17,16-17,28, /ʃ/ 17,30-17,46, 'a' 17,50-17,68, /s/ 17,72-17,78, 'o' até 17,84, /k/ de 'que' 17,86 -> mudo 17,14-17,86; 'gordura' = 'a' 29,94-29,98, /g/ 30,00, 'gor' 30,04-30,14, /d/ 30,16-30,20, 'dura' até 30,34, 'abdominal' 30,36 -> mudo 30,00-30,35; 'inflamado' = /p/ de 'corpo' 35,70-35,74, 'po'+'in' 35,78-35,84, /f/ 35,86-35,92, 'lamado' até 36,44, /f/ de 'fica' 36,48 -> mudo 35,82-36,47; 'desinflamou' = 'corpo' até 58,96, 'de' 59,06, /z/ 59,22-59,26, /f/ 59,40-59,54, 'la' 59,56-59,66, 'mou' até 60,11, respiração depois -> mudo 59,05-60,12. piii.wav = seno 1 kHz 1,4 s gerado a -13 dB RMS, volume 1,3 (nível da fala medido no final de v1712-ad01/02), mais longo que todos os mudos.",
   "Produto: ela mostra o pote preto do NAC Always Fit (rótulo AlwaysFit NAC visível) de ~45 s até o fim (folha a cada 3 s, out/v1712-ad03-folha.jpg) -> sem B-roll (regra 4).",
   "Seta: no CTA final 'E nesse link aqui abaixo' (88,85 s do bruto) até o fim, como nos irmãos da mesma copy.",
-  "Copy x fala (legenda segue a fala): 'Ela é a H. pylori', 'todos os sintomas dela e confere aí pra ver se tá tudo certo', 'a noite toda', 'até na sua digestão, tá?', 'a sua imunidade, ixi, vai lá pra baixo', 'algum desses sintomas que eu acabei de falar, é disso aqui que você tá precisando, ó. Ele é o NAC', 'Ele não é remédio, tá? Ele é um suplemento natural', 'E como que você vai encontrar o NAC original? Procura o NAC da Always Fit direto aqui no link abaixo', 'gente', 'na minha respiração', 'produzir mais glutationa', 'ixi, vai embora', 'A fórmula dele', 'as nossas células', 'E nesse link aqui abaixo, ó, o preço está excelente, tá? Uma cápsula por dia', 'E você vai se sentir muito melhor mesmo, tá?'. Nenhuma frase da copy deixou de ser gravada."
+  "Copy x fala (legenda segue a fala): 'Ela é a H. pylori', 'todos os sintomas dela e confere aí pra ver se tá tudo certo', 'a noite toda', 'até na sua digestão, tá?', 'a sua imunidade, ixi, vai lá pra baixo', 'algum desses sintomas que eu acabei de falar, é disso aqui que você tá precisando, ó. Ele é o NAC', 'Ele não é remédio, tá? Ele é um suplemento natural', 'E como que você vai encontrar o NAC original? Procura o NAC da Always Fit direto aqui no link abaixo', 'gente', 'na minha respiração', 'produzir mais glutationa', 'ixi, vai embora', 'A fórmula dele', 'as nossas células', 'E nesse link aqui abaixo, ó, o preço está excelente, tá? Uma cápsula por dia', 'E você vai se sentir muito melhor mesmo, tá?'. Nenhuma frase da copy deixou de ser gravada.",
+  "Portão (final de 92,90 s): REPROVA transcricao-editada = falsa conhecida das palavras bipadas com @ (regra 14/12), nenhuma palavra apagada. 4 REPROVA audio-buraco = alarme falso (out/v1712-ad03-buracos.py + energia em blocos de 10 ms): 33,83 s -> bruto 38,23 (borda de corte mais perto a 0,59 s), 40,80 -> 46,06 (1,05 s), 49,82 -> 56,35 (3,64 s): NÃO há emenda ali; no bruto esses pontos já são oclusões quase mudas (-54 a -58 dB: 37,99 -58, 38,26 -55; 46,09-46,14 -54 a -57; 56,37-56,40 -52 a -54) e o tratamento de áudio do final as leva a -60/-65 dB por 30-60 ms, abaixo do limiar de -58 do portão; 44,31 -> bruto 50,09 fica numa borda de corte de pausa e o bruto já tem blocos < -58 dB ali (50,08 e 50,12-50,15). AVISOS: legenda-sincronia 14-19 s, 46-49 s, 63-66 s = Whisper do rev adiantado (energia do final, out/v1712-ad01-sinc.py v1712-ad03 6: 57 retomadas, legenda (.ass/1,1) - voz mediana +0,01 s, as 4 com |d| 0,26-0,36 são ataques depois de oclusão dentro da palavra: 'qual-QUER', 'pro-CU-ra', 'bron-QUI-te', 'momen-TO'); legenda-falta 'e fígado' 31,6/52,3 s = o rev transcreve o bipe de 'inflamado'/'desinflamou' como 'e fígado'; seta-atraso = 1º 'link' do meio, a seta entra no CTA final como nos irmãos; legenda-relampago 'E A SUA' 0,24 s = fala rápida; audio-buraco curtos = oclusões e pausas do bruto. piii no final: -18,8/-18,9 dB x fala -17,2 dB RMS."
  ],
  "_pendenciasUsuario": [],
  "legenda": "meio",
@@ -16,12 +17,49 @@
  "headline": null,
  "cortar": [],
  "manter": [],
- "mudosBruto": [[17.14, 17.86], [30.0, 30.35], [35.82, 36.47], [59.05, 60.12]],
+ "mudosBruto": [
+  [
+   17.14,
+   17.86
+  ],
+  [
+   30.0,
+   30.35
+  ],
+  [
+   35.82,
+   36.47
+  ],
+  [
+   59.05,
+   60.12
+  ]
+ ],
  "sons": [
-  {"de": 17.14, "arquivo": "public/projetos/v1712-ad03/piii.wav", "dur": 0.75, "volume": 1.3},
-  {"de": 30.0, "arquivo": "public/projetos/v1712-ad03/piii.wav", "dur": 0.38, "volume": 1.3},
-  {"de": 35.82, "arquivo": "public/projetos/v1712-ad03/piii.wav", "dur": 0.68, "volume": 1.3},
-  {"de": 59.05, "arquivo": "public/projetos/v1712-ad03/piii.wav", "dur": 1.1, "volume": 1.3}
+  {
+   "de": 17.14,
+   "arquivo": "public/projetos/v1712-ad03/piii.wav",
+   "dur": 0.75,
+   "volume": 1.3
+  },
+  {
+   "de": 30.0,
+   "arquivo": "public/projetos/v1712-ad03/piii.wav",
+   "dur": 0.38,
+   "volume": 1.3
+  },
+  {
+   "de": 35.82,
+   "arquivo": "public/projetos/v1712-ad03/piii.wav",
+   "dur": 0.68,
+   "volume": 1.3
+  },
+  {
+   "de": 59.05,
+   "arquivo": "public/projetos/v1712-ad03/piii.wav",
+   "dur": 1.1,
+   "volume": 1.3
+  }
  ],
  "produto": [],
  "fotos": [],
