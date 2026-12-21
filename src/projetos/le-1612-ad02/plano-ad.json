@@ -8,7 +8,8 @@
   "piii: tom de 1 kHz gerado (public/projetos/le-1612-ad02/piii.wav, 0,69 s) no lugar de 'perigoso' medida pela energia (fim de 'é' 10,04; oclusão do /p/ 10,06-10,10; /s/ 10,54-10,61; 'o' até 10,72); manter [10,50, 10,78] para o corte de pausas não encurtar o trecho bipado.",
   "Roupa: blazer preto o vídeo todo, sentada (o roteiro pedia roupa normal no gancho e jaleco/blusa clara social na parte do especialista): material gravado, não é coisa de edição.",
   "semGrafia: a correção automática de grafia pela copy trocaria 'muita atenção' (falado) por 'muito a atenção'; legenda segue a fala (regra 16/12).",
-  "Sem música: suplemento (roteiro de suplementos) e regra 13."
+  "Sem música: suplemento (roteiro de suplementos) e regra 13.",
+  "Bordas dos cortes de pausa medidas (out/le-1612-ad01-bordas.py le-1612-ad02, regras 12/12 e 14/12): manter em 26 pontos em que o corte comia fim de palavra fraco ou /s/ /f/ de início ('Fica' 11,16; 'no seu' 4,15) e nos cortes curtos dentro de fala contínua (out/le-1612-ad01-manter-bordas.py). Sobras de 'sss' depois de 65,62/127,08/149,82 são respiração."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
