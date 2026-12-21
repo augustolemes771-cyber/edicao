@@ -1,0 +1,32 @@
+{
+ "_roteiro": "Vanessa: 17/12 AD 05 - Complexo B Revita (seção 'AD 05 - Complexo B - Revita' do roteiro entrada/lote2112/rot/fe.md, idêntica em le.md: 'Eu deito pra dormir e meus pés começam a queimar' B12/B6/B1/B9; a ficha casou errado com v.md [352], casamento 0,37) (MOSTRA o produto: pote Complexo B nas mãos de 'nesse daqui, ó' até o fim -> sem B-roll); duplas/2 personagens como a ref ssstik.io_1795281074632: um arquivo só com os 2 lados gravados (quem pergunta de blazer bege, inclinada entrando pela ESQUERDA = voz do lado; quem responde de vermelho sentada com a xícara de vidro, joga o comprimido e diz 'Vitamina B..') -> scripts/duplas-lado.py entrada/lote2112/v1712-ad05-duplas.json (recorte no lugar gravado -30 px, sem espelho, escala 1.0, fundo 1,15x deslocado para a direita, saiEntra 0,35 s pela esquerda); gancho 0-23,32 s; corpo em tela cheia; seta até o fim; sem headline (o roteiro não pede)",
+ "_copy": "Copy:  Eu deito pra dormir e meus pés começam a queimar, parece que tão pegando fogo. Vitamina B12. Fica aquele formigamento nos pés e nas mãos, que vai e volta. Vitamina B6. Eu como banana todo dia e, mesmo assim, a cãibra me pega. Vitamina B1. Eu ando tão esquecida que nem lembro o que almocei ontem. Vitamina B9. O problema é que, pra conseguir todas essas vitaminas, eu ia ter que comprar cada uma separada.  Sai caríssimo, e eu ia virar um porta-comprimidos ambulante, tomando cápsula o dia inteiro. E foi justamente por isso que eu pesquisei e descobri que existe um suplemento com o complexo B completo, tudo num pote só. Mas antes de comprar o seu, você precisa verificar se a fórmula traz a B12 e a B9 na forma metilada, que é a forma ativa, aquela que o corpo reconhece e aproveita. E se traz a B6 e a B1 junto, porque elas trabalham em conjunto. E tudo isso eu encontrei nesse aqui: o Complexo B da Revita Beauty. Olha só, são as 8 vitaminas do complexo B, uma cápsula por dia, e o potinho dura 2 meses. Só não cometa o erro que eu cometi. Eu comprei pagando o preço cheio, e logo depois ele entrou em promoção. Dá pra levar 1, 2 ou 3 potes, e quem leva mais de um já deixa a rotina garantida por meses. Mas é oferta relâmpago e pode acabar a qualquer momento. Se o link ainda estiver aparecendo aqui embaixo pra você, é porque ainda tem unidade. Então corre.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "_avisos": [
+  "seção do roteiro: a ficha casou v.md [352] (AD 07 Vanessa, cabelo/imunidade), mas a fala é a copy do 'AD 05 - Complexo B - Revita' de fe.md/le.md (pés queimando, formigamento, banana/cãibra, esquecida; B12, B6, B1, B9). Usada a seção da fala. Diferença no EDITOR: essa seção pede B-roll 'sem tela dividida' se não tiver o produto; ela mostra o produto, então não há B-roll em nenhuma das duas.",
+  "gancho montado com duplas-lado (bruto novo 98,0 s = gancho 23,32 s + corpo do original 64,35-139,0 s); transcrição = duplas-gancho.json + Whisper do original deslocado -41,03 s ('O' de 'O problema' inserido: o Whisper o pôs em 64,12, antes do corte), realinhado palavra a palavra por MMS_FA (out/v1712-ad05-alinhar.py; B12/B6/B1/B9 normalizados para 'be doze' etc.)",
+  "duplas par 1: a tomada de quem responde começa só 0,2 s antes da 1ª resposta; a espera dela durante a 1ª pergunta usa o trecho calado 39,3-43,3 s do original (logo depois do 1º comprimido, não usado em outro par) + 36,93-37,27 s; o salto de pose cai em 4,26 s do gancho, junto do início da resposta (aviso do duplas-lado)",
+  "máscara RVM pegou a cadeira cinza vazia do cenário de quem pergunta (aparecia sobre o peito de quem responde nos pares 3-4): retângulo preto x 412-1080 / y 945-1375 na máscara (mascara-orig.mp4 guardada)",
+  "a criadora falou 'Sairia caríssimo', 'pesquisei muito', 'Tudo num pote só', 'nesse daqui, ó. Esse aqui, ó.', 'tá?', 'viu?', 'um, dois, três potes', 'no estoque': legenda segue a fala (regra de 16/12); 'Esse aqui, ó' mantido: é o gesto de mostrar o pote, não recomeço de frase",
+  "grafia: 'porta comprimida' (Whisper) -> 'porta comprimido'",
+  "_musica: o roteiro não pede música; nome padrão dos ADs da Vanessa só para o nome do arquivo; nenhuma música entra no vídeo (regra 13)"
+ ],
+ "_pendenciasUsuario": [],
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "manter": [
+  [
+   0,
+   23.45
+  ]
+ ],
+ "semRegravacao": true,
+ "cortar": [],
+ "produto": [],
+ "fotos": [],
+ "split": [],
+ "fundo": [],
+ "sons": [],
+ "headline": null
+}
