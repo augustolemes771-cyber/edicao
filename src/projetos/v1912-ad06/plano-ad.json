@@ -8,12 +8,66 @@
   "FORMATO: a ficha detectou duplas, mas as duas pessoas foram gravadas juntas no mesmo quadro (um homem real faz quem reclama): é a conversa da ref já pronta na câmera; sem duplas-lado, sem recorte nem máscara.",
   "Transcrição do Whisper adiantada até 1,5 s no gancho (ex.: 'Minha imunidade' 21,26 x voz em 22,74): realinhada palavra a palavra por MMS_FA (out/v1912-ad06-alinhar.py; original em transcricao-whisper.json); os inícios batem com o fim das pausas do silencios.json. 'formativa' dividida em 'forma' + 'ativa.'; 'porta-compromido' -> 'porta-comprimido'.",
   "A criadora e o ator falaram 'Meu cabelo e as minhas unhas são tão fracas que quebram', 'Eu acordo cansado mesmo dormindo oito horas', 'Sairia caríssimo e eu ainda iria virar', 'tomando várias cápsulas ao longo do dia', 'Ele é o complexo B da Revita Beauty', acrescentaram 'Ele é em cápsula e você toma só uma por dia. Depois da sua principal refeição. O que deixa tudo mais prático...' (não está na copy) e 'tá?'/'viu?'/'corre lá e garante o seu': legenda segue a fala (regra de 16/12); o trecho a mais foi mantido (fala do produto, sem tomada errada).",
-  "_musica: o roteiro não pede música; nome padrão dos ADs da Vanessa só para o nome do arquivo; nenhuma música entra no vídeo (regra 13)"
+  "_musica: o roteiro não pede música; nome padrão dos ADs da Vanessa só para o nome do arquivo; nenhuma música entra no vídeo (regra 13)",
+  "manter nas bordas de 12 cortes de pausa com voz (fim de 'B3', /s/ de 'Sairia', 'Só', 'se', 'vitaminas' e pausas curtas < 0,25 s no meio das frases do corpo), medidas pela energia 150-4000 Hz e razão >4,5 kHz em blocos de 10 ms (out/v1912-ad06-bordas.py; lições 12/12 e 14/12)"
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
  "legenda": "meio",
- "manter": [],
+ "manter": [
+  [
+   14.55,
+   14.76
+  ],
+  [
+   36.2,
+   36.37
+  ],
+  [
+   42.53,
+   42.8
+  ],
+  [
+   80.56,
+   80.8
+  ],
+  [
+   85.9,
+   86.07
+  ],
+  [
+   92.76,
+   93.0
+  ],
+  [
+   98.23,
+   98.34
+  ],
+  [
+   100.46,
+   100.57
+  ],
+  [
+   107.03,
+   107.14
+  ],
+  [
+   111.22,
+   111.4
+  ],
+  [
+   114.13,
+   114.27
+  ],
+  [
+   5.6,
+   5.84
+  ],
+  [
+   117.58,
+   117.7
+  ]
+ ],
  "cortar": [],
  "produto": [],
  "fotos": [],
