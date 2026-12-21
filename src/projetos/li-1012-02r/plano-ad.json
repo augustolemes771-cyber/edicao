@@ -5,20 +5,101 @@
  "_musica": "Espresso - Sabrina Carpenter",
  "split": [],
  "fotos": [
-  {"de": 0, "ate": 4.2, "img": "public/projetos/li-1012-02r/headline.png", "modo": "canto", "box": [72, 170, 935, 90]},
-  {"de": 2.42, "ate": 3.38, "img": "public/projetos/li-1012-02r/foto1-intestino.png", "modo": "canto", "box": [30, 290, 300, 422]},
-  {"de": 3.38, "ate": 5.78, "img": "public/projetos/li-1012-02r/foto2-barriga.png", "modo": "canto", "box": [20, 280, 360, 440]}
+  {
+   "de": 0,
+   "ate": 4.2,
+   "img": "public/projetos/li-1012-02r/headline.png",
+   "modo": "canto",
+   "box": [
+    72,
+    170,
+    935,
+    90
+   ]
+  },
+  {
+   "de": 2.42,
+   "ate": 3.38,
+   "img": "public/projetos/li-1012-02r/foto1-intestino.png",
+   "modo": "canto",
+   "box": [
+    30,
+    290,
+    300,
+    422
+   ]
+  },
+  {
+   "de": 3.38,
+   "ate": 5.78,
+   "img": "public/projetos/li-1012-02r/foto2-barriga.png",
+   "modo": "canto",
+   "box": [
+    20,
+    280,
+    360,
+    440
+   ]
+  }
  ],
  "produto": [],
  "headline": null,
  "sons": [
-  {"de": 2.42, "arquivo": "public/projetos/li-1012-02r/ronco-estomago.wav", "inicio": 0, "dur": 1.0, "volume": 0.3, "modo": "mistura"},
-  {"de": 3.42, "arquivo": "public/projetos/li-1012-02r/ronco-estomago.wav", "inicio": 1.0, "dur": 2.0, "volume": 0.15, "modo": "mistura"}
+  {
+   "de": 2.42,
+   "arquivo": "public/projetos/li-1012-02r/ronco-estomago.wav",
+   "inicio": 0,
+   "dur": 1.0,
+   "volume": 0.3,
+   "modo": "mistura"
+  },
+  {
+   "de": 3.42,
+   "arquivo": "public/projetos/li-1012-02r/ronco-estomago.wav",
+   "inicio": 1.0,
+   "dur": 2.0,
+   "volume": 0.15,
+   "modo": "mistura"
+  }
  ],
  "legenda": "meio",
  "estiloLegenda": "vermelho",
- "cortar": [[28.45, 30.77]],
- "manter": [[2.42, 3.42]],
+ "cortar": [
+  [
+   28.45,
+   30.77
+  ]
+ ],
+ "manter": [
+  [
+   2.42,
+   3.42
+  ],
+  [
+   38.78,
+   38.98
+  ],
+  [
+   65.18,
+   65.3
+  ],
+  [
+   68.79,
+   68.91
+  ],
+  [
+   80.38,
+   80.52
+  ],
+  [
+   93.88,
+   94.1
+  ],
+  [
+   99.9,
+   100.05
+  ]
+ ],
  "_avisos": [],
  "_pendenciasUsuario": []
 }
