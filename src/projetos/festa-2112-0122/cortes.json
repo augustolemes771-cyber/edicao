@@ -1,0 +1,2003 @@
+{
+ "bpm": 135,
+ "fps": 30,
+ "quadros": 1707,
+ "drops": [
+  0,
+  16,
+  40,
+  52,
+  88
+ ],
+ "cortes": [
+  {
+   "i": 0,
+   "batida": 0.0,
+   "batidas": 1,
+   "q0": 0,
+   "q1": 13,
+   "clipe": "IMG_1856",
+   "fonte": 4.3,
+   "vel": 1,
+   "foco": [
+    0.36,
+    0.28
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.18,
+    "z1": 1.0
+   },
+   "transicao": "abre em flash branco de 2 quadros (emenda com o flash final, loop)",
+   "efeitos": "DJ de frente, bem iluminado, logo BOSS. Impacto + sub, tremor 6 quadros, RGB split 4 quadros, OndaChoque dourada",
+   "secao": "A gancho | b0 | q0",
+   "zoomTexto": "1,18 para 1,00 em 6 quadros (punch de impacto)"
+  },
+  {
+   "i": 1,
+   "batida": 1.0,
+   "batidas": 0.5,
+   "q0": 13,
+   "q1": 20,
+   "clipe": "IMG_1860",
+   "fonte": 64.6,
+   "vel": 1,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.0,
+    "z1": 1.12
+   },
+   "transicao": "corte seco",
+   "efeitos": "cone do alto-falante em macro; pulso forte de escala",
+   "secao": "A gancho | b1 | q13",
+   "zoomTexto": "1,00 para 1,12"
+  },
+  {
+   "i": 2,
+   "batida": 1.5,
+   "batidas": 0.5,
+   "q0": 20,
+   "q1": 27,
+   "clipe": "IMG_1852",
+   "fonte": 13.45,
+   "vel": 1,
+   "foco": [
+    0.55,
+    0.45
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.1,
+    "z1": 1.1
+   },
+   "transicao": "corte seco + estrobo de 1 quadro",
+   "efeitos": "mulheres com as mãos para o alto; +0,5 EV",
+   "secao": "A gancho | b1,5 | q20",
+   "zoomTexto": "1,10"
+  },
+  {
+   "i": 3,
+   "batida": 2.0,
+   "batidas": 1,
+   "q0": 27,
+   "q1": 40,
+   "clipe": "IMG_1852",
+   "fonte": 2.05,
+   "vel": 1,
+   "foco": [
+    0.45,
+    0.22
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "transicao": "corte seco no bumbo",
+   "efeitos": "close 3/4 do DJ, rosto e brinco nítidos. NomeAllves3D bate na tela (slam) na faixa y 58-70%",
+   "secao": "A gancho | b2 | q27",
+   "zoomTexto": "1,00 para 1,06"
+  },
+  {
+   "i": 4,
+   "batida": 3.0,
+   "batidas": 1,
+   "q0": 40,
+   "q1": 53,
+   "clipe": "IMG_1852",
+   "fonte": 2.28,
+   "vel": 0.5,
+   "foco": [
+    0.48,
+    0.22
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.06,
+    "z1": 1.12
+   },
+   "transicao": "rampa 1,0 para 0,5 no mesmo plano",
+   "efeitos": "na batida 3,5: rewind com glitch (quadros invertidos + scanlines); o nome se desfaz em partículas de ouro",
+   "secao": "A gancho | b3 | q40",
+   "zoomTexto": "1,06 para 1,12"
+  },
+  {
+   "i": 5,
+   "batida": 4.0,
+   "batidas": 2,
+   "q0": 53,
+   "q1": 80,
+   "clipe": "IMG_1859",
+   "fonte": 5.95,
+   "vel": 1,
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.0,
+    "z1": 1.08
+   },
+   "transicao": "sai do rewind em corte seco",
+   "efeitos": "paredão limpo com LEDs coloridos. LogoEvento em stinger (35% da largura) + Coroa3D girando acima; somem na batida 6",
+   "secao": "B build | b4 | q53",
+   "zoomTexto": "1,00 para 1,08 (push-in lento)"
+  },
+  {
+   "i": 6,
+   "batida": 6.0,
+   "batidas": 2,
+   "q0": 80,
+   "q1": 107,
+   "clipe": "IMG_1860",
+   "fonte": 33.6,
+   "vel": 0.5,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.25,
+    "z1": 1.32
+   },
+   "transicao": "corte seco",
+   "efeitos": "slow: DJ de perfil, mãos na controladora sob luz quente, letras nas costas. PoeiraOuroLuz leve",
+   "secao": "B build | b6 | q80",
+   "zoomTexto": "1,25 para 1,32"
+  },
+  {
+   "i": 7,
+   "batida": 8.0,
+   "batidas": 1,
+   "q0": 107,
+   "q1": 120,
+   "clipe": "IMG_1851",
+   "fonte": 17.32,
+   "vel": 1,
+   "foco": [
+    0.45,
+    0.72
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.15,
+    "z1": 1.15
+   },
+   "transicao": "corte na batida",
+   "efeitos": "close das mãos nos knobs; pulso",
+   "secao": "B build | b8 | q107",
+   "zoomTexto": "1,15"
+  },
+  {
+   "i": 8,
+   "batida": 9.0,
+   "batidas": 1,
+   "q0": 120,
+   "q1": 133,
+   "clipe": "IMG_1860",
+   "fonte": 13.62,
+   "vel": 1,
+   "foco": [
+    0.55,
+    0.6
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.2,
+    "z1": 1.2
+   },
+   "transicao": "corte na batida",
+   "efeitos": "moças sorrindo para a câmera na pista; +0,7 EV e redução de ruído",
+   "secao": "B build | b9 | q120",
+   "zoomTexto": "1,20"
+  },
+  {
+   "i": 9,
+   "batida": 10.0,
+   "batidas": 1,
+   "q0": 133,
+   "q1": 147,
+   "clipe": "IMG_1852",
+   "fonte": 9.95,
+   "vel": 1,
+   "foco": [
+    0.52,
+    0.25
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.0,
+    "z1": 1.08
+   },
+   "transicao": "corte na batida",
+   "efeitos": "câmera chega no DJ de perfil, brinco e rosto iluminados",
+   "secao": "B build | b10 | q133",
+   "zoomTexto": "1,00 para 1,08"
+  },
+  {
+   "i": 10,
+   "batida": 11.0,
+   "batidas": 1,
+   "q0": 147,
+   "q1": 160,
+   "clipe": "IMG_1860",
+   "fonte": 6.6,
+   "vel": 1,
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.0,
+    "z1": 1.0
+   },
+   "transicao": "corte na batida",
+   "efeitos": "paredão na caminhonete com LEDs verde e vermelho, gente em cima",
+   "secao": "B build | b11 | q147",
+   "zoomTexto": "1,00"
+  },
+  {
+   "i": 11,
+   "batida": 12.0,
+   "batidas": 0.5,
+   "q0": 160,
+   "q1": 167,
+   "clipe": "IMG_1856",
+   "fonte": 15.5,
+   "vel": 1,
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.0,
+    "z1": 1.0
+   },
+   "transicao": "corte seco (meia batida)",
+   "efeitos": "paredão vermelho com pés dançando; estrobo crescente começa",
+   "secao": "B build | b12 | q160",
+   "zoomTexto": "1,00"
+  },
+  {
+   "i": 12,
+   "batida": 12.5,
+   "batidas": 0.5,
+   "q0": 167,
+   "q1": 173,
+   "clipe": "IMG_1851",
+   "fonte": 0.1,
+   "vel": 1,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.1,
+    "z1": 1.1
+   },
+   "transicao": "corte seco (meia batida)",
+   "efeitos": "DJ de perfil girando knobs",
+   "secao": "B build | b12,5 | q167",
+   "zoomTexto": "1,10"
+  },
+  {
+   "i": 13,
+   "batida": 13.0,
+   "batidas": 0.5,
+   "q0": 173,
+   "q1": 180,
+   "clipe": "IMG_1858",
+   "fonte": 7.4,
+   "vel": 1,
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.2,
+    "z1": 1.2
+   },
+   "transicao": "corte seco (meia batida)",
+   "efeitos": "paredão com LEDs brancos e azuis",
+   "secao": "B build | b13 | q173",
+   "zoomTexto": "1,20"
+  },
+  {
+   "i": 14,
+   "batida": 13.5,
+   "batidas": 0.5,
+   "q0": 180,
+   "q1": 187,
+   "clipe": "IMG_1856",
+   "fonte": 2.5,
+   "vel": 1,
+   "foco": [
+    0.43,
+    0.33
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.3,
+    "z1": 1.3
+   },
+   "transicao": "corte seco (meia batida)",
+   "efeitos": "DJ de frente bem iluminado",
+   "secao": "B build | b13,5 | q180",
+   "zoomTexto": "1,30"
+  },
+  {
+   "i": 15,
+   "batida": 14.0,
+   "batidas": 0.25,
+   "q0": 187,
+   "q1": 190,
+   "clipe": "IMG_1856",
+   "fonte": 30.5,
+   "vel": 1,
+   "foco": [
+    0.4,
+    0.7
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.0,
+    "z1": 1.0
+   },
+   "transicao": "stutter: flash de 3 quadros",
+   "efeitos": "cone em macro; RGB split",
+   "secao": "B build | b14 | q187",
+   "zoomTexto": "1,00"
+  },
+  {
+   "i": 16,
+   "batida": 14.25,
+   "batidas": 0.25,
+   "q0": 190,
+   "q1": 193,
+   "clipe": "IMG_1863",
+   "fonte": 33,
+   "vel": 1,
+   "foco": [
+    0.5,
+    0.27
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.1,
+    "z1": 1.1
+   },
+   "transicao": "stutter: flash de 3 quadros",
+   "efeitos": "DJ cantando de frente; RGB split",
+   "secao": "B build | b14,25 | q190",
+   "zoomTexto": "1,10"
+  },
+  {
+   "i": 17,
+   "batida": 14.5,
+   "batidas": 0.25,
+   "q0": 193,
+   "q1": 197,
+   "clipe": "IMG_1860",
+   "fonte": 57.3,
+   "vel": 1,
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.2,
+    "z1": 1.2
+   },
+   "transicao": "stutter: flash de 4 quadros",
+   "efeitos": "pista com mulheres dançando; RGB split",
+   "secao": "B build | b14,5 | q193",
+   "zoomTexto": "1,20"
+  },
+  {
+   "i": 18,
+   "batida": 14.75,
+   "batidas": 0.25,
+   "q0": 197,
+   "q1": 200,
+   "clipe": "IMG_1856",
+   "fonte": 1.85,
+   "vel": 1,
+   "foco": [
+    0.33,
+    0.27
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.3,
+    "z1": 1.3
+   },
+   "transicao": "stutter: flash de 3 quadros",
+   "efeitos": "DJ de perfil em close; RGB split",
+   "secao": "B build | b14,75 | q197",
+   "zoomTexto": "1,30"
+  },
+  {
+   "i": 19,
+   "batida": 15.0,
+   "batidas": 1,
+   "q0": 200,
+   "q1": 213,
+   "clipe": "IMG_1863",
+   "fonte": 20.6,
+   "vel": 1,
+   "foco": [
+    0.52,
+    0.24
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.2,
+    "z1": 0.92
+   },
+   "transicao": "corte seco; congela na batida 15,5 (fonte 20,82)",
+   "efeitos": "DJ cantando de frente. No congelado: Coroa3D cai e pousa na cabeça dele (topo da cabeça em x 0,52 y 0,13) com flash dourado; últimos 2 quadros pretos e mudos",
+   "secao": "B build | b15 | q200",
+   "zoomTexto": "1,20 para 0,92 com bordas escurecendo (vácuo)"
+  },
+  {
+   "i": 20,
+   "batida": 16.0,
+   "batidas": 2,
+   "q0": 213,
+   "q1": 240,
+   "clipe": "IMG_1852",
+   "fonte": 12,
+   "vel": 1,
+   "foco": [
+    0.38,
+    0.22
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.15,
+    "z1": 1.0
+   },
+   "transicao": "entra do preto no impacto",
+   "efeitos": "DROP 1: DJ surge da nuvem de fumaça, rosto nítido. Flash 2 quadros, tremor, RGB split, OndaChoque, ConfeteOuroPrata por 1 compasso",
+   "secao": "C drop 1 | b16 | q213",
+   "zoomTexto": "1,15 para 1,00"
+  },
+  {
+   "i": 21,
+   "batida": 18.0,
+   "batidas": 1,
+   "q0": 240,
+   "q1": 253,
+   "clipe": "IMG_1856",
+   "fonte": 29.8,
+   "vel": 1,
+   "foco": [
+    0.4,
+    0.7
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.0,
+    "z1": 1.1
+   },
+   "transicao": "corte no bumbo",
+   "efeitos": "macro inclinado dos alto-falantes; pulso forte",
+   "secao": "C drop 1 | b18 | q240",
+   "zoomTexto": "1,00 para 1,10"
+  },
+  {
+   "i": 22,
+   "batida": 19.0,
+   "batidas": 1,
+   "q0": 253,
+   "q1": 267,
+   "clipe": "IMG_1858",
+   "fonte": 0.9,
+   "vel": 1,
+   "foco": [
+    0.4,
+    0.28
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.1,
+    "z1": 1.1
+   },
+   "transicao": "corte no bumbo",
+   "efeitos": "DJ de perfil, rosto e brinco nítidos",
+   "secao": "C drop 1 | b19 | q253",
+   "zoomTexto": "1,10"
+  },
+  {
+   "i": 23,
+   "batida": 20.0,
+   "batidas": 3,
+   "q0": 267,
+   "q1": 307,
+   "clipe": "IMG_1863",
+   "fonte": 32.6,
+   "vel": 1,
+   "foco": [
+    0.5,
+    0.27
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.0,
+    "z1": 1.05
+   },
+   "transicao": "corte no bumbo",
+   "efeitos": "cartão de apresentação: DJ centralizado cantando forte, controladora inteira. NomeAllves3D entra por trás do DJ (máscara RVM) + LasersLeque finos ao fundo; varredura de luz no cromado a cada batida",
+   "secao": "C drop 1 | b20 | q267",
+   "zoomTexto": "1,00 para 1,05 (dolly)"
+  },
+  {
+   "i": 24,
+   "batida": 23.0,
+   "batidas": 3,
+   "q0": 307,
+   "q1": 347,
+   "clipe": "IMG_1863",
+   "fonte": 33.93,
+   "vel": 1,
+   "foco": [
+    0.5,
+    0.27
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.25,
+    "z1": 1.3
+   },
+   "transicao": "jump-cut na batida 23",
+   "efeitos": "o nome continua atrás e sai em varredura de luz na batida 26; lasers somem junto",
+   "secao": "C drop 1 | b23 | q307",
+   "zoomTexto": "1,25 para 1,30 (jump-cut de zoom no mesmo plano)"
+  },
+  {
+   "i": 25,
+   "batida": 26.0,
+   "batidas": 1,
+   "q0": 347,
+   "q1": 360,
+   "clipe": "IMG_1860",
+   "fonte": 16,
+   "vel": 1,
+   "foco": [
+    0.3,
+    0.38
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.1,
+    "z1": 1.1
+   },
+   "transicao": "corte seco (compasso limpo)",
+   "efeitos": "DJ concentrado de perfil, luz azul; só pulso",
+   "secao": "C drop 1 | b26 | q347",
+   "zoomTexto": "1,10"
+  },
+  {
+   "i": 26,
+   "batida": 27.0,
+   "batidas": 1,
+   "q0": 360,
+   "q1": 373,
+   "clipe": "IMG_1856",
+   "fonte": 31,
+   "vel": 1,
+   "foco": [
+    0.4,
+    0.7
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.0,
+    "z1": 1.1
+   },
+   "transicao": "corte seco",
+   "efeitos": "macro dos cones; só pulso",
+   "secao": "C drop 1 | b27 | q360",
+   "zoomTexto": "1,00 para 1,10"
+  },
+  {
+   "i": 27,
+   "batida": 28.0,
+   "batidas": 1,
+   "q0": 373,
+   "q1": 387,
+   "clipe": "IMG_1860",
+   "fonte": 86,
+   "vel": 1,
+   "foco": [
+    0.45,
+    0.28
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.15,
+    "z1": 1.15
+   },
+   "transicao": "corte seco",
+   "efeitos": "DJ de perfil cantando e mixando",
+   "secao": "C drop 1 | b28 | q373",
+   "zoomTexto": "1,15"
+  },
+  {
+   "i": 28,
+   "batida": 29.0,
+   "batidas": 1,
+   "q0": 387,
+   "q1": 400,
+   "clipe": "IMG_1856",
+   "fonte": 9.2,
+   "vel": 1,
+   "foco": [
+    0.5,
+    0.22
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.0,
+    "z1": 1.0
+   },
+   "transicao": "corte seco",
+   "efeitos": "DJ em close, vira o rosto e fala, muita energia",
+   "secao": "C drop 1 | b29 | q387",
+   "zoomTexto": "1,00"
+  },
+  {
+   "i": 29,
+   "batida": 30.0,
+   "batidas": 2,
+   "q0": 400,
+   "q1": 427,
+   "clipe": "IMG_1860",
+   "fonte": 14.4,
+   "vel": 1,
+   "foco": [
+    0.4,
+    0.5
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.0,
+    "z1": 1.0
+   },
+   "transicao": "whip natural do próprio clipe, reforçado com borrão direcional",
+   "efeitos": "a câmera desce da pista (moças e carro com LED) até o DJ na controladora; whoosh",
+   "secao": "C drop 1 | b30 | q400",
+   "zoomTexto": "1,00"
+  },
+  {
+   "i": 30,
+   "batida": 32.0,
+   "batidas": 2,
+   "q0": 427,
+   "q1": 453,
+   "clipe": "IMG_1863",
+   "fonte": 24.183,
+   "vel": 1,
+   "foco": [
+    0.5,
+    0.22
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "transicao": "entra do whip",
+   "efeitos": "SYNC com o áudio: DJ canta de perfil e leva a mão à boca",
+   "secao": "D break e punho | b32 | q427",
+   "zoomTexto": "1,00 para 1,06"
+  },
+  {
+   "i": 31,
+   "batida": 34.0,
+   "batidas": 1,
+   "q0": 453,
+   "q1": 467,
+   "clipe": "IMG_1860",
+   "fonte": 57.2,
+   "vel": 1,
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.15,
+    "z1": 1.15
+   },
+   "transicao": "corte seco",
+   "efeitos": "pista cheia, mulheres dançando com copo; +0,5 EV",
+   "secao": "D break e punho | b34 | q453",
+   "zoomTexto": "1,15"
+  },
+  {
+   "i": 32,
+   "batida": 35.0,
+   "batidas": 1,
+   "q0": 467,
+   "q1": 480,
+   "clipe": "IMG_1852",
+   "fonte": 13.42,
+   "vel": 0.5,
+   "foco": [
+    0.55,
+    0.45
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.1,
+    "z1": 1.1
+   },
+   "transicao": "corte seco",
+   "efeitos": "slow: mulheres com as mãos para o alto; vazamento de luz dourado; +0,5 EV",
+   "secao": "D break e punho | b35 | q467",
+   "zoomTexto": "1,10"
+  },
+  {
+   "i": 33,
+   "batida": 36.0,
+   "batidas": 2,
+   "q0": 480,
+   "q1": 507,
+   "clipe": "IMG_1860",
+   "fonte": 36,
+   "vel": 0.5,
+   "foco": [
+    0.6,
+    0.45
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.1,
+    "z1": 1.2
+   },
+   "transicao": "corte no início do break",
+   "efeitos": "BREAK: slow do DJ de perfil com as mãos na luz quente; pulso desligado, dessaturação 25%, PoeiraOuroLuz flutuando, riser",
+   "secao": "D break e punho | b36 | q480",
+   "zoomTexto": "1,10 para 1,20"
+  },
+  {
+   "i": 34,
+   "batida": 38.0,
+   "batidas": 2,
+   "q0": 507,
+   "q1": 533,
+   "clipe": "IMG_1863",
+   "fonte": 26.848,
+   "vel": 1,
+   "foco": [
+    0.5,
+    0.22
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.0,
+    "z1": 1.15
+   },
+   "transicao": "corte seco",
+   "efeitos": "SYNC: DJ canta de cabeça erguida, aponta a mesa e começa a subir o punho. Preto e branco progressivo; congela no último 1/4 de batida; 2 quadros pretos e mudos",
+   "secao": "D break e punho | b38 | q507",
+   "zoomTexto": "1,00 para 1,15 (lento)"
+  },
+  {
+   "i": 35,
+   "batida": 40.0,
+   "batidas": 2,
+   "q0": 533,
+   "q1": 560,
+   "clipe": "IMG_1863",
+   "fonte": 27.736,
+   "vel": 1,
+   "foco": [
+    0.5,
+    0.2
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.2,
+    "z1": 1.0
+   },
+   "transicao": "entra do preto no impacto",
+   "efeitos": "DROP SYNC: punho levantado no grave real. Cor volta saturada, flash, tremor, RGB split, OndaChoque, LasersLeque por 4 batidas",
+   "secao": "D break e punho | b40 | q533",
+   "zoomTexto": "1,20 para 1,00"
+  },
+  {
+   "i": 36,
+   "batida": 42.0,
+   "batidas": 1,
+   "q0": 560,
+   "q1": 573,
+   "clipe": "IMG_1858",
+   "fonte": 22.5,
+   "vel": 1,
+   "foco": [
+    0.5,
+    0.7
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.2,
+    "z1": 1.2
+   },
+   "transicao": "corte seco + estrobo",
+   "efeitos": "pista lotada, mulheres em primeiro plano; +0,5 EV",
+   "secao": "D break e punho | b42 | q560",
+   "zoomTexto": "1,20"
+  },
+  {
+   "i": 37,
+   "batida": 43.0,
+   "batidas": 1,
+   "q0": 573,
+   "q1": 587,
+   "clipe": "IMG_1861",
+   "fonte": 0.3,
+   "vel": 1,
+   "foco": [
+    0.45,
+    0.75
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.6,
+    "z1": 1.6
+   },
+   "transicao": "corte seco",
+   "efeitos": "pista lotada vista do alto, luz vermelha; +0,7 EV e redução de ruído",
+   "secao": "D break e punho | b43 | q573",
+   "zoomTexto": "1,60 (enquadrar a metade de baixo; em cima são galhos)"
+  },
+  {
+   "i": 38,
+   "batida": 44.0,
+   "batidas": 2,
+   "q0": 587,
+   "q1": 613,
+   "clipe": "IMG_1863",
+   "fonte": 29.513,
+   "vel": 1,
+   "foco": [
+    0.5,
+    0.27
+   ],
+   "zoom": {
+    "tipo": "punch",
+    "z0": 1.0,
+    "z1": 1.2,
+    "em": 0.43333333333333335
+   },
+   "transicao": "corte no bumbo",
+   "efeitos": "SYNC: DJ vibrando e cantando enquanto mixa; tremor leve no bumbo",
+   "secao": "D break e punho | b44 | q587",
+   "zoomTexto": "1,00; punch para 1,20 na batida 45"
+  },
+  {
+   "i": 39,
+   "batida": 46.0,
+   "batidas": 1,
+   "q0": 613,
+   "q1": 627,
+   "clipe": "IMG_1856",
+   "fonte": 16,
+   "vel": 1,
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.0,
+    "z1": 1.1
+   },
+   "transicao": "corte seco",
+   "efeitos": "paredão vermelho e verde com pés dançando em cima",
+   "secao": "D break e punho | b46 | q613",
+   "zoomTexto": "1,00 para 1,10"
+  },
+  {
+   "i": 40,
+   "batida": 47.0,
+   "batidas": 1,
+   "q0": 627,
+   "q1": 640,
+   "clipe": "IMG_1863",
+   "fonte": 30.845,
+   "vel": 1,
+   "foco": [
+    0.5,
+    0.27
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.1,
+    "z1": 1.5
+   },
+   "transicao": "corte seco; sai em zoom-blur",
+   "efeitos": "SYNC: DJ cantando de frente; eco do áudio começa",
+   "secao": "D break e punho | b47 | q627",
+   "zoomTexto": "1,10 para 1,50"
+  },
+  {
+   "i": 41,
+   "batida": 48.0,
+   "batidas": 2,
+   "q0": 640,
+   "q1": 667,
+   "clipe": "IMG_1860",
+   "fonte": 46.6,
+   "vel": 1,
+   "foco": [
+    0.4,
+    0.3
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.0,
+    "z1": 1.1
+   },
+   "transicao": "entra do zoom-blur",
+   "efeitos": "tensão: DJ de frente levanta o olhar para o público; dessaturação 20%, pulso desligado, riser",
+   "secao": "E clímax | b48 | q640",
+   "zoomTexto": "1,00 para 1,10 (lento)"
+  },
+  {
+   "i": 42,
+   "batida": 50.0,
+   "batidas": 2,
+   "q0": 667,
+   "q1": 693,
+   "clipe": "IMG_1856",
+   "fonte": 4.75,
+   "vel": 0.5,
+   "foco": [
+    0.42,
+    0.27
+   ],
+   "zoom": {
+    "tipo": "degraus",
+    "z": [
+     1.0,
+     1.12,
+     1.25,
+     1.4
+    ]
+   },
+   "transicao": "corte seco",
+   "efeitos": "slow do DJ de frente, bem iluminado; flashes de 1 quadro nas batidas 51 e 51,5; últimos 2 quadros pretos e mudos",
+   "secao": "E clímax | b50 | q667",
+   "zoomTexto": "degraus 1,00 / 1,12 / 1,25 / 1,40 a cada meia batida"
+  },
+  {
+   "i": 43,
+   "batida": 52.0,
+   "batidas": 2,
+   "q0": 693,
+   "q1": 720,
+   "clipe": "IMG_1863",
+   "fonte": 13.55,
+   "vel": 1,
+   "foco": [
+    0.5,
+    0.22
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.25,
+    "z1": 1.0
+   },
+   "transicao": "entra do preto no maior impacto do vídeo",
+   "efeitos": "DROP 2: DJ canta, vira o rosto e gesticula com o braço. Flash, tremor forte, RGB split, OndaChoque dupla, ConfeteOuroPrata por 1 compasso",
+   "secao": "E clímax | b52 | q693",
+   "zoomTexto": "1,25 para 1,00"
+  },
+  {
+   "i": 44,
+   "batida": 54.0,
+   "batidas": 1,
+   "q0": 720,
+   "q1": 733,
+   "clipe": "IMG_1860",
+   "fonte": 52,
+   "vel": 1,
+   "foco": [
+    0.38,
+    0.25
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.1,
+    "z1": 1.1
+   },
+   "transicao": "corte no bumbo",
+   "efeitos": "DJ em close de perfil mixando; tremor no bumbo",
+   "secao": "E clímax | b54 | q720",
+   "zoomTexto": "1,10"
+  },
+  {
+   "i": 45,
+   "batida": 55.0,
+   "batidas": 1,
+   "q0": 733,
+   "q1": 747,
+   "clipe": "IMG_1860",
+   "fonte": 62.728,
+   "vel": 1,
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.0,
+    "z1": 1.0
+   },
+   "transicao": "whip real da câmera chegando no paredão, borrão reforçado",
+   "efeitos": "SYNC: chicote para o paredão de LEDs",
+   "secao": "E clímax | b55 | q733",
+   "zoomTexto": "1,00"
+  },
+  {
+   "i": 46,
+   "batida": 56.0,
+   "batidas": 2,
+   "q0": 747,
+   "q1": 773,
+   "clipe": "IMG_1860",
+   "fonte": 63.173,
+   "vel": 1,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.0,
+    "z1": 1.0
+   },
+   "transicao": "continuação do whip",
+   "efeitos": "SYNC: cones vibrando na batida real, LEDs amarelo e azul. Equalizador3D de barras na base (y 62-72%)",
+   "secao": "E clímax | b56 | q747",
+   "zoomTexto": "1,00; pulso de 5% por batida"
+  },
+  {
+   "i": 47,
+   "batida": 58.0,
+   "batidas": 1,
+   "q0": 773,
+   "q1": 787,
+   "clipe": "IMG_1856",
+   "fonte": 22,
+   "vel": 1,
+   "foco": [
+    0.4,
+    0.33
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.2,
+    "z1": 1.2
+   },
+   "transicao": "corte seco",
+   "efeitos": "DJ de perfil com nuvem de fumaça roxa atrás; equalizador continua",
+   "secao": "E clímax | b58 | q773",
+   "zoomTexto": "1,20"
+  },
+  {
+   "i": 48,
+   "batida": 59.0,
+   "batidas": 1,
+   "q0": 787,
+   "q1": 800,
+   "clipe": "IMG_1860",
+   "fonte": 64.508,
+   "vel": 1,
+   "foco": [
+    0.45,
+    0.6
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.0,
+    "z1": 1.15
+   },
+   "transicao": "corte seco",
+   "efeitos": "SYNC: macro do cone vibrando; equalizador some na batida 60",
+   "secao": "E clímax | b59 | q787",
+   "zoomTexto": "1,00 para 1,15"
+  },
+  {
+   "i": 49,
+   "batida": 60.0,
+   "batidas": 2,
+   "q0": 800,
+   "q1": 827,
+   "clipe": "IMG_1860",
+   "fonte": 64.953,
+   "vel": 1,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.0,
+    "z1": 3.0
+   },
+   "transicao": "corte seco",
+   "efeitos": "SYNC: a câmera entra no cone; whoosh grave",
+   "secao": "E clímax | b60 | q800",
+   "zoomTexto": "1,00 para 3,00 pelo centro do cone com borrão radial (túnel)"
+  },
+  {
+   "i": 50,
+   "batida": 62.0,
+   "batidas": 2,
+   "q0": 827,
+   "q1": 853,
+   "clipe": "IMG_1858",
+   "fonte": 2.6,
+   "vel": 1,
+   "foco": [
+    0.4,
+    0.27
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.6,
+    "z1": 1.0
+   },
+   "transicao": "sai do túnel com borrão radial",
+   "efeitos": "DJ em close girando os knobs, rosto e mãos juntos (um dos melhores planos)",
+   "secao": "E clímax | b62 | q827",
+   "zoomTexto": "1,60 para 1,00 em 6 quadros (saída do túnel)"
+  },
+  {
+   "i": 51,
+   "batida": 64.0,
+   "batidas": 1,
+   "q0": 853,
+   "q1": 867,
+   "clipe": "IMG_1860",
+   "fonte": 66.732,
+   "vel": 1,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.0,
+    "z1": 1.0
+   },
+   "transicao": "corte seco na batida",
+   "efeitos": "SYNC: alto-falantes com LED verde, câmera afastando",
+   "secao": "E clímax | b64 | q853",
+   "zoomTexto": "1,00"
+  },
+  {
+   "i": 52,
+   "batida": 65.0,
+   "batidas": 1,
+   "q0": 867,
+   "q1": 880,
+   "clipe": "IMG_1860",
+   "fonte": 40.6,
+   "vel": 1,
+   "foco": [
+    0.42,
+    0.25
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.15,
+    "z1": 1.15
+   },
+   "transicao": "corte seco na batida",
+   "efeitos": "DJ de perfil, fundo azul, punho no ritmo",
+   "secao": "E clímax | b65 | q867",
+   "zoomTexto": "1,15"
+  },
+  {
+   "i": 53,
+   "batida": 66.0,
+   "batidas": 1,
+   "q0": 880,
+   "q1": 893,
+   "clipe": "IMG_1860",
+   "fonte": 75.7,
+   "vel": 1,
+   "foco": [
+    0.5,
+    0.55
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.0,
+    "z1": 1.1
+   },
+   "transicao": "corte seco na batida",
+   "efeitos": "paredão iluminado com a galera em volta filmando",
+   "secao": "E clímax | b66 | q880",
+   "zoomTexto": "1,00 para 1,10"
+  },
+  {
+   "i": 54,
+   "batida": 67.0,
+   "batidas": 1,
+   "q0": 893,
+   "q1": 907,
+   "clipe": "IMG_1860",
+   "fonte": 68.067,
+   "vel": 1,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.0,
+    "z1": 1.0
+   },
+   "transicao": "corte seco na batida",
+   "efeitos": "SYNC: paredão aberto com fumaça e LEDs roxos",
+   "secao": "E clímax | b67 | q893",
+   "zoomTexto": "1,00"
+  },
+  {
+   "i": 55,
+   "batida": 68.0,
+   "batidas": 2,
+   "q0": 907,
+   "q1": 933,
+   "clipe": "IMG_1860",
+   "fonte": 19.2,
+   "vel": 0.5,
+   "foco": [
+    0.35,
+    0.3
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.0,
+    "z1": 1.08
+   },
+   "transicao": "corte seco",
+   "efeitos": "slow: DJ concentrado mixando enquanto os amigos brindam os copos em primeiro plano; vazamento de luz dourado + PoeiraOuroLuz",
+   "secao": "E clímax | b68 | q907",
+   "zoomTexto": "1,00 para 1,08"
+  },
+  {
+   "i": 56,
+   "batida": 70.0,
+   "batidas": 2,
+   "q0": 933,
+   "q1": 960,
+   "clipe": "IMG_1858",
+   "fonte": 3.6,
+   "vel": 1,
+   "foco": [
+    0.35,
+    0.25
+   ],
+   "zoom": {
+    "tipo": "punch",
+    "z0": 1.0,
+    "z1": 1.25,
+    "em": 0.4666666666666667
+   },
+   "transicao": "corte no bumbo",
+   "efeitos": "DJ nos knobs com sopro de fumaça rosa ao fundo",
+   "secao": "E clímax | b70 | q933",
+   "zoomTexto": "1,00; punch para 1,25 na batida 71"
+  },
+  {
+   "i": 57,
+   "batida": 72.0,
+   "batidas": 4,
+   "q0": 960,
+   "q1": 1013,
+   "clipe": "IMG_1860",
+   "fonte": 70.291,
+   "vel": 1,
+   "foco": [
+    0.48,
+    0.3
+   ],
+   "zoom": {
+    "tipo": "punch",
+    "z0": 1.0,
+    "z1": 1.3,
+    "em": 0.9
+   },
+   "transicao": "corte no bumbo",
+   "efeitos": "SYNC, compasso limpo (só pulso): DJ de perfil dançando com o punho e depois mãos no jog",
+   "secao": "E clímax | b72 | q960",
+   "zoomTexto": "1,00; jump-cut para 1,30 na batida 74"
+  },
+  {
+   "i": 58,
+   "batida": 76.0,
+   "batidas": 2,
+   "q0": 1013,
+   "q1": 1040,
+   "clipe": "IMG_1856",
+   "fonte": 24.2,
+   "vel": 1,
+   "foco": [
+    0.35,
+    0.3
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.1,
+    "z1": 1.1
+   },
+   "transicao": "corte seco",
+   "efeitos": "DJ de perfil na luz azul com fumaça ao fundo",
+   "secao": "E clímax | b76 | q1013",
+   "zoomTexto": "1,10"
+  },
+  {
+   "i": 59,
+   "batida": 78.0,
+   "batidas": 1,
+   "q0": 1040,
+   "q1": 1053,
+   "clipe": "IMG_1856",
+   "fonte": 41,
+   "vel": 1,
+   "foco": [
+    0.3,
+    0.3
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.15,
+    "z1": 1.15
+   },
+   "transicao": "corte seco",
+   "efeitos": "DJ com as duas mãos na controladora",
+   "secao": "E clímax | b78 | q1040",
+   "zoomTexto": "1,15"
+  },
+  {
+   "i": 60,
+   "batida": 79.0,
+   "batidas": 1,
+   "q0": 1053,
+   "q1": 1067,
+   "clipe": "IMG_1858",
+   "fonte": 4.72,
+   "vel": 1,
+   "foco": [
+    0.4,
+    0.3
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.0,
+    "z1": 1.0
+   },
+   "transicao": "whip natural: começa no DJ e gira em borrão",
+   "efeitos": "whoosh; varredura de filtro do áudio acompanha o giro",
+   "secao": "E clímax | b79 | q1053",
+   "zoomTexto": "1,00"
+  },
+  {
+   "i": 61,
+   "batida": 80.0,
+   "batidas": 2,
+   "q0": 1067,
+   "q1": 1093,
+   "clipe": "IMG_1858",
+   "fonte": 8.685,
+   "vel": 1,
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "zoom": {
+    "tipo": "degraus",
+    "z": [
+     1.0,
+     1.2
+    ]
+   },
+   "transicao": "entra do whip",
+   "efeitos": "SYNC: paredão trocando de cor (vermelho para verde); break, pulso só nos saltos",
+   "secao": "F drop 3 | b80 | q1067",
+   "zoomTexto": "saltos 1,00 / 1,20 por batida"
+  },
+  {
+   "i": 62,
+   "batida": 82.0,
+   "batidas": 1,
+   "q0": 1093,
+   "q1": 1107,
+   "clipe": "IMG_1856",
+   "fonte": 5.5,
+   "vel": 1,
+   "foco": [
+    0.3,
+    0.35
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.0,
+    "z1": 1.0
+   },
+   "transicao": "corte na batida",
+   "efeitos": "DJ em close concentrado no mixer",
+   "secao": "F drop 3 | b82 | q1093",
+   "zoomTexto": "1,00"
+  },
+  {
+   "i": 63,
+   "batida": 83.0,
+   "batidas": 1,
+   "q0": 1107,
+   "q1": 1120,
+   "clipe": "IMG_1860",
+   "fonte": 7.2,
+   "vel": 1,
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.1,
+    "z1": 1.1
+   },
+   "transicao": "corte na batida",
+   "efeitos": "paredão verde com gente em cima",
+   "secao": "F drop 3 | b83 | q1107",
+   "zoomTexto": "1,10"
+  },
+  {
+   "i": 64,
+   "batida": 84.0,
+   "batidas": 1,
+   "q0": 1120,
+   "q1": 1133,
+   "clipe": "IMG_1858",
+   "fonte": 10.467,
+   "vel": 1,
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.0,
+    "z1": 1.15
+   },
+   "transicao": "corte na batida",
+   "efeitos": "SYNC: paredão verde e roxo; estrobo crescente, riser",
+   "secao": "F drop 3 | b84 | q1120",
+   "zoomTexto": "1,00 para 1,15"
+  },
+  {
+   "i": 65,
+   "batida": 85.0,
+   "batidas": 1,
+   "q0": 1133,
+   "q1": 1147,
+   "clipe": "IMG_1856",
+   "fonte": 6.5,
+   "vel": 1,
+   "foco": [
+    0.3,
+    0.3
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.1,
+    "z1": 1.1
+   },
+   "transicao": "corte na batida",
+   "efeitos": "DJ em close olhando para o lado",
+   "secao": "F drop 3 | b85 | q1133",
+   "zoomTexto": "1,10"
+  },
+  {
+   "i": 66,
+   "batida": 86.0,
+   "batidas": 0.5,
+   "q0": 1147,
+   "q1": 1153,
+   "clipe": "IMG_1858",
+   "fonte": 6.6,
+   "vel": 1,
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.2,
+    "z1": 1.2
+   },
+   "transicao": "corte seco (meia batida)",
+   "efeitos": "paredão colorido",
+   "secao": "F drop 3 | b86 | q1147",
+   "zoomTexto": "1,20"
+  },
+  {
+   "i": 67,
+   "batida": 86.5,
+   "batidas": 0.5,
+   "q0": 1153,
+   "q1": 1160,
+   "clipe": "IMG_1858",
+   "fonte": 24.95,
+   "vel": 1,
+   "foco": [
+    0.5,
+    0.3
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.3,
+    "z1": 1.3
+   },
+   "transicao": "corte seco (meia batida)",
+   "efeitos": "DJ dançando atrás da mesa",
+   "secao": "F drop 3 | b86,5 | q1153",
+   "zoomTexto": "1,30"
+  },
+  {
+   "i": 68,
+   "batida": 87.0,
+   "batidas": 1,
+   "q0": 1160,
+   "q1": 1173,
+   "clipe": "IMG_1863",
+   "fonte": 22,
+   "vel": 1,
+   "foco": [
+    0.52,
+    0.26
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.0,
+    "z1": 1.25
+   },
+   "transicao": "stutter: o trecho 22,00-22,22 toca 2 vezes em meia batida cada",
+   "efeitos": "DJ de frente com as duas mãos na controladora; últimos 2 quadros pretos e mudos",
+   "secao": "F drop 3 | b87 | q1160",
+   "zoomTexto": "1,00 e 1,25 (um por repetição)"
+  },
+  {
+   "i": 69,
+   "batida": 88.0,
+   "batidas": 2,
+   "q0": 1173,
+   "q1": 1200,
+   "clipe": "IMG_1858",
+   "fonte": 12.249,
+   "vel": 1,
+   "foco": [
+    0.45,
+    0.45
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.0,
+    "z1": 1.2
+   },
+   "transicao": "entra do preto no impacto",
+   "efeitos": "DROP 3 SYNC: a câmera mergulha nos alto-falantes no grave real. Flash, tremor, OndaChoque, ConfeteOuroPrata (última rajada)",
+   "secao": "F drop 3 | b88 | q1173",
+   "zoomTexto": "1,00 para 1,20"
+  },
+  {
+   "i": 70,
+   "batida": 90.0,
+   "batidas": 2,
+   "q0": 1200,
+   "q1": 1227,
+   "clipe": "IMG_1863",
+   "fonte": 31.5,
+   "vel": 1,
+   "foco": [
+    0.5,
+    0.27
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.2,
+    "z1": 1.0
+   },
+   "transicao": "corte no bumbo",
+   "efeitos": "DJ vibrando e cantando forte de frente; LasersLeque por 2 batidas",
+   "secao": "F drop 3 | b90 | q1200",
+   "zoomTexto": "1,20 para 1,00"
+  },
+  {
+   "i": 71,
+   "batida": 92.0,
+   "batidas": 2,
+   "q0": 1227,
+   "q1": 1253,
+   "clipe": "IMG_1860",
+   "fonte": 42,
+   "vel": 1,
+   "foco": [
+    0.45,
+    0.27
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.1,
+    "z1": 1.1
+   },
+   "transicao": "corte no bumbo",
+   "efeitos": "DJ de perfil no jog, fundo azul; compasso limpo",
+   "secao": "F drop 3 | b92 | q1227",
+   "zoomTexto": "1,10"
+  },
+  {
+   "i": 72,
+   "batida": 94.0,
+   "batidas": 2,
+   "q0": 1253,
+   "q1": 1280,
+   "clipe": "IMG_1861",
+   "fonte": 1.2,
+   "vel": 1,
+   "foco": [
+    0.5,
+    0.78
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.6,
+    "z1": 1.6
+   },
+   "transicao": "corte seco",
+   "efeitos": "pista lotada vista do alto, mar de gente na luz vermelha; +0,7 EV e redução de ruído",
+   "secao": "F drop 3 | b94 | q1253",
+   "zoomTexto": "1,60 (metade de baixo)"
+  },
+  {
+   "i": 73,
+   "batida": 96.0,
+   "batidas": 2,
+   "q0": 1280,
+   "q1": 1307,
+   "clipe": "IMG_1860",
+   "fonte": 89.2,
+   "vel": 1,
+   "foco": [
+    0.38,
+    0.38
+   ],
+   "zoom": {
+    "tipo": "punch",
+    "z0": 1.3,
+    "z1": 1.5,
+    "em": 0.43333333333333335
+   },
+   "transicao": "corte no bumbo",
+   "efeitos": "DJ em plano aberto cantando e dançando com a mão no peito",
+   "secao": "F drop 3 | b96 | q1280",
+   "zoomTexto": "1,30; punch para 1,50 na batida 97"
+  },
+  {
+   "i": 74,
+   "batida": 98.0,
+   "batidas": 2,
+   "q0": 1307,
+   "q1": 1333,
+   "clipe": "IMG_1856",
+   "fonte": 25.25,
+   "vel": 0.5,
+   "foco": [
+    0.35,
+    0.28
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.1,
+    "z1": 1.18
+   },
+   "transicao": "corte seco",
+   "efeitos": "slow: DJ de perfil mixando na luz azul com fumaça; vazamento de luz dourado + PoeiraOuroLuz",
+   "secao": "F drop 3 | b98 | q1307",
+   "zoomTexto": "1,10 para 1,18"
+  },
+  {
+   "i": 75,
+   "batida": 100.0,
+   "batidas": 2,
+   "q0": 1333,
+   "q1": 1360,
+   "clipe": "IMG_1858",
+   "fonte": 17.85,
+   "vel": 1,
+   "foco": [
+    0.5,
+    0.3
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.0,
+    "z1": 1.0
+   },
+   "transicao": "corte no bumbo",
+   "efeitos": "DJ em pé de frente curtindo, camiseta inteira",
+   "secao": "F drop 3 | b100 | q1333",
+   "zoomTexto": "1,00"
+  },
+  {
+   "i": 76,
+   "batida": 102.0,
+   "batidas": 2,
+   "q0": 1360,
+   "q1": 1387,
+   "clipe": "IMG_1860",
+   "fonte": 54.15,
+   "vel": 1,
+   "foco": [
+    0.4,
+    0.27
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.1,
+    "z1": 1.5
+   },
+   "transicao": "corte seco; sai em zoom-blur",
+   "efeitos": "DJ de frente com o copo, olha para a câmera e sorri para o lado",
+   "secao": "F drop 3 | b102 | q1360",
+   "zoomTexto": "1,10; termina em 1,50"
+  },
+  {
+   "i": 77,
+   "batida": 104.0,
+   "batidas": 2,
+   "q0": 1387,
+   "q1": 1413,
+   "clipe": "IMG_1856",
+   "fonte": 39.6,
+   "vel": 1,
+   "foco": [
+    0.45,
+    0.32
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.0,
+    "z1": 1.0
+   },
+   "transicao": "entra do zoom-blur",
+   "efeitos": "a câmera se aproxima do DJ com as duas mãos na controladora; cortes mais longos, pulso mantido",
+   "secao": "G final e assinatura | b104 | q1387",
+   "zoomTexto": "1,00"
+  },
+  {
+   "i": 78,
+   "batida": 106.0,
+   "batidas": 2,
+   "q0": 1413,
+   "q1": 1440,
+   "clipe": "IMG_1858",
+   "fonte": 21.6,
+   "vel": 1,
+   "foco": [
+    0.5,
+    0.68
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.1,
+    "z1": 1.1
+   },
+   "transicao": "corte seco",
+   "efeitos": "pista lotada vista do palco, mulheres dançando; +0,5 EV",
+   "secao": "G final e assinatura | b106 | q1413",
+   "zoomTexto": "1,10"
+  },
+  {
+   "i": 79,
+   "batida": 108.0,
+   "batidas": 2,
+   "q0": 1440,
+   "q1": 1467,
+   "clipe": "IMG_1856",
+   "fonte": 9.66,
+   "vel": 1,
+   "foco": [
+    0.5,
+    0.25
+   ],
+   "zoom": {
+    "tipo": "punch",
+    "z0": 1.0,
+    "z1": 1.2,
+    "em": 0.43333333333333335
+   },
+   "transicao": "corte no bumbo",
+   "efeitos": "DJ de frente em close, olha para o lado e volta para a mesa",
+   "secao": "G final e assinatura | b108 | q1440",
+   "zoomTexto": "1,00; punch para 1,20 na batida 109"
+  },
+  {
+   "i": 80,
+   "batida": 110.0,
+   "batidas": 2,
+   "q0": 1467,
+   "q1": 1493,
+   "clipe": "IMG_1860",
+   "fonte": 82.8,
+   "vel": 1,
+   "foco": [
+    0.45,
+    0.6
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.0,
+    "z1": 1.1
+   },
+   "transicao": "corte seco",
+   "efeitos": "paredão em diagonal, muito colorido",
+   "secao": "G final e assinatura | b110 | q1467",
+   "zoomTexto": "1,00 para 1,10"
+  },
+  {
+   "i": 81,
+   "batida": 112.0,
+   "batidas": 2,
+   "q0": 1493,
+   "q1": 1520,
+   "clipe": "IMG_1860",
+   "fonte": 87,
+   "vel": 1,
+   "foco": [
+    0.42,
+    0.28
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.1,
+    "z1": 1.1
+   },
+   "transicao": "corte no bumbo",
+   "efeitos": "DJ de perfil cantando com o braço esticado",
+   "secao": "G final e assinatura | b112 | q1493",
+   "zoomTexto": "1,10"
+  },
+  {
+   "i": 82,
+   "batida": 114.0,
+   "batidas": 2,
+   "q0": 1520,
+   "q1": 1547,
+   "clipe": "IMG_1856",
+   "fonte": 7.5,
+   "vel": 1,
+   "foco": [
+    0.35,
+    0.3
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.0,
+    "z1": 1.08
+   },
+   "transicao": "corte seco",
+   "efeitos": "DJ em close no mixer, fumaça colorida atrás",
+   "secao": "G final e assinatura | b114 | q1520",
+   "zoomTexto": "1,00 para 1,08"
+  },
+  {
+   "i": 83,
+   "batida": 116.0,
+   "batidas": 4,
+   "q0": 1547,
+   "q1": 1600,
+   "clipe": "IMG_1863",
+   "fonte": 16.3,
+   "vel": 1,
+   "foco": [
+    0.5,
+    0.27
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.0,
+    "z1": 1.12
+   },
+   "transicao": "corte no bumbo",
+   "efeitos": "plano final do DJ: sorrindo enquanto mixa e erguendo o rosto para a câmera no fim. NomeAllves3D sobe do fundo a partir da batida 117 (faixa y 58-70%); PoeiraOuroLuz subindo; os graves saem",
+   "secao": "G final e assinatura | b116 | q1547",
+   "zoomTexto": "1,00 para 1,12 (dolly-in contínuo)"
+  },
+  {
+   "i": 84,
+   "batida": 120.0,
+   "batidas": 4,
+   "q0": 1600,
+   "q1": 1653,
+   "clipe": "IMG_1858",
+   "fonte": 28.45,
+   "vel": 1,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.05,
+    "z1": 1.0
+   },
+   "transicao": "dissolve de 6 quadros com luz dourada",
+   "efeitos": "fundo da assinatura: paredão frontal com LEDs, escurecido 55% e desfocando aos poucos. Sub-boom; Coroa3D pousa e acende a LogoEvento (y 24-46%); nome se reposiciona abaixo (y 54-66%)",
+   "secao": "G final e assinatura | b120 | q1600",
+   "zoomTexto": "1,05 para 1,00"
+  },
+  {
+   "i": 85,
+   "batida": 124.0,
+   "batidas": 4,
+   "q0": 1653,
+   "q1": 1707,
+   "clipe": "IMG_1852",
+   "fonte": 18.6,
+   "vel": 0.5,
+   "foco": [
+    0.45,
+    0.65
+   ],
+   "zoom": {
+    "tipo": "linear",
+    "z0": 1.0,
+    "z1": 1.06
+   },
+   "transicao": "dissolve de 8 quadros",
+   "efeitos": "fundo em slow: paredão com LEDs verdes e roxos, escurecido 65% e desfocado. Logo + nome parados pulsando no eco, poeira dourada; últimos 6 quadros: tudo colapsa em flash branco que emenda com o quadro 0",
+   "secao": "G final e assinatura | b124 | q1653",
+   "zoomTexto": "1,00 para 1,06"
+  }
+ ]
+}
