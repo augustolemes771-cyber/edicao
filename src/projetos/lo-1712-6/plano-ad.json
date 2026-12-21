@@ -7,18 +7,46 @@
   "Tomada errada cortada no corpo: 73,42-78,62 s do bruto novo = 'Olha, porque tem muita gente que compra qualquer um.' (parou e refez); fica a 2ª ('Olha, porque tem muita gente que compra qualquer um por aí, tá?', 78,65 s).",
   "Transcrição: Whisper do bruto novo errado em até 5 s no corpo ('O problema' 33,78 x fala 38,66) e 0,4-2 s no gancho: alinhamento forçado MMS_FA palavra a palavra (out/lo-1712-6-alinhar.py = receita li-1212-01 com 'B12/B6/B1/B9' lidos 'bê doze/seis/um/nove'; out/lo-1712-6-aplicar-alinhado.py). 'Olha,' da pergunta 3 o alinhador pôs em 14,54 (dentro da resposta 2): corrigido à mão para 17,35-17,70 pela energia (voz 17,35-17,65; 'eu' 17,78, /s/ de 'sinto' 17,90) e whisper-janela 15,7-22,4. Original em transcricao-orig.json (antes das duplas: transcricao-orig-pre-duplas.json). Palavras do gancho = Whisper do bruto novo alinhado (não o duplas-gancho.json, que espalha por igual: legenda segue a fala). Grafia: durmentes->dormentes, formegar->formigar, nitilcobalamina->metilcobalamina, nitilfolato->metilfolato.",
   "Produto: ela não mostra o pote em nenhum quadro (folhas do original a 1/3 s e 2 q/s em 132-146 s) -> B-roll revita-cheia.jpg (pote do .painel/mcf/ref/revita-complexo-b.webp em fundo branco 1080x1920) em TELA CHEIA, sem tela dividida, em 'Tudo isso, gente, eu encontrei nesse complexo aqui, ó. O complexo B da Revita Beauty' (87,8-92,4 s do bruto). Portão: 'congelado' nesse trecho = foto em tela cheia (falso conhecido, lição 18/12).",
-  "Copy x fala (legenda segue a fala): 'Olha,' antes de 'eu sinto'; 'e o povo ainda acha'; 'todinho em um pote só'; 'Mas olha, antes de você comprar o seu'; 'o nosso corpo'; 'Olha, porque tem muita gente que compra qualquer um por aí, tá? Que vê, usa, usa'; 'Tudo isso, gente, eu encontrei nesse complexo aqui, ó'; 'Olha, só não comete o mesmo erro'; 'uma, duas ou até três potes, tá?'; 'Então, olha aqui. Se o link'; 'você deu sorte, viu?'; 'Então, clica aqui e garante o seu agora'."
+  "Copy x fala (legenda segue a fala): 'Olha,' antes de 'eu sinto'; 'e o povo ainda acha'; 'todinho em um pote só'; 'Mas olha, antes de você comprar o seu'; 'o nosso corpo'; 'Olha, porque tem muita gente que compra qualquer um por aí, tá? Que vê, usa, usa'; 'Tudo isso, gente, eu encontrei nesse complexo aqui, ó'; 'Olha, só não comete o mesmo erro'; 'uma, duas ou até três potes, tá?'; 'Então, olha aqui. Se o link'; 'você deu sorte, viu?'; 'Então, clica aqui e garante o seu agora'.",
+  "manter nas bordas (medidas pela energia 150-1500 Hz e >4,5 kHz em blocos de 20 ms, out/lo-1712-6-bordas.py): [82,55-82,68] /k/ de 'Que vê'; [126,42-126,62] /s/ de 'Significa' (começava 90 ms depois do ataque); [129,15-129,32] /s/ final de 'unidades'. Demais bordas = respiração ou estalo de 20 ms."
  ],
  "_pendenciasUsuario": [],
  "legenda": "meio",
  "estiloLegenda": "vermelho",
  "headline": null,
- "manter": [[0, 34.88]],
+ "manter": [
+  [
+   0,
+   34.88
+  ],
+  [
+   82.55,
+   82.68
+  ],
+  [
+   126.42,
+   126.62
+  ],
+  [
+   129.15,
+   129.32
+  ]
+ ],
  "semRegravacao": true,
- "cortar": [[73.42, 78.62]],
+ "cortar": [
+  [
+   73.42,
+   78.62
+  ]
+ ],
  "split": [],
  "fotos": [],
  "produto": [
-  {"de": 87.8, "ate": 92.4, "img": "public/projetos/lo-1712-6/revita-cheia.jpg", "modo": "cheia"}
+  {
+   "de": 87.8,
+   "ate": 92.4,
+   "img": "public/projetos/lo-1712-6/revita-cheia.jpg",
+   "modo": "cheia"
+  }
  ]
 }
