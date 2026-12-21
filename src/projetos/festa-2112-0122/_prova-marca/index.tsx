@@ -15,7 +15,7 @@ const Base: React.FC = () => {
 	const c = camBase(f);
 	return (
 		<AbsoluteFill style={{transform: `scale(${c.s})`, transformOrigin: `${c.fx * 100}% ${c.fy * 100}%`}}>
-			<OffthreadVideo src={staticFile('projetos/festa-2112-0122/video.mp4')} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+			<OffthreadVideo src={staticFile('projetos/festa-2112-0122/prova.mp4')} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
 		</AbsoluteFill>
 	);
 };
@@ -25,7 +25,7 @@ const Prova: React.FC = () => (
 		{JANELAS.map(([nome, b0, b1], i) => {
 			const P = pecas[nome];
 			const de = q(b0) / 30;
-			const cena = {tipo: 'peca', nome, de, ate: q(b1) / 30, modo: 'sobre'} as unknown as CenaPeca;
+			const cena = {tipo: 'peca', nome, de, ate: q(b1) / 30, modo: 'sobre', dados: {fundo: false}} as unknown as CenaPeca;
 			return (
 				<Sequence key={i} from={q(b0)} durationInFrames={q(b1) - q(b0)}>
 					<P cena={cena} />
