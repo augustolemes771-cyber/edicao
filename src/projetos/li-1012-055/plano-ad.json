@@ -11,7 +11,8 @@
   "Headline em 1 linha (ficha) apesar da captura da ref em 2; 'Quero o formato da legenda com a mesma tipografia dessa imagem' = a captura é a headline da ref (texto branco TikTok): aplicado na headline e a legenda segue o padrão vermelho, como em lo-0812-7r e fe-1012-ad05 aprovados (mesmo roteiro).",
   "AVISO 'a ficha tem HEADLINE e o plano não tem headline': a headline é sobreposta com alfa depois do render (receita le-1612-ad01-sobrepor.py), só no gancho e abaixo do queixo.",
   "manter 24,62-24,72 / 51,60-51,72 / 55,60-55,90 / 93,10-93,36: energia de voz dentro do corte de pausa (receita buracos): fim de 'sabe?', fim de 'fora,', som depois de 'cápsula.' e o /s/ de 'Se eu fosse você'.",
-  "manter 0,82-1,10: o /s/ do 'Se' inicial começa em 0,87 (razão >4,5 kHz) e o 1º trecho começava em 0,98 (comia metade do /s/). manter 32,78-32,97: som vozeado contínuo entre 'eles' e 'começam' (150-1500 Hz a ~-10 dB do p90), o corte de pausa cortava no meio dele."
+  "manter 0,82-1,10: o /s/ do 'Se' inicial começa em 0,87 (razão >4,5 kHz) e o 1º trecho começava em 0,98 (comia metade do /s/). manter 32,78-32,97: som vozeado contínuo entre 'eles' e 'começam' (150-1500 Hz a ~-10 dB do p90), o corte de pausa cortava no meio dele.",
+  "CTA (de 'Eu deixei o link', 82,4 s do bruto, ao fim): grupos da legenda quebrados com vírgula de grafia em até 12 caracteres, porque a seta laranja cobria a 1ª letra de 'LINK AQUI EMBAIXO', 'PRA VOCÊ TESTAR' e 'DEFEITO DESSE PRODUTO' (quadros a 4 q/s do 1º render)."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
