@@ -105,7 +105,7 @@ def janela(a, b, u):
     cv2.ellipse(m, (int(px * 270 * 16), int(py * 480 * 16)), (int(rx * e * 270 * 16), int(ry * e * 480 * 16)), 0, 0, 360, 255, -1, cv2.LINE_AA, 4)
     buraco = m.astype(np.float32) / 255
     abre = suave(u / 0.16)                                   # a janela se abre
-    atras = zoom(b, 0.74 + 0.26 * suave(u), 0.5, 0.5)        # a outra cena, mais longe, vem chegando
+    atras = zoom(b, 1.0 + 0.06 * suave(u), 0.5, 0.5)         # a outra cena já está lá, atrás da janela
     # espessura do recorte: sombra para dentro da janela
     sombra = np.clip(buraco - cv2.GaussianBlur(np.roll(buraco, (int(7 * min(e, 2)), int(4 * min(e, 2))), (0, 1)), (0, 0), 6), 0, 1)
     atras = mistura(atras, np.zeros_like(atras), sombra * 0.75 * (1 - suave((u - 0.7) / 0.3)))
