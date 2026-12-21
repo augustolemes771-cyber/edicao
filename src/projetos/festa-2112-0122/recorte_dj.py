@@ -18,7 +18,7 @@ N = 20
 W, H = 1080, 1920
 
 sessao = ort.InferenceSession(MODELO, providers=['DmlExecutionProvider', 'CPUExecutionProvider'])
-razao = np.array([0.4], np.float32)
+razao = np.array([0.5], np.float32)  # mais detalhe na borda (cabelo)
 
 def ler(q0):
     cap = cv2.VideoCapture(VIDEO)
@@ -40,7 +40,7 @@ def rodar(lista, rec):
     return saida, rec
 
 ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', f'{W}x{H}', '-r', '30', '-i', '-',
-                       '-c:v', 'libvpx-vp9', '-pix_fmt', 'yuva420p', '-b:v', '5M', '-auto-alt-ref', '0', '-row-mt', '1', SAIDA], stdin=subprocess.PIPE)
+                       '-c:v', 'libvpx-vp9', '-pix_fmt', 'yuva420p', '-b:v', '9M', '-auto-alt-ref', '0', '-row-mt', '1', SAIDA], stdin=subprocess.PIPE)
 for q0 in JANELAS:
     lista = ler(q0)
     rec = [np.zeros([1, 1, 1, 1], np.float32)] * 4
