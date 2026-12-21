@@ -270,15 +270,16 @@ medir(1053, [[1, 0], [2, 0], [2, 0], [3, 0], [3, 0], [4, 0], [5, 0], [7, -1], [6
 // que o RVM também pegou); contorno = contorno branco fino.
 const N_REC = 20;
 const JANELAS_REC = [213, 267, 533, 693, 827, 1200, 1333, 1547];
-type Salto = {j0: number; ini: number; contorno: boolean; clip: [number, number][]; ancoraY: number};
+// fundo: faixa (y de 0 a 1) em que o recorte some de cima para baixo (mesa, pernas e fumaça no pé do quadro não saltam)
+type Salto = {j0: number; ini: number; contorno: boolean; clip: [number, number][]; ancoraY: number; fundo?: [number, number]};
 const RET = (x0: number, x1: number): [number, number][] => [[x0, 0], [x1, 0], [x1, 1], [x0, 1]];
 const SALTOS: Salto[] = [
 	{j0: 267, ini: 267, contorno: false, clip: RET(0, 0.92), ancoraY: 0.7},
 	{j0: 533, ini: 533, contorno: false, clip: RET(0, 1), ancoraY: 0.7},
-	{j0: 693, ini: 693, contorno: true, clip: RET(0, 1), ancoraY: 0.7},
+	{j0: 693, ini: 693, contorno: true, clip: RET(0, 1), ancoraY: 0.7, fundo: [0.74, 0.86]},
 	{j0: 827, ini: 834, contorno: false, clip: RET(0, 1), ancoraY: 0.72},
 	{j0: 1200, ini: 1202, contorno: false, clip: RET(0.31, 1), ancoraY: 0.72},
-	{j0: 1333, ini: 1334, contorno: true, clip: RET(0, 1), ancoraY: 0.72},
+	{j0: 1333, ini: 1334, contorno: true, clip: RET(0, 1), ancoraY: 0.72, fundo: [0.74, 0.88]},
 	{j0: 1547, ini: 1548, contorno: false, clip: RET(0, 0.8), ancoraY: 0.72},
 ];
 /** Quanto o DJ está "para a frente" (0-1) no quadro relativo f de um salto com d quadros: sobe em 3, segura, volta em 7. */
@@ -380,14 +381,18 @@ const RecorteDJ: React.FC<{
 	oy: number;
 	opacidade: number;
 	clip: string;
+	fundo: [number, number];
 	filtro?: string;
-}> = ({src, idx, de, escala, ox, oy, opacidade, clip, filtro}) => (
+}> = ({src, idx, de, escala, ox, oy, opacidade, clip, fundo, filtro}) => {
+	const mask = `linear-gradient(to bottom, #000 ${(fundo[0] * 100).toFixed(1)}%, transparent ${(fundo[1] * 100).toFixed(1)}%)`;
+	return (
 	<AbsoluteFill style={{transform: `scale(${escala.toFixed(4)})`, transformOrigin: `${(ox * 100).toFixed(1)}% ${(oy * 100).toFixed(1)}%`, opacity: opacidade, filter: filtro}}>
 		<Sequence from={de} durationInFrames={N_REC} layout="none">
-			<OffthreadVideo src={src} transparent muted trimBefore={idx * N_REC} style={{...ESTILO_VIDEO, position: 'absolute', inset: 0, clipPath: clip, filter: `url(#alfa-dj) ${COR}`}} />
+			<OffthreadVideo src={src} transparent muted trimBefore={idx * N_REC} style={{...ESTILO_VIDEO, position: 'absolute', inset: 0, clipPath: clip, WebkitMaskImage: mask, maskImage: mask, filter: `url(#alfa-dj) ${COR}`}} />
 		</Sequence>
 	</AbsoluteFill>
-);
+	);
+};
 
 const Base: React.FC<{cena: CenaPeca}> = ({cena}) => {
 	const frame = useCurrentFrame();
@@ -549,7 +554,7 @@ const Base: React.FC<{cena: CenaPeca}> = ({cena}) => {
 					{[2, 1].map((k) => {
 						const pk = rastro(k);
 						const op = Math.abs(P - pk) > 0.05 ? (k === 1 ? 0.38 : 0.18) : 0;
-						return op > 0 ? <RecorteDJ key={k} src={rec} idx={idx} de={de} escala={1 + e * pk} ox={ox} oy={s.ancoraY} opacidade={op} clip={clip} filtro={undefined} /> : null;
+						return op > 0 ? <RecorteDJ key={k} src={rec} idx={idx} de={de} escala={1 + e * pk} ox={ox} oy={s.ancoraY} opacidade={op} clip={clip} fundo={s.fundo ?? [0.84, 0.97]} /> : null;
 					})}
 					<RecorteDJ
 						src={rec}
@@ -560,6 +565,7 @@ const Base: React.FC<{cena: CenaPeca}> = ({cena}) => {
 						oy={s.ancoraY}
 						opacidade={1}
 						clip={clip}
+						fundo={s.fundo ?? [0.84, 0.97]}
 						filtro={contorno > 0.01 ? `url(#${id}-ct)` : undefined}
 					/>
 					{contorno > 0.01 && (
