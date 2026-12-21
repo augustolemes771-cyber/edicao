@@ -104,6 +104,28 @@
    100.05
   ]
  ],
- "_avisos": [],
- "_pendenciasUsuario": []
+ "_avisos": [
+  "Projeto novo li-1012-02r (regravação aprovada pelo usuário); o projeto antigo li-1012-02 não foi lido nem tocado. Seção [337] AD 02 Mounjar Natural (casamento 0,71): a fala tem 'berberina, garcínia, feno-grego' e 'cápsulas que tem psyllium' = copy do Mounjar Natural, não a do Mounjarin Psyllium (AD 01, 'livre de glúten').",
+  "Tomada: 'Mas foi aí eu vi um médi-' (28,54-30,45 s do bruto) parada e recomeçada em 'Mas foi aí que eu vi o vídeo de uma médica' (30,79 s). O Whisper engoliu a tomada falsa (esticou uma cópia só por 27,9-32 s) e o ads-literal não acusou; achada pelo alinhamento forçado (palavras com 2,6 s de desvio) e lida pelo CTC do MMS_FA no trecho isolado ('maesfoyaiyoviumejve'). Palavras inseridas com _inserida e cortar [28,45, 30,77]; fica a última. As 2 'REPETIÇÃO SUSPEITA' do ads-literal são frases paralelas da fala ('falta de concentração, falta de energia'; 'me ajudou de verdade... Ele me ajudou'), mantidas.",
+  "Transcrição: Whisper adiantado 0,2-0,9 s no vídeo inteiro (palavras dentro das pausas: 'E' 18,22 s, 'Mas' 28,2 s, 'Então' 95,4 s): alinhamento forçado MMS_FA palavra a palavra (out/li-1012-02r-alinhar.py, janelas de ~18 s cortadas em pausas; out/li-1012-02r-aplicar.py); base em transcricao-antes-encaixe.json, original em transcricao-orig.json. Monossílabos de 20 ms esticados até 80 ms; 'R$' colado em '100,00'.",
+  "Marca: ela FALA 'Mounjarin psyllium' (whisper-janela 53-58,5 s: 'Monjarim Piscilion'; CTC 'manjarimpisilho') numa copy/pasta/título de Mounjar Natural com os ativos do Mounjar Natural. Legenda segue a fala (MOUNJARIN PSYLLIUM); B-roll = Mounjar Natural (roteiro, pasta, ficha sem DIVERGE e ativos falados). Pendência desvio-ref registrada.",
+  "Gancho: 'Seu intestino ronca assim' 0,80-2,55 s (voz medida), pausa gravada 2,6-3,35 s apontando pra cima (mão do lado esquerdo do quadro) mantida (manter 2,42-3,42) com o barulho de estômago da ref (recorte sem voz do fe-1212-ad02, mesmo roteiro/ref): 1,0 s na pausa (volume 0,3) e 2,0 s por baixo de 'e as suas camisetas marcam assim?' (0,15) = 3 s. Foto 1 (intestino) no canto de cima à esquerda, onde ela aponta, 2,42-3,38 s do bruto (1,43-2,30 s do final); foto 2 (barriga marcando a camiseta), maior [20,270,440,538], em 'e as suas camisetas marcam assim?' 3,38-5,78 s (2,30-4,48 s do final, < 3 s). DESVIO CONSCIENTE do '3 segundos' da foto 1: o som dura 3 s, mas a foto 1 sai quando entra a foto 2 em 'camisetas' (como na ref; correção do verificador no fe-1212-ad01, mesmo roteiro). Nenhuma é tela dividida; nenhuma cobre o rosto (folha do portão).",
+  "Headline 'Gases que cheiram 🥚🥚 podres!' em 1 linha (= ficha), arte do fe-1212-ad02 (formato da captura de tela 2026-12-07 215912: caixa vermelha, texto branco), box [72,170,935,90] acima da cabeça (topo da cabeça em y~570), 0-4,08 s do bruto = 0-3,0 s do final.",
+  "Produto: ela NÃO mostra o pote (folha 1/3 s do bruto inteiro). B-roll do Mounjar Natural SEM FUNDO flutuando (mounjar-natural-flutuando.png do fe-1212-ad02; sobe e desce 14 px, fade 0,25 s) no canto de cima à direita, acima do dedo levantado dela em 'esse Mounjarin psyllium aqui', 5 s a partir de 'esse' (55,49 s do bruto = 44,64-49,64 s do final), sem tela dividida; render em out/li-1012-02r-final-base.mp4 e sobreposição por out/li-1012-02r-sobrepor.py -> out/li-1012-02r-final.mp4, pela fila da placa. Sem B-roll no CTA (o roteiro só pede nesse trecho).",
+  "manter nas bordas de corte (regra 14/12, medido em out/li-1012-02r-buracos.py, razão >4,5 kHz e banda 150-1500 Hz em blocos de 10-25 ms): /s/ de 'Seu' (0,80 s; o 1º trecho começava em 0,85), /s/ de 'sete' (38,83 s), fim de 'cápsulas' (65,15-65,28 s), fim de 'vegetal' (68,78-68,90 s), /s/ final de 'naturais' (80,38-80,50 s), /f/ de 'oferta' (93,90-94,08 s), /s/ de 'significa' (99,92-100,04 s). Os outros cortes de pausa são respiração (sibilância sem vozeado, >= 22 dB abaixo da fala).",
+  "Seta: automática na frase do CTA desde 'Então, se o link...' (95,77 s do bruto = 79,6 s do final) até o fim; legenda do CTA em y~1350, acima da seta (quadros do CTA lidos a 1,6 qps: nenhuma letra coberta).",
+  "Música: produto físico (regra 13) -> sem trilha no criativo; roteiro e ref não pedem música: _musica = 'Espresso - Sabrina Carpenter' (a mesma dos outros ADs da Lívia); só vai no nome do arquivo. O ronco é efeito sonoro.",
+  "Portão APROVADO. Avisos: (1) legenda-sincronia 0,9-3,4 s ('RONCA ASSIM E AS SUAS', até 0,7 s) é do Whisper do portão no gancho com pausa gravada + ronco (lição 11/12 lo-0912-3): no bruto a voz some em 2,60 s e só volta em 3,40 s ('e'), onde a legenda está (3,40 s do bruto). (2) legenda-sincronia 58,6-60,9 s ('TRÂNSITO INTESTINAL E TRAZ O', até 0,6 s): pela energia e pelo CTC do bruto 'trânsito' /t/ 71,24, 'intestinal' 71,73, 'e' 72,61, 'traz' 72,71, 'o' 73,07 = legenda (71,25/71,73/72,61/72,73/73,09). (3) copy-faltando 'ficar com' / 'aí dentro': ela não gravou ('Isso sem contar que todo esse cocô preso pode...'), copy-nao-gravada pequena, legenda segue a fala. (4) audio-buraco: buracos curtos nas emendas (aviso padrão). (5) inicio 0,01 s: o 1º trecho começa em 0,783 s do bruto, antes do /s/ de 'Seu' (0,80 s).",
+  "Legenda 'EMBAIXO OU EM': o 'ou' é do Whisper (CTC do trecho: 'aquembaxoemalgum'; alinhador 0,001); não está na copy; deixado para não editar palavra da transcrição."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "AD 02 Mounjar Natural: 'foi esse Mounjar aqui'",
+   "temos": "a Lívia fala 'esse Mounjarin psyllium aqui' (nome do outro produto) e depois os ativos do Mounjar Natural (berberina, garcínia, feno-grego)",
+   "fez": "legenda segue a fala (MOUNJARIN PSYLLIUM); B-roll do pote Mounjar Natural por 5 s nessa frase",
+   "pergunta": "No AD 02 de 10/12 (regravação) a Lívia chama o Mounjar Natural de 'Mounjarin psyllium'. Entrego assim? [sim, entregar assim] [pedir à Lívia para regravar a frase do produto]",
+   "bloqueia": false
+  }
+ ]
 }
