@@ -201,7 +201,6 @@ const T = (b: number, tipo: TipoTr, extra: Partial<Tr> = {}): Tr => ({q: qb(b), 
 // Uma por corte escolhido, sempre no quadro do corte (na batida). Drops, cortes de meia batida, stutter, builds e o início
 // dos saltos do DJ ficam secos (o punch do grave já dá o impacto).
 const TRANSICOES: Tr[] = [
-	T(2, 'whip', {dir: 'esq'}),
 	T(4, 'glitch'),
 	T(6, 'zoom'),
 	T(8, 'empurra', {dir: 'cima'}),
