@@ -1,0 +1,30 @@
+{
+ "_roteiro": "Lívia: 10/12 AD 07 - Mounjarin Psyllium (NÃO mostra o produto: nenhum pote na folha do bruto a cada 3 s nem a 1 q/s em 54-66 s e 88-99 s -> B-roll do Mounjarin Psyllium em TELA DIVIDIDA (modo topo; EDITOR: 'coloca um B-rol do produto aqui, tela dividida') na 1ª menção 'Olha só esse suplemento aqui, ó. O Mounjarin Psyllium ... forma um gel no intestino' (56,42-68,45 s do bruto) e do CTA 'Então, se o link' (90,30 s) até o fim); gancho em diálogo gravado por ela mesma (a 'amiga' com a mão na testa e a resposta), editado como gravado; legenda vermelho padrão; seta laranja do CTA até o fim; sem headline (roteiro não pede).",
+ "_copy": "Ai, amiga, mas eu tô sofrendo com o meu intestino, eu não vou ao banheiro, não faço o número 2. Olha, esse pode ser um sinal que o intestino está precisando de ajuda. E eu só tô te falando tudo isso porque eu também tava assim. Eu vivia estufado, cheio de gases, constipado. E não é só desconforto, né? Junto vem a memória fraca, dificuldade de concentração, falta de energia. E isso sem contar que ficar com todo esse cocô preso aí dentro pode desencadear problemas mais sérios. Mas foi aí que eu vi um vídeo de um médico explicando a importância que as fibras têm pra poder regular o intestino. Estudos mostram que 7 em cada 10 brasileiros não consomem a quantidade suficiente de fibras diariamente. E os alimentos ultraprocessados, estresse e maus hábitos pioram ainda mais a situação. É justamente por isso que eu tô suplementando fibras. Olha só, esse suplemento aqui é o Mounjarin Psyllium, em cápsula, feito de psyllium, uma fibra solúvel de origem vegetal que absorve água e forma um gel no intestino. Então ele ajuda o intestino e a melhorar o trânsito intestinal. E ainda por cima é prático, é só tomar a cápsula, e é livre de glúten, lactose e corantes artificiais. O único problema é que um suplemento de fibras desse nível aqui geralmente custa mais de R$100, mas a Etron tá fazendo uma oferta aqui e somente hoje. Então se o link ainda tiver aparecendo em algum lugar aqui embaixo pra você, significa que ainda tem estoque.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "_avisos": [
+  "Sem tomada errada: ads-literal sem repetição suspeita nem tomada engolida. 'ficar contando com todo esse cocô' (25,7-26,4 s) é palavra trocada dentro da frase, sem recomeço (whisper-janela 24-28,5): mantida como falada (legenda segue a fala).",
+  "Transcrição INTEIRA encaixada por alinhamento forçado (MMS_FA, receita li-1212-01-alinhar.py + aplicar-alinhado.py): Whisper adiantado ~0,36 s na mediana e até 1,4 s ('esse pode ser o sinal' 6,4 -> 7,4; 'E não é só desconforto' 17,0 -> 18,2); gancho conferido com whisper-janela 0-7,6 e energia (voz começa em 0,90). Original em transcricao-orig.json.",
+  "Grafia: 'Aetron' -> 'Etron' (copy).",
+  "'Aproveite e clique agora.' (97 s) fora da copy, falado por ela no fim: mantido (CTA)."
+ ],
+ "_pendenciasUsuario": [],
+ "estiloLegenda": "vermelho",
+ "cortar": [],
+ "manter": [],
+ "produto": [
+  {
+   "de": 56.42,
+   "ate": 68.45,
+   "img": "public/projetos/li-1012-07/mounjarin-psyllium.webp",
+   "modo": "topo"
+  },
+  {
+   "de": 90.3,
+   "ate": 9999,
+   "img": "public/projetos/li-1012-07/mounjarin-psyllium.webp",
+   "modo": "topo"
+  }
+ ]
+}

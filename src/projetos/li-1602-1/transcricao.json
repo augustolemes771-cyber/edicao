@@ -189,7 +189,7 @@
   "confidence": 0.999977
  },
  {
-  "text": " perigoso",
+  "text": " perig@so",
   "startMs": 8380,
   "endMs": 8960,
   "timestampMs": null,
@@ -863,9 +863,25 @@
  {
   "text": " procurada",
   "startMs": 35902,
-  "endMs": 36542,
+  "endMs": 36450,
   "timestampMs": null,
   "confidence": 0.999611
+ },
+ {
+  "text": " porque",
+  "startMs": 36680,
+  "endMs": 36940,
+  "timestampMs": null,
+  "confidence": 0.5,
+  "_inserida": true
+ },
+ {
+  "text": " sente",
+  "startMs": 36940,
+  "endMs": 37160,
+  "timestampMs": null,
+  "confidence": 0.5,
+  "_inserida": true
  },
  {
   "text": " por",
