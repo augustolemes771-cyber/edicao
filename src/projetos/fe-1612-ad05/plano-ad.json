@@ -4,7 +4,8 @@
  "_avisos": [
   "Gravação em 1 arquivo: as 4 queixas da florida seguidas (0-21 s do original) e depois as 4 respostas da cinza (21-47 s); o duplas-lado intercala na ordem da copy. saiEntra com px 1080: com o px medido pela máscara (790) a saída do par 4 mostrava um fantasma da cinza na borda esquerda (o trecho contínuo da saída passa do fim da tomada da florida em 21,07 s)",
   "Transcrição do bruto novo = gancho com as palavras FALADAS + corpo do Whisper do original deslocado (-26,06 s), tempos por alinhamento forçado MMS_FA (out/fe-1612-ad05-alinhar.py): o Whisper do original estava 0,3-1,6 s adiantado (ex.: 'Dá pra levar' 1,5 s cedo)",
-  "Legenda segue a fala: 'Meu cabelo e as minhas unhas estão tão fracas', 'Isso sai caríssimo, fora que eu ia virar aí um porta-comprimido', 'Só que toma cuidado pra você não cometer o mesmo erro', 'Complexo B da Revita Beauty'; sem tomada errada no corpo (ads-literal: 0 repetições)"
+  "Legenda segue a fala: 'Meu cabelo e as minhas unhas estão tão fracas', 'Isso sai caríssimo, fora que eu ia virar aí um porta-comprimido', 'Só que toma cuidado pra você não cometer o mesmo erro', 'Complexo B da Revita Beauty'; sem tomada errada no corpo (ads-literal: 0 repetições)",
+  "manter [72.32, 72.5]: o /s/ de 'Só que toma cuidado' começa em ~72,37 s (razão >4,5 kHz) e o corte de pausa comia"
  ],
  "_pendenciasUsuario": [],
  "split": [],
@@ -31,6 +32,10 @@
   [
    0,
    20.79
+  ],
+  [
+   72.32,
+   72.5
   ]
  ],
  "semRegravacao": true,
