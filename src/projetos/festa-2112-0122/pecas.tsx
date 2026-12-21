@@ -1,19 +1,11 @@
-// Peças do aftermovie do DJ Gabriel Allves (ver plano.json).
+// Peças do aftermovie do DJ Gabriel Allves. Versão limpa de 21/12 (pecas-clean.tsx); a dourada ficou em
+// edit-v1-dourado.ts.bak com as peças antigas de pecas-base/marca/fx/luz (fora do registro).
 import type {Pecas} from '../../pecas/peca';
-import {pecas as base} from './pecas-base';
+import {pecas as clean} from './pecas-clean';
 import {pecas as marca} from './pecas-marca';
-import {pecas as fx} from './pecas-fx';
-import {pecas as luz} from './pecas-luz';
 
 export const pecas: Pecas = {
-	festaBase: base.festaBase,
-	festaTransicoes: base.festaTransicoes,
-	festaNome: marca.festaNome,
-	festaCoroa: marca.festaCoroa,
+	festaBase: clean.festaBase,
+	festaNome: clean.festaNome,
 	festaLogo: marca.festaLogo,
-	festaOnda: fx.festaOnda,
-	festaConfete: fx.festaConfete,
-	festaLasers: fx.festaLasers,
-	festaEq: luz.festaEq,
-	festaPoeira: luz.festaPoeira,
 };
