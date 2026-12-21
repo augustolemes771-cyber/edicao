@@ -9,13 +9,19 @@
   "Roupa: de jaleco desde o início, como o roteiro pede ('Aqui já pode começar de jaleco').",
   "Fim do bruto: a gravação foi exportada do CapCut e termina com a cartela preta 'CapCut' a partir de ~123,8 s; o final acaba em 123,23 s do bruto (rabo de 0,35 s depois de 'sua.'), sem a cartela.",
   "Copy não gravada / trocada (pequena; legenda segue a fala): 'Bom,' não gravado; 'esse produto aqui' gravado como 'esse complexo aqui'; 'não contém glúten' gravado como 'não tem glúten'.",
-  "piii: tom de 1 kHz (piii.wav 0,9 s) cobrindo 'perigosa' inteira pela energia (oclusão do /p/ 2,86-2,92, ataque 2,94, /s/ 3,30-3,33, fim 3,38; mudo 2,87-3,42 s do bruto); volume 1,0 (ad01-ad03 da mesma criadora: bipe 1,5-2,5 dB acima da fala)."
+  "piii: tom de 1 kHz (piii.wav 0,9 s) cobrindo 'perigosa' inteira pela energia (oclusão do /p/ 2,86-2,92, ataque 2,94, /s/ 3,30-3,33, fim 3,38; mudo 2,87-3,42 s do bruto); volume 1,0 (ad01-ad03 da mesma criadora: bipe 1,5-2,5 dB acima da fala).",
+  "Bordas de corte medidas (out/fe-1612-ad04-buracos.py: voz 150-4000 Hz, agudo >4,5 kHz, grave 80-400 Hz, blocos de 10 ms): o corte da pausa antes de 'Só que o erro' comia o /s/ de 'Só' (39,19-39,34) -> manter [39,13, 39,30]; as demais bordas são silêncio/respiração."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
  "headline": null,
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   39.13,
+   39.3
+  ]
+ ],
  "mudosBruto": [
   [
    2.87,
