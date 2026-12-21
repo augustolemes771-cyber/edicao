@@ -7,12 +7,54 @@
   "seção do roteiro: a ficha casou v.md [350] ('AD 05 - Complexo B - Revita', duplas lado a lado), mas o bloco da Vanessa 17/12 é o de fe.md (aviso do principal) e a fala bate com o 'AD 07' de lá, inclusive 'você toma só uma cápsula por dia depois da sua principal refeição ... monte de pote na bancada', que não existe na seção de v.md. Formato do roteiro e da gravação: paciente x doutor em tela cheia, não duplas.",
   "tela cheia alternada: bruto novo (115,8 s) = trechos do original 0,50-3,78 / 20,35-22,18 / 4,98-7,98 / 24,10-25,98 / 9,00-13,18 / 27,13-29,33 / 14,00-18,08 / 30,88-32,90 / 34,55-127,80 (bruto-orig.mov guardado); cada trecho é uma tomada própria dela (cortes da câmera em 4,30 8,57 13,97 18,77 23,20 26,57 30,00 34,30 s); transcrição = frases do Whisper do original na ordem nova, realinhadas por MMS_FA",
   "a criadora falou 'pra eu conseguir', 'teria que comprar cada uma separado', 'porta-cápsula ambulante, tomando vários comprimidos', 'pesquisei e eu descobri', 'que vem com o complexo B completo', 'Aí vê se não tem glúten, tá?', 'Ele é o complexo B da Revita Beauty', 'da B1 a B12', 'Tudo numa cápsula só', 'É bom que você já deixa a rotina garantida pra vários meses', 'em algum lugar': legenda segue a fala (regra de 16/12)",
-  "_musica: o roteiro não pede música; nome padrão dos ADs da Vanessa só para o nome do arquivo; nenhuma música entra no vídeo (regra 13)"
+  "_musica: o roteiro não pede música; nome padrão dos ADs da Vanessa só para o nome do arquivo; nenhuma música entra no vídeo (regra 13)",
+  "manter nas bordas de corte com voz ou /s/ medidos (blocos de 10 ms, 150-1500 Hz e >4,5 kHz): 3,1 /s/ final de 'horas', 9,9 /s/ de 'B3 (três)', 22,4 /s/ de 'B6 (seis)' na emenda com o corpo, 29,5 /s/ de 'Sairia', 60,1 voz dentro do pedaço cortado, 79,6 fim de 'B12', 85,3 /s/ de 'Sem', 88,2 fim de 'bancada', 102,4 /s/ de 'meses', 112,5 /s/ de 'disponíveis'"
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
  "legenda": "meio",
- "manter": [],
+ "manter": [
+  [
+   3.1,
+   3.24
+  ],
+  [
+   9.85,
+   10.0
+  ],
+  [
+   22.3,
+   22.48
+  ],
+  [
+   29.45,
+   29.53
+  ],
+  [
+   60.1,
+   60.28
+  ],
+  [
+   79.6,
+   79.72
+  ],
+  [
+   85.28,
+   85.36
+  ],
+  [
+   88.2,
+   88.3
+  ],
+  [
+   102.35,
+   102.42
+  ],
+  [
+   112.5,
+   112.56
+  ]
+ ],
  "semRegravacao": true,
  "cortar": [],
  "produto": [],
