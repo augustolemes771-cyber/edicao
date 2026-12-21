@@ -321,11 +321,11 @@ def montar():
         x = x.copy(); x[:a] *= np.linspace(0, 1, a)[:, None]; x[-f:] *= np.linspace(1, 0, f)[:, None]; return x
 
     # abertura: o refrão de PUXA O LANÇA já no primeiro segundo (a base entra na batida 8), alternando o volume
-    x = faixa('B', 46.94, 8, 0, 32, -15)
-    pontos = [(0, -4), (4, -2), (7, -5), (8, 0), (12, -3), (16, 0), (20, -3), (24, -1), (28, 0), (32, 0)]
+    x = faixa('B', 46.94, 8, 0, 33, -15)
+    pontos = [(0, -4), (4, -2), (7, -5), (8, 0), (12, -3), (16, 0), (20, -3), (24, -1), (28, 0), (33, 0)]
     env = np.interp(np.arange(len(x)) / SR / T, [p[0] for p in pontos], [p[1] for p in pontos])
     x = variavel(x, 'lp', 3500, 18000, curva=1.0) * db(env)[:, None]
-    put(musica, 0, fade(x, SR // 8))
+    put(musica, 0, fade(x, SR // 8, SR // 5))
     put(musica, 0, fade(bloco('festa', 0, 31, -30), SR // 2, SR // 4))   # som da filmagem por baixo
     for b, g in [(0, .5), (8, .7), (16, .45), (20, .5)]:
         put(sfx, b, impacto(g))
@@ -368,7 +368,7 @@ def montar():
 
     mix = musica[:N] + sfx[:N]
     g = np.ones(N)
-    for a, c in [(31.5, 32), (103.6, 104)]:
+    for a, c in [(103.6, 104)]:
         i, j = s(a), s(c); g[i:j] = 0; g[i - 96:i] = np.linspace(1, 0, 96); g[j:j + 24] = np.linspace(0, 1, 24)
     i = s(130); g[i:] *= np.cos(np.linspace(0, np.pi / 2, N - i)) ** 2
     g[:96] *= np.linspace(0, 1, 96)

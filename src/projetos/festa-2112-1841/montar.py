@@ -329,7 +329,7 @@ def mascara_palavra(txt):
             d.text((x, 110), c, font=f, fill=255); x += f.getlength(c) + esp
         cap = f.getbbox('H'); cap = cap[3] - cap[1]
         caixa = im.getbbox(); im = im.crop(caixa)
-        esc = 190 / cap                                   # mesma altura de letra em todas as palavras
+        esc = 232 / cap                                   # mesma altura de letra em todas as palavras
         lw = int(im.width * esc * 1.14)                   # letra alargada
         if lw > W * 0.86:
             esc *= W * 0.86 / lw; lw = int(W * 0.86)
@@ -421,7 +421,7 @@ if __name__ == '__main__':
                             '-movflags', '+faststart', SAIDA + '.novo.mp4'], stdin=subprocess.PIPE)
     total = 0
     for f in quadros():
-        if total < q(32) - 3:                    # legenda só na abertura
+        if total < q(33):                        # legenda só na abertura (até a frase terminar)
             f = legenda(f, total / 30)
         if total >= q(120):                      # assinatura final: parada por cima, não anda com as transições
             f = nome_fim(f, total - q(120))
