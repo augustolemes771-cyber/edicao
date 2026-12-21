@@ -2,6 +2,8 @@
 # Uso: python src/projetos/festa-2112-1841/montar.py [--folha]   (o áudio vem de mix.py)
 import json, os, subprocess, sys
 import numpy as np
+import cv2
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 P = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.abspath(os.path.join(P, '../../..'))
 BRUTO = os.path.join(RAIZ, 'entrada/festa-2112-1841/bruto')
@@ -115,7 +117,7 @@ def ler(clipe, ini, n, vel, cor, w, h, antes=0, depois=0):
     ts = tempos(n, vel, antes, depois)
     base = max(0.0, ini + ts[0])
     idx = np.maximum(0, np.round((ini + ts - base) * fps)).astype(int)
-    vf = f'scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos,crop={w}:{h},{GRADE[cor]},format=bgr24'
+    vf = f'scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos,crop={w}:{h},{GRADE[cor]},scale=in_color_matrix=bt709,format=bgr24'
     p = subprocess.Popen(['ffmpeg', '-v', 'error', '-hwaccel', 'auto', '-ss', f'{base:.4f}', '-i', arquivo(clipe), '-vf', vf, '-fps_mode', 'passthrough',
                           '-frames:v', str(int(idx[-1]) + 1), '-f', 'rawvideo', '-'], stdout=subprocess.PIPE)
     tam = w * h * 3
@@ -148,6 +150,187 @@ def meta():
         b += c['b']
     return out
 
+# ── transições que seguem o movimento da câmera ──────────────────────────────────────────────────────────────────
+# Cada emenda tem um tipo: ('pan', dx, dy) = as duas imagens andam juntas na direção (conteúdo), a que sai acelera e a que
+# entra chega no embalo e vai parando; ('zin'|'zout') = o mesmo no zoom. A direção vem do movimento medido (movimento.json).
+def emendas():
+    mov = json.load(open(os.path.join(P, 'movimento.json')))
+    mt = meta(); out = [None]
+    for i in range(1, len(PLANO)):
+        a, b = mov[i - 1]['fim'], mov[i]['ini']
+        batida = mt[i]['batida']
+        n = min(mt[i - 1]['q1'] - mt[i - 1]['q0'], mt[i]['q1'] - mt[i]['q0'])
+        calmo = batida < 24 or 96 <= batida < 104
+        h = 8 if calmo else 4
+        h = max(2, min(h, n // 3))
+        mag = lambda v: float(np.hypot(v[0], v[1]))
+        zoom = a[2] if abs(a[2]) > abs(b[2]) else b[2]
+        v = a if mag(a) >= 0.004 else b
+        if batida in (32, 104):                          # virada: soco de zoom (o preto e o clarão são da peça)
+            tipo, d = 'zin', (0, 0)
+        elif abs(zoom) * 1.6 >= mag(v) and abs(zoom) >= 0.003:
+            tipo, d = ('zin' if zoom > 0 else 'zout'), (0, 0)
+        elif mag(v) >= 0.004:
+            tipo = 'pan'
+            d = (np.sign(v[0]), 0) if abs(v[0]) > abs(v[1]) else (0, np.sign(v[1]))
+        else:                                            # as duas paradas: aproximação suave (calmo) ou giro de lado
+            tipo, d = ('zin', (0, 0)) if calmo or i % 2 else ('pan', ((-1) ** (i // 2), 0))
+        out.append({'tipo': tipo, 'd': d, 'h': h, 'forca': 0.45 if calmo else 1.0, 'seco': batida in (32, 104)})
+    # abertura: a primeira cena vem se aproximando da mesa; a emenda continua a aproximação
+    out[1] = {'tipo': 'zin', 'd': (0, 0), 'h': min(9, out[1]['h'] + 1), 'forca': 0.6, 'seco': False}
+    return out
+
+suave = lambda x: float(np.clip(x, 0, 1) ** 2 * (3 - 2 * np.clip(x, 0, 1)))
+
+def transforma(k, n, ent, sai):
+    # (escala, dx, dy) do plano no quadro k (0..n-1; negativo ou >= n nas alças)
+    esc, dx, dy = 1.0, 0.0, 0.0
+    if ent:                                  # chega no embalo e desacelera (termina parado, sem tranco)
+        dur = ent['h'] + min(22, n - ent['h'])
+        r = (1 - np.clip((k + ent['h']) / dur, 0, 1)) ** 3
+        f = ent['forca'] * r
+        if ent['tipo'] == 'pan':
+            dx -= ent['d'][0] * 0.32 * f; dy -= ent['d'][1] * 0.20 * f
+        elif ent['tipo'] == 'zin':
+            esc *= 1 - 0.20 * f
+        else:
+            esc *= 1 + 0.32 * f
+    if sai:                                  # acelera para fora, já puxando antes do corte
+        dur = min(14, n - 1) + sai['h']
+        r = np.clip((k - (n + sai['h'] - dur)) / dur, 0, 1) ** 3
+        f = sai['forca'] * r
+        if sai['tipo'] == 'pan':
+            dx += sai['d'][0] * 0.32 * f; dy += sai['d'][1] * 0.20 * f
+        elif sai['tipo'] == 'zin':
+            esc *= 1 + 0.38 * f
+        else:
+            esc *= 1 - 0.18 * f
+    return esc, dx, dy
+
+def mover(img, atual, antes):
+    # aplica o movimento com borrão (5 amostras entre o quadro anterior e este)
+    e, dx, dy = atual
+    vel = abs(dx - antes[1]) * W + abs(dy - antes[2]) * H + abs(e - antes[0]) * H / 2
+    if abs(e - 1) < 1e-4 and abs(dx) * W < 0.5 and abs(dy) * H < 0.5 and vel < 2:
+        return img
+    am = 1 if vel < 12 else (3 if vel < 60 else 7)
+    acc = None
+    for j in range(am):
+        u = 0 if am == 1 else j / (am - 1) * 0.8
+        ee, x, y = [c + (p - c) * u for c, p in zip(atual, antes)]
+        M = np.float32([[ee, 0, (1 - ee) * W / 2 + x * W], [0, ee, (1 - ee) * H / 2 + y * H]])
+        r = cv2.warpAffine(img, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+        if am == 1:
+            return r
+        if acc is None:
+            acc = r.astype(np.uint16)
+        else:
+            acc += r
+    return (acc // am).astype(np.uint8)
+
+# ── nome GABRIEL ALLVES ──────────────────────────────────────────────────────────────────────────────────────────
+FONTE = os.path.join(RAIZ, 'public/fontes/anton-latin-400-normal.woff2')
+
+def linha(txt, largura, espaco=0.0):
+    # máscara (L) do texto com a largura pedida e espaçamento em fração do corpo
+    f = ImageFont.truetype(FONTE, 500)
+    w = sum(f.getlength(c) for c in txt) + espaco * 500 * (len(txt) - 1)
+    im = Image.new('L', (int(w) + 100, 900), 0); d = ImageDraw.Draw(im); x = 50
+    for c in txt:
+        d.text((x, 100), c, font=f, fill=255); x += f.getlength(c) + espaco * 500
+    im = im.crop(im.getbbox())
+    return im.resize((int(largura), int(im.height * largura / im.width)), Image.LANCZOS)
+
+def camada(itens):
+    # itens: [(máscara, centro_x, topo_y)] -> (rgb, alfa) do texto branco com sombra suave
+    m = Image.new('L', (W, H), 0)
+    for im, cx, y in itens:
+        m.paste(255, (int(cx - im.width / 2), int(y)), im)
+    sombra = np.asarray(m.resize((W // 8, H // 8)).filter(ImageFilter.GaussianBlur(5)).resize((W, H)), np.float32) / 255 * 0.55
+    return np.asarray(m, np.float32) / 255, sombra
+
+def aplica(f, masc, sombra, op, pessoa=None):
+    a, s = masc * op, sombra * op
+    linhas = np.where((a.max(1) > 0.004) | (s.max(1) > 0.004))[0]
+    if not len(linhas):
+        return f
+    y0, y1 = linhas[0], linhas[-1] + 1
+    a, s = a[y0:y1], s[y0:y1]
+    if pessoa is not None:
+        livre = 1 - pessoa[y0:y1]
+        a, s = a * livre, s * livre
+    out = f.copy()
+    r = out[y0:y1].astype(np.float32)
+    r = r * (1 - s[..., None]) * (1 - a[..., None]) + np.array([252, 250, 250], np.float32) * a[..., None]
+    out[y0:y1] = r.clip(0, 255).astype(np.uint8)
+    return out
+
+_cache = {}
+def nome_atras(f, k):
+    if 'atras' not in _cache:
+        gab, allv = linha('GABRIEL', W * 0.56, 0.16), linha('ALLVES', W * 0.90, 0.01)
+        base = int(H * 0.268)
+        _cache['atras'] = (camada([(allv, W / 2, base - allv.height)]), camada([(gab, W / 2, base - allv.height - gab.height - 60)]))
+    a = cv2.imread(os.path.join(RAIZ, f'out/trailer/alfa/{max(0, k)}.png'), 0)
+    pessoa = np.zeros((H, W), np.float32)
+    a = cv2.resize(a, (W, W), interpolation=cv2.INTER_LINEAR).astype(np.float32) / 255
+    pessoa[CROP_Y:CROP_Y + W] = np.clip((a - 0.12) / 0.7, 0, 1)
+    for n, (masc, sombra) in enumerate(_cache['atras']):
+        u = suave((k - 2 - n * 4) / 9)
+        if u <= 0:
+            continue
+        sobe = int((1 - u) ** 2 * 260)               # sobe de trás dele
+        M = np.float32([[1, 0, 0], [0, 1, sobe]])
+        f = aplica(f, cv2.warpAffine(masc, M, (W, H)), cv2.warpAffine(sombra, M, (W, H)), u, pessoa)
+    return f
+
+def nome_fim(f, k):
+    if 'fim' not in _cache:
+        gab, allv = linha('GABRIEL', W * 0.34, 0.45), linha('ALLVES', W * 0.66, 0.02)
+        y = int(H * 0.715)
+        traco = Image.new('L', (int(W * 0.66), 8), 255)
+        _cache['fim'] = [camada([(gab, W / 2, y)]), camada([(traco, W / 2, y + gab.height + 40)]), camada([(allv, W / 2, y + gab.height + 90)])]
+        _cache['veu'] = (np.clip((np.arange(H) / H - 0.55) / 0.35, 0, 1) * 0.6).astype(np.float32)[:, None, None]
+    u = suave(k / 12)
+    f = (f * (1 - _cache['veu'] * u)).astype(np.uint8)
+    for n, (masc, sombra) in enumerate(_cache['fim']):
+        u = suave((k - n * 4) / 10)
+        if u > 0:
+            M = np.float32([[1, 0, 0], [0, 1, (1 - u) * 60]])
+            f = aplica(f, cv2.warpAffine(masc, M, (W, H)), cv2.warpAffine(sombra, M, (W, H)), u)
+    return f
+
+def quadros():
+    E = emendas() + [None]
+    mt = meta()
+    cauda = []                                   # quadros já movidos do plano anterior, depois do corte
+    for i, (c, m) in enumerate(zip(PLANO, mt)):
+        n = m['q1'] - m['q0']
+        ent, sai = E[i], E[i + 1]
+        he = 0 if not ent or ent['seco'] else ent['h']
+        hs = 0 if not sai or sai['seco'] else sai['h']
+        nova = []
+        antes = None
+        for j, f in enumerate(planos(c, n, he, hs)):
+            k = j - he
+            if c.get('nome') == 'atras':
+                f = nome_atras(f, min(k, n + ALCA_NOME - 1))
+            g = m['q0'] + k
+            if q(120) <= g and k < n:
+                f = nome_fim(f, g - q(120))
+            tr = transforma(k, n, ent, sai)
+            r = mover(f, tr, antes or transforma(k - 1, n, ent, sai))
+            antes = tr
+            if k >= n - hs:
+                nova.append(r)                   # fim deste plano + alça: espera a mistura com o próximo
+            elif k < he:                         # mistura com o plano anterior (cauda = [-he .. he) em torno do corte)
+                if k >= 0 or True:
+                    u = suave((k + he + 0.5) / (2 * he))
+                    yield cv2.addWeighted(cauda[k + he], 1 - u, r, u, 0)
+            elif k >= 0:
+                yield r
+        cauda = nova
+
 def folha():
     # um quadro do meio de cada plano, para conferir antes de codificar
     tmp = os.path.join(RAIZ, 'out/trailer/folha'); os.makedirs(tmp, exist_ok=True)
@@ -164,17 +347,16 @@ if __name__ == '__main__':
     if '--folha' in sys.argv:
         folha(); sys.exit()
     aud = ['-i', MIX]
-    enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'yuv420p', '-s', f'{W}x{H}', '-r', '30', '-i', '-', *aud,
-                            '-map', '0:v', '-map', '1:a', '-c:v', 'h264_nvenc', '-preset', 'p5', '-rc', 'vbr', '-cq', '19', '-b:v', '0', '-g', '15', '-bf', '0',
+    enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', '30', '-i', '-', *aud,
+                            '-map', '0:v', '-map', '1:a', '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p',
+                            '-c:v', 'h264_nvenc', '-preset', 'p5', '-rc', 'vbr', '-cq', '19', '-b:v', '0', '-g', '15', '-bf', '0',
                             '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709', '-c:a', 'aac', '-b:a', '320k',
                             '-movflags', '+faststart', SAIDA], stdin=subprocess.PIPE)
     total = 0
-    for c, m in zip(PLANO, meta()):
-        k = 0
-        for f in planos(c, m['q1'] - m['q0']):
-            enc.stdin.write(f); k += 1
-        total += k
-        assert k == m['q1'] - m['q0'], (m, k)
-        print(m['i'], m['clipe'], k, flush=True)
+    for f in quadros():
+        enc.stdin.write(f.tobytes()); total += 1
+        if total % 200 == 0:
+            print(total, flush=True)
     enc.stdin.close(); enc.wait()
     print('quadros', total)
+    assert total == q(132), total
