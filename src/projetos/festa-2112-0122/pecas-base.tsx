@@ -423,9 +423,21 @@ const PulsoBatida: React.FC<{cena: CenaPeca}> = ({cena}) => {
 	return (
 		<AbsoluteFill style={{backgroundColor: '#000', overflow: 'hidden'}}>
 			<Filtros id={id} e={e} G={G} />
+			{/* segura as altas luzes (camisa branca estourava nos planos com refletor) */}
+			<svg width={0} height={0} style={{position: 'absolute'}}>
+				<filter id={`${id}-alta`} colorInterpolationFilters="sRGB">
+					<feComponentTransfer>
+						{(['feFuncR', 'feFuncG', 'feFuncB'] as const).map((F) => (
+							<F key={F} type="table" tableValues="0 0.25 0.5 0.73 0.9" />
+						))}
+					</feComponentTransfer>
+				</filter>
+			</svg>
+			<AbsoluteFill style={{filter: `url(#${id}-alta)`}}>
 			<Camada e={e} id={id} dx={dx} dy={dy}>
 				<OffthreadVideo src={fonte} trimBefore={inicio} muted style={ESTILO_VIDEO} />
 			</Camada>
+			</AbsoluteFill>
 			{dis && eSai && (
 				<>
 					<Filtros id={`${id}s`} e={eSai} G={dis.c.q0 - 1} />
