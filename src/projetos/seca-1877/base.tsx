@@ -6,6 +6,7 @@ import * as THREE from 'three';
 import {EffectComposer} from 'three/examples/jsm/postprocessing/EffectComposer.js';
 import {RenderPass} from 'three/examples/jsm/postprocessing/RenderPass.js';
 import {UnrealBloomPass} from 'three/examples/jsm/postprocessing/UnrealBloomPass.js';
+import {ShaderPass} from 'three/examples/jsm/postprocessing/ShaderPass.js';
 import {OutputPass} from 'three/examples/jsm/postprocessing/OutputPass.js';
 import {FontLoader} from 'three/examples/jsm/loaders/FontLoader.js';
 import {TextGeometry} from 'three/examples/jsm/geometries/TextGeometry.js';
@@ -70,6 +71,12 @@ export const Diretor: React.FC<{s: number; trechos: Trecho3D[]}> = ({s, trechos}
 		c.setPixelRatio(pr);
 		c.setSize(size.width, size.height);
 		c.addPass(new RenderPass(scene, camera));
+		// pixel solto com valor infinito/NaN (borda de triângulo no MSAA) virava uma mancha branca gigante no bloom: corta antes
+		c.addPass(new ShaderPass({
+			uniforms: {tDiffuse: {value: null}},
+			vertexShader: 'varying vec2 v; void main(){ v=uv; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }',
+			fragmentShader: 'uniform sampler2D tDiffuse; varying vec2 v; float ok(float x){ return (x>=0. && x<1000.) ? min(x,6.) : 0.; } void main(){ vec4 c=texture2D(tDiffuse,v); gl_FragColor=vec4(ok(c.r),ok(c.g),ok(c.b),1.); }',
+		}));
 		const b = new UnrealBloomPass(new THREE.Vector2(size.width * pr * 0.5, size.height * pr * 0.5), 0.75, 0.55, 0.55);
 		c.addPass(b);
 		c.addPass(new OutputPass());
