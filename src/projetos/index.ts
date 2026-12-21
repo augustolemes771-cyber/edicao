@@ -31,6 +31,7 @@ import {v1912Ad04} from './v1912-ad04/edit';
 import {v1912Ad05} from './v1912-ad05/edit';
 import {v1912Ad06} from './v1912-ad06/edit';
 import {v1912Ad07} from './v1912-ad07/edit';
+import {seca1877} from './seca-1877/edit';
 
 export const projetos: Record<string, Edit> = {
 	'festa-2112-0122': festa21120122,
@@ -65,4 +66,5 @@ export const projetos: Record<string, Edit> = {
 	'v1912-ad05': v1912Ad05,
 	'v1912-ad06': v1912Ad06,
 	'v1912-ad07': v1912Ad07,
+	'seca-1877': seca1877,
 };
