@@ -275,8 +275,7 @@ type Salto = {j0: number; ini: number; contorno: boolean; clip: [number, number]
 const RET = (x0: number, x1: number): [number, number][] => [[x0, 0], [x1, 0], [x1, 1], [x0, 1]];
 const SALTOS: Salto[] = [
 	{j0: 267, ini: 267, contorno: false, clip: RET(0, 0.92), ancoraY: 0.7},
-	// b40: o vizinho da esquerda segura um copo na altura do peito (x < 0,33, y > 0,4); o braço erguido do DJ fica em cima
-	{j0: 533, ini: 533, contorno: false, clip: [[0.22, 0], [1, 0], [1, 1], [0.34, 1], [0.34, 0.4], [0.22, 0.4]], ancoraY: 0.7},
+	{j0: 533, ini: 533, contorno: false, clip: RET(0, 1), ancoraY: 0.7},
 	{j0: 693, ini: 693, contorno: true, clip: RET(0, 1), ancoraY: 0.7},
 	{j0: 827, ini: 834, contorno: false, clip: RET(0, 1), ancoraY: 0.72},
 	{j0: 1200, ini: 1202, contorno: false, clip: RET(0.31, 1), ancoraY: 0.72},
