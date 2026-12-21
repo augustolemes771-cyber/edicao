@@ -1,0 +1,122 @@
+# Transições criativas (usam o DJ recortado e o cenário). Cada função recebe A (cena que sai), B (cena que entra),
+# u (0..1 ao longo da transição) e, quando precisa, o recorte do DJ. Tudo em BGR uint8.
+import os
+import cv2
+import numpy as np
+
+suave = lambda x: float(np.clip(x, 0, 1) ** 2 * (3 - 2 * np.clip(x, 0, 1)))
+NEON = np.array([255, 70, 150], np.float32)      # violeta da festa (BGR)
+
+class Recorte:
+    """RVM com estado: chamar em quadros consecutivos; o primeiro aquece."""
+    _s = None
+
+    def __init__(self):
+        import onnxruntime as ort
+        if Recorte._s is None:
+            Recorte._s = ort.InferenceSession(os.path.expanduser('~/.cache/edicao/rvm.onnx'), providers=['DmlExecutionProvider', 'CPUExecutionProvider'])
+        self.rec = None
+
+    def __call__(self, f):
+        H, W = f.shape[:2]
+        x = cv2.cvtColor(cv2.resize(f, (1080, 1920), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2RGB).astype(np.float32).transpose(2, 0, 1)[None] / 255
+        primeiro = self.rec is None
+        if primeiro:
+            self.rec = [np.zeros([1, 1, 1, 1], np.float32)] * 4
+        for _ in range(10 if primeiro else 1):
+            _, a, *self.rec = self._s.run(None, {'src': x, 'r1i': self.rec[0], 'r2i': self.rec[1], 'r3i': self.rec[2], 'r4i': self.rec[3],
+                                                 'downsample_ratio': np.array([0.4], np.float32)})
+        a = np.clip((a[0, 0] - 0.08) / 0.8, 0, 1)
+        return cv2.resize((a * 255).astype(np.uint8), (W, H), interpolation=cv2.INTER_LINEAR)
+
+def zoom(img, e, cx, cy, dx=0.0, dy=0.0):
+    H, W = img.shape[:2]
+    M = np.float32([[e, 0, (1 - e) * cx * W + dx * W], [0, e, (1 - e) * cy * H + dy * H]])
+    return cv2.warpAffine(img, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+
+def mistura(a, b, m):
+    # m: máscara float (h, w) pequena ou cheia; 1 = b
+    H, W = a.shape[:2]
+    m8 = cv2.resize((np.clip(m, 0, 1) * 255).astype(np.uint8), (W, H), interpolation=cv2.INTER_LINEAR)
+    m3 = cv2.merge([m8, m8, m8])
+    return cv2.add(cv2.multiply(a, 255 - m3, scale=1 / 255), cv2.multiply(b, m3, scale=1 / 255))
+
+def brilho_borda(img, faixa, forca):
+    # soma um brilho violeta/branco na faixa (float pequena 0..1)
+    H, W = img.shape[:2]
+    g = cv2.GaussianBlur(faixa.astype(np.float32), (0, 0), 3)
+    cor = cv2.merge([np.clip(g * NEON[i] * forca + faixa * 200 * forca, 0, 255).astype(np.uint8) for i in range(3)])
+    return cv2.add(img, cv2.resize(cor, (W, H), interpolation=cv2.INTER_LINEAR))
+
+def iris(a, b, u, cx, cy, r0):
+    """Mergulha no círculo (cone do paredão ou jog) e a cena seguinte abre de dentro dele."""
+    H, W = a.shape[:2]
+    e = 1 + 1.9 * u ** 2.2
+    px, py = cx + (0.5 - cx) * suave(u), cy + (0.5 - cy) * suave(u)       # o círculo caminha para o centro
+    A = zoom(a, e, cx, cy, px - cx, py - cy)
+    B = zoom(b, 0.72 + 0.28 * suave(u), px, py)
+    h, w = 480, 270
+    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+    d = np.hypot(xx - px * w, yy - py * h)
+    r = r0 * w * e * suave(u / 0.35) + suave((u - 0.3) / 0.65) * np.hypot(w, h) * 1.05
+    m = np.clip((r - d) / 3 + 0.5, 0, 1) * (u > 0.02)
+    anel = np.exp(-((d - r) / 4.0) ** 2) * (r > 3)
+    return brilho_borda(mistura(A, B, m), anel, 1.0 * (1 - suave((u - 0.7) / 0.3)))
+
+def fumaca(a, b, u):
+    """A cena seguinte aparece primeiro onde está claro (fumaça e luzes) e toma conta."""
+    p = cv2.GaussianBlur(cv2.cvtColor(cv2.resize(a, (270, 480), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2GRAY), (0, 0), 6).astype(np.float32) / 255
+    ruido = cv2.resize(np.random.default_rng(7).random((24, 14)).astype(np.float32), (270, 480), interpolation=cv2.INTER_CUBIC)
+    ruido = zoom(ruido, 1.0 + 0.5 * u, 0.5, 0.8, 0, -0.12 * u)            # a fumaça sobe
+    lum = (p - p.min()) / max(0.05, float(p.max() - p.min()))
+    campo = 0.55 * lum + 0.45 * np.clip(ruido, 0, 1)
+    th = 1.15 - 1.45 * suave(u)
+    m = np.clip((campo - th) / 0.22 + 0.5, 0, 1)
+    out = mistura(zoom(a, 1 + 0.12 * u, 0.5, 0.5), zoom(b, 1.14 - 0.14 * suave(u), 0.5, 0.5), m)
+    veu = np.clip(m * (1 - m) * 4, 0, 1) * 0.55 * np.sin(np.pi * u)
+    H, W = out.shape[:2]
+    v8 = cv2.resize((veu * 255).astype(np.uint8), (W, H))
+    return cv2.add(out, cv2.merge([v8, (v8 * 0.82).astype(np.uint8), (v8 * 0.9).astype(np.uint8)]))
+
+def _camada(img, alfa, e, cx, cy, dx, dy):
+    H, W = img.shape[:2]
+    M = np.float32([[e, 0, (1 - e) * cx * W + dx * W], [0, e, (1 - e) * cy * H + dy * H]])
+    return (cv2.warpAffine(img, M, (W, H), borderMode=cv2.BORDER_REFLECT),
+            cv2.warpAffine(alfa, M, (W, H), borderMode=cv2.BORDER_CONSTANT))
+
+def _contorno(base, alfa, forca):
+    sm = cv2.resize(alfa, (270, 480), interpolation=cv2.INTER_AREA)
+    anel = (cv2.dilate(sm, np.ones((5, 5), np.uint8)).astype(np.float32) - sm.astype(np.float32)).clip(0, 255) / 255
+    return brilho_borda(base, anel, forca)
+
+def dj_chega(a, b, u, alfa_b):
+    """O DJ da cena seguinte entra por cima da atual, grande, assenta; o cenário dele chega depois."""
+    fundo_a = cv2.convertScaleAbs(zoom(a, 1 + 0.14 * u, 0.5, 0.45), alpha=1 - 0.45 * suave(u / 0.5))
+    t = suave(u / 0.75)
+    pessoa, al = _camada(b, alfa_b, 1 + 0.55 * (1 - t), 0.5, 0.75, 0, 0.10 * (1 - t))
+    w = suave((u - 0.45) / 0.55)
+    base = cv2.addWeighted(fundo_a, 1 - w, b, w, 0) if w > 0 else fundo_a
+    al = (al.astype(np.float32) * suave(u / 0.2)).astype(np.uint8)
+    base = _contorno(base, al, 0.9 * (1 - w))
+    return mistura(base, pessoa, al.astype(np.float32) / 255)
+
+def dj_fica(a, b, u, alfa_a):
+    """O cenário troca atrás do DJ e ele passa em direção à câmera, saindo de quadro."""
+    fundo_b = zoom(b, 1.18 - 0.18 * suave(u), 0.5, 0.5)
+    w = suave(u / 0.4)
+    base = cv2.addWeighted(a, 1 - w, fundo_b, w, 0) if w < 1 else fundo_b
+    t = suave((u - 0.4) / 0.6)
+    pessoa, al = _camada(a, alfa_a, 1 + 0.12 * suave(u / 0.5) + 1.6 * t ** 1.6, 0.5, 0.55, 0, 0.16 * t)
+    al = (al.astype(np.float32) * (1 - suave((u - 0.72) / 0.28))).astype(np.uint8)
+    base = _contorno(base, al, 0.9 * suave(u / 0.3))
+    return mistura(base, pessoa, al.astype(np.float32) / 255)
+
+# plano que ENTRA -> (tipo, meia duração em quadros, parâmetros)
+ESPECIAIS = {
+    1: ('iris', 9, (0.50, 0.80, 0.30)), 44: ('iris', 6, (0.50, 0.62, 0.16)), 52: ('iris', 4, (0.50, 0.60, 0.16)),
+    5: ('iris', 7, (0.36, 0.76, 0.17)), 9: ('iris', 4, (0.30, 0.42, 0.20)),
+    3: ('fumaca', 7, ()), 8: ('fumaca', 7, ()), 31: ('fumaca', 4, ()), 40: ('fumaca', 8, ()),
+    6: ('dj_chega', 8, ()), 25: ('dj_chega', 4, ()), 36: ('dj_chega', 8, ()), 55: ('dj_chega', 8, ()), 20: ('dj_chega', 5, ()),
+    18: ('dj_fica', 4, ()), 21: ('dj_fica', 6, ()), 29: ('dj_fica', 6, ()), 37: ('dj_fica', 6, ()), 56: ('dj_fica', 8, ()),
+}
+FUNCOES = {'iris': iris, 'fumaca': fumaca, 'dj_chega': dj_chega, 'dj_fica': dj_fica}

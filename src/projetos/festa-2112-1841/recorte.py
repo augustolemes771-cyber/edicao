@@ -15,6 +15,8 @@ media = np.array([0.485, 0.456, 0.406], np.float32); desvio = np.array([0.229, 0
 i = next(i for i, c in enumerate(m.PLANO) if c.get('nome') == 'atras')
 c = m.PLANO[i]; mt = m.meta()[i]; n = mt['q1'] - mt['q0']
 for k, f in enumerate(m.planos(c, n, 0, m.ALCA_NOME)):
+    if os.path.exists(os.path.join(D, f'{k}.png')):
+        continue
     q = f[m.CROP_Y:m.CROP_Y + m.W]
     x = cv2.cvtColor(cv2.resize(q, (1024, 1024), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2RGB).astype(np.float32) / 255
     x = ((x - media) / desvio).transpose(2, 0, 1)[None]

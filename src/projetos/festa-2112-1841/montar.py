@@ -5,6 +5,8 @@ import numpy as np
 import cv2
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 P = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, P)
+import transicoes as tz
 RAIZ = os.path.abspath(os.path.join(P, '../../..'))
 BRUTO = os.path.join(RAIZ, 'entrada/festa-2112-1841/bruto')
 SAIDA = os.path.join(RAIZ, 'public/projetos/festa-2112-1841/video.mp4')
@@ -177,7 +179,9 @@ def emendas():
             tipo, d = ('zin', (0, 0)) if calmo or i % 2 else ('pan', ((-1) ** (i // 2), 0))
         out.append({'tipo': tipo, 'd': d, 'h': h, 'forca': 0.45 if calmo else 1.0, 'seco': batida in (32, 104)})
     # abertura: a primeira cena vem se aproximando da mesa; a emenda continua a aproximação
-    out[1] = {'tipo': 'zin', 'd': (0, 0), 'h': min(9, out[1]['h'] + 1), 'forca': 0.6, 'seco': False}
+    for i, (nome, h, par) in tz.ESPECIAIS.items():      # transições com o DJ e o cenário
+        n = min(mt[i - 1]['q1'] - mt[i - 1]['q0'], mt[i]['q1'] - mt[i]['q0'])
+        out[i] = {'tipo': 'esp', 'nome': nome, 'par': par, 'h': max(3, min(h, n // 2 - 1)), 'forca': 0, 'd': (0, 0), 'seco': False}
     return out
 
 suave = lambda x: float(np.clip(x, 0, 1) ** 2 * (3 - 2 * np.clip(x, 0, 1)))
@@ -193,7 +197,7 @@ def transforma(k, n, ent, sai):
             dx -= ent['d'][0] * 0.32 * f; dy -= ent['d'][1] * 0.20 * f
         elif ent['tipo'] == 'zin':
             esc *= 1 - 0.20 * f
-        else:
+        elif ent['tipo'] == 'zout':
             esc *= 1 + 0.32 * f
     if sai:                                  # acelera para fora, já puxando antes do corte
         dur = min(14, n - 1) + sai['h']
@@ -203,7 +207,7 @@ def transforma(k, n, ent, sai):
             dx += sai['d'][0] * 0.32 * f; dy += sai['d'][1] * 0.20 * f
         elif sai['tipo'] == 'zin':
             esc *= 1 + 0.38 * f
-        else:
+        elif sai['tipo'] == 'zout':
             esc *= 1 - 0.18 * f
     return esc, dx, dy
 
@@ -311,18 +315,32 @@ def quadros():
         hs = 0 if not sai or sai['seco'] else sai['h']
         nova = []
         antes = None
+        rec_in = tz.Recorte() if ent and ent.get('nome') == 'dj_chega' else None
+        rec_out = tz.Recorte() if sai and sai.get('nome') == 'dj_fica' else None
         for j, f in enumerate(planos(c, n, he, hs)):
             k = j - he
             if c.get('nome') == 'atras':
                 f = nome_atras(f, min(k, n + ALCA_NOME - 1))
             tr = transforma(k, n, ent, sai)
-            r = mover(f, tr, antes or transforma(k - 1, n, ent, sai))
+            ant = antes or transforma(k - 1, n, ent, sai)
+            r = mover(f, tr, ant)
+            alfa = None                           # recorte do DJ só dentro da janela da transição
+            if rec_in is not None and k < he:
+                alfa = mover(rec_in(f), tr, ant)
+            if rec_out is not None and k >= n - hs:
+                alfa = mover(rec_out(f), tr, ant)
             antes = tr
             if k >= n - hs:
-                nova.append(r)                   # fim deste plano + alça: espera a mistura com o próximo
+                nova.append((r, alfa))           # fim deste plano + alça: espera a mistura com o próximo
             elif k < he:                         # mistura com o plano anterior (cauda = [-he .. he) em torno do corte)
-                u = suave((k + he + 0.5) / (2 * he))
-                yield cv2.addWeighted(cauda[k + he], 1 - u, r, u, 0)
+                a, alfa_a = cauda[k + he]
+                if ent['tipo'] != 'esp':
+                    u = suave((k + he + 0.5) / (2 * he))
+                    yield cv2.addWeighted(a, 1 - u, r, u, 0)
+                else:
+                    u = (k + he + 0.5) / (2 * he)
+                    extra = {'dj_chega': (alfa,), 'dj_fica': (alfa_a,)}.get(ent['nome'], ent['par'])
+                    yield tz.FUNCOES[ent['nome']](a, r, u, *extra)
             elif k >= 0:
                 yield r
         cauda = nova
