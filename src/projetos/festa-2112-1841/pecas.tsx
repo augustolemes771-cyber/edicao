@@ -5,7 +5,7 @@
 //  trailerLogo (sobre): logo do PROJETO C.A (abertura 20-24 e final 128-132).
 // Tudo pelo quadro global G; batida = G x 135/1800.
 import React, {useMemo} from 'react';
-import {AbsoluteFill, getStaticFiles, Img, OffthreadVideo, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Img, OffthreadVideo, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {ThreeCanvas} from '@remotion/three';
 import * as THREE from 'three';
 import {FontLoader} from 'three/examples/jsm/loaders/FontLoader.js';
@@ -43,7 +43,7 @@ const Nome3D: React.FC<{entra: number; cy: number; larg: number; G: number}> = (
 		() => [new THREE.MeshStandardMaterial({color: '#ffffff', emissive: '#ffffff', emissiveIntensity: 0.34, roughness: 0.35}), new THREE.MeshStandardMaterial({color: '#5b2cff', emissive: '#3a12c8', emissiveIntensity: 0.55, roughness: 0.4})],
 		[],
 	);
-	const passo = L * larg * 0.215;
+	const passo = L * larg * 0.145;
 	const y = (0.5 - cy) * ALT;
 	const giro = Math.sin((G / 30) * 1.6) * 0.16;
 	return (
@@ -74,7 +74,7 @@ const faixaDe = (b: number) => {
 };
 
 const Base: React.FC<{cena: CenaPeca}> = ({cena}) => {
-	const {G, frame, width, height, ini} = useG(cena);
+	const {G, width, height, ini} = useG(cena);
 	const b = beat(G);
 	const e = enquadrar(G, width, height);
 	const k = Math.floor(b + 0.02);
@@ -117,14 +117,13 @@ const Base: React.FC<{cena: CenaPeca}> = ({cena}) => {
 	const video: React.CSSProperties = {position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover'};
 	const camada: React.CSSProperties = {transform: e.transform, transformOrigin: e.origem, filter: `brightness(${brilho.toFixed(3)}) saturate(${sat.toFixed(3)}) contrast(${contraste})${e.blur > 0.5 ? ` blur(${e.blur.toFixed(1)}px)` : ''}`};
 	const nome = b >= 32 && b < 40;
-	const temRecorte = getStaticFiles().some((s) => s.name === `${PASTA}/recorte.webm`);
 	return (
 		<AbsoluteFill style={{backgroundColor: '#000'}}>
 			<AbsoluteFill style={camada}>
 				<OffthreadVideo src={staticFile(`${PASTA}/video.mp4`)} trimBefore={ini} style={video} />
 			</AbsoluteFill>
-			{nome && <Nome3D entra={G - qb(32) - 3} cy={0.235} larg={0.86} G={G} />}
-			{nome && temRecorte && (
+			{nome && <Nome3D entra={G - qb(32) - 3} cy={0.245} larg={0.9} G={G} />}
+			{nome && (
 				<AbsoluteFill style={camada}>
 					<Sequence from={qb(32) - ini} durationInFrames={qb(40) - qb(32)} layout="none">
 						<OffthreadVideo src={staticFile(`${PASTA}/recorte.webm`)} transparent muted style={video} />
@@ -149,7 +148,6 @@ const Base: React.FC<{cena: CenaPeca}> = ({cena}) => {
 				</>
 			)}
 			{preto && <AbsoluteFill style={{background: '#000'}} />}
-			{frame < 0 && null}
 		</AbsoluteFill>
 	);
 };
