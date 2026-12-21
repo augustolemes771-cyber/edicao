@@ -302,7 +302,7 @@ def fase(clipe, perto, stretch=134.8 / 135):
 def montar():
     st = 134.8 / 135
     ST = 135 / 132.98          # as três músicas do DJ estão a 132,98 BPM
-    fontes = {'festa': ('IMG_1959', 28.6), 'galera': ('IMG_1955', 18.0), 'respiro': ('IMG_1959', 6.0)}
+    fontes = {'festa': ('IMG_1959', 28.6), 'virada': ('IMG_1940', 4.6), 'galera': ('IMG_1955', 18.0), 'respiro': ('IMG_1959', 6.0)}
     ini = {k: fase(c, t) for k, (c, t) in fontes.items()}
     musica = np.zeros((N + 2 * SR, 2)); sfx = np.zeros((N + 3 * SR, 2))
 
@@ -337,31 +337,33 @@ def montar():
         put(musica, b, fixo(eco(ant, T / 2, .45, s(5)), 'hp', 300, 2) * .4)
         put(sfx, b - 1, whoosh(1.0) * .5); put(sfx, b, impacto(.8))
 
-    # virada 1: DE NOVIN SÓ TEM NOME
-    put(musica, 32, fade(faixa('C', 54.14, 32, 32, 64, -12.5), 96, 2400))
-    put(musica, 32, fade(bloco('galera', 32, 64, -29), 960, 2400))
+    # As músicas do DJ são só trechos curtos: PUXA O LANÇA na introdução (acima), um pedaço de DE NOVIN no meio e
+    # BAGUNCEIRA na despedida. O resto é o som das próprias filmagens.
+    # virada 1: som da filmagem, alto
+    put(musica, 32, fade(bloco('virada', 32, 64, -13.5), 96, 2400))
     put(sfx, 32, impacto(1.1, com_palma=True)); put(sfx, 32, sub_drop() * .5)
-    # meio alternando: refrão de PUXA O LANÇA (64-80) e volta DE NOVIN (80-96). BAGUNCEIRA só na despedida.
-    troca(faixa('C', 54.14, 32, 63, 64, -14), 64)
-    put(musica, 64, fade(faixa('B', 46.94, 64, 64, 80, -12.5), 96, 1200))
-    troca(faixa('B', 46.94, 64, 79, 80, -14), 80)
-    put(musica, 80, fade(faixa('C', 75.8, 80, 80, 96, -12.5), 96, 2400))
-    put(musica, 64, fade(bloco('galera', 64, 96, -28), 960, 2400))
+    put(sfx, 40, impacto(.5))
+    # meio: trecho curto de DE NOVIN SÓ TEM NOME (7 s)
+    troca(bloco('virada', 63, 64, -14), 64)
+    put(musica, 64, fade(faixa('C', 54.14, 64, 64, 80, -12.5), 96, 1200))
+    put(musica, 64, fade(bloco('galera', 64, 80, -28), 960, 1200))
+    troca(faixa('C', 54.14, 64, 79, 80, -14), 80)
+    put(musica, 80, fade(bloco('galera', 80, 96, -14), 96, 2400))
     put(sfx, 95, whoosh(1.0) * .5)
-    # respiro: a festa abafada e a cauda da música, antes da última virada
+    # respiro: a festa abafada, antes da última virada
     x = variavel(bloco('respiro', 96, 104, -18), 'lp', 3000, 700, curva=.8)
-    x[s(7.5):] = 0
-    put(musica, 96, fade(x))
-    x = variavel(faixa('C', 75.8, 80, 96, 104, -20), 'lp', 1800, 350)
     x[s(7.5):] = 0
     put(musica, 96, fade(x))
     put(sfx, 100, riser(3.5, 300, 7000) * .45)
     put(sfx, 102, rufo(102, [(102, .25), (103, .125)], 103.5) * .45)
-    # despedida: o drop principal de BAGUNCEIRA
-    put(musica, 104, fade(faixa('A', 43.32, 104, 104, 132, -12.5), 96, 4800))
-    put(musica, 104, fade(bloco('galera', 104, 132, -29), 960, 4800))
+    # virada final: som da filmagem
+    put(musica, 104, fade(bloco('festa', 104, 112, -13.5), 96, 1200))
     put(sfx, 104, impacto(1.15, com_palma=True)); put(sfx, 104, sub_drop() * .55)
-    put(sfx, 119, whoosh(1.0) * .4); put(sfx, 120, impacto(.8)); put(sfx, 128, impacto(.9))
+    # despedida: BAGUNCEIRA
+    troca(bloco('festa', 111, 112, -14), 112)
+    put(musica, 112, fade(faixa('A', 43.32, 112, 112, 132, -12.5), 96, 4800))
+    put(musica, 112, fade(bloco('galera', 112, 132, -29), 960, 4800))
+    put(sfx, 120, impacto(.8)); put(sfx, 128, impacto(.9))
     put(sfx, 128, brilho() * .25)
 
     mix = musica[:N] + sfx[:N]
