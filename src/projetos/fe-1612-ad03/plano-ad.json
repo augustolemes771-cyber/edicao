@@ -8,13 +8,27 @@
   "Legenda azul: o montar-ads não tem estilo de marcação azul; out/fe-1612-ad03-montar-azul.py executa o scripts/montar-ads.py sem alterá-lo, trocando só a cor da caixa VermCaixa (vermelho -> azul RGB 24,96,198), a fonte Anton -> Arial Black e o formato das camadas de imagem para yuva420p (PNG sem fundo com alfa).",
   "Roupa: gancho de camiseta branca (roupa normal, trazendo a dúvida) e jaleco branco a partir de ~15 s ('Como especialista'), como o roteiro pede.",
   "Copy não gravada / trocada (pequena; legenda segue a fala): 2º 'Bom,' não gravado; 'tome cuidado, ele é perigoso' gravado como 'gente, toma cuidado, tá? Porque ela é perigosa'.",
-  "piii: tom de 1 kHz (piii.wav 0,9 s) cobrindo 'perigosa' inteira pela energia (oclusão do /p/ 8,24-8,32, ataque 8,34, /s/ 8,72-8,76, fim 8,83; mudo 8,27-8,86 s do bruto); volume 1,0 (ad01/ad02 da mesma criadora: bipe 1,5-2,5 dB acima da fala)."
+  "piii: tom de 1 kHz (piii.wav 0,9 s) cobrindo 'perigosa' inteira pela energia (oclusão do /p/ 8,24-8,32, ataque 8,34, /s/ 8,72-8,76, fim 8,83; mudo 8,27-8,86 s do bruto); volume 1,0 (ad01/ad02 da mesma criadora: bipe 1,5-2,5 dB acima da fala).",
+  "Bordas de corte medidas (out/fe-1612-ad03-buracos.py: voz 150-4000 Hz, agudo >4,5 kHz, grave 80-400 Hz, blocos de 10 ms): manter no /s/ final de 'nervos' (35,97-36,00), no /s/ inicial de 'Só' (49,00-49,22, o corte comia o /s/ inteiro) e no /s/ de 'complexo' + /b/ pré-vozeado de 'B' (108,50-108,70); as demais bordas são silêncio/respiração."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
  "headline": null,
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   35.9,
+   36.04
+  ],
+  [
+   48.95,
+   49.25
+  ],
+  [
+   108.5,
+   108.72
+  ]
+ ],
  "mudosBruto": [
   [
    8.27,
