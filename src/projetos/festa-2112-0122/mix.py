@@ -447,8 +447,9 @@ def montar():
         g[i:j] = 0; g[i - r:i] = np.linspace(1, 0, r); g[j:j + 24] = np.linspace(0, 1, 24)
     # fim: some até o último quadro
     i = s(126); g[i:] *= np.cos(np.linspace(0, np.pi / 2, N - i)) ** 2
+    g[:96] *= np.linspace(0, 1, 96)
     mix *= g[:, None]
-    return mix, silencios, ganhos
+    return mix, silencios, ganhos, g
 
 def masterizar(x):
     x = fixo(x, 'hp', 25, 2)
@@ -540,8 +541,9 @@ if __name__ == '__main__':
         x = ler(SAIDA)
         print(json.dumps(medir(x, [(15.75, 16), (39.75, 40), (51.75, 52), (87.75, 88)]), indent=1, ensure_ascii=False))
         sys.exit()
-    mix, sil, ganhos = montar()
+    mix, sil, ganhos, g = montar()
     y, l, tp = masterizar(mix)
+    y *= g[:, None]  # o passa-altas e o limitador não podem vazar para dentro dos silêncios
     gravar(y, SAIDA)
     print('ganhos por bloco (dB):', {k: round(v, 1) for k, v in ganhos.items()})
     print(json.dumps(medir(ler(SAIDA), sil), indent=1, ensure_ascii=False))
