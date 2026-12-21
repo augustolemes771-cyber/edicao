@@ -125,6 +125,7 @@ Checklist curto: brief + ficha → ads-literal → whisper-janela nas suspeitas 
 - (21/12) (21/12, lo-1712-5) Duplas: máscara RVM de quem pergunta pode sair atrasada ~3 quadros em relação à imagem (contorno claro no perfil e pedaço de fundo que desliza na saída): conferir o contorno da máscara sobre o orig.mov antes de erodir; erosão forte (16 px) come nariz e lábios.
 - (21/12) (21/12, lote 2112) Receitas de legenda azul, alinhamento forçado e sobreposição de PNG ficam em biblioteca/temas/edicao-simples/receitas/ (as de out/ somem na limpeza).
 - (21/12) (21/12, lote 2112f) Gancho e corpo podem vir em 2 arquivos da mesma pasta ('X 1' e 'X 2'): a ficha casa cada um sozinho e o gancho pode cair num AD de outro produto; juntar num bruto só e entregar com os 2 originais (entrega.py fechar).
+- (21/12) 'Se não tiver o produto, B-roll sem tela dividida' = produto SEM FUNDO (PNG transparente) pequeno por cima da criadora, fora do rosto e da legenda (receita le-1612-ad01-sobrepor.py); nunca modo 'cheia': foto do produto não tampa a tela (lo-1712-4/5/6 reprovados 21/12).
 
 ## Com clipe da ref (tela dividida / "coloca esse vídeo")
 - Tela dividida com clipe: `split` [{de, ate, video, inicio, loop, audio?}], só quando o roteiro pede ou a ref mostra (01/12).
@@ -165,7 +166,7 @@ Checklist curto: brief + ficha → ads-literal → whisper-janela nas suspeitas 
 - (16/12) (la-0412-ad01, reeditar) Se a criadora aponta (dedo, caneta ou outro objeto), TODA foto, inclusive as do gancho, fica onde ela aponta no quadro, mesmo que o roteiro diga para ela não apontar ou que a ref mostre outra posição. Aviso foto-tampa-rosto: abrir o quadro antes de mudar a foto de lugar (o detector confundiu o braço com o rosto e a foto foi para longe do gesto). O verificador confere foto x gesto em cada foto.
 - (18/12) Foto ou tela dividida do gancho entra na frase que ilustra e sai quando começa a frase seguinte; 'por 3 segundos' do roteiro é teto, nunca empurra a imagem para a pausa depois da frase nem para cima da frase seguinte. Ler quadros de entrada e saída de cada foto contra a legenda/fala e, se o verificador anotar 'foto na frase errada', corrigir antes de entregar (v1212-ad01/02/03, reedição 18/12 'fotos não estão sincronizadas'; lo-0912-214 tem o mesmo defeito).
 - (18/12) Troca de foto/clipe de tela dividida: o filtro between() aparece ~2 quadros depois do tempo pedido (adiantar ~0,07 s) e trocar exatamente no ponto de corte deixa 1 quadro vazio ou com 2 itens; ler as trocas a 30 fps (ma-1012-ad01..04, 18/12).
-- (18/12) B-roll de produto em TELA CHEIA (roteiro 'sem tela dividida') dá reprova 'congelado' falsa no portão (conferir-ad.py só desconta foto em modo topo): justificar em _avisos e mandar ao verificador. Volume do piii: nunca fixo; medir o RMS do bipe contra a fala no final e ajustar (lo-1712-2 usou 2,0, lo-1712-3 piii-longo, lo-1712-1 3,5).
+- (21/12) REPROVADO PELO USUÁRIO: foto do produto NUNCA tampa a tela inteira (lo-1712-4/5/6). Volume do piii: nunca fixo; medir o RMS do bipe contra a fala no final e ajustar (lo-1712-2 usou 2,0, lo-1712-3 piii-longo, lo-1712-1 3,5).
 
 ## Entrega (só o principal)
 - Preparar o lote: `python scripts/lote.py tudo --lote <lote>` (listar, copiar, roteiros, preparar, casar, fotos, adiantar); o casar gera fichas, `brief-<p>.md`, `duplas.tsv` e avisa lição sem etiqueta no aprendizado.
