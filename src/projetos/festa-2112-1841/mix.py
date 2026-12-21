@@ -320,39 +320,44 @@ def montar():
     def fade(x, a=240, f=240):
         x = x.copy(); x[:a] *= np.linspace(0, 1, a)[:, None]; x[-f:] *= np.linspace(1, 0, f)[:, None]; return x
 
-    # abertura: PUXA O LANÇA já no primeiro segundo (o trecho antes do refrão), baixinho, subindo e descendo
-    x = faixa('B', 46.94, 32, 0, 32, -17)
-    pontos = [(0, -7), (3, -5), (4, -2), (7, -8), (9, -3), (12, -7), (16, -2), (19, -7), (20, -2), (24, -3), (28, 0), (32, 0)]
+    # abertura: o refrão de PUXA O LANÇA já no primeiro segundo (a base entra na batida 8), alternando o volume
+    x = faixa('B', 46.94, 8, 0, 32, -15)
+    pontos = [(0, -4), (4, -2), (7, -5), (8, 0), (12, -3), (16, 0), (20, -3), (24, -1), (28, 0), (32, 0)]
     env = np.interp(np.arange(len(x)) / SR / T, [p[0] for p in pontos], [p[1] for p in pontos])
-    x = variavel(x, 'lp', 1100, 16000, curva=1.8) * db(env)[:, None]
-    put(musica, 0, fade(x, SR // 4))
-    put(musica, 0, fade(bloco('festa', 0, 31, -28), SR // 2, SR // 4))   # som da filmagem por baixo
-    for b, g in [(0, .6), (4, .35), (9, .4), (16, .5), (20, .6)]:
+    x = variavel(x, 'lp', 3500, 18000, curva=1.0) * db(env)[:, None]
+    put(musica, 0, fade(x, SR // 8))
+    put(musica, 0, fade(bloco('festa', 0, 31, -30), SR // 2, SR // 4))   # som da filmagem por baixo
+    for b, g in [(0, .5), (8, .7), (16, .45), (20, .5)]:
         put(sfx, b, impacto(g))
-    put(sfx, 24, riser(7) * .45)
-    put(sfx, 26, rufo(26, [(26, .5), (29, .25), (30, .125)], 31) * .5)
+    put(sfx, 24, riser(7) * .4)
+    put(sfx, 26, rufo(26, [(26, .5), (29, .25), (30, .125)], 31) * .55)
     put(sfx, 31, prato_reverso(.75) * .7)
-    # virada 1: refrão de PUXA O LANÇA
-    put(musica, 32, fade(faixa('B', 46.94, 32, 32, 64, -12.5), 96, 2400))
+
+    def troca(ant, b):                           # virada de DJ entre as músicas
+        put(musica, b, fixo(eco(ant, T / 2, .45, s(5)), 'hp', 300, 2) * .4)
+        put(sfx, b - 1, whoosh(1.0) * .5); put(sfx, b, impacto(.8))
+
+    # virada 1: DE NOVIN SÓ TEM NOME
+    put(musica, 32, fade(faixa('C', 54.14, 32, 32, 64, -12.5), 96, 2400))
     put(musica, 32, fade(bloco('galera', 32, 64, -29), 960, 2400))
     put(sfx, 32, impacto(1.1, com_palma=True)); put(sfx, 32, sub_drop() * .5)
-    # galera: DE NOVIN SÓ TEM NOME
-    cauda = faixa('B', 46.94, 32, 63, 64, -14)
-    put(musica, 64, fixo(eco(cauda, T / 2, .45, s(5)), 'hp', 300, 2) * .45)
-    put(musica, 64, fade(faixa('C', 54.14, 64, 64, 96, -13), 96, 2400))
-    put(musica, 64, fade(bloco('galera', 64, 96, -27), 960, 2400))
-    put(sfx, 63, whoosh(1.0) * .5); put(sfx, 64, impacto(.8))
-    put(sfx, 79.5, whoosh(.5) * .3); put(sfx, 95, whoosh(1.0) * .5)
+    # meio alternando: BAGUNCEIRA (64-80) e volta DE NOVIN (80-96)
+    troca(faixa('C', 54.14, 32, 63, 64, -14), 64)
+    put(musica, 64, fade(faixa('A', 74.0, 64, 64, 80, -12.5), 96, 1200))
+    troca(faixa('A', 74.0, 64, 79, 80, -14), 80)
+    put(musica, 80, fade(faixa('C', 75.8, 80, 80, 96, -12.5), 96, 2400))
+    put(musica, 64, fade(bloco('galera', 64, 96, -28), 960, 2400))
+    put(sfx, 95, whoosh(1.0) * .5)
     # respiro: a festa abafada e a cauda da música, antes da última virada
     x = variavel(bloco('respiro', 96, 104, -18), 'lp', 3000, 700, curva=.8)
     x[s(7.5):] = 0
     put(musica, 96, fade(x))
-    x = variavel(faixa('C', 54.14, 64, 96, 104, -20), 'lp', 1800, 350)
+    x = variavel(faixa('C', 75.8, 80, 96, 104, -20), 'lp', 1800, 350)
     x[s(7.5):] = 0
     put(musica, 96, fade(x))
     put(sfx, 100, riser(3.5, 300, 7000) * .45)
     put(sfx, 102, rufo(102, [(102, .25), (103, .125)], 103.5) * .45)
-    # virada 2: BAGUNCEIRA até o fim
+    # final: o drop principal de BAGUNCEIRA
     put(musica, 104, fade(faixa('A', 43.32, 104, 104, 132, -12.5), 96, 4800))
     put(musica, 104, fade(bloco('galera', 104, 132, -29), 960, 4800))
     put(sfx, 104, impacto(1.15, com_palma=True)); put(sfx, 104, sub_drop() * .55)
