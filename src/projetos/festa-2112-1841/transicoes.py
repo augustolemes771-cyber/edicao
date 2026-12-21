@@ -87,24 +87,22 @@ def mesa(a, b, u, cx, cy, r0):
 _parado = {}
 
 def janela(a, b, u):
-    """A parte da mesa é recortada como uma janela: a cena seguinte está atrás, a câmera avança e passa por dentro."""
+    """O disco da controladora é recortado como uma janela: a cena seguinte está atrás, a câmera avança e passa por dentro."""
     if 'a' not in _parado or u < _parado['u']:
         _parado['a'] = a.copy()          # a cena para no primeiro quadro: quem se move é a câmera
     _parado['u'] = u
     A = _parado['a']
     H, W = A.shape[:2]
-    # contorno da mesa no quadro (fração da largura e altura)
-    quad = np.float32([(0.035, 0.29), (0.59, 0.285), (0.53, 0.68), (0.035, 0.655)])
-    cx, cy = quad.mean(0)
+    # o disco (parte redonda) da controladora no quadro: centro e raios, em fração da largura e da altura
+    cx, cy, rx, ry = 0.19, 0.513, 0.215, 0.099
     voo = float(np.clip((u - 0.16) / 0.84, 0, 1)) ** 1.7
-    e = 4.6 ** voo
-    px = min(cx + (0.5 - cx) * suave(voo * 1.5), cx * e + 0.035)
+    e = 6.4 ** voo                                          # no fim o disco é maior que a tela: a câmera passou
+    px = min(cx + (0.5 - cx) * suave(voo * 1.5), cx * e)
     py = cy + (0.5 - cy) * suave(voo * 1.5)
     M = np.float32([[e, 0, (px - cx * e) * W], [0, e, (py - cy * e) * H]])
     frente = cv2.warpAffine(A, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
-    pts = ((quad - (cx, cy)) * e + (px, py)) * (270, 480)
     m = np.zeros((480, 270), np.uint8)
-    cv2.fillConvexPoly(m, np.round(pts * 16).astype(np.int32), 255, cv2.LINE_AA, 4)
+    cv2.ellipse(m, (int(px * 270 * 16), int(py * 480 * 16)), (int(rx * e * 270 * 16), int(ry * e * 480 * 16)), 0, 0, 360, 255, -1, cv2.LINE_AA, 4)
     buraco = m.astype(np.float32) / 255
     abre = suave(u / 0.16)                                   # a janela se abre
     atras = zoom(b, 0.74 + 0.26 * suave(u), 0.5, 0.5)        # a outra cena, mais longe, vem chegando
