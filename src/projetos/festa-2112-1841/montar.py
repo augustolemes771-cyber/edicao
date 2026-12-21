@@ -304,6 +304,45 @@ def nome_fim(f, k):
             f = aplica(f, cv2.warpAffine(masc, M, (W, H)), cv2.warpAffine(sombra, M, (W, H)), u)
     return f
 
+# ── legenda da abertura (estilo da referência: uma palavra no centro, larga e pesada, a imagem aparecendo por dentro) ───
+LEGENDA = json.load(open(os.path.join(P, 'legenda.json'), encoding='utf-8'))
+FONTE_LEG = os.path.join(RAIZ, 'public/fontes/montserrat-black.ttf')
+
+def mascara_palavra(txt):
+    if txt not in _cache:
+        f = ImageFont.truetype(FONTE_LEG, 300); esp = -0.025 * 300
+        larg = sum(f.getlength(c) for c in txt) + esp * (len(txt) - 1)
+        im = Image.new('L', (int(larg) + 120, 560), 0); d = ImageDraw.Draw(im); x = 60
+        for c in txt:
+            d.text((x, 110), c, font=f, fill=255); x += f.getlength(c) + esp
+        cap = f.getbbox('H'); cap = cap[3] - cap[1]
+        caixa = im.getbbox(); im = im.crop(caixa)
+        esc = 190 / cap                                   # mesma altura de letra em todas as palavras
+        lw = int(im.width * esc * 1.14)                   # letra alargada
+        if lw > W * 0.86:
+            esc *= W * 0.86 / lw; lw = int(W * 0.86)
+        _cache[txt] = np.asarray(im.resize((lw, int(im.height * esc)), Image.LANCZOS), np.float32) / 255
+    return _cache[txt]
+
+def legenda(f, t):
+    p = next((p for p in LEGENDA if p['t'] <= t < p['fim']), None)
+    if not p:
+        return f
+    a = mascara_palavra(p['txt'])
+    h, w = a.shape
+    x0, y0 = (W - w) // 2, (H - h) // 2
+    out = f.copy()
+    m = 60                                                # margem da sombra
+    r = out[y0 - m:y0 + h + m, x0 - m:x0 + w + m].astype(np.float32)
+    A = np.pad(a, m)
+    sombra = cv2.GaussianBlur(A, (0, 0), 18)[..., None] * 0.4
+    lum = np.clip((r @ np.array([0.11, 0.59, 0.30], np.float32) - 35) / 190, 0, 1)
+    tinta = 250 - 85 * cv2.GaussianBlur(lum * (1.6 - 0.8 * lum), (0, 0), 3)        # o que está atrás marca a letra
+    r = r * (1 - sombra)
+    r = r * (1 - A[..., None]) + tinta[..., None] * A[..., None]
+    out[y0 - m:y0 + h + m, x0 - m:x0 + w + m] = r.clip(0, 255).astype(np.uint8)
+    return out
+
 def quadros():
     E = emendas() + [None]
     mt = meta()
@@ -368,6 +407,8 @@ if __name__ == '__main__':
                             '-movflags', '+faststart', SAIDA], stdin=subprocess.PIPE)
     total = 0
     for f in quadros():
+        if total < q(32) - 3:                    # legenda só na abertura
+            f = legenda(f, total / 30)
         if total >= q(120):                      # assinatura final: parada por cima, não anda com as transições
             f = nome_fim(f, total - q(120))
         enc.stdin.write(f.tobytes()); total += 1
