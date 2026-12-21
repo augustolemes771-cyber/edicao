@@ -31,8 +31,14 @@ def zoom(txt, b, n):
         return {'tipo': 'degraus', 'z': v}
     return {'tipo': 'linear', 'z0': v[0], 'z1': v[-1]}
 
-b, arquivos, cortes = 0.0, [], []
-for i, c in enumerate(plano['cortes']):
+b, pos, cortes, partes = 0.0, [], [], {}
+for c in plano['cortes']:
+    pos.append(b); b += c['batidas']
+total = b
+# por clipe (o maior primeiro): libera a cópia local assim que os cortes dele ficam prontos (disco cheio; original no Drive)
+ordem = sorted(range(len(pos)), key=lambda i: (plano['cortes'][i]['clipe'] != 'IMG_1860', plano['cortes'][i]['clipe'], i))
+for k, i in enumerate(ordem):
+    c, b, arquivos = plano['cortes'][i], pos[i], []
     n = q(b + c['batidas']) - q(b)
     nome, ini, vel = f'{i:03d}', c['fonte_ini'], c['velocidade']
     # planos de pista: clarear e tirar ruído (indicado no plano)
@@ -52,16 +58,21 @@ for i, c in enumerate(plano['cortes']):
     cortes.append({'i': i, 'batida': b, 'batidas': c['batidas'], 'q0': q(b), 'q1': q(b + c['batidas']), 'clipe': c['clipe'], 'fonte': ini,
                    'vel': vel, 'foco': [c['foco_x'], c['foco_y']], 'zoom': zoom(c['zoom'], b, n), 'transicao': c['transicao'],
                    'efeitos': c['efeitos'], 'secao': c['secao'], 'zoomTexto': c['zoom']})
-    b += c['batidas']
-    if i % 10 == 0: print(i, flush=True)
+    partes[i] = arquivos
+    prox = plano['cortes'][ordem[k + 1]]['clipe'] if k + 1 < len(ordem) else None
+    if os.environ.get('APAGAR') and prox != c['clipe']:
+        os.remove(os.path.join(RAIZ, 'entrada/gusta', c['clipe'] + '.MOV')); print('pronto', c['clipe'], flush=True)
+cortes.sort(key=lambda x: x['i'])
+arquivos = [a for i in range(len(pos)) for a in partes[i]]
+b = total
 lista = os.path.join(TMP, 'lista.txt')
 open(lista, 'w').write(''.join(f"file '{a.replace(os.sep, '/')}'\n" for a in arquivos))
-subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lista, '-c', 'copy', os.path.join(TMP, 'base-muda.mp4')], check=True)
 json.dump({'bpm': BPM, 'fps': FPS, 'quadros': q(b), 'drops': [0, 16, 40, 52, 88], 'cortes': cortes},
           open(os.path.join(P, 'cortes.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 # vídeo com o áudio atual (mix.wav se já existir; senão silêncio)
 mix = os.path.join(RAIZ, 'out/gusta/mix.wav')
 aud = ['-i', mix] if os.path.exists(mix) else ['-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo']
-subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', os.path.join(TMP, 'base-muda.mp4'), *aud, '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
+subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lista, *aud, '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
                 '-c:a', 'aac', '-b:a', '320k', '-t', f'{q(b) / FPS:.4f}', '-movflags', '+faststart', os.path.join(DEST, 'video.mp4')], check=True)
+for a in arquivos: os.remove(a)
 print('quadros', q(b))
