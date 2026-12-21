@@ -36,6 +36,7 @@ const trechos = (T: D): Trecho3D[] => {
 			{t: T.cai + 0.6, p: x([1.6, 2.1, -8.4], XS), a: x([3.6, 1.1, -17], XS), f: 50},
 			{t: T.sertao + 0.6, p: x([4, 1.5, -26], XS), a: x([1.5, 5.4, -60], XS), f: 50},
 			{t: T.rumo, p: x([-1, 1.3, -29], XS), a: x([-0.5, 6.4, -60], XS), f: 50},
+			{t: T.rumo + 0.55, p: x([-1.5, 1.5, -31.5], XS), a: x([-0.5, 7, -70], XS), f: 49},
 			{t: T.fortaleza, p: x([0, 15, -122], XS), a: x([0, 17, -150], XS), f: 40},
 		]},
 		// 2 · a cidade → o campo → sobe para o céu → 3 · o mundo → 4 · o culpado (tudo sem corte)
