@@ -14,7 +14,7 @@ const cenas: Cena[] = [
 
 export const festa21121841: Edit = {
 	pasta: 'projetos/festa-2112-1841',
-	video: 'anterior.mp4',
+	video: 'video.mp4',
 	formato: 'vertical',
 	verificarCurva: false,
 	regraCamera: false,

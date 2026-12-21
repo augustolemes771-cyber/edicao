@@ -3,7 +3,7 @@ import {random} from 'remotion';
 
 export const PASTA = 'projetos/festa-2112-1841';
 // vídeo mostrado no player. Enquanto uma versão nova é codificada, fica na última completa (anterior.mp4).
-export const VIDEO = 'anterior.mp4';
+export const VIDEO = 'video.mp4';
 export const qb = (b: number) => Math.round((b * 60 * 30) / 135);
 export const beat = (g: number) => (g * 135) / 1800;
 export const lim = (v: number) => Math.min(1, Math.max(0, v));
