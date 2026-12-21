@@ -13,12 +13,24 @@
  "legenda": "meio",
  "estiloLegenda": "vermelho",
  "headline": null,
- "manter": [[0, 27.02]],
+ "manter": [
+  [
+   0,
+   27.02
+  ]
+ ],
  "semRegravacao": true,
  "cortar": [],
  "split": [],
  "fotos": [],
  "produto": [
-  {"de": 68.25, "ate": 72.9, "img": "public/projetos/lo-1712-5/revita-cheia.jpg", "modo": "cheia"}
- ]
+  {
+   "de": 68.25,
+   "ate": 72.9,
+   "img": "public/projetos/lo-1712-5/revita-cheia.jpg",
+   "modo": "cheia"
+  }
+ ],
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter"
 }
