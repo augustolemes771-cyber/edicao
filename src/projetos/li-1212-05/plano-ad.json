@@ -41,7 +41,17 @@
    100.5
   ]
  ],
- "_avisos": [],
+ "_avisos": [
+  "Tomadas: gravação numa tomada só. REPETIÇÃO SUSPEITA 14,66-18,81 s ('o problema não é tomar ... mas o problema é o tipo') = frase paralela da copy; 127,10-130,10 s ('pra você, tá? Se tiver aparecendo pra você') = frases diferentes (whisper-janela 126,4-131,0 s: 'o link aqui embaixo pra você, tá? Se tiver aparecendo pra você, você deu sorte'). Nada cortado como tomada; 0 tomadas engolidas.",
+  "Marca: a ficha aponta 'Revita Complexo B', mas ela fala e a copy pedem o Magnésio Active 7 da Revita Beauty: pote do Magnésio Active 7 (regra 8). Ela fala 'o Magnésio Active da Revita Beauty' (sem o '7', whisper-janela 86,3-91,4 s): legenda segue a fala ('activo' -> 'Active').",
+  "Produto: ela NÃO mostra o pote (folha 1/3 s do bruto inteiro e quadros 86-92 s e 125-137 s). B-roll SEM FUNDO (magnesio-active-7-sem-fundo.png, o mesmo recorte do fe-1212-ad05/la-1212-ad05) no canto de cima à direita, parado, sem tela dividida, composto com alfa por out/li-1212-05-sobrepor.py sobre out/li-1212-05-final-base.mp4 (o montar-ads achata PNG transparente). Entra em 'esse produto aqui' (86,61 s do bruto; ela aponta pra cima com os dois indicadores) e fica até o fim, passando pelo CTA, como no la-1212-ad05 (mesmo roteiro/ref).",
+  "Transcrição: o Whisper do bruto estava adiantado no vídeo inteiro (mediana 0,33 s, até 1,66 s em 'Por isso' e 'Em vez de sair comprando'). Transcrição inteira encaixada por ALINHAMENTO FORÇADO (MMS_FA, venv-demucs; out/li-1212-05-alinhar.py + out/li-1212-05-aplicar-alinhado.py); base em transcricao-antes-encaixe.json, original em transcricao-orig.json. Grafia: 'os biglicinato' -> 'os bisglicinato', 'activo' -> 'Active'; 'Revita Beauty' dividido em duas entradas (Revita | Beauty) com tempos do whisper-janela (regra 12/12 v0812-ad03).",
+  "semGrafia: a única troca da grafia era 'muita' -> 'muito a' ('me chamou muita atenção' é o que ela fala; a legenda segue a fala), como no la-1212-ad05.",
+  "manter nas bordas de corte que comiam palavra (energia 150-4000 Hz e razão >4,5 kHz em blocos de 20 ms; out/li-1212-05-buracos.py): 'que' de 'fala que depois' (9,60-9,85, o corte de pausa caía no meio da palavra), 'por' de 'procurado por quem' (34,08-34,34), fim de 'nada' (40,84-40,96), /f/ de 'forma' (43,20-43,45), '-te' de 'diferente' (67,55-67,75), '-ty' de 'Beauty' (90,92-91,12), fim de 'citrato' + 'o' (100,18-100,50). Os outros cortes de pausa são respiração (sibilante fraca + vozeado < -35 dB do pico).",
+  "Roupa (itens 3 e 4, pedidos à criadora): gancho 'Tomei o famoso magnésio...' de camiseta verde (roupa normal) e o resto de camisa branca social (aspecto de especialista). Cumprido pela criadora.",
+  "Música: produto físico (cápsulas) -> sem música no criativo (regra 13); roteiro e ref não pedem música: _musica = 'Espresso - Sabrina Carpenter', a mesma do la-1212-ad05/fe-1212-ad05 (mesmo roteiro); só vai no nome do arquivo.",
+  "Fala x copy (legenda segue a fala): 'pra provar' (copy pra te provar), 'ele é essencial', 'dos nossos músculos', 'preste atenção aqui, porque aqui quase todo mundo erra', 'comprando por aí tudo separado e sair caríssimo', 'várias cápsulas por dia', 'Ele tem dimalato...', 'sozinha, tá?', 'Eu já deixei o link aqui embaixo pra você, tá? Se tiver aparecendo pra você, você deu sorte, viu? É só apertar e garantir o seu'."
+ ],
  "_pendenciasUsuario": [],
  "semGrafia": true
 }

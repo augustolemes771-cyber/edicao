@@ -7,7 +7,7 @@
  "split": [
   {
    "de": 0,
-   "ate": 12.4,
+   "ate": 12.6,
    "video": "public/projetos/li-1202-04/ssstik.io_1796776329279.mp4",
    "inicio": 0,
    "crop": "400:352:88:0",
@@ -25,7 +25,12 @@
   ]
  ],
  "produto": [],
- "manter": [],
+ "manter": [
+  [
+   1.74,
+   1.9
+  ]
+ ],
  "_avisos": [],
  "_pendenciasUsuario": [],
  "rostoY": 925,
