@@ -10,7 +10,8 @@
   "máscara RVM pegou a cadeira cinza vazia do cenário de quem pergunta (aparecia sobre o peito de quem responde nos pares 3-4): retângulo preto x 412-1080 / y 945-1375 na máscara (mascara-orig.mp4 guardada)",
   "a criadora falou 'Sairia caríssimo', 'pesquisei muito', 'Tudo num pote só', 'nesse daqui, ó. Esse aqui, ó.', 'tá?', 'viu?', 'um, dois, três potes', 'no estoque': legenda segue a fala (regra de 16/12); 'Esse aqui, ó' mantido: é o gesto de mostrar o pote, não recomeço de frase",
   "grafia: 'porta comprimida' (Whisper) -> 'porta comprimido'",
-  "_musica: o roteiro não pede música; nome padrão dos ADs da Vanessa só para o nome do arquivo; nenhuma música entra no vídeo (regra 13)"
+  "_musica: o roteiro não pede música; nome padrão dos ADs da Vanessa só para o nome do arquivo; nenhuma música entra no vídeo (regra 13)",
+  "manter nas bordas de corte com voz ou /s/ medidos (blocos de 10 ms, 150-1500 Hz e >4,5 kHz): 24,0 'O' de 'O problema', 27,6 fim de 'vitaminas', 30,3 /s/ de 'Sairia', 40,6 e 52,8 voz dentro do pedaço cortado, 51,0/55,6/60,5 fins de palavra, 67,4 /s/ de 'São', 90,6 /s/ de 'Se o link', 93,3 início de 'é porque'"
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
@@ -19,6 +20,58 @@
   [
    0,
    23.45
+  ],
+  [
+   23.98,
+   24.12
+  ],
+  [
+   27.6,
+   27.76
+  ],
+  [
+   30.2,
+   30.42
+  ],
+  [
+   40.58,
+   40.76
+  ],
+  [
+   51.0,
+   51.14
+  ],
+  [
+   52.8,
+   52.94
+  ],
+  [
+   55.6,
+   55.77
+  ],
+  [
+   60.46,
+   60.6
+  ],
+  [
+   62.9,
+   62.98
+  ],
+  [
+   67.33,
+   67.44
+  ],
+  [
+   80.73,
+   80.8
+  ],
+  [
+   90.58,
+   90.7
+  ],
+  [
+   93.3,
+   93.44
   ]
  ],
  "semRegravacao": true,
