@@ -10,7 +10,12 @@
   "Roupa: gancho de camiseta branca (roupa normal, trazendo a dúvida) e jaleco branco a partir de 'Como especialista', como o roteiro pede.",
   "Copy não gravada / trocada (pequena, sem pedir regravação; legenda segue a fala): 'Bom,' (2x) não gravados; 'tome cuidado, ele é perigoso' gravado como 'toma cuidado com ela, porque ela é perigosa'.",
   "piii: tom de 1 kHz (public/projetos/fe-1612-ad02/piii.wav, 0,9 s) cobrindo 'perigosa' inteira pela energia (oclusão do /p/ 10,62-10,70, ataque 10,70, /s/ 11,14-11,20, fim 11,27; mudo 10,64-11,30 s do bruto); volume 1,0 (no ad01 da mesma criadora deu -16 dB contra fala de -17,5 dB).",
-  "Bordas de corte medidas (out/fe-1612-ad02-buracos.py: voz 150-4000 Hz, agudo >4,5 kHz, grave 80-400 Hz, blocos de 10 ms): manter na cauda vozeada de 'corpo?' (4,38-4,44), no /s/ de 'antes' até 'de' (15,84-16,05, corte de 0,07 s não valia), no /s/ final de 'intenções' (30,96-31,04), no /s/ inicial de 'Só' (50,32) e no /ʒ/ de 'já' (96,17); as demais bordas são silêncio/respiração."
+  "Bordas de corte medidas (out/fe-1612-ad02-buracos.py: voz 150-4000 Hz, agudo >4,5 kHz, grave 80-400 Hz, blocos de 10 ms): manter na cauda vozeada de 'corpo?' (4,38-4,44), no /s/ de 'antes' até 'de' (15,84-16,05, corte de 0,07 s não valia), no /s/ final de 'intenções' (30,96-31,04), no /s/ inicial de 'Só' (50,32) e no /ʒ/ de 'já' (96,17); as demais bordas são silêncio/respiração.",
+  "Portão (aviso audio-video 0,08 s): áudio 0,08 s mais curto que o vídeo no último quadro (rabo do fim do bruto); dentro da tolerância, sem reprova.",
+  "Portão (aviso legenda-relampago 'EU VOU TE' 0,24 s): fala rápida, grupo de 3 palavras do padrão.",
+  "Portão (aviso copy-faltando 'Esse aqui'): ela disse 'É um complexo B já completo' no lugar de 'Esse aqui é um complexo B'; nada cortado.",
+  "Portão (aviso cabeca-cortada 7,8-12,8 s): enquadramento da gravação (ela chega o rosto perto da câmera no gancho); sem zoom/crop na edição.",
+  "piii medido no final (8,20-8,80 s): -14 dB na banda 150-4000 Hz contra fala de -16,6 dB; silêncio dos dois lados; rev do final ouve 'p***a'."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
