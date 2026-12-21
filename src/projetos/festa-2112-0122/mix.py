@@ -156,7 +156,9 @@ def palma():
     return estereo(m / np.abs(m).max(), 0.0007)
 
 def impacto(forca=1.0, com_palma=False):
-    a = sub_boom() * 0.9 + prato() * 0.55 + np.pad(clique(), ((0, int(1.1 * SR) - int(0.03 * SR)), (0, 0))) * 0.4
+    a = np.zeros((int(1.6 * SR), 2))
+    for comp, g in [(sub_boom(), 0.9), (prato(), 0.55), (clique(), 0.4)]:
+        a[:len(comp)] += comp * g
     if com_palma:
         p = palma(); a[:len(p)] += p * 0.45
         b = sub_drop(90, 30, 1.1); a[:len(b)] += b * 0.5
@@ -357,12 +359,12 @@ def montar():
     x = blk(3, 32, 48) * G[3]
     a, bq = s(36) - s(32), s(40) - s(32)
     x[a:bq] = variavel(x[a:bq], 'lp', 9000, 1800, curva=0.7)
-    x[a - 480:a] = x[a - 480:a]  # (o filtro começa no início do break)
     put(musica, 32, fade(x[:a], 0, 0)); put(musica, 36, fade(x[a:bq], 0, 0)); put(musica, 40, fade(x[bq:], 0, 0))
     put(sfx, 36, riser(4, 400, 7000) * 0.45)
     put(sfx, 40, impacto(1.0))
     # eco do 1863 começa na 47 e fica por cima da entrada do 1860
-    env = x[s(47) - s(32):] * rampa(s(48) - s(47), 0, 1)[:, None]
+    env = x[s(47) - s(32):]
+    env = env * rampa(len(env), 0, 1)[:, None]
     e = eco(env, T / 2, 0.5, s(5))
     e = variavel(e, 'hp', 150, 2500, curva=1.0)
     put(musica, 47, e * 0.7)
@@ -389,7 +391,8 @@ def montar():
     put(sfx, 84, rufo(84, [(84, 0.5), (86, 0.25), (87, 0.125)], 87.75) * 0.5)
     put(sfx, 88, impacto(1.0))
     # saída 100-104: eco 1/2 batida + scratch curto na 103,5
-    env = x[s(102) - s(80):] * rampa(s(104) - s(102), 0, 0.8)[:, None]
+    env = x[s(102) - s(80):]
+    env = env * rampa(len(env), 0, 0.8)[:, None]
     e = eco(env, T / 2, 0.45, len(env) + s(4))
     put(musica, 102, fixo(e, 'hp', 250, 2) * 0.6)
     put(sfx, 103.5, scratch(x, s(102.5) - s(80), 0.25, 2) * 0.9)

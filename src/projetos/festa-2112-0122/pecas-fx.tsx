@@ -86,7 +86,8 @@ void main() {
 	vec3 ouro = vec3(1.0, 0.70, 0.27);
 	vec3 quente = vec3(1.0, 0.95, 0.82);
 	vec3 cor = ouro * (halo + rastro) + quente * nucleo * 0.9;
-	gl_FragColor = vec4(cor * cint * uForca, 1.0);
+	// zera antes da borda do plano (senão aparece um quadrado)
+	gl_FragColor = vec4(cor * cint * uForca * smoothstep(1.0, 0.88, r), 1.0);
 }`;
 
 const Anel: React.FC<{raio: number; espessura: number; alfa: number; semente: number; x: number; y: number}> = ({raio, espessura, alfa, semente, x, y}) => {
@@ -129,7 +130,8 @@ const OndaChoque: React.FC<{cena: CenaPeca}> = ({cena}) => {
 		const t = n / (DURA_ONDA - 1);
 		const sai = 1 - Math.pow(1 - t, 2.6);
 		// Nasce já maior que a cabeça (não risca o rosto) e vai até 140% da largura de diâmetro.
-		const raio = width * (0.19 + 0.53 * sai) * (o.atraso ? 0.92 : 1);
+		// O segundo anel nasce mais aberto para não passar por cima do rosto.
+		const raio = width * (o.atraso ? 0.34 + 0.34 * sai : 0.25 + 0.47 * sai);
 		return {i, t, raio, espessura: 17 * (1 - t) + 2.5, alfa: Math.pow(1 - t * 0.96, 1.25) * o.forca};
 	}).filter((x): x is NonNullable<typeof x> => x !== null);
 	if (!ativos.length) return null;
@@ -254,7 +256,7 @@ const Confete: React.FC<{cena: CenaPeca}> = ({cena}) => {
 			// Faixa do rosto (y 15–35%): metade das peças; em cima do rosto, nenhuma.
 			if (i % 4 < 2) k *= 1 - degrau(0.11, 0.15, ny) * (1 - degrau(0.35, 0.39, ny));
 			if (rostoVisivel) {
-				const d = Math.hypot((nx - rosto.x) / (0.17 * c.zoom), (ny - rosto.y) / (0.12 * c.zoom));
+				const d = Math.hypot((nx - rosto.x) / (0.23 * c.zoom), (ny - rosto.y) / (0.15 * c.zoom));
 				k *= degrau(0.85, 1.3, d);
 			}
 			if (k <= 0.02) return null;
@@ -329,11 +331,11 @@ float ruido(vec2 p) {
 }
 void main() {
 	float x = (vUv.x - 0.5) * 2.0;
-	float nucleo = exp(-x * x * 240.0);
-	float meio = exp(-x * x * 34.0) * 0.42;
-	float halo = exp(-x * x * 5.0) * 0.13;
+	float nucleo = exp(-x * x * 110.0);
+	float meio = exp(-x * x * 20.0) * 0.6;
+	float halo = exp(-x * x * 4.5) * 0.22;
 	float nevoa = 0.55 + 0.9 * ruido(vec2(x * 2.2 + uSemente, vUv.y * 9.0 - uTempo * 2.4));
-	float comp = smoothstep(0.0, 0.035, vUv.y) * pow(1.0 - vUv.y, 0.7);
+	float comp = smoothstep(0.0, 0.035, vUv.y) * pow(1.0 - vUv.y, 0.45);
 	vec3 cor = uCor * (meio + halo * nevoa) + mix(uCor, vec3(1.0), 0.65) * nucleo;
 	vec2 s = vec2(vClip.x / vClip.w * 0.5 + 0.5, 0.5 - vClip.y / vClip.w * 0.5);
 	float a = comp * uForca;
@@ -399,11 +401,11 @@ type Janela = {
 
 const JANELAS: Janela[] = [
 	// Atrás do DJ: finos, saindo de trás da cabeça.
-	{de: 20, ate: 26, forca: 0.9, fino: 0.85, origemY: null, centro: 0, abertura: 112, corpo: true, bordas: false},
+	{de: 20, ate: 26, forca: 1.15, fino: 0.85, origemY: null, centro: 0, abertura: 112, corpo: true, bordas: false},
 	// Drop do punho: por cima, 35%, só nas bordas.
 	{de: 40, ate: 44, forca: 0.35, fino: 1.5, origemY: -0.03, centro: 180, abertura: 58, corpo: false, bordas: true},
 	// Depois do confete do drop 3 (o confete ocupa 88–92 e os dois não aparecem juntos).
-	{de: 92, ate: 94, forca: 0.85, fino: 0.9, origemY: null, centro: 0, abertura: 112, corpo: true, bordas: false},
+	{de: 92, ate: 94, forca: 1.1, fino: 0.9, origemY: null, centro: 0, abertura: 112, corpo: true, bordas: false},
 ];
 
 const Lasers: React.FC<{cena: CenaPeca}> = ({cena}) => {
@@ -448,8 +450,8 @@ const Lasers: React.FC<{cena: CenaPeca}> = ({cena}) => {
 					const normal = new THREE.Vector3().crossVectors(lado, dir);
 					const quat = new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().makeBasis(lado, dir, normal));
 					const u = m.uniforms;
-					u.uW0.value = 0.16 * j.fino;
-					u.uW1.value = 1.15 * j.fino;
+					u.uW0.value = 0.34 * j.fino;
+					u.uW1.value = 2.1 * j.fino;
 					u.uCor.value.copy(i % 2 === 0 ? OURO_LASER : BRANCO_QUENTE);
 					// Alternância leve entre pares e ímpares a cada meia batida.
 					u.uForca.value = j.forca * pisca * entra * sai * ((Math.floor(beat * 2) + i) % 2 === 0 ? 1 : 0.72);
