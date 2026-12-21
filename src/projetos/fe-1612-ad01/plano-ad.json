@@ -8,7 +8,7 @@
   "Legenda azul: o montar-ads não tem estilo de marcação azul; out/fe-1612-ad01-montar-azul.py executa o scripts/montar-ads.py sem alterá-lo, trocando só a cor da caixa VermCaixa (vermelho -> azul RGB 24,96,198), a fonte Anton -> Arial Black e o formato das camadas de imagem para yuva420p (PNG sem fundo com alfa). A conferência lê o .ass igual ao estilo 'vermelho'.",
   "Roupa: gancho (0-9 s) de camiseta branca (roupa normal, como o roteiro pede na dúvida) e jaleco branco a partir de 'Fica comigo'/'Como especialista'; grava andando/em movimento, estilo story.",
   "Copy não gravada / trocada (pequena, sem pedir regravação; legenda segue a fala): 'Bom,' do início não gravado; 'tome cuidado, ele é perigoso' gravado como 'tomem cuidado com ela porque ela é perigosa'; 2º 'Bom,' gravado como 'Gente,'.",
-  "piii: tom de 1 kHz gerado (public/projetos/fe-1612-ad01/piii.wav, 0,9 s) cobrindo 'perigosa' inteira pela energia (ataque /p/ 4,84 s, fim 5,55 s; mudo 4,77-5,60 s do bruto). Volume medido no final: com 5,0 o bipe deu -10 dB (banda 150-4000 Hz) contra fala ativa de -20 dB; baixado para 2,0 (~-18 dB).",
+  "piii: tom de 1 kHz gerado (public/projetos/fe-1612-ad01/piii.wav, 0,9 s) cobrindo 'perigosa' inteira pela energia (ataque /p/ 4,84 s, fim 5,55 s; mudo 4,77-5,60 s do bruto). Volume medido no final (banda 150-4000 Hz): com 5,0 o bipe deu -10 dB e com 2,0 deu -12 dB contra fala de -18 dB (o loudnorm reajusta); volume final 1,0.",
   "Bordas de corte medidas (out/fe-1612-ad01-buracos.py: voz 150-4000 Hz, agudo >4,5 kHz, grave 80-400 Hz, blocos de 10 ms): todas as bordas em silêncio/respiração, exceto o /d/ pré-vozeado de 'Diferente' (voz desde 114,90 s, trecho começava em 114,92) -> manter [114,85, 115,0]."
  ],
  "_pendenciasUsuario": [],
@@ -32,7 +32,7 @@
    "de": 4.77,
    "arquivo": "public/projetos/fe-1612-ad01/piii.wav",
    "dur": 0.83,
-   "volume": 2.0
+   "volume": 1.0
   }
  ],
  "fotos": [],

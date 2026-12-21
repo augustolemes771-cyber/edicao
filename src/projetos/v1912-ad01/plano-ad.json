@@ -5,10 +5,27 @@
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
  "headline": null,
- "cortar": [[97.55, 100.0]],
+ "cortar": [
+  [
+   97.55,
+   100.0
+  ]
+ ],
  "manter": [],
- "mudosBruto": [],
- "sons": [],
+ "mudosBruto": [
+  [
+   4.79,
+   5.57
+  ]
+ ],
+ "sons": [
+  {
+   "de": 4.79,
+   "arquivo": "public/projetos/v1912-ad01/piii-longo.wav",
+   "dur": 0.78,
+   "volume": 12.0
+  }
+ ],
  "fotos": [],
  "produto": [],
  "_produtoFisico": true,

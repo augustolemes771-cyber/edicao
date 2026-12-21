@@ -5,7 +5,7 @@
   "Seção do roteiro: a ficha casou v.md [237] (0,31), copy errada. A seção certa é 'AD 02 - Nac - Always Fit' do bloco de 17/12 (AD 01 NAC Nação Verde, AD 02/03 NAC Always Fit, AD 04 NAC Nação Verde, AD 05 Complexo B...) baixado em fe.md/le.md/li.md (idêntico nos três); o doc da Vanessa (v.md) não tem esse bloco.",
   "Transcrição: o Whisper do bruto adiantava as palavras para dentro das pausas (mediana -0,31 s, 51% com erro > 0,3 s, até -1,0 s). Encaixada palavra a palavra por alinhamento forçado MMS_FA antes do 1º montar (out/v1712-ad01-alinhar.py v1712-ad02); nenhuma palavra trocada ou apagada; original em transcricao-orig.json/transcricao-whisper.json.",
   "Tomadas: gravação de uma tomada só. A REPETIÇÃO SUSPEITA 39,01-47,14 do ads-literal é a anáfora da copy ('o NAC da Always Fit' em 'ele é o NAC da Always Fit' e 'Procura o NAC da Always Fit'); nada cortado.",
-  "piii medidos pela energia (out/v1712-ad01-bandas.py, blocos de 20 ms): 'inchaço' = /k/ de 'aquele' 11,14, 'le'+'in' 11,18-11,40 (nasal a partir de 11,32), /ʃ/ 11,42-11,58, 'a' 11,62-11,76, /s/ 11,78-11,86, 'o' até 11,90, /k/ de 'que' 11,92 -> mudo 11,28-11,92; 'gordura' = 'a' 22,42-22,48, /g/ 22,50, 'gor' 22,56-22,66, /d/ 22,68-22,72, 'du' 22,74-22,78, 'ra' até 22,88, /b/ de 'abdominal' 22,90 -> mudo 22,50-22,89; 'inflamado' = /p/ de 'corpo' 27,70-27,74, 'po'+'in' 27,78-27,84, /f/ 27,86-27,92, 'la' 27,96-28,02, 'mado' até 28,44, /f/ de 'fica' 28,46 -> mudo 27,82-28,46; 'desinflamou' = 'po' até 52,34, 'de' 52,44, /z/ 52,54, /f/ 52,70-52,82, 'la' 52,84-52,94, 'mou' até 53,56, respiração até 53,88 -> mudo 52,42-53,57. piii.wav (1 kHz 1,2 s, mais longo que todos os mudos).",
+  "piii medidos pela energia (out/v1712-ad01-bandas.py, blocos de 20 ms): 'inchaço' = /k/ de 'aquele' 11,14, 'le'+'in' 11,18-11,40 (nasal a partir de 11,32), /ʃ/ 11,42-11,58, 'a' 11,62-11,76, /s/ 11,78-11,86, 'o' até 11,90, /k/ de 'que' 11,92 -> mudo 11,28-11,92; 'gordura' = 'a' 22,42-22,48, /g/ 22,50, 'gor' 22,56-22,66, /d/ 22,68-22,72, 'du' 22,74-22,78, 'ra' até 22,88, /b/ de 'abdominal' 22,90 -> mudo 22,50-22,89; 'inflamado' = /p/ de 'corpo' 27,70-27,74, 'po'+'in' 27,78-27,84, /f/ 27,86-27,92, 'la' 27,96-28,02, 'mado' até 28,44, /f/ de 'fica' 28,46 -> mudo 27,82-28,46; 'desinflamou' = 'po' até 52,34, 'de' 52,44, /z/ 52,54, /f/ 52,70-52,82, 'la' 52,84-52,94, 'mou' até 53,56, respiração até 53,88 -> mudo 52,42-53,57. piii.wav (seno 1 kHz 1,4 s gerado a -9 dB RMS; o piii.wav antigo de -41 dB com volume 7 saiu 16 dB abaixo da fala no 1º render de v1712-ad01; 1 kHz 1,4 s, mais longo que todos os mudos).",
   "Produto: ela mostra o pote preto do NAC Always Fit (rótulo AlwaysFit NAC visível) de ~36 s ('Esse daqui, ó') até o fim (folha a cada 3 s, out/v1712-ad02-folha.jpg) -> sem B-roll (regra 4).",
   "Seta: no CTA final 'E nesse link aqui abaixo' (83,05 s do bruto) até o fim, como nos irmãos da mesma copy (ma-1812-ad02).",
   "Copy x fala (legenda segue a fala): 'ela é a H. pylori', 'mesmo dormindo a noite inteira', 'até na sua digestão', 'que eu acabei de falar', 'é desse daqui que você tá precisando, ó. Esse daqui, ó, ele é o NAC da Always Fit', 'Ele não é remédio', 'E como você vai encontrar o NAC original? Procura o NAC da Always Fit aqui, direto no link abaixo', 'gente', 'Porque o NAC faz', 'ixi, vai embora', 'A fórmula ainda tem selênio, tá?', 'E nesse link aqui abaixo, tá?', 'Uma cápsula ao dia, depois da sua refeição principal, já vai dar um efeito muito mais duradouro', 'muito melhor mesmo, tá?', 'a qualquer momento'. Nenhuma frase da copy deixou de ser gravada."
@@ -16,12 +16,49 @@
  "headline": null,
  "cortar": [],
  "manter": [],
- "mudosBruto": [[11.28, 11.92], [22.5, 22.89], [27.82, 28.46], [52.42, 53.57]],
+ "mudosBruto": [
+  [
+   11.28,
+   11.92
+  ],
+  [
+   22.5,
+   22.89
+  ],
+  [
+   27.82,
+   28.46
+  ],
+  [
+   52.42,
+   53.57
+  ]
+ ],
  "sons": [
-  {"de": 11.28, "arquivo": "public/projetos/v1712-ad02/piii.wav", "dur": 0.67, "volume": 1.4},
-  {"de": 22.5, "arquivo": "public/projetos/v1712-ad02/piii.wav", "dur": 0.42, "volume": 1.4},
-  {"de": 27.82, "arquivo": "public/projetos/v1712-ad02/piii.wav", "dur": 0.67, "volume": 1.4},
-  {"de": 52.42, "arquivo": "public/projetos/v1712-ad02/piii.wav", "dur": 1.18, "volume": 1.4}
+  {
+   "de": 11.28,
+   "arquivo": "public/projetos/v1712-ad02/piii.wav",
+   "dur": 0.67,
+   "volume": 1.8
+  },
+  {
+   "de": 22.5,
+   "arquivo": "public/projetos/v1712-ad02/piii.wav",
+   "dur": 0.42,
+   "volume": 1.8
+  },
+  {
+   "de": 27.82,
+   "arquivo": "public/projetos/v1712-ad02/piii.wav",
+   "dur": 0.67,
+   "volume": 1.8
+  },
+  {
+   "de": 52.42,
+   "arquivo": "public/projetos/v1712-ad02/piii.wav",
+   "dur": 1.18,
+   "volume": 1.8
+  }
  ],
  "produto": [],
  "fotos": [],
