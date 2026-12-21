@@ -21,10 +21,17 @@ def db(x):
     return 10 ** (x / 20)
 
 # ---------------------------------------------------------------- fontes
-def carregar(clipe, fonte_ini, stretch, b0, ba, bb, ajuste=0.0):
+# Fase real do ataque do bumbo em relação às batidas de batidas.json (medida no domínio do tempo, bandas 150-1500 e
+# 1500-10000 Hz, todas as batidas do clipe): a análise usa STFT de 2048 sem centrar e marca as batidas ~20-50 ms antes
+# do ataque. Sem esta correção os bumbos caem 25-50 ms depois da grade.
+FASE = {'IMG_1860': 0.049, 'IMG_1859': 0.037, 'IMG_1864': 0.034, 'IMG_1863': 0.023, 'IMG_1858': 0.034, 'IMG_1851': 0.046}
+
+def carregar(clipe, fonte_ini, stretch, b0, ba, bb, ajuste=None):
     """Trecho do clipe que toca entre as batidas ba..bb do mix, com o mapeamento do bloco
     (fonte = fonte_ini + (t_mix - b0*T)*stretch). ffmpeg atempo = stretch."""
     n = s(bb) - s(ba)
+    if ajuste is None:
+        ajuste = FASE.get(clipe, 0.0)
     src0 = fonte_ini + ajuste + (s(ba) / SR - b0 * T) * stretch
     pad = 0
     if src0 < 0:
@@ -286,7 +293,7 @@ def montar():
 
     def blk(i, ba, bb):
         m = mx[i]
-        return carregar(m['clipe'], m['fonte_ini'], m['stretch'], pos[i], ba, bb, AJ.get(i, 0.0))
+        return carregar(m['clipe'], m['fonte_ini'], m['stretch'], pos[i], ba, bb, AJ.get(i))
 
     def norm(i, ba, bb, alvo=-17.0, maxg=12.0):
         x = blk(i, ba, bb)
@@ -476,27 +483,31 @@ def medir(x, silencios):
         return 10 * np.log10((grave[s(b0):s(b1)] ** 2).mean() + 1e-12)
     r['drops_grave_db'] = {str(d): {'antes': round(gdb(d - 1, d - 0.25) if d else -99, 1), 'depois': round(gdb(d, d + 1), 1),
                                     'por_batida': [round(gdb(d + k, d + k + 1), 1) for k in range(4)]} for d in [0, 16, 40, 52, 88]}
-    # bumbos: fluxo de ataque na faixa 40-150 Hz; fase de cada bloco por dobra na grade e desvio batida a batida
-    bb = signal.sosfilt(signal.butter(4, [40, 150], 'bandpass', fs=SR, output='sos'), m)
-    env = np.convolve(np.abs(bb), np.ones(240) / 240, 'same')
-    env = np.log1p(env * 200)
-    on = np.maximum(0, env[96:] - env[:-96]); on = np.r_[np.zeros(96), on]
+    # bumbos: ataque (envelope 5 ms, filtro de fase zero) nas bandas 150-1500 e 1500-10000 Hz; fase de cada bloco por
+    # dobra na grade (só batidas sem impacto sintetizado nem silêncio) e desvio batida a batida onde o ataque é nítido
+    def ataque(lo, hi):
+        bb = signal.sosfiltfilt(signal.butter(4, [lo, hi], 'bandpass', fs=SR, output='sos'), m)
+        env = np.sqrt(np.convolve(bb ** 2, np.ones(240) / 240, 'same'))
+        d = np.r_[0, np.maximum(0, np.diff(np.log(env + 1e-4)))]
+        return d[:len(d) // 48 * 48].reshape(-1, 48).sum(1)  # 1 ms
+    on = ataque(150, 1500) + ataque(1500, 10000)
+    impactos = {0, 16, 40, 52, 88, 104, 120, 124}
     blocos = [(0, 4), (4, 16), (16, 32), (32, 48), (48, 80), (80, 104), (104, 120), (120, 128)]
-    offs = np.arange(-int(0.1 * SR), int(0.1 * SR) + 1, 24)
+    offs = np.arange(-60, 61)
     fase, desv = {}, {}
+    def ms(b):
+        return int(round(s(b) / SR * 1000))
     for a, c in blocos:
-        bs = [b for b in range(a, c) if not any(x0 - 0.3 <= b < x1 for x0, x1 in silencios)]
-        sc = [sum(on[s(b) + o] for b in bs if 0 <= s(b) + o < len(on)) for o in offs]
-        fase[f'{a}-{c}'] = round(offs[int(np.argmax(sc))] / SR * 1000, 1)
+        bs = [b for b in range(a, c) if b not in impactos and not any(x0 - 0.3 <= b < x1 for x0, x1 in silencios)]
+        sc = np.array([sum(on[ms(b) + o - 1:ms(b) + o + 2].sum() for b in bs) for o in offs])
+        fase[f'{a}-{c}'] = {'ms': int(offs[sc.argmax()]), 'contraste': round(float(sc.max() / np.median(sc)), 2)}
         for b in bs:
-            w = int(0.05 * SR); c0 = s(b)
-            seg = on[max(0, c0 - w):c0 + w]
-            ref = np.percentile(on[max(0, c0 - s(0.5)):c0 + s(0.5)], 90) + 1e-9
+            seg = on[ms(b) - 60:ms(b) + 61]
             k = int(np.argmax(seg))
-            if seg[k] > 1.5 * ref * 0 + ref:  # pico acima do 90º percentil do entorno = ataque nítido
-                desv[b] = round((k - min(w, c0)) / SR * 1000, 1)
+            if seg[k] > 3 * np.median(on[ms(b) - 220:ms(b) + 220]):
+                desv[b] = k - 60
     v = np.array(list(desv.values()))
-    r['bumbos'] = {'fase_por_bloco_ms': fase, 'batidas_com_ataque': len(v), 'mediana_ms': float(np.median(v)),
+    r['bumbos'] = {'fase_por_bloco_ms': fase, 'batidas_com_ataque_nitido': len(v), 'mediana_ms': float(np.median(v)),
                    'p90_abs_ms': float(np.percentile(np.abs(v), 90)), 'fora_30ms': {b: d for b, d in desv.items() if abs(d) > 30}}
     # cliques: picos de alta frequência isolados (1 ms) muito acima do entorno (50 ms)
     hf = signal.sosfilt(signal.butter(4, 9000, 'high', fs=SR, output='sos'), m)

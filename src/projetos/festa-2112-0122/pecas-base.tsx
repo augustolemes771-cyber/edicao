@@ -256,7 +256,7 @@ const estadoEm = (G: number, W: number, H: number): Estado => {
 		e.contraste = 1.06 + 0.1 * p;
 	}
 	if (/[Cc]or volta saturada/.test(c.efeitos)) e.saturacao = lerp(1.42, 1.12, saiCubica(lim(a / 14)));
-	if (/^tensão|slow do DJ de frente/.test(c.efeitos) && c.batida >= 48 && c.batida < 52) e.saturacao = 0.9;
+	if (/^slow do DJ de frente/.test(c.efeitos) && c.batida >= 50 && c.batida < 52) e.saturacao = 0.9;
 	if (c.batida >= 120) {
 		const escuro = /65%/.test(c.efeitos) ? 0.35 : 0.45;
 		const anterior = c.batida >= 124 ? 0.45 : 1;
@@ -473,7 +473,7 @@ const Riscos: React.FC<{cx: number; cy: number; forca: number; G: number; raioMi
 			{Array.from({length: N}, (_, i) => {
 				const ang = (i / N) * Math.PI * 2 + (random(`${semente}a${i}`) - 0.5) * 0.09;
 				const vel = 0.6 + random(`${semente}v${i}`) * 0.8;
-				const fase = (random(`${semente}f${i}`) + G * 0.11 * vel) % 1;
+				const fase = (((random(`${semente}f${i}`) + G * 0.11 * vel) % 1) + 1) % 1;
 				const r0 = raioMin + fase * (rMax - raioMin) * 0.7;
 				const len = (120 + random(`${semente}l${i}`) * 380) * (0.5 + forca * 0.8);
 				const cor = i % 5 === 0 ? OURO : i % 2 ? PRATA : QUENTE;
