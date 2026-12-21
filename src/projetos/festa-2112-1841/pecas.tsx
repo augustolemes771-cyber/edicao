@@ -122,7 +122,7 @@ const Base: React.FC<{cena: CenaPeca}> = ({cena}) => {
 			<AbsoluteFill style={camada}>
 				<OffthreadVideo src={staticFile(`${PASTA}/video.mp4`)} trimBefore={ini} style={video} />
 			</AbsoluteFill>
-			{nome && <Nome3D entra={G - qb(32) - 3} cy={0.245} larg={0.9} G={G} />}
+			{nome && <Nome3D entra={G - qb(32) - 3} cy={0.165} larg={0.9} G={G} />}
 			{nome && (
 				<AbsoluteFill style={camada}>
 					<Sequence from={qb(32) - ini} durationInFrames={qb(40) - qb(32)} layout="none">
