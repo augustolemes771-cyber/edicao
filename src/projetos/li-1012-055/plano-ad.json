@@ -9,10 +9,28 @@
   "Grafia: 'não corri o risco' -> 'corria' (copy).",
   "'Pegue o seu já!' (96,5 s) fora da copy, falado por ela no fim: mantido (CTA, não é tomada).",
   "Headline em 1 linha (ficha) apesar da captura da ref em 2; 'Quero o formato da legenda com a mesma tipografia dessa imagem' = a captura é a headline da ref (texto branco TikTok): aplicado na headline e a legenda segue o padrão vermelho, como em lo-0812-7r e fe-1012-ad05 aprovados (mesmo roteiro).",
-  "AVISO 'a ficha tem HEADLINE e o plano não tem headline': a headline é sobreposta com alfa depois do render (receita le-1612-ad01-sobrepor.py), só no gancho e abaixo do queixo."
+  "AVISO 'a ficha tem HEADLINE e o plano não tem headline': a headline é sobreposta com alfa depois do render (receita le-1612-ad01-sobrepor.py), só no gancho e abaixo do queixo.",
+  "manter 24,62-24,72 / 51,60-51,72 / 55,60-55,90 / 93,10-93,36: energia de voz dentro do corte de pausa (receita buracos): fim de 'sabe?', fim de 'fora,', som depois de 'cápsula.' e o /s/ de 'Se eu fosse você'."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
  "cortar": [],
- "manter": []
+ "manter": [
+  [
+   24.62,
+   24.72
+  ],
+  [
+   51.6,
+   51.72
+  ],
+  [
+   55.6,
+   55.9
+  ],
+  [
+   93.1,
+   93.36
+  ]
+ ]
 }
