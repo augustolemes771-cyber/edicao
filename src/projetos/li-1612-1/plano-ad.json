@@ -29,7 +29,27 @@
  "fotos": [],
  "produto": [],
  "split": [],
- "_avisos": [],
- "_pendenciasUsuario": [],
+ "_avisos": [
+  "PARTES: a pasta '16 12 01' tem '16 12 1 1.MP4' (9,2 s: só o gancho 'Bom, hoje é meu quarto dia tomando a vitamina B12 e tomem cuidado, ela é perigosa. Fica comigo... antes de começar a usar.', moletom verde) e '16 12 1 2.MP4' (117,5 s: começa em 'Bom, muita gente toma B12...' e vai até o CTA, camisa branca). A parte 2 continua exatamente onde a parte 1 para e a troca de roupa é a pedida pelo roteiro (roupa normal no gancho, blusa branca de especialista depois): são o MESMO AD. As fichas tinham casado li-1612-1 com 'AD 02 - B12 - Covitta' [43] (mesmo gancho, produto errado) e li-1612-2 com [344]. Emendadas aqui (out/li-1612-1-juntar.py; cada parte cortada no tamanho do vídeo dela, áudio aparado igual); li-1612-2 NÃO é editado separado. Transcrição = parte 1 + parte 2 deslocada 9,200 s (transcricao-parte1.json, literal-parte1.json guardados); silencios.json e rosto.json refeitos no bruto emendado.",
+  "SEÇÃO: [344] 'AD 01 - Complexo B - Revita Beauty' (ref '7 - 1.7 M'), e não [365] (outro 'AD 01 - Complexo B', que pede legenda com marcação VERMELHA e comprimido no copo): o corpo dela NÃO tem 'É produto original, bem embalado e com pronta entrega' (está em [365]/[345]/[346] e falta em [344]), ela não põe comprimido em copo, e os irmãos das pastas 02 e 03 casaram [345] e [346] (AD 02 e AD 03 do mesmo dia). Diferença de fala: ela diz 'quarto dia' (a copy de [344] diz 'sétimo dia'): legenda segue a fala.",
+  "Tomadas: REPETIÇÃO SUSPEITA 63,41-68,36 = 'E para funcionar de verdade, no nosso corpo.' (63,61-65,35) recomeçada como 'Para funcionar de verdade, no nosso corpo.' (66,75): cortar [63,61, 66,70], fica a última. As outras 5 suspeitas da 1ª passada vinham da copy errada da ficha (Covitta); com a copy de [344] no plano sobra só essa. 0 tomadas engolidas.",
+  "'Obrigada.' no fim do transcricao.json (Whisper, 125,97 s) é alucinação: a energia do bruto (e do original da parte 2, 116,8-117,57 s) é silêncio (-30 a -36 dB) depois de 'sua' (125,50-126,0); tirado da transcrição (não é palavra da copy).",
+  "Legenda: transcrição alinhada palavra a palavra (MMS_FA, out/li-1612-1-alinhar.py + aplicar-alinhado.py; base transcricao-antes-encaixe.json); o Whisper do bruto estava até 0,8 s adiantado na parte 2. Parte 1 conferida também alinhando o original sozinho (out/li-1612-1-alinhado-p1.json, mesmos tempos). Conferido com whisper-janela começando em pausa: 54,24-57,9 (que 55,30 x leg 55,31; explica 57,14 x 57,33), 76,93-80,65 (que 79,63 x 79,57; caríssimo 80,01 x 79,95), 81,05-84,6. Grupos rápidos 'EU VOU TE' e 'E EU VOU' esticados para 0,26-0,27 s na tela (que 5,58, eu 5,66, vou 5,76, te 5,86, explicar 5,94; E 13,07, eu 13,16, vou 13,25, te 13,37, explicar 13,42; desvio <= 0,13 s).",
+  "Portão APROVADO; avisos legenda-sincronia 46,6-49,0 s e 65,2-67,0 s ('até 0,7 s') são do Whisper do final (rev), que adianta: nas mesmas frases o whisper-janela do bruto começando em pausa bate com a legenda (ver acima) e a pausa 72,60-72,875 do bruto prova que 'e não sente' começa em 72,89 (legenda) e não em 72,44 (Whisper). copy-faltando 'aquele choquezinho' = ela fala 'aqueles choquinhos'. audio-buraco = silêncio do próprio bruto nas emendas; audio-video 0,10 s vem da base do montar-ads.",
+  "piii em 'perigosa' (ela fala 'ela é perigosa'): mudo 4,45-4,98 s do bruto pela energia ('é' acaba 4,44; oclusão do /p/ 4,48-4,50; /s/ 4,80-4,86; vogal final até 4,95; /f/ de 'Fica' 5,04). Bipe = piii.wav de ma-1612-ad01 cortado em 0,53 s, volume 1,8: no final -20,6 dB contra a fala -18,9 / -16,9 dB. Legenda 'PERIG@SA'.",
+  "Produto: ela NÃO mostra o pote (folha do bruto a cada 3 s e quadros de 'Esse produto aqui, ó' 84,9-87,3 s: só as mãos apontando). B-roll SEM FUNDO do Complexo B Revita (revita-complexo-b-sem-fundo.png de ma-1612-ad01) no canto de cima à esquerda (x40 y250 largura 340), lado para onde ela aponta (dedos para cima/esquerda no vídeo), de 'Esse produto aqui' (85,10 s do bruto = 70,47 s do final) até o fim; base out/li-1612-1-final-base.mp4 (montar-azul) + out/li-1612-1-sobrepor.py -> final.",
+  "Legenda no formato da captura 2026-12-13 105041 (letras brancas caixa alta, borda preta, marcação AZUL): out/li-1612-1-montar-azul.py (receita v1912-ad01, Arial Black 56, caixa #1C76E0). semGrafia: a grafia automática trocava 'muita atenção' (falado) por 'muito a atenção' (copy); legenda segue a fala.",
+  "Sem headline (a seção [344] não pede; a 'HEADLINE' do aviso do checar-plano vem da ficha errada [43] Covitta). Produto físico: sem música no vídeo; _musica só no nome do arquivo."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "roteiro [344]: gravar como story, ANDANDO e falando (como a ref '7 - 1.7 M'); 'sétimo dia' na copy",
+   "temos": "gravado parada (sentada/em pé no mesmo lugar) nas duas partes; ela fala 'quarto dia'; troca de roupa feita (moletom verde no gancho, camisa branca de especialista depois)",
+   "fez": "editado como gravado (andar não se corrige na edição); legenda com 'quarto dia' como ela falou",
+   "pergunta": "Aceita parada e com 'quarto dia'? [aceitar como está] [pedir regravação à Lívia]",
+   "bloqueia": false
+  }
+ ],
  "semGrafia": true
 }
