@@ -401,7 +401,7 @@ const Nome3D: React.FC<PropsNome> = ({x, y, z = 0, largura, alinhar, rotX = 0, o
 		}
 		(geoP.getAttribute('position') as THREE.BufferAttribute).needsUpdate = true;
 		matP.uniforms.uAlpha.value = Math.max(0, 1 - t) ** 1.3 * Math.min(1, t * 6 + 0.4);
-		matP.uniforms.uEsc.value = 1 / Math.max(0.2, k) * 0.07 * (1 + t * 0.6);
+		matP.uniforms.uEsc.value = 0.42 * (1 + t * 0.5);
 	}
 
 	return (
@@ -442,8 +442,8 @@ const LuzesNome: React.FC<{varreX: number | null; clarao?: number; intensidade?:
 // Layout do nome atrás do DJ (tela 0..1): bloco à esquerda da cabeça, com a borda direita encostando nela.
 const ATRAS = {
 	// plano 20 (1863 32,60 s, zoom 1,00-1,05) e plano 23 (1863 33,93 s, zoom 1,25-1,30): a cabeça chega mais à esquerda
-	plano20: {esq: 0.08, dir: 0.385, cy: 0.205},
-	plano23: {esq: 0.075, dir: 0.42, cy: 0.205},
+	plano20: {esq: 0.065, dir: 0.36, cy: 0.2},
+	plano23: {esq: 0.065, dir: 0.36, cy: 0.2},
 };
 
 const NomeAllves3D: React.FC<{cena: CenaPeca}> = ({cena}) => {
