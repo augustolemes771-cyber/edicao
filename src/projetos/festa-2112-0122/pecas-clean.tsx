@@ -279,8 +279,8 @@ const SALTOS: Salto[] = [
 	{j0: 693, ini: 693, contorno: true, clip: RET(0, 1), ancoraY: 0.7, fundo: [0.74, 0.86]},
 	{j0: 827, ini: 834, contorno: false, clip: RET(0, 1), ancoraY: 0.72},
 	{j0: 1200, ini: 1202, contorno: false, clip: RET(0.31, 1), ancoraY: 0.72},
-	{j0: 1333, ini: 1334, contorno: true, clip: RET(0, 1), ancoraY: 0.72, fundo: [0.74, 0.88]},
-	{j0: 1547, ini: 1548, contorno: false, clip: RET(0, 0.8), ancoraY: 0.72},
+	{j0: 1333, ini: 1334, contorno: true, clip: RET(0, 1), ancoraY: 0.72, fundo: [0.88, 0.98]},
+	{j0: 1547, ini: 1548, contorno: false, clip: RET(0, 0.9), ancoraY: 0.72},
 ];
 /** Quanto o DJ está "para a frente" (0-1) no quadro relativo f de um salto com d quadros: sobe em 3, segura, volta em 7. */
 const saltoP = (f: number, d: number) => {
@@ -388,7 +388,7 @@ const RecorteDJ: React.FC<{
 	return (
 	<AbsoluteFill style={{transform: `scale(${escala.toFixed(4)})`, transformOrigin: `${(ox * 100).toFixed(1)}% ${(oy * 100).toFixed(1)}%`, opacity: opacidade, filter: filtro}}>
 		<Sequence from={de} durationInFrames={N_REC} layout="none">
-			<OffthreadVideo src={src} transparent muted trimBefore={idx * N_REC} style={{...ESTILO_VIDEO, position: 'absolute', inset: 0, clipPath: clip, WebkitMaskImage: mask, maskImage: mask, filter: `url(#alfa-dj) ${COR}`}} />
+			<OffthreadVideo src={src} transparent muted trimBefore={idx * N_REC} style={{...ESTILO_VIDEO, position: 'absolute', inset: 0, clipPath: clip, WebkitMaskImage: mask, maskImage: mask, filter: `url(#alfa-dj) ${COR} brightness(0.95)`}} />
 		</Sequence>
 	</AbsoluteFill>
 	);
