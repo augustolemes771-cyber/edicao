@@ -205,41 +205,41 @@
  {
   "text": " comigo",
   "startMs": 9420,
-  "endMs": 9780,
+  "endMs": 9660,
   "timestampMs": null,
   "confidence": 0.999987
  },
  {
   "text": " que",
-  "startMs": 9780,
-  "endMs": 9860,
+  "startMs": 9660,
+  "endMs": 9740,
   "timestampMs": null,
   "confidence": 0.993172
  },
  {
   "text": " eu",
-  "startMs": 9860,
-  "endMs": 9900,
+  "startMs": 9740,
+  "endMs": 9860,
   "timestampMs": null,
   "confidence": 0.999388
  },
  {
   "text": " vou",
-  "startMs": 9900,
-  "endMs": 9980,
+  "startMs": 9860,
+  "endMs": 9940,
   "timestampMs": null,
   "confidence": 0.999977
  },
  {
   "text": " te",
-  "startMs": 9980,
-  "endMs": 10040,
+  "startMs": 9940,
+  "endMs": 10020,
   "timestampMs": null,
   "confidence": 0.999182
  },
  {
   "text": " explicar",
-  "startMs": 10040,
+  "startMs": 10020,
   "endMs": 10381,
   "timestampMs": null,
   "confidence": 0.999847
@@ -1691,48 +1691,64 @@
  {
   "text": " caríssimo",
   "startMs": 80444,
-  "endMs": 81084,
+  "endMs": 80990,
   "timestampMs": null,
   "confidence": 0.999826
  },
  {
   "text": " e",
-  "startMs": 81104,
-  "endMs": 81224,
+  "startMs": 80990,
+  "endMs": 81060,
+  "timestampMs": null,
+  "confidence": 0.5,
+  "_inserida": true
+ },
+ {
+  "text": " vira",
+  "startMs": 81060,
+  "endMs": 81420,
+  "timestampMs": null,
+  "confidence": 0.5,
+  "_inserida": true
+ },
+ {
+  "text": " e",
+  "startMs": 81830,
+  "endMs": 81910,
   "timestampMs": null,
   "confidence": 0.953883
  },
  {
   "text": " virar",
-  "startMs": 81944,
-  "endMs": 82384,
+  "startMs": 81910,
+  "endMs": 82340,
   "timestampMs": null,
   "confidence": 0.999741
  },
  {
   "text": " um",
-  "startMs": 82604,
-  "endMs": 82764,
+  "startMs": 82340,
+  "endMs": 82580,
   "timestampMs": null,
   "confidence": 0.998904
  },
  {
   "text": " porta",
-  "startMs": 82784,
-  "endMs": 83164,
+  "startMs": 82580,
+  "endMs": 83000,
   "timestampMs": null,
   "confidence": 0.995165
  },
  {
   "text": " comprimidos",
-  "startMs": 83164,
-  "endMs": 83724,
+  "startMs": 83000,
+  "endMs": 83700,
   "timestampMs": null,
   "confidence": 0.491925
  },
  {
   "text": " ambulante,",
-  "startMs": 83724,
+  "startMs": 83700,
   "endMs": 84204,
   "timestampMs": null,
   "confidence": 0.900188
