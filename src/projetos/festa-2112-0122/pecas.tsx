@@ -5,4 +5,15 @@ import {pecas as marca} from './pecas-marca';
 import {pecas as fx} from './pecas-fx';
 import {pecas as luz} from './pecas-luz';
 
-export const pecas: Pecas = {...base, ...marca, ...fx, ...luz};
+export const pecas: Pecas = {
+	festaBase: base.festaBase,
+	festaTransicoes: base.festaTransicoes,
+	festaNome: marca.festaNome,
+	festaCoroa: marca.festaCoroa,
+	festaLogo: marca.festaLogo,
+	festaOnda: fx.festaOnda,
+	festaConfete: fx.festaConfete,
+	festaLasers: fx.festaLasers,
+	festaEq: luz.festaEq,
+	festaPoeira: luz.festaPoeira,
+};
