@@ -1,0 +1,18 @@
+{
+ "_roteiro": "Lívia: 10/12 AD 05 - Rejuvex (MOSTRA o pote do Rejuvex Ultra de ~45 s até o fim do bruto: sem B-roll); gancho com os riscos no rosto como gravado (ela risca entre as sobrancelhas, perto dos olhos e da boca com o lápis, igual à ref); headline 'segredo do lifiting facial das famosas' em 1 linha (ficha), tipografia da captura da ref (texto branco minúsculo com sombra, estilo TikTok; mesmo headline.png aprovado em fe-1012-ad05/lo-0812-7r, mesmo roteiro), ABAIXO DO QUEIXO (topo y=1330), só no gancho (até 'Menina', como na ref), sobreposta depois do render (montar-ads -> out/li-1012-055-final-base.mp4; receita biblioteca/temas/edicao-simples/receitas/le-1612-ad01-sobrepor.py -> out/li-1012-055-final.mp4); legenda padrão vermelho, no gancho abaixo da headline (queixo do rosto.json elevado a 1420 de 0 a 22 s; original em rosto-orig.json); seta do CTA até o fim.",
+ "_copy": "Se você tem flacidez aqui, linha de expressão aqui e aqui, ou sua pele tá com aspecto de mexerica velha, eu vou te mostrar agora um segredinho que tá diretamente incluído na rotina de beleza de quem cuida da pele de dentro pra fora, e que vai te ajudar e muito. Menina, eu tava com um aspecto de cansada sabe? Eu até que dormia bem, mas o problema era outro. Porque a gente passa creme em tudo, só que esses sinais não começam na superfície, eles começam de dentro das células. Com o tempo, a produção de colágeno cai, o ácido hialurônico some e a pele perde sustentação. E esse daqui em específico, ó, ele apoia a firmeza e a elasticidade da pele de dentro pra fora, porque reúne 5 ativos em uma cápsula só. É um dos suplementos de beleza mais comentados desse TikTok. Eu tô usando o Rejuvex Ultra da Life In, que não leva esse nome em vão. Tem colágeno hidrolisado pra dar suporte à estrutura da pele, tem ácido hialurônico, que ajuda na retenção de água e na hidratação, tem resveratrol e retinol, antioxidantes que combatem os radicais livres, e ainda tem biotina, que também cuida do cabelo e das unhas. Deixei o link pra você testar aí, só clica pra garantir o seu. Porque o único defeito desse produto aqui é que zera rápido o estoque e demora muito pra voltar. E se eu fosse você, não corria o risco de ficar sem.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "_avisos": [
+  "Sem tomada errada: ads-literal sem repetição suspeita nem tomada engolida; fala única, do começo ao fim.",
+  "Transcrição INTEIRA encaixada por alinhamento forçado (torchaudio MMS_FA, receita li-1212-01-alinhar.py + aplicar-alinhado.py): o Whisper do bruto estava adiantado 0,2-1,8 s (pior em 34-37 s e 43-48 s e 61-65 s); conferido contra o silencios.json (pausas 0-0,95 -> 'Se' 1,02; 34,43-35,90 -> 'Com' 35,83; 42,90-44,73 -> 'E' 44,79). Original em transcricao-orig.json; versão antes do encaixe em transcricao-antes-encaixe.json.",
+  "Grafia: 'não corri o risco' -> 'corria' (copy).",
+  "'Pegue o seu já!' (96,5 s) fora da copy, falado por ela no fim: mantido (CTA, não é tomada).",
+  "Headline em 1 linha (ficha) apesar da captura da ref em 2; 'Quero o formato da legenda com a mesma tipografia dessa imagem' = a captura é a headline da ref (texto branco TikTok): aplicado na headline e a legenda segue o padrão vermelho, como em lo-0812-7r e fe-1012-ad05 aprovados (mesmo roteiro).",
+  "AVISO 'a ficha tem HEADLINE e o plano não tem headline': a headline é sobreposta com alfa depois do render (receita le-1612-ad01-sobrepor.py), só no gancho e abaixo do queixo."
+ ],
+ "_pendenciasUsuario": [],
+ "estiloLegenda": "vermelho",
+ "cortar": [],
+ "manter": []
+}
