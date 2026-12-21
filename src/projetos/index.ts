@@ -16,6 +16,10 @@ import {li12122} from './li-1212-2/edit';
 import {lo17125} from './lo-1712-5/edit';
 import {lo17126} from './lo-1712-6/edit';
 import {v1712Ad01} from './v1712-ad01/edit';
+import {v1712Ad02} from './v1712-ad02/edit';
+import {v1712Ad03} from './v1712-ad03/edit';
+import {v1712Ad04} from './v1712-ad04/edit';
+import {v1712Ad05} from './v1712-ad05/edit';
 
 export const projetos: Record<string, Edit> = {
 	'festa-2112-0122': festa21120122,
@@ -35,4 +39,8 @@ export const projetos: Record<string, Edit> = {
 	'lo-1712-5': lo17125,
 	'lo-1712-6': lo17126,
 	'v1712-ad01': v1712Ad01,
+	'v1712-ad02': v1712Ad02,
+	'v1712-ad03': v1712Ad03,
+	'v1712-ad04': v1712Ad04,
+	'v1712-ad05': v1712Ad05,
 };
