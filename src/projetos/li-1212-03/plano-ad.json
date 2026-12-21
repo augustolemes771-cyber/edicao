@@ -5,9 +5,47 @@
  "_musica": "Espresso - Sabrina Carpenter",
  "estiloLegenda": "vermelho",
  "cortar": [],
- "manter": [],
- "fotos": [],
+ "manter": [
+  [
+   0.79,
+   0.95
+  ]
+ ],
+ "fotos": [
+  {
+   "img": "public/projetos/li-1212-03/topo-colagem.png",
+   "de": 0,
+   "ate": 4.18,
+   "modo": "topo"
+  },
+  {
+   "img": "public/projetos/li-1212-03/headline.png",
+   "de": 0,
+   "ate": 4.18,
+   "modo": "canto",
+   "box": [
+    68,
+    795,
+    943,
+    102
+   ]
+  },
+  {
+   "img": "public/projetos/li-1212-03/Captura de tela 2026-12-08 211310.png",
+   "de": 4.18,
+   "ate": 5.9,
+   "modo": "canto",
+   "box": [
+    20,
+    30,
+    500,
+    465
+   ]
+  }
+ ],
  "produto": [],
  "_avisos": [],
- "_pendenciasUsuario": []
+ "_pendenciasUsuario": [],
+ "rostoY": 998,
+ "olhosY": 952
 }
