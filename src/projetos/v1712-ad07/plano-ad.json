@@ -8,7 +8,7 @@
   "tela cheia alternada: bruto novo (115,8 s) = trechos do original 0,50-3,78 / 20,35-22,18 / 4,98-7,98 / 24,10-25,98 / 9,00-13,18 / 27,13-29,33 / 14,00-18,08 / 30,88-32,90 / 34,55-127,80 (bruto-orig.mov guardado); cada trecho é uma tomada própria dela (cortes da câmera em 4,30 8,57 13,97 18,77 23,20 26,57 30,00 34,30 s); transcrição = frases do Whisper do original na ordem nova, realinhadas por MMS_FA",
   "a criadora falou 'pra eu conseguir', 'teria que comprar cada uma separado', 'porta-cápsula ambulante, tomando vários comprimidos', 'pesquisei e eu descobri', 'que vem com o complexo B completo', 'Aí vê se não tem glúten, tá?', 'Ele é o complexo B da Revita Beauty', 'da B1 a B12', 'Tudo numa cápsula só', 'É bom que você já deixa a rotina garantida pra vários meses', 'em algum lugar': legenda segue a fala (regra de 16/12)",
   "_musica: o roteiro não pede música; nome padrão dos ADs da Vanessa só para o nome do arquivo; nenhuma música entra no vídeo (regra 13)",
-  "manter nas bordas de corte com voz ou /s/ medidos (blocos de 10 ms, 150-1500 Hz e >4,5 kHz): 3,1 /s/ final de 'horas', 9,9 /s/ de 'B3 (três)', 22,4 /s/ de 'B6 (seis)' na emenda com o corpo, 29,5 /s/ de 'Sairia', 60,1 voz dentro do pedaço cortado, 79,6 fim de 'B12', 85,3 /s/ de 'Sem', 88,2 fim de 'bancada', 102,4 /s/ de 'meses', 112,5 /s/ de 'disponíveis'"
+  "manter nas bordas de corte com voz ou /s/ medidos (blocos de 10 ms, 150-1500 Hz e >4,5 kHz): 3,1 /s/ final de 'horas', 9,9 /s/ de 'B3 (três)', 22,4 /s/ de 'B6 (seis)' na emenda com o corpo, 29,5 /s/ de 'Sairia', 60,1 voz dentro do pedaço cortado, 79,6 fim de 'B12', 85,3 /s/ de 'Sem', 88,2 fim de 'bancada', 88,7 /s/ de 'Só', 102,4 /s/ de 'meses', 112,5 /s/ de 'disponíveis'"
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
@@ -24,7 +24,7 @@
   ],
   [
    22.3,
-   22.48
+   22.54
   ],
   [
    29.45,
@@ -45,6 +45,10 @@
   [
    88.2,
    88.3
+  ],
+  [
+   88.72,
+   88.8
   ],
   [
    102.35,
