@@ -1,6 +1,7 @@
 'use strict';
 // Tela única do painel: Tema → Mídias → Pedir a edição (Claude Code embutido).
-const T = location.hash.slice(1);
+// Depois do código (ou do marcador "sala") pode vir "&projeto=<vídeo>": a Sala pede para abrir na conversa desse vídeo.
+const [T, ...extraHash] = location.hash.slice(1).split('&');
 const H = {'content-type': 'application/json', 'x-painel-token': T};
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -10,6 +11,7 @@ const enc = encodeURIComponent;
 // lugar do código. Ali o painel abre direto na conversa em andamento (só acompanhar), sem tela de tema, sem roubar o
 // teclado da Sala e sem abrir conversa nova sozinho.
 const NA_SALA = T === 'sala';
+const nomeVideoOk = (n) => (/^[a-z0-9][a-z0-9-]{0,79}$/.test(String(n ?? '')) ? String(n) : '');
 const guardar = (k, v) => { try { v == null ? localStorage.removeItem(`painel:${k}`) : localStorage.setItem(`painel:${k}`, v); } catch {} };
 const lembrar = (k) => { try { return localStorage.getItem(`painel:${k}`); } catch { return null; } };
 
@@ -29,7 +31,7 @@ const toast = (msg) => {
 };
 const tamanho = (b) => (b >= 1e9 ? `${(b / 1e9).toFixed(1)} GB` : b >= 1e6 ? `${(b / 1e6).toFixed(1)} MB` : `${Math.max(1, Math.round(b / 1e3))} KB`);
 
-const S = {tema: null, formato: 'vertical', projeto: null, temas: []};
+const S = {tema: null, formato: 'vertical', projeto: null, temas: [], pedidoSala: NA_SALA ? nomeVideoOk(new URLSearchParams(extraHash.join('&')).get('projeto')) : ''};
 const temaAtual = () => S.temas.find((x) => x.id === S.tema);
 
 // ---------- Etapas ----------
@@ -480,6 +482,8 @@ const projetoDaSala = async () => {
 	const existe = (n) => n && (lista.some((p) => p.nome === n) || S.temas.some((t) => t.projetoFixo === n));
 	const fixos = [...S.temas].sort((a, b) => Number(b.destaque) - Number(a.destaque)).map((t) => t.projetoFixo).filter(Boolean);
 	S.nomesProjetos = new Set([...lista.map((p) => p.nome), ...S.temas.flatMap((t) => (t.projetos ?? []).map((p) => p.nome))]);
+	// A Sala disse qual vídeo está trabalhando (último pedido que ela entregou ao painel): é essa conversa que aparece.
+	if (S.pedidoSala && existe(S.pedidoSala)) return {nome: S.pedidoSala, lista};
 	// A conversa fixa primeiro: é nela que o Bob, a revisão e os pedidos de edição trabalham. Um vídeo aberto à toa aqui
 	// dentro (sessão vazia) não pode tomar o lugar dela.
 	const candidatos = [...new Set([...fixos, lembrar('projeto')])].filter(existe);
@@ -488,8 +492,11 @@ const projetoDaSala = async () => {
 	}
 	return fixos[0] ? {nome: fixos[0], lista} : null;
 };
+let vezSala = 0; // duas escolhas ao mesmo tempo (começo e aviso da Sala): vale a mais nova
 const abrirNaSala = async () => {
+	const vez = ++vezSala;
 	const achado = await projetoDaSala();
+	if (vez !== vezSala) return true;
 	if (!achado) return false;
 	const t = S.temas.find((x) => x.projetoFixo === achado.nome) ?? S.temas.find((x) => x.projetos?.some((p) => p.nome === achado.nome));
 	const p = achado.lista.find((x) => x.nome === achado.nome);
@@ -500,6 +507,24 @@ const abrirNaSala = async () => {
 	irPara(3);
 	return true;
 };
+// Na Sala: a Sala avisa (postMessage da página que abriu este painel) quando entrega um pedido à conversa de outro vídeo.
+// Troca só o que aparece aqui: fecha a ligação de acompanhar a conversa anterior (ela continua rodando no painel) e
+// liga na conversa do vídeo novo; se ela ainda não começou, espera e aparece sozinha quando começar.
+const abrirVideoDaSala = async (nome) => {
+	S.pedidoSala = nome;
+	if (!S.temas.length || (nome === S.projeto && passoAtual === 3)) return; // ainda abrindo: o começo já usa o pedido
+	try { ws?.close(); } catch {}
+	ws = null;
+	encerrado = true;
+	clearTimeout(tempoReconexao);
+	term?.reset();
+	if (!(await abrirNaSala())) S.pedidoSala = '';
+};
+if (NA_SALA) addEventListener('message', (e) => {
+	if (e.source !== parent || parent === window || e.data?.tipo !== 'painel:abrir') return;
+	const nome = nomeVideoOk(e.data.projeto);
+	if (nome) abrirVideoDaSala(nome);
+});
 const iniciar = async (automatico = true) => {
 	irPara(1);
 	if (NA_SALA && automatico && (await abrirNaSala())) return;

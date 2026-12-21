@@ -34,6 +34,7 @@ Contrato entre o servidor (`painel/servidor.mjs` e módulos) e a página (`paine
 | `GET /api/historico?projeto=` | `[{quem:'eu'\|'ia'\|'acao'\|'erro', texto, t, custo?}]` (conversa salva neste PC) |
 | `GET /api/prompts` · `POST /api/prompts [{titulo, texto}]` | atalhos de pedido (em `biblioteca/prompts.json`, no git) |
 | `POST /api/projetos {nome, tema, formato}` | cria o projeto (`scripts/novo.mjs`) e o registra no tema |
+| `GET /api/sala/destinos[?tema=&projeto=]` | Sala de Controle: sem parâmetros `{temas: [{id, nome, descricao, projetoFixo, projetos: [{nome, mexido}], destino}]}`; com `tema` (id ou nome) e/ou `projeto` (nome ou `novo`) devolve `{tema, temaNome, projeto, novo, motivo}` = a conversa do terminal que recebe o pedido (`painel/destinos.mjs`) |
 | `POST /api/abrir-pasta {projeto, onde:'midias'\|'referencias'\|'saida'\|'projeto'}` | abre a pasta no explorador do PC |
 | `GET /api/tema-modelos?tema=` | vídeos modelo do tema: `[{nome, tamanho, video, analise}]` (`analise` = caminho do .md ou null; `video` false quando só a análise veio de outro PC) |
 | `POST /api/tema-modelo?tema=&nome=` · `POST /api/tema-modelo/apagar {tema, nome}` | envia (corpo = arquivo cru, só vídeo) ou apaga o vídeo modelo e a análise |

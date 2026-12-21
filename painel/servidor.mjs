@@ -25,6 +25,7 @@ import {criarPendencias, textoPendencias} from './pendencias.mjs';
 import {criarPlayer} from './player.mjs';
 import {criarRevisar} from './revisar.mjs';
 import {gerarAviso} from './aviso.mjs';
+import {destinosSala, resolverDestino} from './destinos.mjs';
 
 const raiz = path.resolve(import.meta.dirname, '..');
 const porta = Number(process.env.PORTA ?? 4000);
@@ -1076,6 +1077,12 @@ createServer(async (req, res) => {
 			if (!projetoOk(projeto)) return json(res, {erro: 'Projeto inválido'}, 400);
 			writeFileSync(arqNotas(projeto), String(texto ?? '').slice(0, 20000));
 			return json(res, {ok: true});
+		}
+		// Sala de Controle (Bob): temas e a conversa (projeto) que recebe os pedidos de cada um; ?tema=&projeto= resolve um destino.
+		if (p === '/api/sala/destinos' && req.method === 'GET') {
+			const tema = url.searchParams.get('tema'), projeto = url.searchParams.get('projeto');
+			if (tema === null && projeto === null) return json(res, destinosSala(raiz));
+			try { return json(res, resolverDestino(raiz, {tema, projeto})); } catch (e) { return json(res, {erro: e.message}, 400); }
 		}
 		if (p === '/api/temas' && req.method === 'GET') return json(res, temas());
 		if (p === '/api/temas' && req.method === 'POST') {
