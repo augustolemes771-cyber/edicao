@@ -1,65 +1,17 @@
 // Trailer do DJ Gabriel Allves (festa-2112-1841).
-//  trailerBase (cheia): vídeo base com câmera, luz (abertura escura de cinema, estrobo nas viradas, facho de luz, respiro apagado),
-//                       faixas de cinema e, nas batidas 32-40, o nome em 3D ATRÁS do DJ (recorte.webm por cima).
-//  trailerNome (sobre): assinatura final em 3D (batidas 120-132).
+//  trailerBase (cheia): vídeo base com pulso na batida, luz (abertura escura, facho de luz, respiro apagado) e faixas de cinema.
 //  trailerLogo (sobre): logo do PROJETO C.A (abertura 20-24 e final 128-132).
+// O nome GABRIEL ALLVES (atrás do DJ em 32-40 e a assinatura final) e as transições estão no video.mp4 (montar.py).
 // Tudo pelo quadro global G; batida = G x 135/1800.
-import React, {useMemo} from 'react';
-import {AbsoluteFill, Img, OffthreadVideo, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
-import {ThreeCanvas} from '@remotion/three';
-import * as THREE from 'three';
-import {FontLoader} from 'three/examples/jsm/loaders/FontLoader.js';
-import {TextGeometry} from 'three/examples/jsm/geometries/TextGeometry.js';
+import React from 'react';
+import {AbsoluteFill, Img, OffthreadVideo, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import type {CenaPeca, Pecas} from '../../pecas/peca';
-import fonteJson from '../../../public/fontes/montserrat-black.typeface.json';
-import {PASTA, TRANS, DROPS, beat, decai, enquadrar, lim, qb, sai} from './base';
+import {PASTA, DROPS, beat, decai, enquadrar, lim, qb, sai} from './base';
 
 const useG = (cena: CenaPeca) => {
 	const frame = useCurrentFrame();
 	const {fps, width, height} = useVideoConfig();
 	return {G: Math.round(cena.de * fps) + frame, frame, width, height, ini: Math.round(cena.de * fps)};
-};
-
-// ── nome 3D ──────────────────────────────────────────────────────────────────────────────────────
-const fonte = new FontLoader().parse(fonteJson as never);
-const fazerLinha = (texto: string, largura: number) => {
-	const g = new TextGeometry(texto, {font: fonte, size: 1, depth: 0.42, curveSegments: 8, bevelEnabled: true, bevelThickness: 0.03, bevelSize: 0.018, bevelSegments: 3});
-	g.computeBoundingBox();
-	const bb = g.boundingBox!;
-	g.translate(-(bb.min.x + bb.max.x) / 2, -(bb.min.y + bb.max.y) / 2, -0.21);
-	const k = largura / (bb.max.x - bb.min.x);
-	g.scale(k, k, k);
-	return g;
-};
-const CAM = 20;
-const ALT = 2 * CAM * Math.tan((15 * Math.PI) / 180);
-
-// entra: quadros desde a entrada; cy: centro do bloco na tela (0..1); larg: fração da largura
-const Nome3D: React.FC<{entra: number; cy: number; larg: number; G: number}> = ({entra, cy, larg, G}) => {
-	const {width, height} = useVideoConfig();
-	const L = (ALT * width) / height;
-	const geos = useMemo(() => [fazerLinha('GABRIEL', L * larg * 0.82), fazerLinha('ALLVES', L * larg)], [L, larg]);
-	const mats = useMemo(
-		() => [new THREE.MeshStandardMaterial({color: '#ffffff', emissive: '#ffffff', emissiveIntensity: 0.34, roughness: 0.35}), new THREE.MeshStandardMaterial({color: '#5b2cff', emissive: '#3a12c8', emissiveIntensity: 0.55, roughness: 0.4})],
-		[],
-	);
-	const passo = L * larg * 0.145;
-	const y = (0.5 - cy) * ALT;
-	const giro = Math.sin((G / 30) * 1.6) * 0.16;
-	return (
-		<ThreeCanvas width={width} height={height} camera={{fov: 30, position: [0, 0, CAM]}} style={{position: 'absolute', inset: 0, filter: 'drop-shadow(0 0 26px rgba(110,60,255,0.75))'}}>
-			<ambientLight intensity={0.75} />
-			<directionalLight position={[-5, 6, 9]} intensity={1.7} />
-			<directionalLight position={[7, -3, 4]} intensity={1.4} color="#ff4fd8" />
-			{geos.map((geo, i) => {
-				const t = sai((entra - i * 3) / 9);
-				if (t <= 0) return null;
-				return (
-					<mesh key={i} geometry={geo} material={mats} position={[0, y + (i === 0 ? passo : -passo), (1 - t) * 11]} rotation={[0.12 + (1 - t) * 1.1, giro, 0]} scale={1 + 0.04 * decai(G - qb(Math.floor(beat(G) + 0.02)), 7)} />
-				);
-			})}
-		</ThreeCanvas>
-	);
 };
 
 // ── base ─────────────────────────────────────────────────────────────────────────────────────────
@@ -76,7 +28,7 @@ const faixaDe = (b: number) => {
 const Base: React.FC<{cena: CenaPeca}> = ({cena}) => {
 	const {G, width, height, ini} = useG(cena);
 	const b = beat(G);
-	const e = enquadrar(G, width, height);
+	const e = enquadrar(G, width);
 	const k = Math.floor(b + 0.02);
 	const f = G - qb(k);
 	// ── luz ──
@@ -106,30 +58,18 @@ const Base: React.FC<{cena: CenaPeca}> = ({cena}) => {
 	// ── clarões ──
 	let clarao = 0;
 	for (const d of DROPS) clarao = Math.max(clarao, decai(G - qb(d), 9) * 0.95);
-	for (const [bt, tipo] of Object.entries(TRANS)) {
-		if (tipo === 'flash') clarao = Math.max(clarao, decai(G - qb(Number(bt)), 6) * 0.6);
-	}
 	// vácuo antes das viradas: preto por 3 quadros
 	const preto = DROPS.some((d) => G >= qb(d) - 3 && G < qb(d));
 	const faixa = faixaDe(b) * height;
 	const facho = b >= 32 && !(b >= 96 && b < 104) ? 0.3 : b < 24 ? 0.16 : 0;
 	const lado = Math.sin((b / 4) * Math.PI);
 	const video: React.CSSProperties = {position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover'};
-	const camada: React.CSSProperties = {transform: e.transform, transformOrigin: e.origem, filter: `brightness(${brilho.toFixed(3)}) saturate(${sat.toFixed(3)}) contrast(${contraste})${e.blur > 0.5 ? ` blur(${e.blur.toFixed(1)}px)` : ''}`};
-	const nome = b >= 32 && b < 40;
+	const camada: React.CSSProperties = {transform: e.transform, filter: `brightness(${brilho.toFixed(3)}) saturate(${sat.toFixed(3)}) contrast(${contraste})`};
 	return (
 		<AbsoluteFill style={{backgroundColor: '#000'}}>
 			<AbsoluteFill style={camada}>
 				<OffthreadVideo src={staticFile(`${PASTA}/video.mp4`)} trimBefore={ini} style={video} />
 			</AbsoluteFill>
-			{nome && <Nome3D entra={G - qb(32) - 3} cy={0.165} larg={0.9} G={G} />}
-			{nome && (
-				<AbsoluteFill style={camada}>
-					<Sequence from={qb(32) - ini} durationInFrames={qb(40) - qb(32)} layout="none">
-						<OffthreadVideo src={staticFile(`${PASTA}/recorte.webm`)} transparent muted style={video} />
-					</Sequence>
-				</AbsoluteFill>
-			)}
 			{facho > 0 && (
 				<AbsoluteFill
 					style={{
@@ -150,12 +90,6 @@ const Base: React.FC<{cena: CenaPeca}> = ({cena}) => {
 			{preto && <AbsoluteFill style={{background: '#000'}} />}
 		</AbsoluteFill>
 	);
-};
-
-// ── assinatura final ─────────────────────────────────────────────────────────────────────────────
-const Nome: React.FC<{cena: CenaPeca}> = ({cena}) => {
-	const {G} = useG(cena);
-	return <Nome3D entra={G - qb(120)} cy={0.74} larg={0.78} G={G} />;
 };
 
 // ── logo do evento ───────────────────────────────────────────────────────────────────────────────
@@ -191,4 +125,4 @@ const Logo: React.FC<{cena: CenaPeca}> = ({cena}) => {
 	);
 };
 
-export const pecas: Pecas = {trailerBase: Base, trailerNome: Nome, trailerLogo: Logo};
+export const pecas: Pecas = {trailerBase: Base, trailerLogo: Logo};

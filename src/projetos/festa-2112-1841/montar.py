@@ -315,18 +315,14 @@ def quadros():
             k = j - he
             if c.get('nome') == 'atras':
                 f = nome_atras(f, min(k, n + ALCA_NOME - 1))
-            g = m['q0'] + k
-            if q(120) <= g and k < n:
-                f = nome_fim(f, g - q(120))
             tr = transforma(k, n, ent, sai)
             r = mover(f, tr, antes or transforma(k - 1, n, ent, sai))
             antes = tr
             if k >= n - hs:
                 nova.append(r)                   # fim deste plano + alça: espera a mistura com o próximo
             elif k < he:                         # mistura com o plano anterior (cauda = [-he .. he) em torno do corte)
-                if k >= 0 or True:
-                    u = suave((k + he + 0.5) / (2 * he))
-                    yield cv2.addWeighted(cauda[k + he], 1 - u, r, u, 0)
+                u = suave((k + he + 0.5) / (2 * he))
+                yield cv2.addWeighted(cauda[k + he], 1 - u, r, u, 0)
             elif k >= 0:
                 yield r
         cauda = nova
@@ -354,6 +350,8 @@ if __name__ == '__main__':
                             '-movflags', '+faststart', SAIDA], stdin=subprocess.PIPE)
     total = 0
     for f in quadros():
+        if total >= q(120):                      # assinatura final: parada por cima, não anda com as transições
+            f = nome_fim(f, total - q(120))
         enc.stdin.write(f.tobytes()); total += 1
         if total % 200 == 0:
             print(total, flush=True)
