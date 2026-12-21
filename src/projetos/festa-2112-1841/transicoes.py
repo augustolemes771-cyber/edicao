@@ -67,21 +67,21 @@ def mesa(a, b, u, cx, cy, r0):
     """A mesa do DJ é recortada num círculo, a câmera entra nele e a cena seguinte abre lá dentro."""
     mergulho = suave((u - 0.22) / 0.55)
     e = 1 + 2.3 * mergulho
-    px, py = cx + (0.5 - cx) * mergulho, cy + (0.5 - cy) * mergulho
+    px, py = min(cx + (0.5 - cx) * mergulho, cx * e), cy + (0.5 - cy) * mergulho      # sem passar da borda da imagem
     A = zoom(a, e, cx, cy, px - cx, py - cy)
     h, w = 480, 270
     yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
     d = np.hypot(xx - px * w, yy - py * h)
     r = r0 * w * e
     fora = np.clip((d - r) / 3 + 0.5, 0, 1)
-    A = mistura(A, cv2.convertScaleAbs(cv2.GaussianBlur(A, (0, 0), 9), alpha=0.16), fora * suave(u / 0.2))
+    A = mistura(A, cv2.convertScaleAbs(cv2.GaussianBlur(A, (0, 0), 9), alpha=0.3), fora * suave(u / 0.2))
     A = brilho_borda(A, np.exp(-((d - r) / 4.0) ** 2), suave(u / 0.15) * (1 - suave((u - 0.75) / 0.2)))
     abre = suave((u - 0.58) / 0.42)
     if abre <= 0:
         return A
     B = zoom(b, 0.7 + 0.3 * abre, 0.5, 0.5)
-    q = abre * np.hypot(w, h) * 0.62
-    dentro = np.clip((q - np.hypot(xx - w / 2, yy - h / 2)) / 14 + 0.5, 0, 1)
+    q = abre * np.hypot(w, h) * 0.75
+    dentro = np.clip((q - np.hypot(xx - (px + (0.5 - px) * abre) * w, yy - h / 2)) / 14 + 0.5, 0, 1)
     return mistura(A, B, dentro)
 
 def fumaca(a, b, u):
