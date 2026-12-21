@@ -509,6 +509,10 @@ export const CenaVisual: React.FC<Props> = ({cena, pasta}) => {
 	// Peças com fundo próprio não recebem a grade do canal.
 	const fundoProprio = ['tela', 'cartao', 'letras', 'icone', 'broll', 'preto', 'cenario', 'final'].includes(cena.tipo);
 	const cheia = cena.modo === 'cheia' && !fundoProprio;
+	// dados.mistura: peça que usa mix-blend sobre o vídeo. transform/opacity no invólucro isolariam a mistura (fundo preto).
+	if (cena.tipo === 'peca' && cena.dados?.mistura) {
+		return <Conteudo cena={cena} pasta={pasta} />;
+	}
 	return (
 		<AbsoluteFill
 			style={{
