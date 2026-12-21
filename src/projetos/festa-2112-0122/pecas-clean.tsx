@@ -6,8 +6,8 @@
 //    energia do ataque), saltos de zoom acelerando nos builds (cortes visuais no riser/rufo), calma nos breaks, preto de 2
 //    quadros antes dos drops (o mudo do mix), flash branco curto nos drops, as transições entre cortes (whip, empurrão, zoom
 //    através, giro curto, flash, glitch discreto; 3 a 6 quadros, na batida) e o efeito no DJ: recorte RVM
-//    (recorte-dj.webm, recorte_dj.py) que salta para a frente com o fundo escurecido e desfocado, rastro curto e, em 2
-//    drops, contorno branco fino.
+//    (recorte-dj.webm, recorte_dj.py) que salta para a frente com o fundo escurecido e desfocado, rastro curto e, no
+//    drop 2 (batida 52), contorno branco fino.
 //  - festaNome (modo 'sobre'): GABRIEL ALLVES em branco, Anton (condensada grossa), entrada seca na batida.
 // Tudo é calculado pelo quadro GLOBAL G (cena.de + frame). Sem Math.random.
 import React, {useMemo} from 'react';
@@ -279,8 +279,8 @@ const SALTOS: Salto[] = [
 	{j0: 693, ini: 693, contorno: true, clip: RET(0, 1), ancoraY: 0.7, fundo: [0.74, 0.86]},
 	{j0: 827, ini: 834, contorno: false, clip: RET(0, 1), ancoraY: 0.72},
 	{j0: 1200, ini: 1202, contorno: false, clip: RET(0.31, 1), ancoraY: 0.72},
-	{j0: 1333, ini: 1334, contorno: true, clip: RET(0, 1), ancoraY: 0.72, fundo: [0.88, 0.98]},
-	{j0: 1547, ini: 1548, contorno: false, clip: RET(0, 0.9), ancoraY: 0.72},
+	{j0: 1333, ini: 1334, contorno: false, clip: RET(0, 1), ancoraY: 0.72, fundo: [0.8, 0.92]},
+	{j0: 1547, ini: 1548, contorno: false, clip: RET(0, 0.8), ancoraY: 0.72},
 ];
 /** Quanto o DJ está "para a frente" (0-1) no quadro relativo f de um salto com d quadros: sobe em 3, segura, volta em 7. */
 const saltoP = (f: number, d: number) => {
