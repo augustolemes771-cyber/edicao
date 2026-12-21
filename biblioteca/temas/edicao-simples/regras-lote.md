@@ -126,6 +126,7 @@ Checklist curto: brief + ficha → ads-literal → whisper-janela nas suspeitas 
 - (21/12) (21/12, lote 2112) Receitas de legenda azul, alinhamento forçado e sobreposição de PNG ficam em biblioteca/temas/edicao-simples/receitas/ (as de out/ somem na limpeza).
 - (21/12) (21/12, lote 2112f) Gancho e corpo podem vir em 2 arquivos da mesma pasta ('X 1' e 'X 2'): a ficha casa cada um sozinho e o gancho pode cair num AD de outro produto; juntar num bruto só e entregar com os 2 originais (entrega.py fechar).
 - (21/12) 'Se não tiver o produto, B-roll sem tela dividida' = produto SEM FUNDO (PNG transparente) pequeno por cima da criadora, fora do rosto e da legenda (receita le-1612-ad01-sobrepor.py); nunca modo 'cheia': foto do produto não tampa a tela (lo-1712-4/5/6 reprovados 21/12).
+- (21/12) Recorte sem fundo de pote: olhar a base ampliada sobre magenta antes de sobrepor (abas brancas retas sob o NAC, ma-1812-ad01/04); o recorte aparado está em .painel/mcf/ref/nac-nacaoverde-sem-fundo.png.
 
 ## Com clipe da ref (tela dividida / "coloca esse vídeo")
 - Tela dividida com clipe: `split` [{de, ate, video, inicio, loop, audio?}], só quando o roteiro pede ou a ref mostra (01/12).
