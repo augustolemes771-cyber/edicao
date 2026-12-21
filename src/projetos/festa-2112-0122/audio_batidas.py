@@ -1,6 +1,6 @@
 # Ataques reais do mix (out/gusta/mix.wav, o mesmo áudio do video.mp4) para os efeitos de pecas-clean.tsx.
 # Saída: src/projetos/festa-2112-0122/audio.json
-#   grave: [[quadro, força 0-1], ...]  ataques do bumbo/grave (40-130 Hz), força = salto de energia normalizado
+#   grave: [[quadro, força 0-1], ...]  ataques do bumbo/grave (60-150 Hz), força = salto de energia normalizado
 #   caixa: [[quadro, força 0-1], ...]  ataques de caixa/palma (1,5-6 kHz com corpo em 180-400 Hz)
 #   energia: [0-1 por quadro]          energia do grave suavizada (nível geral, para dosar tremor e salto)
 # Uso: python src/projetos/festa-2112-0122/audio_batidas.py
@@ -27,7 +27,7 @@ jan = np.hanning(win).astype(np.float32)
 freqs = np.fft.rfftfreq(win, 1 / sr)
 def banda(a, b):
     return (freqs >= a) & (freqs < b)
-bG, bC1, bC2 = banda(40, 130), banda(180, 400), banda(1500, 6000)
+bG, bC1, bC2 = banda(60, 150), banda(180, 400), banda(1500, 6000)
 eG, eC = np.zeros(n, np.float32), np.zeros(n, np.float32)
 for i in range(n):
     S = np.abs(np.fft.rfft(x[i * hop: i * hop + win] * jan)) ** 2
@@ -39,8 +39,10 @@ def db(e):
 
 def ataques(e, limiar_db, min_quadros):
     d = db(e)
-    fluxo = np.maximum(0, d[2:] - d[:-2])  # subida em ~16 ms
-    fluxo = np.concatenate([[0, 0], fluxo])
+    # subida: máximo dos próximos ~16 ms contra a média dos ~50 ms anteriores
+    fluxo = np.zeros_like(d)
+    for i in range(6, len(d) - 2):
+        fluxo[i] = max(0.0, d[i:i + 2].max() - d[i - 6:i].mean())
     picos = []
     ult = -999
     for i in range(1, len(fluxo) - 1):
@@ -69,8 +71,8 @@ def normaliza(picos):
             out.append([q, round(float(f), 3)])
     return out
 
-grave = normaliza(ataques(eG, 6.0, 6))
-caixa = normaliza(ataques(eC, 7.0, 5))
+grave = normaliza(ataques(eG, 3.5, 4))
+caixa = normaliza(ataques(eC, 6.0, 4))
 
 # energia do grave por quadro (média dos 4 passos do quadro), em dB normalizada e suavizada
 porq = np.array([eG[q * 4: q * 4 + 4].mean() if q * 4 < n else 0 for q in range(QUADROS)])
