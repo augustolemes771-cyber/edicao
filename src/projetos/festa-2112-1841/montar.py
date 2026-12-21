@@ -8,6 +8,7 @@ BRUTO = os.path.join(RAIZ, 'entrada/festa-2112-1841/bruto')
 SAIDA = os.path.join(RAIZ, 'public/projetos/festa-2112-1841/video.mp4')
 MIX = os.path.join(RAIZ, 'out/trailer/mix.wav')
 W, H, FPS, T = 2160, 3840, 30, 60 / 135
+CROP_Y, ALCA_NOME = 300, 8
 q = lambda b: round(b * T * FPS)
 
 GRADE = {
@@ -44,7 +45,7 @@ PLANO = [
     s(0.5, '1950', 19.1, 1.0, 'escuro'),
     s(1, '1953', 17.8, (0.3, 0.05), 'estourado', 0.4, 0.3),
     # ── virada 1 (32-64) ──
-    s(8, '1940', 0.25, 1.0, 'escuro', 0.45, 0.3),          # nome 3D atrás dele
+    dict(s(8, '1940', 0.25, 1.0, 'escuro', 0.45, 0.3), nome='atras'),          # nome 3D atrás dele
     s(2, '1960', 4.8, 1.0, 'estourado', 0.5, 0.3),
     s(1, '1958', 40.0, 1.0, 'drop', 0.5, 0.6),
     s(1, '1955', 55.0, 1.0, 'escuro', 0.55, 0.3),
