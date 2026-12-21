@@ -5,19 +5,97 @@
  "_musica": "Espresso - Sabrina Carpenter",
  "split": [],
  "fotos": [
-  {"de": 2.0, "ate": 3.38, "img": "public/projetos/li-1212-01/foto1-intestino.png", "modo": "canto", "box": [20, 275, 250, 352]},
-  {"de": 3.38, "ate": 6.45, "img": "public/projetos/li-1212-01/foto2-barriga.png", "modo": "canto", "box": [15, 262, 320, 391]},
-  {"de": 0, "ate": 4.2, "img": "public/projetos/li-1212-01/headline.png", "modo": "canto", "box": [72, 160, 935, 90]}
+  {
+   "de": 2.0,
+   "ate": 3.38,
+   "img": "public/projetos/li-1212-01/foto1-intestino.png",
+   "modo": "canto",
+   "box": [
+    20,
+    275,
+    250,
+    352
+   ]
+  },
+  {
+   "de": 3.38,
+   "ate": 6.45,
+   "img": "public/projetos/li-1212-01/foto2-barriga.png",
+   "modo": "canto",
+   "box": [
+    15,
+    262,
+    320,
+    391
+   ]
+  },
+  {
+   "de": 0,
+   "ate": 4.2,
+   "img": "public/projetos/li-1212-01/headline.png",
+   "modo": "canto",
+   "box": [
+    72,
+    160,
+    935,
+    90
+   ]
+  }
  ],
  "produto": [],
  "headline": null,
  "sons": [
-  {"de": 2.7, "arquivo": "public/projetos/li-1212-01/ronco-estomago.wav", "inicio": 0, "dur": 3.0, "volume": 0.3, "modo": "mistura"}
+  {
+   "de": 2.7,
+   "arquivo": "public/projetos/li-1212-01/ronco-estomago.wav",
+   "inicio": 0,
+   "dur": 3.0,
+   "volume": 0.3,
+   "modo": "mistura"
+  }
  ],
  "legenda": "meio",
  "estiloLegenda": "vermelho",
- "cortar": [[23.5, 25.6]],
- "manter": [[2.7, 3.38]],
+ "cortar": [
+  [
+   23.5,
+   25.6
+  ]
+ ],
+ "manter": [
+  [
+   2.7,
+   3.38
+  ],
+  [
+   26.8,
+   26.88
+  ],
+  [
+   35.97,
+   36.13
+  ],
+  [
+   47.5,
+   47.66
+  ],
+  [
+   56.3,
+   56.4
+  ],
+  [
+   59.53,
+   59.78
+  ],
+  [
+   90.24,
+   90.32
+  ],
+  [
+   99.52,
+   99.78
+  ]
+ ],
  "_avisos": [],
  "_pendenciasUsuario": []
 }
