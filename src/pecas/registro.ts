@@ -25,4 +25,5 @@ import {pecas as p2Entre} from '../projetos/2-entre/pecas';
 import {pecas as p223} from '../projetos/223/pecas';
 import {pecas as festaDj} from '../projetos/festa-2112-0122/pecas';
 import {pecas as trailerDj} from '../projetos/festa-2112-1841/pecas';
-export const PECAS: Pecas = {...trailerDj, ...festaDj, ...teste, ...p2Entre, ...p223, ...ad03, ...e3v3, ...e3v5, ...e3v7, ...e3v11, ...e3v12, ...e3v14, ...d33, ...d34, ...d32, ...d31, ...rig1, ...gota1, ...hist2, ...d41, ...d42, ...d43, ...expStanford, ...efEspectador};
+import {pecas as seca1877} from '../projetos/seca-1877/pecas';
+export const PECAS: Pecas = {...seca1877, ...trailerDj, ...festaDj, ...teste, ...p2Entre, ...p223, ...ad03, ...e3v3, ...e3v5, ...e3v7, ...e3v11, ...e3v12, ...e3v14, ...d33, ...d34, ...d32, ...d31, ...rig1, ...gota1, ...hist2, ...d41, ...d42, ...d43, ...expStanford, ...efEspectador};
