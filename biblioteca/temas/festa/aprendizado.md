@@ -7,3 +7,4 @@ Regras aprendidas nos vídeos deste tema. O Claude lê isto antes de editar e ac
 - 2026-12-21 (festa-2112-0122): peça que usa mix-blend "screen" precisa de dados.mistura=true na cena, senão o fundo preto fica opaco.
 - 2026-12-21 (festa-2112-0122): REPROVADO o pacote ouro/prata (coroa, confete metálico, lasers dourados, nome cromado, poeira, equalizador, ondas): 'muito anos 80, nada jovem'. A animação da logo do evento foi aprovada. Festa = linguagem de edit jovem atual (recorte com contorno neon, rastros, figurinha, rabiscos animados, tela dividida, cores elétricas).
 - 2026-12-21 (festa-2112-1841): pedido de trailer cinematográfico (1 min): abertura lenta e escura, subida, virada com nome em 3D atrás do DJ, mais galera, rampas de velocidade; sem cenas repetidas e sem DJ distraído.
+- 2026-12-21 (festa-2112-1841): não usar faixas pretas de cinema (nem em trailer): tela cheia. Neste vídeo, o cliente não quer a pessoa de cabelo cacheado com cordão de cruz.
