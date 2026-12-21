@@ -6,8 +6,8 @@
 //   festaLogo  (LogoEvento): a logo original (logo.jpg) em mix-blend screen, sem redesenhar. Stinger 4-6 e assinatura 120-128.
 // Grade: 135 BPM a 30 fps, quadro da batida b = round(b x 13,3333). Tudo é calculado pela batida GLOBAL
 // (b = (cena.de + frame/fps) x 135/60), então a janela da cena pode ser maior que o trecho útil.
-// O vídeo base (video.mp4) não tem zoom: o zoom de cada corte (cortes.json) e o pulso de batida do plano são aplicados por
-// cima pela PulsoBatida. Peças que precisam casar com a imagem (coroa na cabeça, recorte do DJ) refazem essa mesma conta.
+// O vídeo base (video.mp4) não tem zoom: o zoom de cada corte e o pulso de batida são da festaBase (pecas-base.tsx). A coroa
+// na cabeça e o recorte do DJ usam o enquadramento exportado por ela (enquadramento/paraTela), então casam com a imagem.
 import React, {useMemo} from 'react';
 import {AbsoluteFill, Img, OffthreadVideo, Sequence, interpolate, random, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {ThreeCanvas} from '@remotion/three';
@@ -17,7 +17,7 @@ import {TextGeometry} from 'three/examples/jsm/geometries/TextGeometry.js';
 import type {CenaPeca, Pecas} from '../../pecas/peca';
 import {AmbienteEstudio, comRugosidade} from '../../pecas/tres/Realismo';
 import fonteJson from '../../../public/fontes/montserrat-black.typeface.json';
-import cortesJson from './cortes.json';
+import {enquadramento, paraTela} from './pecas-base';
 
 // ── Grade e tempo ────────────────────────────────────────────────────────────────────────────────────────────────
 const PASTA = 'projetos/festa-2112-0122';
@@ -54,38 +54,14 @@ const varreduraCompasso = (gq: number, dur = 14) => {
 	return f >= 0 && f < dur ? f / dur : null;
 };
 
-// ── Zoom e pulso do vídeo base (mesma conta da PulsoBatida, pelo cortes.json e pelo plano) ──────────────────────────
-type Zoom = {tipo: string; z0?: number; z1?: number; em?: number; z?: number[]};
-type Corte = {q0: number; q1: number; batida: number; foco: number[]; zoom: Zoom};
-const CORTES = (cortesJson as unknown as {cortes: Corte[]}).cortes;
-const corteEm = (gq: number) => CORTES.find((c) => gq >= c.q0 && gq < c.q1);
-const zoomDoCorte = (c: Corte, gq: number) => {
-	const z = c.zoom;
-	const p = (gq - c.q0) / Math.max(1, c.q1 - c.q0);
-	if (z.tipo === 'punch') return (gq - c.q0) / 30 >= (z.em ?? 0) ? (z.z1 ?? 1) : (z.z0 ?? 1);
-	if (z.tipo === 'degraus' && z.z?.length) return z.z[Math.min(z.z.length - 1, Math.floor(p * z.z.length))];
-	return (z.z0 ?? 1) + ((z.z1 ?? z.z0 ?? 1) - (z.z0 ?? 1)) * p;
+// ── Enquadramento do vídeo base: o mesmo da festaBase (pecas-base.tsx), para a coroa e o recorte casarem com a imagem ──
+// translate(tx, ty) scale(s) com origem no centro, em px da tela.
+const transformBase = (gq: number, W: number, H: number) => {
+	const e = enquadramento(gq, W, H);
+	return `translate(${e.tx.toFixed(2)}px, ${e.ty.toFixed(2)}px) scale(${e.s.toFixed(4)})`;
 };
-// Pulso de escala do plano: +2,5% por batida (+5% no downbeat) decaindo em 5 quadros; desligado nos breaks (36-40, 48-52),
-// metade na assinatura (120-128).
-const pulsoBase = (gq: number) => {
-	const {lb, f} = ultimaBatida(gq);
-	if ((lb >= 36 && lb < 40) || (lb >= 48 && lb < 52)) return 1;
-	let a = lb % 4 === 0 ? 0.05 : 0.025;
-	if (lb >= 120) a /= 2;
-	return 1 + a * Math.max(0, 1 - f / 5);
-};
-// Escala total e foco (0..1) da imagem base num quadro global.
-export const camBase = (gq: number) => {
-	const c = corteEm(gq);
-	if (!c) return {s: 1, fx: 0.5, fy: 0.5};
-	return {s: zoomDoCorte(c, gq) * pulsoBase(gq), fx: c.foco[0], fy: c.foco[1]};
-};
-// Ponto da imagem crua (0..1) para a tela (0..1), com o zoom pelo foco.
-const naTela = (gq: number, x: number, y: number) => {
-	const {s, fx, fy} = camBase(gq);
-	return {x: fx + (x - fx) * s, y: fy + (y - fy) * s, s};
-};
+// Cor da festaBase fora das transições (contraste 1,06 e saturação 1,12): o recorte do DJ precisa da mesma.
+const COR_BASE = 'contrast(1.06) saturate(1.12)';
 
 // ── Mundo 3D: câmera fixa (fov 30 em z 20); conversão tela (0..1) -> mundo no plano z = 0 ────────────────────────────
 const CAM_Z = 20;
@@ -501,9 +477,8 @@ const NomeAllves3D: React.FC<{cena: CenaPeca}> = ({cena}) => {
 		const lay = plano23 ? ATRAS.plano23 : ATRAS.plano20;
 		const larg = (lay.dir - lay.esq) * m.L;
 		const borda = m.x(lay.dir + 0.01); // letras só aparecem à esquerda da borda da cabeça (saem de trás dele)
-		const cam = camBase(gq);
-		const transform = `scale(${cam.s})`;
-		const origem = `${cam.fx * 100}% ${cam.fy * 100}%`;
+		const transform = transformBase(gq, width, height);
+		const origem = '50% 50%';
 		const v = varreduraCompasso(gq);
 		// saída: varredura de luz da esquerda para a direita de 25,25 a 26; cada letra some quando a luz passa
 		const fSai = (gq - qb(25.25)) / (qb(26) - qb(25.25));
@@ -524,8 +499,8 @@ const NomeAllves3D: React.FC<{cena: CenaPeca}> = ({cena}) => {
 		const de = q20 - g0;
 		return (
 			<AbsoluteFill>
-				{dados.fundo !== false && (
-					<AbsoluteFill style={{transform, transformOrigin: origem}}>
+				{dados.fundo === true && (
+					<AbsoluteFill style={{transform, transformOrigin: origem, filter: COR_BASE}}>
 						<OffthreadVideo
 							src={staticFile(`${PASTA}/video.mp4`)}
 							trimBefore={g0}
@@ -547,7 +522,7 @@ const NomeAllves3D: React.FC<{cena: CenaPeca}> = ({cena}) => {
 						brilhoInt={saiX !== null ? 1.6 : 0.9}
 					/>
 				</Tela>
-				<AbsoluteFill style={{transform, transformOrigin: origem}}>
+				<AbsoluteFill style={{transform, transformOrigin: origem, filter: COR_BASE}}>
 					<Sequence from={de} layout="none">
 						<OffthreadVideo
 							src={staticFile(`${PASTA}/recorte-nome.webm`)}
@@ -730,11 +705,12 @@ const Coroa3D: React.FC<{cena: CenaPeca}> = ({cena}) => {
 	// (2) batidas 15,5-16: cai em 4 quadros, quica uma vez e pousa na cabeça do DJ (no quadro congelado)
 	if (gq >= qb(15.5) && gq < qb(16)) {
 		const f = gq - qb(15.5); // 0..5
-		const alvo = naTela(gq, CABECA.x, CABECA.yBase);
+		// os 2 últimos quadros (211-212) são pretos na festaTransicoes: a coroa cai em 207-208, encosta na 209, quica na 210
+		if (f >= 4) return null;
+		const pt = paraTela(CABECA.x, CABECA.yBase, gq, width, height);
+		const alvo = {x: pt.x / width, y: pt.y / height, s: enquadramento(gq, width, height).s};
 		const s = escPara(CABECA.larg * alvo.s);
-		let dy = 0; // em fração da altura da tela
-		if (f < 3) dy = -0.16 * (1 - easeIn((f + 1) / 3)); // 0: alto, 2,9: encosta
-		else if (f < 4) dy = -0.012; // quique
+		const dy = [-0.15, -0.06, 0, -0.007][f]; // em fração da altura da tela
 		const cy = alvo.y + dy;
 		const toque = f >= 2 ? f - 2 : -1;
 		const sp = 0.6 * decai(toque, 4);
@@ -742,7 +718,7 @@ const Coroa3D: React.FC<{cena: CenaPeca}> = ({cena}) => {
 			<AbsoluteFill>
 				<Tela>
 					<LuzesNome varreX={toque >= 0 ? -1 + toque * 0.8 : null} clarao={sp} />
-					<group position={[m.x(alvo.x), m.y(cy), 0]} rotation={[0.3, -0.12 + (f < 3 ? (3 - f) * 0.25 : 0), f < 3 ? (3 - f) * 0.05 : 0]} scale={s}>
+					<group position={[m.x(alvo.x), m.y(cy), 0]} rotation={[0.3, -0.12 + (f < 2 ? (2 - f) * 0.3 : 0), f < 2 ? (2 - f) * 0.06 : 0]} scale={s}>
 						<Coroa brilho={sp} />
 					</group>
 				</Tela>
@@ -750,7 +726,7 @@ const Coroa3D: React.FC<{cena: CenaPeca}> = ({cena}) => {
 				{toque >= 0 &&
 					Array.from({length: 6}, (_, i) => {
 						const a = (i / 6) * Math.PI * 2 + 0.4;
-						const d = (14 + toque * 34) * (0.8 + random(`fc${i}`) * 0.5);
+						const d = (34 + toque * 70) * (0.8 + random(`fc${i}`) * 0.5);
 						return (
 							<Estrela
 								key={i}

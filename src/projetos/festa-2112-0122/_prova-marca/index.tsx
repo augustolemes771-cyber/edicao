@@ -1,7 +1,8 @@
 // TEMPORÁRIO (prova das peças de marca; apagar depois). Base com o zoom do corte + as três peças nas janelas.
 import React from 'react';
 import {AbsoluteFill, Composition, OffthreadVideo, Sequence, registerRoot, staticFile, useCurrentFrame} from 'remotion';
-import {pecas, camBase} from '../pecas-marca';
+import {pecas} from '../pecas-marca';
+import {enquadramento} from '../pecas-base';
 import type {CenaPeca} from '../../../pecas/peca';
 
 const q = (b: number) => Math.round((b * 40) / 3);
@@ -12,9 +13,9 @@ const JANELAS: [string, number, number][] = [
 ];
 const Base: React.FC = () => {
 	const f = useCurrentFrame();
-	const c = camBase(f);
+	const c = enquadramento(f);
 	return (
-		<AbsoluteFill style={{transform: `scale(${c.s})`, transformOrigin: `${c.fx * 100}% ${c.fy * 100}%`}}>
+		<AbsoluteFill style={{transform: `translate(${c.tx}px, ${c.ty}px) scale(${c.s})`, filter: 'contrast(1.06) saturate(1.12)'}}>
 			<OffthreadVideo src={staticFile('projetos/festa-2112-0122/prova.mp4')} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
 		</AbsoluteFill>
 	);
