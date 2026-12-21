@@ -341,10 +341,10 @@ def montar():
     put(musica, 32, fade(faixa('C', 54.14, 32, 32, 64, -12.5), 96, 2400))
     put(musica, 32, fade(bloco('galera', 32, 64, -29), 960, 2400))
     put(sfx, 32, impacto(1.1, com_palma=True)); put(sfx, 32, sub_drop() * .5)
-    # meio alternando: BAGUNCEIRA (64-80) e volta DE NOVIN (80-96)
+    # meio alternando: refrão de PUXA O LANÇA (64-80) e volta DE NOVIN (80-96). BAGUNCEIRA só na despedida.
     troca(faixa('C', 54.14, 32, 63, 64, -14), 64)
-    put(musica, 64, fade(faixa('A', 74.0, 64, 64, 80, -12.5), 96, 1200))
-    troca(faixa('A', 74.0, 64, 79, 80, -14), 80)
+    put(musica, 64, fade(faixa('B', 46.94, 64, 64, 80, -12.5), 96, 1200))
+    troca(faixa('B', 46.94, 64, 79, 80, -14), 80)
     put(musica, 80, fade(faixa('C', 75.8, 80, 80, 96, -12.5), 96, 2400))
     put(musica, 64, fade(bloco('galera', 64, 96, -28), 960, 2400))
     put(sfx, 95, whoosh(1.0) * .5)
@@ -357,7 +357,7 @@ def montar():
     put(musica, 96, fade(x))
     put(sfx, 100, riser(3.5, 300, 7000) * .45)
     put(sfx, 102, rufo(102, [(102, .25), (103, .125)], 103.5) * .45)
-    # final: o drop principal de BAGUNCEIRA
+    # despedida: o drop principal de BAGUNCEIRA
     put(musica, 104, fade(faixa('A', 43.32, 104, 104, 132, -12.5), 96, 4800))
     put(musica, 104, fade(bloco('galera', 104, 132, -29), 960, 4800))
     put(sfx, 104, impacto(1.15, com_palma=True)); put(sfx, 104, sub_drop() * .55)
