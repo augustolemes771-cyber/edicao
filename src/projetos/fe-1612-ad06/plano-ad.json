@@ -6,7 +6,8 @@
   "Gravação em 1 arquivo: as 4 queixas seguidas (0-31 s) e depois as 4 respostas (31-62 s); 'Eu tô sem energia, sem ânimo pra nada' gravado 2x (5,28 e 10,58 s do original): fica a última (10,58 s)",
   "Transcrição do bruto novo = gancho com as palavras FALADAS + corpo do Whisper do original deslocado, tempos por alinhamento forçado MMS_FA (out/fe-1612-ad05-alinhar.py); 'Vitamina B6' do par 4 com score ~0 conferida pela energia (voz 20,25-21,5 s = alinhado 20,26/21,08)",
   "Legenda segue a fala: 'O meu cabelo e as minhas unhas estão tão fraquinhos, estão quebrando por qualquer coisa', 'por esse link aqui embaixo', 'esse carrinho aqui embaixo, porque você deu sorte'",
-  "manter [32.8,32.98] 'Sai', [49.03,49.18] 'se', [57.76,57.95] 'Porque', [73.8,74.23] 'juntas. Só': /s/ e oclusiva de início/fim de palavra (razão >4,5 kHz e banda da voz medidas nas bordas) que o corte de pausa comia"
+  "manter [32.8,32.98] 'Sai', [49.03,49.18] 'se', [57.76,57.95] 'Porque', [73.8,74.23] 'juntas. Só': /s/ e oclusiva de início/fim de palavra (razão >4,5 kHz e banda da voz medidas nas bordas) que o corte de pausa comia",
+  "rosto.json: no gancho (0-21,63 s) queixo = 1420 (original em rosto-orig.json): a legenda a ~1260 passava por cima da cabeça de quem pergunta (inclinada e mais baixa, à direita); agora fica a ~1500, abaixo dos dois rostos"
  ],
  "_pendenciasUsuario": [],
  "split": [],
