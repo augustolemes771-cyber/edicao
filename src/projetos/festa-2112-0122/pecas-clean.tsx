@@ -271,15 +271,17 @@ medir(1053, [[1, 0], [2, 0], [2, 0], [3, 0], [3, 0], [4, 0], [5, 0], [7, -1], [6
 // que o RVM também pegou); contorno = contorno branco fino.
 const N_REC = 20;
 const JANELAS_REC = [213, 267, 533, 693, 827, 1200, 1333, 1547];
-type Salto = {j0: number; ini: number; contorno: boolean; x0: number; x1: number; ancoraY: number};
+type Salto = {j0: number; ini: number; contorno: boolean; clip: [number, number][]; ancoraY: number};
+const RET = (x0: number, x1: number): [number, number][] => [[x0, 0], [x1, 0], [x1, 1], [x0, 1]];
 const SALTOS: Salto[] = [
-	{j0: 267, ini: 267, contorno: false, x0: 0, x1: 0.92, ancoraY: 0.7},
-	{j0: 533, ini: 533, contorno: true, x0: 0.12, x1: 1, ancoraY: 0.7},
-	{j0: 693, ini: 693, contorno: true, x0: 0, x1: 1, ancoraY: 0.7},
-	{j0: 827, ini: 834, contorno: false, x0: 0, x1: 1, ancoraY: 0.72},
-	{j0: 1200, ini: 1202, contorno: false, x0: 0.31, x1: 1, ancoraY: 0.72},
-	{j0: 1333, ini: 1334, contorno: false, x0: 0, x1: 1, ancoraY: 0.72},
-	{j0: 1547, ini: 1548, contorno: false, x0: 0, x1: 0.78, ancoraY: 0.72},
+	{j0: 267, ini: 267, contorno: false, clip: RET(0, 0.92), ancoraY: 0.7},
+	// b40: o vizinho da esquerda segura um copo na altura do peito (x < 0,33, y > 0,4); o braço erguido do DJ fica em cima
+	{j0: 533, ini: 533, contorno: false, clip: [[0.22, 0], [1, 0], [1, 1], [0.34, 1], [0.34, 0.4], [0.22, 0.4]], ancoraY: 0.7},
+	{j0: 693, ini: 693, contorno: true, clip: RET(0, 1), ancoraY: 0.7},
+	{j0: 827, ini: 834, contorno: false, clip: RET(0, 1), ancoraY: 0.72},
+	{j0: 1200, ini: 1202, contorno: false, clip: RET(0.31, 1), ancoraY: 0.72},
+	{j0: 1333, ini: 1334, contorno: true, clip: RET(0, 1), ancoraY: 0.72},
+	{j0: 1547, ini: 1548, contorno: false, clip: RET(0, 0.8), ancoraY: 0.72},
 ];
 /** Quanto o DJ está "para a frente" (0-1) no quadro relativo f de um salto com d quadros: sobe em 3, segura, volta em 7. */
 const saltoP = (f: number, d: number) => {
@@ -384,7 +386,7 @@ const RecorteDJ: React.FC<{
 }> = ({src, idx, de, escala, ox, oy, opacidade, clip, filtro}) => (
 	<AbsoluteFill style={{transform: `scale(${escala.toFixed(4)})`, transformOrigin: `${(ox * 100).toFixed(1)}% ${(oy * 100).toFixed(1)}%`, opacity: opacidade, filter: filtro}}>
 		<Sequence from={de} durationInFrames={N_REC} layout="none">
-			<OffthreadVideo src={src} transparent muted trimBefore={idx * N_REC} style={{...ESTILO_VIDEO, position: 'absolute', inset: 0, clipPath: clip, filter: COR}} />
+			<OffthreadVideo src={src} transparent muted trimBefore={idx * N_REC} style={{...ESTILO_VIDEO, position: 'absolute', inset: 0, clipPath: clip, filter: `url(#alfa-dj) ${COR}`}} />
 		</Sequence>
 	</AbsoluteFill>
 );
@@ -524,8 +526,8 @@ const Base: React.FC<{cena: CenaPeca}> = ({cena}) => {
 			const {s, P, forca, f, d, idx} = sa;
 			const rec = staticFile(`${PASTA}/recorte-dj.webm`);
 			const de = s.j0 - inicio;
-			const clip = `inset(0 ${((1 - s.x1) * 100).toFixed(1)}% 0 ${(s.x0 * 100).toFixed(1)}%)`;
-			const e = 0.11 * forca; // quanto o DJ cresce
+			const clip = `polygon(${s.clip.map(([x, y]) => `${(x * 100).toFixed(1)}% ${(y * 100).toFixed(1)}%`).join(', ')})`;
+			const e = 0.075 * forca; // quanto o DJ cresce
 			const ox = c.foco[0];
 			const contorno = s.contorno ? lim(Math.min((f + 1) / 2, (d - 1 - f) / 4)) : 0;
 			const rastro = (k: number) => saltoP(f - k, d);
@@ -535,6 +537,14 @@ const Base: React.FC<{cena: CenaPeca}> = ({cena}) => {
 					<AbsoluteFill style={{transform: `scale(${(1 - 0.035 * P).toFixed(4)})`, transformOrigin: '50% 50%', filter: `brightness(${(1 - 0.5 * P).toFixed(3)}) blur(${(7 * P).toFixed(2)}px)`}}>
 						{live('v')}
 					</AbsoluteFill>
+					<svg width={0} height={0} style={{position: 'absolute'}}>
+						{/* tira a fumaça e as franjas semitransparentes do RVM (alfa < ~0,3 some) */}
+						<filter id="alfa-dj" colorInterpolationFilters="sRGB">
+							<feComponentTransfer>
+								<feFuncA type="table" tableValues="0 0 0.15 0.7 1 1" />
+							</feComponentTransfer>
+						</filter>
+					</svg>
 					{/* rastro curto: duas cópias atrasadas e apagadas, só enquanto ele se move */}
 					{[2, 1].map((k) => {
 						const pk = rastro(k);
@@ -556,9 +566,9 @@ const Base: React.FC<{cena: CenaPeca}> = ({cena}) => {
 						<svg width={0} height={0} style={{position: 'absolute'}}>
 							<filter id={`${id}-ct`} x="-5%" y="-5%" width="110%" height="110%" colorInterpolationFilters="sRGB">
 								<feComponentTransfer in="SourceAlpha" result="a">
-									<feFuncA type="discrete" tableValues="0 0 1 1" />
+									<feFuncA type="discrete" tableValues="0 0 0 1 1" />
 								</feComponentTransfer>
-								<feMorphology in="a" operator="dilate" radius={4} result="d" />
+								<feMorphology in="a" operator="dilate" radius={3} result="d" />
 								<feFlood floodColor="#FFFFFF" floodOpacity={contorno * 0.95} />
 								<feComposite in2="d" operator="in" result="o" />
 								<feMerge>
