@@ -7,7 +7,8 @@
   "seção do roteiro: a ficha casou v.md [352] (cabelo/imunidade), mas a fala é a copy do 'AD 06 - Complexo B - Revita' do bloco da Vanessa 17/12 em fe.md (mãos dormentes, pé formigando, queimação, cansada/preguiça; B12, B1, B6, B9). Usada a seção da fala. O EDITOR dessa seção pede B-roll 'sem tela dividida' só se ela não tiver o produto: ela mostra o pote, sem B-roll.",
   "gancho montado com duplas-lado (bruto novo = gancho 23,1 s + corpo do original 72,13-153,93 s); transcrição = duplas-gancho.json + Whisper do original a partir de 'O problema' (Whisper pôs em 71,90, a voz começa em 74,33) deslocado -49,03 s, realinhado palavra a palavra por MMS_FA (out/v1712-ad05-alinhar.py)",
   "a criadora falou 'Sairia caríssimo', 'eu ainda ia virar', 'pesquisei muito', 'qualquer um que vem por aí, usa, usa e usa', 'Eu comprei, eu paguei', 'Dá pra você levar', 'já dá um jeito de deixar a rotina garantida aí', 'ó, você deu sorte, viu?', 'disponíveis', 'Então, clica aqui logo, ó, já garante o seu': legenda segue a fala (regra de 16/12); 'usa, usa e usa' é a repetição da copy ('usa, usa'), mantida",
-  "_musica: o roteiro não pede música; nome padrão dos ADs da Vanessa só para o nome do arquivo; nenhuma música entra no vídeo (regra 13)"
+  "_musica: o roteiro não pede música; nome padrão dos ADs da Vanessa só para o nome do arquivo; nenhuma música entra no vídeo (regra 13)",
+  "manter nas bordas de corte com voz ou /s/ medidos (blocos de 10 ms, 150-1500 Hz e >4,5 kHz): 25,2 'O' de 'O problema', 34,2 fim de 'ambulante', 54,6 fim de 'facilidade', 72,8 /s/ de 'Só', 79,4 fim de 'promoção', 82,0 /s/ final de 'potes', 92,7 /s/ de 'se (o link)', 96,6 /s/ de 'Significa'"
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
@@ -16,6 +17,38 @@
   [
    0,
    23.25
+  ],
+  [
+   25.18,
+   25.32
+  ],
+  [
+   34.18,
+   34.3
+  ],
+  [
+   54.58,
+   54.78
+  ],
+  [
+   72.78,
+   72.92
+  ],
+  [
+   79.42,
+   79.5
+  ],
+  [
+   82.0,
+   82.12
+  ],
+  [
+   92.65,
+   92.8
+  ],
+  [
+   96.57,
+   96.67
   ]
  ],
  "semRegravacao": true,

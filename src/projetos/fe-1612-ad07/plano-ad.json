@@ -5,7 +5,8 @@
   "Gravação em 1 arquivo: as 4 queixas seguidas (0-22 s) e depois as 4 respostas (23-46 s); o duplas-lado intercala na ordem da copy. As duas personagens estão com camiseta cinza (o roteiro pedia roupas diferentes; é da gravação, não dá para corrigir na edição)",
   "Transcrição do bruto novo = gancho com as palavras FALADAS + corpo do Whisper do original deslocado, tempos por alinhamento forçado MMS_FA (out/fe-1612-ad05-alinhar.py); 'Vitamina B3' do par 4 com score baixo conferida pela energia (voz 18,2-19,25 s = alinhado 18,22/18,92); 'metilcobalamin' do Whisper -> 'metilcobalamina'",
   "Legenda segue a fala: 'O meu cabelo e as minhas unhas estão tão fracos, estão quebrando', 'O que além de sair caríssimo', 'Só que, ó, toma cuidado pra você não cometer o mesmo erro', 'Mas, ó, corre porque elas não costumam durar muito não' (o 'Então corre' da copy foi dito assim)",
-  "manter [67.4,67.56] 'Revita', [73.75,73.9] 'Só', [88.38,88.5] fim de 'meses', [94.36,94.5] 'significa', [97.3,97.42] fim de 'estoque': ataque/sibilante medidos nas bordas (banda da voz e >4,5 kHz) que o corte de pausa comia"
+  "manter [67.4,67.56] 'Revita', [73.75,73.9] 'Só', [88.38,88.5] fim de 'meses', [94.36,94.5] 'significa', [97.3,97.42] fim de 'estoque': ataque/sibilante medidos nas bordas (banda da voz e >4,5 kHz) que o corte de pausa comia",
+  "rosto.json: no gancho (0-19,39 s) queixo = 1420 (original em rosto-orig.json): a legenda a 1260-1380 passava pelo queixo de quem pergunta (inclinada e mais baixa, à direita); agora fica a ~1500, abaixo dos dois rostos"
  ],
  "_pendenciasUsuario": [],
  "split": [],
