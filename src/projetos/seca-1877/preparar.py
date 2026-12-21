@@ -11,7 +11,7 @@ ff('-i', M/'narracao.mp3', '-ar', SR, '-ac', 1, M/'n.wav')
 with wave.open(str(M/'n.wav')) as w: x = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32)/32768
 orig = P/'transcricao-original.json'
 pal = json.loads(orig.read_text(encoding='utf-8'))
-CAP = {'Mil', 'Fortaleza', 'Só', 'E'}  # começo de capítulo: respiro um pouco maior
+CAP = {'Mil', 'Fortaleza', 'Só', 'Segue'}
 saida = []; novo = []; pos = 0.0; fonte = 0.0
 for i, p in enumerate(pal):
     novo.append({**p, 'startMs': round((p['startMs']/1000 - fonte + pos)*1000), 'endMs': round((p['endMs']/1000 - fonte + pos)*1000)})
@@ -28,7 +28,7 @@ for t in saida: t = t;
 partes = []
 for t in saida:
     t = t.copy(); t[:f] *= np.linspace(0,1,f); t[-f:] *= np.linspace(1,0,f); partes.append(t)
-FIM = novo[-1]['endMs']/1000 + 2.0
+FIM = novo[-1]['endMs']/1000 + 0.35
 y = np.concatenate(partes); y = np.concatenate([y, np.zeros(max(0, int(FIM*SR)-len(y)), np.float32)])[:int(FIM*SR)]
 with wave.open(str(M/'n.wav'), 'wb') as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(y,-1,1)*32767).astype(np.int16).tobytes())
 (P/'transcricao.json').write_text(json.dumps(novo, ensure_ascii=False, indent=1), encoding='utf-8')
