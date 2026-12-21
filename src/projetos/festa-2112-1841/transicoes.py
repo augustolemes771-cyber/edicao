@@ -113,10 +113,10 @@ def dj_fica(a, b, u, alfa_a):
 
 # plano que ENTRA -> (tipo, meia duração em quadros, parâmetros)
 ESPECIAIS = {
-    1: ('iris', 9, (0.50, 0.80, 0.30)), 44: ('iris', 6, (0.50, 0.62, 0.16)), 52: ('iris', 4, (0.50, 0.60, 0.16)),
-    5: ('iris', 7, (0.18, 0.49, 0.18)), 9: ('iris', 4, (0.30, 0.42, 0.20)),
-    3: ('fumaca', 7, ()), 8: ('fumaca', 7, ()), 31: ('fumaca', 4, ()), 40: ('fumaca', 8, ()),
-    6: ('dj_chega', 8, ()), 25: ('dj_chega', 4, ()), 36: ('dj_chega', 8, ()), 55: ('dj_chega', 8, ()), 20: ('dj_chega', 5, ()),
-    18: ('dj_fica', 4, ()), 21: ('dj_fica', 6, ()), 29: ('dj_fica', 6, ()), 37: ('dj_fica', 6, ()), 56: ('dj_fica', 8, ()),
+    1: ('iris', 9, (0.50, 0.80, 0.30)), 53: ('iris', 6, (0.50, 0.62, 0.16)), 61: ('iris', 4, (0.50, 0.60, 0.16)),
+    5: ('iris', 7, (0.18, 0.49, 0.18)), 
+    3: ('fumaca', 7, ()), 8: ('fumaca', 7, ()), 40: ('fumaca', 4, ()), 49: ('fumaca', 8, ()),
+    6: ('dj_chega', 8, ()), 34: ('dj_chega', 4, ()), 45: ('dj_chega', 8, ()), 64: ('dj_chega', 8, ()), 29: ('dj_chega', 5, ()),
+    27: ('dj_fica', 4, ()), 30: ('dj_fica', 6, ()), 38: ('dj_fica', 6, ()), 46: ('dj_fica', 6, ()), 65: ('dj_fica', 8, ()),
 }
 FUNCOES = {'iris': iris, 'fumaca': fumaca, 'dj_chega': dj_chega, 'dj_fica': dj_fica}

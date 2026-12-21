@@ -39,14 +39,23 @@ PLANO = [
     s(2, '1944', 64.1, 1.0, 'cine'),
     s(4, '1953', 11.7, 0.45, 'estourado', 0.45, 0.3),
     s(4, '1937', 8.6, 0.4, 'cine', 0.35, 0.35),
-    # ── subida (24-32): cortes cada vez mais curtos e vácuo ──
-    s(2, '1938', 5.0, (0.6, 1.8), 'drop', 0.5, 0.55),
-    s(1, '1954', 6.2, 1.0, 'estourado'),
-    s(1, '1943', 45.2, 1.0, 'escuro'),
-    s(1, '1939', 13.4, 1.0, 'drop', 0.5, 0.6),
-    s(1, '1937', 5.4, 1.0, 'drop', 0.4, 0.3),
-    s(0.5, '1944', 72.2, 1.0, 'drop'),
-    s(0.5, '1950', 19.1, 1.0, 'escuro'),
+    # ── subida (24-32): uma cena por batida da caixa (1, depois meia, depois um quarto de batida) e vácuo ──
+    s(1, '1938', 5.0, 1.5, 'drop', 0.5, 0.55),
+    s(1, '1950', 13.0, 1.5, 'drop'),
+    s(0.5, '1954', 6.2, 1.0, 'estourado'),
+    s(0.5, '1959', 24.0, 1.0, 'escuro'),
+    s(0.5, '1943', 45.2, 1.0, 'escuro'),
+    s(0.5, '1956', 18.0, 1.0, 'drop'),
+    s(0.5, '1939', 13.4, 1.0, 'drop', 0.5, 0.6),
+    s(0.5, '1948', 3.0, 1.0, 'drop'),
+    s(0.25, '1937', 5.4, 1.0, 'drop', 0.4, 0.3),
+    s(0.25, '1944', 72.2, 1.0, 'drop'),
+    s(0.25, '1956', 10.0, 1.0, 'escuro'),
+    s(0.25, '1943', 33.0, 1.0, 'escuro'),
+    s(0.25, '1950', 19.1, 1.0, 'escuro'),
+    s(0.25, '1959', 40.0, 1.0, 'escuro'),
+    s(0.25, '1950', 2.5, 1.0, 'escuro'),
+    s(0.25, '1956', 36.0, 1.0, 'escuro'),
     s(1, '1953', 17.8, (0.3, 0.05), 'estourado', 0.4, 0.3),
     # ── virada 1 (32-64) ──
     dict(s(8, '1940', 0.25, 1.0, 'escuro', 0.45, 0.3), nome='atras'),          # nome 3D atrás dele
@@ -179,6 +188,9 @@ def emendas():
             tipo, d = ('zin', (0, 0)) if calmo or i % 2 else ('pan', ((-1) ** (i // 2), 0))
         out.append({'tipo': tipo, 'd': d, 'h': h, 'forca': 0.45 if calmo else 1.0, 'seco': batida in (32, 104)})
     # abertura: a primeira cena vem se aproximando da mesa; a emenda continua a aproximação
+    for i in range(1, len(PLANO)):                      # virada da caixa: corte seco na batida com soco de zoom
+        if 24 < mt[i]['batida'] < 32:
+            out[i] = {'tipo': 'zout', 'd': (0, 0), 'h': 2, 'forca': 0.55, 'seco': True, 'so_entrada': True}
     for i, (nome, h, par) in tz.ESPECIAIS.items():      # transições com o DJ e o cenário
         n = min(mt[i - 1]['q1'] - mt[i - 1]['q0'], mt[i]['q1'] - mt[i]['q0'])
         out[i] = {'tipo': 'esp', 'nome': nome, 'par': par, 'h': max(3, min(h, n // 2 - 1)), 'forca': 0, 'd': (0, 0), 'seco': False}
@@ -199,7 +211,7 @@ def transforma(k, n, ent, sai):
             esc *= 1 - 0.20 * f
         elif ent['tipo'] == 'zout':
             esc *= 1 + 0.32 * f
-    if sai:                                  # acelera para fora, já puxando antes do corte
+    if sai and not sai.get('so_entrada'):    # acelera para fora, já puxando antes do corte
         dur = min(14, n - 1) + sai['h']
         r = np.clip((k - (n + sai['h'] - dur)) / dur, 0, 1) ** 3
         f = sai['forca'] * r
@@ -369,6 +381,8 @@ def quadros():
             if rec_out is not None and k >= n - hs:
                 alfa = mover(rec_out(f), tr, ant)
             antes = tr
+            if ent and ent.get('so_entrada') and k < 2:      # piscada de luz em cada batida
+                r = cv2.convertScaleAbs(r, alpha=(1.45, 1.18)[k], beta=(18, 6)[k])
             if k >= n - hs:
                 nova.append((r, alfa))           # fim deste plano + alça: espera a mistura com o próximo
             elif k < he:                         # mistura com o plano anterior (cauda = [-he .. he) em torno do corte)
