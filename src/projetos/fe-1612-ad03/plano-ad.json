@@ -9,7 +9,13 @@
   "Roupa: gancho de camiseta branca (roupa normal, trazendo a dúvida) e jaleco branco a partir de ~15 s ('Como especialista'), como o roteiro pede.",
   "Copy não gravada / trocada (pequena; legenda segue a fala): 2º 'Bom,' não gravado; 'tome cuidado, ele é perigoso' gravado como 'gente, toma cuidado, tá? Porque ela é perigosa'.",
   "piii: tom de 1 kHz (piii.wav 0,9 s) cobrindo 'perigosa' inteira pela energia (oclusão do /p/ 8,24-8,32, ataque 8,34, /s/ 8,72-8,76, fim 8,83; mudo 8,27-8,86 s do bruto); volume 1,0 (ad01/ad02 da mesma criadora: bipe 1,5-2,5 dB acima da fala).",
-  "Bordas de corte medidas (out/fe-1612-ad03-buracos.py: voz 150-4000 Hz, agudo >4,5 kHz, grave 80-400 Hz, blocos de 10 ms): manter no /s/ final de 'nervos' (35,97-36,00), no /s/ inicial de 'Só' (49,00-49,22, o corte comia o /s/ inteiro) e no /s/ de 'complexo' + /b/ pré-vozeado de 'B' (108,50-108,70); as demais bordas são silêncio/respiração."
+  "Bordas de corte medidas (out/fe-1612-ad03-buracos.py: voz 150-4000 Hz, agudo >4,5 kHz, grave 80-400 Hz, blocos de 10 ms): manter no /s/ final de 'nervos' (35,97-36,00), no /s/ inicial de 'Só' (49,00-49,22, o corte comia o /s/ inteiro) e no /s/ de 'complexo' + /b/ pré-vozeado de 'B' (108,50-108,70); as demais bordas são silêncio/respiração.",
+  "PORTÃO REPROVA frase-repetida 'vou te explicar agora' (8 s e 17 s do final) = ALARME FALSO: são duas frases DIFERENTES da copy ('Fica comigo que eu vou te explicar o que você precisa saber antes de começar a usar' e 'e eu vou te explicar o porquê de uma forma bem direta'); a criadora acrescentou 'agora' nas duas. whisper-janela no bruto: 9,0-13,0 s 'Fica comigo que eu vou te explicar agora o que você precisa saber antes de você...' e 20,7-24,3 s 'E eu vou te explicar agora o porquê que isso acontece de uma forma bem direta.' Cada ocorrência segue para o seu complemento; não há tomada errada. Cortar 'agora' seria corte no meio da frase (regra 3). Laudo não alterado; precisa do verificador para aceito_por_principal.",
+  "Portão (aviso inicio 0,00 s): o bruto começa com a voz em 0,05 s (energia -58 dB até 0,04 s, -31 dB em 0,05 s) e o 1º trecho começa em 0,05 s: onset inteiro (a criadora começa a falar no 1º quadro da gravação).",
+  "Portão (aviso audio-video 0,06 s): áudio 0,06 s mais curto que o vídeo no último quadro; tolerância.",
+  "Portão (aviso legenda-relampago 'EU VOU TE' 0,20 s): fala rápida, grupo de 3 palavras do padrão.",
+  "Portão (aviso foto-tampa-rosto, 61 quadros, máx. 20%): ela anda e o rosto vai de um lado a outro do quadro no fim; o pote no canto de cima à esquerda encosta no cabelo/testa (folha 79,8 s), olhos e boca livres, nenhum quadro > 25%. Nenhum canto fica livre o tempo todo (em 78,5 s o rosto está à direita, em 79,8 s à esquerda).",
+  "piii medido no final (7,20-7,70 s): -14,6 dB na banda 150-4000 Hz contra fala de -16,8 dB; rev do final não ouve a palavra."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",

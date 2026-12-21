@@ -55,7 +55,19 @@
    135.9
   ]
  ],
- "_avisos": [],
+ "_avisos": [
+  "Seção [339] AD 04 Rejuvex (casamento 0,78); mesma copy/roteiro de la-1212-ad04 e fe-1212-ad04 (mesma ref e mesmo recorte).",
+  "Tomadas cortadas (fica a última): (1) 'Junto vem a pele firme. Junto vem a pele...' 21,5-24,9 s do bruto (duas tentativas, a 1ª com 'firme' no lugar de 'mole'), fica 'Junto vem a pele mole, sem firmeza' de 25,85 s: cortar [21,3, 25,8]. (2) 'O único problema é que comprar colágeno hidrolisado,' 119,05-121,75 s, recomeçado em 'o único problema é que comprar colágeno, ácido hialurônico...' de 122,35 s: cortar [118,9, 122,3]. As outras 'REPETIÇÃO SUSPEITA' (76,9-83,2 'me ajudou de verdade... Ele me ajudou'; 93,9-99,1 'que ajuda a manter... que ajuda') são frases paralelas da copy, mantidas.",
+  "Transcrição: Whisper adiantado 0,3-1,4 s (o 'A' inicial em 0,43 s, voz só em 1,78 s): alinhamento forçado MMS_FA (out/li-1202-04-alinhar.py, janelas de ~18 s entre pausas; out/li-1202-04-aplicar.py); 'conjunto' (alinhador 0,004) posto em 116,43 s pelo CTC do trecho. Original em transcricao-orig.json, base em transcricao-antes-encaixe.json; nada apagado.",
+  "Grafia: vírgulas nos grupos do CTA (link, estiver, aparecendo, algum, lugar, significa, ainda, restam, algumas, unidades, clicar, abaixo) para os grupos da legenda ficarem com até 12 caracteres e fora da seta (antes 'ESTIVER APARECENDO AQUI' tinha o 'TI' coberto pela seta); quadros do CTA lidos a 2,4 qps: nenhuma letra coberta.",
+  "rosto.json: 15 valores de queixo > 1400 em 129-135 s (mão com o pote tomada por queixo) trocados pela mediana dos vizinhos (rosto-orig.json guardado); a legenda caía a y 1620-1700.",
+  "Tela dividida: só a ilustração de cima do ssstik.io_1796776329279 (crop 400x352 a partir de x 88, sem a tarja e sem a apresentadora; mesmo recorte de la/fe-1212-ad04), sem o áudio dele, de 0 a 12,6 s do bruto = 0-8,5 s do final, saindo junto com o grupo 'POR ISSO' (antes de 'Porque'). Ela aponta pra cima no começo ('A sua pele tá assim?' e 'Os seus olhos ficam caídos assim?'). rostoY 925/olhosY 872 pelo rosto-topo.py: olhos ~300 px abaixo da emenda; o coque encosta na emenda (aviso cabeca-cortada do portão, rosto inteiro visível).",
+  "Headline 'Rosto de m£x£rica velha? Veja isso agora' em 1 linha (= ficha; erros de propósito), arte do la-1212-ad04 (tarja vermelha arredondada, texto branco, formato da captura 2026-12-07 215912), no centro logo abaixo da emenda da tela dividida (y 1012-1086, como a caixa de texto da captura 2026-12-08 211520), só de 0 a 3,0 s do final; sobreposta com alfa depois do render (out/li-1202-04-sobrepor-hl.py sobre out/li-1202-04-final-base.mp4). A legenda fica na emenda (y 960), acima da tarja, sem sobrepor.",
+  "Produto: ela segura e mostra o pote do Rejuvex Ultra de ~78 s do bruto até o fim (folha out/li-1202-04-folha.jpg) -> sem B-roll (regra 4).",
+  "manter nas bordas (medido em out/li-1202-04-bordas.py, blocos de 10 ms): ataque do 'A' (1,78 s), /s/ final de 'células' (54,68-54,85), /f/ de 'foi' (78,72), fim de 'firmeza' (95,75-95,84) e de 'água' (100,45-100,55), /s/ de 'separados' + /ʒ/ de 'Geralmente' (128,80-129,0), /s/ de 'significa' (135,82).",
+  "Música: produto físico (regra 13) -> sem trilha; _musica = 'Espresso - Sabrina Carpenter' (a mesma dos outros ADs da Lívia); só vai no nome do arquivo.",
+  "Portão APROVADO. Avisos: legenda-relampago 'QUE A MINHA' 0,22 s e 'QUE EU VI' 0,24 s (fala rápida, grupos de 3 palavras do montar-ads); copy-faltando 'tchauzinho do' (ela gravou 'O braço flácido cola o pescoço', legenda segue a fala) e 'aqui embaixo' (gravado: CTC/alinhador em 133,1-133,9 s; o Whisper do portão não pegou); audio-buraco curto nas emendas; cabeca-cortada = coque na emenda da tela dividida."
+ ],
  "_pendenciasUsuario": [],
  "rostoY": 925,
  "olhosY": 872
