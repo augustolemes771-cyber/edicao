@@ -1,5 +1,5 @@
 // Trailer do DJ Gabriel Allves (festa-2112-1841).
-//  trailerBase (cheia): vídeo base com pulso na batida, luz (abertura escura, facho de luz, respiro apagado) e faixas de cinema.
+//  trailerBase (cheia): vídeo base com pulso na batida, luz (abertura escura, facho de luz, respiro apagado). Tela cheia, sem faixas pretas.
 //  trailerLogo (sobre): logo do PROJETO C.A (abertura 20-24 e final 128-132).
 // O nome GABRIEL ALLVES (atrás do DJ em 32-40 e a assinatura final) e as transições estão no video.mp4 (montar.py).
 // Tudo pelo quadro global G; batida = G x 135/1800.
@@ -15,16 +15,6 @@ const useG = (cena: CenaPeca) => {
 };
 
 // ── base ─────────────────────────────────────────────────────────────────────────────────────────
-const faixaDe = (b: number) => {
-	// altura de cada faixa de cinema (fração da tela)
-	if (b < 24) return 0.115;
-	if (b < 31.5) return 0.115 + 0.05 * lim((b - 24) / 7.5);
-	if (b < 32) return 0.165;
-	if (b < 96) return 0;
-	if (b < 104) return 0.115 * sai((b - 96) / 1.5) + 0.05 * lim((b - 101) / 3);
-	return 0;
-};
-
 const Base: React.FC<{cena: CenaPeca}> = ({cena}) => {
 	const {G, width, height, ini} = useG(cena);
 	const b = beat(G);
@@ -60,7 +50,6 @@ const Base: React.FC<{cena: CenaPeca}> = ({cena}) => {
 	for (const d of DROPS) clarao = Math.max(clarao, decai(G - qb(d), 9) * 0.95);
 	// vácuo antes das viradas: preto por 3 quadros
 	const preto = DROPS.some((d) => G >= qb(d) - 3 && G < qb(d));
-	const faixa = faixaDe(b) * height;
 	const facho = b >= 32 && !(b >= 96 && b < 104) ? 0.3 : b < 24 ? 0.16 : 0;
 	const lado = Math.sin((b / 4) * Math.PI);
 	const video: React.CSSProperties = {position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover'};
@@ -81,12 +70,6 @@ const Base: React.FC<{cena: CenaPeca}> = ({cena}) => {
 			)}
 			<AbsoluteFill style={{background: `radial-gradient(ellipse 85% 65% at 50% 45%, transparent 45%, rgba(0,0,0,${b < 24 || (b >= 96 && b < 104) ? 0.82 : 0.4}) 100%)`}} />
 			{clarao > 0.01 && <AbsoluteFill style={{background: '#fff', opacity: clarao}} />}
-			{faixa > 1 && (
-				<>
-					<div style={{position: 'absolute', left: 0, right: 0, top: 0, height: faixa, background: '#000'}} />
-					<div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: faixa, background: '#000'}} />
-				</>
-			)}
 			{preto && <AbsoluteFill style={{background: '#000'}} />}
 		</AbsoluteFill>
 	);
