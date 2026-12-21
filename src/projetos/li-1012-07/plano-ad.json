@@ -8,12 +8,17 @@
   "Transcrição INTEIRA encaixada por alinhamento forçado (MMS_FA, receita li-1212-01-alinhar.py + aplicar-alinhado.py): Whisper adiantado ~0,36 s na mediana e até 1,4 s ('esse pode ser o sinal' 6,4 -> 7,4; 'E não é só desconforto' 17,0 -> 18,2); gancho conferido com whisper-janela 0-7,6 e energia (voz começa em 0,90). Original em transcricao-orig.json.",
   "Grafia: 'Aetron' -> 'Etron' (copy).",
   "'Aproveite e clique agora.' (97 s) fora da copy, falado por ela no fim: mantido (CTA).",
-  "manter 5,45-5,68: /s/ final de 'dois' (>4,5 kHz +8 dB até 5,65) ficava fora do trecho. CTA (90,3 s ao fim): grupos da legenda quebrados com vírgula de grafia em até 12 caracteres para a seta não cobrir a 1ª letra. B-roll do CTA com 'ate' 99,5 (fim do bruto) e não 9999: o rosto-topo.py amostra o intervalo inteiro a cada 0,7 s e com 9999 rodava ~14 mil ffmpeg."
+  "manter 5,45-5,68: /s/ final de 'dois' (>4,5 kHz +8 dB até 5,65) ficava fora do trecho. CTA (90,3 s ao fim): grupos da legenda quebrados com vírgula de grafia em até 12 caracteres para a seta não cobrir a 1ª letra. B-roll do CTA com 'ate' 99,5 (fim do bruto) e não 9999: o rosto-topo.py amostra o intervalo inteiro a cada 0,7 s e com 9999 rodava ~14 mil ffmpeg.",
+  "manter 0,78-0,95: ataque do 'Ai' em 0,84 (o 1º trecho começava em 0,88; portão: aviso inicio). Aviso copy-faltando 'aqui embaixo' do portão é falso: ela fala 'se o link estiver aparecendo aqui embaixo ou em algum lugar' (ordem trocada; o rev do final transcreve 'aqui embaixo')."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
  "cortar": [],
  "manter": [
+  [
+   0.78,
+   0.95
+  ],
   [
    5.45,
    5.68
