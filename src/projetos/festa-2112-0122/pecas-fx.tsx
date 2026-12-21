@@ -25,7 +25,7 @@ const degrau = (a: number, b: number, x: number) => {
 };
 
 // Quadro global e batida global.
-const useGrade = (cena: CenaPeca['cena']) => {
+const useGrade = (cena: CenaPeca) => {
 	const frame = useCurrentFrame();
 	const {fps, width, height} = useVideoConfig();
 	const seg = cena.de + frame / fps;
@@ -121,7 +121,7 @@ const Anel: React.FC<{raio: number; espessura: number; alfa: number; semente: nu
 	);
 };
 
-const OndaChoque: React.FC<{cena: CenaPeca['cena']}> = ({cena}) => {
+const OndaChoque: React.FC<{cena: CenaPeca}> = ({cena}) => {
 	const {q, fps, width, height} = useGrade(cena);
 	const ativos = ONDAS.map((o, i) => {
 		const n = q - quadroDe(o.batida, fps) - o.atraso;
@@ -222,7 +222,7 @@ const placas = (semente: number): Placa[] =>
 		};
 	});
 
-const Confete: React.FC<{cena: CenaPeca['cena']}> = ({cena}) => {
+const Confete: React.FC<{cena: CenaPeca}> = ({cena}) => {
 	const {q, fps, width, height} = useGrade(cena);
 	const rajada = RAJADAS.find((b) => q >= quadroDe(b, fps) && q < quadroDe(b + 4, fps));
 	const lista = useMemo(() => placas(rajada ?? 0), [rajada]);
@@ -406,7 +406,7 @@ const JANELAS: Janela[] = [
 	{de: 92, ate: 94, forca: 0.85, fino: 0.9, origemY: null, centro: 0, abertura: 112, corpo: true, bordas: false},
 ];
 
-const Lasers: React.FC<{cena: CenaPeca['cena']}> = ({cena}) => {
+const Lasers: React.FC<{cena: CenaPeca}> = ({cena}) => {
 	const {q, b, fps, width, height} = useGrade(cena);
 	const materiais = useMemo(() => Array.from({length: 7}, novoMaterialFeixe), []);
 	const j = JANELAS.find((x) => q >= quadroDe(x.de, fps) && q < quadroDe(x.ate, fps));
