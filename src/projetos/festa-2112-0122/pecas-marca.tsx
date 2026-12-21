@@ -311,12 +311,12 @@ const criarBrilho = () =>
 
 const criarMetais = () => ({
 	face: new THREE.MeshPhysicalMaterial({
-		color: '#f3f4f7',
+		color: '#f6f7fa',
 		metalness: 1,
-		roughness: 0.13,
+		roughness: 0.2,
 		clearcoat: 1,
-		clearcoatRoughness: 0.06,
-		envMapIntensity: 1.75,
+		clearcoatRoughness: 0.08,
+		envMapIntensity: 2.3,
 		transparent: true,
 	}),
 	lado: comRugosidade(
@@ -442,7 +442,7 @@ const LuzesNome: React.FC<{varreX: number | null; clarao?: number; intensidade?:
 // Layout do nome atrás do DJ (tela 0..1): bloco à esquerda da cabeça, com a borda direita encostando nela.
 const ATRAS = {
 	// plano 20 (1863 32,60 s, zoom 1,00-1,05) e plano 23 (1863 33,93 s, zoom 1,25-1,30): a cabeça chega mais à esquerda
-	plano20: {esq: 0.075, dir: 0.455, cy: 0.215},
+	plano20: {esq: 0.08, dir: 0.385, cy: 0.205},
 	plano23: {esq: 0.075, dir: 0.42, cy: 0.205},
 };
 
