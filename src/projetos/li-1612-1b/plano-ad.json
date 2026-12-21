@@ -7,7 +7,12 @@
  "headline": null,
  "semGrafia": true,
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   0.52,
+   0.7
+  ]
+ ],
  "mudosBruto": [
   [
    8.85,
@@ -19,7 +24,7 @@
    "de": 8.85,
    "arquivo": "public/projetos/li-1612-1b/piii.wav",
    "dur": 0.73,
-   "volume": 1.8
+   "volume": 2.6
   }
  ],
  "fotos": [],
