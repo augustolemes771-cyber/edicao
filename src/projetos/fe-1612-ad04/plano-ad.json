@@ -10,7 +10,13 @@
   "Fim do bruto: a gravação foi exportada do CapCut e termina com a cartela preta 'CapCut' a partir de ~123,8 s; o final acaba em 123,23 s do bruto (rabo de 0,35 s depois de 'sua.'), sem a cartela.",
   "Copy não gravada / trocada (pequena; legenda segue a fala): 'Bom,' não gravado; 'esse produto aqui' gravado como 'esse complexo aqui'; 'não contém glúten' gravado como 'não tem glúten'.",
   "piii: tom de 1 kHz (piii.wav 0,9 s) cobrindo 'perigosa' inteira pela energia (oclusão do /p/ 2,86-2,92, ataque 2,94, /s/ 3,30-3,33, fim 3,38; mudo 2,87-3,42 s do bruto); volume medido no final: com 1,0 o bipe deu -13,2 dB (banda 150-4000 Hz) contra -20,8 dB do gancho e -17,4 dB da fala (o gancho é gravado mais baixo) -> volume 0,6.",
-  "Bordas de corte medidas (out/fe-1612-ad04-buracos.py: voz 150-4000 Hz, agudo >4,5 kHz, grave 80-400 Hz, blocos de 10 ms): o corte da pausa antes de 'Só que o erro' comia o /s/ de 'Só' (39,19-39,34) -> manter [39,13, 39,30]; as demais bordas são silêncio/respiração."
+  "Bordas de corte medidas (out/fe-1612-ad04-buracos.py: voz 150-4000 Hz, agudo >4,5 kHz, grave 80-400 Hz, blocos de 10 ms): o corte da pausa antes de 'Só que o erro' comia o /s/ de 'Só' (39,19-39,34) -> manter [39,13, 39,30]; as demais bordas são silêncio/respiração.",
+  "Portão (aviso legenda-sincronia 68,5-71,6 s, até 0,8 s, 'COMPLEXO AQUI O COMPLEXO B DA REVITA BEAUTY'): o Whisper do final adianta as palavras. Energia do bruto (banda 150-4000 Hz e >4,5 kHz, blocos de 20 ms): pausa 81,05-81,36, 'o' 81,38, /k/ de 'complexo' 81,44, /ks/ 81,84-81,92, /b/ de 'B' 82,04, 'da' 82,20, /ʃ/ de 'chamou' 83,04, /s/ de 'atenção' 83,74; a legenda (alinhador: o 81,41, complexo 81,49, B 82,03, da 82,25, chamou 83,07, atenção 83,57) bate com os ataques medidos (só 'Beauty' ~0,13 s depois).",
+  "Portão (aviso legenda-relampago 'QUE EU VOU' 0,20 s, 'E EU VOU' 0,24 s, 'QUE ELA É' 0,24 s): fala rápida, grupos de 3 palavras do padrão.",
+  "Portão (aviso transcricao-editada 'perigosa'): é a palavra bipada, trocada por 'perig@sa' na legenda de propósito (regra do piii).",
+  "Portão (aviso copy-faltando 'por aí.'): ela disse 'genérico por aí que a gente encontra' (ordem trocada); nada cortado.",
+  "Portão (aviso audio-video 0,08 s): áudio 0,08 s mais curto que o vídeo no último quadro; tolerância.",
+  "piii medido no final (2,02-2,48 s): -16,5 dB na banda 150-4000 Hz contra -19,5 dB do gancho e ~-17 dB da fala; rev do final não ouve a palavra."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
