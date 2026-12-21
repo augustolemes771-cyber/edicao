@@ -418,7 +418,7 @@ if __name__ == '__main__':
                             '-map', '0:v', '-map', '1:a', '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p',
                             '-c:v', 'h264_nvenc', '-preset', 'p5', '-rc', 'vbr', '-cq', '19', '-b:v', '0', '-g', '15', '-bf', '0',
                             '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709', '-c:a', 'aac', '-b:a', '320k',
-                            '-movflags', '+faststart', SAIDA], stdin=subprocess.PIPE)
+                            '-movflags', '+faststart', SAIDA + '.novo.mp4'], stdin=subprocess.PIPE)
     total = 0
     for f in quadros():
         if total < q(32) - 3:                    # legenda só na abertura
@@ -431,3 +431,5 @@ if __name__ == '__main__':
     enc.stdin.close(); enc.wait()
     print('quadros', total)
     assert total == q(132), total
+    assert enc.returncode == 0
+    os.replace(SAIDA + '.novo.mp4', SAIDA)

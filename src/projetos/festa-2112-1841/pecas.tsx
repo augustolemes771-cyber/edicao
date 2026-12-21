@@ -6,7 +6,7 @@
 import React from 'react';
 import {AbsoluteFill, Img, OffthreadVideo, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import type {CenaPeca, Pecas} from '../../pecas/peca';
-import {PASTA, DROPS, beat, decai, enquadrar, lim, qb, sai} from './base';
+import {PASTA, VIDEO, DROPS, beat, decai, enquadrar, lim, qb, sai} from './base';
 
 const useG = (cena: CenaPeca) => {
 	const frame = useCurrentFrame();
@@ -57,7 +57,7 @@ const Base: React.FC<{cena: CenaPeca}> = ({cena}) => {
 	return (
 		<AbsoluteFill style={{backgroundColor: '#000'}}>
 			<AbsoluteFill style={camada}>
-				<OffthreadVideo src={staticFile(`${PASTA}/video.mp4`)} trimBefore={ini} style={video} />
+				<OffthreadVideo src={staticFile(`${PASTA}/${VIDEO}`)} trimBefore={ini} style={video} />
 			</AbsoluteFill>
 			{facho > 0 && (
 				<AbsoluteFill
