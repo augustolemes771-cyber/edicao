@@ -33,8 +33,23 @@
    74.86
   ]
  ],
- "_avisos": [],
- "_pendenciasUsuario": [],
+ "_avisos": [
+  "Voz IA feminina (edge-tts Francisca), tom mediano 225 Hz contra 229-232 Hz do gancho da ref; nível igualado ao da fala dela (ia.json).",
+  "Gancho da IA sobre o clipe calado que ela gravou no início (mão no queixo), em ordem, sem vai e volta.",
+  "Mostra o pote Super Fibras: sem B-roll.",
+  "No fim ela acrescenta 'Super Fibras' (95,8-96,7 s do bruto, voz medida): mantido como gravado.",
+  "Fala com pequenas trocas da copy ('na farmácia', 'clique agora'): sem pedir regravação."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "voz na IA, mesma voz da ref",
+   "temos": "sem ElevenLabs (sem créditos); a voz exata da ref não está disponível",
+   "fez": "voz neural grátis Francisca (pt-BR feminina), a mesma dos ADs iguais já entregues, com tom parecido com o da ref",
+   "pergunta": "A voz IA serve? [manter Francisca] [outra voz que você mandar]",
+   "bloqueia": false
+  }
+ ],
  "_musica": "Espresso - Sabrina Carpenter",
  "seta": 87.68
 }

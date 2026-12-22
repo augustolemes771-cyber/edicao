@@ -29,8 +29,24 @@
    50.25
   ]
  ],
- "_avisos": [],
- "_pendenciasUsuario": [],
+ "_avisos": [
+  "Voz IA feminina (edge-tts Francisca), tom mediano 225 Hz contra 229-232 Hz do gancho da ref; nível igualado ao da fala dela (ia.json).",
+  "Gancho da IA sobre o clipe calado que ela gravou no início (mão no queixo), em ordem, sem vai e volta.",
+  "Mostra o pote Creatina 3 em 1: sem B-roll.",
+  "Lista só com 3 posições (o roteiro pede 3 ativos).",
+  "'a creatina A creatina' da transcrição do bruto: pela energia (56,88-59,02 s do bruto) só cabe uma; nada cortado.",
+  "manter 50,07-50,25: /s/ de 'sai'."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "voz na IA, mesma voz da ref",
+   "temos": "sem ElevenLabs (sem créditos); a voz exata da ref não está disponível",
+   "fez": "voz neural grátis Francisca (pt-BR feminina), a mesma dos ADs iguais já entregues, com tom parecido com o da ref",
+   "pergunta": "A voz IA serve? [manter Francisca] [outra voz que você mandar]",
+   "bloqueia": false
+  }
+ ],
  "_musica": "Espresso - Sabrina Carpenter",
  "seta": 90.57
 }

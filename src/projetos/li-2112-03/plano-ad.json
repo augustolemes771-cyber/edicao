@@ -37,8 +37,23 @@
    87.68
   ]
  ],
- "_avisos": [],
- "_pendenciasUsuario": [],
+ "_avisos": [
+  "Voz IA feminina (edge-tts Francisca), tom mediano 225 Hz contra 229-232 Hz do gancho da ref; nível igualado ao da fala dela (ia.json).",
+  "Gancho da IA sobre o clipe calado que ela gravou no início (mão no queixo), em ordem, sem vai e volta.",
+  "Ela NÃO mostra o produto (segura uma caneta; folha out/li-2112-03-folha.jpg): pote Fit Hair sem fundo pequeno no canto de cima à direita, de 'Por isso eu peguei' até 'alta absorção' e de 'eu recomendo' até o fim, como a ref.",
+  "Sem tomada errada: nada cortado além de pausas; repetições do ads-literal são frases da copy.",
+  "manter 81,74-81,96 (chiado contínuo na borda) e 87,5-87,68 (fim de 'farmácia')."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "voz na IA, mesma voz da ref",
+   "temos": "sem ElevenLabs (sem créditos); a voz exata da ref não está disponível",
+   "fez": "voz neural grátis Francisca (pt-BR feminina), a mesma dos ADs iguais já entregues, com tom parecido com o da ref",
+   "pergunta": "A voz IA serve? [manter Francisca] [outra voz que você mandar]",
+   "bloqueia": false
+  }
+ ],
  "_musica": "Espresso - Sabrina Carpenter",
  "seta": 94.64
 }

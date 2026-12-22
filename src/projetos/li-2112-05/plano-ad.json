@@ -42,7 +42,23 @@
    48.4
   ]
  ],
- "_avisos": [],
- "_pendenciasUsuario": [],
+ "_avisos": [
+  "Voz IA feminina (edge-tts Francisca), tom mediano 225 Hz contra 229-232 Hz do gancho da ref; nível igualado ao da fala dela (ia.json).",
+  "Gancho da IA sobre o clipe calado que ela gravou no início (mão no queixo), em ordem, sem vai e volta.",
+  "Mostra o pote Magnésio 5 em 1: sem B-roll.",
+  "bruto.mov novo = quadros do bruto-orig [57-309][0-28][315-776][28-57][780-2790]: os primeiros 1,9 s do clipe calado foram para antes de 'Nota 4' (0,93 s) e de 'Top 2' (0,97 s), porque a pausa gravada (0,6 e 0,36 s) não cabia o nome dito pela IA; sempre para a frente, sem repetir quadro, sem vai e volta.",
+  "cortar 84,05-90,0: 1ª e 2ª tomadas do CTA ('Clica antes que acabe', 'Clique agora antes que acabe'); fica a última ('Clique agora e pegue o seu antes que acabe'). Palavras retemporizadas pela energia.",
+  "manter 48,2-48,4: /s/ de 'sai'."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "voz na IA, mesma voz da ref",
+   "temos": "sem ElevenLabs (sem créditos); a voz exata da ref não está disponível",
+   "fez": "voz neural grátis Francisca (pt-BR feminina), a mesma dos ADs iguais já entregues, com tom parecido com o da ref",
+   "pergunta": "A voz IA serve? [manter Francisca] [outra voz que você mandar]",
+   "bloqueia": false
+  }
+ ],
  "_musica": "Espresso - Sabrina Carpenter"
 }
