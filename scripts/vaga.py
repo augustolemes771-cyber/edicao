@@ -16,7 +16,12 @@
 # Como módulo:
 #   from vaga import vaga
 #   with vaga('whisper'): subprocess.run([...])
-import ctypes, os, subprocess, sys, time
+#
+# Divisão do PC (21/12, pedido dela na Sala de Controle): com a Sala aberta, o Bob escreve em ~/.cache/edicao/orcamento-pc.json
+# quantas transcrições ("transcricoes") e trabalhos de placa ("gpuVagas") podem rodar ao mesmo tempo, para a placa sempre ter
+# lugar para o reconhecimento de voz dele. Esse número vale por cima do padrão (só diminui, nunca aumenta). Nada que já roda é
+# parado: a próxima só começa quando as ocupadas ficarem abaixo do limite. Arquivo com mais de 60 s (Sala fechada) é ignorado.
+import ctypes, json, os, subprocess, sys, time
 from contextlib import contextmanager
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -91,7 +96,48 @@ def esquecida(f):
     return not vivo(pid, ini)
 
 
+ORCAMENTO = os.path.join(os.path.expanduser('~'), '.cache', 'edicao', 'orcamento-pc.json')
+
+
+def limite_sala(fila):
+    """Quantas podem rodar ao mesmo tempo segundo a Sala de Controle (None = sem limite da Sala)."""
+    try:
+        with open(ORCAMENTO, encoding='utf8') as a: o = json.load(a)
+        if time.time() * 1000 - float(o.get('em', 0)) > 60000: return None
+        n = o.get('transcricoes' if fila == 'whisper' else 'gpuVagas' if fila == 'gpu' else '')
+        return int(n) if isinstance(n, (int, float)) and n >= 1 else None
+    except (OSError, ValueError, TypeError):
+        return None
+
+
+def ocupadas(fila, n):
+    """Vagas ocupadas agora (apaga as esquecidas no caminho)."""
+    d = pasta(fila); c = 0
+    for k in range(n):
+        f = os.path.join(d, f'vaga{k}')
+        if not os.path.exists(f): continue
+        if esquecida(f):
+            try: os.remove(f)
+            except OSError: pass
+            continue
+        c += 1
+    return c
+
+
 def tentar(fila, n):
+    lim = limite_sala(fila)
+    if lim is not None and lim < n:
+        if ocupadas(fila, n) >= lim: return None
+        f = _tentar(fila, n)
+        if f and ocupadas(fila, n) > lim:  # outro pegou junto: devolve e tenta de novo depois
+            try: os.remove(f)
+            except OSError: pass
+            return None
+        return f
+    return _tentar(fila, n)
+
+
+def _tentar(fila, n):
     d = pasta(fila)
     meu = inicio_processo(os.getpid())
     conteudo = f'{os.getpid()} {meu if isinstance(meu, float) else time.time():.3f}'.encode()
@@ -129,7 +175,9 @@ def vaga(fila='whisper', n=None, avisar=True):
         time.sleep(1.5)
         if avisar and time.time() - ultimo >= 30:
             ultimo = time.time()
-            print(f'esperando vaga do {fila} ({n}/{n} ocupadas, PIDs {", ".join(ocupantes(fila, n))}; {time.time() - t0:.0f} s)',
+            lim = limite_sala(fila)
+            sala = f'; a Sala de Controle liberou {lim} ao mesmo tempo para não travar a placa' if lim is not None and lim < n else ''
+            print(f'esperando vaga do {fila} ({len(ocupantes(fila, n))}/{min(n, lim or n)} ocupadas, PIDs {", ".join(ocupantes(fila, n))}{sala}; {time.time() - t0:.0f} s)',
                   file=sys.stderr, flush=True)
         f = tentar(fila, n)
     try:

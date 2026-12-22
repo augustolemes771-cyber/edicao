@@ -1,0 +1,29 @@
+{
+ "projeto": "lo-1712-6",
+ "fonteQ": "public/projetos/lo-1712-6/orig.mov",
+ "fonteR": "public/projetos/lo-1712-6/orig.mov",
+ "mascara": "public/projetos/mk-lo-1712-6/mascara.mp4",
+ "mascaraR": "public/projetos/mk-lo-1712-6r/mascara.mp4",
+ "recorte": {"espelhar": false, "x": 0, "y": 0, "escala": 1.0},
+ "saiEntra": {"dur": 0.35},
+ "pares": [
+  {"q": [0.90, 5.90], "falaQ": [0.98, 5.75],
+   "pergunta": "Eu acordo com as mãos dormentes e tenho que ficar sacudindo até voltar ao normal.",
+   "r": [45.60, 48.80], "falaR": [45.75, 47.75], "resposta": "Vitamina B12.",
+   "idleR": [[42.5, 45.60]], "idleQ": [[5.9, 7.5]]},
+  {"q": [13.12, 17.40], "falaQ": [13.22, 17.25],
+   "pergunta": "Se de noite o seu pé começa a formigar e não te deixa em paz.",
+   "r": [53.95, 57.00], "falaR": [54.10, 55.95], "resposta": "Vitamina B1.",
+   "idleR": [[49.0, 53.95]], "idleQ": [[17.4, 18.4]]},
+  {"q": [18.45, 24.75], "falaQ": [18.55, 24.60],
+   "pergunta": "Eu sinto uma queimação que vai e volta, e não sei mais o que passar.",
+   "r": [64.40, 67.50], "falaR": [64.55, 66.45], "resposta": "Vitamina B6.",
+   "idleR": [[58.0, 64.40]], "idleQ": [[24.75, 27.0]]},
+  {"q": [29.20, 35.20], "falaQ": [29.30, 35.05],
+   "pergunta": "Eu tô sempre cansada, sem disposição, e o povo acha que é preguiça.",
+   "r": [73.40, 76.60], "falaR": [73.55, 75.45], "resposta": "Vitamina B9.",
+   "idleR": [[67.8, 73.40]], "idleQ": [[35.2, 37.0]]}
+ ],
+ "resto": 81.1,
+ "_nota": "21/12: 1 arquivo (bruto copiado para orig.mov antes do duplas-lado). Quem pergunta = Lorena de regata branca sentada à ESQUERDA (voz do lado), 0-36 s; quem responde = blazer branco sentada no centro com o copo, joga o comprimido depois de cada 'Vitamina ...' (42-77 s), como a ref ssstik.io_1795281074632. Cada resposta vai até o comprimido cair no copo. Corpo em close a partir de 81,1 s (corte da gravação em 81,07). mascaraR: quem responde na frente se as mãos de quem pergunta passarem por ela. saiEntra como lo-1712-5/le-2911-ad05 (regra duplas de 1 arquivo)."
+}

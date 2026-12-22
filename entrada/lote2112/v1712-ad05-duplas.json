@@ -1,0 +1,134 @@
+{
+ "projeto": "v1712-ad05",
+ "fonteQ": "public/projetos/v1712-ad05/orig.mov",
+ "fonteR": "public/projetos/v1712-ad05/orig-r.mov",
+ "mascara": "public/projetos/mk-v1712-ad05/mascara.mp4",
+ "recorte": {
+  "espelhar": false,
+  "x": -30,
+  "y": 0,
+  "escala": 1.0
+ },
+ "fundo": {
+  "escala": 1.15,
+  "x": 0,
+  "y": 0
+ },
+ "saiEntra": {
+  "dur": 0.35
+ },
+ "pares": [
+  {
+   "q": [
+    1.05,
+    5.6
+   ],
+   "falaQ": [
+    1.15,
+    5.45
+   ],
+   "pergunta": "Eu deito pra dormir e os meus pés começam a queimar, parece que estão pegando fogo.",
+   "r": [
+    143.34,
+    145.05
+   ],
+   "falaR": [
+    143.55,
+    144.9
+   ],
+   "resposta": "Vitamina B12.",
+   "idleR": [
+    [
+     139.0,
+     143.34
+    ]
+   ]
+  },
+  {
+   "q": [
+    10.48,
+    14.3
+   ],
+   "falaQ": [
+    10.58,
+    14.15
+   ],
+   "pergunta": "Fica aquele formigamento nas mãos e nos pés que vai e volta.",
+   "r": [
+    47.27,
+    48.83
+   ],
+   "falaR": [
+    47.48,
+    48.68
+   ],
+   "resposta": "Vitamina B6.",
+   "idleR": [
+    [
+     43.4,
+     47.27
+    ]
+   ]
+  },
+  {
+   "q": [
+    19.75,
+    23.98
+   ],
+   "falaQ": [
+    19.85,
+    23.83
+   ],
+   "pergunta": "E eu como banana todos os dias, mas mesmo assim a cãibra me pega.",
+   "r": [
+    53.95,
+    55.5
+   ],
+   "falaR": [
+    54.15,
+    55.35
+   ],
+   "resposta": "Vitamina B1.",
+   "idleR": [
+    [
+     49.6,
+     53.95
+    ]
+   ]
+  },
+  {
+   "q": [
+    28.9,
+    32.3
+   ],
+   "falaQ": [
+    29.0,
+    32.15
+   ],
+   "pergunta": "Eu ando tão esquecida, nem lembro o que eu almocei ontem.",
+   "r": [
+    62.6,
+    64.35
+   ],
+   "falaR": [
+    62.8,
+    64.2
+   ],
+   "resposta": "Vitamina B9.",
+   "idleR": [
+    [
+     58.6,
+     62.6
+    ]
+   ]
+  }
+ ],
+ "resto": 64.35,
+ "_nota": "21/12: 1 arquivo. Q = Vanessa de blazer bege inclinada entrando pela ESQUERDA (voz do lado, 0-36,93 s); R = Vanessa de vermelho sentada com a xícara de vidro, joga o comprimido e diz 'Vitamina B..' (36,93-64,35 s); corpo em tela cheia a partir de 64,35. Par 1: a tomada de R começa 0,2 s antes da 1ª resposta, então a espera dela usa o trecho calado 39,3-43,3 (depois do 1º comprimido, não usado em outro par) + 36,93-37,27. Correção 21/12 (verificador): fonteR = orig-r.mov (orig.mov + 6,05 s ao fim): par 1 = espera calada 39,03-43,03 do original com fusão de 0,3 s na tomada da resposta 36,93-38,98 (não existe espera contínua antes da 1ª resposta: a tomada começa 0,2 s antes, de boca aberta; câmera lenta 13x dela pareceu que ela falava durante a pergunta). Máscara: a cadeira sai só nos quadros em que aparece (4º trecho), pelo contorno dela.",
+ "restoTrechos": [
+  [
+   64.35,
+   139.0
+  ]
+ ]
+}

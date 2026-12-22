@@ -4,8 +4,11 @@
 //   const soltar = await pegarVaga('whisper');  try { ... } finally { soltar(); }
 // A vaga também é solta no process.on('exit'). Vaga ocupada há mais de 20 s é conferida (dono morto ou PID reutilizado -> apagada)
 // chamando `python scripts/vaga.py --vivo PID INICIO`; mais de 2 h é apagada de qualquer jeito. WHISPER_VAGAS / GPU_VAGAS mudam o nº.
+// Divisão do PC (21/12): com a Sala de Controle aberta, o limite dela em ~/.cache/edicao/orcamento-pc.json ("transcricoes",
+// "gpuVagas") vale por cima (só diminui). Nada que já roda para: a próxima espera as ocupadas ficarem abaixo do limite.
 import {spawnSync} from 'node:child_process';
 import {closeSync, mkdirSync, openSync, readFileSync, rmSync, statSync, writeSync} from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 
 const raiz = path.resolve(import.meta.dirname, '..');
@@ -37,7 +40,37 @@ const esquecida = (f) => {
 	return r.status === 1;
 };
 
+const ORCAMENTO = path.join(os.homedir(), '.cache', 'edicao', 'orcamento-pc.json');
+/** Quantas podem rodar ao mesmo tempo segundo a Sala de Controle (null = sem limite da Sala; arquivo velho = Sala fechada). */
+export const limiteSala = (fila) => {
+	try {
+		const o = JSON.parse(readFileSync(ORCAMENTO, 'utf8'));
+		if (!(Date.now() - o.em <= 60000)) return null;
+		const n = fila === 'whisper' ? o.transcricoes : fila === 'gpu' ? o.gpuVagas : null;
+		return Number.isFinite(n) && n >= 1 ? n : null;
+	} catch { return null; }
+};
+const ocupadas = (fila, n) => {
+	let c = 0;
+	for (let k = 0; k < n; k++) {
+		const f = path.join(pasta(fila), `vaga${k}`);
+		try { statSync(f); } catch { continue; }
+		if (esquecida(f)) { try { rmSync(f, {force: true}); } catch {} continue; }
+		c++;
+	}
+	return c;
+};
+
 const tentar = (fila, n) => {
+	const lim = limiteSala(fila);
+	if (lim == null || lim >= n) return tentarVaga(fila, n);
+	if (ocupadas(fila, n) >= lim) return null;
+	const f = tentarVaga(fila, n);
+	if (f && ocupadas(fila, n) > lim) { try { rmSync(f, {force: true}); } catch {} return null; } // outro pegou junto: devolve
+	return f;
+};
+
+const tentarVaga = (fila, n) => {
 	const d = pasta(fila);
 	for (let k = 0; k < n; k++) {
 		const f = path.join(d, `vaga${k}`);
@@ -65,7 +98,9 @@ export const pegarVaga = async (fila = 'whisper', {n, aviso} = {}) => {
 		if (Date.now() - ultimo >= 30000) {
 			ultimo = Date.now();
 			const pids = [...Array(total).keys()].map((k) => ler(path.join(pasta(fila), `vaga${k}`))[0]).filter(Boolean);
-			const msg = `esperando vaga do ${fila} (${total}/${total} ocupadas, PIDs ${pids.join(', ')}; ${Math.round((Date.now() - t0) / 1000)} s)`;
+			const lim = limiteSala(fila);
+			const sala = lim != null && lim < total ? `; a Sala de Controle liberou ${lim} ao mesmo tempo para não travar a placa` : '';
+			const msg = `esperando vaga do ${fila} (${pids.length}/${Math.min(total, lim ?? total)} ocupadas, PIDs ${pids.join(', ')}${sala}; ${Math.round((Date.now() - t0) / 1000)} s)`;
 			(aviso ?? ((m) => console.error(m)))(msg);
 		}
 		f = tentar(fila, total);

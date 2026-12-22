@@ -1,0 +1,29 @@
+{
+ "projeto": "lo-1712-5",
+ "fonteQ": "public/projetos/lo-1712-5/orig.mov",
+ "fonteR": "public/projetos/lo-1712-5/orig.mov",
+ "mascara": "public/projetos/mk-lo-1712-5/mascara-erodida.mp4",
+ "mascaraR": "public/projetos/mk-lo-1712-5r/mascara.mp4",
+ "recorte": {"espelhar": false, "x": 0, "y": 0, "escala": 1.0},
+ "saiEntra": {"dur": 0.35},
+ "pares": [
+  {"q": [1.70, 6.95], "falaQ": [1.78, 6.82],
+   "pergunta": "Eu deito pra dormir e meus pés começam a queimar. Parece que tão pegando fogo.",
+   "r": [61.15, 63.35], "falaR": [61.28, 63.10], "resposta": "Vitamina B12.",
+   "idleR": [[56.5, 61.15]], "idleQ": [[6.95, 9.0]]},
+  {"q": [14.95, 19.00], "falaQ": [15.03, 18.88],
+   "pergunta": "Fica aquele formigamento nos pés e nas mãos, que vai e volta.",
+   "r": [72.25, 74.10], "falaR": [72.35, 73.80], "resposta": "Vitamina B6.",
+   "idleR": [[68.3, 72.25]], "idleQ": [[19.0, 21.0]]},
+  {"q": [35.90, 40.45], "falaQ": [36.00, 40.35],
+   "pergunta": "Eu como banana todo dia e mesmo assim a cãibra me pega.",
+   "r": [79.65, 81.40], "falaR": [79.75, 81.10], "resposta": "Vitamina B1.",
+   "idleR": [[75.0, 79.65]], "idleQ": [[40.45, 42.5]]},
+  {"q": [44.95, 49.65], "falaQ": [45.05, 49.55],
+   "pergunta": "Eu ando tão esquecida que nem lembro o que eu almocei ontem.",
+   "r": [86.05, 87.95], "falaR": [86.15, 87.70], "resposta": "Vitamina B9.",
+   "idleR": [[81.5, 86.05]], "idleQ": [[49.65, 51.5]]}
+ ],
+ "resto": 90.3,
+ "_nota": "21/12: 1 arquivo (bruto copiado para orig.mov antes do duplas-lado). Quem pergunta = Lorena de regata branca, entrando pela ESQUERDA de perfil (voz do lado), 0-52 s; quem responde = blazer azul à direita com o copo, joga o comprimido em cada 'Vitamina ...' (56-88 s), como a ref ssstik.io_1795281074632. Tomada errada da pergunta 3 (28,5-35,2 'Eu como banana... Tô de novo') fora: usa a 2ª (36,0). Corpo em close a partir de 90,3 (corte da gravação em ~90,1). mascaraR: as mãos de quem pergunta chegam a ~660 px, por cima de quem responde. saiEntra como le-2911-ad05 (mesma ref)."
+}

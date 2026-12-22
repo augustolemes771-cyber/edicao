@@ -96,12 +96,14 @@
 		</div>
 	</aside>
 
-	<!-- Centro: o player (mesma composição do Studio, atualiza sozinho quando a edição muda) -->
+	<!-- Centro: o player (mesma composição do Studio, versão nova entra no botão Atualizar vídeo) -->
 	<section id="centro" class="coluna">
 		<div id="claude" class="faixa" hidden></div>
 		<div class="player-topo">
 			<b id="plTitulo">Player</b><small id="plSub"></small>
 			<span class="esp"></span>
+			<small id="plAviso" role="status"></small>
+			<button class="btn mini" id="plAtualizar" hidden title="Carrega a versão mais nova da edição, no mesmo ponto do vídeo">Atualizar vídeo</button>
 			<button class="btn mini fantasma" id="plStudio" data-ic="monitor" title="Abrir este vídeo no Remotion Studio (editor completo)">Studio</button>
 		</div>
 		<div id="palco">
@@ -109,16 +111,20 @@
 			<div id="palcoVazio" class="vazio"></div>
 			<div id="palcoErro" hidden></div>
 		</div>
+		<input type="range" id="plBarra" min="0" max="1" value="0" step="1" aria-label="Ponto do vídeo" disabled>
 		<div class="player-controles">
 			<span id="plTempo" class="tempo"><b>00:00:00</b> / 00:00:00</span>
 			<div class="pl-meio">
+				<button class="btn mini fantasma" id="plVoltar5" title="Voltar 5 segundos">−5 s</button>
 				<button class="btn icone fantasma" id="plVoltar" title="Voltar 1 quadro (←; Shift+← volta 1 s)" aria-label="Voltar 1 quadro"><svg class="i" viewBox="0 0 24 24"><path d="M11 7l-5 5 5 5M18 7l-5 5 5 5"/></svg></button>
 				<button class="btn icone" id="plTocar" title="Tocar / pausar (espaço)" aria-label="Tocar"><svg class="i" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg></button>
 				<button class="btn icone fantasma" id="plAvancar" title="Avançar 1 quadro (→; Shift+→ avança 1 s)" aria-label="Avançar 1 quadro"><svg class="i" viewBox="0 0 24 24"><path d="M13 7l5 5-5 5M6 7l5 5-5 5"/></svg></button>
+				<button class="btn mini fantasma" id="plAvancar5" title="Avançar 5 segundos">+5 s</button>
 			</div>
 			<div class="pl-dir">
 				<button class="btn mini" id="plNota" data-ic="edit" title="Deixar uma observação neste momento do vídeo (vira pendência para o Claude Code)">Observação aqui</button>
 				<button class="btn icone fantasma" id="plMudo" title="Som" aria-label="Som"><svg class="i" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6"/></svg></button>
+				<input type="range" id="plVolume" min="0" max="100" value="100" step="5" aria-label="Volume">
 				<button class="btn icone fantasma" id="plTela" title="Tela cheia" aria-label="Tela cheia"><svg class="i" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
 			</div>
 		</div>

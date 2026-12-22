@@ -1,0 +1,156 @@
+{
+ "projeto": "fe-1612-ad06",
+ "fonteQ": "public/projetos/fe-1612-ad06/orig.mov",
+ "fonteR": "public/projetos/fe-1612-ad06/orig.mov",
+ "mascara": "public/projetos/mk-fe-1612-ad06/mascara.mp4",
+ "mascaraR": "public/projetos/mk-fe-1612-ad06r/mascara.mp4",
+ "recorte": {
+  "espelhar": false,
+  "x": 0,
+  "y": 0,
+  "escala": 1.0
+ },
+ "fundo": {
+  "escala": 1.15,
+  "x": 162,
+  "y": 0
+ },
+ "pares": [
+  {
+   "q": [
+    1.08,
+    3.75
+   ],
+   "falaQ": [
+    1.18,
+    3.65
+   ],
+   "pergunta": "Eu acordo cansada mesmo dormindo oito horas.",
+   "r": [
+    36.75,
+    38.3
+   ],
+   "falaR": [
+    36.88,
+    38.15
+   ],
+   "resposta": "Vitamina B12.",
+   "idleR": [
+    [
+     32.3,
+     36.75
+    ]
+   ],
+   "idleQ": [
+    [
+     3.75,
+     5.0
+    ]
+   ]
+  },
+  {
+   "q": [
+    10.48,
+    13.45
+   ],
+   "falaQ": [
+    10.58,
+    13.35
+   ],
+   "pergunta": "Eu tô sem energia, sem ânimo pra nada.",
+   "r": [
+    42.45,
+    43.7
+   ],
+   "falaR": [
+    42.58,
+    43.55
+   ],
+   "resposta": "Vitamina B3.",
+   "idleR": [
+    [
+     38.3,
+     42.45
+    ]
+   ],
+   "idleQ": [
+    [
+     13.45,
+     16.5
+    ]
+   ]
+  },
+  {
+   "q": [
+    16.88,
+    21.45
+   ],
+   "falaQ": [
+    16.98,
+    21.35
+   ],
+   "pergunta": "Meu cabelo e as minhas unhas estão tão fraquinhos, estão quebrando por qualquer coisa.",
+   "r": [
+    52.65,
+    54.3
+   ],
+   "falaR": [
+    52.78,
+    54.15
+   ],
+   "resposta": "Vitamina B7.",
+   "idleR": [
+    [
+     43.7,
+     52.65
+    ]
+   ],
+   "idleQ": [
+    [
+     21.45,
+     25.2
+    ]
+   ]
+  },
+  {
+   "q": [
+    25.58,
+    30.15
+   ],
+   "falaQ": [
+    25.68,
+    30.05
+   ],
+   "pergunta": "A minha imunidade tá lá embaixo. Qualquer ventinho eu já fico mal.",
+   "r": [
+    60.55,
+    62.2
+   ],
+   "falaR": [
+    60.68,
+    62.05
+   ],
+   "resposta": "Vitamina B6.",
+   "idleR": [
+    [
+     54.3,
+     60.55
+    ]
+   ],
+   "idleQ": [
+    [
+     30.15,
+     30.8
+    ]
+   ],
+   "x": 200
+  }
+ ],
+ "resto": 62.2,
+ "saiEntra": {
+  "dur": 0.35,
+  "lado": "direita",
+  "px": 1080
+ },
+ "_nota": "21/12: 1 arquivo. orig.mov = bruto com a faixa preta de 126 px no pé (a partir de 15,5 s, gravação da criadora) tirada: crop 1080x1794, escala 1156x1920, crop central 1080 (antes de 15,5 s igual ao bruto). Quem pergunta = Fernanda de camiseta cinza inclinada entrando pela DIREITA (0-31 s; 'sem energia' gravado 2x, fica a 2ª 10,58 s); quem responde = Fernanda de kimono florido no centro com a taça (31-62 s); corpo dela a partir de 62,2. fundo 1,15x deslocado 162 px para a esquerda para abrir espaço para quem pergunta. | 21/12 correção do verificador: par 4 com recorte x +200 (o kimono de quem responde, na frente pela mascaraR, cobria nariz e boca de quem pergunta em 14,0-17,6 s do final)."
+}

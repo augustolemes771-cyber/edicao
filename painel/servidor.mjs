@@ -9,6 +9,7 @@ import {textoCapacidade} from '../scripts/capacidade.mjs';
 import {createServer} from 'node:http';
 import {spawn, execFile, execFileSync} from 'node:child_process';
 import {criarTerminal} from './terminal.mjs';
+import {criarConversa} from './conversa.mjs';
 import {randomBytes, timingSafeEqual} from 'node:crypto';
 import {createReadStream, createWriteStream, existsSync, mkdirSync, readFileSync, readdirSync, renameSync, rmSync, statSync, writeFileSync} from 'node:fs';
 import {pipeline} from 'node:stream/promises';
@@ -330,7 +331,7 @@ const temas = () => {
 				const ap = path.join(dirTemas, d.name, 'aprendizado.md');
 				const regras = existsSync(ap) ? readFileSync(ap, 'utf8').split('\n').filter((l) => l.startsWith('- ')).length : 0;
 				// destaque/semMidias/projetoFixo/atalhos: tema de uso diário (Vídeos criadoras) com botões de pedido prontos.
-				return {id: d.name, nome: t.nome ?? d.name, descricao: t.descricao ?? '', destaque: !!t.destaque, semMidias: !!t.semMidias, projetoFixo: t.projetoFixo ?? null, atalhos: Array.isArray(t.atalhos) ? t.atalhos : [], regras, modelos: listarModelos(d.name).length, projetos: (t.projetos ?? []).filter((n) => n in formatos).map((n) => ({nome: n, formato: formatos[n]}))};
+				return {id: d.name, nome: t.nome ?? d.name, descricao: t.descricao ?? '', grupo: t.grupo ?? null, rede: t.rede ?? null, usuario: t.usuario ?? null, destaque: !!t.destaque, semMidias: !!t.semMidias, projetoFixo: t.projetoFixo ?? null, atalhos: Array.isArray(t.atalhos) ? t.atalhos : [], regras, modelos: listarModelos(d.name).length, projetos: (t.projetos ?? []).filter((n) => n in formatos).map((n) => ({nome: n, formato: formatos[n]}))};
 			})
 		: [];
 	const usados = new Set(lista.flatMap((t) => t.projetos.map((p) => p.nome)));
@@ -742,6 +743,8 @@ const tokenOk = (t) => {
 
 // Terminal embutido (Claude Code dentro do painel) e downloads de links do Drive em andamento, por vídeo.
 const terminal = criarTerminal({raiz, nomeValido, hostsOk, tokenOk, cookieOk});
+// Chat do painel: a conversa do terminal lida do .jsonl do Claude Code, em linguagem simples (painel/conversa.mjs).
+const conversa = criarConversa({raiz, tarefas});
 const driveLinks = new Map();
 const VENDOR = {'xterm.js': '@xterm/xterm/lib/xterm.js', 'xterm.css': '@xterm/xterm/css/xterm.css', 'addon-fit.js': '@xterm/addon-fit/lib/addon-fit.js'};
 
@@ -780,7 +783,7 @@ createServer(async (req, res) => {
 			if (!m) { res.writeHead(404); return res.end(); }
 			return arquivo(req, res, path.join(raiz, 'node_modules', m));
 		}
-		if (!['/api/', '/out/', '/previas/', '/sfx/', '/fontes/', '/midia/', '/pack/', '/tema-modelo/'].some((x) => p.startsWith(x))) {
+		if (!['/api/', '/out/', '/previas/', '/sfx/', '/fontes/', '/midia/', '/anexo/', '/pack/', '/tema-modelo/'].some((x) => p.startsWith(x))) {
 			const rel = p === '/' ? 'index.html' : p.slice(1);
 			const base = path.join(import.meta.dirname, 'web');
 			const f = dentro(base, rel);
@@ -792,7 +795,11 @@ createServer(async (req, res) => {
 		const t = req.headers['x-painel-token'] ?? url.searchParams.get('t');
 		if (!tokenOk(t)) return json(res, {erro: 'Token inválido. Abra o endereço impresso no terminal.'}, 401);
 		if (!cookieOk(req)) res.setHeader('set-cookie', `painel-t=${token}; Path=/; SameSite=Strict; HttpOnly`);
-		if (p === '/api/player') return json(res, {...player.estado(), sinc});
+		if (p === '/api/player') {
+			// doVideo: muda só quando algo deste vídeo muda (a versao muda com qualquer projeto).
+			const projeto = url.searchParams.get('projeto') ?? '';
+			return json(res, {...player.estado(), ...(projeto && nomeValido(projeto) ? {doVideo: player.doVideo(projeto)} : {}), sinc});
+		}
 		if (p === '/api/sinc' && req.method === 'POST') { await sincronizar(); return json(res, sinc); }
 		if (p === '/api/fechou' && req.method === 'POST') {
 			// A aba do painel fechou. Espera um pouco: se a página voltar (recarregar, outra aba aberta), não salva.
@@ -907,6 +914,11 @@ createServer(async (req, res) => {
 		if (p === '/api/prompts') return json(res, lerJson(arqPrompts, []));
 		// Terminal embutido: estado e reinício da sessão do Claude Code de um vídeo (a conexão em si é o WebSocket /api/terminal).
 		if (p === '/api/terminal/estado') return json(res, {ativo: terminal.ativo(url.searchParams.get('projeto') ?? '')});
+		if (p === '/api/conversa') {
+			const projeto = url.searchParams.get('projeto') ?? '';
+			if (!projeto || !nomeValido(projeto)) return json(res, {erro: 'Vídeo inválido'}, 400);
+			return json(res, {...conversa.ler(projeto, url.searchParams.get('v') ?? ''), ativo: terminal.ativo(projeto)});
+		}
 		if (p === '/api/terminal/reiniciar' && req.method === 'POST') {
 			const {projeto} = await corpo(req);
 			if (!projetoOk(projeto)) return json(res, {erro: 'Projeto inválido'}, 400);
@@ -1065,6 +1077,28 @@ createServer(async (req, res) => {
 			// Vídeo novo do projeto: já faz a cópia leve em segundo plano (Studio fluido e prévia 2x mais rápida desde a primeira).
 			if (tipo === 'midias' && /\.(mp4|mov|m4v|webm)$/i.test(nome)) spawn(process.execPath, [path.join(raiz, 'scripts/proxy.mjs'), proj], {cwd: raiz, stdio: 'ignore', windowsHide: true}).on('error', () => {});
 			return json(res, {ok: true, nome});
+		}
+		// Imagem anexada no chat: fica em .painel/anexos/<vídeo>/ (fora das mídias do vídeo e fora do git). A resposta traz o
+		// caminho completo, que vai junto com a mensagem para o Claude abrir e ver a imagem.
+		if (p === '/api/anexo' && req.method === 'POST') {
+			const proj = url.searchParams.get('projeto');
+			const ext = (/\.(png|jpe?g|webp|gif)$/i.exec(String(url.searchParams.get('nome') ?? ''))?.[1] ?? '').toLowerCase();
+			if (!projetoOk(proj) || !ext) return json(res, {erro: 'Só dá para anexar imagem (png, jpg, webp ou gif).'}, 400);
+			if (Number(req.headers['content-length'] ?? 0) > 20e6) return json(res, {erro: 'Imagem grande demais (máximo 20 MB).'}, 413);
+			const dir = path.join(estado, 'anexos', proj);
+			mkdirSync(dir, {recursive: true});
+			const nome = `${new Date().toISOString().replace(/[-:]/g, '').replace('T', '-').slice(0, 15)}-${randomBytes(3).toString('hex')}.${ext === 'jpeg' ? 'jpg' : ext}`;
+			const tmp = path.join(dir, `.${nome}.parte`);
+			let total = 0;
+			req.on('data', (c) => { total += c.length; if (total > 20e6) req.destroy(new Error('Imagem grande demais (máximo 20 MB).')); });
+			try {
+				await pipeline(req, createWriteStream(tmp));
+				renameSync(tmp, path.join(dir, nome));
+			} catch (e) {
+				rmSync(tmp, {force: true});
+				throw e;
+			}
+			return json(res, {ok: true, nome, caminho: path.join(dir, nome).replace(/\\/g, '/'), url: `/anexo/${proj}/${nome}`});
 		}
 		if (p === '/api/midia/apagar' && req.method === 'POST') {
 			const {projeto, tipo, nome} = await corpo(req);
@@ -1267,6 +1301,11 @@ createServer(async (req, res) => {
 			const [, , proj, tipo, ...resto] = p.split('/');
 			if (!projetoOk(proj) || !['midias', 'referencias'].includes(tipo)) { res.writeHead(404); return res.end(); }
 			return arquivo(req, res, path.join(pastaMidia(proj, tipo), nomeArquivo(decodeURIComponent(resto.join('/')))));
+		}
+		if (p.startsWith('/anexo/')) {
+			const [, , proj, arq = ''] = p.split('/');
+			if (!projetoOk(proj) || !/^[\w-]+\.(png|jpg|webp|gif)$/.test(arq)) { res.writeHead(404); return res.end(); }
+			return arquivo(req, res, path.join(estado, 'anexos', proj, arq));
 		}
 		if (p.startsWith('/tema-modelo/')) {
 			const [, , tema, ...resto] = p.split('/');

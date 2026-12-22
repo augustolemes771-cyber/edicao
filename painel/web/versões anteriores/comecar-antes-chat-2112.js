@@ -1,0 +1,563 @@
+'use strict';
+// Tela única do painel: Tema → Mídias → Pedir a edição (Claude Code embutido).
+// Depois do código (ou do marcador "sala") pode vir "&projeto=<vídeo>": a Sala pede para abrir na conversa desse vídeo.
+const [T, ...extraHash] = location.hash.slice(1).split('&');
+const H = {'content-type': 'application/json', 'x-painel-token': T};
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const esc = (t) => String(t ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const enc = encodeURIComponent;
+// Aberto dentro da Sala de Controle (holograma do escritório virtual): o proxy da Sala manda só o marcador "#sala" no
+// lugar do código. Ali o painel abre direto na conversa em andamento (só acompanhar), sem tela de tema, sem roubar o
+// teclado da Sala e sem abrir conversa nova sozinho.
+const NA_SALA = T === 'sala';
+const nomeVideoOk = (n) => (/^[a-z0-9][a-z0-9-]{0,79}$/.test(String(n ?? '')) ? String(n) : '');
+const guardar = (k, v) => { try { v == null ? localStorage.removeItem(`painel:${k}`) : localStorage.setItem(`painel:${k}`, v); } catch {} };
+const lembrar = (k) => { try { return localStorage.getItem(`painel:${k}`); } catch { return null; } };
+
+const api = async (url, corpo) => {
+	const r = await fetch(url, corpo === undefined ? {headers: H} : {method: 'POST', headers: H, body: JSON.stringify(corpo)});
+	const j = await r.json().catch(() => ({}));
+	if (!r.ok || j.erro) throw new Error(j.erro || `Erro ${r.status}`);
+	return j;
+};
+let toastT;
+const toast = (msg) => {
+	const el = $('#toast');
+	el.textContent = msg;
+	el.classList.add('on');
+	clearTimeout(toastT);
+	toastT = setTimeout(() => el.classList.remove('on'), 4200);
+};
+const tamanho = (b) => (b >= 1e9 ? `${(b / 1e9).toFixed(1)} GB` : b >= 1e6 ? `${(b / 1e6).toFixed(1)} MB` : `${Math.max(1, Math.round(b / 1e3))} KB`);
+
+const S = {tema: null, formato: 'vertical', projeto: null, temas: [], pedidoSala: NA_SALA ? nomeVideoOk(new URLSearchParams(extraHash.join('&')).get('projeto')) : ''};
+const temaAtual = () => S.temas.find((x) => x.id === S.tema);
+
+// ---------- Etapas ----------
+let passoAtual = 1;
+const irPara = (n) => {
+	passoAtual = n;
+	for (const i of [1, 2, 3]) $(`#p${i}`).hidden = i !== n;
+	for (const li of $$('#passos li')) {
+		const i = Number(li.dataset.passo);
+		li.classList.toggle('atual', i === n);
+		li.classList.toggle('feito', i < n);
+	}
+	// Tema sem mídias (Vídeos criadoras): a etapa "Mídias" some da barra de cima.
+	const t = n === 1 ? temaAtual() : (S.temas.find((x) => x.projetoFixo === S.projeto) ?? temaAtual());
+	$('#passos li[data-passo="2"]').hidden = !!t?.semMidias;
+	scrollTo(0, 0);
+	if (n === 2) abrirMidias();
+	if (n === 3) abrirPedido();
+};
+
+// ---------- 1 · Tema ----------
+const desenharTemas = () => {
+	const el = $('#temas');
+	if (!S.temas.length) { el.innerHTML = '<div class="carregando">Nenhum tema encontrado.</div>'; return; }
+	const ordem = [...S.temas].sort((a, b) => Number(b.destaque) - Number(a.destaque));
+	el.innerHTML = ordem
+		.map((t) => `<button type="button" class="tema${t.destaque ? ' destaque' : ''}" role="radio" data-id="${esc(t.id)}" aria-checked="${S.tema === t.id}">
+			${t.destaque ? '<em>Uso diário</em>' : ''}<b>${esc(t.nome)}</b><span>${esc(t.descricao || 'Sem descrição.')}</span>
+			<small>${t.regras ? `${t.regras} regra${t.regras > 1 ? 's' : ''} aprendida${t.regras > 1 ? 's' : ''}` : 'Ainda sem regras aprendidas'}</small></button>`)
+		.join('');
+	$('#seguir1').disabled = !S.tema;
+	// Tema com projeto fixo (Vídeos criadoras): sem nome nem formato, os vídeos vêm do Drive das criadoras.
+	$('#linhaForm').hidden = !!temaAtual()?.projetoFixo;
+	$('#passos li[data-passo="2"]').hidden = !!temaAtual()?.semMidias;
+};
+$('#temas').addEventListener('click', (e) => {
+	const b = e.target.closest('.tema');
+	if (!b) return;
+	S.tema = b.dataset.id;
+	guardar('tema', S.tema);
+	$('#erro1').textContent = '';
+	desenharTemas();
+});
+$('#formato').addEventListener('click', (e) => {
+	const b = e.target.closest('button');
+	if (!b) return;
+	S.formato = b.dataset.v;
+	guardar('formato', S.formato);
+	for (const x of $$('#formato button')) x.setAttribute('aria-checked', String(x === b));
+});
+const dataCurta = () => {
+	const d = new Date();
+	const z = (n) => String(n).padStart(2, '0');
+	return `${z(d.getDate())}${z(d.getMonth() + 1)}-${z(d.getHours())}${z(d.getMinutes())}`;
+};
+$('#seguir1').onclick = async () => {
+	const bt = $('#seguir1');
+	bt.disabled = true;
+	$('#erro1').textContent = '';
+	try {
+		const t = temaAtual();
+		if (t?.projetoFixo) {
+			// Sempre a mesma sessão: não cria um vídeo novo por dia.
+			const lista = await api('/api/projetos');
+			const achou = lista.find((p) => p.nome === t.projetoFixo);
+			if (achou) { S.projeto = achou.nome; S.formato = achou.formato ?? 'vertical'; }
+			else { const r = await api('/api/projetos', {nome: t.projetoFixo, tema: S.tema, formato: 'vertical'}); S.projeto = r.nome; S.formato = r.formato; }
+		} else {
+			const nome = $('#nome').value.trim() || `${S.tema}-${dataCurta()}`;
+			const r = await api('/api/projetos', {nome, tema: S.tema, formato: S.formato});
+			S.projeto = r.nome;
+			S.formato = r.formato;
+		}
+		guardar('projeto', S.projeto);
+		irPara(t?.semMidias ? 3 : 2);
+	} catch (e) {
+		$('#erro1').textContent = e.message;
+	} finally {
+		bt.disabled = !S.tema;
+	}
+};
+
+// ---------- 2 · Mídias ----------
+let envios = []; // {nome, tamanho, pct, estado: 'enviando'|'ok'|'falha', msg}
+let jaNoProjeto = [];
+const desenharArquivos = () => {
+	const lista = [
+		...envios.map((e) => ({...e})),
+		...jaNoProjeto.filter((m) => !envios.some((e) => e.nome === m.nome)).map((m) => ({nome: m.nome, tamanho: m.tamanho, estado: 'no-projeto'})),
+	];
+	$('#listaArquivos').innerHTML = lista
+		.map((f) => {
+			const info = f.estado === 'enviando' ? `${f.pct}%` : f.estado === 'falha' ? esc(f.msg || 'Falhou') : f.estado === 'ok' ? `${tamanho(f.tamanho)} · enviado` : `${tamanho(f.tamanho)} · no vídeo`;
+			const cls = f.estado === 'ok' || f.estado === 'no-projeto' ? 'ok' : f.estado === 'falha' ? 'falha' : '';
+			return `<li><span class="nome" title="${esc(f.nome)}">${esc(f.nome)}</span><span class="info ${cls}">${info}</span>${f.estado === 'enviando' ? `<div class="barra"><i style="width:${f.pct}%"></i></div>` : ''}</li>`;
+		})
+		.join('');
+	$('#avisoSem').hidden = lista.length > 0 || listaDrive.length > 0;
+};
+const atualizarMidias = async () => {
+	try {
+		jaNoProjeto = (await api(`/api/midias?projeto=${enc(S.projeto)}`)).midias ?? [];
+	} catch {}
+	desenharArquivos();
+};
+const abrirMidias = () => {
+	$('#rotuloVideo').textContent = `Vídeo: ${S.projeto}`;
+	envios = [];
+	listaDrive = [];
+	$('#escolha').hidden = true;
+	$('#statusDrive').hidden = true;
+	atualizarMidias();
+	carregarDriveSalvo();
+};
+const carregarDriveSalvo = async () => {
+	try {
+		const s = await api(`/api/drive-link/estado?projeto=${enc(S.projeto)}`);
+		if (s.estado === 'nenhum' || !s.lista?.length) return;
+		listaDrive = s.lista;
+		linkDrive = s.url;
+		if (['listado', 'ok'].includes(s.estado)) { mostrarDrive({estado: 'listado', total: s.lista.length}); desenharEscolha(); desenharArquivos(); }
+	} catch {}
+};
+let fila = Promise.resolve();
+const enviar = (file) => {
+	const e = {nome: file.name, tamanho: file.size, pct: 0, estado: 'enviando'};
+	envios = [e, ...envios.filter((x) => x.nome !== file.name)];
+	desenharArquivos();
+	fila = fila.then(
+		() =>
+			new Promise((ok) => {
+				const x = new XMLHttpRequest();
+				x.open('POST', `/api/midia?projeto=${enc(S.projeto)}&tipo=midias&nome=${enc(file.name)}`);
+				x.setRequestHeader('x-painel-token', T);
+				x.upload.onprogress = (ev) => {
+					if (ev.lengthComputable) { e.pct = Math.min(99, Math.round((ev.loaded / ev.total) * 100)); desenharArquivos(); }
+				};
+				x.onload = () => {
+					let j = {};
+					try { j = JSON.parse(x.responseText); } catch {}
+					if (x.status === 200 && !j.erro) { e.estado = 'ok'; e.pct = 100; }
+					else { e.estado = 'falha'; e.msg = j.erro || `Erro ${x.status}`; }
+					desenharArquivos();
+					ok();
+				};
+				x.onerror = () => { e.estado = 'falha'; e.msg = 'Falha de conexão'; desenharArquivos(); ok(); };
+				x.send(file);
+			}),
+	);
+	return fila;
+};
+const receber = async (arquivos) => {
+	const lista = [...arquivos];
+	if (!lista.length) return;
+	await Promise.all(lista.map(enviar));
+	atualizarMidias();
+};
+const soltar = $('#soltar');
+soltar.onclick = () => $('#arquivos').click();
+soltar.onkeydown = (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); $('#arquivos').click(); } };
+$('#arquivos').onchange = (e) => { receber(e.target.files); e.target.value = ''; };
+for (const ev of ['dragenter', 'dragover']) soltar.addEventListener(ev, (e) => { e.preventDefault(); soltar.classList.add('sobre'); });
+for (const ev of ['dragleave', 'drop']) soltar.addEventListener(ev, (e) => { e.preventDefault(); soltar.classList.remove('sobre'); });
+soltar.addEventListener('drop', (e) => receber(e.dataTransfer.files));
+// Soltar arquivo em qualquer lugar da página não pode abrir o vídeo no navegador.
+for (const ev of ['dragover', 'drop']) addEventListener(ev, (e) => { if (!e.target.closest?.('#soltar')) e.preventDefault(); });
+
+// Link do Drive: primeiro LISTA a pasta (sem baixar nada); você marca o que quer e só então baixa.
+let sondaDrive, listaDrive = [], linkDrive = '';
+const mostrarDrive = (s) => {
+	const box = $('#statusDrive');
+	box.hidden = false;
+	box.classList.toggle('erro', s.estado === 'erro');
+	$('.barra i', box).style.width = `${s.estado === 'erro' ? 0 : s.pct ?? 0}%`;
+	const texto =
+		s.estado === 'erro' ? s.erro
+		: s.estado === 'ok' ? `Pronto: ${s.total} arquivo${s.total === 1 ? '' : 's'} baixado${s.total === 1 ? '' : 's'}.${s.falhas?.length ? ` ${s.falhas.length} falharam.` : ''}`
+		: s.estado === 'listado' ? `Link anexado: ${s.total} arquivo${s.total === 1 ? '' : 's'}. Nada foi baixado; a IA puxa só o que precisar quando você pedir.`
+		: `${s.fase ?? 'Trabalhando'}${s.arquivo ? ` · ${s.arquivo}` : ''}`;
+	$('small', box).textContent = texto;
+};
+const marcados = () => $$('#escolhaLista input:checked').map((i) => i.value);
+const atualizarContagem = () => {
+	const n = marcados().length;
+	$('#baixarSel').textContent = n ? `Baixar ${n} selecionado${n > 1 ? 's' : ''}` : 'Baixar selecionados';
+	$('#baixarSel').disabled = !n;
+};
+const desenharEscolha = () => {
+	const ja = new Set(jaNoProjeto.map((m) => m.nome));
+	$('#escolha').hidden = !listaDrive.length;
+	$('#escolhaTitulo').textContent = `${listaDrive.length} arquivo${listaDrive.length === 1 ? '' : 's'} no link`;
+	$('#escolhaLista').innerHTML = listaDrive
+		.map((a) => {
+			const baixado = ja.has(a.nome.split('/').pop());
+			return `<li><label><input type="checkbox" value="${esc(a.id)}" ${baixado ? 'disabled' : ''}><span title="${esc(a.nome)}">${esc(a.nome)}</span>${baixado ? '<em>já baixado</em>' : ''}</label></li>`;
+		})
+		.join('');
+	atualizarContagem();
+};
+const acompanharDrive = () => {
+	clearInterval(sondaDrive);
+	sondaDrive = setInterval(async () => {
+		try {
+			const s = await api(`/api/drive-link/estado?projeto=${enc(S.projeto)}`);
+			if (s.estado === 'nenhum') return;
+			mostrarDrive(s);
+			if (s.lista?.length) { listaDrive = s.lista; if (s.estado === 'listado') linkDrive = s.url; }
+			if (!['rodando', 'listando'].includes(s.estado)) {
+				clearInterval(sondaDrive);
+				$('#anexar').disabled = false;
+				for (const b of ['#baixarSel', '#baixarTodos']) $(b).disabled = false;
+				if (s.estado === 'ok') { toast('Mídias do Drive baixadas.'); await atualizarMidias(); }
+				if (s.estado !== 'erro') desenharEscolha();
+			}
+		} catch {}
+	}, 900);
+};
+const baixarDrive = async (ids) => {
+	if (!ids.length) return;
+	for (const b of ['#baixarSel', '#baixarTodos']) $(b).disabled = true;
+	try {
+		await api('/api/drive-link', {projeto: S.projeto, url: linkDrive, modo: 'baixar', ids});
+		mostrarDrive({estado: 'rodando', fase: 'Começando', pct: 0});
+		acompanharDrive();
+	} catch (e) {
+		for (const b of ['#baixarSel', '#baixarTodos']) $(b).disabled = false;
+		mostrarDrive({estado: 'erro', erro: e.message});
+	}
+};
+$('#anexar').onclick = async () => {
+	const link = $('#linkDrive').value.trim();
+	if (!link) { $('#linkDrive').focus(); return; }
+	$('#anexar').disabled = true;
+	$('#escolha').hidden = true;
+	listaDrive = [];
+	try {
+		await api('/api/drive-link', {projeto: S.projeto, url: link, modo: 'listar', ia: true});
+		mostrarDrive({estado: 'listando', fase: 'Lendo a pasta do Drive', pct: 0});
+		acompanharDrive();
+	} catch (e) {
+		$('#anexar').disabled = false;
+		mostrarDrive({estado: 'erro', erro: e.message});
+	}
+};
+$('#linkDrive').onkeydown = (e) => { if (e.key === 'Enter') $('#anexar').click(); };
+$('#escolhaLista').addEventListener('change', atualizarContagem);
+$('#selTodos').onclick = () => { for (const i of $$('#escolhaLista input:not(:disabled)')) i.checked = true; atualizarContagem(); };
+$('#selNenhum').onclick = () => { for (const i of $$('#escolhaLista input')) i.checked = false; atualizarContagem(); };
+$('#baixarSel').onclick = () => baixarDrive(marcados());
+$('#baixarTodos').onclick = () => baixarDrive(listaDrive.map((a) => a.id));
+$('#voltar2').onclick = () => irPara(1);
+$('#seguir2').onclick = () => irPara(3);
+
+// ---------- 3 · Pedir a edição ----------
+let versaoPlayer = null, sondaPlayer;
+const carregarPlayer = (versao) => {
+	versaoPlayer = versao;
+	$('#player').src = `/player.html?projeto=${enc((NA_SALA && S.videoSala) || S.projeto)}&v=${enc(versao ?? '')}`;
+};
+const vigiarPlayer = () => {
+	clearInterval(sondaPlayer);
+	sondaPlayer = setInterval(async () => {
+		if (passoAtual !== 3) return;
+		try {
+			const p = await api('/api/player');
+			if (p.versao !== versaoPlayer) carregarPlayer(p.versao);
+		} catch {}
+	}, 5000);
+};
+
+let term, fit, ws, tentativas = 0, encerrado = false, tempoReconexao;
+const estado = (cls, texto, botao) => {
+	const f = $('#estadoTerm');
+	f.className = `faixa-estado ${cls}`;
+	$('span', f).textContent = texto;
+	const b = $('#reconectar');
+	b.hidden = !botao;
+	if (botao) b.textContent = botao;
+};
+const ajustar = () => {
+	if (!term || passoAtual !== 3) return;
+	try { fit.fit(); } catch {}
+};
+const iniciarTerminal = () => {
+	term = new Terminal({
+		fontFamily: 'ui-monospace,"Cascadia Code",Menlo,Consolas,monospace',
+		fontSize: 14,
+		lineHeight: 1.15,
+		cursorBlink: true,
+		scrollback: 8000,
+		allowProposedApi: true,
+		theme: {background: '#030405', foreground: '#eef3f3', cursor: '#12d4cd', selectionBackground: '#12d4cd55'},
+	});
+	fit = new FitAddon.FitAddon();
+	term.loadAddon(fit);
+	term.open($('#term'));
+	term.onData((d) => { if (ws?.readyState === 1) ws.send(JSON.stringify({t: 'i', d})); });
+	term.onResize(({cols, rows}) => { if (ws?.readyState === 1) ws.send(JSON.stringify({t: 'r', cols, rows})); });
+	// Ctrl+C com texto selecionado copia (como no Windows Terminal); sem seleção, interrompe o Claude como no cmd.
+	term.attachCustomKeyEventHandler((e) => {
+		if (e.type === 'keydown' && e.ctrlKey && !e.shiftKey && e.key.toLowerCase() === 'c' && term.hasSelection()) {
+			navigator.clipboard?.writeText(term.getSelection()).catch(() => {});
+			term.clearSelection();
+			return false;
+		}
+		return true;
+	});
+	new ResizeObserver(ajustar).observe($('#term'));
+};
+// Na Sala: só liga numa conversa que já está rodando (ligar o WebSocket abriria um Claude Code novo). Sem conversa,
+// espera e confere de novo a cada 5 s; o botão "Abrir de novo" (clique dela) pode abrir uma nova.
+const esperarConversa = async () => {
+	clearTimeout(tempoReconexao);
+	if (passoAtual !== 3 || !S.projeto) return;
+	let ativo = false;
+	try { ativo = (await api(`/api/terminal/estado?projeto=${enc(S.projeto)}`)).ativo; } catch {}
+	if (passoAtual !== 3) return;
+	if (ativo) conectar(true);
+	else {
+		estado('off', 'Nenhuma conversa rodando neste vídeo agora. Quando começar, aparece aqui sozinha.', 'Abrir de novo');
+		tempoReconexao = setTimeout(esperarConversa, 5000);
+	}
+};
+const conectar = (jaConferido) => {
+	if (NA_SALA && jaConferido !== true && jaConferido !== 'forcar') { esperarConversa(); return; }
+	clearTimeout(tempoReconexao);
+	encerrado = false;
+	try { ws?.close(); } catch {}
+	ajustar();
+	estado('', 'Conectando ao Claude Code…');
+	ws = new WebSocket(`ws://${location.host}/api/terminal?projeto=${enc(S.projeto)}&cols=${term.cols}&rows=${term.rows}&t=${enc(T)}`);
+	const meu = ws;
+	meu.onopen = () => { tentativas = 0; term.reset(); estado('on', NA_SALA ? 'Ao vivo · conversa do painel' : 'Claude Code conectado'); if (!NA_SALA) term.focus(); };
+	meu.onmessage = (ev) => {
+		let m;
+		try { m = JSON.parse(ev.data); } catch { return; }
+		if (m.t === 'o') { term.write(m.d); if (NA_SALA) vigiarVideoDaConversa(); }
+		else if (m.t === 'x') { encerrado = true; estado('off', 'O Claude Code foi encerrado.', 'Abrir de novo'); if (NA_SALA) tempoReconexao = setTimeout(esperarConversa, 5000); }
+		else if (m.t === 'e') { encerrado = true; estado('off', m.msg, 'Tentar de novo'); }
+	};
+	meu.onclose = () => {
+		if (meu !== ws || encerrado) return;
+		if (NA_SALA) { estado('off', 'Conexão perdida. Reconectando…'); tempoReconexao = setTimeout(esperarConversa, 3000); return; }
+		if (tentativas < 5) {
+			tentativas++;
+			estado('off', 'Conexão perdida. Reconectando…');
+			tempoReconexao = setTimeout(conectar, 1500 * tentativas);
+		} else estado('off', 'Não consegui reconectar.', 'Reconectar');
+	};
+};
+// Na Sala: a conversa (ex.: a das Vídeos criadoras) pode estar trabalhando em OUTRO vídeo (ex.: dj-festa). O vídeo
+// mostrado é o último projeto que a conversa citou na tela (comandos, caminhos, código); o título e o player seguem ele.
+let tempoVideo;
+const vigiarVideoDaConversa = () => {
+	clearTimeout(tempoVideo);
+	tempoVideo = setTimeout(() => {
+		if (!term || !S.nomesProjetos?.size) return;
+		const b = term.buffer.active;
+		let ultimo = null;
+		for (let i = Math.max(0, b.length - 1500); i < b.length; i++) {
+			const linha = b.getLine(i)?.translateToString(true) ?? '';
+			for (const m of linha.matchAll(/[a-z0-9]+(?:-[a-z0-9]+)+/g)) if (m[0] !== S.projeto && S.nomesProjetos.has(m[0])) ultimo = m[0];
+		}
+		if (ultimo && ultimo !== S.videoSala) { S.videoSala = ultimo; mostrarTitulo(); carregarPlayer(versaoPlayer); }
+	}, 1200);
+};
+const mostrarTitulo = () => {
+	const v = (NA_SALA && S.videoSala) || S.projeto;
+	const tv = S.temas.find((x) => x.projetoFixo === v) ?? S.temas.find((x) => x.projetos?.some((p) => p.nome === v)) ?? S.temas.find((x) => x.id === S.tema);
+	const tc = S.temas.find((x) => x.projetoFixo === S.projeto);
+	$('#tituloVideo').textContent = v;
+	$('#subVideo').textContent = `${tv ? tv.nome : 'Tema'} · ${S.formato === 'vertical' ? 'vertical 9:16' : 'horizontal 16:9'}${v !== S.projeto ? ` · conversa: ${tc ? tc.nome : S.projeto}` : ''}`;
+};
+const abrirPedido = () => {
+	mostrarTitulo();
+	$('#palco').classList.toggle('horizontal', S.formato !== 'vertical');
+	$('#subDrive').textContent = '';
+	api(`/api/drive-link/estado?projeto=${enc(S.projeto)}`).then((s) => { if (s.lista?.length) $('#subDrive').textContent = `Drive anexado · ${s.lista.length} arquivo${s.lista.length === 1 ? '' : 's'} · a IA puxa o que precisar`; }).catch(() => {});
+	api('/api/player').then((p) => carregarPlayer(p.versao)).catch(() => carregarPlayer(''));
+	vigiarPlayer();
+	desenharAtalhos();
+	if (!term) iniciarTerminal();
+	// Espera o painel aparecer para medir o tamanho certo do terminal antes de conectar.
+	setTimeout(() => { ajustar(); if (!ws || ws.readyState > 1) conectar(); else if (!NA_SALA) term.focus(); }, 80);
+};
+// Botões de pedido pronto (tema.json "atalhos"): digitam o pedido no Claude Code e apertam Enter.
+const temaDoProjeto = () => S.temas.find((t) => t.projetoFixo === S.projeto) ?? S.temas.find((t) => t.projetos?.some((p) => p.nome === S.projeto));
+const desenharAtalhos = () => {
+	const t = temaDoProjeto() ?? temaAtual();
+	const lista = t?.atalhos ?? [];
+	$('#atalhos').hidden = !lista.length;
+	$('#maisMidias').hidden = !!t?.semMidias;
+	$('#atalhosLista').innerHTML = lista.map((a, i) => `<button class="btn mini${a.destaque ? ' principal' : ''}" data-i="${i}" title="${esc(a.texto)}">${esc(a.rotulo)}</button>`).join('');
+	$('#atalhosLista').onclick = (e) => {
+		const b = e.target.closest('button');
+		if (b) mandarPedido(lista[Number(b.dataset.i)]);
+	};
+};
+const mandarPedido = (a) => {
+	if (!a) return;
+	let texto = a.texto;
+	if (a.pedir) {
+		const v = prompt(a.pergunta || 'Qual?');
+		if (!v?.trim()) return;
+		texto = texto.replaceAll(`{${a.pedir}}`, v.trim());
+	}
+	if (a.confirmar && !confirm(a.confirmar)) return;
+	if (ws?.readyState !== 1) { toast('O Claude Code ainda não está conectado. Espere um instante e clique de novo.'); return; }
+	// Texto e Enter separados: colado junto, o Claude Code trata o Enter como parte do texto.
+	ws.send(JSON.stringify({t: 'i', d: texto.replace(/\s+/g, ' ').trim()}));
+	setTimeout(() => { if (ws?.readyState === 1) ws.send(JSON.stringify({t: 'i', d: String.fromCharCode(13)})); }, 250);
+	toast(`Pedido enviado: ${a.rotulo}`);
+	term?.focus();
+};
+$('#reconectar').onclick = () => { tentativas = 0; if (encerrado) term.reset(); conectar('forcar'); };
+$('#maisMidias').onclick = () => irPara(2);
+$('#reiniciar').onclick = async () => {
+	if (!confirm('Encerrar esta conversa e começar uma nova com o Claude Code?')) return;
+	try {
+		encerrado = true;
+		await api('/api/terminal/reiniciar', {projeto: S.projeto});
+		term.reset();
+		tentativas = 0;
+		setTimeout(conectar, 400);
+	} catch (e) { toast(e.message); }
+};
+$('#janela').onclick = async () => {
+	try { await api('/api/abrir-code', {projeto: S.projeto}); toast('Abri o Claude Code numa janela separada.'); } catch (e) { toast(e.message); }
+};
+$('#trocar').onclick = () => {
+	try { ws?.close(); } catch {}
+	ws = null;
+	encerrado = true;
+	clearTimeout(tempoReconexao);
+	guardar('projeto', null);
+	S.projeto = null;
+	S.videoSala = null;
+	iniciar(false);
+};
+
+// ---------- Começo ----------
+// Na Sala: qual conversa mostrar. Primeiro o vídeo que ela escolheu aqui dentro (se a conversa dele está rodando),
+// depois a conversa fixa das Vídeos criadoras (onde o Bob e a revisão mandam os pedidos), depois outro tema fixo rodando.
+// Nada rodando: fica na das Vídeos criadoras, esperando ela começar.
+const projetoDaSala = async () => {
+	let lista = [];
+	try { lista = await api('/api/projetos'); } catch {}
+	const existe = (n) => n && (lista.some((p) => p.nome === n) || S.temas.some((t) => t.projetoFixo === n));
+	const fixos = [...S.temas].sort((a, b) => Number(b.destaque) - Number(a.destaque)).map((t) => t.projetoFixo).filter(Boolean);
+	S.nomesProjetos = new Set([...lista.map((p) => p.nome), ...S.temas.flatMap((t) => (t.projetos ?? []).map((p) => p.nome))]);
+	// A Sala disse qual vídeo está trabalhando (último pedido que ela entregou ao painel): é essa conversa que aparece.
+	if (S.pedidoSala && existe(S.pedidoSala)) return {nome: S.pedidoSala, lista};
+	// A conversa fixa primeiro: é nela que o Bob, a revisão e os pedidos de edição trabalham. Um vídeo aberto à toa aqui
+	// dentro (sessão vazia) não pode tomar o lugar dela.
+	const candidatos = [...new Set([...fixos, lembrar('projeto')])].filter(existe);
+	for (const n of candidatos) {
+		try { if ((await api(`/api/terminal/estado?projeto=${enc(n)}`)).ativo) return {nome: n, lista}; } catch {}
+	}
+	return fixos[0] ? {nome: fixos[0], lista} : null;
+};
+let vezSala = 0; // duas escolhas ao mesmo tempo (começo e aviso da Sala): vale a mais nova
+const abrirNaSala = async () => {
+	const vez = ++vezSala;
+	const achado = await projetoDaSala();
+	if (vez !== vezSala) return true;
+	if (!achado) return false;
+	const t = S.temas.find((x) => x.projetoFixo === achado.nome) ?? S.temas.find((x) => x.projetos?.some((p) => p.nome === achado.nome));
+	const p = achado.lista.find((x) => x.nome === achado.nome);
+	S.projeto = achado.nome;
+	S.videoSala = null;
+	if (t) S.tema = t.id;
+	S.formato = p?.formato ?? 'vertical';
+	irPara(3);
+	return true;
+};
+// Na Sala: a Sala avisa (postMessage da página que abriu este painel) quando entrega um pedido à conversa de outro vídeo.
+// Troca só o que aparece aqui: fecha a ligação de acompanhar a conversa anterior (ela continua rodando no painel) e
+// liga na conversa do vídeo novo; se ela ainda não começou, espera e aparece sozinha quando começar.
+const abrirVideoDaSala = async (nome) => {
+	S.pedidoSala = nome;
+	if (!S.temas.length || (nome === S.projeto && passoAtual === 3)) return; // ainda abrindo: o começo já usa o pedido
+	try { ws?.close(); } catch {}
+	ws = null;
+	encerrado = true;
+	clearTimeout(tempoReconexao);
+	term?.reset();
+	if (!(await abrirNaSala())) S.pedidoSala = '';
+};
+if (NA_SALA) addEventListener('message', (e) => {
+	if (e.source !== parent || parent === window || e.data?.tipo !== 'painel:abrir') return;
+	const nome = nomeVideoOk(e.data.projeto);
+	if (nome) abrirVideoDaSala(nome);
+});
+const iniciar = async (automatico = true) => {
+	irPara(1);
+	if (NA_SALA && automatico && (await abrirNaSala())) return;
+	const lembrado = lembrar('projeto');
+	const box = $('#continuar');
+	box.hidden = true;
+	if (lembrado) {
+		try {
+			const lista = await api('/api/projetos');
+			if (lista.some((p) => p.nome === lembrado)) {
+				box.innerHTML = `<span>Você estava editando <b>${esc(lembrado)}</b>.</span><button class="btn" id="retomar">Continuar esse vídeo</button>`;
+				box.hidden = false;
+				$('#retomar').onclick = () => { S.projeto = lembrado; irPara(3); };
+			}
+		} catch {}
+	}
+};
+(async () => {
+	if (!T) {
+		$('#p1').innerHTML = '<div class="cabeca"><h1>Abra pelo atalho do painel</h1><p>Este endereço precisa do código de acesso. Feche esta aba e abra o painel pelo atalho “Painel de Edição”.</p></div>';
+		return;
+	}
+	$('#linkRevisar').href = `/revisar.html#${T}`;
+	S.formato = lembrar('formato') || 'vertical';
+	for (const x of $$('#formato button')) x.setAttribute('aria-checked', String(x.dataset.v === S.formato));
+	try {
+		S.temas = (await api('/api/temas')).temas ?? [];
+		const ult = lembrar('tema');
+		S.tema = S.temas.some((t) => t.id === ult) ? ult : null;
+	} catch (e) {
+		$('#temas').innerHTML = `<div class="carregando">Não consegui carregar os temas: ${esc(e.message)}</div>`;
+		return;
+	}
+	desenharTemas();
+	iniciar();
+})();

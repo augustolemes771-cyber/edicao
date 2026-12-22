@@ -1,0 +1,139 @@
+{
+ "projeto": "v1712-ad06",
+ "fonteQ": "public/projetos/v1712-ad06/orig.mov",
+ "fonteR": "public/projetos/v1712-ad06/orig.mov",
+ "mascara": "public/projetos/mk-v1712-ad06/mascara.mp4",
+ "pares": [
+  {
+   "q": [
+    0.78,
+    5.33
+   ],
+   "falaQ": [
+    0.88,
+    5.18
+   ],
+   "pergunta": "",
+   "r": [
+    11.25,
+    14.63
+   ],
+   "falaR": [
+    11.45,
+    14.48
+   ],
+   "resposta": "",
+   "idleR": [
+    [
+     5.33,
+     11.25
+    ]
+   ],
+   "idleQ": [
+    [
+     5.33,
+     11.3
+    ]
+   ]
+  },
+  {
+   "q": [
+    19.95,
+    23.65
+   ],
+   "falaQ": [
+    20.05,
+    23.5
+   ],
+   "pergunta": "",
+   "r": [
+    28.52,
+    32.55
+   ],
+   "falaR": [
+    28.73,
+    32.4
+   ],
+   "resposta": "",
+   "idleR": [
+    [
+     23.65,
+     28.52
+    ]
+   ],
+   "idleQ": [
+    [
+     23.65,
+     28.58
+    ]
+   ]
+  },
+  {
+   "q": [
+    44.02,
+    45.7
+   ],
+   "falaQ": [
+    44.12,
+    45.55
+   ],
+   "pergunta": "",
+   "r": [
+    52.8,
+    54.25
+   ],
+   "falaR": [
+    53.0,
+    54.1
+   ],
+   "resposta": "",
+   "idleR": [
+    [
+     45.7,
+     52.8
+    ]
+   ],
+   "idleQ": [
+    [
+     45.7,
+     52.85
+    ]
+   ]
+  },
+  {
+   "q": [
+    61.7,
+    63.18
+   ],
+   "falaQ": [
+    61.8,
+    63.03
+   ],
+   "pergunta": "",
+   "r": [
+    70.2,
+    72.1
+   ],
+   "falaR": [
+    70.4,
+    71.95
+   ],
+   "resposta": "",
+   "idleR": [
+    [
+     63.18,
+     70.2
+    ]
+   ],
+   "idleQ": [
+    [
+     63.18,
+     70.25
+    ]
+   ]
+  }
+ ],
+ "resto": 72.1,
+ "_nota": "RASCUNHO do duplas-medir.py: confira cada fala com a copy (pergunta/resposta = TEXTO DA COPY), o lado (x por par), se ela fica no lugar e calada nas esperas (folha/--stills), \"resto\"/\"restoFonte\"/\"restoTrechos\" e, se a mão passa por cima de quem responde, \"mascaraR\". Depois: duplas-lado.py <config> --checar e --mascaras.",
+ "_avisos": []
+}

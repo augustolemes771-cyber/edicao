@@ -1,0 +1,26 @@
+{
+ "projeto": "fe-1612-ad05",
+ "fonteQ": "public/projetos/fe-1612-ad05/orig.mov",
+ "fonteR": "public/projetos/fe-1612-ad05/orig.mov",
+ "mascara": "public/projetos/mk-fe-1612-ad05/mascara.mp4",
+ "mascaraR": "public/projetos/mk-fe-1612-ad05r/mascara.mp4",
+ "recorte": {"espelhar": false, "x": 0, "y": 0, "escala": 1.0},
+ "fundo": {"escala": 1.15, "x": 0, "y": 0},
+ "pares": [
+  {"q": [1.68, 4.45], "falaQ": [1.78, 4.35], "pergunta": "Eu acordo cansada mesmo dormindo 8 horas.",
+   "r": [24.65, 26.0], "falaR": [24.78, 25.9], "resposta": "Vitamina B12.",
+   "idleR": [[21.1, 24.65]], "idleQ": [[4.45, 5.0]]},
+  {"q": [5.0, 7.55], "falaQ": [5.1, 7.45], "pergunta": "Eu tô sem energia, sem ânimo pra nada.",
+   "r": [29.75, 31.35], "falaR": [29.88, 31.25], "resposta": "Vitamina B3.",
+   "idleR": [[26.0, 29.75]], "idleQ": [[7.55, 9.4]]},
+  {"q": [9.4, 13.5], "falaQ": [9.5, 13.4], "pergunta": "Meu cabelo e minha unha são tão fracos, quebrando por qualquer coisinha.",
+   "r": [40.35, 42.15], "falaR": [40.48, 42.05], "resposta": "Vitamina B7.",
+   "idleR": [[31.35, 40.35]], "idleQ": [[13.5, 16.4]]},
+  {"q": [16.45, 20.55], "falaQ": [16.58, 20.45], "pergunta": "Minha imunidade tá lá embaixo, qualquer ventinho eu já fico mal.",
+   "r": [45.05, 46.85], "falaR": [45.18, 46.68], "resposta": "Vitamina B6.",
+   "idleR": [[42.15, 45.05]], "idleQ": [[20.55, 21.0]]}
+ ],
+ "resto": 46.85,
+ "saiEntra": {"dur": 0.35, "lado": "esquerda", "px": 1080},
+ "_nota": "21/12: 1 arquivo (bruto 30 fps copiado para orig.mov). Quem pergunta = Fernanda de blusa florida inclinada entrando pela esquerda (0-21 s, as 4 queixas seguidas); quem responde = Fernanda de camiseta cinza Friends em pé no centro com a taça, joga o comprimido e diz 'Vitamina B..' (21-47 s); corpo da cinza a partir de 46,85. Modelo: le-2911-ad05 (mesma ref ssstik.io_1795281074632, saiEntra pedido do usuário 03/12)."
+}

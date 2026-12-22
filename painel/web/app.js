@@ -256,13 +256,15 @@ function carregarFontes() {
 async function carregarTemas() {
 	S.temas = await api('/api/temas');
 	const atual = temaAtual() || lerLocal('tema', '');
-	$('#tema').innerHTML = S.temas.temas.map((t) => `<option value="${esc(t.id)}">${esc(t.nome)}</option>`).join('');
+	const opTema = (t) => `<option value="${esc(t.id)}">${esc(t.nome)}</option>`;
+	const redesT = S.temas.temas.filter((t) => t.grupo === 'redes');
+	$('#tema').innerHTML = S.temas.temas.filter((t) => t.grupo !== 'redes').map(opTema).join('') + (redesT.length ? `<optgroup label="Redes sociais">${redesT.map(opTema).join('')}</optgroup>` : '');
 	$('#tema').value = S.temas.temas.some((t) => t.id === atual) ? atual : S.temas.temas[0]?.id || '';
 }
 async function carregarProjetos() {
 	S.projetos = await api('/api/projetos');
 	const atual = proj() || lerLocal('projeto', '');
-	const grupos = S.temas.temas.filter((t) => t.projetos.length).map((t) => `<optgroup label="${esc(t.nome)}">${t.projetos.map((p) => `<option value="${esc(p.nome)}">${esc(p.nome)}</option>`).join('')}</optgroup>`).join('');
+	const grupos = S.temas.temas.filter((t) => t.projetos.length).map((t) => `<optgroup label="${esc(t.grupo === 'redes' ? 'Redes sociais › ' + t.nome : t.nome)}">${t.projetos.map((p) => `<option value="${esc(p.nome)}">${esc(p.nome)}</option>`).join('')}</optgroup>`).join('');
 	const sem = S.temas.semTema.map((p) => `<option value="${esc(p.nome)}">${esc(p.nome)}</option>`).join('');
 	$('#projeto').innerHTML = '<option value="">(nenhum vídeo)</option>' + grupos + (sem ? `<optgroup label="Sem tema">${sem}</optgroup>` : '');
 	$('#projeto').value = S.projetos.some((p) => p.nome === atual) ? atual : '';
@@ -327,7 +329,9 @@ const urlPack = (arq) => '/pack/' + String(arq).split('/').map(enc).join('/') + 
 function renderBiblioteca() {
 	const b = S.bib;
 	if (!b) return;
-	const {temas, semTema} = S.temas;
+	const {temas: todosTemas, semTema} = S.temas;
+	const temas = todosTemas.filter((t) => t.grupo !== 'redes');
+	const perfisRedes = todosTemas.filter((t) => t.grupo === 'redes');
 	const plural = (n, s, p) => `${n} ${n === 1 ? s : p}`;
 	const temasHtml = temas.map((t) =>
 		`<details class="sub" data-id="tema-${esc(t.id)}" data-busca="${esc(semAcento(t.nome + ' ' + t.descricao))}" ${abertas['tema-' + t.id] ? 'open' : ''}><summary>${ic('chevron', 'seta')}<span>${esc(t.nome)}</span><span class="cont">${t.projetos.length}</span></summary><div class="sub-corpo">` +
@@ -356,6 +360,7 @@ function renderBiblioteca() {
 		(pack.length && ocultos ? `<small class="ajuda" style="display:block;margin-top:8px;color:var(--mudo)">${ocultos} itens do catálogo ficam escondidos (não estão neste computador ou não abrem aqui).</small>` : '');
 
 	$('#bibLista').innerHTML =
+		secao('redes', 'Redes sociais', 'share', perfisRedes.length, `<p class="desc">Um tema para cada perfil conectado à Postagem. Cada perfil guarda os próprios vídeos e o próprio aprendizado.</p>` + item({nome: 'Ver todos os perfis', sub: plural(perfisRedes.length, 'perfil', 'perfis'), icone: 'grid', classe: 'destaque', attrs: 'data-redes="1"'}) + perfisRedes.map((t) => item({nome: t.nome, sub: `${plural(t.projetos.length, 'vídeo', 'vídeos')} · ${plural(t.regras, 'regra', 'regras')}`, icone: 'folder', attrs: `data-tema="${esc(t.id)}"`})).join(''), true) +
 		secao('temas', 'Templates por tema', 'grid', temas.length, temasHtml, true) +
 		secao('salvos', 'Salvos por você', 'bookmark', (b.salvos ?? []).length, (b.salvos ?? []).map((s) => item({nome: s.nome, sub: s.descricao, icone: 'bookmark', pedido: `Usa "${s.nome}" da biblioteca`, arq: s.arquivo})).join(''), true) +
 		secao('pack', 'Pack', 'layers', pack.length, packHtml, false, true) +
@@ -413,6 +418,7 @@ $('#bibLista').onclick = async (e) => {
 	if (b?.dataset.arq) return verArquivo(b.dataset.arq);
 	if (b?.dataset.packVer !== undefined) return verMidia(b.dataset.packVer, b.dataset.nome);
 	if (b?.hasAttribute('data-importar-pack')) return importarPack();
+	if (e.target.closest('[data-redes]')) return abrirRedes();
 	const ti = e.target.closest('[data-tema]');
 	if (ti) return abrirTema(ti.dataset.tema);
 	const i = e.target.closest('[data-p]');
@@ -423,7 +429,7 @@ async function usarPedido(texto, {enviar = false} = {}) {
 	if (enviar) {
 		try {
 			await api('/api/abrir-code', {projeto: proj(), pedido: texto});
-			aviso('Claude Code aberto numa janela nova, já com o pedido. Acompanhe por lá; o player atualiza sozinho.', 'ok', {ms: 5000});
+			aviso('Claude Code aberto numa janela nova, já com o pedido. Acompanhe por lá; quando mudar, clique em Atualizar vídeo.', 'ok', {ms: 5000});
 		} catch (e) { avisoErro(e, 'Não abri o Claude Code'); }
 		return;
 	}
@@ -457,7 +463,7 @@ $('#studio').onclick = () => studio();
 $('#abrirCode').onclick = async () => {
 	try {
 		await api('/api/abrir-code', {projeto: proj()});
-		aviso(`Claude Code aberto numa janela nova${proj() ? `, já no vídeo “${proj()}”` : ''}. Faça os pedidos por lá; o player atualiza sozinho.`, 'ok', {ms: 5000});
+		aviso(`Claude Code aberto numa janela nova${proj() ? `, já no vídeo “${proj()}”` : ''}. Faça os pedidos por lá; quando mudar, clique em Atualizar vídeo.`, 'ok', {ms: 5000});
 	} catch (e) { avisoErro(e, 'Não abri o Claude Code'); }
 };
 $('#salvar').onclick = async () => {
@@ -499,6 +505,22 @@ $('#novoTema').onclick = () => {
 		} catch (e) { avisoErro(e, 'Não criei o tema'); }
 	};
 };
+async function abrirRedes() {
+	let ts;
+	try { ({temas: ts} = await api('/api/temas')); } catch (e) { return avisoErro(e); }
+	const perfis = ts.filter((t) => t.grupo === 'redes');
+	const redes = [...new Set(perfis.map((t) => t.rede || 'outras'))];
+	const cartao = (t) => `<div class="card"><div class="c-cab">${ic('share')}<b>${esc(t.nome)}</b><span class="selo">${esc(t.rede || '')}</span></div>` +
+		`<p class="t-desc">${t.projetos.length} vídeo${t.projetos.length === 1 ? '' : 's'} · ${t.regras} regra${t.regras === 1 ? '' : 's'} aprendida${t.regras === 1 ? '' : 's'}${t.descricao ? '<br>' + esc(t.descricao) : ''}</p>` +
+		`<div class="acoes"><button class="btn primario mini" data-perfil="${esc(t.id)}">${ic('grid')}<span>Abrir perfil</span></button></div></div>`;
+	$('#tvc').innerHTML = `<div class="t-cab"><h1><small>Redes sociais</small>Perfis conectados</h1><button class="btn icone fantasma" id="tvx" aria-label="Fechar">${ic('x')}</button></div>` +
+		`<p class="t-desc">Cada perfil é um tema: os vídeos, os modelos e o aprendizado ficam separados por perfil.</p>` +
+		(redes.map((r) => `<div class="t-secao"><h3>${esc(r)}</h3></div><div class="grade">${perfis.filter((t) => (t.rede || 'outras') === r).map(cartao).join('')}</div>`).join('') ||
+			`<div class="vazio">${ic('film')}<b>Nenhum perfil ainda</b>Os perfis aparecem aqui quando a Postagem produz o primeiro vídeo deles.</div>`);
+	$('#tv').hidden = false;
+	$('#tvx').onclick = () => ($('#tv').hidden = true);
+	$('#tvc').onclick = (e) => { const b = e.target.closest('[data-perfil]'); if (b) abrirTema(b.dataset.perfil); };
+}
 async function abrirTema(id) {
 	let ts, ps;
 	try { [{temas: ts}, ps] = await Promise.all([api('/api/temas'), api('/api/projetos')]); }
@@ -593,7 +615,7 @@ function abrirNovoVideo({tema = temaAtual(), base = ''} = {}) {
 	abrirModal({
 		titulo: base ? `Novo vídeo no estilo de "${base}"` : 'Novo vídeo',
 		corpo: `<div class="campo"><label class="rotulo" for="nvNome">Nome do vídeo</label><input id="nvNome" type="text" autofocus placeholder="Ex.: depoimento-joana ou Aula 3 de investimentos"><span class="ajuda" id="nvSlug">Use um nome curto. Vira a pasta do projeto.</span></div>` +
-			`<div class="grade-2"><div class="campo"><label class="rotulo" for="nvTema">Tema</label><select id="nvTema">${S.temas.temas.map((t) => `<option value="${esc(t.id)}" ${t.id === tema ? 'selected' : ''}>${esc(t.nome)}</option>`).join('')}</select></div>` +
+			`<div class="grade-2"><div class="campo"><label class="rotulo" for="nvTema">Tema</label><select id="nvTema">${(() => { const op = (t) => `<option value="${esc(t.id)}" ${t.id === tema ? 'selected' : ''}>${esc(t.nome)}</option>`; const rd = S.temas.temas.filter((t) => t.grupo === 'redes'); return S.temas.temas.filter((t) => t.grupo !== 'redes').map(op).join('') + (rd.length ? `<optgroup label="Redes sociais">${rd.map(op).join('')}</optgroup>` : ''); })()}</select></div>` +
 			`<div class="campo"><span class="rotulo">Formato</span><div class="segmentos"><label><input type="radio" name="nvFormato" value="vertical" ${formato === 'vertical' ? 'checked' : ''}><span>${ic('vertical')}Vertical</span></label><label><input type="radio" name="nvFormato" value="horizontal" ${formato === 'horizontal' ? 'checked' : ''}><span>${ic('horizontal')}Horizontal</span></label></div></div></div>` +
 			`<div class="campo"><label class="rotulo" for="nvBase">Copiar o estilo de <small>(opcional)</small></label><select id="nvBase"><option value="">Começar do zero (segue o aprendizado do tema)</option>${todos.map((p) => `<option value="${esc(p.nome)}" ${p.nome === base ? 'selected' : ''}>${esc(p.nome)} · ${esc(p.formato)}</option>`).join('')}</select><span class="ajuda">Mesma estrutura de cenas, câmera, legenda, ritmo e sons; só o conteúdo muda.</span></div>` +
 			`<div class="campo"><label class="rotulo" for="nvDesc">Sobre o que é o vídeo <small>(opcional)</small></label><textarea id="nvDesc" rows="3" placeholder="Ex.: Reels de 40 s explicando juros compostos, com gancho forte e legenda grande."></textarea></div>`,
@@ -748,7 +770,7 @@ async function abrirPreferencias(inicial = 'edicao') {
 			`<p class="pref-desc">Status: ${S.claude ? (S.claude.instalado ? (S.claude.logado ? '<span class="selo ok">instalado e conectado</span>' : '<span class="selo alerta">falta entrar na conta</span>') : '<span class="selo erro">não instalado</span>') : '—'}</p>` +
 			(S.claude?.instalado ? `<p class="pref-desc">Conta: <b>${S.claude.logado ? esc(S.claude.email || 'conectada') : 'nenhuma'}</b></p><div class="linha"><button type="button" class="btn" id="pfTrocarConta">${ic('key')}<span>${S.claude.logado ? 'Trocar de conta' : 'Entrar na conta'}</span></button></div>` : ''),
 		pc: `<h4>Este computador</h4><p class="pref-desc">Só valem aqui. Ajuste se o Studio ou o render estiverem lentos ou falhando.</p>` +
-			chave('config.sincronizar', c.sincronizar ?? true, 'Sincronizar com a nuvem sozinho', 'A cada 20 s o painel puxa o que foi editado numa sessão do Claude na nuvem (o player atualiza sozinho) e envia os seus ajustes, transcrições e projetos. Os vídeos não vão para a nuvem.') +
+			chave('config.sincronizar', c.sincronizar ?? true, 'Sincronizar com a nuvem sozinho', 'A cada 20 s o painel puxa o que foi editado numa sessão do Claude na nuvem (o botão Atualizar vídeo avisa quando chega) e envia os seus ajustes, transcrições e projetos. Os vídeos não vão para a nuvem.') +
 			chave('config.gpuStudio', c.gpuStudio ?? true, 'Usar a placa de vídeo (GPU) no Studio', 'Abre o Studio num navegador com aceleração forçada.') +
 			chave('config.gpuCodificador', c.gpuCodificador ?? true, 'Usar o codificador da placa de vídeo no render', 'NVENC/QuickSync/AMF: exporta mais rápido. Desligue se o vídeo sair com defeito.') +
 			txt('config.navegadorRender', c.navegadorRender, 'Navegador usado no render', 'deixe vazio para automático', 'text', 'Caminho de um Chrome/Chromium específico, se precisar.'),
@@ -2054,9 +2076,10 @@ async function pollBloco() {
 $('#stBloco').onclick = () => { mostrarAba('render'); if (celular()) verSecao('lado'); };
 
 // ---------- Player embutido + linha do tempo (layout tipo CapCut) ----------
-// O player é a mesma composição do Studio, compilada pelo painel e recarregada sozinha quando a edição muda (mantendo o quadro).
+// O player é a mesma composição do Studio, compilada pelo painel. Versão nova só entra no clique em
+// "Atualizar vídeo" (mantendo o quadro) ou depois de um ajuste feito aqui mesmo: recarregar sozinho interrompia quem assistia.
 // Ele manda a montagem (trechos, cenas, legenda, câmera, sons) e o quadro atual; a linha do tempo desenha isso.
-const PL = {meta: null, quadro: 0, tocando: false, versao: 0, projeto: null, mudo: false, sel: null, px: 40};
+const PL = {meta: null, quadro: 0, tocando: false, versao: 0, projeto: null, mudo: false, volume: 100, sel: null, px: 40, marca: null, nova: false, ajusteEm: 0, arrastando: false};
 const plEl = () => $('#player');
 const paraPlayer = (d) => plEl()?.contentWindow?.postMessage({paraPlayer: true, ...d}, location.origin);
 const fmtT = (s, comQuadro = false) => {
@@ -2065,11 +2088,12 @@ const fmtT = (s, comQuadro = false) => {
 	const base = `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}:${String(x).padStart(2, '0')}`;
 	return comQuadro && PL.meta ? `${base}:${String(Math.floor((s % 1) * PL.meta.fps)).padStart(2, '0')}` : base;
 };
-// Versão nova do player carregando escondida atrás da atual (sem tela preta): troca quando ela avisa "pronto".
+// Versão nova do player carregando escondida atrás da atual (sem tela preta): troca quando a imagem dela está pronta.
 function trocarPlayer() {
 	const p = proj();
 	const atual = plEl();
-	if (!p || !atual || atual.hidden || PL.projeto !== p || !PL.meta) return carregarPlayer({manterQuadro: true});
+	PL.nova = false;
+	if (!p || !atual || atual.hidden || PL.projeto !== p || !PL.meta) { carregarPlayer({manterQuadro: true}); return; }
 	cancelarTroca();
 	const f = document.createElement('iframe');
 	f.title = 'Player do vídeo';
@@ -2078,19 +2102,39 @@ function trocarPlayer() {
 	f.src = `/player.html?projeto=${enc(p)}&v=${PL.versao}#quadro=${PL.quadro}`;
 	atual.after(f);
 	const pend = {f, meta: null, projeto: p};
-	pend.timer = setTimeout(() => concluirTroca(pend), 15000);
+	pend.timer = setTimeout(() => {
+		if (PL.pendente !== pend) return;
+		cancelarTroca();
+		PL.nova = true;
+		mostrarNova();
+		aviso('A versão nova ainda não abriu. Deixei a que estava; tente de novo daqui a pouco.', 'alerta', {ms: 4000});
+	}, 30000);
 	PL.pendente = pend;
+	mostrarNova();
 }
+function mostrarNova() {
+	const b = $('#plAtualizar');
+	b.hidden = !proj();
+	b.disabled = !!PL.pendente;
+	b.classList.toggle('tem-nova', PL.nova);
+	$('#plAviso').textContent = PL.pendente ? 'Carregando…' : PL.nova ? 'Tem versão nova' : '';
+}
+const imagemPronta = (f) => { try { return [...f.contentDocument.querySelectorAll('video')].every((v) => v.readyState >= 2 && !v.seeking); } catch { return true; } };
+const mandarSom = () => { paraPlayer({cmd: 'volume', volume: PL.volume / 100}); paraPlayer({cmd: 'mudo', mudo: PL.mudo || PL.volume === 0}); };
 function cancelarTroca() {
 	if (!PL.pendente) return;
 	clearTimeout(PL.pendente.timer);
+	clearInterval(PL.pendente.espera);
 	PL.pendente.f.remove();
 	PL.pendente = null;
+	mostrarNova();
 }
 function concluirTroca(pend) {
 	if (PL.pendente !== pend) return;
 	clearTimeout(pend.timer);
+	clearInterval(pend.espera);
 	PL.pendente = null;
+	mostrarNova();
 	if (proj() !== pend.projeto) { pend.f.remove(); return; }
 	const tocava = PL.tocando;
 	plEl()?.remove();
@@ -2099,12 +2143,15 @@ function concluirTroca(pend) {
 	if (pend.meta) PL.meta = pend.meta;
 	renderLinha();
 	renderDetalhes();
-	paraPlayer({cmd: 'ir', quadro: PL.quadro});
-	if (PL.mudo) paraPlayer({cmd: 'mudo', mudo: true});
+	irPara(PL.quadro);
+	mandarSom();
 	if (tocava) paraPlayer({cmd: 'play'});
 }
 function carregarPlayer({manterQuadro = false} = {}) {
 	cancelarTroca();
+	PL.nova = false;
+	PL.marca = null;
+	mostrarNova();
 	const p = proj();
 	const f = plEl();
 	$('#plTitulo').textContent = p || 'Player';
@@ -2114,7 +2161,7 @@ function carregarPlayer({manterQuadro = false} = {}) {
 		f.hidden = true; f.removeAttribute('src');
 		PL.meta = null; renderLinha(); renderDetalhes();
 		$('#palcoVazio').hidden = false;
-		$('#palcoVazio').innerHTML = `${ic('film')}<b>Escolha um vídeo no topo</b>O vídeo toca aqui, com a linha do tempo embaixo. Os pedidos de edição vão pelo Claude Code; o player atualiza sozinho a cada mudança.`;
+		$('#palcoVazio').innerHTML = `${ic('film')}<b>Escolha um vídeo no topo</b>O vídeo toca aqui, com a linha do tempo embaixo. Os pedidos de edição vão pelo Claude Code; quando houver versão nova, o botão Atualizar vídeo avisa.`;
 		return;
 	}
 	if (PL.projeto !== p) { PL.meta = null; PL.quadro = 0; PL.sel = null; manterQuadro = false; carregarAjustes(); }
@@ -2130,8 +2177,10 @@ addEventListener('message', (e) => {
 	const d = e.data;
 	const pend = PL.pendente;
 	if (pend && e.source === pend.f.contentWindow) {
-		if (d.tipo === 'meta') pend.meta = d;
-		else if (d.tipo === 'pronto') concluirTroca(pend);
+		if (d.tipo !== 'meta' || pend.meta) return;
+		pend.meta = d;
+		const desde = Date.now();
+		pend.espera = setInterval(() => { if ((Date.now() - desde > 400 && imagemPronta(pend.f)) || Date.now() - desde > 5000) concluirTroca(pend); }, 100);
 		return;
 	}
 	if (e.source !== plEl()?.contentWindow) return;
@@ -2141,8 +2190,9 @@ addEventListener('message', (e) => {
 		if (novo) ajustarZoom();
 		renderLinha();
 		renderDetalhes();
-		if (PL.mudo) paraPlayer({cmd: 'mudo', mudo: true});
+		mandarSom();
 	} else if (d.tipo === 'quadro') {
+		if (PL.arrastando) return;
 		PL.quadro = d.quadro;
 		moverCursor();
 	} else if (d.tipo === 'tocando') {
@@ -2150,17 +2200,24 @@ addEventListener('message', (e) => {
 		$('#plTocar').innerHTML = d.tocando ? '<svg class="i" viewBox="0 0 24 24"><path d="M8 5h3v14H8zM13 5h3v14h-3z" fill="currentColor"/></svg>' : '<svg class="i" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>';
 	} else if (d.tipo === 'tecla') teclaPlayer(d);
 });
-// Recompilou (o Claude Code mudou a edição): recarrega o player no mesmo quadro. Erro de compilação aparece sobre o vídeo.
+// Recompilou (o Claude Code mudou a edição): só avisa no botão. Recarrega sozinho apenas se não há vídeo na tela ou logo depois
+// de um ajuste feito aqui (linha do tempo, textos). Erro de compilação aparece sobre o vídeo.
 async function vigiarPlayer() {
 	try {
-		const r = await api('/api/player');
+		const projeto = proj();
+		const r = await api('/api/player' + (projeto ? '?projeto=' + enc(projeto) : ''));
 		mostrarSinc(r.sinc);
 		$('#palcoErro').hidden = !r.erro;
 		if (r.erro) $('#palcoErro').innerHTML = `<b>A edição tem um erro e o player mostra a última versão boa:</b><pre>${esc(r.erro)}</pre>`;
-		if (r.versao && r.versao !== PL.versao) {
-			const primeira = !PL.versao;
-			PL.versao = r.versao;
-			if (!primeira && proj()) { trocarPlayer(); aviso('A edição mudou: player atualizado.', 'info', {ms: 1800}); }
+		if (r.versao) PL.versao = r.versao;
+		const marca = r.versao ? String(r.doVideo ?? r.versao) : null; // doVideo: muda só quando ESTE vídeo muda
+		if (projeto && projeto === proj() && marca && marca !== PL.marca && !PL.pendente) {
+			const primeira = PL.marca === null;
+			const meuAjuste = Date.now() - PL.ajusteEm < 15000;
+			if (primeira) PL.marca = marca;
+			else if (!PL.meta || meuAjuste) { trocarPlayer(); PL.marca = marca; PL.ajusteEm = 0; }
+			else if (!PL.nova) { PL.nova = true; mostrarNova(); }
+			PL.marcaNova = marca;
 		}
 	} catch {}
 	setTimeout(vigiarPlayer, 1500);
@@ -2197,10 +2254,17 @@ document.addEventListener('keydown', (e) => {
 	if (e.target.closest('input,textarea,select,[contenteditable]') || !$('#modal').hidden || !PL.meta) return;
 	if (teclaPlayer({key: e.key, shift: e.shiftKey})) e.preventDefault();
 });
+$('#plAtualizar').onclick = () => { if (PL.pendente) return; const m = PL.marcaNova; trocarPlayer(); if (m) PL.marca = m; };
 $('#plTocar').onclick = () => paraPlayer({cmd: 'alternar'});
+$('#plVoltar5').onclick = () => irPara(PL.quadro - 5 * (PL.meta?.fps ?? 30));
+$('#plAvancar5').onclick = () => irPara(PL.quadro + 5 * (PL.meta?.fps ?? 30));
+$('#plBarra').onpointerdown = () => { PL.arrastando = true; };
+for (const ev of ['pointerup', 'pointercancel', 'change']) $('#plBarra').addEventListener(ev, () => { PL.arrastando = false; });
+$('#plBarra').oninput = (e) => irPara(Number(e.target.value));
+$('#plVolume').oninput = (e) => { PL.volume = Number(e.target.value); PL.mudo = false; $('#plMudo').classList.toggle('desligado', PL.volume === 0); mandarSom(); };
 $('#plVoltar').onclick = () => passo(-1);
 $('#plAvancar').onclick = () => passo(1);
-$('#plMudo').onclick = () => { PL.mudo = !PL.mudo; paraPlayer({cmd: 'mudo', mudo: PL.mudo}); $('#plMudo').classList.toggle('desligado', PL.mudo); };
+$('#plMudo').onclick = () => { PL.mudo = !PL.mudo; if (!PL.mudo && !PL.volume) { PL.volume = 100; $('#plVolume').value = 100; } mandarSom(); $('#plMudo').classList.toggle('desligado', PL.mudo); };
 $('#plTela').onclick = () => plEl()?.requestFullscreen?.();
 $('#plStudio').onclick = () => studio(proj());
 const cenaNoTempo = (t) => PL.meta?.cenas.find((c) => t >= c.de && t < c.ate);
@@ -2270,6 +2334,10 @@ function moverCursor(seguir = true) {
 	const m = PL.meta;
 	const t = m ? PL.quadro / m.fps : 0;
 	$('#plTempo').innerHTML = `<b>${fmtT(t, true)}</b> / ${fmtT(m?.duracao ?? 0)}`;
+	const barra = $('#plBarra');
+	barra.disabled = !m;
+	barra.max = Math.max(1, (m?.quadros ?? 2) - 1);
+	if (!PL.arrastando) barra.value = PL.quadro;
 	if (!c || !m) return;
 	const xx = t * PL.px;
 	c.style.transform = `translateX(${xx}px)`;
@@ -2371,6 +2439,7 @@ async function salvarAjuste(tipo, chave, mudanca, descricao, {substituir = false
 		const r = await api('/api/ajustes', {projeto: proj(), tipo, chave, valor});
 		if (!semDesfazer) AJ.desfazer.push({tipo, chave, anterior: atual, descricao});
 		AJ.lista = r.ajustes ?? {};
+		PL.ajusteEm = Date.now(); // ajuste dela: a versão que sair daqui a pouco entra sozinha, no mesmo quadro
 		aviso(`${descricao}. O player atualiza em instantes.`, 'ok', {ms: 2200});
 	} catch (e) { avisoErro(e, 'Não salvei o ajuste'); renderLinha(); }
 }

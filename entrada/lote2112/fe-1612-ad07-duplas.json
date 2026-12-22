@@ -1,0 +1,154 @@
+{
+ "projeto": "fe-1612-ad07",
+ "fonteQ": "public/projetos/fe-1612-ad07/orig.mov",
+ "fonteR": "public/projetos/fe-1612-ad07/orig.mov",
+ "mascara": "public/projetos/mk-fe-1612-ad07/mascara-er.mp4",
+ "recorte": {
+  "espelhar": false,
+  "x": 0,
+  "y": 0,
+  "escala": 1.0
+ },
+ "fundo": {
+  "escala": 1.15,
+  "x": 162,
+  "y": 0
+ },
+ "pares": [
+  {
+   "q": [
+    1.28,
+    5.35
+   ],
+   "falaQ": [
+    1.38,
+    5.25
+   ],
+   "pergunta": "O meu cabelo e as minhas unhas estão tão fracos, estão quebrando por qualquer coisinha.",
+   "r": [
+    25.92,
+    27.0
+   ],
+   "falaR": [
+    26.05,
+    26.85
+   ],
+   "resposta": "Vitamina B7.",
+   "idleR": [
+    [
+     23.4,
+     25.92
+    ]
+   ],
+   "idleQ": [
+    [
+     5.35,
+     5.7
+    ]
+   ]
+  },
+  {
+   "q": [
+    5.7,
+    9.15
+   ],
+   "falaQ": [
+    5.8,
+    9.05
+   ],
+   "pergunta": "A minha imunidade tá lá embaixo, qualquer ventinho eu já fico mal.",
+   "r": [
+    33.82,
+    35.2
+   ],
+   "falaR": [
+    33.95,
+    35.05
+   ],
+   "resposta": "Vitamina B6.",
+   "idleR": [
+    [
+     27.0,
+     33.82
+    ]
+   ],
+   "idleQ": [
+    [
+     9.15,
+     10.9
+    ]
+   ]
+  },
+  {
+   "q": [
+    11.0,
+    13.85
+   ],
+   "falaQ": [
+    11.1,
+    13.75
+   ],
+   "pergunta": "Eu acordo cansada, mesmo dormindo oito horas.",
+   "r": [
+    39.12,
+    40.7
+   ],
+   "falaR": [
+    39.25,
+    40.55
+   ],
+   "resposta": "Vitamina B12.",
+   "idleR": [
+    [
+     35.2,
+     39.12
+    ]
+   ],
+   "idleQ": [
+    [
+     13.85,
+     16.5
+    ]
+   ]
+  },
+  {
+   "q": [
+    16.65,
+    19.5
+   ],
+   "falaQ": [
+    16.75,
+    19.4
+   ],
+   "pergunta": "Eu tô sem energia, sem ânimo pra nada.",
+   "r": [
+    44.72,
+    46.1
+   ],
+   "falaR": [
+    44.85,
+    45.95
+   ],
+   "resposta": "Vitamina B3.",
+   "idleR": [
+    [
+     40.7,
+     44.72
+    ]
+   ],
+   "idleQ": [
+    [
+     19.5,
+     20.5
+    ]
+   ]
+  }
+ ],
+ "resto": 46.1,
+ "saiEntra": {
+  "dur": 0.35,
+  "lado": "direita",
+  "px": 1400
+ },
+ "_nota": "21/12: 1 arquivo (bruto copiado para orig.mov). Quem pergunta = Fernanda inclinada entrando pela DIREITA na porta de vidro (0-22 s, as 4 queixas seguidas na ordem da copy: cabelo, imunidade, cansada, energia); quem responde = Fernanda em pé no centro com a taça (23-46 s: B7, B6, B12, B3); as duas com camiseta cinza (a criadora não trocou de roupa). fundo 1,15x deslocado 162 px para a esquerda para abrir espaço para quem pergunta. | 21/12 correção do verificador: sem mascaraR (a silhueta dilatada de quem responde punha retalho/buraco branco no corpo de quem pergunta e o braço dela tampava o rosto de quem pergunta em 3,2-3,7 s); máscara de quem pergunta com erosão 3 px + desfoque 1,2 (mascara-er.mp4) para tirar o halo verde/amarelo do fundo da porta no cabelo e na mão. Erosão de 13 px no 1º segundo da máscara (halo do fundo no alto da cabeça nos primeiros quadros, câmera ainda ajustando a exposição); saiEntra px 1400 (com 1080 sobrava um retalho do rosto na borda direita no último quadro da saída)."
+}

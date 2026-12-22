@@ -1,0 +1,7 @@
+# Pendências para o usuário — lote 2112f
+
+- **Lívia 10 12 06** (li-1012-06) [foto-criadora] pediu: Foto da creator com aspecto cansada (pode fazer na IA) por 3 segundos quando ela apontar pra cima; temos: uma foto real da Lívia no Drive (Foto perfil/IMG_7504.HEIC), com aspecto normal; fez: entrou a foto real sem mexer no rosto, só com a cor apagada (saturação, contraste e brilho reduzidos); PERGUNTA: O roteiro pede a foto com aspecto cansado; entrou a foto real só com a cor apagada. Serve assim ou a Lívia manda uma foto dela com aspecto cansado? [serve assim] [Lívia manda foto cansada para refazer]
+- **Lívia 16 12 1 1** (li-1612-1) [desvio-ref] pediu: roteiro [344]: gravar como story, ANDANDO e falando (como a ref '7 - 1.7 M'); 'sétimo dia' na copy; temos: gravado parada (sentada/em pé no mesmo lugar) nas duas partes; ela fala 'quarto dia'; troca de roupa feita (moletom verde no gancho, camisa branca de especialista depois); fez: editado como gravado (andar não se corrige na edição); legenda com 'quarto dia' como ela falou; PERGUNTA: Aceita parada e com 'quarto dia'? [aceitar como está] [pedir regravação à Lívia]
+- **Lívia 16 12 1 2** (li-1612-2) [nao-editado] PERGUNTA: não editado (sem plano-ad.json e sem final): ver o relatório do agente
+- **Lívia 16 12 2 2** (li-1612-2b) [nao-editado] PERGUNTA: não editado (sem plano-ad.json e sem final): ver o relatório do agente
+- **Lívia 16 12 3 2** (li-1612-2bb) [nao-editado] PERGUNTA: não editado (sem plano-ad.json e sem final): ver o relatório do agente

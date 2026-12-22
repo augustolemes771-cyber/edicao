@@ -4,9 +4,12 @@ import {spawn} from 'node:child_process';
 import path from 'node:path';
 
 const raiz = path.resolve(import.meta.dirname, '..');
+// Ligado pelo escritório virtual (saída em arquivo, sem janela): esconde também a janela que o Windows criaria para o servidor.
+// Pelo .bat escondido o servidor fica na mesma janela oculta, para fechar com calma (salvando) se ela for mostrada e fechada.
+const semJanela = !process.stdout.isTTY && !process.env.PAINEL_JANELA_OCULTA;
 let quedas = [];
 const iniciar = () => {
-	const p = spawn(process.execPath, ['painel/servidor.mjs'], {cwd: raiz, stdio: 'inherit', env: {...process.env, SUPERVISOR: '1'}});
+	const p = spawn(process.execPath, ['painel/servidor.mjs'], {cwd: raiz, stdio: 'inherit', windowsHide: semJanela, env: {...process.env, SUPERVISOR: '1'}});
 	p.on('close', (codigo, sinal) => {
 		if (sinal === 'SIGINT' || sinal === 'SIGTERM') process.exit(0);
 		if (codigo === 0 || codigo === 1) process.exit(codigo ?? 0); // 0: fechado de propósito; 1: porta ocupada/painel já aberto

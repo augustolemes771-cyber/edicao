@@ -93,7 +93,7 @@
 	<div class="rodape-passo">
 		<button class="btn fantasma" id="voltar2">Voltar</button>
 		<span class="aviso" id="avisoSem" hidden>Nenhuma mídia ainda. Você pode adicionar depois.</span>
-		<button class="btn primario grande" id="seguir2">Abrir o Claude Code</button>
+		<button class="btn primario grande" id="seguir2">Ir para o chat</button>
 	</div>
 </main>
 
@@ -101,20 +101,70 @@
 <main class="pedir" id="p3" hidden>
 	<aside class="lado-video">
 		<div class="barra-video">
-			<div><b id="tituloVideo"></b><small id="subVideo"></small><small id="subDrive"></small></div>
+			<div class="nome-video"><b id="tituloVideo"></b><small id="subVideo"></small><small id="subDrive"></small></div>
+			<div class="atualizar-video">
+				<button class="btn mini" id="plAtualizar" title="Carrega a versão mais nova da edição, no mesmo ponto do vídeo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 6.3M20 5v6h-6"/></svg><span>Atualizar</span><i class="novo" aria-hidden="true"></i></button>
+				<small id="plAviso" role="status"></small>
+			</div>
 		</div>
-		<div class="palco" id="palco"><iframe id="player" title="Prévia do vídeo" allow="autoplay; fullscreen"></iframe></div>
+		<!-- Tela cheia abre este bloco inteiro: o vídeo com os controles junto -->
+		<div class="tocador" id="tocador">
+			<div class="palco" id="palco"><iframe id="player" title="Prévia do vídeo" allow="autoplay; fullscreen"></iframe></div>
+			<div class="controles" id="controles" role="group" aria-label="Controles do vídeo">
+				<input type="range" class="trilho" id="plBarra" min="0" max="1" value="0" step="1" aria-label="Ponto do vídeo" disabled>
+				<div class="botoes">
+					<button class="ctl" id="plVoltar" aria-label="Voltar 5 segundos" title="Voltar 5 segundos (←)" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11a8 8 0 1 1 2.3 6.3M4 5v6h6"/></svg><b>5</b></button>
+					<button class="ctl tocar" id="plTocar" aria-label="Tocar" title="Tocar ou pausar (espaço)" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path class="p-tocar" d="M8 5.5v13l10.5-6.5z"/><path class="p-pausar" d="M7.5 5.5h3.2v13H7.5zM13.3 5.5h3.2v13h-3.2z"/></svg></button>
+					<button class="ctl" id="plAvancar" aria-label="Avançar 5 segundos" title="Avançar 5 segundos (→)" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 6.3M20 5v6h-6"/></svg><b>5</b></button>
+					<span class="tempo" id="plTempo">0:00 / 0:00</span>
+					<button class="ctl" id="plMudo" aria-label="Tirar o som" aria-pressed="false" title="Ligar ou tirar o som (M)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5l4.5 4v-13l-4.5 4z"/><path class="p-som" d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/><path class="p-mudo" d="M16 9.5l5 5M21 9.5l-5 5"/></svg></button>
+					<input type="range" class="trilho volume" id="plVolume" min="0" max="100" value="100" step="5" aria-label="Volume">
+					<button class="ctl" id="plTela" aria-label="Tela cheia" title="Tela cheia (F)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+				</div>
+			</div>
+		</div>
 		<div class="acoes-video">
 			<button class="btn" id="maisMidias">Adicionar mídias</button>
-			<button class="btn" id="reiniciar" title="Encerra esta conversa e abre uma nova do zero">Reiniciar Claude</button>
+			<button class="btn" id="reiniciar" title="Encerra esta conversa e abre uma nova do zero">Conversa nova</button>
 			<button class="btn fantasma" id="janela" title="Abre o Claude Code numa janela do Windows, fora do painel">Abrir em janela separada</button>
 			<button class="btn fantasma" id="trocar">Trocar de vídeo</button>
 		</div>
 	</aside>
 	<section class="lado-claude">
-		<div class="faixa-estado" id="estadoTerm"><i class="ponto"></i><span>Conectando ao Claude Code…</span><button class="btn mini" id="reconectar" hidden>Reconectar</button></div>
-		<div class="atalhos" id="atalhos" hidden><span class="atalhos-titulo">Pedidos prontos · clique e o Claude começa</span><div id="atalhosLista"></div></div>
-		<div id="term" class="term"></div>
+		<!-- Agora: o que está sendo feito e a previsão, em palavras simples -->
+		<div class="agora" id="agora">
+			<div class="agora-topo" id="estadoTerm">
+				<span class="selo" aria-hidden="true"><i class="ponto"></i></span>
+				<div class="agora-texto">
+					<b id="agoraTitulo">Conectando…</b>
+					<span id="agoraSub"></span>
+				</div>
+				<div class="agora-acoes">
+					<button class="btn mini" id="reconectar" hidden>Reconectar</button>
+					<button class="btn mini fantasma" id="parar" hidden title="Interrompe o que o Claude está fazendo agora">Parar</button>
+					<button class="btn mini fantasma" id="verTela" aria-pressed="false" title="Mostra a tela original do Claude Code (para casos raros)">Tela técnica</button>
+				</div>
+			</div>
+			<div class="previsoes" id="previsoes" hidden></div>
+			<div class="fundo" id="fundo" hidden></div>
+		</div>
+
+		<div class="conversa" id="conversa" aria-live="polite" aria-label="Conversa com o Claude"></div>
+		<div class="term-caixa escondido" id="termCaixa"><div id="term" class="term"></div></div>
+
+		<div class="pergunta" id="pergunta" hidden role="group" aria-label="O Claude está perguntando"></div>
+
+		<form class="escrever" id="escrever" autocomplete="off">
+			<div class="atalhos" id="atalhos" hidden><div id="atalhosLista"></div></div>
+			<div class="anexos" id="anexos" hidden></div>
+			<div class="caixa">
+				<button class="anexar" id="anexar" type="button" aria-label="Anexar imagem" title="Anexar foto ou imagem (também dá para colar com Ctrl+V ou arrastar)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5l-8.6 8.6a5.5 5.5 0 0 1-7.8-7.8l8.6-8.6a3.7 3.7 0 0 1 5.2 5.2l-8.6 8.6a1.8 1.8 0 0 1-2.6-2.6l7.9-7.9"/></svg></button>
+				<input type="file" id="arqAnexo" accept="image/png,image/jpeg,image/webp,image/gif" multiple hidden>
+				<textarea id="msg" rows="1" placeholder="Escreva o que você quer…" aria-label="Mensagem para o Claude"></textarea>
+				<button class="enviar" id="enviar" type="submit" aria-label="Enviar" title="Enviar (Enter)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></button>
+			</div>
+			<small class="dica-enviar">Enter envia · Shift+Enter pula linha · Ctrl+V cola imagem</small>
+		</form>
 	</section>
 </main>
 

@@ -1,0 +1,129 @@
+{
+ "projeto": "v1712-ad06",
+ "fonteQ": "public/projetos/v1712-ad06/orig.mov",
+ "fonteR": "public/projetos/v1712-ad06/orig.mov",
+ "mascara": "public/projetos/mk-v1712-ad06/mascara.mp4",
+ "recorte": {
+  "espelhar": false,
+  "x": 60,
+  "y": 0,
+  "escala": 1.0
+ },
+ "fundo": {
+  "escala": 1.15,
+  "x": 140,
+  "y": 0
+ },
+ "saiEntra": {
+  "dur": 0.35,
+  "lado": "direita"
+ },
+ "pares": [
+  {
+   "q": [
+    0.78,
+    5.33
+   ],
+   "falaQ": [
+    0.88,
+    5.18
+   ],
+   "pergunta": "Eu acordo com as mãos dormentes e tenho que ficar sacudindo até voltar ao normal.",
+   "r": [
+    43.92,
+    45.73
+   ],
+   "falaR": [
+    44.12,
+    45.58
+   ],
+   "resposta": "Vitamina B12.",
+   "idleR": [
+    [
+     37.75,
+     43.92
+    ]
+   ]
+  },
+  {
+   "q": [
+    11.35,
+    14.65
+   ],
+   "falaQ": [
+    11.45,
+    14.5
+   ],
+   "pergunta": "De noite meu pé começa a formigar e não me deixa em paz.",
+   "r": [
+    52.78,
+    54.27
+   ],
+   "falaR": [
+    52.98,
+    54.12
+   ],
+   "resposta": "Vitamina B1.",
+   "idleR": [
+    [
+     48.6,
+     52.78
+    ]
+   ]
+  },
+  {
+   "q": [
+    19.95,
+    23.68
+   ],
+   "falaQ": [
+    20.05,
+    23.53
+   ],
+   "pergunta": "Eu sinto uma queimação que vai e volta e eu não sei mais o que passar.",
+   "r": [
+    61.6,
+    63.2
+   ],
+   "falaR": [
+    61.8,
+    63.05
+   ],
+   "resposta": "Vitamina B6.",
+   "idleR": [
+    [
+     57.2,
+     61.6
+    ]
+   ]
+  },
+  {
+   "q": [
+    28.63,
+    32.55
+   ],
+   "falaQ": [
+    28.73,
+    32.4
+   ],
+   "pergunta": "Eu tô sempre cansada, sem disposição e o povo acha que é preguiça.",
+   "r": [
+    70.18,
+    72.13
+   ],
+   "falaR": [
+    70.38,
+    71.98
+   ],
+   "resposta": "Vitamina B9.",
+   "idleR": [
+    [
+     65.6,
+     70.18
+    ]
+   ]
+  }
+ ],
+ "resto": 72.13,
+ "_nota": "21/12: 1 arquivo. Q = Vanessa de camisa bege estampada, inclinada entrando pela DIREITA, ao fundo (voz do lado, 0-37,70 s); R = Vanessa de verde sentada com a xícara de vidro, joga o comprimido e diz 'Vitamina B..' (37,70-72,13 s); corpo em tela cheia a partir de 72,13."
+}

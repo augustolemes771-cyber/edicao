@@ -14,6 +14,7 @@ Contrato entre o servidor (`painel/servidor.mjs` e módulos) e a página (`paine
 | `GET /api/midias?projeto=` | `{midias: [{nome, tamanho}], referencias: [...], notas}` |
 | `POST /api/midia?projeto=&tipo=midias\|referencias&nome=` | corpo = arquivo cru |
 | `POST /api/midia/apagar {projeto, tipo, nome}` · `POST /api/notas {projeto, texto}` | |
+| `POST /api/anexo?projeto=&nome=` | Imagem anexada no chat (corpo = arquivo cru; png, jpg, webp ou gif; até 20 MB), gravada em `.painel/anexos/<vídeo>/`. `{ok, nome, caminho, url}`: o chat manda `[Imagem anexada (abra com a ferramenta Read para ver): <caminho>]` junto com a mensagem e o Claude abre o arquivo. `GET /anexo/<vídeo>/<nome>` serve a miniatura. Sem esta rota (painel não reiniciado) a página grava nas referências do vídeo |
 | `POST /api/chat {projeto, tema, pedido, papel?}` | SSE: `{tipo:'texto', texto}`, `{tipo:'acao', acao}`, `{tipo:'erro', texto}`, `{tipo:'fim', erro, custo}` |
 | `POST /api/parar {projeto}` · `POST /api/novo-chat {projeto}` | |
 | `GET /api/claude` · `POST /api/claude/instalar` · `POST /api/claude/entrar` | `{instalado, logado}` |
@@ -34,6 +35,7 @@ Contrato entre o servidor (`painel/servidor.mjs` e módulos) e a página (`paine
 | `GET /api/historico?projeto=` | `[{quem:'eu'\|'ia'\|'acao'\|'erro', texto, t, custo?}]` (conversa salva neste PC) |
 | `GET /api/prompts` · `POST /api/prompts [{titulo, texto}]` | atalhos de pedido (em `biblioteca/prompts.json`, no git) |
 | `POST /api/projetos {nome, tema, formato}` | cria o projeto (`scripts/novo.mjs`) e o registra no tema |
+| `GET /api/conversa?projeto=[&v=]` | Chat do painel (`painel/conversa.mjs`): a conversa do terminal do vídeo lida do `.jsonl` do Claude Code, em linguagem simples. `{achou, versao, itens: [{tipo:'eu'\|'ia'\|'passos'\|'nota', texto?, lista?: [{texto, t, vezes}], t}], turno: {trabalhando, inicio, fim, tipico, pergunta}, ultimoPasso, fundo: [{texto, t}], previsoes: [{tipo:'lote'\|'tarefa'\|'pedido', ...}], ativo}`; com `v` igual à versão atual vem `{mesmo:true}` sem `itens`. A página usa a tela do terminal enquanto o servidor não tem esta rota |
 | `GET /api/sala/destinos[?tema=&projeto=]` | Sala de Controle: sem parâmetros `{temas: [{id, nome, descricao, projetoFixo, projetos: [{nome, mexido}], destino}]}`; com `tema` (id ou nome) e/ou `projeto` (nome ou `novo`) devolve `{tema, temaNome, projeto, novo, motivo}` = a conversa do terminal que recebe o pedido (`painel/destinos.mjs`) |
 | `POST /api/abrir-pasta {projeto, onde:'midias'\|'referencias'\|'saida'\|'projeto'}` | abre a pasta no explorador do PC |
 | `GET /api/tema-modelos?tema=` | vídeos modelo do tema: `[{nome, tamanho, video, analise}]` (`analise` = caminho do .md ou null; `video` false quando só a análise veio de outro PC) |

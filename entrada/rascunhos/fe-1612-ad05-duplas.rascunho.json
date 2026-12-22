@@ -1,0 +1,48 @@
+{
+ "projeto": "fe-1612-ad05",
+ "fonteQ": "public/projetos/fe-1612-ad05/orig.mov",
+ "fonteR": "public/projetos/fe-1612-ad05/orig.mov",
+ "mascara": "public/projetos/mk-fe-1612-ad05/mascara.mp4",
+ "pares": [
+  {
+   "q": [
+    1.73,
+    4.48
+   ],
+   "falaQ": [
+    1.83,
+    4.33
+   ],
+   "pergunta": "Eu acordo cansada, mesmo dormindo oito horas.",
+   "r": [
+    24.6,
+    26.0
+   ],
+   "falaR": [
+    24.8,
+    25.85
+   ],
+   "resposta": "Vitamina B12.",
+   "idleR": [
+    [
+     21.07,
+     24.6
+    ]
+   ],
+   "idleQ": [
+    [
+     4.48,
+     5.03
+    ]
+   ]
+  }
+ ],
+ "resto": 26.0,
+ "_nota": "RASCUNHO do duplas-medir.py: confira cada fala com a copy (pergunta/resposta = TEXTO DA COPY), o lado (x por par), se ela fica no lugar e calada nas esperas (folha/--stills), \"resto\"/\"restoFonte\"/\"restoTrechos\" e, se a mão passa por cima de quem responde, \"mascaraR\". Depois: duplas-lado.py <config> --checar e --mascaras.",
+ "_avisos": [
+  "tomada com 4 falas (usei a 1ª, 1.83-4.33; outras: 5.18-7.40, 9.55-13.35): confira",
+  "tomada com 6 falas (usei a 1ª, 24.80-25.85; outras: 30.03-31.15, 40.73-42.08): confira",
+  "a ficha pede 4 pares e a energia achou 1",
+  "AVISAR O USUÁRIO: par 1, quem pergunta (idleQ) em câmera lenta 2.55x: a criadora não gravou a espera (0.55 s de 1.40 s)"
+ ]
+}

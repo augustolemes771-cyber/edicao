@@ -1,6 +1,6 @@
 // Player do painel: a mesma composição do Studio (VideoEditado), tocando dentro do painel num iframe.
 // Conversa com a página do painel por postMessage: recebe play/pause/seek e manda o quadro atual e a montagem (para a linha do tempo).
-// Compilado pelo servidor do painel com esbuild (painel/player.mjs), que recompila sozinho quando a edição muda.
+// Compilado pelo servidor do painel com esbuild (painel/player.mjs), que recompila sozinho quando a edição muda (a página só troca no botão Atualizar).
 import React, {useEffect, useMemo, useRef, useState} from 'react';
 import {createRoot} from 'react-dom/client';
 import {Player, type PlayerRef} from '@remotion/player';
