@@ -332,7 +332,7 @@ def montar():
     put(musica, 0, fade(x * db(sobe)[:, None], SR // 2, 960))
     for b, g in [(0, .5), (8, .7), (16, .45), (20, .5)]:
         put(sfx, b, impacto(g))
-    put(sfx, 24, riser(7) * .4)
+    put(sfx, 24, riser(7) * .25)
     put(sfx, 26, rufo(26, [(26, .5), (29, .25), (30, .125)], 31) * .55)
     put(sfx, 31, prato_reverso(.75) * .7)
 
@@ -370,7 +370,7 @@ def montar():
     put(sfx, 120, impacto(.8)); put(sfx, 128, impacto(.9))
     put(sfx, 128, brilho() * .25)
 
-    mix = musica[:N] + sfx[:N]
+    mix = musica[:N] + sfx[:N] * 0.5                  # efeitos pela metade (-6 dB): estavam estourando
     g = np.ones(N)
     for a, c in [(103.6, 104)]:
         i, j = s(a), s(c); g[i:j] = 0; g[i - 96:i] = np.linspace(1, 0, 96); g[j:j + 24] = np.linspace(0, 1, 24)

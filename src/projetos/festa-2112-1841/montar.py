@@ -206,9 +206,9 @@ def transforma(k, n, ent, sai):
         r = (1 - np.clip((k + ent['h']) / dur, 0, 1)) ** 3
         f = ent['forca'] * r
         if ent['tipo'] == 'pan':
-            dx -= ent['d'][0] * 0.32 * f; dy -= ent['d'][1] * 0.20 * f
+            dx -= ent['d'][0] * 0.16 * f; dy -= ent['d'][1] * 0.11 * f
         elif ent['tipo'] == 'zin':
-            esc *= 1 - 0.20 * f
+            esc *= 1 + 0.20 * f
         elif ent['tipo'] == 'zout':
             esc *= 1 + 0.32 * f
     if sai and not sai.get('so_entrada'):    # acelera para fora, já puxando antes do corte
@@ -216,11 +216,11 @@ def transforma(k, n, ent, sai):
         r = np.clip((k - (n + sai['h'] - dur)) / dur, 0, 1) ** 3
         f = sai['forca'] * r
         if sai['tipo'] == 'pan':
-            dx += sai['d'][0] * 0.32 * f; dy += sai['d'][1] * 0.20 * f
+            dx += sai['d'][0] * 0.16 * f; dy += sai['d'][1] * 0.11 * f
         elif sai['tipo'] == 'zin':
             esc *= 1 + 0.38 * f
         elif sai['tipo'] == 'zout':
-            esc *= 1 - 0.18 * f
+            esc *= 1 + 0.18 * f
     return esc, dx, dy
 
 def mover(img, atual, antes):
@@ -234,6 +234,7 @@ def mover(img, atual, antes):
     for j in range(am):
         u = 0 if am == 1 else j / (am - 1) * 0.8
         ee, x, y = [c + (p - c) * u for c, p in zip(atual, antes)]
+        ee = max(ee, 1.0, 1 + 2 * abs(x), 1 + 2 * abs(y))
         M = np.float32([[ee, 0, (1 - ee) * W / 2 + x * W], [0, ee, (1 - ee) * H / 2 + y * H]])
         r = cv2.warpAffine(img, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
         if am == 1:
