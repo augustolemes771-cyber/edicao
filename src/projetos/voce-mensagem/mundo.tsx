@@ -506,7 +506,7 @@ const Oceano: React.FC<{s: number; q: number}> = ({s, q}) => {
 				))}
 			</group>
 			{/* navio, tempestade */}
-			<Navio p={[74.5 + (s - T.navios) * 1.1, 0, -2.5]} q={q} />
+			<Navio p={[74.5 + Math.max(-7, s - T.navios) * 1.1, 0, -2.5]} q={q} />
 			{Array.from({length: 7}).map((_, i) => (
 				<group key={i} position={[69 + i * 2.6, 4.9 + (i % 2) * 0.7, -4 - (i % 3)]} scale={1.2}>
 					{[
@@ -546,7 +546,7 @@ const Oceano: React.FC<{s: number; q: number}> = ({s, q}) => {
 				<Esf key={i} p={[62 + rnd(i, 31) * 40, -7.6 + ((rnd(i, 32) * 6.6 + q * 0.03) % 6.6), -2 + rnd(i, 33) * 5]} raio={0.06 + rnd(i, 34) * 0.08} c="#e8f8ff" op={0.6} brilho={0.4} />
 			))}
 			{/* satélite */}
-			<group position={[101 + (s - T.satelite) * 0.4, 3.5, -1]} rotation={[0.2, 0.3, 0.25]}>
+			<group position={[101 + Math.max(-3, s - T.satelite) * 0.4, 3.5, -1]} rotation={[0.2, 0.3, 0.25]}>
 				<Caixa t={[1.1, 1.3, 1]} c="#d9dee8" />
 				<Caixa p={[0, 0, 0.52]} t={[0.7, 0.7, 0.05]} c="#ffcf3a" />
 				{[-1, 1].map((l) => (
@@ -1024,7 +1024,7 @@ const mundo: Mundo = {
 		{texto: 'OCEANO', de: T.oceano + 0.5, ate: T.brasil - 0.1, ponto: [72, 0.5, -3], cor: '#2f8fe0'},
 		{texto: 'ENVIAR', de: T.aperta, ate: T.deixa, ponto: [1.33, 1.3, 0], cor: '#2f8fe0'},
 		{texto: 'SINAL DE RÁDIO', de: T.vira + 0.4, ate: T.salta + 0.6, ponto: 'voce', cor: '#ffcf3a'},
-		{texto: 'ANTENA', de: T.antena, ate: T.ar + 1, ponto: [14, 13, -0.6], cor: '#e5484d'},
+		{texto: 'ANTENA', de: T.antena, ate: T.ar - 0.2, ponto: [14, 13, -0.6], cor: '#e5484d'},
 		{texto: 'FIO DE VIDRO', de: T.mergulha + 1, ate: T.cabelo - 0.1, ponto: 'voce', cor: '#3fb0ff'},
 		{texto: 'FINA COMO CABELO', de: T.cabelo, ate: T.corre, ponto: 'voce', cor: '#7a4a26'},
 		{texto: 'VOCÊ = LUZ', de: T.corre + 0.2, ate: T.predio - 0.2, ponto: 'voce', cor: '#ffcf3a'},
@@ -1033,7 +1033,7 @@ const mundo: Mundo = {
 		{texto: 'QUASE 6.000 KM', de: T.seismil + 0.3, ate: T.acima - 0.2, ponto: 'voce', cor: '#ffcf3a'},
 		{texto: 'VOCÊ', de: T.navios, ate: T.lado, ponto: 'voce', cor: '#e5484d'},
 		{texto: 'SATÉLITE: MENOS DE 1%', de: T.satelite - 0.1, ate: T.outro + 0.1, ponto: [101.3, 4.7, -1], cor: '#e5484d'},
-		{texto: 'OUTRA ANTENA', de: T.antena2 + 0.4, ate: T.celular, ponto: 'voce', cor: '#e5484d'},
+		{texto: 'OUTRA ANTENA', de: T.antena2 + 0.3, ate: T.celular - 0.5, ponto: 'voce', cor: '#e5484d'},
 		{texto: 'MENOS DE 1 SEGUNDO', de: T.chegou + 0.1, ate: T.pior, ponto: 'voce', cor: '#3dbb6a'},
 	],
 	titulos: [
