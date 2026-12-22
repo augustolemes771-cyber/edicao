@@ -75,6 +75,10 @@ import {v2012Ad04} from './v2012-ad04/edit';
 import {v2012Ad05} from './v2012-ad05/edit';
 import {v2012Ad06} from './v2012-ad06/edit';
 import {v2012Ad07} from './v2012-ad07/edit';
+import {voceMensagem} from './voce-mensagem/edit';
+import {voceSangue} from './voce-sangue/edit';
+import {voceLuz} from './voce-luz/edit';
+import {voceLata} from './voce-lata/edit';
 
 export const projetos: Record<string, Edit> = {
 	'festa-2112-0122': festa21120122,
@@ -153,4 +157,8 @@ export const projetos: Record<string, Edit> = {
 	'v2012-ad05': v2012Ad05,
 	'v2012-ad06': v2012Ad06,
 	'v2012-ad07': v2012Ad07,
+	'voce-mensagem': voceMensagem,
+	'voce-sangue': voceSangue,
+	'voce-luz': voceLuz,
+	'voce-lata': voceLata,
 };
