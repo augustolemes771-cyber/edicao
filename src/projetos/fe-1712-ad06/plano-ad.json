@@ -1,0 +1,43 @@
+{
+ "_roteiro": "Fernanda: 17/12 AD 06 - Super Fibras Soufit (MOSTRA o pote de 'Esse produto aqui' ~110 s até o fim: sem B-roll); gancho roupa normal, corpo de jaleco; piii em 'perigoso' e 'barriga'; legenda vermelho padrão; seta do CTA até o fim; sem headline; sem música.",
+ "_copy": "Bom, hoje é meu quarto dia tomando um suplemento de fibras e toma cuidado, porque ele é perigoso. Fica comigo que eu vou te explicar o que você precisa saber antes de começar a usar. Bom, muita gente toma fibra e fala que depois não vê diferença nenhuma, e eu vou te explicar o porquê de uma forma bem direta. Eu sempre fui a que come direitinho das minhas amigas. Salada, fruta, tudo certinho, e mesmo assim vivia com a barriga pesada e a rotina toda bagunçada. Eu tentei chá, receita da internet, comer mais verdura, e continuava do mesmo jeito. E o problema não era a comida. Eu até me alimentava com a melhor das intenções. O problema é o que falta no prato. A fibra é a que contribui pro equilíbrio da sua rotina alimentar. Ela ajuda a completar o que a alimentação do dia a dia quase nunca entrega. Por isso ela é tão procurada por quem se cuida e não sente o corpo responder. Só que o erro começa na forma. A fibra pura, sozinha, normalmente é aquela que tem textura grossa e que você enjoa de tomar. E aí você toma um dia, esquece no outro, e nunca cria constância. E a fibra só funciona quando você toma todo dia, no mesmo horário. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. Rotina saudável não é só fibra. Se você joga só uma fibra no copo e o resto fica de fora, a sua rotina não fecha. A fibra não trabalha sozinha. Ela precisa de três amigas: o magnésio, a L-glutamina e a cúrcuma. E é exatamente por isso que muita gente toma, toma, toma e não sente diferença nenhuma. Mas agora vem a parte prática. Em vez de comprar tudo separado, que sai caríssimo, e virar um porta-suplementos ambulante, esse produto aqui, o Super Fibras da Soufit, me chamou muito a atenção. Ele tem 5,7g de fibras por porção, com psyllium, inulina, mais 100mg de magnésio, 1000mg de L-glutamina e cúrcuma. Tudo numa dose só. Ou seja, você não precisa montar a fórmula sozinha. As fibras cuidam da sua ingestão diária. Foi o que a minha amiga me indicou, e fibra é um tipo de suplemento muito usado lá fora. Já deixei o link aqui embaixo. Se estiver aparecendo, é porque ainda tem estoque disponível.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "_avisos": [
+  "Música só no nome do arquivo (regra 13); roteiro/ref não pedem: a mesma dos irmãos v1612-ad05/06/07 (mesma copy).",
+  "Whisper do bruto adiantado 0,39 s (mediana): tempos encaixados por alinhamento forçado MMS_FA (out/fe-1712-ad05-alinhar.py); original em transcricao-orig.json.",
+  "ads-literal: REPETIÇÕES SUSPEITAS = anáfora/frases paralelas da copy; uma tomada só, nada cortado por tomada.",
+  "Pote com rótulo invertido: a câmera frontal gravou espelhado; mantido como gravado (regra: não espelhar)."
+ ],
+ "_pendenciasUsuario": [],
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "cortar": [],
+ "manter": [],
+ "fotos": [],
+ "produto": [],
+ "mudosBruto": [
+  [
+   5.41,
+   5.94
+  ],
+  [
+   26.1,
+   26.51
+  ]
+ ],
+ "sons": [
+  {
+   "de": 5.41,
+   "arquivo": "public/projetos/fe-1712-ad06/piii.wav",
+   "dur": 0.53,
+   "volume": 9.0
+  },
+  {
+   "de": 26.1,
+   "arquivo": "public/projetos/fe-1712-ad06/piii.wav",
+   "dur": 0.41,
+   "volume": 9.0
+  }
+ ]
+}
