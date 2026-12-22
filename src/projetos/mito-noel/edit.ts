@@ -39,6 +39,17 @@ const roteiro = (b: Busca): Item[] => {
 		['mn26', say('o jornal'), [], [[say('o jornal'), 'pro_whoosh', 0.5], [say('o jornal') + 0.36, 'pro_pouso', 0.5]]],
 		['mn27', say('que o Papai Noel'), [], [[say('que o Papai Noel'), 'pro_whoosh_curto', 0.4]]],
 		['mn28', at('roupa', 1), [at('roupa', 1) + 0.1, at('bigode')], [[at('roupa', 1) + 0.1, 'pro_pop', 0.6], [at('bigode'), 'pro_pop', 0.6]]],
+		['mn29', say('Só quatro'), [], [[say('Só quatro'), 'pro_whoosh', 0.5]]],
+		['mn30', say('a Coca-Cola entrou'), [], [[say('a Coca-Cola entrou') + 0.1, 'pro_swipe', 0.5]]],
+		['mn31', say('O ilustrador'), [], [[say('O ilustrador'), 'pro_whoosh_curto', 0.4]]],
+		['mn32', say('pintou um Noel'), [at('gordinho'), at('sorridente'), at('humano')], [[at('gordinho'), 'pro_pop', 0.6], [at('sorridente'), 'pro_pop', 0.6], [at('humano'), 'pro_pop', 0.6]]],
+		['mn33', say('Os anúncios'), [], [[say('Os anúncios'), 'pro_whoosh', 0.5]]],
+		['mn34', say('por mais de'), [], [[say('por mais de'), 'pro_digita', 0.35]]],
+		['mn35', say('Ou seja'), [at('inventou'), say('a roupa vermelha')], [[at('inventou'), 'carimbo', 0.7], [say('a roupa vermelha'), 'carimbo', 0.8]]],
+		['mn36', say('Ela fez'), [], [[say('Ela fez'), 'pro_whoosh', 0.5]]],
+		['mn37', say('A própria empresa'), [at('admite')], [[at('admite'), 'carimbo', 0.85]]],
+		['mn38', say('Agora me conta'), [at('colocava'), at('presente')], [[say('Agora me conta'), 'pro_swipe', 0.5], [at('presente'), 'pro_pop', 0.6]]],
+		['mn39', say('E segue'), [], [[say('E segue'), 'pro_whoosh', 0.5], [say('E segue') + 1.5, 'pro_pop', 0.6]]],
 	];
 };
 const ENFASE: [string, number?][] = [['vermelho', 1], ['Coca-Cola', 1], ['verde'], ['azul'], ['vermelho', 2], ['mundo', 1], ['perfeito'], ['errado'], ['antes', 2], ['Nicolau'], ['anos', 1], ['renas'], ['Nast'], ['décadas'], ['grande'], ['branca'], ['Norte'], ['vermelho', 4], ['Times'], ['igual'], ['vermelha', 1], ['branco']];
