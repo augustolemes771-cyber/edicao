@@ -1,0 +1,53 @@
+{
+ "_roteiro": "Fernanda: 17/12 AD 04 - Rejuvex Ultra (não mostra o produto: B-roll em tela dividida na 1ª menção 'E tudo isso eu encontrei nesse suplemento aqui, o Rejuvex Ultra' e no CTA do link até o fim); duplas/2 personagens como a ref ssstik.io_1795281074632: 1 arquivo com os 2 lados gravados (quem pergunta = camiseta preta inclinada entrando pela DIREITA; quem responde = quimono com a taça, joga o comprimido e diz 'Toma ...') -> scripts/duplas-lado.py entrada/lote2212/fe-1712-ad04-duplas.json (escala 1.0, sem espelho, fundo 1,15x, saiEntra); gancho 0-23,13 s; seta até o fim; sem headline (a ficha não pede)",
+ "_copy": "Eu passo creme e a minha pele continua parecendo velha do mesmo jeito. Toma colágeno hidrolisado. \u000bMeu bigodinho chinês já não dava mais pra esconder, e o meu olho tava caindo. Toma ácido hialurônico. \u000bMinha mão, o tchauzinho do braço, o colo e o pescoço, tudo com aspecto de mexerica velha. A pele mole, sem sustentação. Toma resveratrol. Eu sentia que o tempo tava me cobrando mais rápido do que deveria. O problema é que, pra conseguir tudo isso, eu ia ter que comprar cada um separado: colágeno num pote, ácido hialurônico em outro, resveratrol em outro, retinol em outro, biotina em outro.\u000b Sai caríssimo, e eu ia virar uma porta-potes ambulante, tomando um monte de coisa o dia inteiro. E foi justamente por isso que eu pesquisei e descobri que existe um suplemento com tudo isso numa cápsula só.\u000b Mas antes de comprar o teu, tu precisa verificar se a fórmula traz mais do que só colágeno, como ácido hialurônico, resveratrol, retinol e biotina. O colágeno hidrolisado dá suporte estrutural à pele, o ácido hialurônico ajuda na retenção de água, a biotina atua também em cabelos e unhas, e o resveratrol e o retinol são antioxidantes que combatem os radicais livres. E tudo isso eu encontrei nesse suplemento aqui. O Rejuvex Ultra, da Life In Suplementos. Só não comete o erro que eu cometi. Eu comprei e paguei o preço cheio, e ele acabou de entrar em promoção.\u000bDá pra levar 1, 2 ou 3 potes, e quem leva mais de um já deixa a rotina garantida por meses. Mas é uma oferta relâmpago e pode acabar a qualquer momento. Então, se o link ainda estiver aparecendo aqui embaixo pra ti, significa que ainda restam algumas unidades em estoque.\u000b Mas elas não duram muito. Então corre.",
+ "_avisos": [
+  "Gravação em 1 arquivo: as 3 queixas seguidas (0-22 s) e depois as 3 respostas (23-55 s); o duplas-lado intercala na ordem da copy.",
+  "Áudio das queixas gravado ~6 dB mais baixo que as respostas: +6 dB só de 0 a 22,6 s em orig.mov (bruto da criadora guardado em bruto-orig.mov).",
+  "Transcrição do bruto novo = palavras faladas do gancho + corpo do Whisper deslocado, tempos por alinhamento forçado MMS_FA (Whisper do original adiantado: mediana 0,39 s, p90 0,7 s).",
+  "Pausas de 0,5 s dentro da 3ª queixa ('meu braço, / o meu colo, pescoço, / tudo tá') cortadas; o resto do gancho mantido inteiro.",
+  "rosto.json no gancho = 1420 (original em rosto-orig.json): a legenda fica abaixo do rosto das duas.",
+  "'em outro' repetido é anáfora da copy, não tomada errada."
+ ],
+ "_pendenciasUsuario": [],
+ "split": [],
+ "fotos": [],
+ "produto": [
+  {
+   "de": 73.6,
+   "ate": 78.97,
+   "img": "public/projetos/fe-1712-ad04/rejuvex-ultra.png",
+   "modo": "topo"
+  },
+  {
+   "de": 93.46,
+   "ate": 102.7,
+   "img": "public/projetos/fe-1712-ad04/rejuvex-ultra.png",
+   "modo": "topo"
+  }
+ ],
+ "fundo": [],
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "manter": [
+  [
+   0,
+   14.72
+  ],
+  [
+   15.05,
+   16.72
+  ],
+  [
+   16.98,
+   23.13
+  ]
+ ],
+ "semRegravacao": true,
+ "cortar": [],
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "rostoY": 814,
+ "olhosY": 749
+}
