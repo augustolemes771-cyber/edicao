@@ -366,8 +366,8 @@ def quadros():
         hs = 0 if not sai or sai['seco'] else sai['h']
         nova = []
         antes = None
-        rec_in = tz.Recorte() if ent and ent.get('nome') == 'dj_chega' else None
-        rec_out = tz.Recorte() if sai and sai.get('nome') == 'dj_fica' else None
+        rec_in = tz.Recorte() if ent and ent.get('nome') in tz.RECORTE_DE_QUEM_ENTRA else None
+        rec_out = tz.Recorte() if sai and sai.get('nome') in tz.RECORTE_DE_QUEM_SAI else None
         for j, f in enumerate(planos(c, n, he, hs)):
             k = j - he
             if c.get('nome') == 'atras':
@@ -392,7 +392,7 @@ def quadros():
                     yield cv2.addWeighted(a, 1 - u, r, u, 0)
                 else:
                     u = (k + he + 0.5) / (2 * he)
-                    extra = {'dj_chega': (alfa,), 'dj_fica': (alfa_a,)}.get(ent['nome'], ent['par'])
+                    extra = (alfa,) if ent['nome'] in tz.RECORTE_DE_QUEM_ENTRA else (alfa_a,) if ent['nome'] in tz.RECORTE_DE_QUEM_SAI else ent['par']
                     yield tz.FUNCOES[ent['nome']](a, r, u, *extra)
             elif k >= 0:
                 yield r

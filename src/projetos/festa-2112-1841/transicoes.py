@@ -186,12 +186,66 @@ def dj_fica(a, b, u, alfa_a):
     base = _contorno(base, al, 0.9 * suave(u / 0.3))
     return mistura(base, pessoa, al.astype(np.float32) / 255)
 
+def _mascara(img, al):
+    return mistura(np.zeros_like(img), img, al.astype(np.float32) / 255)
+
+def rastro(a, b, u, alfa_a):
+    """O cenário troca e o DJ sai deixando um rastro de cópias dele."""
+    w = suave(u / 0.45)
+    out = cv2.addWeighted(a, 1 - w, zoom(b, 1.14 - 0.14 * suave(u), 0.5, 0.5), w, 0)
+    t = suave((u - 0.2) / 0.8)
+    for n in (4, 3, 2, 1, 0):
+        pessoa, al = _camada(a, alfa_a, 1.0 + 0.05 * n * t, 0.5, 0.6, 1.25 * max(0.0, t - n * 0.09) ** 1.4, 0)
+        op = (1 - 0.19 * n) * (1 - suave((u - 0.75) / 0.25)) * (1.0 if n == 0 else suave((u - 0.2) / 0.2))
+        out = mistura(out, pessoa, al.astype(np.float32) / 255 * op)
+    return out
+
+def silhueta(a, b, u, alfa_a):
+    """A silhueta do DJ vira a passagem: a cena seguinte aparece dentro dela, que cresce até tomar a tela."""
+    t = suave(u)
+    _, al = _camada(a, alfa_a, 1 + 7.0 * t ** 2.4, 0.5, 0.62, 0, 0)
+    fora = cv2.convertScaleAbs(zoom(a, 1 + 0.2 * t, 0.5, 0.55), alpha=1 - 0.55 * suave(u / 0.4))
+    m = al.astype(np.float32) / 255 * suave(u / 0.28)
+    out = mistura(fora, zoom(b, 1.12 - 0.12 * t, 0.5, 0.5), m)
+    w = suave((u - 0.72) / 0.28)
+    return cv2.addWeighted(out, 1 - w, b, w, 0) if w > 0 else out
+
+def pb(a, b, u, alfa_a):
+    """O fundo perde a cor e escurece, só o DJ fica colorido; a cena seguinte sobe por baixo."""
+    cinza = cv2.cvtColor(cv2.cvtColor(a, cv2.COLOR_BGR2GRAY), cv2.COLOR_GRAY2BGR)
+    s = suave(u / 0.3)
+    fundo = cv2.convertScaleAbs(cv2.addWeighted(a, 1 - s, cinza, s, 0), alpha=1 - 0.4 * s)
+    pessoa, al = _camada(a, alfa_a, 1 + 0.18 * suave(u), 0.5, 0.7, 0, 0)
+    out = mistura(fundo, pessoa, al.astype(np.float32) / 255)
+    sobe = suave((u - 0.45) / 0.55)
+    if sobe > 0:
+        H = a.shape[0]
+        corte = int(H * (1 - sobe))
+        out = out.copy()
+        out[corte:] = b[:H - corte]
+        out[max(0, corte - 6):corte + 6] = 255
+    return out
+
+def clones(a, b, u, alfa_b):
+    """Duas cópias do DJ da cena seguinte entram pelos lados e se juntam nele."""
+    fundo = cv2.convertScaleAbs(a, alpha=1 - 0.45 * suave(u / 0.4))
+    w = suave((u - 0.6) / 0.4)
+    out = cv2.addWeighted(fundo, 1 - w, b, w, 0) if w > 0 else fundo
+    t = suave(u / 0.72)
+    for lado in (-1, 1, 0):
+        dx = lado * 0.75 * (1 - t)
+        pessoa, al = _camada(b, alfa_b, 1.0, 0.5, 0.6, dx, 0)
+        op = suave(u / 0.2) * (0.6 if lado else suave((u - 0.35) / 0.3))
+        out = mistura(out, pessoa, al.astype(np.float32) / 255 * op)
+    return out
+
+RECORTE_DE_QUEM_ENTRA = {'dj_chega', 'clones'}
+RECORTE_DE_QUEM_SAI = {'dj_fica', 'rastro', 'silhueta', 'pb'}
+
 # plano que ENTRA -> (tipo, meia duração em quadros, parâmetros)
 ESPECIAIS = {
-    1: ('iris', 9, (0.50, 0.80, 0.30)), 53: ('iris', 6, (0.50, 0.62, 0.16)), 61: ('iris', 4, (0.50, 0.60, 0.16)),
-    5: ('janela', 12, ()), 
+    1: ('iris', 9, (0.50, 0.80, 0.30)), 5: ('janela', 12, ()),
     3: ('fumaca', 7, ()), 8: ('fumaca', 7, ()), 40: ('fumaca', 4, ()), 49: ('fumaca', 8, ()),
-    6: ('dj_chega', 8, ()), 34: ('dj_chega', 4, ()), 45: ('dj_chega', 8, ()), 64: ('dj_chega', 8, ()), 29: ('dj_chega', 5, ()),
-    27: ('dj_fica', 4, ()), 30: ('dj_fica', 6, ()), 38: ('dj_fica', 6, ()), 46: ('dj_fica', 6, ()), 65: ('dj_fica', 8, ()),
+    6: ('dj_chega', 8, ()), 27: ('rastro', 6, ()), 38: ('silhueta', 7, ()), 46: ('pb', 7, ()), 64: ('clones', 8, ()),
 }
-FUNCOES = {'janela': janela, 'mesa': mesa, 'iris': iris, 'fumaca': fumaca, 'dj_chega': dj_chega, 'dj_fica': dj_fica}
+FUNCOES = {'rastro': rastro, 'silhueta': silhueta, 'pb': pb, 'clones': clones, 'janela': janela, 'mesa': mesa, 'iris': iris, 'fumaca': fumaca, 'dj_chega': dj_chega, 'dj_fica': dj_fica}
