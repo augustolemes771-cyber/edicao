@@ -80,9 +80,17 @@ const Logo: React.FC<{cena: CenaPeca}> = ({cena}) => {
 	const {G, frame, width, height} = useG(cena);
 	const d = (cena.dados ?? {}) as {cy?: number; larg?: number};
 	const lado = (d.larg ?? 0.6) * width;
-	const revela = sai(frame / 9);
-	const some = lim((qb(132) - G) / 6) * (beat(G) < 24.5 ? lim((qb(24) - G) / 5) : 1);
-	const v = -25 + lim((frame - 4) / 22) * 150;
+	const dur = Math.round((cena.ate - cena.de) * 30);
+	// entrada: nasce pequena e desfocada, passa um pouco do tamanho e assenta, com a revelação a partir da coroa
+	const t = lim(frame / 12);
+	const volta = 1 + 2.7 * (t - 1) ** 3 + 1.7 * (t - 1) ** 2;
+	// saída: avança para a câmera, desfoca e some
+	const s = lim((frame - (dur - 10)) / 10);
+	const escala = (0.35 + 0.65 * volta + 0.04 * (frame / 60)) * (1 + 1.3 * s * s);
+	const desfoque = ((1 - sai(t)) * 18 + s * s * 22) * (width / 1080);
+	const revela = sai(frame / 11);
+	const some = sai(frame / 4) * (1 - s);
+	const v = -25 + lim((frame - 6) / 22) * 150;
 	const mascara = `linear-gradient(115deg, transparent ${v - 14}%, #000 ${v}%, transparent ${v + 14}%)`;
 	const img: React.CSSProperties = {position: 'absolute', inset: 0, width: '100%', height: '100%'};
 	const src = staticFile(`${PASTA}/logo.jpg`);
@@ -94,12 +102,12 @@ const Logo: React.FC<{cena: CenaPeca}> = ({cena}) => {
 				top: (d.cy ?? 0.4) * height - lado / 2,
 				width: lado,
 				height: lado,
-				transform: `scale(${0.85 + 0.15 * revela + 0.03 * frame / 60})`,
+				transform: `scale(${escala.toFixed(4)})`,
 				opacity: some,
 				mixBlendMode: 'screen',
 				clipPath: `circle(${revela * 120}% at 50% 19%)`,
 				background: '#000',
-				filter: 'contrast(1.06)',
+				filter: `contrast(1.06) blur(${desfoque.toFixed(1)}px)`,
 			}}
 		>
 			<Img src={src} style={img} />

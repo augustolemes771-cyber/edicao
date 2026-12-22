@@ -421,7 +421,7 @@ if __name__ == '__main__':
                             '-movflags', '+faststart', SAIDA + '.novo.mp4'], stdin=subprocess.PIPE)
     total = 0
     for f in quadros():
-        if total < q(33):                        # legenda só na abertura (até a frase terminar)
+        if total < q(33) and not q(20) <= total < q(24):   # legenda só na abertura; some enquanto a logo está na tela
             f = legenda(f, total / 30)
         if total >= q(120):                      # assinatura final: parada por cima, não anda com as transições
             f = nome_fim(f, total - q(120))
