@@ -1,0 +1,59 @@
+{
+ "fala": [
+  38,
+  60
+ ],
+ "calar": [
+  [
+   0,
+   7.36
+  ],
+  [
+   8.88,
+   10.0
+  ],
+  [
+   18.34,
+   20.04
+  ],
+  [
+   26.9,
+   28.6
+  ],
+  [
+   34.78,
+   35.44
+  ]
+ ],
+ "falas": [
+  {
+   "texto": "4 ingredientes que toda mulher que não consegue fazer o número 2 precisa conhecer antes de comprar mais um chá.",
+   "wav": "0.wav",
+   "inicio": 0.1
+  },
+  {
+   "texto": "Cúrcuma.",
+   "wav": "1.wav",
+   "inicio": 9.34
+  },
+  {
+   "texto": "Magnésio.",
+   "wav": "2.wav",
+   "inicio": 19.2
+  },
+  {
+   "texto": "Inulina.",
+   "wav": "3.wav",
+   "inicio": 27.89
+  },
+  {
+   "texto": "Psyllium.",
+   "wav": "4.wav",
+   "inicio": 34.83
+  }
+ ],
+ "grafia": {
+  "pincelho": "psyllium",
+  "Fit": "Fit"
+ }
+}
