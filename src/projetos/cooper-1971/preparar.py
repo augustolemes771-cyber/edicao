@@ -18,8 +18,8 @@ for i, p in enumerate(pal):
     novo.append({**p, 'startMs': round((p['startMs']/1000 - fonte + pos)*1000), 'endMs': round((p['endMs']/1000 - fonte + pos)*1000)})
     if i + 1 == len(pal): break
     a, b = p['endMs']/1000, pal[i+1]['startMs']/1000
-    alvo = 0.58 if pal[i+1]['text'].strip() in CAP and p['text'].strip().endswith('.') else 0.42
-    if b - a > 0.6:
+    alvo = 0.5 if pal[i+1]['text'].strip() in CAP and p['text'].strip().endswith('.') else 0.34
+    if b - a > alvo + 0.05:
         meio = a + min(0.28, alvo*0.6)          # guarda o fim da palavra
         fim = b - (alvo - (meio - a))            # e a entrada da próxima
         saida.append(x[int(fonte*SR):int(meio*SR)]); pos += meio - fonte; fonte = fim
