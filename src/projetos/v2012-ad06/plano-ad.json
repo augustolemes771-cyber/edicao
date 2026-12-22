@@ -22,12 +22,21 @@
   [
    32.62,
    34.38
+  ],
+  [
+   35.55,
+   35.88
+  ],
+  [
+   51.78,
+   51.98
   ]
  ],
  "_avisos": [
   "bruto.mov = bruto-orig.mov com a voz IA somada ao áudio, sem deslocamento (vídeo copiado).",
   "Voz IA: gancho [0.1, 10.238] s (rate +12% para caber na pausa gravada); nomes [[13.0, 13.438], [23.9, 24.702], [32.72, 34.256]] s; ganho 16 dB com limitador (ela -5.4 LUFS, IA -6.8 LUFS).",
-  "Ela diz \"Vamos lá, vem comigo!\" no lugar de \"Opa, vem comigo!\": gravado assim, mantido."
+  "Ela diz \"Vamos lá, vem comigo!\" no lugar de \"Opa, vem comigo!\": gravado assim, mantido.",
+  "manter [[35.55, 35.88], [51.78, 51.98]]: /s/, /f/ e pontas de palavra que o corte de pausas encostava (medido por out/v2012-ad04-buracos.py)."
  ],
  "_pendenciasUsuario": []
 }
