@@ -38,7 +38,14 @@
    112.2
   ]
  ],
- "_avisos": [],
+ "_avisos": [
+  "Voz IA edge-tts Francisca (sem ElevenLabs), nível igualado ao da fala dela (ia.json); final: gancho e corpo a -14,3/-14,7 LUFS.",
+  "A ficha casou pela fala com casamento baixo, mas a seção está certa: nota 4/3, top 2/1, produto e marca falados conferem.",
+  "Transcrição retemporizada por alinhamento forçado (out/lo-1912-3-alinhar.py); não há legenda no vídeo.",
+  "Gancho da IA sobre 2 trechos calados dela (2,25-5,75 e 28,65-30,5 s do original), porque a pausa depois do 'Opa' só tem 4 s; 'Cúrcuma' sobre 16,15-16,95 s. Só para a frente, sem repetir quadro, sem vai e volta; os trechos usados saíram do lugar de origem. Voz do gancho +22% para caber.",
+  "NÃO mostra o produto (folha out/lo-1912-3-folha.jpg): pote Super Fibras sem fundo pequeno no canto de cima à direita, de 'Por isso eu peguei' até 'pronto' e de 'eu recomendo' até o fim.",
+  "Ela diz 'Contribui para alimentar a ingestão' (copy: 'aumentar') e 'tem L-glutamina por dose' (sem o '1000 mg'): gravado assim."
+ ],
  "_pendenciasUsuario": [
   {
    "tipo": "desvio-ref",

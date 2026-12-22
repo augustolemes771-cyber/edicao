@@ -42,7 +42,16 @@
    74.55
   ]
  ],
- "_avisos": [],
+ "_avisos": [
+  "Voz IA edge-tts Francisca (sem ElevenLabs), nível igualado ao da fala dela (ia.json); final: gancho e corpo a -14,3/-14,7 LUFS.",
+  "A ficha casou pela fala com casamento baixo, mas a seção está certa: nota 4/3, top 2/1, produto e marca falados conferem.",
+  "Transcrição retemporizada por alinhamento forçado (out/lo-1912-3-alinhar.py); não há legenda no vídeo.",
+  "Gancho da IA sobre o trecho calado gravado depois do 'Opa' (2,6-9,35 s do original), posto antes do 'Opa'; só para a frente, sem repetir quadro, sem vai e volta.",
+  "NÃO mostra o produto: pote Magnésio 5 em 1 Soufit da loja oficial (soufit.com/produto/607), recortado sem fundo, no canto de cima à direita, de 'Por isso eu peguei' até 'recuperação muscular' e de 'eu recomendo' até o fim.",
+  "semRegravacao: 'um magnésio em um pote, um magnésio em outro' é da copy, não é tomada repetida.",
+  "Gravou de blusa azul, não de jaleco/blusa branca: material da criadora.",
+  "Lista 52 px mais baixa que nos irmãos para as etiquetas compridas não encostarem no queixo."
+ ],
  "_pendenciasUsuario": [
   {
    "tipo": "desvio-ref",

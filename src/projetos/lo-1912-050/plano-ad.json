@@ -39,7 +39,16 @@
    13.65
   ]
  ],
- "_avisos": [],
+ "_avisos": [
+  "Voz IA edge-tts Francisca (sem ElevenLabs), nível igualado ao da fala dela (ia.json); final: gancho e corpo a -14,3/-14,7 LUFS.",
+  "A ficha casou pela fala com casamento baixo, mas a seção está certa: nota 4/3, top 2/1, produto e marca falados conferem.",
+  "Transcrição retemporizada por alinhamento forçado (out/lo-1912-3-alinhar.py); não há legenda no vídeo.",
+  "Gancho da IA sobre os 12 s calados que ela gravou no começo, na ordem do bruto; sem vai e volta.",
+  "Lista com 3 posições (o roteiro pede 3 ativos).",
+  "cortar 54,7-56,15: 'Edita aí, editor' (recado). cortar 90,98-112,2: 1ª tomada de 'Por isso, gente, eu peguei a creatina... No sabor, gente' com '200 gramas' errado e o recado 'é pra editar... vou pôr de novo'; fica a 2ª tomada.",
+  "ERRO DE FALA que ficou: 'colocar o scoop em 200 miligramas de água' (copy: 200 ml); só foi gravado uma vez.",
+  "seta fixada em 145,0 s do bruto (início medido de 'Você clica')."
+ ],
  "_pendenciasUsuario": [
   {
    "tipo": "desvio-ref",
@@ -47,6 +56,14 @@
    "temos": "sem ElevenLabs (sem créditos)",
    "fez": "voz neural grátis Francisca (pt-BR feminina), a mesma dos ADs iguais já entregues",
    "pergunta": "A voz IA serve? [manter Francisca] [outra voz que você mandar]",
+   "bloqueia": false
+  },
+  {
+   "tipo": "copy-nao-gravada",
+   "pediu": "É só colocar o scoop em 200ml de água",
+   "temos": "ela fala '200 miligramas de água'",
+   "fez": "deixado como gravado (sem legenda, só se ouve)",
+   "pergunta": "Deixar assim? [deixar] [pedir para ela regravar a frase]",
    "bloqueia": false
   }
  ],
