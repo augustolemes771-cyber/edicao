@@ -7,13 +7,35 @@
   "Música só no nome do arquivo (regra 13); roteiro/ref não pedem: a mesma dos irmãos v1612-ad05/06/07 (mesma copy).",
   "Whisper do bruto adiantado 0,39 s (mediana): tempos encaixados por alinhamento forçado MMS_FA (out/fe-1712-ad05-alinhar.py); original em transcricao-orig.json.",
   "ads-literal: REPETIÇÕES SUSPEITAS = anáfora/frases paralelas da copy; uma tomada só, nada cortado por tomada.",
-  "Pote com rótulo invertido: a câmera frontal gravou espelhado; mantido como gravado (regra: não espelhar)."
+  "Pote com rótulo invertido: a câmera frontal gravou espelhado; mantido como gravado (regra: não espelhar).",
+  "manter 22.05-22.2, 40.78-40.9, 57.57-57.77, 83.3-83.46, 116.5-116.68: o corte de pausa comia /s/ inicial ou fim vozeado (receita le-1612-ad01-bordas.py). semGrafia: a grafia automática trocava 'chamou muita atenção' por 'muito a atenção' e punha plural em 'porta-suplemento'; a legenda segue a fala."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
  "headline": null,
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   22.05,
+   22.2
+  ],
+  [
+   40.78,
+   40.9
+  ],
+  [
+   57.57,
+   57.77
+  ],
+  [
+   83.3,
+   83.46
+  ],
+  [
+   116.5,
+   116.68
+  ]
+ ],
  "fotos": [],
  "produto": [],
  "mudosBruto": [
@@ -39,5 +61,6 @@
    "dur": 0.41,
    "volume": 9.0
   }
- ]
+ ],
+ "semGrafia": true
 }
