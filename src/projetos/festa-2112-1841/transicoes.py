@@ -84,30 +84,55 @@ def mesa(a, b, u, cx, cy, r0):
     dentro = np.clip((q - np.hypot(xx - (px + (0.5 - px) * abre) * w, yy - h / 2)) / 14 + 0.5, 0, 1)
     return mistura(A, B, dentro)
 
-_parado = {}
+_rastro = {}
+
+def _rastrear(a, u):
+    """Segue a controladora quadro a quadro (fluxo óptico): devolve a matriz do 1º quadro até este, em 540 x 960."""
+    g = cv2.cvtColor(cv2.resize(a, (540, 960), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2GRAY)
+    masc = np.zeros((960, 540), np.uint8); masc[180:640, 0:330] = 255; masc[0:270, 0:260] = 0      # console, sem a mão
+    if 'g' not in _rastro or u < _rastro['u']:
+        _rastro.update(acum=np.eye(3))
+    else:
+        p, ok, _ = cv2.calcOpticalFlowPyrLK(_rastro['g'], g, _rastro['pts'], None, winSize=(21, 21), maxLevel=3)
+        M, _ = cv2.estimateAffinePartial2D(_rastro['pts'][ok[:, 0] == 1], p[ok[:, 0] == 1], ransacReprojThreshold=1.2)
+        _rastro['acum'] = np.vstack([M, [0, 0, 1]]) @ _rastro['acum']
+    acum = _rastro['acum']
+    _rastro.update(g=g, u=u, pts=cv2.goodFeaturesToTrack(g, 300, 0.008, 6, mask=cv2.warpAffine(masc, acum[:2], (540, 960))))
+    return acum
 
 def janela(a, b, u):
-    """O disco da controladora é recortado como uma janela: a cena seguinte está atrás, a câmera avança e passa por dentro."""
-    if 'a' not in _parado or u < _parado['u']:
-        _parado['a'] = a.copy()          # a cena para no primeiro quadro: quem se move é a câmera
-    _parado['u'] = u
-    A = _parado['a']
-    H, W = A.shape[:2]
-    # o disco (parte redonda) da controladora no quadro: centro e raios, em fração da largura e da altura
-    cx, cy, rx, ry = 0.19, 0.513, 0.215, 0.099
-    voo = float(np.clip((u - 0.16) / 0.84, 0, 1)) ** 1.7
-    e = 6.4 ** voo                                          # no fim o disco é maior que a tela: a câmera passou
-    px = min(cx + (0.5 - cx) * suave(voo * 1.5), cx * e)
-    py = cy + (0.5 - cy) * suave(voo * 1.5)
-    M = np.float32([[e, 0, (px - cx * e) * W], [0, e, (py - cy * e) * H]])
-    frente = cv2.warpAffine(A, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+    """O disco da controladora vira uma janela recortada: a cena seguinte está atrás, a câmera avança e passa por dentro.
+    O vídeo continua rodando: o recorte acompanha o disco quadro a quadro."""
+    H, W = a.shape[:2]
+    acum = _rastrear(a, u)
+    k = W / 540
+    # disco no 1º quadro (elipse ajustada na borda), em 540 x 960
+    c0, sa, sb, ang = np.float32((106.8, 489.4)), 91.8, 113.1, 73.4
+    esc_r = float(np.hypot(acum[0, 0], acum[1, 0]))
+    c = cv2.transform(c0[None, None], acum[:2])[0, 0] * k
+    a1, b1, ang1 = sa * esc_r * k, sb * esc_r * k, ang + float(np.degrees(np.arctan2(acum[1, 0], acum[0, 0])))
+    voo = float(np.clip((u - 0.16) / 0.84, 0, 1)) ** 1.6
+    anda = suave(voo * 1.4)
+    px, py = c[0] + (W / 2 - c[0]) * anda, c[1] + (H / 2 - c[1]) * anda
+    # zoom necessário para o disco cobrir a tela inteira (é quando a câmera terminou de passar)
+    th = np.radians(ang1)
+    cantos = np.float32([(0, 0), (W, 0), (0, H), (W, H)]) - (W / 2, H / 2)
+    xr = cantos[:, 0] * np.cos(th) + cantos[:, 1] * np.sin(th)
+    yr = -cantos[:, 0] * np.sin(th) + cantos[:, 1] * np.cos(th)
+    precisa = float(np.sqrt((xr / a1) ** 2 + (yr / b1) ** 2).max()) * 1.06
+    e = precisa ** voo
+    px = min(px, c[0] * e)                                  # sem puxar a borda da imagem para dentro
+    M = np.float32([[e, 0, px - c[0] * e], [0, e, py - c[1] * e]])
+    frente = cv2.warpAffine(a, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
     m = np.zeros((480, 270), np.uint8)
-    cv2.ellipse(m, (int(px * 270 * 16), int(py * 480 * 16)), (int(rx * e * 270 * 16), int(ry * e * 480 * 16)), 0, 0, 360, 255, -1, cv2.LINE_AA, 4)
+    q = 270 / W
+    cv2.ellipse(m, ((float(px * q), float(py * q)), (float(2 * a1 * e * q), float(2 * b1 * e * q)), float(ang1)), 255, -1, cv2.LINE_AA)
     buraco = m.astype(np.float32) / 255
-    abre = suave(u / 0.16)                                   # a janela se abre
-    atras = zoom(b, 1.0 + 0.06 * suave(u), 0.5, 0.5)         # a outra cena já está lá, atrás da janela
+    abre = suave(u / 0.2)                                   # a janela se abre
+    atras = zoom(b, 1.0 + 0.06 * suave(u), 0.5, 0.5)        # a outra cena já está lá, atrás da janela
     # espessura do recorte: sombra para dentro da janela
-    sombra = np.clip(buraco - cv2.GaussianBlur(np.roll(buraco, (int(7 * min(e, 2)), int(4 * min(e, 2))), (0, 1)), (0, 0), 6), 0, 1)
+    desl = (int(7 * min(e, 2)), int(4 * min(e, 2)))
+    sombra = np.clip(buraco - cv2.GaussianBlur(np.roll(buraco, desl, (0, 1)), (0, 0), 6), 0, 1)
     atras = mistura(atras, np.zeros_like(atras), sombra * 0.75 * (1 - suave((u - 0.7) / 0.3)))
     out = mistura(frente, atras, buraco * abre)
     aro = np.clip(cv2.dilate(m, np.ones((3, 3), np.uint8)).astype(np.float32) - cv2.erode(m, np.ones((3, 3), np.uint8)), 0, 255) / 255

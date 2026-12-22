@@ -326,7 +326,10 @@ def montar():
     env = np.interp(np.arange(len(x)) / SR / T, [p[0] for p in pontos], [p[1] for p in pontos])
     x = variavel(x, 'lp', 3500, 18000, curva=1.0) * db(env)[:, None]
     put(musica, 0, fade(x, SR // 8, SR // 5))
-    put(musica, 0, fade(bloco('festa', 0, 31, -30), SR // 2, SR // 4))   # som da filmagem por baixo
+    # o som original da festa entra bem baixinho por baixo da música, vai crescendo e sobe de vez na virada (batida 32)
+    x = bloco('festa', 0, 32, -17)
+    sobe = np.interp(np.arange(len(x)) / SR / T, [0, 8, 16, 24, 30, 32], [-22, -18, -14, -10, -5, -2])
+    put(musica, 0, fade(x * db(sobe)[:, None], SR // 2, 960))
     for b, g in [(0, .5), (8, .7), (16, .45), (20, .5)]:
         put(sfx, b, impacto(g))
     put(sfx, 24, riser(7) * .4)
