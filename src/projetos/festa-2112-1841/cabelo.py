@@ -45,22 +45,27 @@ def padrao(k, dx=0.0, dy=0.0):
     z = cv2.warpAffine(zona, M[:2], (1024, 1024), borderMode=cv2.BORDER_REPLICATE)
     return bom, z
 
-melhor = None
-for k in range(35, 45):
+TROCA, LIVRE = 35, 59      # troca seca no quadro 462 (15,40 s); de 16,2 s (k 59) em diante o padrão segue como aprovado
+def encaixar(k):
+    """Desloca o contorno padrão até ele coincidir com a cabeça deste quadro."""
     atual = ler_alfa(k)
-    for dx in range(-70, 71, 3):
-        for dy in range(-45, 46, 3):
-            bom, z = padrao(k, dx, dy)
-            novo = atual * (1 - z) + bom * z
-            erro = float((np.abs(novo - atual) > 128).sum())
-            if melhor is None or erro < melhor[0]:
-                melhor = (erro, k, dx, dy)
-_, TROCA, DX, DY = melhor
+    def erro(dx, dy):
+        bom, z = padrao(k, dx, dy)
+        return float((np.abs((atual * (1 - z) + bom * z) - atual) > 128).sum())
+    e, dx, dy = min((erro(x, y), x, y) for x in range(-70, 71, 6) for y in range(-48, 49, 6))
+    e, dx, dy = min((erro(x, y), x, y) for x in range(dx - 5, dx + 6, 2) for y in range(dy - 5, dy + 6, 2))
+    return e, dx, dy
+
+fit = {k: encaixar(k) for k in range(TROCA, LIVRE)}
+desl = {}
+for k in range(TROCA, LIVRE):
+    viz = [fit[j] for j in range(max(TROCA, k - 2), min(LIVRE, k + 3))]
+    peso = min(1.0, (LIVRE - k) / 10)          # chega a zero suavemente antes do trecho aprovado
+    desl[k] = (float(np.median([v[1] for v in viz])) * peso, float(np.median([v[2] for v in viz])) * peso)
 for k in range(0, len(G)):
     atual = ler_alfa(k)
     if k >= TROCA:
-        resto = max(0.0, 1 - (k - TROCA) / max(1, 56 - TROCA))
-        bom, z = padrao(k, DX * resto, DY * resto)
+        bom, z = padrao(k, *desl.get(k, (0.0, 0.0)))
         atual = atual * (1 - z) + bom * z
     cv2.imwrite(os.path.join(D, f'{k}.png'), atual.clip(0, 255).astype(np.uint8))
-print('quadros', len(G), 'troca no k', TROCA, 'ajuste', DX, DY, 'pixels diferentes', int(melhor[0]))
+print('quadros', len(G), 'troca no k', TROCA, 'erro', int(fit[TROCA][0]), 'ajustes', [(k, int(x), int(y)) for k, (x, y) in desl.items()])
