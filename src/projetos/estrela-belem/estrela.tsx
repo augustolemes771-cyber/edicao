@@ -186,7 +186,7 @@ export const estrelaBelemPeca: React.FC<{cena: CenaPeca}> = ({cena}) => {
 	return (
 		<div style={{position: 'absolute', inset: 0, overflow: 'hidden', background: '#0b0820'}}>
 			<ThreeCanvas width={width} height={height} gl={{antialias: false, preserveDrawingBuffer: true, powerPreference: 'high-performance'}} camera={{fov: 52, near: 0.1, far: 900}} style={{position: 'absolute', inset: 0}}>
-				<Ceu key={`c${i}`} centro={centro} topo={c.topo} meio={c.meio} base={c.base} neb={c.neb} corNeb={c.cor} s={s} />
+				<Ceu key={`c${i}`} centro={centro} topo={c.topo} meio={c.meio} base={c.base} neb={c.neb} corNeb={c.cor} s={i === 7 ? s - T.fim : s} />
 				<Estrelas centro={centro} op={i === 6 ? 0.3 : 0.85} />
 				{(i === 0 || i === 5 || i === 7) && <Belem key={`b${i}`} s={s} T={T} fog={tr[i].fog} dens={dens} modo={i === 0 ? 'gancho' : i === 5 ? 'noite' : 'cta'} />}
 				{i === 1 && <Planetas s={s} T={T} />}
@@ -194,7 +194,8 @@ export const estrelaBelemPeca: React.FC<{cena: CenaPeca}> = ({cena}) => {
 				{i === 3 && <Nova s={s} T={T} />}
 				{i === 4 && <Terra s={s} T={T} />}
 				{i === 6 && <Venus s={s} T={T} />}
-				<Diretor s={s} trechos={tr} />
+				{/* na chamada o relógio termina em zero: o balanço da câmera também emenda no primeiro quadro */}
+				<Diretor s={i === 7 ? s - T.fim : s} trechos={i === 7 ? [{...tr[7], de: -99, dens: tr[7].dens.map(([t, d]) => [t - T.fim, d]), ks: tr[7].ks.map((q) => ({...q, t: q.t - T.fim}))}] : tr} />
 			</ThreeCanvas>
 			<div style={{position: 'absolute', width: 1080, height: 1920, transform: `scale(${k})`, transformOrigin: '0 0'}}>
 				<div style={{position: 'absolute', inset: 0, background: 'radial-gradient(ellipse at 50% 46%, transparent 55%, rgba(4,2,16,.55) 100%), linear-gradient(rgba(4,2,16,.42), transparent 30%)'}} />

@@ -125,12 +125,13 @@ const REIS: {manta: string; cor: string; cor2: string; ch: 'turbante' | 'coroa';
 // u = tempo local do deserto (0 no primeiro quadro; no fim do vídeo vai de negativo até 0: último quadro = primeiro)
 export const Belem: React.FC<{s: number; T: D; fog: string; dens: number; modo: 'gancho' | 'noite' | 'cta'}> = ({s, T, fog, dens, modo}) => {
 	const u = modo === 'cta' ? s - T.fim : modo === 'gancho' ? s : 99;
+	const v = modo === 'cta' ? u : s; // no fim, relógio que chega a zero: último quadro = primeiro
 	const pe = modo === 'noite' ? ESTRELA : estrelaEm(u, T.para);
 	const parou = modo === 'cta' ? 0 : modo === 'noite' ? 1 : eo((s - T.para + 0.1) / 0.6);
 	const milagre = modo === 'noite' ? eio((s - T.milagre) / 0.9) : 0;
 	const mede = modo === 'gancho' ? eo((s - T.astronomia) / 0.7) * L((T.luz + 0.35 - s) / 0.4) : modo === 'noite' ? eo((s - T.astro) / 0.6) * L((T.milagre + 0.3 - s) / 0.5) : 0;
 	const luzN = modo === 'gancho' ? eo((s - T.luz) / 0.4) : 0;
-	const perto = modo === 'noite' ? L(1 - (s - T.milagre - 1.2) / 1.4) : L(1 - (s - T.luz - 0.6) / 2);
+	const perto = modo === 'noite' ? L(1 - (s - T.milagre - 1.2) / 1.4) : modo === 'cta' ? 1 : L(1 - (s - T.luz - 0.6) / 2);
 	const rastro = Array.from({length: 26});
 	const feixe = parou * (0.34 + 0.5 * milagre) * (modo === 'noite' ? 1 : 0.8);
 	return (
@@ -139,15 +140,15 @@ export const Belem: React.FC<{s: number; T: D; fog: string; dens: number; modo: 
 			<directionalLight position={[-60, 40, 50]} intensity={1.5} color="#a9b4ff" />
 			<directionalLight position={[pe[0], pe[1], pe[2]]} intensity={2.2 + milagre} color="#ffd890" />
 			<Chao luz={[pe[0], pe[1] * 0.7, pe[2]]} forca={0.75 + 0.35 * parou} fog={fog} dens={dens} />
-			<Vila s={s} />
-			<Estabulo s={s} luz={milagre} />
-			{[[-9, -73, 6.5], [-12, -77, 5], [17, -72, 6], [20.5, -75, 7.4], [-20, -84, 6.6], [31, -88, 6], [-3, -62, 4.6]].map(([x, z, h], i) => <Palmeira key={i} pos={[x, dunas(x, z), z]} h={h} s={s} i={i + 1} />)}
+			<Vila s={v} />
+			<Estabulo s={v} luz={milagre} />
+			{[[-9, -73, 6.5], [-12, -77, 5], [17, -72, 6], [20.5, -75, 7.4], [-20, -84, 6.6], [31, -88, 6], [-3, -62, 4.6]].map(([x, z, h], i) => <Palmeira key={i} pos={[x, dunas(x, z), z]} h={h} s={v} i={i + 1} />)}
 			{/* a estrela com rastro de poeira de luz enquanto anda */}
 			{modo !== 'noite' && rastro.map((_, i) => {
 				const p = estrelaEm(u - 0.07 * (i + 1), T.para), q = estrelaEm(u, T.para), d = Math.abs(q[0] - p[0]);
 				return d > 0.25 ? <Brilho key={i} pos={[p[0], p[1] - 0.1 * i, p[2] - 0.5]} tam={6.2 * (1 - i / 27)} cor={i % 2 ? OURO : '#ffb0e0'} op={0.4 * (1 - i / 26)} /> : null;
 			})}
-			<Astro pos={pe} tam={lerp(30, 46, Math.max(parou * 0.35, luzN)) * lerp(0.55, 1, perto)} s={s} />
+			<Astro pos={pe} tam={lerp(30, 46, Math.max(parou * 0.35, luzN)) * lerp(0.55, 1, perto)} s={v} />
 			<Medida pos={[pe[0], pe[1], pe[2] - 0.5]} r={modo === 'noite' ? 9.5 : 6.4} s={s} k={mede} cor={modo === 'noite' ? AZUL : VIOLETA} />
 			{/* luz que desce sobre o lugar */}
 			{feixe > 0.01 && <Feixe de={ESTRELA} para={[est[0], 0, est[2]]} op={feixe} s={s} largo={lerp(4.6, 6.5, milagre)} />}
@@ -166,7 +167,7 @@ export const Belem: React.FC<{s: number; T: D; fog: string; dens: number; modo: 
 					{REIS.slice(0, 2).map((r, i) => <Camelo key={i} pos={[est[0] + [-6.6, 7.2][i], 0, est[2] + [2.4, 1.6][i]]} rot={[-0.35, Math.PI + 0.4][i]} fase={s * 0.7 + i} anda={0.12} manta={r.manta} cor={r.camelo} />)}
 				</>
 			)}
-			<Particulas s={s} n={130} caixa={modo === 'noite' ? [[-6, 0.4, -84], [18, 34, -56]] : [[-16, 0.4, -40], [16, 12, 6]]} cor={OURO} tam={0.13} vel={modo === 'noite' ? [0.1, -0.7, 0] : [0.8, 0.15, 0]} op={0.65} />
+			<Particulas s={v} n={130} caixa={modo === 'noite' ? [[-6, 0.4, -84], [18, 34, -56]] : [[-16, 0.4, -40], [16, 12, 6]]} cor={OURO} tam={0.13} vel={modo === 'noite' ? [0.1, -0.7, 0] : [0.8, 0.15, 0]} op={0.65} />
 		</group>
 	);
 };
