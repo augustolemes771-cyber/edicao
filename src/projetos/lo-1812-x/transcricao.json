@@ -245,11 +245,18 @@
   "confidence": 0.99
  },
  {
-  "text": " pesada,",
+  "text": " pesada",
   "startMs": 15595,
-  "endMs": 16398,
+  "endMs": 16250,
   "timestampMs": null,
   "confidence": 0.78
+ },
+ {
+  "text": " e",
+  "startMs": 16250,
+  "endMs": 16398,
+  "timestampMs": null,
+  "confidence": 0.5
  },
  {
   "text": " estufada,",
