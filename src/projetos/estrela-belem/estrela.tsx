@@ -15,7 +15,7 @@ import {ANA, China, Nova, cometaChina} from './mundo-china';
 import {Terra, belemEm, cometaEm} from './mundo-terra';
 import {VENUS, Venus} from './mundo-venus';
 
-const INI: Omit<Chave, 't'> = {p: [-3.4, 2.9, 3.4], a: [-1.6, 12.6, -40], f: 58};
+const INI: Omit<Chave, 't'> = {p: [-3.4, 5.4, 3.4], a: [-1.6, 13.4, -40], f: 58};
 const mais = (a: V3, b: V3): V3 => [a[0] + b[0], a[1] + b[1], a[2] + b[2]];
 const trechos = (T: D): Trecho3D[] => {
 	const cc = cometaChina(T.cap3, T), bi = belemEm(T.cap4, T), b2 = belemEm(T.estudo, T), cf = cometaEm(T.cap5, T);
@@ -23,9 +23,9 @@ const trechos = (T: D): Trecho3D[] => {
 		// 0 · gancho: a caravana e a estrela que anda e para
 		{de: 0, fog: '#1a1440', dens: [[0, 0.0062]], bloom: 0.6, ks: [
 			{t: 0, ...INI},
-			{t: T.para, p: [-1.5, 4.2, -2.5], a: [1.2, 15, -50], f: 56},
-			{t: T.biblia, p: [0.5, 7.5, -18], a: [3.4, 18, -80], f: 54},
-			{t: T.astronomia, p: [3, 10, -34], a: [5, 24, -95], f: 52},
+			{t: T.para, p: [-1.5, 6.2, -1.5], a: [1.2, 16.5, -50], f: 56},
+			{t: T.biblia, p: [0.5, 8, -18], a: [3.4, 22, -80], f: 54},
+			{t: T.astronomia, p: [3, 10, -34], a: [5, 30.5, -95], f: 52},
 			{t: T.luz, p: [5, 17, -46], a: [6, 34, -95], f: 50},
 			{t: T.cap1, p: [6, 38.5, -84], a: ESTRELA, f: 46},
 		]},
@@ -35,8 +35,8 @@ const trechos = (T: D): Trecho3D[] => {
 			{t: T.jupiter, p: [-1, 10, -26], a: [-4, 13, -60], f: 52},
 			{t: T.tres - 0.1, p: [0.5, 2, -14], a: [0.4, 1.5, -60], f: 50},
 			{t: T.kepler - 0.35, p: [0.8, -1.2, -2], a: [0.4, 0, -60], f: 50},
-			{t: T.kepler + 0.4, p: [0.9, -3.3, 5.2], a: [0, -2.6, -20], f: 56},
-			{t: T.soque, p: [0.5, -3.1, 4.4], a: [0, -1.6, -20], f: 55},
+			{t: T.kepler + 0.4, p: [0.5, -3.1, 7.6], a: [0, -2.2, -20], f: 54},
+			{t: T.soque, p: [0.1, -3.0, 6.6], a: [0, -1.5, -20], f: 54},
 			{t: T.entre, p: [0.4, -0.4, -11], a: [0.4, -0.2, -60], f: 50},
 			{t: T.luas + 0.35, p: [0.7, -0.6, -18], a: [0.6, -0.6, -60], f: 46},
 			{t: T.cap2 - 0.3, p: [LUA2[0] - 0.5, LUA2[1] + 0.8, -44], a: LUA2, f: 44},
@@ -46,11 +46,11 @@ const trechos = (T: D): Trecho3D[] => {
 		{de: T.cap2, fog: '#1a2f5c', dens: [[T.cap2, 0.0055], [T.provavel, 0.0055], [T.cometa, 0.002]], bloom: 0.55, ks: [
 			{t: T.cap2, p: [13, 25, 27], a: [0, 14, -14], f: 58},
 			{t: T.china, p: [7, 16.5, 17], a: [-0.5, 16, -26], f: 56},
-			{t: T.registra, p: [1.9, 12.9, 5.6], a: [-0.8, 17.4, -20], f: 56},
-			{t: T.visivel, p: [0.4, 12.5, 3.6], a: [-0.8, 20, -26], f: 56},
+			{t: T.registra, p: [1.0, 13.2, 8.2], a: [-0.6, 16.6, -20], f: 56},
+			{t: T.visivel, p: [0.3, 12.9, 7.2], a: [-0.5, 18, -24], f: 56},
 			{t: T.provavel, p: [0.6, 15, -4], a: [1.5, 31, -60], f: 54},
 			{t: T.cometa + 0.25, p: [cc[0] - 4, cc[1] - 6, cc[2] + 27], a: mais(cc, [-2.5, 2.5, 0]), f: 50},
-			{t: T.cap3, p: mais(cc, [0, 0, 7]), a: cc, f: 46},
+			{t: T.cap3, p: mais(cc, [-1, -0.6, 10]), a: cc, f: 46},
 		]},
 		// 3 · a nova
 		{de: T.cap3, fog: '#120a26', dens: [[T.cap3, 0.001]], bloom: 0.6, ks: [
@@ -64,19 +64,19 @@ const trechos = (T: D): Trecho3D[] => {
 		{de: T.cap4, fog: '#070b22', dens: [[T.cap4, 0.0004]], bloom: 0.55, ks: [
 			{t: T.cap4, p: mais(bi, [0.5, 1.4, 4.6]), a: mais(bi, [0.2, 3.4, -4]), f: 60},
 			{t: T.ceu + 0.2, p: mais(b2, [0.3, 1.5, 6.6]), a: mais(b2, [0, 3.2, -4]), f: 58},
-			{t: T.simulou, p: [3, 11, 38], a: [0.6, 7, 0], f: 50},
-			{t: T.parado, p: [-3, 9, 44], a: [0, 7, 0], f: 48},
-			{t: T.algumas + 0.3, p: [-5, 10, 41], a: [-1.4, 8, 0], f: 48},
+			{t: T.simulou, p: [3, 13, 40], a: [0.4, 9.6, 0], f: 50},
+			{t: T.parado, p: [-3, 12, 45], a: [0, 9.6, 0], f: 48},
+			{t: T.algumas + 0.3, p: [-5, 12, 42], a: [-1.2, 10, 0], f: 48},
 			{t: T.cap5, p: mais(cf, [0, 0, 5.5]), a: cf, f: 46},
 		]},
 		// 5 · prova? (de volta a Belém)
 		{de: T.cap5, fog: '#1a1440', dens: [[T.cap5, 0.0062]], bloom: 0.6, ks: [
 			{t: T.cap5, p: [12, 13, -48], a: [6, 5, -78], f: 58},
 			{t: T.naoexiste, p: [8.8, 4.6, -58.5], a: [6, 5, -78], f: 56},
-			{t: T.astro, p: [6.5, 3.2, -60.5], a: [6, 8.5, -80], f: 58},
-			{t: T.astro + 1.3, p: [5.5, 5, -56], a: [6, 20, -88], f: 62},
-			{t: T.milagre, p: [5.4, 3.6, -58], a: [6, 11, -82], f: 60},
-			{t: T.milagre + 1.1, p: [6, 4.2, -62], a: [6, 11, -84], f: 58},
+			{t: T.astro, p: [6.6, 5, -54], a: [6, 12.5, -82], f: 64},
+			{t: T.astro + 1.3, p: [5.4, 5.2, -52], a: [6, 16, -82], f: 66},
+			{t: T.milagre, p: [5.6, 5, -54], a: [6, 14, -82], f: 65},
+			{t: T.milagre + 1.1, p: [6, 6, -57], a: [6, 17, -84], f: 62},
 			{t: T.fimnat, p: [6, 34, -82], a: ESTRELA, f: 48},
 		]},
 		// 6 · a luz deste Natal
@@ -155,10 +155,10 @@ const Textos: React.FC<{s: number; T: D}> = ({s, T}) => {
 			<Neon s={s} de={T.simulou - 0.3} ate={T.poderia - 0.05} topo={215} tam={118} cor={AZUL}>UM COMETA<br />PERTO DA TERRA</Neon>
 			<Neon s={s} de={T.parado - 0.1} ate={T.cap5 - 0.2} topo={215} tam={190} cor={OURO}>“PARADO”<Sub>POR ALGUMAS HORAS</Sub></Neon>
 			<Capitulo s={s} de={T.cap5 + 0.05} n={5} nome="A PROVA?" cor={OURO} />
-			<Neon s={s} de={T.astro} ate={T.milagre - 0.08} topo={215} tam={150} cor={AZUL}>UM ASTRO?<Sub>A CIÊNCIA PROCURA</Sub></Neon>
-			<Neon s={s} de={T.milagre + 0.2} ate={T.fimnat - 0.2} topo={215} tam={150} cor={OURO}>UM MILAGRE?<Sub>ELA NÃO MEDE</Sub></Neon>
+			<Neon s={s} de={T.astro} ate={T.milagre - 0.08} topo={800} tam={150} cor={AZUL}>UM ASTRO?<Sub>A CIÊNCIA PROCURA</Sub></Neon>
+			<Neon s={s} de={T.milagre + 0.2} ate={T.fimnat - 0.35} topo={800} tam={150} cor={OURO}>UM MILAGRE?<Sub>ELA NÃO MEDE</Sub></Neon>
 			<Neon s={s} de={T.fimnat + 0.15} ate={T.antes - 0.05} topo={215} tam={150} cor={OURO}>NESTE NATAL</Neon>
-			<Neon s={s} de={T.antes} ate={T.aquela - 0.05} topo={215} tam={118} cor={ROSA}>ANTES DO SOL<br />OLHE PRO LESTE</Neon>
+			<Neon s={s} de={T.antes} ate={T.aquela - 0.05} topo={215} tam={104} cor={ROSA}>ANTES DO SOL NASCER,<br />OLHA PRO LESTE</Neon>
 			<Neon s={s} de={T.venus - 0.1} ate={T.cta - 0.12} topo={215} tam={250} cor={OURO}>VÊNUS</Neon>
 			{s > T.cta - 0.02 && (
 				<div style={{position: 'absolute', inset: 0, opacity: cta * ctaSai}}>

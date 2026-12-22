@@ -24,7 +24,7 @@ const arestas = (g: THREE.BufferGeometry, r: number) => {
 const Solidos: React.FC<{pos: V3; s: number; k: number}> = ({pos, s, k}) => {
 	const ls = useMemo(() => [{l: arestas(new THREE.BoxGeometry(1.15, 1.15, 1.15), 1), c: OURO}, {l: arestas(new THREE.TetrahedronGeometry(0.72), 1), c: AZUL}, {l: arestas(new THREE.OctahedronGeometry(0.34), 1), c: '#ff8ad0'}], []);
 	return (
-		<group position={pos} scale={0.85 * k}>
+		<group position={pos} scale={0.68 * k}>
 			{ls.map(({l, c}, j) => <group key={j} rotation={[0.4, s * (j % 2 ? -0.7 : 0.5), 0.2]}>{l.map(([p, q, d], i) => <mesh key={i} position={p} quaternion={q}><cylinderGeometry args={[0.013, 0.013, d, 6]} />{neon(c)}</mesh>)}</group>)}
 			{[1.02, 0.42].map((r, i) => <mesh key={r} rotation={[1.2, s * 0.4 * (i ? -1 : 1), 0]}><torusGeometry args={[r, 0.009, 6, 72]} />{neon(VIOLETA)}</mesh>)}
 		</group>
@@ -64,14 +64,14 @@ const Terraco: React.FC<{s: number; T: D}> = ({s, T}) => {
 			{[-6.8, 6.8].map((x) => <mesh key={x} position={[x, 0.6, -3.1]}><boxGeometry args={[0.6, 1.4, 0.6]} />{ped}</mesh>)}
 			<Pessoa pos={[-1.05, 0, -0.5]} rot={Math.PI - 0.75} esc={1.12} cor="#4b3a78" cor2="#8f6fd8" chapeu="kepler" pele="#c99878" capa dir={[-1.15, 0, -0.1]} esq={[-1.9 - 0.12 * Math.sin(s * 3), 0, 0.25]} />
 			{/* mesa com o livro de contas e a vela */}
-			<group position={[1.15, 0, -1.3]}>
+			<group position={[1.0, 0, -1.3]}>
 				<mesh position={[0, 0.92, 0]}><boxGeometry args={[2.1, 0.1, 1.1]} />{mad}</mesh>
 				{[-0.9, 0.9].map((x) => [-0.42, 0.42].map((z) => <mesh key={`${x}${z}`} position={[x, 0.45, z]}><cylinderGeometry args={[0.05, 0.06, 0.9, 8]} />{mad}</mesh>))}
 				{[-1, 1].map((d) => <mesh key={d} position={[-0.35 + d * 0.27, 1.02, 0.15]} rotation={[0.18, 0, d * 0.1]}><boxGeometry args={[0.52, 0.05, 0.66]} /><meshStandardMaterial color="#f0e2c0" emissive="#f0d8a0" emissiveIntensity={0.35} /></mesh>)}
 				{Array.from({length: 10}).map((_, i) => <mesh key={i} position={[-0.62 + (i % 2) * 0.54, 1.075 + 0.02 * (2 - Math.floor(i / 2)) * -0.5, -0.05 + Math.floor(i / 2) * 0.1]} rotation={[-Math.PI / 2 + 0.18, 0, 0]} scale={[L((s - T.kepler - i * 0.09) / 0.2), 1, 1]}><planeGeometry args={[0.36, 0.022]} />{neon(VIOLETA, 1, 1.2)}</mesh>)}
 				<mesh position={[-0.92, 1.1, -0.3]}><cylinderGeometry args={[0.05, 0.05, 0.28, 10]} /><meshStandardMaterial color="#fff0d0" emissive="#ffcf90" emissiveIntensity={0.4} /></mesh>
 				<Brilho pos={[-0.92, 1.33, -0.3]} tam={0.75 + 0.05 * Math.sin(s * 13)} cor="#ffb050" />
-				<Solidos pos={[0.5, 2.0, 0]} s={s} k={k} />
+				<Solidos pos={[0.45, 1.85, 0]} s={s} k={k} />
 			</group>
 			<Armilar pos={[-3.1, 0, -1.7]} esc={1.15} s={s} />
 			<pointLight position={[0.3, 2.2, 0.4]} intensity={14} distance={9} color="#ffb060" />
@@ -90,7 +90,7 @@ export const Planetas: React.FC<{s: number; T: D}> = ({s, T}) => {
 			<hemisphereLight args={['#8a86e8', '#2a1a3a', 0.7]} />
 			<directionalLight position={[-20, 25, 20]} intensity={1.7} color="#c9c2ff" />
 			<directionalLight position={[6, 6, -40]} intensity={1.8} color="#ffd9a0" />
-			<Brilho pos={[pj[0], pj[1], -64]} tam={34} cor="#ff9c50" op={0.32 * nasce} />
+			<Brilho pos={[pj[0], pj[1], -64]} tam={34} cor="#ff8a3a" op={0.26 * nasce} />
 			<Brilho pos={[ps[0], ps[1], -64]} tam={28} cor={OURO} op={0.28 * sat} />
 			<Jupiter pos={pj} r={6.9 * (0.6 + 0.4 * nasce)} s={s} />
 			<Saturno pos={[lerp(26, ps[0], sat), ps[1], ps[2]]} r={3.9} s={s} />

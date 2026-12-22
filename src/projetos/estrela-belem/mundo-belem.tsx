@@ -117,9 +117,9 @@ const Estabulo: React.FC<{s: number; luz: number}> = ({s, luz}) => {
 };
 
 const REIS: {manta: string; cor: string; cor2: string; ch: 'turbante' | 'coroa'; pele: string; camelo: string}[] = [
-	{manta: '#7a3fd0', cor: '#4d2f9a', cor2: '#c9a2ff', ch: 'coroa', pele: '#a87650', camelo: '#c0966a'},
-	{manta: '#138a96', cor: '#176a78', cor2: '#8ff0e4', ch: 'turbante', pele: '#5a3826', camelo: '#a87e56'},
-	{manta: '#b8325e', cor: '#8a2848', cor2: '#ffc0d0', ch: 'turbante', pele: '#8a5a3c', camelo: '#b88c5e'},
+	{manta: '#7a3fd0', cor: '#6a35d0', cor2: '#c9a2ff', ch: 'coroa', pele: '#a87650', camelo: '#c0966a'},
+	{manta: '#138a96', cor: '#0f8f9e', cor2: '#8ff0e4', ch: 'turbante', pele: '#5a3826', camelo: '#a87e56'},
+	{manta: '#b8325e', cor: '#c02a55', cor2: '#ffc0d0', ch: 'turbante', pele: '#8a5a3c', camelo: '#b88c5e'},
 ];
 
 // u = tempo local do deserto (0 no primeiro quadro; no fim do vídeo vai de negativo até 0: último quadro = primeiro)

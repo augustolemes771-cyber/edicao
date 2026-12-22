@@ -95,9 +95,9 @@ const GIG: V3 = [6.8, 7.5, -44];
 export const Nova: React.FC<{s: number; T: D}> = ({s, T}) => {
 	const pop = eo((s - T.acende) / 0.22), cai = eio((s - T.depois) / 1.0), forca = pop * (1 - 0.88 * cai);
 	const giga = useShader(`${RUIDO} uniform float uT,uB; varying vec3 vP; varying vec3 vN; varying vec3 vW; void main(){ vec3 p=normalize(vP); float f=fbm(p*4.+vec3(0.,uT*.12,0.)); float g=fbm(p*13.-uT*.1); vec3 c=mix(vec3(.65,.07,.03),vec3(1.5,.5,.14),smoothstep(.3,.75,f*.7+g*.4)); float m=max(dot(normalize(vN),normalize(cameraPosition-vW)),0.); c*=.35+.8*pow(m,.55); gl_FragColor=vec4(c+vec3(1.,.8,.5)*uB*.35*pow(1.-m,1.5),1.); }`, {uT: s, uB: forca});
-	const disco = useShader(`${RUIDO} uniform float uT,uO; varying vec3 vP; void main(){ float r=length(vP.xy); float k=(r-.5)/4.; if(k<0.||k>1.) discard; float an=atan(vP.y,vP.x)+uT*2.4/(.5+k*1.6); float f=fbm(vec3(cos(an)*3.,sin(an)*3.,k*9.)); vec3 c=mix(vec3(.75,.92,1.6),vec3(1.4,.42,.2),smoothstep(0.,.8,k)); gl_FragColor=vec4(c*(.3+1.5*f)*pow(1.-k,.8)*uO,1.); }`, {uT: s, uO: 1.15 * (1 - 0.75 * pop + 0.45 * cai)}, {transparent: true, depthWrite: false, side: THREE.DoubleSide, blending: THREE.AdditiveBlending, fog: false});
+	const disco = useShader(`${RUIDO} uniform float uT,uO; varying vec3 vP; void main(){ float r=length(vP.xy); float k=(r-.5)/4.; if(k<0.||k>1.) discard; float an=atan(vP.y,vP.x)+uT*2.4/(.5+k*1.6); float f=fbm(vec3(cos(an)*3.,sin(an)*3.,k*9.)); vec3 c=mix(vec3(.75,.92,1.6),vec3(1.4,.42,.2),smoothstep(0.,.8,k)); gl_FragColor=vec4(c*(.3+1.5*f)*pow(1.-k,.8)*uO,1.); }`, {uT: s, uO: 0.42 * (1 - 0.75 * pop + 0.45 * cai)}, {transparent: true, depthWrite: false, side: THREE.DoubleSide, blending: THREE.AdditiveBlending, fog: false});
 	const u = Math.max(0, s - T.acende), raio = u > 0 ? 1.5 + 11 * (1 - Math.exp(-u * 1.1)) : 0;
-	const casca = useShader(`${RUIDO} uniform float uO,uT; varying vec3 vP; varying vec3 vN; varying vec3 vW; void main(){ float m=1.-abs(dot(normalize(vN),normalize(cameraPosition-vW))); float f=fbm(normalize(vP)*4.5+uT*.1); gl_FragColor=vec4(mix(vec3(1.,.4,.75),vec3(.4,.75,1.),f)*(pow(m,2.4)*1.1+.07)*(.25+1.7*f*f)*uO,1.); }`, {uO: 1.3 * L(u / 0.15) * (1 - 0.45 * cai), uT: s}, {transparent: true, depthWrite: false, side: THREE.DoubleSide, blending: THREE.AdditiveBlending, fog: false});
+	const casca = useShader(`${RUIDO} uniform float uO,uT; varying vec3 vP; varying vec3 vN; varying vec3 vW; void main(){ float m=1.-abs(dot(normalize(vN),normalize(cameraPosition-vW))); float f=fbm(normalize(vP)*4.5+uT*.1); gl_FragColor=vec4(mix(vec3(1.,.2,.55),vec3(.2,.5,1.),smoothstep(.3,.65,f))*(pow(m,2.4)*1.1+.07)*(.25+1.7*f*f)*uO,1.); }`, {uO: 0.75 * L(u / 0.15) * (1 - 0.45 * cai), uT: s}, {transparent: true, depthWrite: false, side: THREE.DoubleSide, blending: THREE.AdditiveBlending, fog: false});
 	const jato = useMemo(() => {
 		const g = new THREE.BufferGeometry();
 		g.setAttribute('position', new THREE.BufferAttribute(new Float32Array(900 * 3), 3));
@@ -121,8 +121,8 @@ export const Nova: React.FC<{s: number; T: D}> = ({s, T}) => {
 				<mesh><sphereGeometry args={[0.42, 24, 18]} /><meshBasicMaterial color={[1.6, 1.9, 2.4]} toneMapped={false} /></mesh>
 				{raio > 0 && <mesh material={casca} scale={raio}><sphereGeometry args={[1, 64, 48]} /></mesh>}
 			</group>
-			<Astro pos={ANA} tam={5 + 40 * forca} cor="#bfe0ff" s={s} op={1} forca={1.5} />
-			<Brilho pos={ANA} tam={10 + 60 * forca} cor="#9fc4ff" op={0.35 + 0.4 * forca} />
+			<Astro pos={ANA} tam={6 + 38 * forca} cor="#bfe0ff" s={s} op={1} forca={1.5} />
+			<Brilho pos={ANA} tam={10 + 60 * forca} cor="#9fc4ff" op={0.14 + 0.5 * forca} />
 			<Particulas s={s} n={300} caixa={[[-24, -26, -60], [24, 28, -4]]} cor="#c9d8ff" tam={0.22} vel={[0.2, 0.4, 0]} op={0.6} />
 		</group>
 	);

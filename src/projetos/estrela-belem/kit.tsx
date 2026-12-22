@@ -83,15 +83,15 @@ export const Jupiter: React.FC<{pos: V3; r: number; s: number; luz?: V3; brilho?
 		float y=p.y+t*.075; float b=.5+.5*sin(y*23.); float b2=.5+.5*sin(y*51.+1.);
 		vec3 c=mix(vec3(.93,.84,.7),vec3(.66,.36,.2),smoothstep(.35,.8,b)); c=mix(c,vec3(.98,.93,.84),b2*.28); c=mix(c,vec3(.45,.3,.24),smoothstep(.62,.98,abs(p.y))*.7);
 		vec2 q=vec2((lon-1.35)/.36,(p.y+.33)/.12); float m=length(q)+t*.35; c=mix(c,vec3(.98,.9,.8),(1.-smoothstep(.95,1.3,m))*.7); c=mix(c,vec3(.86,.25,.12),1.-smoothstep(.7,.95,m));
-		vec3 v=normalize(cameraPosition-vW); float ri=pow(1.-max(dot(vN,v),0.),3.); gl_FragColor=vec4((c*luz(vN)+vec3(1.,.72,.4)*ri*.45)*uE,1.); }`, {uL: luz, uE: brilho, uT: s});
-	return <mesh position={pos} rotation={[0.05, s * 0.16 - 0.35, 0.06]} material={mat}><sphereGeometry args={[r, 72, 54]} /></mesh>;
+		vec3 v=normalize(cameraPosition-vW); float ri=pow(1.-max(dot(vN,v),0.),3.); gl_FragColor=vec4((pow(c,vec3(2.1))*luz(vN)*.95+vec3(1.,.5,.2)*ri*.35)*uE,1.); }`, {uL: luz, uE: brilho, uT: s});
+	return <mesh position={pos} rotation={[0.05, (s - 14) * 0.16, 0.06]} material={mat}><sphereGeometry args={[r, 72, 54]} /></mesh>;
 };
 export const Saturno: React.FC<{pos: V3; r: number; s: number; luz?: V3; brilho?: number}> = ({pos, r, s, luz = [-0.4, 0.5, 0.9], brilho = 1}) => {
 	const mat = useShader(`${RUIDO}${LUZ} varying vec3 vP; varying vec3 vN; varying vec3 vW;
 		void main(){ vec3 p=normalize(vP); float t=fbm(p*4.)-.5; float b=.5+.5*sin((p.y+t*.03)*28.); vec3 c=mix(vec3(.95,.82,.55),vec3(.78,.6,.36),b*.75); c=mix(c,vec3(.6,.55,.42),smoothstep(.75,1.,abs(p.y)));
-		vec3 v=normalize(cameraPosition-vW); float ri=pow(1.-max(dot(vN,v),0.),3.); gl_FragColor=vec4((c*luz(vN)+vec3(1.,.85,.5)*ri*.4)*uE,1.); }`, {uL: luz, uE: brilho});
+		vec3 v=normalize(cameraPosition-vW); float ri=pow(1.-max(dot(vN,v),0.),3.); gl_FragColor=vec4((pow(c,vec3(2.1))*luz(vN)*.95+vec3(1.,.6,.25)*ri*.3)*uE,1.); }`, {uL: luz, uE: brilho});
 	const anel = useShader(`${RUIDO} uniform float uE; varying vec3 vP; void main(){ float r=length(vP.xy); float k=(r-1.28)/1.0; if(k<0.||k>1.) discard; float b=.55+.45*no(vec3(k*38.,0.,1.)); b*=.7+.3*no(vec3(k*120.,3.,1.));
-		float cass=smoothstep(.6,.625,k)*(1.-smoothstep(.68,.705,k)); float a=(.35+.65*smoothstep(0.,.25,k))*(1.-cass*.95)*(1.-smoothstep(.95,1.,k)); gl_FragColor=vec4(mix(vec3(.72,.58,.4),vec3(1.,.9,.7),b)*b*1.15*uE,a); }`, {uE: brilho}, {side: THREE.DoubleSide, transparent: true, depthWrite: false});
+		float cass=smoothstep(.6,.625,k)*(1.-smoothstep(.68,.705,k)); float a=(.35+.65*smoothstep(0.,.25,k))*(1.-cass*.95)*(1.-smoothstep(.95,1.,k)); gl_FragColor=vec4(pow(mix(vec3(.72,.55,.36),vec3(.98,.84,.6),b),vec3(2.1))*b*.95*uE,a); }`, {uE: brilho}, {side: THREE.DoubleSide, transparent: true, depthWrite: false});
 	return (
 		<group position={pos} rotation={[0.38, 0, -0.36]} scale={r}>
 			<mesh material={mat} rotation={[0, s * 0.2, 0]}><sphereGeometry args={[1, 64, 48]} /></mesh>
@@ -102,7 +102,7 @@ export const Saturno: React.FC<{pos: V3; r: number; s: number; luz?: V3; brilho?
 export const Lua: React.FC<{pos: V3; r: number; luz?: V3; brilho?: number; giro?: number}> = ({pos, r, luz = [-0.3, 0.3, 1], brilho = 1, giro = 0}) => {
 	const mat = useShader(`${RUIDO}${LUZ} varying vec3 vP; varying vec3 vN;
 		float cr(vec3 p,float e){ vec3 i=floor(p*e),f=fract(p*e); float o=0.; for(int x=-1;x<=1;x++)for(int y=-1;y<=1;y++)for(int z=-1;z<=1;z++){ vec3 g=vec3(x,y,z); vec3 c=g+.2+.6*vec3(h31(i+g),h31(i+g+9.),h31(i+g+17.)); float R=.16+.24*h31(i+g+31.); float d=length(c-f)/R; o+=smoothstep(1.25,1.,d)*smoothstep(.72,1.,d)*.5-(1.-smoothstep(.6,.95,d))*.3; } return o; }
-		void main(){ vec3 p=normalize(vP); float mar=smoothstep(.44,.62,fbm(p*1.9+3.)); vec3 c=mix(vec3(.9,.91,.96),vec3(.45,.48,.58),mar*.8); c*=1.+cr(p,3.)*.55+cr(p,7.)*.35; c*=.85+.3*fbm(p*14.); gl_FragColor=vec4(c*luz(vN)*uE,1.); }`, {uL: luz, uE: brilho});
+		void main(){ vec3 p=normalize(vP); float mar=smoothstep(.44,.62,fbm(p*1.9+3.)); vec3 c=mix(vec3(.9,.91,.96),vec3(.45,.48,.58),mar*.8); c*=1.+cr(p,3.)*.55+cr(p,7.)*.35; c*=.85+.3*fbm(p*14.); gl_FragColor=vec4(pow(max(c,0.),vec3(2.1))*luz(vN)*uE*.85,1.); }`, {uL: luz, uE: brilho});
 	return <mesh position={pos} rotation={[0.1, giro, 0]} material={mat}><sphereGeometry args={[r, 56, 42]} /></mesh>;
 };
 
@@ -192,7 +192,7 @@ export const Pessoa: React.FC<{pos: V3; rot?: number; esc?: number; cor: string;
 						{[-0.1, 0.1].map((x) => <mesh key={x} geometry={GP.perna} position={[x, 0.86, 0]}>{m(cor2)}</mesh>)}
 					</>
 				) : <mesh geometry={GP.manto}>{m(cor)}</mesh>}
-				{capa && <mesh geometry={GP.capa}>{m(cor2, 0.12)}</mesh>}
+				{capa && <><mesh geometry={GP.capa}>{m(cor, 0.16)}</mesh><mesh position={[0, 0.15, 0]} rotation={[Math.PI / 2, 0, 0]}><torusGeometry args={[0.49, 0.022, 8, 40]} />{m(OURO, 0.55)}</mesh><mesh position={[0, 1.4, 0]} rotation={[Math.PI / 2, 0, 0]}><torusGeometry args={[0.27, 0.035, 8, 32]} />{m(cor2, 0.3)}</mesh></>}
 				{!moderno && <mesh position={[0, 0.95, 0]} rotation={[Math.PI / 2, 0, 0]}><torusGeometry args={[0.235, 0.022, 8, 24]} />{m(OURO, 0.5)}</mesh>}
 				{([[0.24, dir], [-0.24, esq]] as [number, V3][]).map(([x, r]) => (
 					<group key={x} position={[x, 1.36, 0]} rotation={r}><mesh geometry={GP.manga}>{m(cor)}</mesh><mesh geometry={GP.mao}>{m(pele)}</mesh></group>

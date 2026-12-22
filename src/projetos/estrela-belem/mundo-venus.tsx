@@ -38,7 +38,7 @@ export const Venus: React.FC<{s: number; T: D}> = ({s, T}) => {
 		return g;
 	}, []);
 	const mar = useShader(`${RUIDO} uniform float uT; uniform vec3 uV; varying vec3 vW; void main(){ float d=clamp((-vW.z-40.)/170.,0.,1.); float o=no(vec3(vW.x*.35,vW.z*1.1+uT*1.4,uT*.5)); vec3 c=mix(vec3(.05,.07,.2),vec3(.85,.4,.32),pow(d,1.6)); c+=vec3(1.,.55,.3)*smoothstep(.62,.85,o)*d*.5; float r=exp(-pow((vW.x-uV.x)/(3.+4.*(1.-d)),2.)); c+=vec3(1.,.9,.7)*r*smoothstep(.45,.75,o)*.9; gl_FragColor=vec4(c,1.); }`, {uT: s, uV: VENUS});
-	const planeta = useShader(`${RUIDO} uniform float uT,uO; varying vec3 vP; varying vec3 vN; varying vec3 vW; void main(){ vec3 p=normalize(vP); float f=fbm(vec3(p.x*2.+p.y*1.5,p.y*6.,p.z*2.)+uT*.06); vec3 c=mix(vec3(.85,.6,.3),vec3(1.,.95,.8),smoothstep(.3,.7,f)); float l=smoothstep(-.12,.7,dot(vN,normalize(vec3(-.8,-.25,.5)))); float m=1.-max(dot(vN,normalize(cameraPosition-vW)),0.); gl_FragColor=vec4((c*(.05+1.15*l)+vec3(1.,.8,.5)*pow(m,3.)*.5),uO); }`, {uT: s, uO: eio((s - T.venus + 0.45) / 0.45)}, {transparent: true, fog: false});
+	const planeta = useShader(`${RUIDO} uniform float uT,uO; varying vec3 vP; varying vec3 vN; varying vec3 vW; void main(){ vec3 p=normalize(vP); float f=fbm(vec3(p.x*2.+p.y*1.5,p.y*6.,p.z*2.)+uT*.06); vec3 c=mix(vec3(.85,.6,.3),vec3(1.,.95,.8),smoothstep(.3,.7,f)); float l=smoothstep(-.12,.7,dot(vN,normalize(vec3(-.8,-.25,.5)))); float m=1.-max(dot(vN,normalize(cameraPosition-vW)),0.); gl_FragColor=vec4((pow(c,vec3(2.2))*(.03+1.0*l)+vec3(1.,.6,.25)*pow(m,3.)*.35),uO); }`, {uT: s, uO: eio((s - T.venus + 0.45) / 0.45)}, {transparent: true, fog: false});
 	const k = eo((s - T.aquela) / 0.5), pl = eio((s - T.venus + 0.45) / 0.5);
 	const h = morro(0, 0);
 	return (
@@ -56,7 +56,7 @@ export const Venus: React.FC<{s: number; T: D}> = ({s, T}) => {
 			{[[-7.5, -13, 7], [10, -14, 8], [-15, -16, 7.4], [16, -40, 8], [-11, -41, 8.4]].map(([x, z, hh], i) => <Palmeira key={i} pos={[x, 0, z]} h={hh} s={s} i={i + 2} />)}
 			<mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.4, -30]}><planeGeometry args={[120, 32]} /><meshStandardMaterial color="#38424e" roughness={1} /></mesh>
 			<mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.6, -160]} material={mar}><planeGeometry args={[700, 240]} /></mesh>
-			<Brilho pos={[-6, 2, -275]} tam={210} cor="#ff7a3a" op={0.5} />
+			<Brilho pos={[-6, 2, -275]} tam={260} cor="#ff7a3a" op={0.2} />
 			<Astro pos={VENUS} tam={lerp(24, 34, k) * lerp(1, 0.5, pl)} cor="#fff0d0" s={s} op={1 - 0.75 * pl} forca={2} />
 			{pl > 0 && <><Brilho pos={[VENUS[0], VENUS[1], VENUS[2] - 6]} tam={26} cor={OURO} op={0.55 * pl} /><mesh position={VENUS} material={planeta} rotation={[0.2, s * 0.15, 0.1]}><sphereGeometry args={[4.6, 64, 48]} /></mesh></>}
 			<Particulas s={s} n={90} caixa={[[-12, 3, -18], [12, 16, 6]]} cor="#ffd9a0" tam={0.1} vel={[0.4, 0.25, 0]} op={0.6 * L(1 - pl)} />

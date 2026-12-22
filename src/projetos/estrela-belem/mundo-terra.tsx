@@ -5,7 +5,7 @@ import {Brilho, D, L, Particulas, V3, chave, eo, rnd} from '../seca-1877/base';
 import dados from '../seca-1877/terra.json';
 import {AZUL, Cometa, OURO, Pessoa, RUIDO, useShader} from './kit';
 
-const R = 10, TILT = Math.PI / 3, LAT = (31.7 * Math.PI) / 180, LONB = (35.2 * Math.PI) / 180, DIST = 20.5;
+const R = 10, TILT = Math.PI / 3, LAT = (31.7 * Math.PI) / 180, LONB = (35.2 * Math.PI) / 180, DIST = 17.4;
 // ângulo do chão de Belém em volta do eixo (o planeta gira devagar e sem parar)
 const chao = (s: number, T: D) => (152 + (s - T.cap4) * 8.2) * (Math.PI / 180);
 const ponto = (ang: number, r: number): V3 => {
@@ -14,7 +14,7 @@ const ponto = (ang: number, r: number): V3 => {
 };
 export const belemEm = (s: number, T: D, r = R) => ponto(chao(s, T), r);
 // o cometa anda em relação ao chão até "parado"; daí em diante gira junto com ele
-export const cometaEm = (s: number, T: D) => ponto(chao(s, T) + chave(s, [[T.estudo, 0], [T.estudo + 0.9, 0.62], [T.parado, 0]]), DIST);
+export const cometaEm = (s: number, T: D) => ponto(chao(s, T) + chave(s, [[T.estudo, 0], [T.estudo + 0.9, 0.42], [T.parado, 0]]), DIST);
 
 // campo terra/mar suavizado a partir dos pontos do Natural Earth (domínio público)
 let campo: THREE.DataTexture | null = null;
@@ -74,7 +74,7 @@ export const Terra: React.FC<{s: number; T: D}> = ({s, T}) => {
 		vec3 mar=mix(vec3(.012,.05,.17),vec3(.02,.12,.3),f); vec3 col=mix(mar,terra,t)+vec3(.1,.5,.85)*costa*.35;
 		vec2 g=vec2(lon,lat)/.2618; vec2 l=abs(fract(g-.5)-.5)/fwidth(g); col+=vec3(.25,.55,1.)*(1.-min(min(l.x,l.y),1.))*.12*step(al,1.4);
 		float nuv=smoothstep(.52,.75,fbm(p*5.+vec3(3.,0.,1.))); col=mix(col,vec3(.8,.86,1.),nuv*.5);
-		float d=smoothstep(-.35,.9,dot(vN,uL)); vec3 v=normalize(cameraPosition-vW); float ri=pow(1.-max(dot(vN,v),0.),3.); gl_FragColor=vec4(col*(.22+1.25*d)+vec3(.25,.6,1.)*ri*.9,1.); }`,
+		float d=smoothstep(-.35,.9,dot(vN,uL)); vec3 v=normalize(cameraPosition-vW); float ri=pow(1.-max(dot(vN,v),0.),3.); gl_FragColor=vec4(pow(col,vec3(1.9))*(.25+1.3*d)+vec3(.12,.42,1.)*ri*.8,1.); }`,
 	}), [tex]);
 	const ar = useShader('varying vec3 vN; varying vec3 vW; void main(){ vec3 v=normalize(cameraPosition-vW); float m=max(-dot(normalize(vN),v),0.); gl_FragColor=vec4(vec3(.25,.55,1.)*pow(m,3.2)*2.6,1.); }', {}, {side: THREE.BackSide, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, fog: false});
 	const giro = chao(s, T) - LONB, trava = eo((s - T.parado + 0.15) / 0.4), liga = eo((s - T.estudo - 0.3) / 0.6);
@@ -94,7 +94,7 @@ export const Terra: React.FC<{s: number; T: D}> = ({s, T}) => {
 			<group position={pb} quaternion={q}>
 				<mesh position={[0, -0.16, 0]} scale={[1.5, 0.3, 1.5]}><sphereGeometry args={[1, 28, 14]} /><meshStandardMaterial color="#a8784a" roughness={1} /></mesh>
 				{[0.14, 0.2, 0.11, 0.17, 0.12].map((r, i) => pedra(r, i))}
-				<Pessoa pos={[0, 0.1, 0]} rot={Math.PI + 0.3} esc={0.98} cor="#5a3aa8" cor2="#c9a2ff" chapeu="turbante" capa incl={-0.12} dir={[-2.75, 0, -0.1]} esq={[-0.2, 0, -0.15]} />
+				<Pessoa pos={[0, 0.1, 0]} rot={Math.PI + 0.3} esc={0.98} cor="#5a3aa8" cor2="#ffce6a" chapeu="turbante" capa incl={-0.12} dir={[-2.75, 0, -0.1]} esq={[-0.2, 0, -0.15]} />
 				<Brilho pos={[0, 0.3, 0]} tam={3.6} cor={cor} op={0.35 * liga} />
 			</group>
 			{liga > 0.01 && <group position={de} quaternion={qv}>
