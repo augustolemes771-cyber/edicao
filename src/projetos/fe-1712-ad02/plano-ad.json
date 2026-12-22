@@ -4,7 +4,11 @@
  "_avisos": [
   "Gravação em 1 arquivo: as 4 queixas seguidas e depois as 4 respostas; o duplas-lado intercala na ordem da copy",
   "Tempos da transcrição por alinhamento forçado MMS_FA no original, por janelas entre pausas (out/fe-1712-ad01-alinhar-orig.py), levados ao bruto novo pelo mapa do duplas.json; texto = o que ela FALA",
-  "Marca: a ficha sugeriu a foto do Revita Complexo B, mas a fala e o título são Magnésio Active 7 da Revita Beauty: usada .painel/mcf/ref/magnesio-active7.jpg"
+  "Marca: a ficha sugeriu a foto do Revita Complexo B, mas a fala e o título são Magnésio Active 7 da Revita Beauty: usada .painel/mcf/ref/magnesio-active7.jpg",
+  "semGrafia: a correção automática trocava o 'porta-treco' que ela FALA pelo 'porta-potes' da copy (a legenda segue a fala)",
+  "rosto.json: no gancho (0-30,6 s) queixo = 1420 (original em rosto-orig.json): a legenda ficaria no rosto de quem pergunta",
+  "manter [82.03,82.18] /s/ de '7 formas' e [103.28,103.42] /s/ de 'significa': sibilantes que o corte de pausa comia",
+  "par 3: câmera lenta interpolada 1,74x em quem escuta (a espera gravada é menor que a pergunta)"
  ],
  "_pendenciasUsuario": [],
  "split": [],
@@ -31,6 +35,14 @@
   [
    0,
    30.6
+  ],
+  [
+   82.03,
+   82.18
+  ],
+  [
+   103.28,
+   103.42
   ]
  ],
  "semRegravacao": true,
@@ -38,5 +50,6 @@
  "_produtoFisico": true,
  "_musica": "Espresso - Sabrina Carpenter",
  "rostoY": 742,
- "olhosY": 678
+ "olhosY": 678,
+ "semGrafia": true
 }
