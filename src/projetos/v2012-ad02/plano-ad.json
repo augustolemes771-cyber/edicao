@@ -62,7 +62,7 @@
    "de": 50.46,
    "arquivo": "public/projetos/v2012-ad02/piii.wav",
    "dur": 0.43,
-   "volume": 1.3
+   "volume": 1.6
   }
  ],
  "cortar": [
@@ -95,7 +95,8 @@
   "cortar 102,55-102,86: 'Tá?' final é alucinação do Whisper (energia de silêncio de 102,26 em diante).",
   "Repetição 'miligramas de' (73,9-76,8) é texto da copy, mantida. manter curtos: fim de 'doce' (24,0) e /s/ de 'antes' (41,8).",
   "A foto 1 entra em 1,95 s, quando ela levanta o dedo (antes disso digita no notebook).",
-  "_musica: o roteiro não pede música; é só o nome do arquivo (padrão da Vanessa); nenhuma música entra no vídeo (regra 13)."
+  "_musica: o roteiro não pede música; é só o nome do arquivo (padrão da Vanessa); nenhuma música entra no vídeo (regra 13).",
+  "Fonte: out/ass/fontes não existe mais (limpeza) e a 1ª montagem saiu com a legenda em Arial fino; remontado com out/v2012-ad01-montar.py, que usa Anton de out/v2012-ad01-fontes (gerada de public/fontes)."
  ],
  "_pendenciasUsuario": []
 }
