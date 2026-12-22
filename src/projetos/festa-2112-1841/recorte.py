@@ -18,6 +18,8 @@ for k, f in enumerate(m.planos(c, n, 0, m.ALCA_NOME)):
     if os.path.exists(os.path.join(D, f'{k}.png')):
         continue
     q = f[m.CROP_Y:m.CROP_Y + m.W]
+    if k >= 59:      # depois de 0:16 o cabelo preto some no céu preto: clareia as sombras só para a rede enxergar
+        q = (255 * (q / 255.0) ** 0.45).astype(np.uint8)
     x = cv2.cvtColor(cv2.resize(q, (1024, 1024), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2RGB).astype(np.float32) / 255
     x = ((x - media) / desvio).transpose(2, 0, 1)[None]
     t = time.time()
