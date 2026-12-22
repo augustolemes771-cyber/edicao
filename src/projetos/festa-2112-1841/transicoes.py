@@ -252,13 +252,33 @@ def feixe(a, b, u):
     g = cv2.resize((luz * 255).astype(np.uint8), (W, H), interpolation=cv2.INTER_LINEAR)
     return cv2.add(out, cv2.merge([g, (g * 0.8).astype(np.uint8), (g * 0.86).astype(np.uint8)]))
 
+def fatias(a, b, u):
+    """A cena seguinte entra em faixas verticais, uma subindo e a outra descendo, em sequência da esquerda para a direita."""
+    H, W = a.shape[:2]
+    out = zoom(a, 1 + 0.08 * suave(u), 0.5, 0.5).copy()
+    nova = zoom(b, 1.10 - 0.10 * suave(u), 0.5, 0.5)
+    N = 5
+    for i in range(N):
+        t = suave((u - 0.08 * i) / 0.62)
+        if t <= 0:
+            continue
+        x0, x1 = W * i // N, W * (i + 1) // N
+        d = int(round((1 - t) * H)) * (1 if i % 2 == 0 else -1)
+        y0, y1 = max(0, d), min(H, H + d)
+        if y1 > y0:
+            out[y0:y1, x0:x1] = nova[y0 - d:y1 - d, x0:x1]
+            borda = y0 if d > 0 else y1 - 1
+            if t < 0.995:
+                out[max(0, borda - 3):borda + 4, x0:x1] = (255, 225, 235)     # fio de luz na ponta da faixa
+    return out
+
 RECORTE_DE_QUEM_ENTRA = {'dj_chega', 'clones'}
 RECORTE_DE_QUEM_SAI = {'dj_fica', 'rastro', 'silhueta', 'pb'}
 
 # plano que ENTRA -> (tipo, meia duração em quadros, parâmetros)
 ESPECIAIS = {
-    1: ('iris', 9, (0.50, 0.80, 0.30)), 5: ('janela', 12, ()),
+    1: ('fatias', 9, ()), 5: ('janela', 12, ()),
     3: ('fumaca', 7, ()), 8: ('fumaca', 7, ()), 40: ('fumaca', 4, ()), 49: ('fumaca', 8, ()),
     6: ('dj_chega', 8, ()), 27: ('rastro', 6, ()), 38: ('silhueta', 7, ()), 46: ('pb', 7, ()), 51: ('feixe', 8, ()), 64: ('clones', 8, ()),
 }
-FUNCOES = {'feixe': feixe, 'rastro': rastro, 'silhueta': silhueta, 'pb': pb, 'clones': clones, 'janela': janela, 'mesa': mesa, 'iris': iris, 'fumaca': fumaca, 'dj_chega': dj_chega, 'dj_fica': dj_fica}
+FUNCOES = {'fatias': fatias, 'feixe': feixe, 'rastro': rastro, 'silhueta': silhueta, 'pb': pb, 'clones': clones, 'janela': janela, 'mesa': mesa, 'iris': iris, 'fumaca': fumaca, 'dj_chega': dj_chega, 'dj_fica': dj_fica}
