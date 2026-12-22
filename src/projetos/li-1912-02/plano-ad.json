@@ -1,0 +1,77 @@
+{
+ "_roteiro": "Lívia: 19/12 AD 02 - NAC Always Fit (mostra o pote de ~36 s ao fim: sem B-roll); piii em inchaço, gordura, inflamado e desinflamou; legenda vermelho padrão (ref 1789378895428); seta do CTA até o fim; sem headline; sem música.",
+ "_copy": "Existe uma bactéria que quase 80% da população brasileira tem, e é a H. pylori. E ela causa esses sintomas: aquela disposição que some do nada, aquele inchaço que não sai, o intestino travado, e aquela sensação de cansaço mesmo depois de dormir a noite toda. Quando ela avança, ela atrapalha até a digestão, o fígado começa a trabalhar mal, a gordura abdominal fica mais resistente, e a imunidade vai lá pra baixo, porque um corpo inflamado fica vulnerável a qualquer coisa. E se você percebeu que tem alguns desses sintomas que eu acabei de citar, é esse daqui que você tá precisando: o NAC da Always Fit. Não é remédio, é um suplemento natural. E como você vai encontrar o original? Procura o NAC da Always Fit direto aqui no link abaixo. Depois que eu passei a tomar esse daqui, o meu corpo desinflamou, melhorou muito a minha disposição, o meu sono, até mesmo a minha respiração. O NAC faz o seu corpo produzir glutationa, que é o melhor antioxidante que a gente tem, e é famoso por limpar o sistema respiratório. Aquele catarro, aquela sinusite, aquela bronquite, aquela respiração pesada? Vai embora. A fórmula ainda tem selênio, que, segundo a Anvisa, ajuda a proteger as células contra os radicais livres e apoia a manutenção do sistema imune. E nesse link aqui embaixo, o preço tá excelente. Uma cápsula ao dia, depois da refeição principal, já dão esse efeito mais duradouro, você vai se sentir bem melhor mesmo. Aproveita porque é oferta relâmpago que pode acabar a qualquer momento.",
+ "_avisos": [
+  "Transcrição encaixada por alinhamento forçado MMS_FA (Whisper adiantado até ~1,9 s); original em transcricao-orig.json.",
+  "ads-literal: REPETIÇÃO SUSPEITA do nome do NAC = as duas menções da própria copy, não é tomada; nenhuma tomada engolida.",
+  "Bipes medidos pela energia (150-1500 Hz e >4,5 kHz, 20 ms); legenda da palavra censurada com @.",
+  "Cortado 93,12-94,46 'Já é,' = começo errado antes de 'já dão esse efeito'.",
+  "Roupa: o roteiro pede jaleco ou roupa branca; ela gravou de regata preta."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "jaleco ou roupa branca",
+   "temos": "regata preta",
+   "fez": "editado como gravado",
+   "pergunta": "O roteiro pede jaleco ou roupa branca e ela gravou com regata preta. [postar assim] [pedir regravação]",
+   "bloqueia": false
+  }
+ ],
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "cortar": [
+  [
+   93.12,
+   94.46
+  ]
+ ],
+ "manter": [],
+ "fotos": [],
+ "produto": [],
+ "mudosBruto": [
+  [
+   11.6,
+   12.11
+  ],
+  [
+   23.62,
+   23.98
+  ],
+  [
+   28.66,
+   29.36
+  ],
+  [
+   54.22,
+   55.03
+  ]
+ ],
+ "sons": [
+  {
+   "de": 11.6,
+   "arquivo": "public/projetos/li-1912-02/piii-longo.wav",
+   "dur": 0.51,
+   "volume": 0.42
+  },
+  {
+   "de": 23.62,
+   "arquivo": "public/projetos/li-1912-02/piii-longo.wav",
+   "dur": 0.36,
+   "volume": 0.42
+  },
+  {
+   "de": 28.66,
+   "arquivo": "public/projetos/li-1912-02/piii-longo.wav",
+   "dur": 0.7,
+   "volume": 0.42
+  },
+  {
+   "de": 54.22,
+   "arquivo": "public/projetos/li-1912-02/piii-longo.wav",
+   "dur": 0.81,
+   "volume": 0.42
+  }
+ ]
+}
