@@ -71,7 +71,7 @@ const Vila: React.FC<{s: number}> = ({s}) => (
 	</group>
 );
 
-const Palmeira: React.FC<{pos: V3; h: number; s: number; i: number}> = ({pos, h, s, i}) => {
+export const Palmeira: React.FC<{pos: V3; h: number; s: number; i: number}> = ({pos, h, s, i}) => {
 	const folha = useMemo(() => {
 		const g = new THREE.PlaneGeometry(2.9, 0.62, 12, 2).translate(1.45, 0, 0).rotateX(-Math.PI / 2), p = g.attributes.position;
 		for (let k = 0; k < p.count; k++) {
