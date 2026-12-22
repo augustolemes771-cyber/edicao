@@ -114,6 +114,25 @@ const Gorro: React.FC<{p: V3; e?: number; q: number}> = ({p, e = 1, q}) => (
 	</group>
 );
 
+// Rosto triste (visualizou e não respondeu): sobrancelha caída, boca para baixo e uma lágrima.
+const Triste: React.FC<{p: V3; e: number; q: number}> = ({p, e, q}) => {
+	const v = (q % 50) / 50;
+	return (
+		<group position={p} scale={e}>
+			{[-1, 1].map((l) => (
+				<group key={l} position={[l * 0.3, 0.1, 0]}>
+					<Esf raio={1} escala={[0.2, 0.23, 0.1]} c="#ffffff" brilho={0.25} />
+					<Esf p={[0, -0.07, 0.08]} raio={1} escala={[0.12, 0.13, 0.05]} c="#1b2233" />
+					<Esf p={[-0.04, 0, 0.13]} raio={1} escala={[0.04, 0.045, 0.02]} c="#ffffff" brilho={1} />
+					<Caixa p={[0, 0.36, 0.02]} r={[0, 0, l * -0.5]} t={[0.3, 0.08, 0.06]} c="#2a1c14" />
+				</group>
+			))}
+			<Toro p={[0, -0.4, 0.04]} raio={0.15} tubo={0.045} arco={Math.PI} c="#3a1f2b" />
+			<Esf p={[0.42, -0.1 - v * 0.4, 0.1]} raio={1} escala={[0.07, 0.1, 0.05]} c="#4db8ff" brilho={0.5} />
+		</group>
+	);
+};
+
 // ---------------------------------------------------------------- você: balão de mensagem que vira pulso de luz
 const Mensagem: React.FC<{humor: Humor; q: number; s: number}> = ({humor, q, s}) => {
 	const luz = suave(rampa(s, T.vira, T.vira + 0.45)) * (1 - suave(rampa(s, T.celular - 0.1, T.celular + 0.3)));
@@ -124,7 +143,7 @@ const Mensagem: React.FC<{humor: Humor; q: number; s: number}> = ({humor, q, s})
 				<group scale={1 - luz * 0.7} rotation={[0, giro, 0]}>
 					<mesh geometry={geoBorda} material={mat('#e5484d')} />
 					<mesh geometry={geoMiolo} material={mat('#fff3d6', {brilho: 0.12})} />
-					<Rosto p={[0, 0.2, 0.36]} e={1.08} humor={humor} q={q} />
+					{s > T.naoResp && s < T.quem + 0.3 ? <Triste p={[0, 0.2, 0.36]} e={1.08} q={q} /> : <Rosto p={[0, 0.2, 0.36]} e={1.08} humor={humor} q={q} />}
 					<Placa p={[0, -0.6, 0.335]} larg={1.5} alt={0.3} texto="Feliz Natal!" fundo="#e5484d" cor="#ffffff" />
 					<Gorro p={[0.55, 1.0, 0]} e={0.95} q={q} />
 				</group>
@@ -365,6 +384,21 @@ const FIBRA_PT: V3[] = [
 	[125, 9, 1.6],
 ];
 
+// Brilhos do vidro: duas linhas claras que desenham a borda do tubo.
+const Brilhos: React.FC<{pts: V3[]; d: number}> = ({pts, d}) => (
+	<>
+		{[1, -1].map((l) => {
+			const linha = pts.map(([x, y, z], i): V3 => {
+				const a = pts[Math.max(0, i - 1)];
+				const b = pts[Math.min(pts.length - 1, i + 1)];
+				const h = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1;
+				return [x - ((b[1] - a[1]) / h) * d * l, y + ((b[0] - a[0]) / h) * d * l, z];
+			});
+			return <Tubo key={l} pts={linha} raio={0.06} c="#e6fbff" brilho={0.7} />;
+		})}
+	</>
+);
+
 // Fundo do mar em corte: perfil (x, y) extrudado.
 const perfil = (desl: number): THREE.ExtrudeGeometry => {
 	const f = new THREE.Shape();
@@ -455,9 +489,10 @@ const Oceano: React.FC<{s: number; q: number}> = ({s, q}) => {
 			})}
 			{/* o cabo de vidro */}
 			<Tubo pts={CABO} raio={1.18} c="#bfeaff" op={0.22} brilho={0.35} />
+			<Brilhos pts={CABO} d={1.16} />
 			<Fluxo pts={CABO} n={46} q={q} vel={0.0035} raio={0.08} c="#fff3b0" brilho={1.4} espalha={1.3} />
 			{Array.from({length: 13}).map((_, i) => (
-				<Toro key={i} p={[66 + i * 2.7, -6.45, 3]} r={[0, Math.PI / 2, 0]} raio={1.2} tubo={0.09} c="#2b3650" />
+				<Toro key={i} p={[66 + i * 2.7, -6.45, 3]} r={[0, Math.PI / 2, -Math.PI / 2]} raio={1.2} tubo={0.09} arco={Math.PI} c="#2b3650" />
 			))}
 			{/* boca do cabo em corte, camadas */}
 			<group position={[51.9, 1.7, 3]} rotation={[0, Math.PI / 2, 0.1]}>
@@ -511,7 +546,7 @@ const Oceano: React.FC<{s: number; q: number}> = ({s, q}) => {
 				<Esf key={i} p={[62 + rnd(i, 31) * 40, -7.6 + ((rnd(i, 32) * 6.6 + q * 0.03) % 6.6), -2 + rnd(i, 33) * 5]} raio={0.06 + rnd(i, 34) * 0.08} c="#e8f8ff" op={0.6} brilho={0.4} />
 			))}
 			{/* satélite */}
-			<group position={[101 + (s - T.satelite) * 0.4, 6.3, -1]} rotation={[0.2, 0.3, 0.25]}>
+			<group position={[101 + (s - T.satelite) * 0.4, 3.5, -1]} rotation={[0.2, 0.3, 0.25]}>
 				<Caixa t={[1.1, 1.3, 1]} c="#d9dee8" />
 				<Caixa p={[0, 0, 0.52]} t={[0.7, 0.7, 0.05]} c="#ffcf3a" />
 				{[-1, 1].map((l) => (
@@ -672,7 +707,8 @@ const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => {
 			))}
 			{/* fibra enterrada: vala escura, tubo de vidro e canos vizinhos */}
 			<Caixa p={[22.6, -3.2, 4.02]} t={[17, 3.1, 0.08]} c="#3f2616" />
-			<Tubo pts={FIBRA_BR} raio={1.12} c="#c9f1ff" op={0.24} brilho={0.4} />
+			<Tubo pts={FIBRA_BR} raio={1.12} c="#8fdcff" op={0.3} brilho={0.4} />
+			<Brilhos pts={FIBRA_BR} d={1.1} />
 			<Fluxo pts={FIBRA_BR} n={34} q={q} vel={0.009} raio={0.08} c="#fff3b0" brilho={1.4} espalha={1.2} />
 			{['#ff5d6c', '#3dbb6a', '#3fb0ff'].map((c, i) => (
 				<Tubo key={c} pts={[[14, -5 - i * 0.32, 4.15], [20, -5.1 - i * 0.32, 4.2], [26, -4.95 - i * 0.32, 4.2], [32, -5.05 - i * 0.32, 4.15]]} raio={0.11} c={c} brilho={0.25} />
@@ -690,15 +726,17 @@ const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => {
 					))}
 				</group>
 			))}
+			<Enterrado x0={31.5} x1={47} y0={-1.9} semente={9} />
+			<Enterrado x0={47} x1={54} y0={-1.8} semente={4} />
 			<DataCenter s={s} q={q} />
 			{/* praia de Fortaleza */}
 			<Casa p={[48.4, 0, -4.2]} larg={3} alt={2.4} prof={2.4} parede="#ffffff" telhado="#3f86e8" />
-			<Coqueiro p={[50.6, 0, -2]} e={1.25} q={q} />
+			<Coqueiro p={[49.6, 0, -2.6]} e={1.25} q={q} />
 			<Coqueiro p={[53, 0, -4.4]} e={1.5} q={q} />
 			<Coqueiro p={[47, 0, -0.8]} e={1.1} q={q} />
-			<Caixa p={[49.2, 0.8, 1.2]} t={[0.16, 1.6, 0.16]} c="#7a4a26" />
-			<Placa p={[49.2, 1.9, 1.32]} larg={2.6} alt={0.7} texto="FORTALEZA" fundo="#ffcf3a" />
-			<Caixa p={[49.2, 1.9, 1.24]} t={[2.8, 0.88, 0.12]} c="#7a4a26" />
+			<Caixa p={[52, 1.6, -1.6]} t={[0.18, 3.2, 0.18]} c="#7a4a26" />
+			<Placa p={[52, 3.7, -1.48]} larg={2.6} alt={0.7} texto="FORTALEZA" fundo="#ffcf3a" />
+			<Caixa p={[52, 3.7, -1.56]} t={[2.8, 0.88, 0.12]} c="#7a4a26" />
 			{/* jangada */}
 			<group position={[58.6, -0.45 + Math.sin(q * 0.07) * 0.1, -3.5]} rotation={[0, 0, Math.sin(q * 0.05) * 0.06]}>
 				<Caixa t={[2.8, 0.25, 1.1]} c="#a97b50" />
@@ -737,7 +775,8 @@ const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => {
 				<Predio key={x} p={[x, 0, -8]} larg={2.8} alt={5.4 + i * 1.1} c={['#8fa6d0', '#c6a6c8', '#a7bfd8'][i]} i={i + 9} noite />
 			))}
 			<Caixa p={[120.6, -3, 4.02]} t={[8.4, 3.1, 0.08]} c="#33221a" />
-			<Tubo pts={FIBRA_PT} raio={1.12} c="#c9f1ff" op={0.24} brilho={0.4} />
+			<Tubo pts={FIBRA_PT} raio={1.12} c="#8fdcff" op={0.3} brilho={0.4} />
+			<Brilhos pts={FIBRA_PT} d={1.1} />
 			<Fluxo pts={FIBRA_PT} n={24} q={q} vel={0.012} raio={0.08} c="#fff3b0" brilho={1.4} espalha={1.2} />
 			<Torre p={[125, 0, -0.6]} q={q} />
 			{s > T.antena2 && s < T.celular + 0.6 ? <Ondas p={[125, 10.3, -0.9]} q={q} e={1.3} c="#ffe27a" /> : null}
@@ -822,6 +861,10 @@ const mundo: Mundo = {
 	luz: (s) => 1 - 0.22 * janela(s, T.cheio, T.fundo + 0.6) - 0.3 * janela(s, T.navios - 0.5, T.praia, 1) - 0.18 * suave(rampa(s, T.praia - 1, T.praia)),
 	trajeto: [
 		[0, [0, 3.2, 0.7]],
+		[T.oceano, [0, 3.2, 0.7]],
+		[T.oceano + 0.8, [-1, 5.4, 4]],
+		[T.brasil - 0.2, [-1, 5.4, 4]],
+		[T.aperta - 0.2, [0, 3.2, 0.7]],
 		[T.vira, [0, 3.2, 0.7]],
 		[T.salta, [0, 3.5, 0.9]],
 		[T.salta + 0.9, [6.5, 9.4, 1.5]],
@@ -835,8 +878,8 @@ const mundo: Mundo = {
 		[T.predio - 0.4, [28.5, -3.2, 5.6]],
 		[T.predio + 0.6, [33, 2, 5.4]],
 		[T.cheio, [36.5, 2.6, 5.2]],
-		[T.servidor - 0.2, [38.5, 2.5, 1.7]],
-		[T.fundo - 0.2, [38.5, 2.5, 1.7]],
+		[T.servidor - 0.2, [38.5, 2.75, 1.7]],
+		[T.fundo - 0.2, [38.5, 2.75, 1.7]],
 		[T.fundo + 0.7, [42.6, 2.4, 5]],
 		[T.fortaleza, [48.6, 2.2, 4]],
 		[T.entra, [50.6, 1.9, 3.2]],
@@ -860,6 +903,10 @@ const mundo: Mundo = {
 	],
 	escala: [
 		[0, 1.18],
+		[T.oceano, 1.18],
+		[T.oceano + 0.8, 2.1],
+		[T.brasil - 0.2, 2.1],
+		[T.aperta - 0.2, 1.18],
 		[T.vira, 1.18],
 		[T.salta, 1.05],
 		[T.mergulha, 1.05],
@@ -920,8 +967,8 @@ const mundo: Mundo = {
 		// Brasil: gancho de perto, depois o oceano à frente
 		[0, [1.4, 3.8, 11.5], [0, 3.1, 0], 42],
 		[T.oceano - 0.2, [-1.8, 4.6, 13], [0, 3.2, 0], 42],
-		[T.oceano + 1, [-13, 17, 27], [14, 1, -2], 46],
-		[T.brasil - 0.2, [-12, 16, 27], [12, 1.4, -2], 46],
+		[T.oceano + 0.9, [-34, 24, 17], [36, -1, -3], 46],
+		[T.brasil - 0.25, [-32, 23, 18], [36, -1, -3], 46],
 		[T.aperta, [-1.5, 4.6, 14.5], [-0.5, 3, 0], 42],
 		[T.deixa + 0.2, [1.6, 3.8, 12], [0, 3, 0], 42],
 		[T.salta - 0.1, [-2, 4.2, 14], [0.4, 3.6, 0], 42],
@@ -935,10 +982,10 @@ const mundo: Mundo = {
 		[T.corre + 0.5, [-4.5, 3, 13], [1.4, 0.3, 0], 44, 'g'],
 		// data center
 		[T.predio + 0.8, [-4, 4, 17], [2.4, 0.8, 0], 46, 'g'],
-		[T.cheio + 0.8, [40.5, 5.6, 21], [38.3, 3.6, 0], 44],
-		[T.servidor + 0.9, [36.6, 4.4, 17], [38.5, 3.5, 0], 42],
-		[T.soque + 0.8, [39.8, 4.6, 15.5], [38.5, 3.9, 0], 42],
-		[T.fundo - 0.2, [37.5, 4.6, 16.5], [38.7, 3.7, 0], 42],
+		[T.cheio + 0.8, [40.5, 5.6, 21], [38.3, 3.2, 0], 44],
+		[T.servidor + 0.9, [36.6, 4.4, 17], [38.5, 3, 0], 42],
+		[T.soque + 0.8, [39.8, 4.6, 16.5], [38.5, 3.1, 0], 42],
+		[T.fundo - 0.2, [37.5, 4.6, 16.5], [38.7, 3.1, 0], 42],
 		// praia e mergulho no cabo
 		[T.fundo + 1, [-8, 6.5, 16], [4.5, -0.5, -1], 46, 'g'],
 		[T.fortaleza + 0.4, [-3.5, 4, 14], [1, 0.4, 0], 44, 'g'],
@@ -946,15 +993,15 @@ const mundo: Mundo = {
 		[T.seismil + 0.6, [-4, 4, 16], [1.2, 1, 0], 44, 'g'],
 		[T.acima - 0.4, [3, 3, 14], [0, 0.9, 0], 42, 'g'],
 		// navio e tempestade em cima
-		[T.navios + 0.2, [-2, 5, 20], [0.6, 2.2, 0], 45, 'g'],
-		[T.lado - 0.2, [1, 4.6, 19.5], [0.6, 2, 0], 45, 'g'],
+		[T.navios + 0.2, [-2, 5, 22.5], [0.6, 3, 0], 45, 'g'],
+		[T.lado - 0.2, [1, 4.6, 22], [0.6, 2.9, 0], 45, 'g'],
 		// peixes estranhos
 		[T.lado + 1.3, [3, 2.2, 13.5], [0.4, 1.2, 0], 42, 'g'],
 		[T.excecao, [-3, 2.8, 14], [0.6, 1.1, 0], 42, 'g'],
 		// 99% por cabo; satélite lá em cima
 		[T.noventa + 0.6, [-6, 5, 13.5], [1.6, 0.6, -0.8], 44, 'g'],
 		[T.satelite - 0.7, [-2, 6, 17], [0.4, 1.6, -0.5], 46, 'g'],
-		[T.satelite + 0.5, [-1, 6.5, 22], [-0.4, 4, 0], 46, 'g'],
+		[T.satelite + 0.5, [-1, 5.5, 22], [-0.4, 2.7, 0], 46, 'g'],
 		// Portugal
 		[T.praia + 0.4, [-5, 4.5, 17], [1.4, 1, 0], 46, 'g'],
 		[T.fibra2 + 0.4, [-3, 3.5, 14.5], [1, 0.8, 0], 44, 'g'],
@@ -962,14 +1009,14 @@ const mundo: Mundo = {
 		[T.celular + 0.5, [135, 4.6, 16.5], [137.6, 3.4, 0], 42],
 		[T.chegou + 0.6, [138.6, 4, 13], [137.5, 3.2, 0], 42],
 		[T.pior + 0.5, [135.6, 4.4, 15], [137.9, 3.2, 0], 42],
-		[T.visualiza + 0.3, [138.4, 3.4, 11], [137.8, 2.8, 0], 42],
+		[T.visualiza + 0.3, [138.6, 3.6, 13], [137.9, 3.1, 0], 42],
 		[T.naoResp + 0.8, [136.4, 4, 14.5], [138, 3, 0], 42],
 		[T.quem + 0.6, [137.6, 3.8, 12], [137.2, 3.1, 0], 42],
 		[T.segue - 1, [136, 5, 17], [137.2, 3.6, 0], 44],
 		[T.fim, [134.5, 7, 21], [137.2, 3.8, -0.5], 44],
 	],
 	pilulas: [
-		{texto: 'VOCÊ', de: 0.2, ate: 2.1, ponto: 'voce', cor: '#e5484d'},
+		{texto: 'VOCÊ', de: -0.5, ate: 2.1, ponto: 'voce', cor: '#e5484d'},
 		{texto: 'OCEANO', de: T.oceano + 0.5, ate: T.brasil - 0.1, ponto: [58, 0, -4], cor: '#2f8fe0'},
 		{texto: 'ENVIAR', de: T.aperta, ate: T.deixa, ponto: [1.33, 1.3, 0], cor: '#2f8fe0'},
 		{texto: 'SINAL DE RÁDIO', de: T.vira + 0.4, ate: T.salta + 0.6, ponto: 'voce', cor: '#ffcf3a'},
@@ -981,13 +1028,12 @@ const mundo: Mundo = {
 		{texto: 'CABO SUBMARINO', de: T.entra + 0.1, ate: T.seismil - 0.1, ponto: 'voce', cor: '#23283a'},
 		{texto: 'QUASE 6.000 KM', de: T.seismil + 0.3, ate: T.acima - 0.2, ponto: 'voce', cor: '#ffcf3a'},
 		{texto: 'VOCÊ', de: T.navios, ate: T.lado, ponto: 'voce', cor: '#e5484d'},
-		{texto: 'SATÉLITE: MENOS DE 1%', de: T.satelite - 0.1, ate: T.outro + 0.1, ponto: [101.2, 7.6, -1], cor: '#e5484d'},
+		{texto: 'SATÉLITE: MENOS DE 1%', de: T.satelite - 0.1, ate: T.outro + 0.1, ponto: [101.3, 4.7, -1], cor: '#e5484d'},
 		{texto: 'OUTRA ANTENA', de: T.antena2 + 0.4, ate: T.celular, ponto: 'voce', cor: '#e5484d'},
 		{texto: 'MENOS DE 1 SEGUNDO', de: T.chegou + 0.1, ate: T.pior, ponto: 'voce', cor: '#3dbb6a'},
-		{texto: 'VISUALIZADA', de: T.visualiza, ate: T.naoResp + 0.2, ponto: 'voce', cor: '#1f9bff'},
 	],
 	titulos: [
-		{texto: 'VOCÊ É UMA\nMENSAGEM', de: 0, ate: T.oceano - 0.1},
+		{texto: 'VOCÊ É UMA\nMENSAGEM', de: -0.5, ate: T.oceano - 0.1},
 		{texto: 'BRASIL', de: T.brasil, ate: T.deixa},
 		{texto: 'VIROU SINAL', de: T.vira, ate: T.antena - 0.1},
 		{texto: 'PELO AR', de: T.ar - 0.2, ate: T.mergulha},
@@ -997,7 +1043,7 @@ const mundo: Mundo = {
 		{texto: 'DESTINO:\nPORTUGAL', de: T.soque, ate: T.fundo + 0.2},
 		{texto: 'FORTALEZA', de: T.fortaleza, ate: T.seismil - 0.2},
 		{texto: 'FUNDO DO MAR', de: T.seismil, ate: T.navios - 0.2},
-		{texto: 'TEMPESTADE\nLÁ EM CIMA', de: T.navios, ate: T.lado},
+		{texto: 'TEMPESTADE', de: T.navios, ate: T.lado},
 		{texto: 'ESCURIDÃO', de: T.lado + 0.4, ate: T.excecao - 0.1},
 		{texto: 'MAIS DE 99%\nVAI POR CABO', de: T.noventa - 0.3, ate: T.satelite - 0.2},
 		{texto: 'PORTUGAL', de: T.praia - 0.2, ate: T.celular},
