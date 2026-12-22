@@ -669,7 +669,7 @@ const trajeto: [number, V3][] = [
 	[T.gruda + 0.6, [37.2, 3.0, 0.3]],
 	[T.direto - 0.4, [37.6, 2.7, 0.3]],
 	[T.prensa, [44.2, 2.7, 0.3]],
-	[T.prensa + 0.5, [47.2, 5.6, 0.5]],
+	[T.prensa + 0.5, [47.4, 5.2, 2.4]],
 	[T.aperta - 0.2, [50, 2.0, 0.7]],
 	[T.aperta, [50, 2.0, 0.7]],
 	[T.aperta + 1.1, [50, 1.95, 0.4]],
@@ -982,7 +982,7 @@ const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => {
 					{/* tambor de ar quente que tira a tinta (meio cilindro aberto) */}
 					<mesh geometry={geoMeio} material={liso('#d9924a', 0.12, 0.6, 0.05)} position={[105, 3.3, -0.2]} rotation={[0, 0, Math.PI / 2]} />
 					{[101.6, 105, 108.4].map((x) => (
-						<Toro key={x} p={[x, 3.3, -0.35]} r={[0, Math.PI / 2, 0]} raio={2.4} tubo={0.16} arco={Math.PI} c="#40608f" />
+						<Toro key={x} p={[x, 3.3, -0.35]} r={[0, -Math.PI / 2, Math.PI / 2]} raio={2.4} tubo={0.16} arco={Math.PI} c="#40608f" />
 					))}
 					{Array.from({length: 7}).map((_, i) => (
 						<Chama key={i} p={[102 + i, 1.7, -1.3]} e={0.75} q={q} k={i} />
