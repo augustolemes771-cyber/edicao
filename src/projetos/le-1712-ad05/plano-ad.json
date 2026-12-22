@@ -1,7 +1,16 @@
 {
  "_roteiro": "Letícia: 17/12 AD 05 - Creatina 3 em 1 - Soufit (NÃO mostra o pote em nenhuma parte -> B-roll do pote SEM FUNDO sobreposto com alfa depois do montar-ads, ao lado dela, fora do rosto, de 'esse produto aqui' até o fim da fórmula e do CTA até o fim); legenda branca, borda preta, marcação VERMELHA (captura do EDITOR), Arial Black como os irmãos; piii nas palavras pedidas; seta do CTA até o fim; sem headline; 1,1x; sem música.",
  "_copy": "Bom, hoje é meu quarto dia tomando creatina e tome cuidado com o que você tá comprando, porque tem muita coisa errada por aí. Fica comigo que eu vou te explicar o que você precisa saber antes de começar a usar. Bom, muita gente toma creatina e fala que depois não vê efeito nenhum, e eu vou te explicar o porquê de uma forma bem direta. Eu sempre fui a mais tabarreta das minhas amigas. Reta, com pochete marcando e sem nada de corpo. Eu tentei academia, hipercalórico, treino doido da internet, e eu só ganhava bucho. E o problema não era tomar. Eu até tomava com a melhor das intenções. O problema é o que vem junto. A creatina é a que satura os estoques de energia rápida do músculo. Ela deixa o glúteo e o braço mais cheios. Por isso ela é tão procurada por quem treina e não vê o corpo mudar. Só que o erro começa na forma. A creatina pura, sozinha, normalmente é aquela que tem gosto arenoso e que você enjoa de tomar. E aí você toma um dia, esquece no outro, e nunca satura. E a creatina só funciona quando você toma todo dia, no mesmo horário. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. Treino bom não é só músculo. Se você treina ansiosa, com a cabeça a mil, sem foco, o treino não rende. E se você não relaxa depois, não recupera. A creatina não trabalha sozinha. Ela precisa de duas amigas: a L-Teanina e o GABA. E é exatamente por isso que muita gente treina, treina, treina e não sente diferença nenhuma. Mas agora vem a parte prática. Em vez de comprar tudo separado, que sai caríssimo, e virar um porta-suplementos ambulante, esse produto aqui, a Creatina 3 em 1 da Soufit, me chamou muito a atenção. Ela tem 5g de creatina monohidratada, a dose-padrão validada pela ciência, mais 200mg de L-Teanina e 300mg de GABA. Tudo numa dose só, no sabor Pink Lemonade. Ou seja, você não precisa montar a fórmula sozinha. A creatina cuida do músculo. Foi o que a minha amiga me indicou, e é um suplemento muito usado lá fora. Já deixei o link aqui embaixo. Se estiver aparecendo, é porque ainda tem estoque disponível.",
- "_avisos": [],
+ "_avisos": [
+  "Pote não aparece (só o medidor com pó e a taça): B-roll recortado de .painel/mcf/ref/creatina-soufit.png.",
+  "Fala x copy: 'Fica aqui comigo', 'todos os dias', 'prestem atenção', 'chamou muita atenção', 'se tiver aparecendo': legenda segue a fala. 'limonete' (pronúncia) escrito 'Lemonade'.",
+  "REPETIÇÕES SUSPEITAS do ads-literal = frases paralelas da copy; tomada única, nada cortado por tomada.",
+  "Whisper adiantado (até ~2,8 s): tempos por alinhamento forçado MMS_FA (out/<p>-alinhar.txt), original em transcricao-orig.json.",
+  "Todas as bordas de corte medidas no bruto (100-1000 Hz e 4-8 kHz, blocos de 20 ms, out/le-1712-ad05-perfil.py) e protegidas com manter.",
+  "Roupa: a mesma no vídeo todo, sem jaleco/blusa clara (material gravado).",
+  "Palavras bipadas censuradas na legenda (@) de propósito: transcricao-editada do portão é esperado.",
+  "Sem música no vídeo (regra 13); _musica é só para o nome do arquivo."
+ ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
  "velocidade": 1.1,
@@ -200,13 +209,13 @@
    "de": 34.47,
    "arquivo": "public/projetos/le-1712-ad05/piii.wav",
    "dur": 0.63,
-   "volume": 0.45
+   "volume": 0.28
   },
   {
    "de": 44.11,
    "arquivo": "public/projetos/le-1712-ad05/piii.wav",
    "dur": 0.62,
-   "volume": 0.45
+   "volume": 0.28
   }
  ],
  "fotos": [],

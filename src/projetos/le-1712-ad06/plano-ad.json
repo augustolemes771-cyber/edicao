@@ -1,8 +1,26 @@
 {
  "_roteiro": "Letícia: 17/12 AD 06 - Super Fibras - Soufit (NÃO mostra o pote em nenhuma parte -> B-roll do pote SEM FUNDO sobreposto com alfa depois do montar-ads, ao lado dela, fora do rosto, de 'esse produto aqui' até o fim da fórmula e do CTA até o fim); legenda branca, borda preta, marcação VERMELHA (captura do EDITOR), Arial Black como os irmãos; piii nas palavras pedidas; seta do CTA até o fim; sem headline; 1,1x; sem música.",
  "_copy": "Bom, hoje é meu quarto dia tomando um suplemento de fibras e toma cuidado, porque ele é perigoso. Fica comigo que eu vou te explicar o que você precisa saber antes de começar a usar. Bom, muita gente toma fibra e fala que depois não vê diferença nenhuma, e eu vou te explicar o porquê de uma forma bem direta. Eu sempre fui a que come direitinho das minhas amigas. Salada, fruta, tudo certinho, e mesmo assim vivia com a barriga pesada e a rotina toda bagunçada. Eu tentei chá, receita da internet, comer mais verdura, e continuava do mesmo jeito. E o problema não era a comida. Eu até me alimentava com a melhor das intenções. O problema é o que falta no prato. A fibra é a que contribui pro equilíbrio da sua rotina alimentar. Ela ajuda a completar o que a alimentação do dia a dia quase nunca entrega. Por isso ela é tão procurada por quem se cuida e não sente o corpo responder. Só que o erro começa na forma. A fibra pura, sozinha, normalmente é aquela que tem textura grossa e que você enjoa de tomar. E aí você toma um dia, esquece no outro, e nunca cria constância. E a fibra só funciona quando você toma todo dia, no mesmo horário. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. Rotina saudável não é só fibra. Se você joga só uma fibra no copo e o resto fica de fora, a sua rotina não fecha. A fibra não trabalha sozinha. Ela precisa de três amigas: o magnésio, a L-glutamina e a cúrcuma. E é exatamente por isso que muita gente toma, toma, toma e não sente diferença nenhuma. Mas agora vem a parte prática. Em vez de comprar tudo separado, que sai caríssimo, e virar um porta-suplementos ambulante, esse produto aqui, o Super Fibras da Soufit, me chamou muito a atenção. Ele tem 5,7g de fibras por porção, com psyllium, inulina, mais 100mg de magnésio, 1000mg de L-glutamina e cúrcuma. Tudo numa dose só. Ou seja, você não precisa montar a fórmula sozinha. As fibras cuidam da sua ingestão diária. Foi o que a minha amiga me indicou, e fibra é um tipo de suplemento muito usado lá fora. Já deixei o link aqui embaixo. Se estiver aparecendo, é porque ainda tem estoque disponível.",
- "_avisos": [],
- "_pendenciasUsuario": [],
+ "_avisos": [
+  "Fala x copy: ela diz '100 miligramas de L-glutamina' (copy 1000 mg) e 'mais de 100 miligramas de magnésio': dose falada diferente do roteiro/rótulo; legenda segue a fala.",
+  "rosto.json: queixo na mão em 57,75-58,25 s trocado pela mediana dos vizinhos (rosto-orig.json).",
+  "REPETIÇÕES SUSPEITAS do ads-literal = frases paralelas da copy; tomada única, nada cortado por tomada.",
+  "Whisper adiantado (até ~2,8 s): tempos por alinhamento forçado MMS_FA (out/<p>-alinhar.txt), original em transcricao-orig.json.",
+  "Todas as bordas de corte medidas no bruto (100-1000 Hz e 4-8 kHz, blocos de 20 ms, out/le-1712-ad05-perfil.py) e protegidas com manter.",
+  "Roupa: a mesma no vídeo todo, sem jaleco/blusa clara (material gravado).",
+  "Palavras bipadas censuradas na legenda (@) de propósito: transcricao-editada do portão é esperado.",
+  "Sem música no vídeo (regra 13); _musica é só para o nome do arquivo."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "1000 mg de L-glutamina (copy)",
+   "temos": "ela fala '100 miligramas'",
+   "fez": "mantida a fala e a legenda como gravado",
+   "pergunta": "A dose de L-glutamina foi falada errada (100 em vez de 1000 mg): [manter] [pedir regravação da frase]",
+   "bloqueia": false
+  }
+ ],
  "estiloLegenda": "vermelho",
  "velocidade": 1.1,
  "headline": null,
