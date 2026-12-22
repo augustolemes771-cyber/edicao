@@ -19,8 +19,8 @@ ref = cv2.imread(os.path.join(B, f'{REF}.png'), 0)
 topo = int(np.argmax((ref > 128).any(1)))
 xs = np.where(ref[topo + 60] > 128)[0]; cx = int(xs.mean())
 rosto = np.zeros((1024, 1024), np.uint8); cv2.ellipse(rosto, (cx, topo + 140), (80, 90), 0, 0, 360, 255, -1)
-zona = np.zeros((1024, 1024), np.float32); cv2.ellipse(zona, (cx + 25, topo + 20), (200, 130), 0, 0, 360, 1.0, -1)
-zona = cv2.GaussianBlur(zona, (0, 0), 9)
+# do topo até a testa vale só o contorno padrão (a passagem para o recorte do quadro fica abaixo das letras)
+zona = np.clip((topo + 150 - np.arange(1024, dtype=np.float32)[:, None]) / 16, 0, 1) * np.ones((1, 1024), np.float32)
 
 def seguir(ks):
     acum, ant = np.eye(3), REF
@@ -37,7 +37,7 @@ feito = 0
 for k, M in list(seguir(range(REF + 1, len(G)))) + list(seguir(range(REF - 1, DE - 1, -1))) + [(REF, np.eye(3))]:
     atual = cv2.imread(os.path.join(B, f'{k}.png'), 0).astype(np.float32)
     bom = cv2.warpAffine(ref, M[:2], (1024, 1024)).astype(np.float32)
-    z = cv2.warpAffine(zona, M[:2], (1024, 1024))   # o mesmo contorno no plano inteiro: sem passagem, sem salto
+    z = cv2.warpAffine(zona, M[:2], (1024, 1024), borderMode=cv2.BORDER_REPLICATE)   # o mesmo contorno no plano inteiro: sem passagem, sem salto
     cv2.imwrite(os.path.join(D, f'{k}.png'), (atual * (1 - z) + bom * z).clip(0, 255).astype(np.uint8))
     feito += 1
 print('quadros', feito, 'topo', topo, 'centro', cx)

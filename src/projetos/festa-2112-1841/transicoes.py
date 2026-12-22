@@ -292,23 +292,13 @@ def fatias(a, b, u):
                 out[max(0, borda - 3):borda + 4, x0:x1] = (255, 225, 235)     # fio de luz na ponta da faixa
     return out
 
-def giro(a, b, u):
-    """Giro de câmera: a cena roda com borrão e a seguinte chega girando até assentar. A imagem sempre cobre a tela."""
-    H, W = a.shape[:2]
-    def rodar(img, ang, v):
-        acc = None
-        for j in range(5):
-            g = ang + v * (j / 4 - 0.5)
-            r = np.radians(abs(g))
-            esc = max(np.cos(r) + H / W * np.sin(r), np.cos(r) + W / H * np.sin(r)) + 0.01 + 0.15 * abs(g) / 90
-            M = cv2.getRotationMatrix2D((W / 2, H / 2), g, float(esc))
-            q = cv2.warpAffine(img, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE).astype(np.uint16)
-            acc = q if acc is None else acc + q
-        return (acc // 5).astype(np.uint8)
-    v = 22 * np.sin(np.pi * u)
-    if u < 0.5:
-        return rodar(a, 55 * (u / 0.5) ** 2, v)
-    return rodar(b, -55 * ((1 - u) / 0.5) ** 2, v)
+def puxao(a, b, u):
+    """Puxão de câmera para cima: as duas cenas sobem juntas, coladas, com borrão de velocidade. Sem fundo preto."""
+    H = a.shape[0]
+    y = int(round(H * suave(u)))
+    out = np.vstack([a, b])[y:y + H].copy()
+    k = int(260 * np.sin(np.pi * np.clip(u, 0, 1)) ** 2 * H / 3840) * 2 + 1
+    return cv2.blur(out, (1, k), borderType=cv2.BORDER_REPLICATE) if k > 1 else out
 
 RECORTE_DE_QUEM_ENTRA = {'dj_chega', 'clones'}
 RECORTE_DE_QUEM_SAI = {'dj_fica', 'rastro', 'troca_fundo', 'pb'}
@@ -317,6 +307,6 @@ RECORTE_DE_QUEM_SAI = {'dj_fica', 'rastro', 'troca_fundo', 'pb'}
 ESPECIAIS = {
     1: ('fatias', 9, ()), 5: ('janela', 12, ()),
     3: ('fumaca', 7, ()), 49: ('fumaca', 8, ()),
-    6: ('dj_chega', 8, ()), 27: ('rastro', 6, ()), 38: ('giro', 7, ()), 46: ('pb', 7, ()), 52: ('feixe', 8, ()), 64: ('clones', 8, ()),
+    6: ('dj_chega', 8, ()), 27: ('rastro', 6, ()), 38: ('puxao', 6, ()), 46: ('pb', 7, ()), 52: ('feixe', 8, ()), 64: ('clones', 8, ()),
 }
-FUNCOES = {'giro': giro, 'fatias': fatias, 'feixe': feixe, 'rastro': rastro, 'troca_fundo': troca_fundo, 'pb': pb, 'clones': clones, 'janela': janela, 'mesa': mesa, 'iris': iris, 'fumaca': fumaca, 'dj_chega': dj_chega, 'dj_fica': dj_fica}
+FUNCOES = {'puxao': puxao, 'fatias': fatias, 'feixe': feixe, 'rastro': rastro, 'troca_fundo': troca_fundo, 'pb': pb, 'clones': clones, 'janela': janela, 'mesa': mesa, 'iris': iris, 'fumaca': fumaca, 'dj_chega': dj_chega, 'dj_fica': dj_fica}
