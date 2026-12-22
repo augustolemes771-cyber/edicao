@@ -65,6 +65,16 @@ import {li191203} from './li-1912-03/edit';
 import {li191204} from './li-1912-04/edit';
 import {li1912111} from './li-1912-111/edit';
 import {li211203} from './li-2112-03/edit';
+import {li211204} from './li-2112-04/edit';
+import {li211205} from './li-2112-05/edit';
+import {li211206} from './li-2112-06/edit';
+import {v2012Ad01} from './v2012-ad01/edit';
+import {v2012Ad03} from './v2012-ad03/edit';
+import {v2012Ad02} from './v2012-ad02/edit';
+import {v2012Ad04} from './v2012-ad04/edit';
+import {v2012Ad05} from './v2012-ad05/edit';
+import {v2012Ad06} from './v2012-ad06/edit';
+import {v2012Ad07} from './v2012-ad07/edit';
 
 export const projetos: Record<string, Edit> = {
 	'festa-2112-0122': festa21120122,
@@ -133,4 +143,14 @@ export const projetos: Record<string, Edit> = {
 	'li-1912-04': li191204,
 	'li-1912-111': li1912111,
 	'li-2112-03': li211203,
+	'li-2112-04': li211204,
+	'li-2112-05': li211205,
+	'li-2112-06': li211206,
+	'v2012-ad01': v2012Ad01,
+	'v2012-ad03': v2012Ad03,
+	'v2012-ad02': v2012Ad02,
+	'v2012-ad04': v2012Ad04,
+	'v2012-ad05': v2012Ad05,
+	'v2012-ad06': v2012Ad06,
+	'v2012-ad07': v2012Ad07,
 };
