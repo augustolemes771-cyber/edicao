@@ -325,6 +325,15 @@ def montar():
     pontos = [(0, 2), (4, 4), (7, -1), (8, 0), (12, -3), (16, 0), (20, -3), (24, -1), (28, 0), (33, 0)]
     env = np.interp(np.arange(len(x)) / SR / T, [p[0] for p in pontos], [p[1] for p in pontos])
     x = variavel(x, 'lp', 3500, 18000, curva=1.0) * db(env)[:, None]
+    # a PUXA O LANÇA tem um trecho quase mudo antes de a base entrar (1,8 a 3,4 s): levanta só o que cai, para a música
+    # nunca sumir no começo (ganho suave, medido em janelas de 50 ms, até a batida 8)
+    passo = SR // 20
+    nivel = np.array([20 * np.log10(np.sqrt((x[i:i + passo] ** 2).mean()) + 1e-9) for i in range(0, len(x), passo)])
+    alvo = np.median(nivel[:int(1.6 * 20)])
+    ganho = np.clip(alvo - nivel, 0, 14)
+    ganho[int(8 * T * 20):] = 0
+    ganho = np.convolve(np.pad(ganho, 2, mode='edge'), np.ones(5) / 5, 'valid')
+    x = x * db(np.interp(np.arange(len(x)) / passo, np.arange(len(ganho)) + 0.5, ganho))[:, None]
     put(musica, 0, fade(x, SR // 8, SR // 5))
     # o som original da festa entra bem baixinho por baixo da música, vai crescendo e sobe de vez na virada (batida 32)
     x = bloco('festa0', 0, 32, -17)
