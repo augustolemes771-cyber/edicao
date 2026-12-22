@@ -20,15 +20,15 @@ export const ESCADA = {topo: TOPO, pe: PE_E};
 const RUMO = Math.atan2(-DIR.x, -DIR.z); // subindo
 const naEscada = (k: number): V3 => [lerp(PE_E[0], TOPO[0], k), Math.floor(L(k) * 11) / 11 * TOPO[1], lerp(PE_E[2], TOPO[2], k)];
 
-const Patio: React.FC<{s: number; nome: string; cor: string; espelho?: boolean}> = ({s, nome, cor, espelho}) => (
+const Patio: React.FC<{s: number; nome: string; cor: string; espelho?: boolean; letra?: number}> = ({s, nome, cor, espelho, letra = 1}) => (
 	<group>
 		<Aviao s={s} pos={POSA} rot={[0, ROTA, 0]} trem jato={0.25} porta={0} />
-		<mesh position={doAviao(1.9, 0.15, -14.2)} rotation={[0, ROTA + Math.PI / 2, 0]}><planeGeometry args={[1, 2]} /><meshBasicMaterial color={[2.2, 1.45, 0.6]} toneMapped={false} side={THREE.DoubleSide} /></mesh>
+		<mesh position={doAviao(1.9, 0.15, -14.2)} rotation={[0, ROTA + Math.PI / 2, 0]}><planeGeometry args={[1, 2]} /><meshBasicMaterial color={[1.0, 0.68, 0.32]} toneMapped={false} side={THREE.DoubleSide} /></mesh>
 		<group position={[0, 0, 0]}>
 			{Array.from({length: 12}).map((_, i) => { const k = i / 11; return <mesh key={i} position={[lerp(PE_E[0], TOPO[0], k), k * TOPO[1] - 0.06, lerp(PE_E[2], TOPO[2], k)]} rotation={[0, RUMO, 0]}><boxGeometry args={[1.5, 0.1, 0.44]} /><Mt c="#c8d2e6" e="#ffc46b" ei={0.12} /></mesh>; })}
 			{[-1, 1].map((d) => {
 				const len = Math.hypot(4.6, TOPO[1]), lx = Math.cos(RUMO) * 0.78 * d, lz = -Math.sin(RUMO) * 0.78 * d;
-				return [0.95, -0.12].map((h) => <mesh key={`${d}${h}`} position={[(PE_E[0] + TOPO[0]) / 2 + lx, TOPO[1] / 2 + h, (PE_E[2] + TOPO[2]) / 2 + lz]} rotation={new THREE.Euler(-Math.atan2(TOPO[1], 4.6), RUMO, 0, 'YXZ')}><boxGeometry args={[0.07, h > 0 ? 0.07 : 0.28, len]} /><Mt c={h > 0 ? '#f2f5fb' : '#d2a23a'} e={h > 0 ? '#ffffff' : '#ffb030'} ei={0.2} /></mesh>);
+				return [0.95, -0.12].map((h) => <mesh key={`${d}${h}`} position={[(PE_E[0] + TOPO[0]) / 2 + lx, TOPO[1] / 2 + h, (PE_E[2] + TOPO[2]) / 2 + lz]} rotation={new THREE.Euler(-Math.atan2(TOPO[1], 4.6), RUMO, 0, 'YXZ')}><boxGeometry args={[0.07, h > 0 ? 0.07 : 0.28, len]} /><Mt c={h > 0 ? '#f2f5fb' : '#d2a23a'} e={h > 0 ? '#ffffff' : '#ffb030'} ei={0.04} /></mesh>);
 			})}
 			<mesh position={[(PE_E[0] + TOPO[0] * 2) / 3, TOPO[1] * 0.3, (PE_E[2] + TOPO[2] * 2) / 3]} rotation={[0, RUMO, 0]}><boxGeometry args={[1.2, TOPO[1] * 0.6, 1.8]} /><Mt c="#3a455c" /></mesh>
 		</group>
@@ -38,7 +38,7 @@ const Patio: React.FC<{s: number; nome: string; cor: string; espelho?: boolean}>
 			<mesh position={[0, 10.4, 1.5]}><boxGeometry args={[136, 0.9, 17]} /><Mt c="#48557a" /></mesh>
 			{Array.from({length: 34}).map((_, i) => <mesh key={i} position={[(i - 16.5) * 3.7, 5.2, 6.1]}><planeGeometry args={[3.1, 6.2]} /><meshBasicMaterial color={rnd(i, 80) > 0.16 ? [1.15, 0.72, 0.3] : [0.15, 0.2, 0.34]} toneMapped={false} /></mesh>)}
 			{!espelho && Array.from({length: 26}).map((_, i) => <mesh key={i} position={[(i - 13) * 4.6 + rnd(i, 81) * 2, 3.1, 6.2]}><capsuleGeometry args={[0.32, 1.1, 4, 8]} /><meshBasicMaterial color="#1a1420" /></mesh>)}
-			<Letreiro texto={nome} tam={5} pos={[-2, 13.2, 7]} cor={cor} forca={1.1} prof={0.14} />
+			<Letreiro texto={nome} tam={5} pos={[-2, 13.2, 7]} cor={cor} forca={1.1} prof={0.14} op={letra} />
 			<group position={[-17, 0, -4]}>
 				<mesh position={[0, 13, 0]}><cylinderGeometry args={[1.7, 2.4, 26, 14]} /><Mt c="#333f5e" /></mesh>
 				<mesh position={[0, 27.6, 0]}><cylinderGeometry args={[4.4, 3.1, 3.6, 14]} /><meshBasicMaterial color={[0.5, 1.15, 1.3]} toneMapped={false} /></mesh>
@@ -66,8 +66,8 @@ const Resgate: React.FC<{s: number; T: D}> = ({s, T}) => {
 };
 
 export const Aeroporto: React.FC<{s: number; T: D; seattle: boolean}> = ({s, T, seattle}) => {
-	const nome = seattle ? 'SEATTLE' : 'PORTLAND', cor = seattle ? VERDE : AZUL;
-	const pt = <Patio s={s} nome={nome} cor={cor} />;
+	const nome = seattle ? 'SEATTLE' : 'PORTLAND', cor = seattle ? VERDE : AZUL, letra = seattle ? L((s - T.seattle + 0.2) / 0.3) : 1;
+	const pt = <Patio s={s} nome={nome} cor={cor} letra={letra} />;
 	// Portland: ele atravessa o pátio e sobe a escada
 	const ini: V3 = [-2.6, 0, 9], a = L((s - T.nov) / (T.diz + 0.35 - T.nov)), b = L((s - T.diz - 0.35) / (T.voo + 0.1 - T.diz - 0.35));
 	const hp: V3 = a < 1 ? [lerp(ini[0], PE_E[0], a), 0, lerp(ini[2], PE_E[2], a)] : naEscada(b * 0.92);
@@ -77,10 +77,10 @@ export const Aeroporto: React.FC<{s: number; T: D; seattle: boolean}> = ({s, T, 
 			<hemisphereLight args={['#7f98e6', '#20263a', 1.15]} />
 			<directionalLight position={[-24, 30, 34]} intensity={1.8} color="#b4c8ff" />
 			<directionalLight position={[0, 14, -60]} intensity={1.6} color={AMBAR} />
-			<pointLight position={[TOPO[0] - 1.5, 6, TOPO[2] + 4]} intensity={90} distance={24} color="#ffd9a0" />
+			<pointLight position={[TOPO[0] - 1.5, 6, TOPO[2] + 4]} intensity={40} distance={24} color="#ffd9a0" />
 			{pt}
 			{/* chão molhado: o pátio espelhado por baixo de um piso escuro semitransparente */}
-			<group scale={[1, -1, 1]}><Patio s={s} nome={nome} cor={cor} espelho /></group>
+			<group scale={[1, -1, 1]}><Patio s={s} nome={nome} cor={cor} espelho letra={letra} /></group>
 			<mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.005, 0]}><planeGeometry args={[400, 300]} /><meshStandardMaterial color="#0a0f1e" roughness={0.6} transparent opacity={0.8} /></mesh>
 			{[-1, 0, 1].map((d) => <mesh key={d} rotation={[-Math.PI / 2, 0, d * 0.0]} position={[d * 9 - 2, 0.02, -4]}><planeGeometry args={[0.28, 70]} /><meshBasicMaterial color={d ? '#6b5a22' : '#b8942e'} /></mesh>)}
 			{!seattle && <group><Boneco pos={hp} rot={[0, virado, 0]} terno="#2a3040" oculos luz={0.3} pose={{...andar(s * 7.6, 0.95), ...(a >= 1 ? {pE: -0.3 - 0.45 * Math.sin(s * 8), jE: 0.7, pD: -0.3 + 0.45 * Math.sin(s * 8), jD: 0.7} : {})}} maoD={<Maleta pos={[0, -0.13, 0]} rot={[Math.PI / 2, 0, Math.PI / 2]} />} /><pointLight position={[hp[0] - 1.5, hp[1] + 3, hp[2] + 2.6]} intensity={16} distance={8} color="#d8e4ff" /></group>}

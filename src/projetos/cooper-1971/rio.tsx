@@ -61,7 +61,7 @@ const Helicoptero: React.FC<{s: number; pos: V3; rot: number}> = ({s, pos, rot})
 export const Floresta: React.FC<{s: number; T: D; fog: string; dens: number}> = ({s, T, fog, dens}) => {
 	const chao = useMemo(() => {
 		const g = new THREE.PlaneGeometry(260, 230, 150, 150).rotateX(-Math.PI / 2).translate(0, 0, -30), p = g.attributes.position, c: number[] = [];
-		const a = new THREE.Color('#1b3038'), b = new THREE.Color('#b89a72'), k = new THREE.Color();
+		const a = new THREE.Color('#3a6072'), b = new THREE.Color('#b89a72'), k = new THREE.Color();
 		for (let i = 0; i < p.count; i++) { const x = p.getX(i), z = p.getZ(i); p.setY(i, terreno(x, z) + (rnd(i, 90) - 0.5) * (z > -56 ? 0.25 : 0.03)); k.copy(a).lerp(b, L((-54.5 + Math.sin(x * 0.3) - z) / 3) * L((z + 100) / 6)); c.push(k.r, k.g, k.b); }
 		g.setAttribute('color', new THREE.Float32BufferAttribute(c, 3));
 		g.computeVertexNormals();
@@ -100,14 +100,14 @@ export const Floresta: React.FC<{s: number; T: D; fog: string; dens: number}> = 
 			{/* o menino na areia */}
 			{s > T.ate && (
 				<group>
-					<Boneco pos={[MENINO[0], terreno(MENINO[0], MENINO[2]) - 0.3, MENINO[2] - 0.5]} rot={[0, 0.15, 0]} esc={0.78} terno="#e8b53a" calca="#2f5a9a" pele="#e0b08a" cabelo="#a8743a" gravata={null} luz={0.22} pose={{tronco: lerp(0.62, 0.3, sobe), pE: -1.0, jE: 2.25, pD: -1.0, jD: 2.25, bE: [lerp(-0.8, -1.25, sobe) + mao, 0, lerp(0.12, -0.35, sobe)], cE: -0.35, bD: [lerp(-0.8, -1.25, sobe) - mao, 0, lerp(-0.12, 0.35, sobe)], cD: -0.35, cab: [lerp(0.35, -0.05, sobe), 0, 0]}} />
-					<pointLight position={[MENINO[0] - 1.6, 2.6, MENINO[2] + 2.6]} intensity={13} distance={8} color="#ffe2c4" />
+					<Boneco pos={[MENINO[0], terreno(MENINO[0], MENINO[2]) - 0.4, MENINO[2] - 0.5]} rot={[0, 0.15, 0]} esc={0.78} terno="#e8b53a" calca="#2f5a9a" pele="#e0b08a" cabelo="#a8743a" gravata={null} luz={0.22} pose={{tronco: lerp(0.62, 0.3, sobe), pE: -1.0, jE: 2.25, pD: -1.0, jD: 2.25, bE: [lerp(-0.8, -1.25, sobe) + mao, 0, lerp(0.12, -0.35, sobe)], cE: -0.35, bD: [lerp(-0.8, -1.25, sobe) - mao, 0, lerp(-0.12, 0.35, sobe)], cD: -0.35, cab: [lerp(0.35, -0.05, sobe), 0, 0]}} />
+					<pointLight position={[MENINO[0] - 1.6, 2.6, MENINO[2] + 2.6]} intensity={6} distance={8} color="#ffe2c4" />
 					<group position={[MENINO[0], terreno(MENINO[0], MENINO[2] + 0.25), MENINO[2] + 0.25]}>
 						<mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.02, 0]} scale={cava}><circleGeometry args={[0.36, 28]} /><meshBasicMaterial color="#2a1c14" /></mesh>
 						{Array.from({length: 22}).map((_, i) => <mesh key={i} position={[Math.cos(i * 0.286) * 0.42, 0.02, Math.sin(i * 0.286) * 0.42]} scale={cava * (0.09 + rnd(i, 97) * 0.07)}><icosahedronGeometry args={[1, 1]} /><Mt c="#c4a67c" r={1} /></mesh>)}
-						{[0, 1, 2].map((i) => <Maco key={i} velho={1} esc={0.36 + 0.1 * perto} pos={[(i - 1) * lerp(0.05, 0.34, sobe) , lerp(-0.12, 0.5 + (i === 1 ? 0.22 : 0), sobe) + Math.sin(s * 2 + i) * 0.02 * sobe, lerp(0, 0.35, sobe)]} rot={[lerp(0, 1.05, sobe), (i - 1) * -0.35 * sobe + Math.sin(s * 1.3 + i) * 0.1, (i - 1) * -0.14]} />)}
-						{sobe > 0 && <pointLight position={[0, 0.4, 0.5]} intensity={3.2 * sobe} distance={4} color={VERDE} />}
-						<Brilho pos={[0, 0.4, -0.1]} tam={2.6 * sobe} cor={VERDE} op={0.42 * sobe} />
+						{s > T.mexe + 0.25 && [0, 1, 2].map((i) => <Maco key={i} velho={1} esc={0.36 + 0.1 * perto} pos={[(i - 1) * lerp(0.05, 0.34, sobe) , lerp(-0.12, 0.5 + (i === 1 ? 0.22 : 0), sobe) + Math.sin(s * 2 + i) * 0.02 * sobe, lerp(0, 0.35, sobe)]} rot={[lerp(0, 1.05, sobe), (i - 1) * -0.35 * sobe + Math.sin(s * 1.3 + i) * 0.1, (i - 1) * -0.14]} />)}
+						{sobe > 0 && <pointLight position={[0, 0.4, 0.5]} intensity={0.6 * sobe} distance={4} color={VERDE} />}
+						<Brilho pos={[0, 0.4, -0.1]} tam={2.6 * sobe} cor={VERDE} op={0.16 * sobe} />
 						{s > T.mexe && Array.from({length: 26}).map((_, i) => { const u = ((s - T.mexe) * 1.7 + rnd(i, 98)) % 1; return s < T.acha + 0.4 ? <mesh key={i} position={[(rnd(i, 99) - 0.5) * 0.5 + (rnd(i, 100) - 0.5) * 1.3 * u, 0.1 + 1.1 * u - 1.25 * u * u, 0.1 + (rnd(i, 101) - 0.3) * u]}><sphereGeometry args={[0.013 + rnd(i, 102) * 0.012, 6, 5]} /><Mt c="#dcc094" /></mesh> : null; })}
 					</group>
 				</group>

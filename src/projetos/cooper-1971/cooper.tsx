@@ -69,7 +69,7 @@ const trechos = (T: D): Trecho[] => {
 		{de: T.noite - 0.1, fog: FOG_C, dens: [[T.noite, 0.004]], treme: 0.012, ks: [
 			{t: T.noite - 0.1, p: [-11, 7, -52], a: [0, 1.5, -10], f: 52},
 			{t: T.chuva, p: [-15, 3.5, -38], a: [0, 1, -8], f: 52},
-			{t: T.tres + 0.3, p: [-15, -7, -8], a: [0, -0.5, 4], f: 54},
+			{t: T.tres + 0.3, p: [-22, -4.5, -6], a: [0, 0, 3], f: 54},
 			{t: T.desce - 0.4, p: [-9, -6.6, 24], a: [0, -1, 11], f: 52},
 			{t: T.desce + 0.8, p: [-3.8, -3.8, 20.5], a: [0, -2.1, 12.4], f: 50},
 			{t: P2, p: [-3.2, -4, 19.8], a: [0, -2.6, 13.4], f: 50},
@@ -94,7 +94,7 @@ const trechos = (T: D): Trecho[] => {
 		{de: T.ele, fog: FOG_E, dens: [[T.ele, 0.012]], amp: 0.6, ks: [
 			{t: T.ele, p: x([0, 2.7, 9], XE), a: x([0, 3, -9], XE), f: 60},
 			{t: T.sobreviveu + 0.5, p: x([-0.6, 2.7, -0.8], XE), a: x([0, 3.5, -9], XE), f: 56},
-			{t: T.em2016, p: x([0.6, 2.8, -2.4], XE), a: x([0, 3.6, -9], XE), f: 56},
+			{t: T.em2016, p: x([0.6, 2.9, -2], XE), a: x([0, 4.25, -9], XE), f: 56},
 			{t: T.parou - 0.1, p: x([0.35, 3.9, -4.4], XE), a: x([0, 1.1, -6.8], XE), f: 52},
 			{t: T.nome - 0.1, p: x([-0.3, 4.3, -5], XE), a: x([0, 1.05, -6.75], XE), f: 50},
 			{t: T.db, p: x([0.1, 4.35, -5.4], XE), a: x([0, 1.05, -6.72], XE), f: 50},
@@ -105,7 +105,7 @@ const trechos = (T: D): Trecho[] => {
 		{de: T.cta, fog: FOG_C, dens: [[T.cta, 0.004]], treme: 0.012, q: T.fim, ks: [
 			{t: T.cta, p: [11, 7, -52], a: [0, 3.5, -10], f: 52},
 			{t: T.cta + 1.3, p: [15, 3, -36], a: [0, 3.5, -8], f: 52},
-			{t: T.porque - 0.6, p: [14, -7, 0], a: [0, 1, 6], f: 54},
+			{t: T.porque - 0.6, p: [22, -4.5, 2], a: [0, 2.5, 6], f: 54},
 			{t: T.fim - 0.7, p: [5.4, -4.9, 21.8], a: [0, -1.5, 12.8], f: 54},
 			{t: T.fim, p: Q0, a: A0, f: 54},
 		]},
@@ -177,7 +177,7 @@ const Textos: React.FC<{s: number; T: D}> = ({s, T}) => {
 			<Neon s={s} de={T.notas} ate={T.ele - 0.1} topo={250} tam={135} cor={VERDE}>ERAM DO RESGATE</Neon>
 			<Capitulo s={s} de={T.ele + 0.08} n={5} nome="O MISTÉRIO" cor={RUBRO} dura={1.15} />
 			<Neon s={s} de={T.ninguem + 0.02} ate={T.em2016 - 0.05} topo={250} tam={140} cor={VERDE}>NINGUÉM SABE</Neon>
-			<Neon s={s} de={T.em2016} ate={T.parou - 0.05} topo={250} tam={300} cor={AZUL}>2016</Neon>
+			<Neon s={s} de={T.em2016} ate={T.parou - 0.2} topo={250} tam={300} cor={AZUL}>2016</Neon>
 			<Neon s={s} de={T.parou + 0.1} ate={T.nome - 0.4} topo={250} tam={140} cor={RUBRO}>CASO SUSPENSO</Neon>
 			<Neon s={s} de={T.db - 0.05} ate={T.cta - 0.1} topo={250} tam={150} cor={RUBRO}>O NOME ERRADO</Neon>
 			{s > T.cta - 0.05 && s < T.porque + 1.15 && (
