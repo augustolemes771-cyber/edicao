@@ -8,7 +8,8 @@
   "Whisper do bruto adiantado 0,39 s (mediana): tempos encaixados por alinhamento forçado MMS_FA (out/fe-1712-ad05-alinhar.py); original em transcricao-orig.json.",
   "ads-literal: REPETIÇÕES SUSPEITAS = anáfora/frases paralelas da copy; uma tomada só, nada cortado por tomada.",
   "Pote com rótulo invertido: a câmera frontal gravou espelhado; mantido como gravado (regra: não espelhar).",
-  "manter 64.9-65.08, 123.55-123.72: o corte de pausa comia /s/ inicial ou fim vozeado (receita le-1612-ad01-bordas.py). semGrafia: a grafia automática trocava 'chamou muita atenção' por 'muito a atenção' e punha plural em 'porta-suplemento'; a legenda segue a fala."
+  "manter 64.9-65.08, 123.55-123.72: o corte de pausa comia /s/ inicial ou fim vozeado (receita le-1612-ad01-bordas.py). semGrafia: a grafia automática trocava 'chamou muita atenção' por 'muito a atenção' e punha plural em 'porta-suplemento'; a legenda segue a fala.",
+  "piii: mudo medido pela energia em blocos de 20 ms, começando na oclusão da consoante; volume 1,0 escolhido por medição no final (com 9 e 4 o bipe ficava 9-17 dB acima da fala)."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
@@ -37,7 +38,7 @@
    "de": 5.65,
    "arquivo": "public/projetos/fe-1712-ad07/piii.wav",
    "dur": 0.59,
-   "volume": 4.0
+   "volume": 1.0
   }
  ],
  "semGrafia": true
