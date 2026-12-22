@@ -68,6 +68,10 @@
  "cortar": [],
  "manter": [
   [
+   1.04,
+   1.2
+  ],
+  [
    5.25,
    5.37
   ],
@@ -93,7 +97,8 @@
   "'b@rriga' censurada na legenda; mudo 39,14-39,67 medido pela energia. transcricao-editada no portão por causa do @ é falsa conhecida.",
   "manter curtos: /s/ de 'Se' (5,25), fim de 'doce' (24,1) e /s/ de 'Só' (66,23).",
   "_musica: o roteiro não pede música; é só o nome do arquivo (padrão da Vanessa); nenhuma música entra no vídeo (regra 13).",
-  "Fonte: out/ass/fontes não existe mais (limpeza) e a 1ª montagem saiu com a legenda em Arial fino; remontado com out/v2012-ad01-montar.py, que usa Anton de out/v2012-ad01-fontes (gerada de public/fontes)."
+  "Fonte: out/ass/fontes não existe mais (limpeza) e a 1ª montagem saiu com a legenda em Arial fino; remontado com out/v2012-ad01-montar.py, que usa Anton de out/v2012-ad01-fontes (gerada de public/fontes).",
+  "manter no início: 0,08 s antes do ataque do 'Essa', que o corte de silêncio comia ~0,03 s."
  ],
  "_pendenciasUsuario": []
 }

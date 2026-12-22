@@ -73,6 +73,10 @@
  ],
  "manter": [
   [
+   0.98,
+   1.1
+  ],
+  [
    24.0,
    24.27
   ],
@@ -96,7 +100,9 @@
   "Repetição 'miligramas de' (73,9-76,8) é texto da copy, mantida. manter curtos: fim de 'doce' (24,0) e /s/ de 'antes' (41,8).",
   "A foto 1 entra em 1,95 s, quando ela levanta o dedo (antes disso digita no notebook).",
   "_musica: o roteiro não pede música; é só o nome do arquivo (padrão da Vanessa); nenhuma música entra no vídeo (regra 13).",
-  "Fonte: out/ass/fontes não existe mais (limpeza) e a 1ª montagem saiu com a legenda em Arial fino; remontado com out/v2012-ad01-montar.py, que usa Anton de out/v2012-ad01-fontes (gerada de public/fontes)."
+  "Fonte: out/ass/fontes não existe mais (limpeza) e a 1ª montagem saiu com a legenda em Arial fino; remontado com out/v2012-ad01-montar.py, que usa Anton de out/v2012-ad01-fontes (gerada de public/fontes).",
+  "Portão transcricao-editada ['fibra','barriga'] = falsa: 'barriga' está como 'b@rriga' (piii) e 'super fibra Soufit' virou 'Super Fibras Soufit' (nome do produto no pote; o /s/ se funde com o de Soufit). legenda-sincronia 56,5-59,8 = o Whisper do final adianta: whisper-janela no bruto (Traz 64,27, fibra 65,66, regularidade 68,48-69,20) bate com a legenda. '100 MILIGRAMAS' = ele escreveu '100mg'.",
+  "manter no início: 0,08 s antes do ataque do 'Essa', que o corte de silêncio comia ~0,03 s."
  ],
  "_pendenciasUsuario": []
 }
