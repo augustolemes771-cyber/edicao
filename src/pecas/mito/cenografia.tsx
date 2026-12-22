@@ -400,3 +400,37 @@ export const Tique: React.FC<Pos & {p: number; x2?: boolean; cor?: string}> = ({
 			<path d={x2 ? 'M-22 -22 L22 22 M22 -22 L-22 22' : 'M-28 2 L-8 24 L28 -20'} stroke="#fff" strokeWidth={15} strokeLinecap="round" strokeLinejoin="round" fill="none" />
 		</g>
 	);
+// Carro/caminhão antigo de perfil (anda para a direita). carga: o que vai na carroceria (desenhe em x -330..-20, y -330..-90).
+export const Carro: React.FC<Pos & {cor?: string; t: number; carga?: React.ReactNode; corCarga?: string}> = ({x = 0, y = 0, s = 1, cor = '#2c3f78', t, carga, corCarga}) => {
+	const pulo = Math.sin(t * 16) * 3;
+	return (
+		<g transform={g(x, y, s)}>
+			<ellipse cx={-20} cy={4} rx={360} ry={20} fill={COR.tinta} opacity={0.35} />
+			<g transform={`translate(0 ${pulo})`}>
+				{carga !== undefined && <g><rect x={-350} y={-350} width={330} height={270} rx={14} fill={corCarga ?? COR.vermelho} /><rect x={-350} y={-130} width={330} height={50} fill={escuro(corCarga ?? COR.vermelho, 0.28)} /><rect x={-350} y={-350} width={330} height={16} rx={8} fill={claro(corCarga ?? COR.vermelho, 0.25)} />{carga}</g>}
+				{carga === undefined && <path d="M-330 -80 C-340 -170 -290 -190 -200 -192 L-180 -300 Q-176 -318 -156 -318 H20 V-80Z" fill={cor} />}
+				{carga === undefined && <path d="M-172 -196 L-156 -288 H-90 V-196Z" fill="#cfe6f5" />}
+				<path d="M-20 -80 V-318 H70 Q92 -318 98 -300 L122 -196 H250 Q286 -190 288 -150 V-80Z" fill={cor} />
+				<path d="M-20 -130 H288 V-80 H-20Z" fill={escuro(cor, 0.3)} />
+				<path d="M4 -196 V-292 H66 Q78 -292 82 -280 L100 -196Z" fill="#cfe6f5" /><path d="M30 -196 L56 -292 H66 L40 -196Z" fill="#fff" opacity={0.7} />
+				<path d="M122 -196 H250 Q276 -190 284 -170 H128Z" fill={claro(cor, 0.2)} />
+				<circle cx={284} cy={-156} r={24} fill="#fff1b8" /><path d="M300 -170 L620 -240 V-20 L300 -140Z" fill="#fff1b8" opacity={0.2} />
+				<rect x={-360} y={-86} width={670} height={20} rx={10} fill="#1d1832" />
+			</g>
+			{[-220, 190].map((wx) => (
+				<g key={wx} transform={`translate(${wx} -56)`}>
+					<path d="M-84 -8 A84 84 0 0 1 84 -8 L62 -8 A62 62 0 0 0 -62 -8Z" fill={escuro(cor, 0.35)} />
+					<circle r={60} fill="#1d1832" /><circle r={36} fill="#e9d6ae" />
+					<g transform={`rotate(${t * 420})`}>{[0, 60, 120].map((a) => <rect key={a} x={-34} y={-4} width={68} height={8} fill="#8a6a42" transform={`rotate(${a})`} />)}</g><circle r={11} fill="#1d1832" />
+				</g>
+			))}
+		</g>
+	);
+};
+export const Poste: React.FC<Pos> = ({x = 0, y = 0, s = 1}) => (
+	<g transform={g(x, y, s)}>
+		<circle cy={-560} r={150} fill="#ffd98a" opacity={0.16} /><circle cy={-560} r={80} fill="#ffd98a" opacity={0.26} />
+		<path d="M-10 0 L-7 -500 H7 L10 0Z M-30 0 h60 l-10 -40 h-40Z" fill="#1d1832" />
+		<path d="M-34 -600 H34 L24 -506 H-24Z" fill="#fff1b8" /><path d="M-44 -600 H44 L0 -646Z M-28 -506 H28 V-494 H-28Z" fill="#1d1832" />
+	</g>
+);
