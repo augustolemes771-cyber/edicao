@@ -4,7 +4,7 @@
 import React, {useMemo} from 'react';
 import * as THREE from 'three';
 import {criarPeca, tempos, type Mundo} from '../../pecas/voce/motor';
-import {Caixa, Cil, Esf, Fluxo, Pedra, Rosto, Toro, Tubo, lim01, rampa, rnd, suave, type Humor, type V3} from '../../pecas/voce/kit';
+import {Caixa, Cil, Esf, Fluxo, Pedra, Rosto, Toro, lim01, rampa, rnd, suave, type Humor, type V3} from '../../pecas/voce/kit';
 import transcricao from './transcricao.json';
 
 const t = tempos(transcricao);
@@ -128,6 +128,12 @@ const Calha: React.FC<{pts: V3[]; raio: number; c: string; borda: string; grossa
 	);
 };
 
+// Cano fechado e liso.
+const Cano: React.FC<{pts: V3[]; raio: number; c: string; brilho?: number}> = ({pts, raio, c, brilho = 0.05}) => {
+	const g = useMemo(() => new THREE.TubeGeometry(curvaDe(pts), pts.length * 10, raio, 12, false), [JSON.stringify(pts), raio]);
+	return <mesh geometry={g} material={matD(c, brilho)} />;
+};
+
 // Glóbulo: disco bicôncavo (eixo z).
 const PERFIL = ([[0, 0.2], [0.35, 0.22], [0.6, 0.36], [0.82, 0.38], [0.96, 0.24], [1, 0], [0.96, -0.24], [0.82, -0.38], [0.6, -0.36], [0.35, -0.22], [0, -0.2]] as P2[]).map(([x, y]) => new THREE.Vector2(x, y));
 const geoDisco = new THREE.LatheGeometry(PERFIL, 20);
@@ -246,13 +252,13 @@ const BACO_IN: P2[] = [[9.2, -8.8], [11.8, -8.2], [13.8, -10], [14.3, -13], [12.
 const K = 1.15; // escala do coração
 const AZUL = {c: '#6d83d6', borda: '#a9b8f5'};
 const VERM = {c: '#f79a86', borda: '#ffd2c2'};
-const V_CAVA: V3[] = [[-8, -39, 0.4], [-6, -36.4, 0.6], [-4.2, -32, 0], [-3.4, -26, 0], [-3.8, -18, 0], [-5.2, -11.5, 0], [-6, -6, 0], [-6, -1, 0], [-5.2, 2.2, 0], [-3.4, 3, 0]];
+const V_CAVA: V3[] = [[-8, -39, 0.4], [-6, -36.4, 0.6], [-4.2, -32, 0], [-3.4, -26, 0], [-3.8, -18, 0], [-5.2, -11.5, 0], [-6, -6, 0], [-6, -1, 0], [-5.2, 1.8, 0]];
 const V_JUGULAR: V3[] = [[-4, 31, 0], [-6.6, 29, 0], [-7, 25, 0], [-4.6, 20.5, 0], [-2.8, 16.5, 0], [-4.4, 12.4, 0], [-8, 8, 0], [-9, 2, 0], [-9, -5, 0], [-8.4, -10, 0], [-6.8, -11.6, 0], [-5.6, -10.4, 0]];
-const V_PULM: V3[] = [[-0.8, 3.2, 0], [0.4, 6, 0], [3, 7.6, 0], [6, 7.2, 0], [8.2, 5.6, 0]];
+const V_PULM: V3[] = [[0.1, 5.2, 0], [0.7, 6.3, 0], [3, 7.6, 0], [6, 7.2, 0], [8.2, 5.6, 0]];
 const V_CAPILAR: V3[] = [[8, 5.8, 0], [9.6, 4.2, 0], [11.6, 3.2, 0], [12.3, 1.2, 0], [12.1, -1, 0], [10.8, -2.8, 0], [8.6, -2.4, 0]];
-const V_VEIAP: V3[] = [[8.9, -2.5, 0], [7.2, -1, 0], [6, 1.4, 0], [4.4, 2.9, 0]];
-const V_AORTA: V3[] = [[0.6, 2, 0], [-0.6, 5.5, 0], [-0.8, 9, 0], [0.6, 12.4, 0], [1.6, 16, 0], [1.5, 20, 0], [0.7, 24, 0], [0, 28.5, 0]];
-const V_DESCE: V3[] = [[-0.4, 9.6, -0.6], [2.4, 11.2, -0.6], [5.4, 9.8, -0.8], [6.3, 5, -1], [6.2, -2, -1], [6.8, -7, -0.6], [8.6, -10.6, 0]];
+const V_VEIAP: V3[] = [[8.9, -2.5, 0], [7.2, -1, 0], [6.1, 1, 0], [5.1, 2.4, 0]];
+const V_AORTA: V3[] = [[-0.4, 5.1, 0], [-0.7, 6.4, 0], [-0.8, 9, 0], [0.6, 12.4, 0], [1.6, 16, 0], [1.5, 20, 0], [0.7, 24, 0], [0, 28.5, 0]];
+const V_DESCE: V3[] = [[-0.4, 9.6, -0.6], [2.4, 11.2, -0.6], [5.4, 9.8, -0.8], [6.3, 5, -1], [6.2, -2, -1], [6.6, -6, -1.4], [7.6, -8.4, -2.4]];
 const OSSO: V3[] = [[-9.3, -30.5, -0.6], [-9, -38, -0.6], [-9, -46, -0.6], [-9.2, -54, -0.6]];
 
 const Coracao: React.FC<{s: number; q: number}> = ({s, q}) => {
@@ -275,10 +281,10 @@ const Coracao: React.FC<{s: number; q: number}> = ({s, q}) => {
 				)),
 			)}
 			{/* coronárias */}
-			<Tubo pts={[[-0.1, 4.4, 0.75], [0.05, 2, 0.8], [0.1, -1, 0.8], [0.3, -4.6, 0.75]]} raio={0.13} c="#ffcf6a" />
-			<Tubo pts={[[0.05, 0.8, 0.8], [-0.5, 0.2, 0.8]]} raio={0.09} c="#ffcf6a" />
-			<Tubo pts={[[4.45, 3, 0.75], [4.35, 0, 0.8], [3.7, -2.8, 0.75], [2, -5, 0.75]]} raio={0.12} c="#ffcf6a" />
-			<Tubo pts={[[-4.4, 2.6, 0.75], [-4.2, 0, 0.8], [-3.2, -2.4, 0.75], [-1.2, -4.6, 0.75]]} raio={0.12} c="#7f95ea" />
+			<Cano pts={[[-0.1, 4.6, 0.75], [0.2, 3.2, 0.8], [-0.2, 1.8, 0.8], [0.3, 0.2, 0.8], [-0.05, -1.4, 0.8], [0.25, -3, 0.8], [0.5, -4.8, 0.75]]} raio={0.13} c="#ffcf6a" />
+			<Cano pts={[[0.2, 0.7, 0.8], [-0.3, 0.3, 0.8], [-0.5, -0.1, 0.8]]} raio={0.09} c="#ffcf6a" />
+			<Cano pts={[[4.3, 3.4, 0.75], [4.5, 2, 0.8], [4.2, 0.6, 0.8], [4.2, -1, 0.8], [3.7, -2.4, 0.8], [3.2, -3.6, 0.8], [2, -4.9, 0.75]]} raio={0.12} c="#ffcf6a" />
+			<Cano pts={[[-4.4, 2.8, 0.75], [-4.1, 1.2, 0.8], [-4.2, -0.2, 0.8], [-3.5, -1.6, 0.8], [-2.9, -3, 0.8], [-1, -4.6, 0.75]]} raio={0.12} c="#7f95ea" />
 			{/* redemoinho dentro das câmaras */}
 			{Array.from({length: 22}).map((_, i) => {
 				const esq = i % 2;
@@ -324,15 +330,15 @@ const Pulmoes: React.FC<{s: number; q: number}> = ({s, q}) => {
 				</group>
 			))}
 			{/* traqueia e brônquios */}
-			<Tubo pts={[[-0.4, 21, -2.4], [-0.4, 12, -2.4]]} raio={1.2} c="#cfe6ee" />
+			<Cano pts={[[-0.4, 21, -2.4], [-0.4, 12, -2.4]]} raio={1.2} c="#cfe6ee" />
 			{Array.from({length: 9}).map((_, i) => (
 				<Toro key={i} p={[-0.4, 12.4 + i, -2.4]} r={[Math.PI / 2, 0, 0]} raio={1.22} tubo={0.16} c="#ffffff" />
 			))}
 			{[1, -1].map((l) => (
 				<group key={l}>
-					<Tubo pts={[[-0.4, 12.4, -2.3], [l * 4, 9.4, -2.2], [l * 8.6, 7, -1.9], [l * 11.6, 3, -1.8], [l * 12.6, -4, -1.8]]} raio={0.5} c="#cfe6ee" />
+					<Cano pts={[[-0.4, 12.4, -2.3], [l * 4, 9.4, -2.2], [l * 8.6, 7, -1.9], [l * 11.6, 3, -1.8], [l * 12.6, -4, -1.8]]} raio={0.5} c="#cfe6ee" />
 					{[[8.8, 6.8, 9.4, 8.8], [10, 5.2, 13, 7], [11.4, 3.2, 14.6, 2], [12, 0, 14.6, -2], [11.8, 1.4, 9, -1.4], [12.4, -3, 9.4, -4.4]].map(([a, b, c, d], i) => (
-						<Tubo key={i} pts={[[l * a, b, -1.9], [l * (a + c) / 2, (b + d) / 2 + 0.2, -1.8], [l * c, d, -1.8]]} raio={0.26} c="#cfe6ee" />
+						<Cano key={i} pts={[[l * a, b, -1.9], [l * (a + c) / 2, (b + d) / 2 + 0.2, -1.8], [l * c, d, -1.8]]} raio={0.26} c="#cfe6ee" />
 					))}
 				</group>
 			))}
@@ -382,7 +388,7 @@ const Cabeca: React.FC<{s: number; q: number}> = ({s, q}) => {
 					[[0.6, 32.4], [2, 31.8], [2.8, 32.6], [4, 31.6], [5.4, 32], [5.8, 30.8]],
 					[[0.7, 30.6], [1.8, 29.8], [2.8, 30.6], [4, 29.6], [5, 30]],
 					[[0.8, 28.9], [2, 28.6], [3.2, 29], [4.4, 28.8]],
-				].map((g, i) => <Tubo key={l + '' + i} pts={g.map(([x, y]) => [x * l, y, -1.25] as V3)} raio={0.42} c={i % 2 ? '#ffa9bd' : '#ffc0cd'} />),
+				].map((g, i) => <Cano key={l + '' + i} pts={g.map(([x, y]) => [x * l, y, -1.25] as V3)} raio={0.42} c={i % 2 ? '#ffa9bd' : '#ffc0cd'} />),
 			)}
 			{/* ligações entre os neurônios, com impulsos */}
 			{NEURONIOS.map((n, i) => {
@@ -390,7 +396,7 @@ const Cabeca: React.FC<{s: number; q: number}> = ({s, q}) => {
 				const pts: V3[] = [[n[0], n[1], 0.1], [(n[0] + m[0]) / 2 + 0.3, (n[1] + m[1]) / 2 + 0.3, 0], [m[0], m[1], 0.1]];
 				return (
 					<group key={i}>
-						<Tubo pts={pts} raio={0.09} c="#8e5bb8" />
+						<Cano pts={pts} raio={0.09} c="#8e5bb8" />
 						{s > T.cerebro - 1.5 ? <Fluxo pts={pts} n={2} q={q + i * 9} vel={0.02} raio={0.14} c="#fff3a0" brilho={1.2} /> : null}
 					</group>
 				);
@@ -400,8 +406,8 @@ const Cabeca: React.FC<{s: number; q: number}> = ({s, q}) => {
 			))}
 			{/* oxigênio saindo de você, célula por célula */}
 			{NEURONIOS.map((n, i) => {
-				const u = suave(rampa(s, soltou(i), soltou(i) + 0.45));
-				if (u <= 0 || u >= 1) return null;
+				const u = 0.42 + 0.58 * suave(rampa(s, soltou(i), soltou(i) + 0.45));
+				if (u <= 0.42 || u >= 1) return null;
 				return <Esf key={i} p={[NO_CEREBRO[0] + (n[0] - NO_CEREBRO[0]) * u, NO_CEREBRO[1] + (n[1] - NO_CEREBRO[1]) * u, 2.4 - u]} raio={0.3} c="#7be8ff" brilho={1} />;
 			})}
 			{/* rosto do boneco: os olhos leem a frase */}
@@ -411,10 +417,10 @@ const Cabeca: React.FC<{s: number; q: number}> = ({s, q}) => {
 					<Esf p={[olhar, -0.05, 0.62]} raio={0.72} escala={[1, 1, 0.45]} c="#3a7fb8" />
 					<Esf p={[olhar, -0.05, 0.88]} raio={0.36} escala={[1, 1, 0.4]} c="#141a26" />
 					<Esf p={[olhar - 0.2, 0.2, 1.02]} raio={0.13} c="#ffffff" brilho={1} />
-					<Tubo pts={[[-1.4, 1.6, 0.3], [0, 2.05, 0.4], [1.4, 1.6, 0.3]]} raio={0.24} c="#5a2f22" />
+					<Cano pts={[[-1.4, 1.6, 0.3], [0, 2.05, 0.4], [1.4, 1.6, 0.3]]} raio={0.24} c="#5a2f22" />
 				</group>
 			))}
-			<Tubo pts={[[-2.6, 20.6, -1.6], [-1, 19.9, -1.4], [1, 19.9, -1.4], [2.6, 20.6, -1.6]]} raio={0.32} c="#ff8f86" />
+			<Cano pts={[[-2.6, 20.6, -1.6], [-1, 19.9, -1.4], [1, 19.9, -1.4], [2.6, 20.6, -1.6]]} raio={0.32} c="#ff8f86" />
 		</group>
 	);
 };
@@ -475,7 +481,7 @@ const Baco: React.FC<{s: number; q: number}> = ({s, q}) => {
 				})}
 				<Esf raio={1.12} escala={[1, 1, 0.7]} c="#a9f0d3" brilho={0.1} />
 				<Rosto p={[0, 0.1, 0.8]} e={0.95} humor="feliz" q={q + 40} />
-				<Tubo pts={[[-0.8, -0.5, 0.4], [-1.3 - pega * 0.3, -0.9, 0.9], [-1.5 - pega * 0.6, -1 - pega * 0.2, 1.2]]} raio={0.24} c="#8fe3c2" />
+				<Cano pts={[[-0.8, -0.5, 0.4], [-1.3 - pega * 0.3, -0.9, 0.9], [-1.5 - pega * 0.6, -1 - pega * 0.2, 1.2]]} raio={0.24} c="#8fe3c2" />
 			</group>
 			{lupa ? <Toro p={[10.2, -12.3, 2.6]} raio={1.75 + 0.12 * Math.sin(q * 0.3)} tubo={0.09} c="#ffd23f" brilho={1} /> : null}
 			{/* outros glóbulos velhos esperando */}
@@ -502,9 +508,9 @@ const Recheio: React.FC = React.memo(() => (
 		{/* braços */}
 		{[-1, 1].map((l) => (
 			<group key={l}>
-				<Tubo pts={[[l * 19.6, 6, -3.6], [l * 20.8, -6, -3.6], [l * 22, -16, -3.6], [l * 23, -25, -3.6]]} raio={0.8} c="#f6e8c9" />
-				<Tubo pts={[[l * 14, 10.6, -2.6], [l * 19, 7.4, -2.6], [l * 21.4, -5, -2.6], [l * 23.4, -24, -2.6]]} raio={0.36} c="#ff5a52" brilho={0.25} />
-				<Tubo pts={[[l * 13, 9.6, -2.6], [l * 18.4, 5.4, -2.6], [l * 20.2, -6, -2.6], [l * 22.2, -24, -2.6]]} raio={0.36} c="#6d83d6" brilho={0.25} />
+				<Cano pts={[[l * 19.6, 6, -3.6], [l * 20.8, -6, -3.6], [l * 22, -16, -3.6], [l * 23, -25, -3.6]]} raio={0.8} c="#f6e8c9" />
+				<Cano pts={[[l * 14, 10.6, -2.6], [l * 19, 7.4, -2.6], [l * 21.4, -5, -2.6], [l * 23.4, -24, -2.6]]} raio={0.36} c="#ff5a52" brilho={0.25} />
+				<Cano pts={[[l * 13, 9.6, -2.6], [l * 18.4, 5.4, -2.6], [l * 20.2, -6, -2.6], [l * 22.2, -24, -2.6]]} raio={0.36} c="#6d83d6" brilho={0.25} />
 			</group>
 		))}
 		{/* coluna e costelas */}
@@ -512,29 +518,31 @@ const Recheio: React.FC = React.memo(() => (
 			<Caixa key={i} p={[0, 18 - i * 1.75, -4.4]} t={[2.3, 1.25, 1.2]} c={i % 2 ? '#f0dfbd' : '#f8ebcf'} />
 		))}
 		{[-1, 1].map((l) =>
-			Array.from({length: 8}).map((_, i) => <Tubo key={l + '' + i} pts={[[l * 1, 11 - i * 2.4, -4.2], [l * 8, 11.6 - i * 2.5, -4], [l * (13.4 + Math.min(i, 2) * 1), 9 - i * 2.5, -3.8], [l * (14.6 + Math.min(i, 2) * 0.6), 7 - i * 2.4, -3.4]]} raio={0.42} c="#ecd9b4" />),
+			Array.from({length: 8}).map((_, i) => <Cano key={l + '' + i} pts={[[l * 1, 11 - i * 2.4, -4.2], [l * 8, 11.6 - i * 2.5, -4], [l * (13.4 + Math.min(i, 2) * 1), 9 - i * 2.5, -3.8], [l * (14.6 + Math.min(i, 2) * 0.6), 7 - i * 2.4, -3.4]]} raio={0.42} c="#ecd9b4" />),
 		)}
 		{/* bacia */}
 		{[-1, 1].map((l) => (
 			<Esf key={l} p={[l * 7.6, -25.6, -4.2]} raio={5} escala={[1.15, 0.75, 0.3]} r={[0, 0, l * 0.5]} c="#ecd9b4" />
 		))}
 		{/* fígado, estômago e intestino */}
+		<group position={[0, 0, -1.2]}>
 		<Placa pts={FIGADO} z={-2.6} esp={1} c="#a8402f" />
 		<Borda pts={FIGADO} raio={0.3} z={-1.5} c="#d0644c" />
 		<Placa pts={ESTOMAGO} z={-2.4} esp={1.1} c="#f08c72" />
 		<Borda pts={ESTOMAGO} raio={0.3} z={-1.2} c="#ffb79c" />
-		<Tubo pts={[[-9, -24, -2.4], [-9.6, -18.4, -2.4], [-4, -17.8, -2.3], [4, -18, -2.3], [9.8, -18.8, -2.4], [9.6, -24, -2.4], [6, -26.4, -2.4]]} raio={1.15} c="#e0787a" />
+		<Cano pts={[[-9, -24, -2.4], [-9.6, -18.4, -2.4], [-4, -17.8, -2.3], [4, -18, -2.3], [9.8, -18.8, -2.4], [9.6, -24, -2.4], [6, -26.4, -2.4]]} raio={1.15} c="#e0787a" />
 		{[0, 1, 2].map((i) => (
-			<Tubo key={i} pts={Array.from({length: 9}).map((_, k) => [-6.4 + k * 1.6, -20.6 - i * 2 + (k % 2 ? 0.7 : -0.5), -2.2 + (k % 2) * 0.3] as V3)} raio={0.8} c={i % 2 ? '#ff9d96' : '#ffb3a4'} />
+			<Cano key={i} pts={Array.from({length: 9}).map((_, k) => [-6.4 + k * 1.6, -20.6 - i * 2 + (k % 2 ? 0.7 : -0.5), -2.2 + (k % 2) * 0.3] as V3)} raio={0.8} c={i % 2 ? '#ff9d96' : '#ffb3a4'} />
 		))}
+		</group>
 		{/* perna direita da tela: osso fechado; vasos das duas pernas */}
-		<Tubo pts={[[9, -30, -3], [9, -56, -3]]} raio={1.7} c="#f6e8c9" />
+		<Cano pts={[[9, -30, -3], [9, -56, -3]]} raio={1.7} c="#f6e8c9" />
 		{[[7, -29.6], [11, -30], [7.6, -56], [10.6, -56]].map(([x, y]) => (
 			<Esf key={x + '' + y} p={[x, y, -3]} raio={2.1} c="#f6e8c9" />
 		))}
-		<Tubo pts={[[1.4, -14, -2.8], [1.6, -26, -1.6], [5, -33, -1.4], [6, -45, -1.4], [6.4, -58, -1.4]]} raio={0.5} c="#ff5a52" brilho={0.25} />
-		<Tubo pts={[[-1, -26, -1.6], [2.4, -30, -1.4], [4.4, -40, -1.4], [4.8, -58, -1.4]]} raio={0.5} c="#6d83d6" brilho={0.25} />
-		<Tubo pts={[[1.4, -14, -2.8], [0, -28, -1.4], [-4, -40, -1.6], [-4.6, -58, -1.6]]} raio={0.45} c="#ff5a52" brilho={0.25} />
+		<Cano pts={[[1.4, -14, -2.8], [1.6, -26, -1.6], [5, -33, -1.4], [6, -45, -1.4], [6.4, -58, -1.4]]} raio={0.5} c="#ff5a52" brilho={0.25} />
+		<Cano pts={[[-1, -26, -1.6], [2.4, -30, -1.4], [4.4, -40, -1.4], [4.8, -58, -1.4]]} raio={0.5} c="#6d83d6" brilho={0.25} />
+		<Cano pts={[[1.4, -14, -2.8], [0, -28, -1.4], [-4, -40, -1.6], [-4.6, -58, -1.6]]} raio={0.45} c="#ff5a52" brilho={0.25} />
 		{/* base da maquete */}
 		<Cil p={[0, -64, -4]} raio={27} topo={25} alt={2.6} lados={40} c="#e9c79a" />
 		<Cil p={[0, -66, -4]} raio={29} alt={1.6} lados={40} c="#a5643f" />
@@ -623,8 +631,8 @@ const mundo: Mundo = {
 		[T.dispara + 0.2, [0.4, 2.6, Z]],
 		[T.aorta + 0.2, [-0.7, 8, Z]],
 		[T.onde - 0.4, [1.4, 15, Z]],
-		[T.cerebro, [0.9, 23.4, Z]],
-		[T.cerebro + 0.9, NO_CEREBRO],
+		[T.cerebro - 0.2, [0.9, 23.4, Z]],
+		[T.cerebro + 0.7, NO_CEREBRO],
 		[T.vazio + 0.1, NO_CEREBRO],
 		[T.vazio + 0.9, [-6.4, 29, Z]],
 		[T.veias, [-6.2, 23.4, Z]],
@@ -646,8 +654,8 @@ const mundo: Mundo = {
 		[T.baco + 0.1, [8.4, -10.4, Z]],
 		[T.baco + 0.5, [10.2, -12.3, Z]],
 		[T.desde, [10.2, -12.3, Z]],
-		[T.desde + 1.6, [0, -4, 14]],
-		[T.fim, [0, -4, 14]],
+		[T.desde + 1.6, [0, 1, 14]],
+		[T.fim, [0, 1, 14]],
 	],
 	escala: [
 		[0, 1.25],
@@ -718,8 +726,9 @@ const mundo: Mundo = {
 		[T.cai + 0.6, [1.5, -3, 15], [0.4, 0.8, 0], 44, 'g'],
 		[T.sugado + 0.7, [2, -3.5, 16], [0.6, 1.2, 0], 46, 'g'],
 		// coração
-		[T.coracao + 0.6, [-1.6, 1.4, 21], [-0.6, 0, 0], 42],
-		[T.empurrao, [0.8, 0.6, 19], [-0.4, 0, 0], 42],
+		[T.coracao, [-3.4, 1.4, 20], [-3, 0.4, 0], 42],
+		[T.coracao + 0.8, [-1.6, 0.6, 21], [-1.2, -0.6, 0], 42],
+		[T.empurrao, [0.6, -0.6, 19], [-0.8, -1.4, 0], 42],
 		[T.parar, [-2, 0.5, 16], [0.6, -0.6, 0], 44, 'g'],
 		// pulmão
 		[T.la + 0.2, [10.4, 3, 16], [11.8, 1.6, 0], 42],
@@ -727,12 +736,14 @@ const mundo: Mundo = {
 		[T.vivo, [11.2, 0.2, 12], [12, 0, 0], 42],
 		[T.volta1 - 0.3, [1.5, 1.8, 16], [-0.6, 0, 0], 42, 'g'],
 		// coração de novo
-		[T.volta1 + 1.1, [2.4, 1, 19], [1, 0, 0], 42],
-		[T.esquerdo, [0.6, -1.4, 15], [1.8, -1.4, 0], 42],
+		[T.volta1 + 0.4, [4.6, 1, 18], [3.6, 0.6, 0], 42],
+		[T.volta1 + 1.3, [2.6, 0.4, 19], [1.4, -0.6, 0], 42],
+		[T.esquerdo, [0.6, -2.4, 16], [1.8, -2.6, 0], 42],
 		// aorta
 		[T.dispara + 0.6, [-1.5, -4, 15], [0.2, 0.8, 0], 45, 'g'],
 		[T.onde - 0.4, [1.8, -3, 16], [0, 1, 0], 44, 'g'],
 		// cérebro
+		[T.cerebro - 0.1, [1, 0.5, 18], [0, 1, 0], 43, 'g'],
 		[T.cerebro + 1, [1.4, 31.4, 20], [0, 30.6, 0], 42],
 		[T.lendo + 0.5, [-1.6, 30, 24], [0, 29.4, 0], 42],
 		[T.entrega + 0.8, [-1, 32.4, 18], [0, 31, 0], 42],
@@ -742,28 +753,29 @@ const mundo: Mundo = {
 		[T.subindo, [-1.8, 3, 17], [0.6, -1.2, 0], 44, 'g'],
 		[T.subindo + 1.3, [1.6, 2, 16], [0.6, 0, 0], 44, 'g'],
 		// outra volta
-		[T.uma, [-1.6, 1.4, 21], [0, 0, 0], 42],
-		[T.cento, [1.8, 0.4, 22.5], [0, 0.2, 0], 42],
+		[T.novo + 0.9, [-3.6, 1.4, 20], [-3.2, 0.4, 0], 42],
+		[T.uma + 0.6, [-1.2, 0, 21.5], [-0.4, -1.2, 0], 42],
+		[T.cento, [1.8, 0.4, 22.5], [0.2, 0, 0], 42],
 		[T.velho + 0.7, [1, -1, 17], [0, -0.4, 0], 43, 'g'],
 		// baço
 		[T.baco + 0.6, [10.2, -10.4, 17], [11.2, -12.2, 0], 42],
 		[T.desmonta + 0.3, [12.4, -11.6, 14.5], [11, -12.2, 0], 42],
 		[T.construir + 0.4, [10, -11.2, 13], [10.8, -12.3, 0], 42],
 		// o corpo inteiro
-		[T.desde + 1.8, [6, -4, 98], [0, -4, 0], 44],
-		[T.deu + 0.6, [-6, -4, 122], [0, -6, 0], 44],
-		[T.sentiu + 0.4, [2, 4, 80], [0, 3, 0], 42],
-		[T.fim, [-3, 4, 66], [0, 3, 0], 42],
+		[T.desde + 1.8, [8, 6, 120], [0, 4, 0], 44],
+		[T.deu + 0.6, [-8, 6, 140], [0, 5.6, 0], 44],
+		[T.sentiu + 0.4, [3, 4, 84], [0, 1.6, 0], 42],
+		[T.fim, [-3, 4, 70], [0, 1.4, 0], 42],
 	],
 	pilulas: [
-		{texto: 'VOCÊ', de: 0.2, ate: 2.4, ponto: 'voce', cor: '#ff2a2a'},
+		{texto: 'VOCÊ', de: -1, ate: 2.4, ponto: 'voce', cor: '#ff2a2a'},
 		{texto: 'VOCÊ NASCE AQUI', de: T.nasce + 0.8, ate: T.ali - 0.1, ponto: 'voce', cor: '#ff2a2a'},
 		{texto: '2 MILHÕES POR SEGUNDO', de: T.milhoes, ate: T.cai, ponto: [-9, -35.2, 1], cor: '#e33a48'},
-		{texto: 'LADO DIREITO', de: T.coracao + 0.5, ate: T.empurrao + 0.3, ponto: [-2.6, 4.7, 1], cor: '#6d83d6'},
+		{texto: 'LADO DIREITO', de: T.coracao + 0.5, ate: T.empurrao + 0.3, ponto: [-2.7, 3.6, 1], cor: '#6d83d6'},
 		{texto: 'ALVÉOLO', de: T.la + 0.3, ate: T.oxi - 0.1, ponto: [9.8, 2.5, 0.2], cor: '#ff9fae'},
 		{texto: 'OXIGÊNIO', de: T.oxi, ate: T.vivo - 0.1, ponto: 'voce', cor: '#7be8ff'},
 		{texto: 'LADO ESQUERDO', de: T.tranco, ate: T.dispara, ponto: [2.4, 1.2, 1], cor: '#ff5a52'},
-		{texto: 'NEURÔNIO', de: T.entrega, ate: T.vazio, ponto: [0.2, 35.8, 0.4], cor: '#ffd84a'},
+		{texto: 'NEURÔNIO', de: T.entrega, ate: T.vazio, ponto: [2.7, 33.9, 0.4], cor: '#ffd84a'},
 		{texto: 'SEM OXIGÊNIO', de: T.vazio + 0.2, ate: T.veias + 0.8, ponto: 'voce', cor: '#8c1c46'},
 		{texto: '120 DIAS', de: T.cento, ate: T.velho, ponto: 'voce', cor: '#ffd23f'},
 		{texto: 'VELHO DEMAIS', de: T.velho + 0.4, ate: T.baco, ponto: 'voce', cor: '#b0786c'},
@@ -772,7 +784,7 @@ const mundo: Mundo = {
 		{texto: 'O PRÓXIMO', de: T.construir + 0.5, ate: T.desde, ponto: 'voce', cor: '#ff2a2a'},
 	],
 	titulos: [
-		{texto: 'VOCÊ É UMA\nGOTA DE SANGUE', de: 0, ate: 4},
+		{texto: 'VOCÊ É UMA\nGOTA DE SANGUE', de: -1, ate: 4},
 		{texto: 'MEDULA\nDO OSSO', de: T.nasce + 0.5, ate: T.cai},
 		{texto: 'CORAÇÃO', de: T.sugado + 0.4, ate: T.empurrao + 0.6},
 		{texto: 'PULMÕES', de: T.parar, ate: T.carregado},
