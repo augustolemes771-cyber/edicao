@@ -302,7 +302,7 @@ def fase(clipe, perto, stretch=134.8 / 135):
 def montar():
     st = 134.8 / 135
     ST = 135 / 132.98          # as três músicas do DJ estão a 132,98 BPM
-    fontes = {'festa': ('IMG_1959', 28.6), 'virada': ('IMG_1940', 4.6), 'galera': ('IMG_1955', 18.0), 'respiro': ('IMG_1959', 6.0)}
+    fontes = {'festa': ('IMG_1959', 28.6), 'virada': ('IMG_1940', 4.6), 'galera': ('IMG_1955', 18.0), 'respiro': ('IMG_1959', 7.4), 'festa0': ('IMG_1959', 7.4)}
     ini = {k: fase(c, t) for k, (c, t) in fontes.items()}
     musica = np.zeros((N + 2 * SR, 2)); sfx = np.zeros((N + 3 * SR, 2))
 
@@ -327,8 +327,8 @@ def montar():
     x = variavel(x, 'lp', 3500, 18000, curva=1.0) * db(env)[:, None]
     put(musica, 0, fade(x, SR // 8, SR // 5))
     # o som original da festa entra bem baixinho por baixo da música, vai crescendo e sobe de vez na virada (batida 32)
-    x = bloco('festa', 0, 32, -17)
-    sobe = np.interp(np.arange(len(x)) / SR / T, [0, 8, 16, 24, 30, 32], [-22, -18, -14, -10, -5, -2])
+    x = bloco('festa0', 0, 32, -17)
+    sobe = np.interp(np.arange(len(x)) / SR / T, [0, 8, 16, 24, 30, 32], [-22, -15, -10, -6, -2, 0])
     put(musica, 0, fade(x * db(sobe)[:, None], SR // 2, 960))
     for b, g in [(0, .5), (8, .7), (16, .45), (20, .5)]:
         put(sfx, b, impacto(g))
