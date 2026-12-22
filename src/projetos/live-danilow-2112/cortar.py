@@ -66,5 +66,5 @@ for t in trechos:
     destino = SAIDA / f"trecho {t['n']:03d} ({m:02d}m{s:02d}s).mp4"
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(t['de']), '-i', str(VIDEO), '-t', str(round(t['ate'] - t['de'], 3)),
                     '-c:v', 'h264_nvenc', '-preset', 'p5', '-rc', 'vbr', '-cq', '23', '-b:v', '0', '-pix_fmt', 'yuv420p',
-                    '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11', '-ar', '48000', '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', str(destino)], check=True)
+                    '-af', 'volume=30dB,loudnorm=I=-16:TP=-1.5:LRA=11', '-ar', '48000', '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', str(destino)], check=True)
 print('pronto em', SAIDA)
