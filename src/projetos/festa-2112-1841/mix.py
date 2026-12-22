@@ -355,10 +355,11 @@ def montar():
     put(sfx, 95, whoosh(1.0) * .5)
     # respiro: a festa abafada, antes da última virada
     x = variavel(bloco('respiro', 96, 104, -18), 'lp', 3000, 700, curva=.8)
+    x *= np.interp(np.arange(len(x)) / SR / T, [0, 3, 4, 5.5, 8], [1, 1, .45, .6, .8])[:, None]
     x[s(7.5):] = 0
     put(musica, 96, fade(x))
-    put(sfx, 100, riser(3.5, 300, 7000) * .45)
-    put(sfx, 102, rufo(102, [(102, .25), (103, .125)], 103.5) * .45)
+    put(sfx, 100, riser(3.5, 300, 7000) * .18)
+    put(sfx, 102, rufo(102, [(102, .25), (103, .125)], 103.5) * .2)
     # virada final: som da filmagem
     put(musica, 104, fade(bloco('festa', 104, 112, -13.5), 96, 1200))
     put(sfx, 104, impacto(1.15, com_palma=True)); put(sfx, 104, sub_drop() * .55)

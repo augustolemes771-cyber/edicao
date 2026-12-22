@@ -239,6 +239,19 @@ def clones(a, b, u, alfa_b):
         out = mistura(out, pessoa, al.astype(np.float32) / 255 * op)
     return out
 
+def feixe(a, b, u):
+    """Um feixe de luz varre a tela na diagonal e deixa a cena seguinte por onde passou."""
+    h, w = 480, 270
+    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+    d = (xx + 0.45 * yy) / (w + 0.45 * h)                     # 0 (canto de cima) a 1 (canto de baixo)
+    frente = -0.2 + 1.4 * suave(u)
+    m = np.clip((frente - d) / 0.12 + 0.5, 0, 1)
+    out = mistura(zoom(a, 1 + 0.07 * suave(u), 0.5, 0.45), zoom(b, 1.07 - 0.07 * suave(u), 0.5, 0.45), m)
+    luz = np.exp(-((d - frente) / 0.07) ** 2) * np.sin(np.pi * np.clip(u, 0, 1))
+    H, W = out.shape[:2]
+    g = cv2.resize((luz * 255).astype(np.uint8), (W, H), interpolation=cv2.INTER_LINEAR)
+    return cv2.add(out, cv2.merge([g, (g * 0.8).astype(np.uint8), (g * 0.86).astype(np.uint8)]))
+
 RECORTE_DE_QUEM_ENTRA = {'dj_chega', 'clones'}
 RECORTE_DE_QUEM_SAI = {'dj_fica', 'rastro', 'silhueta', 'pb'}
 
@@ -246,6 +259,6 @@ RECORTE_DE_QUEM_SAI = {'dj_fica', 'rastro', 'silhueta', 'pb'}
 ESPECIAIS = {
     1: ('iris', 9, (0.50, 0.80, 0.30)), 5: ('janela', 12, ()),
     3: ('fumaca', 7, ()), 8: ('fumaca', 7, ()), 40: ('fumaca', 4, ()), 49: ('fumaca', 8, ()),
-    6: ('dj_chega', 8, ()), 27: ('rastro', 6, ()), 38: ('silhueta', 7, ()), 46: ('pb', 7, ()), 64: ('clones', 8, ()),
+    6: ('dj_chega', 8, ()), 27: ('rastro', 6, ()), 38: ('silhueta', 7, ()), 46: ('pb', 7, ()), 51: ('feixe', 8, ()), 64: ('clones', 8, ()),
 }
-FUNCOES = {'rastro': rastro, 'silhueta': silhueta, 'pb': pb, 'clones': clones, 'janela': janela, 'mesa': mesa, 'iris': iris, 'fumaca': fumaca, 'dj_chega': dj_chega, 'dj_fica': dj_fica}
+FUNCOES = {'feixe': feixe, 'rastro': rastro, 'silhueta': silhueta, 'pb': pb, 'clones': clones, 'janela': janela, 'mesa': mesa, 'iris': iris, 'fumaca': fumaca, 'dj_chega': dj_chega, 'dj_fica': dj_fica}
