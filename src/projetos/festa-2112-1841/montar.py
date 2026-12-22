@@ -78,7 +78,7 @@ PLANO = [
     s(2, '1950', 23.0, 0.7, 'escuro'),
     s(2, '1948', 13.4, 1.0, 'estourado'),
     s(2, '1954', 4.9, 0.8, 'estourado', 0.55, 0.2),
-    split(4, ('1945', 31.0), ('1943', 14.2), ('1948', 14.4)),
+    split(4, ('1960', 25.4), ('1943', 14.2), ('1957', 22.0)),
     s(4, '1939', 28.2, (0.6, 1.5), 'drop', 0.4, 0.4),
     s(2, '1959', 31.0, 0.6, 'escuro', 0.6, 0.4),
     s(2, '1959', 34.0, 0.7, 'escuro', 0.4, 0.45),
@@ -143,6 +143,10 @@ def ler(clipe, ini, n, vel, cor, w, h, antes=0, depois=0):
         yield np.frombuffer(buf, np.uint8).reshape(h, w, 3)
     p.stdout.close(); p.kill(); p.wait()
 
+# preto e branco de contraste forte (vídeo de referência): preto fechado, luzes estourando
+PB = np.clip(((np.arange(256) / 255.0) ** 1.12 - 0.5) * 1.45 + 0.49, 0, 1)
+PB = (PB * 255).astype(np.uint8)
+
 def planos(c, n, antes=0, depois=0):
     if 'split' not in c:
         yield from ler(c['clipe'], c['ini'], n, c['vel'], c['cor'], W, H, antes, depois)
@@ -151,6 +155,8 @@ def planos(c, n, antes=0, depois=0):
     fontes = [ler(cl, ini, n, 0.7, 'escuro', W, h, antes, depois) for cl, ini in c['split']]
     for trio in zip(*fontes):
         f = np.vstack(trio)
+        for y0, y1 in ((0, h), (2 * h, H)):          # faixas de cima e de baixo em preto e branco; a do meio segue colorida
+            f[y0:y1] = cv2.cvtColor(cv2.LUT(cv2.cvtColor(f[y0:y1], cv2.COLOR_BGR2GRAY), PB), cv2.COLOR_GRAY2BGR)
         f[h - 6:h + 6] = 0; f[2 * h - 6:2 * h + 6] = 0
         yield f
 
