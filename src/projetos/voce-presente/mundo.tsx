@@ -229,9 +229,8 @@ const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => {
 			})}
 			{/* 28: portal de leitura */}
 			<group position={[30, 0, 0]}>
-				{[-1.7, 1.7].map((z) => (
-					<Caixa key={z} p={[0, 2.8, z - 0.1]} t={[0.5, 5.6, 0.4]} c="#2b3650" />
-				))}
+				<Caixa p={[0, 2.8, -1.8]} t={[0.5, 5.6, 0.4]} c="#2b3650" />
+				<Caixa p={[0, 2.8, 1.6]} t={[0.18, 5.6, 0.18]} c="#8fa0c8" op={0.45} />
 				<Caixa p={[0, 5.7, 0]} t={[0.9, 0.5, 3.8]} c="#2b3650" />
 				{s > T.portal - 0.3 && s < T.braco ? (
 					<>
