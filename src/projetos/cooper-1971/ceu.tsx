@@ -37,7 +37,7 @@ export const Ceu: React.FC<{s: number; q: number; pulo: number; escada: number; 
 			{desce > 0 && u < 7 && (
 				<group>
 					<Boneco pos={p} rot={[lerp(0, 1.15, k), Math.sin(u) * 0.5 * cai, lerp(0, Math.sin(u * 1.6) * 0.3, cai)]} terno="#2a3040" oculos mochila saco luz={0.35} pose={u > 0 ? mist(PRONTO, VOANDO, k) : desce < 1 ? mist({pE: -0.4 * Math.sin(q * 7), pD: 0.4 * Math.sin(q * 7), bE: [0, 0, -0.5], bD: [0, 0, 0.5]}, PRONTO, eio(desce)) : PRONTO} />
-					<pointLight position={[p[0] + 1.6, p[1] + 2.2, p[2] + 2.4]} intensity={14} distance={9} color="#cfe0ff" />
+					<pointLight position={[p[0] + 1.6, p[1] + 2.2, p[2] + 2.4]} intensity={u > 0 ? lerp(24, 5, L(u * 2)) : 24} distance={9} color="#cfe0ff" />
 				</group>
 			)}
 			{notas && <NotasVoando u={u - 0.25} n={90} de={[p[0], p[1] + 1, p[2]]} vento={[0.2, 1.7, 1.2]} abre={3.4} tam={0.36} />}
@@ -49,8 +49,8 @@ export const Ceu: React.FC<{s: number; q: number; pulo: number; escada: number; 
 			{rio > 0 && (
 				<group position={[0, RIO_Y, 20]}>
 					<mesh rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={[210, 420]} /><meshBasicMaterial map={texRio()} fog={false} transparent opacity={rio} /></mesh>
-					<Brilho pos={[2, 3, -2]} tam={lerp(20, 74, rio) * (1 + 0.12 * Math.sin(s * 9))} cor={VERDE} op={rio} />
-					<Brilho pos={[2, 4, -2]} tam={16 * rio} cor="#e8fff2" op={rio} />
+					<Brilho pos={[2, 44, -2]} tam={lerp(20, 74, rio) * (1 + 0.12 * Math.sin(s * 9))} cor={VERDE} op={rio} />
+					<Brilho pos={[2, 46, -2]} tam={16 * rio} cor="#e8fff2" op={rio} />
 				</group>
 			)}
 		</group>

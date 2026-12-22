@@ -17,6 +17,7 @@ import {Arquivo, Floresta, MENINO, XE, XF} from './rio';
 const FOG_C = '#0a1024', FOG_T = '#0b1226', FOG_K = '#120c14', FOG_F = '#0c1830', FOG_D = '#4a2f58', FOG_E = '#0b0e1a';
 const x = (v: V3, o: number): V3 => [v[0] + o, v[1], v[2]];
 const PULO1 = 0.62;
+const Q0: V3 = [4.4, -4.5, 20.6], A0: V3 = [0, -1.7, 13]; // quadro de abertura e de encerramento
 
 const trechos = (T: D): Trecho[] => {
 	const h = (u: number, d: V3): V3 => { const p = salto(u); return [p[0] + d[0], p[1] + d[1], p[2] + d[2]]; };
@@ -24,8 +25,8 @@ const trechos = (T: D): Trecho[] => {
 	return [
 		// 0 · gancho: ele salta da escada, a câmera mergulha atrás dele até o brilho verde no rio
 		{de: 0, fog: FOG_C, dens: [[0, 0.004]], treme: 0.012, ks: [
-			{t: 0, p: [6.2, -5.4, 25], a: [0, -1.6, 12.6], f: 54},
-			{t: 0.7, p: [5.6, -5.2, 24], a: [0, -2.2, 13], f: 54},
+			{t: 0, p: Q0, a: A0, f: 54},
+			{t: 0.7, p: [4.6, -4.7, 21], a: [0, -2.2, 13.4], f: 54},
 			{t: 1.5, p: h(0.88, [4.6, 1.2, 9]), a: h(0.88, [0, 1.5, -1]), f: 56},
 			{t: 3.1, p: h(2.48, [2.6, 5, 7]), a: h(2.48, [0, 0, 0]), f: 54},
 			{t: 4.8, p: h(4.18, [0.6, 9, 4.5]), a: h(4.18, [0, -3, 0]), f: 54},
@@ -34,11 +35,11 @@ const trechos = (T: D): Trecho[] => {
 		]},
 		// 1 · Portland: o homem de terno atravessa o pátio e sobe a escada
 		{de: T.nov, fog: FOG_T, dens: [[T.nov, 0.006]], ks: [
-			{t: T.nov, p: x([-1, 17, 34], XA), a: x([-3, 12, -40], XA), f: 58},
-			{t: T.nov + 1.1, p: x([1.5, 4.2, 17], XA), a: x([-3.5, 4.4, -8], XA), f: 56},
-			{t: T.compra, p: x([0.2, 1.9, 8.6], XA), a: x([-4, 2.3, -4], XA), f: 54},
-			{t: T.diz, p: x([-2.2, 1.7, 2.6], XA), a: x([-5.2, 2.4, -6], XA), f: 52},
-			{t: T.voo, p: x([-3.9, 2.8, -1.6], XA), a: x([-2.6, 3.5, -7.2], XA), f: 46},
+			{t: T.nov, p: x([2, 17, 34], XA), a: x([-2, 12, -40], XA), f: 58},
+			{t: T.nov + 1.1, p: x([2.2, 3.6, 17], XA), a: x([-2, 5.2, -8], XA), f: 56},
+			{t: T.compra, p: x([-0.4, 2, 9.4], XA), a: x([-2.6, 3, -4], XA), f: 54},
+			{t: T.diz, p: x([-4.6, 2, 4.6], XA), a: x([-2.6, 2.6, -5.4], XA), f: 54},
+			{t: T.voo, p: x([-4.1, 3.6, -1.6], XA), a: x([-0.6, 3.6, -7.2], XA), f: 48},
 		]},
 		// a bordo: o corredor, o bilhete, a maleta
 		{de: T.voo, fog: FOG_K, dens: [[T.voo, 0.012]], bloom: 0.45, amp: 0.4, ks: [
@@ -52,11 +53,11 @@ const trechos = (T: D): Trecho[] => {
 		// 2 · Seattle: o resgate empilha, sobe a bordo e os passageiros descem
 		{de: T.exige, fog: FOG_T, dens: [[T.exige, 0.006]], ks: [
 			{t: T.exige, p: x([0, 2.2, 12.6], XA), a: x([0, 1.1, 8.6], XA), f: 60},
-			{t: T.exige + 1.2, p: x([2.6, 3.6, 16.6], XA), a: x([0, 1.5, 8.8], XA), f: 54},
-			{t: T.seattle - 0.1, p: x([-1.6, 3.2, 18.2], XA), a: x([0, 1.9, 8], XA), f: 54},
-			{t: T.seattle + 0.8, p: x([-5.6, 3.8, 11.5], XA), a: x([-3.6, 3.6, -8], XA), f: 56},
-			{t: T.solta, p: x([-8.2, 2.8, 6.5], XA), a: x([-4.5, 2.4, -6], XA), f: 54},
-			{t: T.oav, p: x([-5.8, 3.4, 9.5], XA), a: x([-5.4, 3, -8], XA), f: 54},
+			{t: T.exige + 1.2, p: x([2.4, 3.8, 17.6], XA), a: x([0, 2, 8.8], XA), f: 54},
+			{t: T.seattle - 0.1, p: x([-1.4, 3.4, 20.4], XA), a: x([0, 2.4, 8], XA), f: 54},
+			{t: T.seattle + 0.8, p: x([-5.4, 3.8, 11.5], XA), a: x([-2, 4.2, -8], XA), f: 56},
+			{t: T.solta, p: x([-6.6, 2.6, 8], XA), a: x([-2, 3.4, -6], XA), f: 54},
+			{t: T.oav, p: x([-7.6, 3, 9], XA), a: x([-2.6, 3.2, -6], XA), f: 54},
 		]},
 		// 3 · decolagem
 		{de: T.oav, fog: FOG_T, dens: [[T.oav, 0.0035]], treme: 0.02, ks: [
@@ -66,14 +67,14 @@ const trechos = (T: D): Trecho[] => {
 		]},
 		// o voo na tempestade, a escada e o salto
 		{de: T.noite - 0.1, fog: FOG_C, dens: [[T.noite, 0.004]], treme: 0.012, ks: [
-			{t: T.noite - 0.1, p: [-34, 6, -42], a: [0, 1, -6], f: 50},
-			{t: T.chuva, p: [-27, 4, -22], a: [0, 1, -2], f: 50},
-			{t: T.tres, p: [-24, -3, 6], a: [0, 1, 3], f: 50},
-			{t: T.desce - 0.2, p: [-9, -5.2, 26], a: [0, -1, 11], f: 50},
+			{t: T.noite - 0.1, p: [-11, 7, -52], a: [0, 1.5, -10], f: 52},
+			{t: T.chuva, p: [-15, 3.5, -38], a: [0, 1, -8], f: 52},
+			{t: T.tres + 0.3, p: [-15, -7, -8], a: [0, -0.5, 4], f: 54},
+			{t: T.desce - 0.4, p: [-9, -6.6, 24], a: [0, -1, 11], f: 52},
 			{t: T.desce + 0.8, p: [-3.8, -3.8, 20.5], a: [0, -2.1, 12.4], f: 50},
 			{t: P2, p: [-3.2, -4, 19.8], a: [0, -2.6, 13.4], f: 50},
-			{t: P2 + 0.45, p: h(0.45, [-2.6, 2, 5.5]), a: h(0.45, [0, 0, 0]), f: 56},
-			{t: T.fbi - 0.1, p: [0.4, -30, 24], a: [0.4, -90, 19], f: 60},
+			{t: P2 + 0.4, p: h(0.4, [-2.6, 1.8, 4.6]), a: h(0.4, [0, 0.4, 0]), f: 56},
+			{t: T.fbi - 0.1, p: h(0.91, [-0.4, 6, 2.6]), a: h(0.91, [0, -2, 0]), f: 58},
 		]},
 		// 4 · a floresta em 1971 e o rio em 1980, no mesmo lugar
 		{de: T.fbi - 0.1, fog: FOG_F, dens: [[T.fbi, 0.008], [T.ate + 0.6, 0.008], [T.menino, 0.0045]], ks: [
@@ -82,31 +83,31 @@ const trechos = (T: D): Trecho[] => {
 			{t: T.nada, p: x([0.4, 6.4, 5], XF), a: x([0, 4, -26], XF), f: 54},
 			{t: T.ate, p: x([0, 8, -10], XF), a: x([0, 7, -60], XF), f: 54},
 			{t: T.oitenta - 0.5, p: x([0, 9, -40], XF), a: x([0.4, 6.5, -110], XF), f: 54},
-			{t: T.menino + 0.3, p: x([-0.6, 2.7, -60.6], XF), a: x([MENINO[0], 1.6, -68], XF), f: 50},
-			{t: T.mexe + 0.3, p: x([-0.3, 2.0, -62.6], XF), a: x([MENINO[0], 0.95, -66.4], XF), f: 48},
-			{t: T.acha, p: x([0.2, 1.85, -63.1], XF), a: x([MENINO[0], 0.95, -66.2], XF), f: 46},
-			{t: T.cinco + 1.1, p: x([1.1, 1.7, -63.5], XF), a: x([MENINO[0], 1.05, -66], XF), f: 42},
-			{t: T.resgate, p: x([0.8, 1.55, -64.2], XF), a: x([MENINO[0], 1.0, -65.8], XF), f: 40},
-			{t: T.ele, p: x([MENINO[0], 1.2, -64.85], XF), a: x([MENINO[0], 0.98, -65.6], XF), f: 34},
+			{t: T.menino + 0.3, p: x([-0.8, 2.9, -58.6], XF), a: x([MENINO[0], 1.5, -68], XF), f: 50},
+			{t: T.mexe + 0.3, p: x([-0.5, 2.3, -61.2], XF), a: x([MENINO[0], 1.15, -66.4], XF), f: 48},
+			{t: T.acha, p: x([0.2, 2.1, -62.2], XF), a: x([MENINO[0], 1.1, -66.2], XF), f: 46},
+			{t: T.cinco + 1.1, p: x([1.3, 1.9, -62.7], XF), a: x([MENINO[0], 1.15, -66], XF), f: 44},
+			{t: T.resgate, p: x([0.9, 1.7, -63.5], XF), a: x([MENINO[0], 1.1, -65.8], XF), f: 42},
+			{t: T.ele, p: x([MENINO[0], 1.15, -64.6], XF), a: x([MENINO[0], 0.85, -65.6], XF), f: 34},
 		]},
 		// 5 · o arquivo do caso
 		{de: T.ele, fog: FOG_E, dens: [[T.ele, 0.012]], amp: 0.6, ks: [
 			{t: T.ele, p: x([0, 2.7, 9], XE), a: x([0, 3, -9], XE), f: 60},
-			{t: T.sobreviveu + 0.5, p: x([-0.6, 2.9, -1.2], XE), a: x([0, 3.05, -9], XE), f: 54},
-			{t: T.em2016, p: x([0.7, 3, -3], XE), a: x([0, 3, -9], XE), f: 54},
-			{t: T.parou - 0.1, p: x([0.35, 3.6, -4.2], XE), a: x([0, 1.1, -6.6], XE), f: 52},
-			{t: T.nome - 0.1, p: x([-0.3, 3.3, -4.8], XE), a: x([0, 1.05, -6.5], XE), f: 52},
-			{t: T.db, p: x([0.1, 3.05, -5.3], XE), a: x([0, 1.05, -6.5], XE), f: 50},
-			{t: T.imprensa + 0.25, p: x([0, 2.9, -5.5], XE), a: x([0, 1.05, -6.42], XE), f: 48},
-			{t: T.cta, p: x([0, 1.62, -6.3], XE), a: x([0, 1.1, -6.4], XE), f: 46},
+			{t: T.sobreviveu + 0.5, p: x([-0.6, 2.7, -0.8], XE), a: x([0, 3.5, -9], XE), f: 56},
+			{t: T.em2016, p: x([0.6, 2.8, -2.4], XE), a: x([0, 3.6, -9], XE), f: 56},
+			{t: T.parou - 0.1, p: x([0.35, 3.9, -4.4], XE), a: x([0, 1.1, -6.8], XE), f: 52},
+			{t: T.nome - 0.1, p: x([-0.3, 4.3, -5], XE), a: x([0, 1.05, -6.75], XE), f: 50},
+			{t: T.db, p: x([0.1, 4.35, -5.4], XE), a: x([0, 1.05, -6.72], XE), f: 50},
+			{t: T.imprensa + 0.25, p: x([0, 3.9, -5.7], XE), a: x([0, 1.05, -6.6], XE), f: 48},
+			{t: T.cta, p: x([0, 2.05, -6.36], XE), a: x([0, 1.4, -6.44], XE), f: 46},
 		]},
 		// chamada para seguir: volta ao avião e para no quadro do começo (q conta a partir do fim)
 		{de: T.cta, fog: FOG_C, dens: [[T.cta, 0.004]], treme: 0.012, q: T.fim, ks: [
-			{t: T.cta, p: [30, 9, -44], a: [0, 1, -2], f: 50},
-			{t: T.cta + 1.6, p: [27, 3, -10], a: [0, 1, 0], f: 50},
-			{t: T.porque, p: [20, -3, 20], a: [0, 0, 6], f: 50},
-			{t: T.fim - 0.7, p: [7.4, -5.5, 26.4], a: [0, -1.4, 12.4], f: 54},
-			{t: T.fim, p: [6.2, -5.4, 25], a: [0, -1.6, 12.6], f: 54},
+			{t: T.cta, p: [11, 7, -52], a: [0, 3.5, -10], f: 52},
+			{t: T.cta + 1.3, p: [15, 3, -36], a: [0, 3.5, -8], f: 52},
+			{t: T.porque - 0.6, p: [14, -7, 0], a: [0, 1, 6], f: 54},
+			{t: T.fim - 0.7, p: [5.4, -4.9, 21.8], a: [0, -1.5, 12.8], f: 54},
+			{t: T.fim, p: Q0, a: A0, f: 54},
 		]},
 	];
 };
@@ -123,8 +124,8 @@ const Neon: React.FC<{s: number; de: number; ate: number; topo: number; tam: num
 	);
 };
 const Sub: React.FC<{children: React.ReactNode}> = ({children}) => <div style={{fontFamily: poppins, fontWeight: 800, fontSize: 46, letterSpacing: '0.16em', marginRight: '-0.16em', marginTop: 8}}>{children}</div>;
-const Capitulo: React.FC<{s: number; de: number; n: number; nome: string; cor: string}> = ({s, de, n, nome, cor}) => {
-	const ate = de + 1.75;
+const Capitulo: React.FC<{s: number; de: number; n: number; nome: string; cor: string; dura?: number}> = ({s, de, n, nome, cor, dura = 1.75}) => {
+	const ate = de + dura;
 	if (s < de || s > ate) return null;
 	const k = eo((s - de) / 0.4), sai = L((ate - s) / 0.2);
 	return (
@@ -140,7 +141,7 @@ const pt = (n: number) => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,
 const Gancho: React.FC<{op: number; bate: number}> = ({op, bate}) => (
 	<div style={{opacity: op}}>
 		<div style={{position: 'absolute', top: 225, width: '100%', textAlign: 'center', fontFamily: poppins, fontWeight: 800, fontSize: 56, letterSpacing: '0.08em', color: '#fff', textShadow: `0 0 24px ${VERDE}, 0 4px 18px #000`}}>ELE PULOU COM</div>
-		<div style={{position: 'absolute', top: 295, width: '100%', textAlign: 'center', fontFamily: anton, fontSize: 215, lineHeight: 1.12, color: '#f4fff8', transform: `scale(${1 + 0.06 * bate})`, textShadow: `0 0 14px ${VERDE}, 0 0 46px ${VERDE}, 0 0 100px #0c8f5a, 0 8px 30px rgba(0,0,0,.75)`}}>US$ 200 MIL</div>
+		<div style={{position: 'absolute', top: 295, width: '100%', textAlign: 'center', fontFamily: anton, fontSize: 196, lineHeight: 1.12, color: '#f4fff8', transform: `scale(${1 + 0.06 * bate})`, textShadow: `0 0 14px ${VERDE}, 0 0 46px ${VERDE}, 0 0 100px #0c8f5a, 0 8px 30px rgba(0,0,0,.75)`}}>US$ 200 MIL</div>
 	</div>
 );
 
@@ -154,7 +155,7 @@ const Textos: React.FC<{s: number; T: D}> = ({s, T}) => {
 			<Neon s={s} de={T.nunca} ate={T.final - 0.08} topo={270} tam={170} cor={RUBRO}>NUNCA MAIS<br />FOI VISTO</Neon>
 			<Neon s={s} de={T.oque} ate={T.nov - 0.1} topo={270} tam={160} cor={VERDE}>O QUE O RIO<br />DEVOLVEU?</Neon>
 			<Capitulo s={s} de={T.nov + 0.1} n={1} nome="O EMBARQUE" cor={AZUL} />
-			<Neon s={s} de={T.setenta - 0.1} ate={T.compra - 0.05} topo={425} tam={270} cor={AZUL}>1971</Neon>
+			<Neon s={s} de={T.setenta - 0.1} ate={T.compra - 0.05} topo={415} tam={220} cor={AZUL}>1971</Neon>
 			<Neon s={s} de={T.compra} ate={T.diz - 0.05} topo={250} tam={165} cor={AMBAR}>SÓ DE IDA</Neon>
 			<Neon s={s} de={T.dan - 0.1} ate={T.voo - 0.08} topo={250} tam={175} cor={AZUL}>DAN COOPER</Neon>
 			<Neon s={s} de={T.bilhete - 0.3} ate={T.bomba - 0.55} topo={260} tam={165} cor={AMBAR}>O BILHETE</Neon>
@@ -174,8 +175,8 @@ const Textos: React.FC<{s: number; T: D}> = ({s, T}) => {
 			<Neon s={s} de={T.oito - 0.05} ate={T.acha - 0.05} topo={260} tam={190} cor={AZUL}>8 ANOS</Neon>
 			<Neon s={s} de={T.cinco - 0.05} ate={T.notas - 0.05} topo={250} tam={225} cor={VERDE}>US$ {pt(chave(s, [[T.cinco, 0], [T.cinco + 1.1, 5800]]))}</Neon>
 			<Neon s={s} de={T.notas} ate={T.ele - 0.1} topo={250} tam={135} cor={VERDE}>ERAM DO RESGATE</Neon>
-			<Capitulo s={s} de={T.ele + 0.08} n={5} nome="O MISTÉRIO" cor={RUBRO} />
-			<Neon s={s} de={T.ninguem + 0.75} ate={T.em2016 - 0.05} topo={250} tam={140} cor={VERDE}>NINGUÉM SABE</Neon>
+			<Capitulo s={s} de={T.ele + 0.08} n={5} nome="O MISTÉRIO" cor={RUBRO} dura={1.15} />
+			<Neon s={s} de={T.ninguem + 0.02} ate={T.em2016 - 0.05} topo={250} tam={140} cor={VERDE}>NINGUÉM SABE</Neon>
 			<Neon s={s} de={T.em2016} ate={T.parou - 0.05} topo={250} tam={300} cor={AZUL}>2016</Neon>
 			<Neon s={s} de={T.parou + 0.1} ate={T.nome - 0.4} topo={250} tam={140} cor={RUBRO}>CASO SUSPENSO</Neon>
 			<Neon s={s} de={T.db - 0.05} ate={T.cta - 0.1} topo={250} tam={150} cor={RUBRO}>O NOME ERRADO</Neon>

@@ -9,7 +9,7 @@ export const XF = 3000, XE = 4000;
 const O = new THREE.Object3D();
 export const MENINO: V3 = [0.75, 0.36, -66];
 const terreno = (x: number, z: number) => {
-	const margem = L((-68.5 + Math.sin(x * 0.06) * 2 - z) / -7); // 0 no rio, 1 em terra
+	const margem = L((z + 68.6 - Math.sin(x * 0.06) * 2) / 2.4); // 0 no rio, 1 em terra
 	const colina = Math.sin(x * 0.045) * 2.4 + Math.cos(z * 0.06 + x * 0.02) * 2 + Math.pow(Math.abs(x) / 42, 2) * 5;
 	const longe = L((-104 - z) / 14);
 	return lerp(lerp(-1.6, 0.35, eio(margem)), Math.max(0.4, 2 + colina), eio((z + 58) / 16)) + longe * (6 + colina);
@@ -24,7 +24,7 @@ const VA = 'varying vec3 w; void main(){ vec4 p=modelMatrix*vec4(position,1.); w
 const FA = `uniform float t; uniform vec3 ceu; uniform vec3 luz; uniform vec3 fog; uniform float dens; uniform float verde; varying vec3 w;
 float h(vec2 p){ return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5); } float n(vec2 p){ vec2 i=floor(p),f=fract(p); f=f*f*(3.-2.*f); return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y); }
 void main(){ vec2 p=w.xz; float a=n(vec2(p.x*.35-t*.9,p.y*1.6+t*.12)), b=n(vec2(p.x*.9-t*1.6,p.y*4.2)); float r=a*.6+b*.4; float d=distance(cameraPosition,w);
- vec3 c=ceu*(.35+.5*r); float col=exp(-pow((p.x-3000.-1.)/(5.+max(0.,-p.y-68.)*.22),2.)); c+=luz*smoothstep(.56,.74,r)*(.25+1.5*col); c+=vec3(.1,1.,.5)*verde*smoothstep(.5,.75,r)*exp(-distance(p,vec2(3000.75,-68.))*.35);
+ vec3 c=ceu*(.35+.5*r); float col=exp(-pow((p.x-3000.-1.)/(5.+max(0.,-p.y-68.)*.22),2.)); c+=luz*smoothstep(.56,.74,r)*(.18+.42*col); c+=vec3(.1,1.,.5)*verde*smoothstep(.5,.75,r)*exp(-distance(p,vec2(3000.75,-68.))*.35);
  float f=1.-exp(-dens*dens*d*d); gl_FragColor=vec4(mix(c,fog,f),1.); }`;
 const Agua: React.FC<{s: number; fog: string; dens: number; dia: number; verde: number}> = ({s, fog, dens, dia, verde}) => {
 	const m = useMemo(() => new THREE.ShaderMaterial({vertexShader: VA, fragmentShader: FA, uniforms: {t: {value: 0}, ceu: {value: new THREE.Color()}, luz: {value: new THREE.Color()}, fog: {value: new THREE.Color()}, dens: {value: 0}, verde: {value: 0}}}), []);
@@ -39,7 +39,7 @@ const Farol: React.FC<{de: V3; para: V3; cor?: string; op?: number; abre?: numbe
 		<group>
 			<group position={de} quaternion={q}>{[1, 0.6].map((k) => <mesh key={k} position={[0, -c / 2, 0]}><coneGeometry args={[c * abre * k, c, 28, 1, true]} /><meshBasicMaterial color={cor} transparent opacity={op} blending={THREE.AdditiveBlending} depthWrite={false} side={THREE.DoubleSide} fog={false} /></mesh>)}</group>
 			<Brilho pos={de} tam={2.2} cor={cor} op={0.9} />
-			<Brilho pos={para} tam={c * abre * 3} cor={cor} op={op * 2.6} />
+			<Brilho pos={para} tam={c * abre * 3} cor={cor} op={op * 1.2} />
 		</group>
 	);
 };
@@ -69,7 +69,7 @@ export const Floresta: React.FC<{s: number; T: D; fog: string; dens: number}> = 
 	}, []);
 	const mata = useMemo(() => {
 		const l: V3[] = [];
-		for (let i = 0; i < 2600 && l.length < 1000; i++) { const x = (rnd(i, 91) - 0.5) * 170, z = 60 - rnd(i, 92) * 190; if ((z < -53 && z > -108) || (Math.abs(x) < 4.2 && z < 6 && z > -60)) continue; l.push([x, terreno(x, z) - 0.2, z]); }
+		for (let i = 0; i < 2600 && l.length < 1000; i++) { const x = (rnd(i, 91) - 0.5) * 170, z = 60 - rnd(i, 92) * 190; if ((z < -53 && z > -108) || (Math.abs(x) < 8.5 && z < 36 && z > -60)) continue; l.push([x, terreno(x, z) - 0.2, z]); }
 		const m = new THREE.InstancedMesh(pinheiro(), new THREE.MeshStandardMaterial({vertexColors: true, roughness: 0.9, side: THREE.DoubleSide}), l.length);
 		l.forEach((p, i) => { O.position.set(...p); O.rotation.set((rnd(i, 93) - 0.5) * 0.06, rnd(i, 94) * 6, 0); const e = 0.8 + rnd(i, 95) * 0.8; O.scale.set(e, e * (0.95 + rnd(i, 96) * 0.4), e); O.updateMatrix(); m.setMatrixAt(i, O.matrix); });
 		m.frustumCulled = false;
@@ -81,7 +81,7 @@ export const Floresta: React.FC<{s: number; T: D; fog: string; dens: number}> = 
 	const hel: V3 = [lerp(-15, 9, (s - T.fbi) / 3), 24 + Math.sin(s) * 0.6, lerp(4, -30, (s - T.fbi) / 3)];
 	return (
 		<group position={[XF, 0, 0]}>
-			<hemisphereLight args={[dia > 0.5 ? '#c0a0e8' : '#7e9ae0', '#1a2a2a', lerp(1.0, 1.25, dia)]} />
+			<hemisphereLight args={[dia > 0.5 ? '#c0a0e8' : '#7e9ae0', '#1a2a2a', lerp(2.3, 1.5, dia)]} />
 			<directionalLight position={[-30, 40, 30]} intensity={1.5} color="#a8c4ff" />
 			<directionalLight position={[8, 13, -140]} intensity={3.4 * dia} color="#ffa878" />
 			<mesh geometry={chao}><meshStandardMaterial vertexColors roughness={1} /></mesh>
@@ -93,8 +93,8 @@ export const Floresta: React.FC<{s: number; T: D; fog: string; dens: number}> = 
 			{busca > 0 && (
 				<group>
 					<Helicoptero s={s} pos={hel} rot={2.6} />
-					<Farol de={[hel[0], hel[1] - 1.3, hel[2]]} para={[hel[0] + Math.sin(s * 2) * 6, 2, hel[2] - 9 + Math.cos(s * 1.6) * 4]} op={0.13 * busca} abre={0.17} />
-					{Array.from({length: 9}).map((_, i) => { const x = [-3, 2.6, -1, 3.4, -3.6, 0.6, -2.2, 2.2, -0.6][i], z = -3 - i * 5.6 - (s - T.fbi) * 1.1, y = terreno(x, z), a = Math.PI + Math.sin(s * 1.7 + i * 2) * 0.7; return <group key={i}><Boneco pos={[x, y, z]} rot={[0, a, 0]} terno="#33486a" calca="#26324a" gravata={null} quepe="#33486a" pose={{...andarLento(s * 6 + i), bD: [-1.15, 0, 0.1], cD: -0.25}} luz={0.25} /><Farol de={[x + Math.sin(a) * 0.6, y + 1.2, z + Math.cos(a) * 0.6]} para={[x + Math.sin(a) * 9, y + 0.3, z + Math.cos(a) * 9]} op={0.1 * busca} abre={0.15} cor="#ffe9b8" /></group>; })}
+					<Farol de={[hel[0], hel[1] - 1.3, hel[2]]} para={[hel[0] + Math.sin(s * 2) * 6, 2, hel[2] - 9 + Math.cos(s * 1.6) * 4]} op={0.045 * busca} abre={0.17} />
+					{Array.from({length: 9}).map((_, i) => { const x = [-3, 2.6, -1, 3.4, -3.6, 0.6, -2.2, 2.2, -0.6][i], z = -3 - i * 5.6 - (s - T.fbi) * 1.1, y = terreno(x, z), a = Math.PI + Math.sin(s * 1.7 + i * 2) * 0.7; return <group key={i}><Boneco pos={[x, y, z]} rot={[0, a, 0]} terno="#33486a" calca="#26324a" gravata={null} quepe="#33486a" pose={{...andarLento(s * 6 + i), bD: [-1.15, 0, 0.1], cD: -0.25}} luz={0.25} /><Farol de={[x + Math.sin(a) * 0.6, y + 1.2, z + Math.cos(a) * 0.6]} para={[x + Math.sin(a) * 9, y + 0.3, z + Math.cos(a) * 9]} op={0.055 * busca} abre={0.15} cor="#ffe9b8" /></group>; })}
 				</group>
 			)}
 			{/* o menino na areia */}
@@ -173,9 +173,9 @@ export const Arquivo: React.FC<{s: number; T: D; luz: number}> = ({s, T, luz}) =
 	return (
 		<group position={[XE, treme, 0]}>
 			<hemisphereLight args={['#7f94d8', '#2a2028', 0.85]} />
-			<pointLight position={[0, 4.2, -4.4]} intensity={52 * apaga} distance={16} color="#ffe0ac" />
+			<pointLight position={[0, 4.2, -4.4]} intensity={17 * apaga} distance={16} color="#ffe0ac" />
 			<pointLight position={[0, 3.4, 2]} intensity={16} distance={12} color="#8fb0ff" />
-			<pointLight position={[1.25, 1.95, -7.5]} intensity={5 * apaga} distance={5} color={VERDE} />
+			<pointLight position={[1.25, 1.95, -7.5]} intensity={1.6 * apaga} distance={4} color={VERDE} />
 			<mesh rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={[24, 40]} /><Mt c="#2a3248" r={0.5} /></mesh>
 			<mesh position={[0, 3, -9.2]}><planeGeometry args={[24, 9]} /><Mt c="#34405e" /></mesh>
 			<mesh position={[0, 6.2, -2]} rotation={[Math.PI / 2, 0, 0]}><planeGeometry args={[24, 40]} /><Mt c="#1a2034" /></mesh>
@@ -197,7 +197,7 @@ export const Arquivo: React.FC<{s: number; T: D; luz: number}> = ({s, T, luz}) =
 					{(() => { const k = eo((s - T.ele - 0.1 - i * 0.05) / 0.5), x = 0 - p[0], y = 3.95 - p[1] - 0.34, c = Math.hypot(x, y); return k > 0 ? <mesh position={[p[0] + x * k / 2, p[1] + 0.34 + y * k / 2, -8.98]} rotation={[0, 0, Math.atan2(y, x)]}><boxGeometry args={[c * k, 0.018, 0.012]} /><meshBasicMaterial color={[1.9, 0.18, 0.32]} toneMapped={false} /></mesh> : null; })()}
 				</group>
 			))}
-			<Letreiro texto="?" tam={1.9} pos={[0, 3.05, -8.6]} rot={[0, Math.sin(s * 2) * 0.35, 0]} cor={VERDE} forca={1.5} prof={0.2} escala={eo((s - T.sobreviveu) / 0.35) * L((T.em2016 + 0.4 - s) / 0.3)} />
+			<Letreiro texto="?" tam={1.9} pos={[0, 3.05, -8.6]} rot={[0, Math.sin(s * 2) * 0.35, 0]} cor={VERDE} forca={0.95} prof={0.2} escala={eo((s - T.sobreviveu) / 0.35) * L((T.em2016 + 0.4 - s) / 0.3)} />
 			{/* mesa */}
 			<mesh position={[0, 1.0, -6.6]}><boxGeometry args={[4.4, 0.12, 2.5]} /><Mt c="#6a4228" r={0.45} /></mesh>
 			{[-1, 1].map((d) => <mesh key={d} position={[d * 1.7, 0.5, -6.6]}><boxGeometry args={[0.9, 1, 2.2]} /><Mt c="#553420" r={0.6} /></mesh>)}
@@ -221,7 +221,7 @@ export const Arquivo: React.FC<{s: number; T: D; luz: number}> = ({s, T, luz}) =
 						{s > T.erro && [0, 1].map((i) => <mesh key={i} position={[0, 0.17 - i * 0.0, 0.13]} rotation={[0, 0, i ? -0.13 : 0.13]}><boxGeometry args={[1.45 * eo((s - T.erro - i * 0.12) / 0.2), 0.028, 0.01]} /><meshBasicMaterial color={[0.6, 2.4, 1.4]} toneMapped={false} /></mesh>)}
 					</group>
 				)}
-				{foto > 0.01 && <mesh position={[lerp(-2.6, 0, foto), 0.1 + 0.3 * Math.sin(foto * Math.PI), lerp(1.4, 0.05, foto)]} rotation={[-Math.PI / 2, 0, lerp(1, 0.05, foto)]}><planeGeometry args={[1.2, 1.2]} /><meshBasicMaterial map={fotoCeu()} color={[1.1 + luz, 1.1 + luz, 1.15 + luz]} side={THREE.DoubleSide} /></mesh>}
+				{foto > 0.01 && <mesh position={[lerp(-2.6, 0, foto), 0.42 + 0.3 * Math.sin(foto * Math.PI), lerp(1.4, 0.05, foto)]} rotation={[-Math.PI / 2, 0, lerp(1, 0.05, foto)]}><planeGeometry args={[1.2, 1.2]} /><meshBasicMaterial map={fotoCeu()} color={[0.75 + luz * 0.6, 0.75 + luz * 0.6, 0.8 + luz * 0.7]} side={THREE.DoubleSide} /></mesh>}
 			</group>
 			<Particulas s={s} n={90} caixa={[[-3.5, 0.6, -8.6], [3.5, 4.8, 4]]} cor={AMBAR} tam={0.05} vel={[0.12, 0.08, 0]} op={0.6} />
 			<Brilho pos={[0, 5.9, -5]} tam={6} cor={AZUL} op={0.18} />

@@ -11,7 +11,7 @@ const CABELOS = ['#17120f', '#4a2c18', '#7a5a34', '#2a2020', '#8a8078'];
 const PELES = ['#c9956f', '#e0b08a', '#8a5a3e', '#d4a07a'];
 
 // avião parado em diagonal: a porta da frente fica virada para a câmera
-const POSA: V3 = [7.5, 3.45, -20], ROTA = Math.PI - 0.62;
+const POSA: V3 = [-7, 3.45, -20], ROTA = Math.PI + 0.62;
 const doAviao = (x: number, y: number, z: number): V3 => { const c = Math.cos(ROTA), n = Math.sin(ROTA); return [POSA[0] + x * c + z * n, POSA[1] + y, POSA[2] - x * n + z * c]; };
 // escada móvel encostada na porta dianteira
 const TOPO = doAviao(1.95, -0.85, -14.2), DIR = new THREE.Vector3(Math.cos(ROTA), 0, -Math.sin(ROTA));
@@ -38,7 +38,7 @@ const Patio: React.FC<{s: number; nome: string; cor: string; espelho?: boolean}>
 			<mesh position={[0, 10.4, 1.5]}><boxGeometry args={[136, 0.9, 17]} /><Mt c="#48557a" /></mesh>
 			{Array.from({length: 34}).map((_, i) => <mesh key={i} position={[(i - 16.5) * 3.7, 5.2, 6.1]}><planeGeometry args={[3.1, 6.2]} /><meshBasicMaterial color={rnd(i, 80) > 0.16 ? [1.15, 0.72, 0.3] : [0.15, 0.2, 0.34]} toneMapped={false} /></mesh>)}
 			{!espelho && Array.from({length: 26}).map((_, i) => <mesh key={i} position={[(i - 13) * 4.6 + rnd(i, 81) * 2, 3.1, 6.2]}><capsuleGeometry args={[0.32, 1.1, 4, 8]} /><meshBasicMaterial color="#1a1420" /></mesh>)}
-			<Letreiro texto={nome} tam={5} pos={[-2, 14.6, 7]} cor={cor} forca={1.7} prof={0.14} />
+			<Letreiro texto={nome} tam={5} pos={[-2, 13.2, 7]} cor={cor} forca={1.1} prof={0.14} />
 			<group position={[-17, 0, -4]}>
 				<mesh position={[0, 13, 0]}><cylinderGeometry args={[1.7, 2.4, 26, 14]} /><Mt c="#333f5e" /></mesh>
 				<mesh position={[0, 27.6, 0]}><cylinderGeometry args={[4.4, 3.1, 3.6, 14]} /><meshBasicMaterial color={[0.5, 1.15, 1.3]} toneMapped={false} /></mesh>
@@ -58,8 +58,8 @@ const Resgate: React.FC<{s: number; T: D}> = ({s, T}) => {
 		<group position={[0, 0, 9]}>
 			{ms.map((p, i) => { const k = L((s - (T.exige - 0.05 + (i / N) * 1.15)) / 0.3); return k > 0 ? <group key={i} position={[p[0], p[1] + Math.pow(1 - k, 2) * 9, p[2]]} rotation={[0, (rnd(i, 82) - 0.5) * 0.14, (1 - k) * 1.4]} scale={[0.93, 1.85, 1.06]}><Maco pos={[0, 0, 0]} /></group> : null; })}
 			<Brilho pos={[0, 1, -1.8]} tam={11} cor={VERDE} op={0.28 * L((s - T.exige) / 1)} />
-			{[-1.95, -0.65, 0.65, 1.95].map((x, i) => { const k = L((s - (T.quatro - 0.05 + i * 0.13)) / 0.26), q = Math.max(0, Math.sin(L((s - T.quatro - i * 0.13 - 0.2) / 0.3) * Math.PI)) * 0.12; return k > 0 ? <Paraquedas key={x} pos={[x, 0.62 + Math.pow(1 - k, 2) * 7 - q * 0.3, 2.7]} rot={[-0.16, (x > 0 ? -1 : 1) * 0.12, (1 - k) * 0.8]} esc={1.65} cor={i < 2 ? '#7c8050' : '#4d6a8c'} /> : null; })}
-			<spotLight position={[0, 11, 7]} angle={0.55} penumbra={0.6} intensity={340} distance={30} color="#eafff2" target-position={[XA, 0, 9]} />
+			{[-1.75, -0.58, 0.58, 1.75].map((x, i) => { const k = L((s - (T.quatro - 0.05 + i * 0.13)) / 0.26), q = Math.max(0, Math.sin(L((s - T.quatro - i * 0.13 - 0.2) / 0.3) * Math.PI)) * 0.12; return k > 0 ? <Paraquedas key={x} pos={[x, 0.62 + Math.pow(1 - k, 2) * 7 - q * 0.3, 2.7]} rot={[-0.16, (x > 0 ? -1 : 1) * 0.12, (1 - k) * 0.8]} esc={1.4} cor={i < 2 ? '#7c8050' : '#4d6a8c'} /> : null; })}
+			<spotLight position={[0, 11, 7]} angle={0.55} penumbra={0.6} intensity={210} distance={30} color="#eafff2" target-position={[XA, 0, 9]} />
 			<pointLight position={[0, 5, 6]} intensity={60} distance={16} color="#e8fff4" />
 		</group>
 	);
@@ -87,10 +87,10 @@ export const Aeroporto: React.FC<{s: number; T: D; seattle: boolean}> = ({s, T, 
 			{seattle && <Resgate s={s} T={T} />}
 			{seattle && s > T.seattle - 0.3 && s < T.solta + 0.5 && (() => { const k = L((s - T.seattle + 0.2) / 2); const p: V3 = k < 0.45 ? [lerp(-1.5, PE_E[0], k / 0.45), 0, lerp(4, PE_E[2], k / 0.45)] : naEscada((k - 0.45) / 0.55); return <Boneco pos={p} rot={[0, k < 0.45 ? Math.atan2(PE_E[0] + 1.5, PE_E[2] - 4) : RUMO, 0]} terno="#c8a03a" calca="#2a3348" gravata={null} pose={{...andar(s * 9), bD: [-0.3, 0, 0.35], cD: -0.9}} maoD={<Saco pos={[0, -0.24, 0.05]} esc={1.15} />} luz={0.2} />; })()}
 			{seattle && s > T.solta - 0.6 && Array.from({length: 35}).map((_, i) => {
-				const u = (s - T.solta + 0.55) * 3.6 - i * 0.72 + 3.2; // 35 passageiros em fila: descem e atravessam o pátio
+				const u = (s - T.solta + 0.55) * 3.6 - i * 0.72 + 0.6; // 35 passageiros em fila: descem e atravessam o pátio
 				if (u < 0) return null;
 				const des = L(u / 4.2), v = Math.max(0, u - 4.2), lado = (rnd(i, 83) - 0.5) * 2.2;
-				const p: V3 = des < 1 ? naEscada(1 - des) : [PE_E[0] + DIR.x * v * 0.5 - v * 0.42 + lado * L(v / 3), 0, PE_E[2] + v * 0.95];
+				const p: V3 = des < 1 ? naEscada(1 - des) : [PE_E[0] + DIR.x * v * 0.5 + v * 0.12 + lado * L(v / 3), 0, PE_E[2] + v * 0.95];
 				const m = i % 3 === 1;
 				return <Boneco key={i} pos={p} rot={[0, des < 1 ? RUMO + Math.PI : -0.2, 0]} terno={TERNOS[i % 8]} calca={TERNOS[(i + 3) % 8]} pele={PELES[i % 4]} cabelo={CABELOS[i % 5]} gravata={m ? null : ['#7a2030', '#20406a', '#6a5a20'][i % 3]} saia={m} pose={andar(s * 8.5 + i * 1.9)} esc={0.94 + rnd(i, 84) * 0.1} luz={0.16} />;
 			})}

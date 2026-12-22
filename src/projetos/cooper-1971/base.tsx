@@ -199,7 +199,7 @@ export const Paraquedas: React.FC<{pos: V3; esc?: number; rot?: V3; cor?: string
 		<mesh><capsuleGeometry args={[0.17, 0.34, 6, 18]} /><Mt c={cor} /></mesh>
 		<mesh position={[0, 0, 0.05]}><boxGeometry args={[0.42, 0.62, 0.17]} /><Mt c={cor} /></mesh>
 		{[-0.2, 0, 0.2].map((y) => <mesh key={y} position={[0, y, 0.145]}><boxGeometry args={[0.44, 0.045, 0.02]} /><Mt c="#c9c08a" /></mesh>)}
-		{[-1, 1].map((d) => <mesh key={d} position={[d * 0.13, 0.03, 0.17]} rotation={[0.1, 0, d * 0.14]}><torusGeometry args={[0.24, 0.024, 8, 26, Math.PI * 1.2]} /><Mt c="#c9c08a" /></mesh>)}
+		{[-1, 1].map((d) => <mesh key={d} position={[d * 0.12, 0.03, 0.15]} rotation={[0.1, 0, d * 0.1]} scale={[0.55, 1.5, 1]}><torusGeometry args={[0.16, 0.022, 8, 26]} /><Mt c="#c9c08a" /></mesh>)}
 		<mesh position={[0.16, 0.1, 0.2]}><torusGeometry args={[0.055, 0.016, 8, 18]} /><Mt c="#ff5a2a" e="#ff5a2a" ei={0.8} /></mesh>
 	</group>
 );
@@ -307,14 +307,14 @@ export const Aviao: React.FC<{s: number; pos?: V3; rot?: V3; escada?: number; tr
 			<Brilho pos={[0, -2.05, 0]} tam={1 + 7 * pisca} cor="#ff3344" op={0.25 + 0.75 * pisca} />
 			{/* escada traseira (ventral) */}
 			<mesh position={[0, -1.13, 12.5]} rotation={[-0.176, 0, 0]}><boxGeometry args={[1.34, 0.1, 4.1]} /><Mt c="#5d6880" /></mesh>
-			<mesh position={[0, -1.19, 12.5]} rotation={[-0.176, 0, 0]}><boxGeometry args={[1.1, 0.03, 3.8]} /><meshBasicMaterial color={escada > 0.02 ? [1.9 * escada, 1.2 * escada, 0.5 * escada] : '#3a4256'} toneMapped={false} /></mesh>
-			{escada > 0.05 && <pointLight position={[0, -2.1, 12.6]} intensity={38 * escada} distance={14} color="#ffc070" />}
-			{escada > 0.05 && <Brilho pos={[0, -1.6, 12.4]} tam={5} cor="#ffb050" op={0.4 * escada} />}
+			<mesh position={[0, -1.19, 12.5]} rotation={[-0.176, 0, 0]}><boxGeometry args={[1.1, 0.03, 3.8]} /><meshBasicMaterial color={escada > 0.02 ? [1.15 * escada, 0.72 * escada, 0.32 * escada] : '#3a4256'} toneMapped={false} /></mesh>
+			{escada > 0.05 && <pointLight position={[0, -2.1, 12.6]} intensity={13 * escada} distance={14} color="#ffc070" />}
+			{escada > 0.05 && <Brilho pos={[0, -1.6, 12.4]} tam={5} cor="#ffb050" op={0.16 * escada} />}
 			<group position={DOBRA} rotation={[ang, 0, 0]}>
 				{[-1, 1].map((d) => (
 					<group key={d}>
 						<mesh position={[d * 0.5, 0, 2.6]}><boxGeometry args={[0.07, 0.2, 5.2]} />{W}</mesh>
-						{escada > 0.3 && <mesh position={[d * 0.5, 0.86 * escada, 2.75]}><boxGeometry args={[0.045, 0.045, 4.5]} /><Mt c="#e8edf8" e="#ffcf8a" ei={0.35} /></mesh>}
+						{escada > 0.3 && <mesh position={[d * 0.5, 0.86 * escada, 2.75]}><boxGeometry args={[0.045, 0.045, 4.5]} /><Mt c="#e8edf8" e="#ffcf8a" ei={0.12} /></mesh>}
 						{escada > 0.3 && [0.7, 1.9, 3.1, 4.3].map((z) => <mesh key={z} position={[d * 0.5, 0.43 * escada, z]}><boxGeometry args={[0.03, 0.86 * escada, 0.03]} />{W}</mesh>)}
 					</group>
 				))}
