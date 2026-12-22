@@ -728,7 +728,11 @@ const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => {
 			))}
 			<Enterrado x0={31.5} x1={47} y0={-1.9} semente={9} />
 			<Enterrado x0={47} x1={54} y0={-1.8} semente={4} />
-			<DataCenter s={s} q={q} />
+			{/* some na abertura para o oceano aparecer lá na frente */}
+			{s > T.aperta ? <DataCenter s={s} q={q} /> : null}
+			{s > T.oceano - 0.3 && s < T.aperta
+				? [[4, -13, 14, 2.2], [22, -9, 15, 2.6], [38, -15, 12, 3], [50, -9, 18, 3.2], [68, -14, 20, 3.6], [14, -19, 12, 2.6], [90, -10, 24, 4]].map(([x, y, z, e]) => <Nuvem key={x} p={[x + Math.sin(q * 0.01 + x) * 0.6, y, z]} e={e} />)
+				: null}
 			{/* praia de Fortaleza */}
 			<Casa p={[48.4, 0, -4.2]} larg={3} alt={2.4} prof={2.4} parede="#ffffff" telhado="#3f86e8" />
 			<Coqueiro p={[49.6, 0, -2.6]} e={1.25} q={q} />
@@ -897,8 +901,8 @@ const mundo: Mundo = {
 		[T.antena2 - 0.1, [121.6, -2.7, 5.6]],
 		[T.antena2 + 0.25, [124.4, 1, 4.6]],
 		[T.antena2 + 0.8, [125, 10.2, 1.6]],
-		[T.celular - 0.3, [125.6, 10.4, 1.8]],
-		[T.celular + 0.4, [137, 3.3, 0.7]],
+		[T.celular - 0.55, [125.6, 10.4, 1.8]],
+		[T.celular + 0.2, [137, 3.3, 0.7]],
 		[T.fim, [137, 3.3, 0.7]],
 	],
 	escala: [
@@ -967,8 +971,8 @@ const mundo: Mundo = {
 		// Brasil: gancho de perto, depois o oceano à frente
 		[0, [1.4, 3.8, 11.5], [0, 3.1, 0], 42],
 		[T.oceano - 0.2, [-1.8, 4.6, 13], [0, 3.2, 0], 42],
-		[T.oceano + 0.9, [-34, 24, 17], [36, -1, -3], 46],
-		[T.brasil - 0.25, [-32, 23, 18], [36, -1, -3], 46],
+		[T.oceano + 0.9, [-32, 27, 19], [36, -2, -3], 46],
+		[T.brasil - 0.25, [-30, 26, 20], [36, -2, -3], 46],
 		[T.aperta, [-1.5, 4.6, 14.5], [-0.5, 3, 0], 42],
 		[T.deixa + 0.2, [1.6, 3.8, 12], [0, 3, 0], 42],
 		[T.salta - 0.1, [-2, 4.2, 14], [0.4, 3.6, 0], 42],
@@ -1017,7 +1021,7 @@ const mundo: Mundo = {
 	],
 	pilulas: [
 		{texto: 'VOCÊ', de: -0.5, ate: 2.1, ponto: 'voce', cor: '#e5484d'},
-		{texto: 'OCEANO', de: T.oceano + 0.5, ate: T.brasil - 0.1, ponto: [58, 0, -4], cor: '#2f8fe0'},
+		{texto: 'OCEANO', de: T.oceano + 0.5, ate: T.brasil - 0.1, ponto: [72, 0.5, -3], cor: '#2f8fe0'},
 		{texto: 'ENVIAR', de: T.aperta, ate: T.deixa, ponto: [1.33, 1.3, 0], cor: '#2f8fe0'},
 		{texto: 'SINAL DE RÁDIO', de: T.vira + 0.4, ate: T.salta + 0.6, ponto: 'voce', cor: '#ffcf3a'},
 		{texto: 'ANTENA', de: T.antena, ate: T.ar + 1, ponto: [14, 13, -0.6], cor: '#e5484d'},
