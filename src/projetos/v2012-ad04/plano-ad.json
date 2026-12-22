@@ -1,0 +1,43 @@
+{
+ "_roteiro": "Vanessa: 20/12 AD 04 - Super Fibras (Soufit) (mostra o pote a partir de \"Por isso eu peguei o Super Fibras\": sem B-roll); roteiro do doc comum entrada/lote2212/rot/fe.md linha 3133 (a ficha casou com o AD de 08/12, errado); sem legenda, sem headline; partes em AZUL (gancho e os nomes) na voz IA edge-tts pt-BR-FranciscaNeural = a MESMA voz da ref 1797688850702 (conferido por correlação espectral), misturada no lugar nas pausas que ela deixou (out/v2012-ad04-ia.py); lista numerada à esquerda como na ref (out/v2012-ad04-lista.py sobre o final-base); seta até o fim",
+ "_copy": "4 ingredientes que toda mulher que não consegue fazer o número 2 precisa conhecer antes de comprar mais um chá. Opa, vem comigo! Cúrcuma, nota 4. Ingrediente muito usado em rotinas de bem-estar e alimentação equilibrada. Mas sozinha ela não dá conta, por isso essa nota. Magnésio, nota 3. Mineral que contribui pro metabolismo de energia e pro funcionamento normal do corpo no dia a dia. Inulina, top 2. Fibra prebiótica de origem vegetal, que cuida da sua alimentação por dentro, e não só por fora. Psyllium, top 1. Fibra da casca da semente, uma das mais usadas em dietas ricas em fibras. Contribui pra aumentar a ingestão diária de forma prática. Só que comprar tudo isso separado, um psyllium num pote, uma inulina em outro, um magnésio em outro, uma cúrcuma em outro, sai caro. Faz a conta. E você ainda vira um porta-comprimidos ambulante. Por isso eu peguei o Super Fibras aqui, da Soufit. Ele junta 4 tipos de fibra e ainda vem com magnésio, L-glutamina e cúrcuma, tudo no mesmo dosador. São 5,7g de fibras, 100mg de magnésio e 1000mg de L-glutamina por dose. É sem lactose, sem glúten e tem sabor agradável. Você dilui 1 dosador em 200ml de água e pronto. Tá saindo bem mais em conta comprar por aqui do que em farmácia. Pra não correr o risco de pegar um produto que não é o original, eu recomendo pegar da loja oficial aqui. Você clica no link aqui abaixo e cai direto na página do produto, com a ficha completa. Clica e garante o seu antes que acabe.",
+ "semLegenda": true,
+ "headline": null,
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "cortar": [
+  [
+   106.72,
+   107.3
+  ]
+ ],
+ "manter": [
+  [
+   0.0,
+   5.67
+  ],
+  [
+   7.9,
+   8.71
+  ],
+  [
+   18.25,
+   19.21
+  ],
+  [
+   26.85,
+   27.69
+  ],
+  [
+   35.45,
+   36.14
+  ]
+ ],
+ "_avisos": [
+  "bruto.mov = bruto-orig.mov com a voz IA somada ao áudio, sem deslocamento (vídeo copiado).",
+  "Voz IA: gancho [0.05, 5.575] s (rate +15% para caber na pausa gravada); nomes [[8.0, 8.593], [18.35, 19.09], [26.95, 27.568], [35.55, 36.025]] s; ganho 15.7 dB com limitador (ela -6.4 LUFS, IA -6.5 LUFS).",
+  "Ela diz \"Vamos lá, vem comigo!\" no lugar de \"Opa, vem comigo!\": gravado assim, mantido.",
+  "cortar 106,72-107,3: \"E aí\" que o Whisper inventou no silêncio depois de \"acabe\" (energia < -37 dB); nada falado saiu."
+ ],
+ "_pendenciasUsuario": []
+}
