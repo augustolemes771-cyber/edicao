@@ -1,16 +1,36 @@
-import type {Edit} from '../../motor/plano';
+import {mitoEdit} from '../../pecas/mito/edit-base';
 import transcricao from './transcricao.json';
 
-export const mitoPeru: Edit = {
-	pasta: 'projetos/mito-peru',
-	video: 'video.mp4',
-	formato: 'vertical',
-	verificarCurva: false,
-	regraCamera: false,
-	legenda: {estilo: 'palavra', enfase: []},
-	camera: (b) => [{tipo: 'foco', em: 0}],
+// "O peru da ceia dá sono?" · mito x verdade (@augusto7kkkkk).
+export const mitoPeru = mitoEdit({
+	projeto: 'mito-peru',
+	prefixo: 'mp',
 	transcricao,
-	// Notas faladas para a IA, no tempo original. Ex.: (o) => [[o.say('abre nota').inicio, o.say('fecha nota').fim]]
-	cortes: [],
-	cenas: (b) => [],
-};
+	enfase: ['culpado', 'triptofano', 'sono', 'errado', 'frango', 'queijo', 'salmão', 'ceia', 'alcoólica', 'meia-noite'],
+	cenas: [
+		[0],
+		['Pode tirar'],
+		['Te contaram', ['!assim']],
+		['O peru tem', ['triptofano']],
+		['Triptofano ajuda'],
+		['Logo', ['apagou']],
+		['Parece perfeito', ['!errado']],
+		['Uma porção', ['mesma']],
+		['do frango', ['frango', 'boi']],
+		['E ninguém'],
+		['Tem queijo', ['queijo']],
+		['E o salmão'],
+		['Então de onde'],
+		['Da ceia', ['ceia#2']],
+		['Muita comida'],
+		['Arroz', ['arroz', 'farofa', 'pão', 'sobremesa']],
+		['Pratos'],
+		['E para muita', ['bebida']],
+		['Some a isso', ['jantar']],
+		['O seu corpo', ['cama']],
+		['Ou seja', ['!continua']],
+		['Agora me conta', ['meia-noite']],
+		['Marca essa'],
+		['E segue'],
+	],
+});

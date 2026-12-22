@@ -38,4 +38,5 @@ import {pecas as voceSangue} from '../projetos/voce-sangue/pecas';
 import {pecas as voceLuz} from '../projetos/voce-luz/pecas';
 import {pecas as voceLata} from '../projetos/voce-lata/pecas';
 import {pecas as mitoMorango} from '../projetos/mito-morango/pecas';
-export const PECAS: Pecas = {...mitoMorango, ...voceMensagem, ...voceSangue, ...voceLuz, ...voceLata, ...mitoCopa1950, ...vocePresente, ...mitoNoel, ...seca1877, ...trailerDj, ...festaDj, ...teste, ...p2Entre, ...p223, ...ad03, ...e3v3, ...e3v5, ...e3v7, ...e3v11, ...e3v12, ...e3v14, ...d33, ...d34, ...d32, ...d31, ...rig1, ...gota1, ...hist2, ...d41, ...d42, ...d43, ...expStanford, ...efEspectador, ...cooper1971, ...estrelaBelem, ...lamarr1942, ...aguaViva};
+import {pecas as mitoPeru} from '../projetos/mito-peru/pecas';
+export const PECAS: Pecas = {...mitoPeru, ...mitoMorango, ...voceMensagem, ...voceSangue, ...voceLuz, ...voceLata, ...mitoCopa1950, ...vocePresente, ...mitoNoel, ...seca1877, ...trailerDj, ...festaDj, ...teste, ...p2Entre, ...p223, ...ad03, ...e3v3, ...e3v5, ...e3v7, ...e3v11, ...e3v12, ...e3v14, ...d33, ...d34, ...d32, ...d31, ...rig1, ...gota1, ...hist2, ...d41, ...d42, ...d43, ...expStanford, ...efEspectador, ...cooper1971, ...estrelaBelem, ...lamarr1942, ...aguaViva};
