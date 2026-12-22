@@ -13,9 +13,9 @@ const V: React.FC<{t: number}> = ({t}) => <Selo t={t} fase="verdade" />;
 const mn29: P = ({cena}) => {
 	const {t} = useMito(cena);
 	return (
-		<Quadro cena={cena} ceu="roxo" de={[540, 960, 1]} para={[540, 900, 1.16]} entra="circulo" texto={<><V t={t} /><Numero valor="+4" t={t} y={420} tam={380} rotulo="SÓ DEPOIS" sub="ANOS" /></>}>
+		<Quadro cena={cena} ceu="roxo" de={[540, 960, 1]} para={[540, 900, 1.16]} entra="circulo" texto={<><V t={t} /><Numero valor="+4" t={t} y={300} tam={340} rotulo="SÓ DEPOIS" sub="ANOS" /></>}>
 			<Camada k={0.2}><Estrelas t={t} /><Raios y={800} giro={t * 18} opacity={0.14} n={22} /></Camada>
-			<Camada><Noel x={540} y={1750} s={1.15} t={t} expressao="surpreso" olharY={-1} /></Camada>
+			<Camada><Noel x={540} y={1850} s={1.1} t={t} expressao="surpreso" olharY={-1} /></Camada>
 			<Neve t={t} n={30} />
 		</Quadro>
 	);
@@ -58,7 +58,7 @@ const mn32: P = ({cena}) => {
 	return (
 		<Quadro cena={cena} ceu="papel" de={[540, 900, 1.08]} para={[540, 980, 1.2]} vinheta={0.35} base={0.72} texto={<><V t={t} /><Titulo t={t} y={262} linhas={[{t: 'GORDINHO', tam: 92, em: m(0), caixa: COR.vermelho, cor: '#fff'}, {t: 'SORRIDENTE', tam: 92, em: m(1), caixa: COR.tinta, cor: COR.ouro}, {t: 'HUMANO', tam: 92, em: m(2), caixa: COR.verde, cor: '#fff'}]} /></>}>
 			<Camada k={0.4}><Raios y={1050} giro={t * 10} cor={COR.vermelho} opacity={0.18} /></Camada>
-			<Camada><Quadro3 x={540} y={1090} w={620} h={620} fundo="#2f6b5e"><Noel x={0} y={500} s={1.4} t={t} sombra={false} expressao="alegre" cabeca={Math.sin(t * 3) * 5} bracoD={[100 + Math.sin(t * 9) * 20, 20]} /></Quadro3></Camada>
+			<Camada><Quadro3 x={540} y={1090} w={620} h={620} fundo="#2f6b5e"><Noel x={0} y={400} s={1.1} t={t} sombra={false} expressao="alegre" cabeca={Math.sin(t * 3) * 5} bracoD={[100 + Math.sin(t * 9) * 20, 20]} /></Quadro3></Camada>
 			<Camada k={1.4}><Mesa y={1500} cor="#7a4428" /></Camada>
 		</Quadro>
 	);
