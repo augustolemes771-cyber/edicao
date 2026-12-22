@@ -1,0 +1,84 @@
+{
+ "_roteiro": "Lorena: 19/12 AD 01 - Mounjarin Psyllium. NÃO mostra o produto em nenhum quadro: B-roll do pote SEM FUNDO (PNG transparente), pequeno, canto de cima à direita, sobreposto depois do montar-ads (out/lo-1912-x-sobrepor.py) na 1ª menção e do CTA ao fim, sem tela dividida. Headline branca (ref 1789378895428), 3 fotos da ref 1792771746691 sem tela dividida, piii em 'barriga', legenda vermelho em Anton, seta do CTA até o fim, sem música.",
+ "_copy": "Essa é uma mensagem pra todas as mulheres que têm esse volume aqui. Se você tem isso, você não tá simplesmente com uns números a mais. Você pode estar com o intestino travado. Quando o intestino não funciona direito, a pessoa pode apresentar esse volume, a calça apertando no fim do dia, aquela sensação de peso, ir ao banheiro dia sim, dia não, ter mais vontade de comer doce e ter aquela famosa corcova de búfalo. Eu sei disso porque eu já passei por essas mudanças. Principalmente depois que eu tive meu primeiro bebê. Mas eu já vinha há muito tempo vendo muitas pessoas aqui no TikTok falando sobre uma coisa simples que ajuda a barriga a ficar mais leve e o intestino a funcionar melhor. E essa coisa tem chamado atenção aqui no TikTok Shop, com muita gente comentando e avaliando. E é esse Mounjarin Psyllium. Ele tem psyllium, que é uma fibra solúvel de origem vegetal. Ela absorve água e forma um gel aqui dentro, e isso ajuda o intestino a funcionar com mais regularidade e deixa a digestão mais leve. E a fórmula é simples: só psyllium, em cápsula, sem glúten, sem lactose e sem corantes artificiais, produzido no Brasil sob as normas da ANVISA. Eu vou deixar aqui embaixo o link da loja oficial dele aqui dentro do TikTok Shop, pra garantir uma compra segura e o produto original. Tá com uma promoção rolando agora. Então se eu fosse você, eu aproveitaria pra não perder o preço.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "headline": null,
+ "produto": [],
+ "fotos": [
+  {
+   "de": 0,
+   "ate": 4.85,
+   "img": "public/projetos/lo-1912-x/foto1-volume.png",
+   "modo": "canto",
+   "box": [
+    574,
+    40,
+    490,
+    378
+   ]
+  },
+  {
+   "de": 23.72,
+   "ate": 25.72,
+   "img": "public/projetos/lo-1912-x/foto4-calca.png",
+   "modo": "canto",
+   "box": [
+    355,
+    130,
+    370,
+    442
+   ]
+  },
+  {
+   "de": 31.62,
+   "ate": 33.9,
+   "img": "public/projetos/lo-1912-x/foto-corcova.png",
+   "modo": "canto",
+   "box": [
+    240,
+    150,
+    600,
+    340
+   ]
+  },
+  {
+   "de": 0,
+   "ate": 4.85,
+   "img": "public/projetos/lo-1912-x/headline.png",
+   "modo": "canto",
+   "box": [
+    16,
+    120,
+    574,
+    210
+   ]
+  }
+ ],
+ "mudosBruto": [
+  [
+   49.35,
+   49.765
+  ]
+ ],
+ "sons": [
+  {
+   "de": 49.35,
+   "arquivo": "public/projetos/lo-1912-x/piii.wav",
+   "dur": 0.415,
+   "volume": 1.6
+  }
+ ],
+ "cortar": [],
+ "manter": [],
+ "_avisos": [
+  "REPETIÇÃO SUSPEITA 'o intestino travado. Quando o intestino' = duas frases diferentes da copy, não é tomada.",
+  "Transcrição encaixada por alinhamento forçado MMS_FA (Whisper adiantava até 4 s); original em transcricao-orig.json.",
+  "Fotos recortadas da própria ref 1792771746691 (1ª = jeans, 4ª = calça roxa, 'joroba de búfalo'); a 1ª fica à direita, acima do dedo; headline ao lado dela, no topo, em 3 linhas curtas para não tapar rosto nem legenda.",
+  "'b@rriga' censurada na legenda; mudo medido pela energia; transcricao-editada por causa do @ é falsa conhecida.",
+  "_musica: o roteiro não pede música; é só o nome do arquivo; nenhuma música no vídeo (regra 13)."
+ ],
+ "_pendenciasUsuario": []
+}

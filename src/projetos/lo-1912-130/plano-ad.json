@@ -1,0 +1,90 @@
+{
+ "_roteiro": "Lorena: 19/12 AD 02 - Super Fibras Soufit. NÃO mostra o produto em nenhum quadro: B-roll do pote SEM FUNDO (PNG transparente), pequeno, canto de cima à direita, sobreposto depois do montar-ads (out/lo-1912-130-sobrepor.py) na 1ª menção e do CTA ao fim, sem tela dividida. Headline branca (ref 1789378895428), 3 fotos da ref 1792771746691 sem tela dividida, piii em 'barriga', legenda vermelho em Anton, seta do CTA até o fim, sem música.",
+ "_copy": "Essa é uma mensagem pra todas as mulheres que têm esse volume aqui. Se você tem isso, você não tá simplesmente com uns números a mais. Você pode estar com o intestino travado. Quando o intestino não funciona direito, a pessoa pode apresentar esse volume, a calça apertando no fim do dia, aquela sensação de peso, ir ao banheiro dia sim, dia não, ter mais vontade de comer doce e ter aquela famosa corcova de búfalo. Eu sei disso porque eu já passei por essas mudanças. \u000bPrincipalmente depois que eu tive meu primeiro bebê. A rotina vira de cabeça pra baixo, a alimentação fica corrida, e quando você vê, tá comendo pouca fibra e o intestino não funciona mais como antes. Mas eu já vinha há muito tempo vendo muitas pessoas aqui no TikTok falando sobre uma coisa simples pra aumentar a fibra do dia a dia e deixar a barriga mais leve. \u000bE essa coisa tem chamado atenção aqui no TikTok Shop, com muita gente comentando e avaliando. \u000bE é esse Super Fibras Soufit. Ele não tem uma fibra só, tem quatro e cada porção traz 5,7g de fibras, que ajudam o intestino a funcionar com mais regularidade e deixam a digestão mais leve. E a fórmula vai além da fibra: tem 100mg de magnésio, 1000mg de L-glutamina e cúrcuma em cada dose. Sem glúten, sem lactose, é só dissolver uma medida em 200ml de água, tem sabor agradável e dissolve bem. E o pote rende 40 porções, dá mais de um mês. Eu vou deixar aqui embaixo o link da loja oficial, pra garantir uma compra segura e o produto original.\u000b Tá com uma promoção rolando agora. Então se eu fosse você, eu aproveitaria pra não perder o preço.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "headline": null,
+ "produto": [],
+ "fotos": [
+  {
+   "de": 0,
+   "ate": 5.55,
+   "img": "public/projetos/lo-1912-130/foto1-volume.png",
+   "modo": "canto",
+   "box": [
+    574,
+    40,
+    490,
+    378
+   ]
+  },
+  {
+   "de": 23.0,
+   "ate": 24.8,
+   "img": "public/projetos/lo-1912-130/foto4-calca.png",
+   "modo": "canto",
+   "box": [
+    355,
+    130,
+    370,
+    442
+   ]
+  },
+  {
+   "de": 31.4,
+   "ate": 33.6,
+   "img": "public/projetos/lo-1912-130/foto-corcova.png",
+   "modo": "canto",
+   "box": [
+    240,
+    150,
+    600,
+    340
+   ]
+  },
+  {
+   "de": 0,
+   "ate": 5.55,
+   "img": "public/projetos/lo-1912-130/headline.png",
+   "modo": "canto",
+   "box": [
+    16,
+    120,
+    574,
+    210
+   ]
+  }
+ ],
+ "mudosBruto": [
+  [
+   61.595,
+   61.965
+  ]
+ ],
+ "sons": [
+  {
+   "de": 61.595,
+   "arquivo": "public/projetos/lo-1912-130/piii.wav",
+   "dur": 0.37,
+   "volume": 1.6
+  }
+ ],
+ "cortar": [
+  [
+   122.5,
+   124.2
+  ]
+ ],
+ "manter": [],
+ "_avisos": [
+  "REPETIÇÃO SUSPEITA 'o intestino travado. Quando o intestino' = duas frases diferentes da copy, não é tomada.",
+  "Transcrição encaixada por alinhamento forçado MMS_FA (Whisper adiantava até 4 s); original em transcricao-orig.json.",
+  "Fotos recortadas da própria ref 1792771746691 (1ª = jeans, 4ª = calça roxa, 'joroba de búfalo'); a 1ª fica à direita, acima do dedo; headline ao lado dela, no topo, em 3 linhas curtas para não tapar rosto nem legenda.",
+  "'b@rriga' censurada na legenda; mudo medido pela energia; transcricao-editada por causa do @ é falsa conhecida.",
+  "_musica: o roteiro não pede música; é só o nome do arquivo; nenhuma música no vídeo (regra 13).",
+  "Cortado 'Perfeita.' (122,78-123,46 s): comentário da criadora sobre a tomada, fora da copy."
+ ],
+ "_pendenciasUsuario": []
+}
