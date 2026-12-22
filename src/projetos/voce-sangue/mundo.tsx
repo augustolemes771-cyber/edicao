@@ -253,7 +253,7 @@ const K = 1.15; // escala do coração
 const AZUL = {c: '#6d83d6', borda: '#a9b8f5'};
 const VERM = {c: '#f79a86', borda: '#ffd2c2'};
 const V_CAVA: V3[] = [[-8, -39, 0.4], [-6, -36.4, 0.6], [-4.2, -32, 0], [-3.4, -26, 0], [-3.8, -18, 0], [-5.2, -11.5, 0], [-6, -6, 0], [-6, -1, 0], [-5.2, 1.8, 0]];
-const V_JUGULAR: V3[] = [[-4, 31, 0], [-6.6, 29, 0], [-7, 25, 0], [-4.6, 20.5, 0], [-2.8, 16.5, 0], [-4.4, 12.4, 0], [-8, 8, 0], [-9, 2, 0], [-9, -5, 0], [-8.4, -10, 0], [-6.8, -11.6, 0], [-5.6, -10.4, 0]];
+const V_JUGULAR: V3[] = [[-4, 31, 0], [-6.6, 29, 0], [-7, 25, 0], [-4.6, 20.5, 0], [-2.8, 16.5, 0], [-4.4, 12.4, 0], [-8, 8, 0], [-9, 2, 0], [-9, -5, 0], [-8.3, -9.5, 0], [-6.5, -13, -0.3], [-4.7, -16.4, -0.7]];
 const V_PULM: V3[] = [[0.1, 5.2, 0], [0.7, 6.3, 0], [3, 7.6, 0], [6, 7.2, 0], [8.2, 5.6, 0]];
 const V_CAPILAR: V3[] = [[8, 5.8, 0], [9.6, 4.2, 0], [11.6, 3.2, 0], [12.3, 1.2, 0], [12.1, -1, 0], [10.8, -2.8, 0], [8.6, -2.4, 0]];
 const V_VEIAP: V3[] = [[8.9, -2.5, 0], [7.2, -1, 0], [6.1, 1, 0], [5.1, 2.4, 0]];
@@ -430,7 +430,7 @@ const Osso: React.FC<{s: number; q: number}> = ({s, q}) => (
 		{/* parede do osso cortada, com o tutano dentro */}
 		<Calha pts={OSSO} raio={3.5} c="#e6d3ae" borda="#fff3d8" grossa={0.55} />
 		<Calha pts={OSSO} raio={2.75} c="#d9566a" borda="#ff9aa4" grossa={0.2} />
-		<Esf p={[-6.6, -28.4, -1]} raio={2.5} c="#f6e8c9" />
+		<Esf p={[-6.8, -28.4, -4]} raio={2.5} c="#f6e8c9" />
 		<Esf p={[-11.8, -29, -1]} raio={2} c="#f6e8c9" />
 		<Esf p={[-7.4, -55, -1]} raio={2.4} c="#f6e8c9" />
 		<Esf p={[-11, -55, -1]} raio={2.4} c="#f6e8c9" />
@@ -462,7 +462,7 @@ const Osso: React.FC<{s: number; q: number}> = ({s, q}) => (
 
 const Baco: React.FC<{s: number; q: number}> = ({s, q}) => {
 	const pega = suave(rampa(s, T.baco + 0.5, T.desmonta));
-	const lupa = s > T.baco && s < T.desmonta;
+	const lupa = s > T.baco + 0.5 && s < T.desmonta;
 	return (
 		<group>
 			<Placa pts={BACO} z={-2.2} esp={0.7} c="#e2b2dd" brilho={0.1} />
@@ -645,7 +645,7 @@ const mundo: Mundo = {
 		[T.uma - 0.2, [-2.7, 2.8, Z]],
 		[T.uma + 1, [-2.1, -2.2, Z]],
 		[T.minuto - 0.2, [-1.8, -2.4, Z]],
-		[T.faz, [0.4, 5.6, Z]],
+		[T.faz, [0.3, 3, Z]],
 		[T.cento, [2.8, 2.8, Z]],
 		[T.velho - 0.6, [2.3, -2.3, Z]],
 		[T.velho + 0.2, [-0.3, 6, Z]],
@@ -660,7 +660,8 @@ const mundo: Mundo = {
 	escala: [
 		[0, 1.25],
 		[T.trabalho + 1.6, 1.25],
-		[T.nasce + 0.3, 0.3],
+		[T.nasce, 1.1],
+		[T.nasce + 0.4, 0.3],
 		[T.nasce + 0.9, 1.05],
 		[T.ali, 1.05],
 		[T.sugado + 1, 0.95],
@@ -719,14 +720,16 @@ const mundo: Mundo = {
 		[0, [1.6, 0.6, 17], [0, 0.2, 0], 42],
 		[T.trabalho + 1.2, [-1.6, 0, 20], [0, 0.4, 0], 42],
 		// osso
-		[T.nasce + 0.7, [1.6, 1.2, 12.5], [0.2, -0.3, 0], 42, 'g'],
+		[T.trabalho + 1.6, [-1.2, 0.8, 15.5], [0, 0.6, 0], 42, 'g'],
+		[T.nasce + 0.5, [1.6, 1.2, 12.5], [0.2, -0.3, 0], 42, 'g'],
 		[T.ali, [-1.6, 1.5, 15], [0, -0.2, 0], 42, 'g'],
 		[T.milhoes + 1, [1.8, -1.5, 18], [0.2, 0, 0], 43, 'g'],
 		// sugado
 		[T.cai + 0.6, [1.5, -3, 15], [0.4, 0.8, 0], 44, 'g'],
 		[T.sugado + 0.7, [2, -3.5, 16], [0.6, 1.2, 0], 46, 'g'],
 		// coração
-		[T.coracao, [-3.4, 1.4, 20], [-3, 0.4, 0], 42],
+		[T.sugado + 1.1, [2, -1, 17], [1.2, 0.3, 0], 45, 'g'],
+		[T.coracao + 0.1, [-3.4, 1.4, 20], [-3, 0.4, 0], 42],
 		[T.coracao + 0.8, [-1.6, 0.6, 21], [-1.2, -0.6, 0], 42],
 		[T.empurrao, [0.6, -0.6, 19], [-0.8, -1.4, 0], 42],
 		[T.parar, [-2, 0.5, 16], [0.6, -0.6, 0], 44, 'g'],
@@ -756,7 +759,9 @@ const mundo: Mundo = {
 		[T.novo + 0.9, [-3.6, 1.4, 20], [-3.2, 0.4, 0], 42],
 		[T.uma + 0.6, [-1.2, 0, 21.5], [-0.4, -1.2, 0], 42],
 		[T.cento, [1.8, 0.4, 22.5], [0.2, 0, 0], 42],
-		[T.velho + 0.7, [1, -1, 17], [0, -0.4, 0], 43, 'g'],
+		[T.velho + 0.2, [1, -0.6, 18], [0, 0, 0], 43, 'g'],
+		[T.velho + 1.4, [-1, 0.6, 17], [0.4, -0.2, 0], 43, 'g'],
+		[T.baco + 0.1, [1, 0.6, 16], [1, -0.4, 0], 42, 'g'],
 		// baço
 		[T.baco + 0.6, [10.2, -10.4, 17], [11.2, -12.2, 0], 42],
 		[T.desmonta + 0.3, [12.4, -11.6, 14.5], [11, -12.2, 0], 42],
@@ -771,10 +776,10 @@ const mundo: Mundo = {
 		{texto: 'VOCÊ', de: -1, ate: 2.4, ponto: 'voce', cor: '#ff2a2a'},
 		{texto: 'VOCÊ NASCE AQUI', de: T.nasce + 0.8, ate: T.ali - 0.1, ponto: 'voce', cor: '#ff2a2a'},
 		{texto: '2 MILHÕES POR SEGUNDO', de: T.milhoes, ate: T.cai, ponto: [-9, -35.2, 1], cor: '#e33a48'},
-		{texto: 'LADO DIREITO', de: T.coracao + 0.5, ate: T.empurrao + 0.3, ponto: [-2.7, 3.6, 1], cor: '#6d83d6'},
+		{texto: 'LADO DIREITO', de: T.coracao + 0.5, ate: T.empurrao + 0.3, ponto: 'voce', cor: '#6d83d6'},
 		{texto: 'ALVÉOLO', de: T.la + 0.3, ate: T.oxi - 0.1, ponto: [9.8, 2.5, 0.2], cor: '#ff9fae'},
 		{texto: 'OXIGÊNIO', de: T.oxi, ate: T.vivo - 0.1, ponto: 'voce', cor: '#7be8ff'},
-		{texto: 'LADO ESQUERDO', de: T.tranco, ate: T.dispara, ponto: [2.4, 1.2, 1], cor: '#ff5a52'},
+		{texto: 'LADO ESQUERDO', de: T.tranco, ate: T.dispara, ponto: 'voce', cor: '#ff5a52'},
 		{texto: 'NEURÔNIO', de: T.entrega, ate: T.vazio, ponto: [2.7, 33.9, 0.4], cor: '#ffd84a'},
 		{texto: 'SEM OXIGÊNIO', de: T.vazio + 0.2, ate: T.veias + 0.8, ponto: 'voce', cor: '#8c1c46'},
 		{texto: '120 DIAS', de: T.cento, ate: T.velho, ponto: 'voce', cor: '#ffd23f'},
@@ -794,7 +799,7 @@ const mundo: Mundo = {
 		{texto: 'VEIAS', de: T.vazio + 0.5, ate: T.novo},
 		{texto: '1 VOLTA =\n1 MINUTO', de: T.uma, ate: T.velho},
 		{texto: 'BAÇO', de: T.baco, ate: T.desde},
-		{texto: 'A VOLTA\nINTEIRA', de: T.desde + 0.6, ate: T.sentiu},
+		{texto: 'A VOLTA\nINTEIRA', de: T.deu, ate: T.sentiu - 0.4},
 	],
 	cta: {de: T.segue - 1.9, pergunta: 'Você sentiu o seu\ncoração? Comenta!'},
 };
