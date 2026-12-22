@@ -36,7 +36,7 @@ const Base: React.FC<{cena: CenaPeca}> = ({cena}) => {
 		brilho = 0.84 + 0.42 * Math.max(...impactos);
 		sat = 0.85;
 		contraste = 1.08;
-		brilho *= lim(G / 26);
+		brilho *= 0.55 + 0.45 * lim(G / 26);
 	} else if (b < 32) {
 		brilho = 0.85 + 0.3 * decai(f, 6) * lim((b - 24) / 6);
 		if (b >= 31) sat = 1 - 0.8 * lim(b - 31);
@@ -153,14 +153,14 @@ const Arroba: React.FC<{cena: CenaPeca}> = ({cena}) => {
 	const p = 1 - (1 - t) ** 3; // chega rápido e assenta
 	const s = lim((frame - (dur - 9)) / 9); // saída: gira e sobe para fora
 	const alto = (0.5 - (d.cy ?? 0.14)) * ALT;
-	const x = -larguraTela * 1.25 * (1 - p) + Math.sin(Math.PI * t) * larguraTela * 0.22;
+	const x = -larguraTela * 0.55 * (1 - p) + Math.sin(Math.PI * t) * larguraTela * 0.22;
 	const y = alto * p - ALT * 0.04 * (1 - p) + s * s * ALT * 0.28;
-	const z = 7 * Math.sin(Math.PI * t); // passa perto da câmera no meio do caminho
+	const z = 4 * Math.sin(Math.PI * t); // passa perto da câmera no meio do caminho
 	const parado = lim((frame - 24) / 20);
 	const giroY = -4 * Math.PI * (1 - p) + 0.14 * parado * Math.sin((frame - 24) / 22) + s * s * Math.PI * 1.5;
 	const giroX = 0.5 * (1 - p) - 0.06 * p;
 	return (
-		<AbsoluteFill style={{opacity: lim((frame + 1) / 3) * (1 - s), filter: 'drop-shadow(0 0 18px rgba(140,80,255,0.55)) drop-shadow(0 10px 18px rgba(0,0,0,0.7))'}}>
+		<AbsoluteFill style={{opacity: 1 - s, filter: 'drop-shadow(0 0 18px rgba(140,80,255,0.55)) drop-shadow(0 10px 18px rgba(0,0,0,0.7))'}}>
 			<ThreeCanvas width={width} height={height} gl={{alpha: true, antialias: true}} camera={{fov: 30, position: [0, 0, CAM], near: 0.1, far: 80}}>
 				<ambientLight intensity={0.55} />
 				<directionalLight position={[-3, 5, 9]} intensity={1.5} color="#ffffff" />
