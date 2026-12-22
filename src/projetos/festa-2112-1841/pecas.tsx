@@ -5,6 +5,11 @@
 // Tudo pelo quadro global G; batida = G x 135/1800.
 import React from 'react';
 import {AbsoluteFill, Img, OffthreadVideo, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {ThreeCanvas} from '@remotion/three';
+import * as THREE from 'three';
+import {FontLoader} from 'three/examples/jsm/loaders/FontLoader.js';
+import {TextGeometry} from 'three/examples/jsm/geometries/TextGeometry.js';
+import fonteJson from '../../../public/fontes/montserrat-black.typeface.json';
 import type {CenaPeca, Pecas} from '../../pecas/peca';
 import {PASTA, VIDEO, DROPS, beat, decai, enquadrar, lim, qb, sai} from './base';
 
@@ -116,4 +121,51 @@ const Logo: React.FC<{cena: CenaPeca}> = ({cena}) => {
 	);
 };
 
-export const pecas: Pecas = {trailerBase: Base, trailerLogo: Logo};
+// ── arroba do Instagram do DJ, em 3D: entra girando, atravessa a tela e para no alto ─────────────────
+const fonte = new FontLoader().parse(fonteJson as never);
+const CAM = 20;
+const ALT = 2 * CAM * Math.tan((15 * Math.PI) / 180); // altura visível no plano z = 0 (lente de 30 graus)
+const Arroba: React.FC<{cena: CenaPeca}> = ({cena}) => {
+	const frame = useCurrentFrame();
+	const {width, height} = useVideoConfig();
+	const d = (cena.dados ?? {}) as {texto?: string; cy?: number; larg?: number};
+	const larguraTela = (ALT * width) / height;
+	const {geo, escala} = React.useMemo(() => {
+		const g = new TextGeometry(d.texto ?? '', {font: fonte, size: 1, depth: 0.42, curveSegments: 12, bevelEnabled: true, bevelThickness: 0.04, bevelSize: 0.022, bevelSegments: 4});
+		g.computeBoundingBox();
+		const b = g.boundingBox!;
+		g.translate(-(b.min.x + b.max.x) / 2, -(b.min.y + b.max.y) / 2, -0.21);
+		return {geo: g, escala: (larguraTela * (d.larg ?? 0.86)) / (b.max.x - b.min.x)};
+	}, [d.texto, d.larg, larguraTela]);
+	const mats = React.useMemo(
+		() => [
+			new THREE.MeshStandardMaterial({color: '#ffffff', emissive: '#8c8c96', roughness: 0.35, metalness: 0.1}), // frente
+			new THREE.MeshStandardMaterial({color: '#7b3cff', emissive: '#2a0a6e', roughness: 0.4, metalness: 0.3}), // laterais
+		],
+		[],
+	);
+	const dur = Math.round((cena.ate - cena.de) * 30);
+	const t = lim(frame / 40);
+	const p = 1 - (1 - t) ** 3; // chega rápido e assenta
+	const s = lim((frame - (dur - 12)) / 12); // saída: gira e sobe para fora
+	const alto = (0.5 - (d.cy ?? 0.14)) * ALT;
+	const x = -larguraTela * 1.25 * (1 - p) + Math.sin(Math.PI * t) * larguraTela * 0.22;
+	const y = alto * p - ALT * 0.04 * (1 - p) + s * s * ALT * 0.28;
+	const z = 7 * Math.sin(Math.PI * t); // passa perto da câmera no meio do caminho
+	const parado = lim((frame - 40) / 20);
+	const giroY = -4 * Math.PI * (1 - p) + 0.22 * parado * Math.sin((frame - 40) / 22) + s * s * Math.PI * 1.5;
+	const giroX = 0.5 * (1 - p) - 0.06 * p;
+	return (
+		<AbsoluteFill style={{opacity: lim(frame / 5) * (1 - s), filter: 'drop-shadow(0 0 18px rgba(140,80,255,0.55)) drop-shadow(0 10px 18px rgba(0,0,0,0.7))'}}>
+			<ThreeCanvas width={width} height={height} gl={{alpha: true, antialias: true}} camera={{fov: 30, position: [0, 0, CAM], near: 0.1, far: 80}}>
+				<ambientLight intensity={0.55} />
+				<directionalLight position={[-3, 5, 9]} intensity={1.5} color="#ffffff" />
+				<directionalLight position={[6, -2, 4]} intensity={1.2} color="#59c8ff" />
+				<pointLight position={[-6 + (((frame - 40) % 60) / 60) * 12, alto, 2.5]} intensity={frame > 40 ? 18 : 0} distance={9} color="#ffffff" />
+				<mesh geometry={geo} material={mats} position={[x, y, z]} rotation={[giroX, giroY, 0]} scale={escala} />
+			</ThreeCanvas>
+		</AbsoluteFill>
+	);
+};
+
+export const pecas: Pecas = {trailerBase: Base, trailerLogo: Logo, trailerArroba: Arroba};
