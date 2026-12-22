@@ -16,6 +16,7 @@ G = [cv2.cvtColor(cv2.resize(f[m.CROP_Y:m.CROP_Y + m.W], (1024, 1024), interpola
 G = [(255 * (g / 255.0) ** 0.6).astype(np.uint8) for g in G]
 REF, DE = 74, 0                                  # quadro 501 do vídeo (16,7 s); a partir de 16,2 s
 ref = cv2.imread(os.path.join(B, f'{REF}.png'), 0)
+ref = ((ref.astype(np.float32) - 128) * 4 + 128).clip(0, 255).astype(np.uint8)   # borda firme: sem véu sobre as letras
 topo = int(np.argmax((ref > 128).any(1)))
 xs = np.where(ref[topo + 60] > 128)[0]; cx = int(xs.mean())
 rosto = np.zeros((1024, 1024), np.uint8); cv2.ellipse(rosto, (cx, topo + 140), (80, 90), 0, 0, 360, 255, -1)
