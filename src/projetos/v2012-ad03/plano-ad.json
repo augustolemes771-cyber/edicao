@@ -40,6 +40,22 @@
  "produto": [],
  "_produtoFisico": true,
  "_musica": "Espresso - Sabrina Carpenter",
- "_avisos": [],
- "_pendenciasUsuario": []
+ "_avisos": [
+  "Seção: a ficha casou v.md [325] (0,24), versão antiga; ela fala Nota 4/3/Top 2/Top 1 na ordem do AD 03 Fit Hair de rot/fe.md linha ~3126 (biotina 4, zinco 3, cisteína 2, ferro 1).",
+  "Transcrição encaixada por alinhamento forçado MMS_FA (out/<p>-alinhar.py + out/v2012-aplicar.py), porque o Whisper adiantava até ~1 s; original em transcricao-orig.json.",
+  "Voz IA misturada no lugar sobre as pausas gravadas (bruto-orig.mov guardado; out/v2012-ad03-ia.py; tempos em ia-bruto.json); gancho 12% mais rápido para caber nos 5,4 s em que ela escuta calada. Palavras da IA na transcrição com _ia.",
+  "Lista 1-4 com a palavra escrita, no formato da ref 1797688850702; sai quando ela mostra o produto, como na ref (out/v2012-ad03-lista.py sobre o final-base).",
+  "Repetições do ads-literal são frases paralelas da copy, mantidas.",
+  "_musica: o roteiro não pede música; é só o nome do arquivo (padrão da Vanessa); nenhuma música entra no vídeo (regra 13)."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "Voz IA igual à da ref nas partes em azul",
+   "temos": "sem ElevenLabs (sem créditos)",
+   "fez": "voz neural grátis edge-tts Francisca (feminina, como a da ref)",
+   "pergunta": "A voz Francisca serve ou prefere outra? [manter Francisca] [outra voz que você mandar]",
+   "bloqueia": false
+  }
+ ]
 }
