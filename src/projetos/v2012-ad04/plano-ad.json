@@ -7,7 +7,7 @@
  "legenda": "meio",
  "cortar": [
   [
-   106.72,
+   107.05,
    107.3
   ]
  ],
@@ -37,7 +37,7 @@
   "bruto.mov = bruto-orig.mov com a voz IA somada ao áudio, sem deslocamento (vídeo copiado).",
   "Voz IA: gancho [0.05, 5.575] s (rate +15% para caber na pausa gravada); nomes [[8.0, 8.593], [18.35, 19.09], [26.95, 27.568], [35.55, 36.025]] s; ganho 15.7 dB com limitador (ela -6.4 LUFS, IA -6.5 LUFS).",
   "Ela diz \"Vamos lá, vem comigo!\" no lugar de \"Opa, vem comigo!\": gravado assim, mantido.",
-  "cortar 106,72-107,3: \"E aí\" que o Whisper inventou no silêncio depois de \"acabe\" (energia < -37 dB); nada falado saiu."
+  "cortar 107,05-107,3: \"aí\" que o Whisper inventou no silêncio depois de \"acabe\" (energia < -37 dB); nada falado saiu."
  ],
  "_pendenciasUsuario": []
 }
