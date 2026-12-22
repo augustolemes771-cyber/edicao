@@ -2,7 +2,12 @@
  "_produtoFisico": true,
  "estiloLegenda": "vermelho",
  "headline": null,
- "manter": [],
+ "manter": [
+  [
+   46.0,
+   46.28
+  ]
+ ],
  "fotos": [],
  "produto": [],
  "split": [],
@@ -33,10 +38,10 @@
    "volume": 1.8
   }
  ],
+ "_pendenciasUsuario": [],
+ "_musica": "Espresso - Sabrina Carpenter",
  "_avisos": [
   "TOMADA: 'Eu sempre fui a que mais cuida' (32,1-33,8 s) recomeçada como 'Eu sempre fui a que mais se cuida das minhas amigas' (34,8 s): ficou a última.",
   "TOMADA: 'O problema é que não pode' (62,6-64,0 s) recomeçada como 'O problema é o que não pode estar faltando no prato' (64,6 s): ficou a última."
- ],
- "_pendenciasUsuario": [],
- "_musica": "Espresso - Sabrina Carpenter"
+ ]
 }
