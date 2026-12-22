@@ -10,7 +10,7 @@ ff('-i', M/'narracao.mp3', '-ar', SR, '-ac', 1, M/'n.wav')
 with wave.open(str(M/'n.wav')) as w: x = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32)/32768
 orig = P/'transcricao-original.json'
 pal = json.loads(orig.read_text(encoding='utf-8'))
-CAP = {'Itália,', 'Ferida', 'Qual', 'Só', 'Segue'}
+CAP = {'Itália,', 'Ferida', 'O', 'Só', 'Segue'}
 saida = []; novo = []; pos = 0.0; fonte = 0.0
 for i, p in enumerate(pal):
     novo.append({**p, 'startMs': round((p['startMs']/1000 - fonte + pos)*1000), 'endMs': round((p['endMs']/1000 - fonte + pos)*1000)})
