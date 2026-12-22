@@ -1,0 +1,46 @@
+{
+ "n": 4,
+ "de": 6.62,
+ "ate": 56.02,
+ "itens": [
+  {
+   "rank": 4,
+   "texto": "BIOTINA",
+   "de": 8.68
+  },
+  {
+   "rank": 3,
+   "texto": "ZINCO",
+   "de": 17.5
+  },
+  {
+   "rank": 2,
+   "texto": "CISTEÍNA",
+   "de": 28.33
+  },
+  {
+   "rank": 1,
+   "texto": "FERRO",
+   "de": 34.83
+  }
+ ],
+ "produto": {
+  "img": "public/projetos/li-2112-03/fit-hair-sem-fundo.png",
+  "box": [
+   800,
+   130,
+   240,
+   410
+  ],
+  "janelas": [
+   [
+    56.02,
+    81.7
+   ],
+   [
+    91.08,
+    null
+   ]
+  ]
+ }
+}
