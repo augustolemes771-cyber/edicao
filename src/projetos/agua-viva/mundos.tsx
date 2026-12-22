@@ -104,9 +104,9 @@ const Estudante: React.FC<{s: number; pos: V3; lado: number; cabelo: string; olh
 				<mesh position={[0, -0.68, 1.03]} scale={[0.2 - olha * 0.05, 0.035 + olha * 0.12, 0.05]}><sphereGeometry args={[1, 14, 8]} /><meshStandardMaterial color="#6a2a2a" /></mesh>
 			</group>
 			{[1, -1].map((d) => (
-				<group key={d} position={[d * 1.95, 1.9, 0.2]} rotation={[-0.75, 0, d * 0.12]}>
+				<group key={d} position={[d * 1.95, 1.9, 0.2]} rotation={[-0.12, 0, d * 0.1]}>
 					<mesh position={[0, -1.25, 0]}><capsuleGeometry args={[0.52, 1.9, 6, 14]} />{jaleco}</mesh>
-					<group position={[0, -2.4, 0]} rotation={[-0.75, 0, d * lado > 0 ? 0.1 * d : -d * 0.05]}><mesh position={[0, -0.75, 0]}><capsuleGeometry args={[0.44, 1.3, 6, 14]} />{jaleco}</mesh><mesh position={[0, -1.8, 0]} scale={[0.4, 0.5, 0.3]}><sphereGeometry args={[1, 14, 10]} />{pele}</mesh></group>
+					<group position={[0, -2.4, 0]} rotation={[-0.3, 0, -d * 0.06]}><mesh position={[0, -0.75, 0]}><capsuleGeometry args={[0.44, 1.3, 6, 14]} />{jaleco}</mesh><mesh position={[0, -1.8, 0]} scale={[0.4, 0.5, 0.3]}><sphereGeometry args={[1, 14, 10]} />{pele}</mesh></group>
 				</group>
 			))}
 		</group>
@@ -180,8 +180,8 @@ export const Laboratorio: React.FC<{s: number; T: D}> = ({s, T}) => {
 				<group rotation={[0, 0, gira]}><mesh position={[0, 0.42, 0.18]}><boxGeometry args={[0.08, 0.95, 0.04]} /><meshBasicMaterial color="#1a2a40" /></mesh></group>
 				<group rotation={[0, 0, gira / 6 + 2]}><mesh position={[0, 0.28, 0.2]}><boxGeometry args={[0.11, 0.62, 0.04]} /><meshBasicMaterial color="#d8327e" /></mesh></group>
 			</group>
-			<Estudante s={s} pos={[-4.1, 0.6, -5.6]} lado={-1} cabelo="#2a1a14" olha={acha} />
-			<Estudante s={s} pos={[4.1, 0.3, -5.6]} lado={1} cabelo="#a8482a" olha={acha} oculos />
+			<Estudante s={s} pos={[-3.6, 0.6, -5.7]} lado={-1} cabelo="#2a1a14" olha={acha} />
+			<Estudante s={s} pos={[3.6, 0.3, -5.7]} lado={1} cabelo="#a8482a" olha={acha} oculos />
 			<Microscopio pos={[4.3, 0, 0.7]} rot={-0.5} />
 			<Frasco pos={[-3.7, 0, 1.2]} cor={ROSA} esc={0.9} /><Frasco pos={[-5.3, 0, 0]} cor={AZUL} esc={1.15} />
 			{/* luminária */}
@@ -351,7 +351,7 @@ export const Codigo: React.FC<{s: number; T: D}> = ({s, T}) => {
 			{/* conserto: uma faísca percorre a hélice e fecha a falha */}
 			{conserta > 0 && s < T.agora + 0.6 && [0, 1].map((j) => { const u = L((s - T.consertam) / 0.9), a = u * 9 + j * Math.PI + giro; return <Brilho key={j} pos={[Math.cos(a) * 3.6, yc - 6 + u * 13, Math.sin(a) * 3.6 + 0.4]} tam={3.4} cor="#eaff9a" op={0.95 * Math.sin(L(u) * Math.PI)} />; })}
 			{s > T.acharam && quebra > 0.02 && s < T.agora && <Brilho pos={[0, yc + 2.5, 3.4]} tam={2 + Math.sin(s * 20) * 0.4} cor="#ff4a4a" op={0.7 * quebra * acende} />}
-			{s > T.misterio && <group position={[0, Y_CEL, 0]} rotation={[0, Math.sin((s - T.misterio) * 1.6) * 0.35, 0]}><Letreiro texto="?" tam={7.5} pos={[0, 0, 0]} cor="#c86aff" forca={1.5} prof={0.2} escala={eo((s - T.misterio) / 0.5) * (1 + 0.04 * Math.sin(s * 6))} /><Brilho pos={[0, 0, -1.5]} tam={19} cor={ROXO} op={0.45 * eo((s - T.misterio) / 0.6)} /></group>}
+			{s > T.misterio && <group position={[0, Y_CEL, 0]} rotation={[0, Math.sin((s - T.misterio) * 1.6) * 0.35, 0]}><Letreiro texto="?" tam={6.4} pos={[0, 0.8, 0]} cor="#c86aff" forca={1.5} prof={0.2} escala={eo((s - T.misterio) / 0.5) * (1 + 0.04 * Math.sin(s * 6))} /><Brilho pos={[0, 0, -1.5]} tam={19} cor={ROXO} op={0.45 * eo((s - T.misterio) / 0.6)} /></group>}
 			{cel && CEL.map((c, i) => {
 				const muda = T.mudando - 0.25 + c.t * 1.1, k = eio((s - muda) / 0.45), alvo = 1 + (i % 2), entra = eo((s - T.agora + 0.3 - c.t * 0.5) / 0.6), ap = 1 - some * (c.t < 0.75 ? 0.92 : 0.2);
 				const y = c.p[1] + Math.sin(s * 0.9 + i) * 0.25, antes = [mcel.a, mcel.na] as const, dep = alvo === 1 ? ([mcel.b, mcel.nb] as const) : ([mcel.c, mcel.nc] as const);
@@ -381,11 +381,13 @@ export const Cacadores: React.FC<{s: number; T: D}> = ({s, T}) => {
 		<group position={[XP, 0, 0]}>
 			<Raios s={s} pos={[0, 30, -26]} op={0.13} cor="#6a8aff" />
 			<Brilho pos={[0, 40, -70]} tam={110} cor="#4a5aff" op={0.35} />
+			{/* uma sombra passa ao fundo antes do ataque */}
+			{s < T.come && <Peixe s={s} pos={[lerp(-17, 20, L((s - T.so) / (T.come - T.so))), 4.6, -20]} rot={[0, Math.PI - 0.25, 0]} esc={1.5} boca={0.35} />}
 			{s < bote + 0.03 && <Medusa s={s} pos={[0, 0.3 + Math.sin(s) * 0.15, 0]} rot={[0, 0, -0.1]} esc={1.15} n={56} />}
 			{s > T.peixe - 1 && s < bote + 2.4 && <Peixe s={s} pos={[dx, 0, 0]} rot={[0, 0.12, 0]} esc={1.35} boca={bocaP} />}
 			{s < morde + 0.03 && s > T.come + 0.3 && <Medusa s={s} pos={[lerp(9, 1.6, eo((s - T.come - 0.3) / 1.1)), -4.4 + Math.sin(s * 1.2) * 0.12, 1.5]} rot={[0, 0, 0.15]} esc={0.85} n={44} cor={ROSA} />}
 			{s > T.tart - 1.2 && <Tartaruga s={s} pos={[tx, -4.4 + Math.max(0, s - morde - 0.2) * 2, 1.2]} rot={[0.42, -0.22, 0.06]} esc={1.15} boca={bocaT} />}
-			{[[bote, 0.3, 0], [morde, 0.3, -4.2]].map(([t, x, y], j) => s > t && s < t + 0.8 && Array.from({length: 14}).map((_, i) => { const u = s - t, a = i * 2.4; return <Brilho key={`${j}${i}`} pos={[x + Math.cos(a) * u * 3.4, y + Math.sin(a) * u * 3 + u * 1.5, 1.6]} tam={0.5} cor={j ? ROSA : AGUA} op={0.95 * L(1 - u / 0.8)} />; }))}
+			{[[bote, 0.3, 0], [morde, 0.3, -4.2]].map(([t, x, y], j) => s > t && s < t + 0.8 && Array.from({length: 14}).map((_, i) => { const u = s - t, a = i * 2.4 + rnd(i, 31), v = 0.45 + rnd(i, 30) * 0.9; return <Brilho key={`${j}${i}`} pos={[x + Math.cos(a) * u * 3.6 * v, y + Math.sin(a) * u * 3.2 * v + u * 1.5, 1.6]} tam={0.25 + rnd(i, 32) * 0.4} cor={j ? ROSA : AGUA} op={0.95 * L(1 - u / 0.8)} />; }))}
 			{/* a que sobrou recomeça, mas a sombra continua rondando */}
 			{vivo && <><Medusa s={s} pos={[0, 9 + Math.sin(s) * 0.15, -2]} esc={1.3 * eo((s - T.pode + 0.4) / 0.5)} morfo={chave(s, [[T.recomecar - 0.1, 0], [T.recomecar + 0.35, 0.95], [T.recomecar + 0.8, 0.95], [T.mas + 0.15, 0]])} tent={chave(s, [[T.recomecar - 0.1, 2.3], [T.recomecar + 0.35, 0], [T.recomecar + 0.8, 0], [T.mas + 0.4, 2.3]])} n={56} />
 				<AnelVolta s={s} pos={[0, 8.7, -1.5]} raio={2.6} op={L((s - T.recomecar + 0.15) / 0.2) * L((T.escapa - s) / 0.3)} /></>}

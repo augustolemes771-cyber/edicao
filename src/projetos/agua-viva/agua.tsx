@@ -153,6 +153,7 @@ const Textos: React.FC<{s: number; T: D}> = ({s, T}) => {
 			<Neon s={s} de={T.mudando} ate={T.misterio - 0.08} topo={225} tam={150} cor={ROSA}>CÉLULAS MUDAM<br />DE TIPO</Neon>
 			<Neon s={s} de={T.misterio + 0.1} ate={T.so - 0.08} topo={245} tam={230} cor={ROXO}>MISTÉRIO</Neon>
 			<Capitulo s={s} de={T.so + 0.12} n={4} nome="O PONTO FRACO" cor={VERMELHO} />
+			<Neon s={s} de={T.invenc - 0.1} ate={T.come - 0.1} topo={425} tam={138} cor={VERMELHO}>NÃO É INVENCÍVEL</Neon>
 			<Neon s={s} de={T.come - 0.03} ate={T.tart - 0.08} topo={245} tam={210} cor={VERMELHO}>PEIXE</Neon>
 			<Neon s={s} de={T.tart + 0.2} ate={T.pode - 0.1} topo={245} tam={210} cor={LIMA}>TARTARUGA</Neon>
 			<Neon s={s} de={T.recomecar - 0.1} ate={T.mas - 0.05} topo={245} tam={180} cor={AGUA}>RECOMEÇA</Neon>
@@ -215,7 +216,7 @@ export const aguaViva: React.FC<{cena: CenaPeca}> = ({cena}) => {
 			<div style={{position: 'absolute', width: 1080, height: 1920, transform: `scale(${k})`, transformOrigin: '0 0'}}>
 				<div style={{position: 'absolute', inset: 0, background: 'radial-gradient(ellipse at 50% 46%, transparent 55%, rgba(1,4,16,.6) 100%), linear-gradient(rgba(1,6,22,.5), transparent 34%)'}} />
 				{/* sombra atrás da legenda, para ler por cima do brilho */}
-				{i < 5 && <div style={{position: 'absolute', left: 190, right: 190, top: 1315, height: 210, background: 'radial-gradient(ellipse at 50% 50%, rgba(1,6,24,.72) 0%, rgba(1,6,24,.45) 45%, transparent 70%)'}} />}
+				{i < 5 && <div style={{position: 'absolute', left: 150, right: 150, top: 1270, height: 300, opacity: L((s - 0.1) / 0.4) * L((T.cta - s) / 0.3), background: 'radial-gradient(closest-side, rgba(1,8,30,.62) 0%, rgba(1,8,30,.5) 30%, rgba(1,8,30,.2) 65%, transparent 100%)'}} />}
 				{([[T.lab, '#1fb8c8'], [T.ferida, '#28c8d0'], [T.seg, '#6a4ae0'], [T.so, '#c03aa0'], [T.cta, '#1fa8d0']] as [number, string][]).map(([t, c], j) => <Passagem key={j} s={s} t={t} c={c} sd={j * 10} />)}
 				<Textos s={s} T={T} />
 			</div>
@@ -232,7 +233,7 @@ export const cenasAgua = (b: Busca): Cena[] => {
 		ferida: i('Ferida ou') - 0.16, encolhe: b.at('encolhe'), perde: b.at('perde'), afunda: b.at('afunda'), vira: i('Vira uma'), poucos: b.at('poucos'), pol2: i('pólipo de novo'),
 		como: i('Como uma'), voltar: b.at('voltar'), lagarta: b.at('lagarta'), dali: b.at('dali'), brotam: b.at('brotam'),
 		seg: i('O segredo') - 0.2, em22: i('Em dois mil'), acharam: b.at('acharam'), copias: b.at('cópias'), consertam: b.at('consertam'), agora: i('E agora'), dez: b.at('dezembro'), outro: b.at('outro'), mudando: b.at('mudando'), misterio: i('Mas o mistério'),
-		so: i('Só que') - 0.18, peixe: b.at('peixe'), come: b.at('come'), tart: i('Uma tartaruga'), tambem: b.at('também'), pode: i('Ela pode'), recomecar: b.at('recomeçar'), mas: i('mas não escapa'), escapa: b.at('escapa'),
+		so: i('Só que') - 0.18, invenc: b.at('invencível'), peixe: b.at('peixe'), come: b.at('come'), tart: i('Uma tartaruga'), tambem: b.at('também'), pode: i('Ela pode'), recomecar: b.at('recomeçar'), mas: i('mas não escapa'), escapa: b.at('escapa'),
 		cta: i('Segue Histórias') - 0.12, handle: b.at('Motions'), porque: i('Porque agora'), fim: b.say('no mar').fim + 0.37,
 	};
 	const sons: [number, Som, number][] = [
@@ -240,7 +241,7 @@ export const cenasAgua = (b: Busca): Cena[] => {
 		[T.lab - 0.4, 'pro_whoosh', 0.55], [T.anos, 'pro_swipe', 0.4], [T.criam, 'pro_pop', 0.4], [T.quando, 'tictac', 0.5], [T.fundo + 0.1, 'pro_pop', 0.5], [T.fundo + 0.6, 'pro_pop', 0.4], [T.vieram, 'pro_whoosh_curto', 0.45],
 		[T.ferida - 0.4, 'pro_whoosh', 0.55], [T.encolhe, 'pro_swipe', 0.45], [T.perde, 'vento', 0.4], [T.vira, 'pro_pouso', 0.55], [T.poucos, 'tictac', 0.45], [T.pol2, 'pro_pop', 0.55], [T.como, 'pro_whoosh_curto', 0.5], [T.voltar, 'pro_swipe', 0.45], [T.dali - 0.2, 'pro_whoosh_curto', 0.4], [T.brotam, 'subida', 0.4],
 		[T.seg - 0.4, 'pro_whoosh', 0.55], [T.em22 + 0.1, 'impacto', 0.45], [T.acharam, 'pro_pulso', 0.5], [T.copias, 'pro_pop', 0.5], [T.consertam, 'pro_swipe', 0.45], [T.agora, 'pro_whoosh', 0.45], [T.mudando, 'pro_pop', 0.45], [T.misterio, 'apagao', 0.45],
-		[T.so - 0.4, 'pro_whoosh', 0.55], [T.peixe - 0.5, 'subida', 0.45], [T.come + 0.12, 'boom', 0.6], [T.tart, 'pro_whoosh_curto', 0.4], [T.tambem + 0.2, 'pro_pouso', 0.65], [T.recomecar, 'pro_pop', 0.45], [T.escapa, 'coracao', 0.6],
+		[T.so - 0.4, 'pro_whoosh', 0.55], [T.invenc, 'pro_swipe', 0.4], [T.peixe - 0.5, 'subida', 0.45], [T.come + 0.12, 'boom', 0.6], [T.tart, 'pro_whoosh_curto', 0.4], [T.tambem + 0.2, 'pro_pouso', 0.65], [T.recomecar, 'pro_pop', 0.45], [T.escapa, 'coracao', 0.6],
 		[T.cta - 0.35, 'pro_whoosh', 0.5], [T.handle, 'pro_pop', 0.5], [T.porque, 'subida', 0.3],
 	];
 	const ok = sons.map(([em, som, ganho]) => ({em, som, ganho}));
