@@ -2904,9 +2904,17 @@
   "_alinhado": 0.49
  },
  {
-  "text": " porta-suplemento",
-  "startMs": 109781,
-  "endMs": 110542,
+  "text": " porta",
+  "startMs": 109780,
+  "endMs": 110060,
+  "timestampMs": null,
+  "confidence": 0.992932,
+  "_alinhado": 0.49
+ },
+ {
+  "text": " suplemento",
+  "startMs": 110120,
+  "endMs": 110540,
   "timestampMs": null,
   "confidence": 0.992932,
   "_alinhado": 0.49

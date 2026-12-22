@@ -9,7 +9,8 @@
   "ads-literal: REPETIÇÕES SUSPEITAS = anáfora/frases paralelas da copy; uma tomada só, nada cortado por tomada.",
   "Pote com rótulo invertido: a câmera frontal gravou espelhado; mantido como gravado (regra: não espelhar).",
   "manter 64.9-65.08, 123.55-123.72: o corte de pausa comia /s/ inicial ou fim vozeado (receita le-1612-ad01-bordas.py). semGrafia: a grafia automática trocava 'chamou muita atenção' por 'muito a atenção' e punha plural em 'porta-suplemento'; a legenda segue a fala.",
-  "piii: mudo medido pela energia em blocos de 20 ms, começando na oclusão da consoante; volume 1,0 escolhido por medição no final (com 9 e 4 o bipe ficava 9-17 dB acima da fala)."
+  "piii: mudo medido pela energia em blocos de 20 ms, começando na oclusão da consoante; volume 1,0 escolhido por medição no final (com 9 e 4 o bipe ficava 9-17 dB acima da fala).",
+  "Portão frase-repetida 'não sabe o que' (~81 e 85 s): não é tomada; são duas frases diferentes da copy, 'não sabe o que você está levando para a sua casa' e 'toma, toma, toma e não sabe o que está tomando'. copy-nao-gravada 'Soufit, me chamou muito a atenção': ela inverteu a ordem ('me chamou muita atenção. É o magnésio 5 em 1 da Soufit')."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",

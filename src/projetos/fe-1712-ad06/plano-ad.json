@@ -10,7 +10,8 @@
   "Pote com rótulo invertido: a câmera frontal gravou espelhado; mantido como gravado (regra: não espelhar).",
   "manter 22.05-22.2, 40.78-40.9, 57.57-57.77, 83.3-83.46, 116.33-116.68: o corte de pausa comia /s/ inicial ou fim vozeado (receita le-1612-ad01-bordas.py). semGrafia: a grafia automática trocava 'chamou muita atenção' por 'muito a atenção' e punha plural em 'porta-suplemento'; a legenda segue a fala.",
   "piii: mudo medido pela energia em blocos de 20 ms, começando na oclusão da consoante; volume 1,0 escolhido por medição no final (com 9 e 4 o bipe ficava 9-17 dB acima da fala).",
-  "'no seu copo': o Whisper ouviu 'corpo'; copy e sentido são 'copo' (áudio ambíguo no alinhador)."
+  "Legenda 'no seu corpo' (copy: 'copo'): 3 passagens do Whisper ouviram 'corpo'; a legenda segue a fala. '100 miligramas': Whisper do final e copy dizem 'mais 100' (o do bruto pôs 'as').",
+  "Portão transcricao-editada: PERIG@SO e BARR@GA são as palavras bipadas (alarme falso conhecido, 14/12)."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
