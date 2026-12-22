@@ -15,6 +15,9 @@ import {Palco} from './palco';
 import {Rolos, Sala, XP, XR} from './piano';
 
 const INICIO = {p: [0, 3.0, 11.2] as V3, a: [0, 3.5, -2] as V3, f: 54};
+// o Diretor soma um balanço de mão que depende do tempo: a última chave desconta a diferença para o quadro final casar com o primeiro
+const mao = (t: number) => [Math.sin(t * 1.1) * 0.05 + Math.sin(t * 2.3) * 0.02, Math.sin(t * 0.9 + 2) * 0.04];
+const volta = (fim: number) => { const a = mao(0), b = mao(fim); return {...INICIO, p: [INICIO.p[0] + a[0] - b[0], INICIO.p[1] + a[1] - b[1], INICIO.p[2]] as V3}; };
 const trechos = (T: D): Trecho3D[] => {
 	const x = (v: V3, o: number): V3 => [v[0] + o, v[1], v[2]];
 	return [
@@ -33,7 +36,7 @@ const trechos = (T: D): Trecho3D[] => {
 		{de: T.mil, fog: '#04141c', dens: [[T.mil, 0.013], [T.torpedo - 0.45, 0.013], [T.torpedo, 0.026]], bloom: 0.55, ks: [
 			{t: T.mil, p: x([9, 12, 44], XM), a: x([-3, 4, 14], XM), f: 56},
 			{t: T.segunda, p: x([9, 6, 26], XM), a: x([-3, 3.4, 12], XM), f: 54},
-			{t: T.torpedo - 0.4, p: x([7, 1.0, 14], XM), a: x([-1.5, 0.2, 7], XM), f: 54},
+			{t: T.torpedo - 0.4, p: x([7.5, 1.3, 11], XM), a: x([-2.5, 1.0, 11.5], XM), f: 54},
 			{t: T.torpedo + 0.3, p: x([6.2, -2.0, 5], XM), a: x([0, -2.8, 0.4], XM), f: 58},
 			{t: T.ponto, p: x([5.2, -1.9, -5.5], XM), a: x([0, -2.6, 1], XM), f: 58},
 			{t: T.inimigo - 0.35, p: x([5.4, -1.6, 3], XM), a: x([-0.5, -2.4, -5], XM), f: 58},
@@ -93,7 +96,7 @@ const trechos = (T: D): Trecho3D[] => {
 			{t: T.hora, p: [-0.6, 3.1, 7.0], a: [-0.2, 3.1, 0], f: 52},
 			{t: T.cta + 0.4, p: [0.5, 3.4, 9.2], a: [0, 3.4, -2], f: 54},
 			{t: T.fim - 0.9, p: [0.2, 3.1, 10.8], a: [0, 3.5, -2], f: 54},
-			{t: T.fim, ...INICIO},
+			{t: T.fim, ...volta(T.fim)},
 		]},
 	];
 };
