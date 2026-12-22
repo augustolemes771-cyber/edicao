@@ -79,7 +79,7 @@ const trechos = (T: D): Trecho3D[] => {
 			[T.so + 0.9, [-1.4, 0.8, 9.5], [0, 0, 0], 52],
 			[T.come, [1, 0.6, 13.5], [0.5, 0, 0], 52],
 			[T.come + 0.7, [0.6, -1.4, 13.5], [0, -2.4, 0], 52],
-			[T.tambem, [-0.8, -2.8, 14], [-1, -3.8, 0], 52],
+			[T.tambem, [-1.8, -2.6, 15.5], [-2, -3.7, 0], 54],
 			[T.pode - 0.35, [0, -0.5, 14], [0, -1, 0], 54],
 			[T.pode + 0.35, [0, 8.2, 11], [0, 8.8, -2], 52],
 			[T.mas, [-1, 8.8, 10.5], [0, 8.9, -2], 52],
@@ -136,14 +136,14 @@ const Textos: React.FC<{s: number; T: D}> = ({s, T}) => {
 			<Gancho op={s < 5 ? L((T.volta - 0.08 - s) / 0.16) : L((s - T.fim + 0.34) / 0.28)} />
 			<Neon s={s} de={T.volta - 0.05} ate={T.menor - 0.1} topo={225} tam={182} cor={ROSA}>VOLTA A SER<br />JOVEM</Neon>
 			<Neon s={s} de={T.menor} ate={T.final - 0.05} topo={225} tam={250} cor={AGUA} baixo="MENOR QUE A SUA UNHA">4,5 mm</Neon>
-			<Neon s={s} de={T.ponto - 0.4} ate={T.lab - 0.05} topo={225} tam={210} cor={VERMELHO} cima="ATÉ ELE TEM UM">PONTO FRACO</Neon>
+			<Neon s={s} de={T.ponto - 0.4} ate={T.lab - 0.05} topo={225} tam={170} cor={VERMELHO} cima="ATÉ ELE TEM UM">PONTO FRACO</Neon>
 			<Capitulo s={s} de={T.lab + 0.12} n={1} nome="O POTE" cor={AGUA} />
 			<Neon s={s} de={T.anos - 0.1} ate={T.dois + 0.35} topo={425} tam={210} cor={ROXO} baixo="ITÁLIA">ANOS 80</Neon>
 			<Neon s={s} de={T.fundo + 0.45} ate={T.vieram - 0.08} topo={225} tam={230} cor={ROSA} baixo="A FASE JOVEM">PÓLIPOS</Neon>
 			<Neon s={s} de={T.vieram} ate={T.ferida - 0.1} topo={225} tam={150} cor={AGUA}>VIERAM DAS<br />ADULTAS</Neon>
 			<Capitulo s={s} de={T.ferida + 0.12} n={2} nome="A VOLTA" cor={ROSA} />
 			<Neon s={s} de={T.vira - 0.05} ate={T.poucos - 0.15} topo={245} tam={190} cor={ROSA}>UMA BOLINHA</Neon>
-			<Neon s={s} de={T.poucos} ate={T.como - 0.15} topo={245} tam={s > T.pol2 ? 180 : 210} cor={AGUA}>{s > T.pol2 ? 'PÓLIPO DE NOVO' : 'POUCOS DIAS'}</Neon>
+			<Neon s={s} de={T.poucos} ate={T.como - 0.15} topo={245} tam={s > T.pol2 ? 148 : 185} cor={AGUA}>{s > T.pol2 ? 'PÓLIPO DE NOVO' : 'POUCOS DIAS'}</Neon>
 			<Neon s={s} de={T.como + 0.35} ate={T.dali - 0.1} topo={225} tam={128} cor={LIMA}>{s > T.lagarta - 0.1 ? 'LAGARTA' : 'BORBOLETA'}</Neon>
 			<Neon s={s} de={T.brotam} ate={T.seg - 0.1} topo={245} tam={170} cor={AGUA}>E RECOMEÇA</Neon>
 			<Capitulo s={s} de={T.seg + 0.12} n={3} nome="O SEGREDO" cor={LIMA} />
@@ -214,6 +214,8 @@ export const aguaViva: React.FC<{cena: CenaPeca}> = ({cena}) => {
 			</ThreeCanvas>
 			<div style={{position: 'absolute', width: 1080, height: 1920, transform: `scale(${k})`, transformOrigin: '0 0'}}>
 				<div style={{position: 'absolute', inset: 0, background: 'radial-gradient(ellipse at 50% 46%, transparent 55%, rgba(1,4,16,.6) 100%), linear-gradient(rgba(1,6,22,.5), transparent 34%)'}} />
+				{/* sombra atrás da legenda, para ler por cima do brilho */}
+				{i < 5 && <div style={{position: 'absolute', left: 190, right: 190, top: 1315, height: 210, background: 'radial-gradient(ellipse at 50% 50%, rgba(1,6,24,.72) 0%, rgba(1,6,24,.45) 45%, transparent 70%)'}} />}
 				{([[T.lab, '#1fb8c8'], [T.ferida, '#28c8d0'], [T.seg, '#6a4ae0'], [T.so, '#c03aa0'], [T.cta, '#1fa8d0']] as [number, string][]).map(([t, c], j) => <Passagem key={j} s={s} t={t} c={c} sd={j * 10} />)}
 				<Textos s={s} T={T} />
 			</div>
@@ -231,7 +233,7 @@ export const cenasAgua = (b: Busca): Cena[] => {
 		como: i('Como uma'), voltar: b.at('voltar'), lagarta: b.at('lagarta'), dali: b.at('dali'), brotam: b.at('brotam'),
 		seg: i('O segredo') - 0.2, em22: i('Em dois mil'), acharam: b.at('acharam'), copias: b.at('cópias'), consertam: b.at('consertam'), agora: i('E agora'), dez: b.at('dezembro'), outro: b.at('outro'), mudando: b.at('mudando'), misterio: i('Mas o mistério'),
 		so: i('Só que') - 0.18, peixe: b.at('peixe'), come: b.at('come'), tart: i('Uma tartaruga'), tambem: b.at('também'), pode: i('Ela pode'), recomecar: b.at('recomeçar'), mas: i('mas não escapa'), escapa: b.at('escapa'),
-		cta: i('Segue Histórias') - 0.12, handle: b.at('Motions'), porque: i('Porque agora'), fim: b.say('no mar').fim + 0.33,
+		cta: i('Segue Histórias') - 0.12, handle: b.at('Motions'), porque: i('Porque agora'), fim: b.say('no mar').fim + 0.37,
 	};
 	const sons: [number, Som, number][] = [
 		[0, 'impacto', 0.55], [T.morrer, 'apagao', 0.4], [T.volta, 'subida', 0.45], [T.menor - 0.1, 'pro_whoosh_curto', 0.45], [T.unha, 'pro_pouso', 0.5], [T.final + 0.4, 'coracao', 0.55], [T.ponto, 'boom', 0.55],

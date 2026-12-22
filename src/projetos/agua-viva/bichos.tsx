@@ -135,7 +135,7 @@ const geoAnel = (() => {
 export const AnelVolta: React.FC<{s: number; pos: V3; raio: number; op: number; cor?: string; rot?: V3}> = ({s, pos, raio, op, cor = ROSA, rot = [0, 0, 0]}) =>
 	op <= 0.01 ? null : (
 		<group position={pos} rotation={rot}>
-			<mesh geometry={geoAnel} rotation={[0, 0, -s * 2.6]} scale={raio}><meshBasicMaterial color={new THREE.Color(cor).multiplyScalar(2.2)} toneMapped={false} transparent opacity={op} fog={false} /></mesh>
+			<mesh geometry={geoAnel} rotation={[0, 0, s * 2.6]} scale={[-raio, raio, raio]}><meshBasicMaterial color={new THREE.Color(cor).multiplyScalar(2.2)} toneMapped={false} transparent opacity={op} fog={false} side={THREE.DoubleSide} /></mesh>
 		</group>
 	);
 
@@ -295,7 +295,7 @@ const G_BO = {
 };
 export const BorboletaLagarta: React.FC<{s: number; pos: V3; k: number; esc?: number; op?: number}> = ({s, pos, k, esc = 1, op = 1}) => {
 	const m = useMemo(() => ({asa: new THREE.MeshBasicMaterial({color: new THREE.Color(ROSA).multiplyScalar(0.75), side: THREE.DoubleSide}), asa2: new THREE.MeshBasicMaterial({color: new THREE.Color('#ffb03a').multiplyScalar(0.95), side: THREE.DoubleSide}), linha: new THREE.MeshBasicMaterial({color: new THREE.Color('#ffd0f4').multiplyScalar(1.5), toneMapped: false}), corpo: matRim({base: '#5a2a6a', rim: '#ffb0f0', pot: 1.8, forca: 1}), lag: matRim({base: '#4f9a1a', rim: LIMA, pot: 1.8, forca: 1}), pinta: new THREE.MeshBasicMaterial({color: '#ffcf3a'})}), []);
-	const asa = 1 - eio(k / 0.55), lag = eio((k - 0.35) / 0.65), bate = Math.sin(s * 9) * 0.55 * asa;
+	const asa = 1 - eio(k / 0.72), lag = eio((k - 0.15) / 0.8), bate = Math.sin(s * 9) * 0.55 * asa;
 	const mat = lag > 0.4 ? m.lag : m.corpo;
 	// a borboleta (de pé) deita enquanto o corpo engorda e vira lagarta
 	return (

@@ -3,7 +3,7 @@
 import React, {useMemo} from 'react';
 import * as THREE from 'three';
 import {mergeGeometries} from 'three/examples/jsm/utils/BufferGeometryUtils.js';
-import {Brilho, D, L, Particulas, V3, chave, eio, eo, lerp, rnd} from '../seca-1877/base';
+import {Brilho, D, L, Letreiro, Particulas, V3, chave, eio, eo, lerp, rnd} from '../seca-1877/base';
 import {AGUA, AZUL, AnelVolta, BorboletaLagarta, LIMA, Medusa, Peixe, Polipo, ROSA, ROXO, Raios, Tartaruga, matRim, useRim} from './bichos';
 
 export const XL = 1000, XF = -1000, XD = 2000, XP = -2000;
@@ -68,8 +68,8 @@ export const Oceano0: React.FC<{s: number; T: D; volta: boolean}> = ({s, T, volt
 			<Medusa s={s} pos={[0, Math.sin(s * 0.9) * 0.12, 0]} rot={[0.08 + morre * 0.35, s * 0.12, 0.06 + morre * 0.45]} fraca={morre} n={64} tent={2.5} />
 			<AnelVolta s={s} pos={[0, -0.5, 0]} raio={lerp(1.2, 2.25, eo((s - T.volta) / 0.4))} op={anel} />
 			{dedo > -26 && !volta && <Dedo y={dedo} />}
-			{!volta && s > T.final && <Peixe s={s} pos={[px, 3.5, -17]} rot={[0, 0.55, 0]} esc={2} boca={boca} />}
-			<Cardume s={s} n={13} caixa={[[-13, -13, -30], [13, 15, -7]]} op={0.75} />
+			{!volta && s > T.final && <Peixe s={s} pos={[px, 1.6, -17]} rot={[0, 0.55, 0]} esc={2} boca={boca} />}
+			<Cardume s={s} n={13} sd={33} caixa={[[-13, -13, -30], [13, 15, -7]]} op={0.75} />
 			<Particulas s={s} n={330} caixa={[[-16, -16, -34], [16, 18, 10]]} cor="#9fe8ff" tam={0.12} vel={[0.12, -0.35, 0]} op={0.7} />
 		</group>
 	);
@@ -77,7 +77,7 @@ export const Oceano0: React.FC<{s: number; T: D; volta: boolean}> = ({s, T, volt
 
 // ================================================================ 2 · laboratório
 const Estudante: React.FC<{s: number; pos: V3; lado: number; cabelo: string; olha: number; oculos?: boolean; longo?: boolean}> = ({s, pos, lado, cabelo, olha, oculos, longo}) => {
-	const pele = <meshStandardMaterial color="#c98a68" roughness={0.75} />, jaleco = <meshStandardMaterial color="#d6e4ec" roughness={0.85} />, cab = <meshStandardMaterial color={cabelo} roughness={0.8} />;
+	const pele = <meshStandardMaterial color="#c98a68" roughness={0.75} />, jaleco = <meshStandardMaterial color="#a9bccb" roughness={0.9} />, cab = <meshStandardMaterial color={cabelo} roughness={0.8} />;
 	const resp = Math.sin(s * 1.6 + lado) * 0.05;
 	return (
 		<group position={pos} rotation={[0, -lado * 0.42, 0]}>
@@ -106,7 +106,7 @@ const Estudante: React.FC<{s: number; pos: V3; lado: number; cabelo: string; olh
 			{[1, -1].map((d) => (
 				<group key={d} position={[d * 1.95, 1.9, 0.2]} rotation={[-0.75, 0, d * 0.12]}>
 					<mesh position={[0, -1.25, 0]}><capsuleGeometry args={[0.52, 1.9, 6, 14]} />{jaleco}</mesh>
-					<group position={[0, -2.4, 0]} rotation={[-0.75, 0, -d * 0.5]}><mesh position={[0, -0.75, 0]}><capsuleGeometry args={[0.44, 1.3, 6, 14]} />{jaleco}</mesh><mesh position={[0, -1.8, 0]} scale={[0.4, 0.5, 0.3]}><sphereGeometry args={[1, 14, 10]} />{pele}</mesh></group>
+					<group position={[0, -2.4, 0]} rotation={[-0.75, 0, d * lado > 0 ? 0.1 * d : -d * 0.05]}><mesh position={[0, -0.75, 0]}><capsuleGeometry args={[0.44, 1.3, 6, 14]} />{jaleco}</mesh><mesh position={[0, -1.8, 0]} scale={[0.4, 0.5, 0.3]}><sphereGeometry args={[1, 14, 10]} />{pele}</mesh></group>
 				</group>
 			))}
 		</group>
@@ -139,7 +139,7 @@ const Frasco: React.FC<{pos: V3; cor: string; esc?: number}> = ({pos, cor, esc =
 };
 const POL_LAB = Array.from({length: 15}, (_, i) => { const r = 1.42 * Math.sqrt((i + 0.4) / 15), a = i * 2.4; return {p: [Math.cos(a) * r, 0.22, Math.sin(a) * r] as V3, t: rnd(i, 60)}; });
 export const Laboratorio: React.FC<{s: number; T: D}> = ({s, T}) => {
-	const vidro = useRim({base: '#06202c', rim: '#a8f4ff', pot: 2.1, forca: 1.1, adit: true, lados: true});
+	const vidro = useRim({base: '#06202c', rim: '#8fe4f4', pot: 2.6, forca: 0.6, adit: true, lados: true});
 	const novo = eio((s - T.quando) / 0.7), acha = eo((s - T.fundo) / 0.5); // tempo passa; depois eles olham de novo
 	const gira = -s * 0.5 - 22 * novo;
 	const vieram = L((s - T.vieram + 0.1) / 0.3);
@@ -147,7 +147,7 @@ export const Laboratorio: React.FC<{s: number; T: D}> = ({s, T}) => {
 		<group position={[XL, 0, 0]}>
 			<hemisphereLight args={['#5a86d8', '#101828', 0.75]} />
 			<directionalLight position={[-8, 14, 12]} intensity={0.75} color="#8fb4ff" />
-			<pointLight position={[0, 3, 0.6]} intensity={lerp(75, 95, acha)} distance={22} color="#46f0e0" />
+			<pointLight position={[0, 3, 0.6]} intensity={lerp(34, 48, acha)} distance={22} color="#8fe6f0" />
 			<pointLight position={[-6.6, 7, -1]} intensity={55} distance={16} color="#ffb46a" />
 			<pointLight position={[7, 10, 4]} intensity={60} distance={22} color="#c06aff" />
 			{/* bancada e parede */}
@@ -180,8 +180,8 @@ export const Laboratorio: React.FC<{s: number; T: D}> = ({s, T}) => {
 				<group rotation={[0, 0, gira]}><mesh position={[0, 0.42, 0.18]}><boxGeometry args={[0.08, 0.95, 0.04]} /><meshBasicMaterial color="#1a2a40" /></mesh></group>
 				<group rotation={[0, 0, gira / 6 + 2]}><mesh position={[0, 0.28, 0.2]}><boxGeometry args={[0.11, 0.62, 0.04]} /><meshBasicMaterial color="#d8327e" /></mesh></group>
 			</group>
-			<Estudante s={s} pos={[-3.5, 0.6, -5.2]} lado={-1} cabelo="#2a1a14" olha={acha} />
-			<Estudante s={s} pos={[3.5, 0.3, -5.2]} lado={1} cabelo="#b8823a" olha={acha} oculos />
+			<Estudante s={s} pos={[-4.1, 0.6, -5.6]} lado={-1} cabelo="#2a1a14" olha={acha} />
+			<Estudante s={s} pos={[4.1, 0.3, -5.6]} lado={1} cabelo="#a8482a" olha={acha} oculos />
 			<Microscopio pos={[4.3, 0, 0.7]} rot={-0.5} />
 			<Frasco pos={[-3.7, 0, 1.2]} cor={ROSA} esc={0.9} /><Frasco pos={[-5.3, 0, 0]} cor={AZUL} esc={1.15} />
 			{/* luminária */}
@@ -190,7 +190,7 @@ export const Laboratorio: React.FC<{s: number; T: D}> = ({s, T}) => {
 			<mesh material={vidro} position={[0, 2.3, 0]}><cylinderGeometry args={[1.8, 1.8, 4.6, 48, 1, true]} /></mesh>
 			<mesh position={[0, 4.62, 0]} rotation={[Math.PI / 2, 0, 0]}><torusGeometry args={[1.82, 0.09, 10, 56]} /><meshBasicMaterial color="#9fdcea" /></mesh>
 			<mesh position={[0, 0.1, 0]}><cylinderGeometry args={[1.82, 1.82, 0.2, 48]} /><meshStandardMaterial color="#5ab4c8" roughness={0.3} /></mesh>
-			<mesh position={[0, 0.215, 0]} rotation={[-Math.PI / 2, 0, 0]}><circleGeometry args={[1.74, 48]} /><meshStandardMaterial color="#7a6a4a" roughness={1} emissive="#1a4a4a" /></mesh>
+			<mesh position={[0, 0.215, 0]} rotation={[-Math.PI / 2, 0, 0]}><circleGeometry args={[1.74, 48]} /><meshStandardMaterial color="#5a4a38" roughness={1} emissive="#0a2a30" /></mesh>
 			<mesh position={[0, 4.1 + Math.sin(s * 1.5) * 0.015, 0]} rotation={[-Math.PI / 2, 0, 0]}><circleGeometry args={[1.76, 48]} /><meshBasicMaterial color="#5af4ec" transparent opacity={0.22} side={THREE.DoubleSide} depthWrite={false} /></mesh>
 			<Brilho pos={[0, 2.2, -1]} tam={9} cor="#1fd8d0" op={0.3} />
 			{[0, 1, 2, 3, 4].map((i) => {
@@ -209,6 +209,12 @@ export const Laboratorio: React.FC<{s: number; T: D}> = ({s, T}) => {
 
 // ================================================================ 3 · fundo do mar: a volta
 const altChao = (x: number, z: number) => Math.sin(x * 0.21) * 0.5 + Math.cos(z * 0.17 + x * 0.09) * 0.6 + Math.max(0, Math.hypot(x, z + 4) - 13) * 0.14 - 0.3 * Math.exp(-(x * x + z * z) / 30);
+const geoPedra = (() => {
+	const q = new THREE.IcosahedronGeometry(1, 3), pp = q.attributes.position;
+	for (let i = 0; i < pp.count; i++) { const v = new THREE.Vector3().fromBufferAttribute(pp, i), k = 1 + 0.13 * Math.sin(v.x * 6 + 1) * Math.cos(v.z * 5 + v.y * 3) * (1 - v.y * v.y); pp.setXYZ(i, v.x * k, Math.min(v.y * k, 0.97), v.z * k); }
+	q.computeVertexNormals();
+	return q;
+})();
 const Relevo: React.FC<{base?: string}> = ({base = '#14304a'}) => {
 	const g = useMemo(() => {
 		const p0 = new THREE.PlaneGeometry(130, 130, 110, 110).rotateX(-Math.PI / 2), p = p0.attributes.position;
@@ -265,13 +271,13 @@ export const Fundo: React.FC<{s: number; T: D}> = ({s, T}) => {
 	const cresce = eo((s - T.pol2 + 0.15) / 0.8), cisto = 1 - L((s - T.pol2) / 0.35);
 	const dias = L((s - T.poucos) / 0.2) * L((T.pol2 - s) / 0.3), broto = eio((s - T.dali + 0.5) / 0.9);
 	const pulso = s > T.vira ? 1 + 0.07 * Math.sin((s - T.vira) * 9) : 1;
-	const base = useRim({base: '#27506e', rim: '#5fd0ff', pot: 2.4, forca: 0.6});
+	const base = useRim({base: '#234a6a', rim: '#5fd0ff', pot: 2.4, forca: 0.6});
 	const k = eio((s - T.voltar + 0.35) / 1.15);
 	return (
 		<group position={[XF, 0, 0]}>
 			<Raios s={s} pos={[0, 30, -24]} op={0.1 + 0.16 * dias * (0.5 + 0.5 * Math.sin(s * 16))} cor="#5fd8ff" />
 			<Relevo /><Corais s={s} />
-			<mesh material={base} position={[0, altChao(0, 0) - 0.35, 0]} scale={[2.6, 0.62, 2.1]}><icosahedronGeometry args={[1, 4]} /></mesh>
+			<mesh material={base} geometry={geoPedra} position={[0, altChao(0, 0) - 0.72, 0]} scale={[2.1, 1.02, 1.8]} />
 			{cisto > 0 && <Medusa s={s} pos={[0, y, 0]} rot={[0.12 + ferida * 0.3 * (1 - bola), s * 0.15, ferida * 0.55 * (1 - bola)]} esc={lerp(1, 0.62, enc) * pulso * (0.4 + 0.6 * cisto)} morfo={bola} tent={2.4 * (1 - perde)} abre={lerp(0.55, 0.15, ferida)} fraca={ferida * (1 - bola) * 0.6} n={60} cor2={ROSA} cor={bola > 0.5 ? ROSA : AGUA} op={cisto} />}
 			{bola > 0 && cisto > 0 && <Brilho pos={[0, y, 0.3]} tam={2.6 * pulso} cor="#ff9ad8" op={0.6 * bola * cisto} />}
 			{/* pedacinhos dos tentáculos que se soltam */}
@@ -338,13 +344,14 @@ export const Codigo: React.FC<{s: number; T: D}> = ({s, T}) => {
 			{/* o gene acende e ganha cópias extras, uma de cada lado */}
 			{acende > 0 && s < T.agora + 0.8 && <Brilho pos={[0, yc, 0]} tam={17} cor={LIMA} op={0.25 * acende} />}
 			{copiaK > 0 && s < T.agora + 1 && [1, -1].map((d) => (
-				<group key={d} position={[d * 5.3 * copiaK, -yc * 0.45 + yc - 130 * eio((s - T.agora) / 1.7), 1.5 * copiaK]} scale={0.45 * copiaK + 0.02} rotation={[0, 0, d * -0.08]}>
+				<group key={d} position={[d * 3.9 * copiaK, -yc * 0.45 + yc - 130 * eio((s - T.agora) / 1.7), 1.5 * copiaK]} scale={0.45 * copiaK + 0.02} rotation={[0, 0, d * -0.08]}>
 					<group rotation={[0, giro * 1.8 * d, 0]}><group position={[0, -yc + yc * 0.45 / 0.45 * 1, 0]}><mesh geometry={g.c1} material={copia} /><mesh geometry={g.c2} material={copia} /><primitive object={d > 0 ? g.cd.m : g.cd2.m} /></group></group>
 				</group>
 			))}
 			{/* conserto: uma faísca percorre a hélice e fecha a falha */}
 			{conserta > 0 && s < T.agora + 0.6 && [0, 1].map((j) => { const u = L((s - T.consertam) / 0.9), a = u * 9 + j * Math.PI + giro; return <Brilho key={j} pos={[Math.cos(a) * 3.6, yc - 6 + u * 13, Math.sin(a) * 3.6 + 0.4]} tam={3.4} cor="#eaff9a" op={0.95 * Math.sin(L(u) * Math.PI)} />; })}
 			{s > T.acharam && quebra > 0.02 && s < T.agora && <Brilho pos={[0, yc + 2.5, 3.4]} tam={2 + Math.sin(s * 20) * 0.4} cor="#ff4a4a" op={0.7 * quebra * acende} />}
+			{s > T.misterio && <group position={[0, Y_CEL, 0]} rotation={[0, Math.sin((s - T.misterio) * 1.6) * 0.35, 0]}><Letreiro texto="?" tam={7.5} pos={[0, 0, 0]} cor="#c86aff" forca={1.5} prof={0.2} escala={eo((s - T.misterio) / 0.5) * (1 + 0.04 * Math.sin(s * 6))} /><Brilho pos={[0, 0, -1.5]} tam={19} cor={ROXO} op={0.45 * eo((s - T.misterio) / 0.6)} /></group>}
 			{cel && CEL.map((c, i) => {
 				const muda = T.mudando - 0.25 + c.t * 1.1, k = eio((s - muda) / 0.45), alvo = 1 + (i % 2), entra = eo((s - T.agora + 0.3 - c.t * 0.5) / 0.6), ap = 1 - some * (c.t < 0.75 ? 0.92 : 0.2);
 				const y = c.p[1] + Math.sin(s * 0.9 + i) * 0.25, antes = [mcel.a, mcel.na] as const, dep = alvo === 1 ? ([mcel.b, mcel.nb] as const) : ([mcel.c, mcel.nc] as const);
@@ -365,7 +372,7 @@ export const Codigo: React.FC<{s: number; T: D}> = ({s, T}) => {
 // ================================================================ 5 · os caçadores
 export const Cacadores: React.FC<{s: number; T: D}> = ({s, T}) => {
 	// peixe: atravessa da direita e engole em "come"; tartaruga: vem da esquerda e morde em "também"
-	const bote = T.come + 0.12, dx = s < bote ? lerp(26, 3.2, Math.pow(L((s - T.peixe + 0.9) / (bote - T.peixe + 0.9)), 1.6)) : 3.2 - (s - bote) * 17;
+	const bote = T.come + 0.12, dx = s < bote ? lerp(15, 3.2, Math.pow(L((s - T.peixe + 0.9) / (bote - T.peixe + 0.9)), 1.6)) : 3.2 - (s - bote) * 17;
 	const bocaP = s < bote ? eio((s - bote + 0.75) / 0.5) : 1 - eo((s - bote) / 0.12);
 	const morde = T.tambem + 0.2, tx = s < morde ? lerp(-19, -3.9, eio((s - T.tart + 1.1) / (morde - T.tart + 1.1))) : -3.9 + (s - morde) * 5;
 	const bocaT = s < morde ? eio((s - morde + 0.6) / 0.45) : 1 - eo((s - morde) / 0.12);
@@ -382,7 +389,7 @@ export const Cacadores: React.FC<{s: number; T: D}> = ({s, T}) => {
 			{/* a que sobrou recomeça, mas a sombra continua rondando */}
 			{vivo && <><Medusa s={s} pos={[0, 9 + Math.sin(s) * 0.15, -2]} esc={1.3 * eo((s - T.pode + 0.4) / 0.5)} morfo={chave(s, [[T.recomecar - 0.1, 0], [T.recomecar + 0.35, 0.95], [T.recomecar + 0.8, 0.95], [T.mas + 0.15, 0]])} tent={chave(s, [[T.recomecar - 0.1, 2.3], [T.recomecar + 0.35, 0], [T.recomecar + 0.8, 0], [T.mas + 0.4, 2.3]])} n={56} />
 				<AnelVolta s={s} pos={[0, 8.7, -1.5]} raio={2.6} op={L((s - T.recomecar + 0.15) / 0.2) * L((T.escapa - s) / 0.3)} /></>}
-			{s > T.mas - 0.6 && <Peixe s={s} pos={[lerp(27, 5.5, eio((s - T.mas + 0.6) / 2.2)), 10.5, -13]} rot={[0, 0.5, -0.05]} esc={1.9} boca={eio((s - T.escapa) / 0.7)} />}
+			{s > T.mas - 0.6 && <Peixe s={s} pos={[lerp(27, 5.5, eio((s - T.mas + 0.6) / 1.7)), 10.5, -13]} rot={[0, 0.5, -0.05]} esc={1.9} boca={eio((s - T.escapa) / 0.7)} />}
 			<Cardume s={s} n={13} sd={70} caixa={[[-13, -13, -30], [13, 20, -9]]} op={0.65} vel={0.7} />
 			<Particulas s={s} n={300} caixa={[[-16, -14, -30], [16, 22, 8]]} cor="#a8c8ff" tam={0.12} vel={[-0.5, 0.2, 0]} op={0.7} />
 		</group>
