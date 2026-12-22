@@ -163,7 +163,7 @@ const Textos: React.FC<{s: number; T: D}> = ({s, T}) => {
 			<Neon s={s} de={T.exige + 0.35} ate={T.quatro - 0.05} topo={425} tam={190} cor={VERDE}>US$ {pt(chave(s, [[T.exige + 0.35, 0], [T.quatro - 0.4, 200000]]))}</Neon>
 			<Neon s={s} de={T.quatro} ate={T.seattle - 0.08} topo={330} tam={140} cor={AMBAR}>4 PARAQUEDAS</Neon>
 			<Neon s={s} de={T.recebe - 0.05} ate={T.solta - 0.05} topo={250} tam={160} cor={VERDE}>RECEBE TUDO</Neon>
-			<Neon s={s} de={T.solta} ate={T.oav - 0.1} topo={250} tam={150} cor={AZUL}>35 PASSAGEIROS<Sub>LIVRES</Sub></Neon>
+			<Neon s={s} de={T.solta} ate={T.oav - 0.1} topo={250} tam={165} cor={AZUL}>PASSAGEIROS<Sub>LIVRES</Sub></Neon>
 			<Capitulo s={s} de={T.oav + 0.1} n={3} nome="O SALTO" cor={ROXO} />
 			<Neon s={s} de={T.tres} ate={T.desce - 0.08} topo={260} tam={215} cor={ROXO}>{pt(chave(s, [[T.tres, 0], [T.tres + 0.75, 3000]]))} M<Sub>DE ALTURA</Sub></Neon>
 			<Neon s={s} de={T.desce + 0.1} ate={T.pula - 0.12} topo={260} tam={125} cor={AMBAR}>A ESCADA TRASEIRA</Neon>
