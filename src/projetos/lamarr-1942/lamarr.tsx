@@ -36,7 +36,7 @@ const trechos = (T: D): Trecho3D[] => {
 			{t: T.torpedo - 0.4, p: x([7, 1.0, 14], XM), a: x([-1.5, 0.2, 7], XM), f: 54},
 			{t: T.torpedo + 0.3, p: x([6.2, -2.0, 5], XM), a: x([0, -2.8, 0.4], XM), f: 58},
 			{t: T.ponto, p: x([5.2, -1.9, -5.5], XM), a: x([0, -2.6, 1], XM), f: 58},
-			{t: T.inimigo - 0.35, p: x([5.4, -1.6, 3], XM), a: x([0.3, -2.4, -5], XM), f: 58},
+			{t: T.inimigo - 0.35, p: x([5.4, -1.6, 3], XM), a: x([-0.5, -2.4, -5], XM), f: 58},
 			{t: T.inimigo + 0.5, p: x([1.9, -1.3, 11.5], XM), a: x([0.4, -2.2, -14], XM), f: 56},
 			{t: T.embaralha + 0.6, p: x([2.2, -1.6, 10], XM), a: x([0.1, -2.6, -8], XM), f: 56},
 			{t: T.perde1, p: x([2.4, -1.9, 9], XM), a: x([0.3, -3.2, -4], XM), f: 56},
@@ -81,8 +81,8 @@ const trechos = (T: D): Trecho3D[] => {
 			{t: T.nem + 0.1, p: x([0.6, 3.5, 3.5], XB), a: x([0, 4.2, -14], XB), f: 54},
 			{t: T.mas - 0.4, p: x([0, 3.6, -29], XB), a: x([0, 4.6, -48], XB), f: 56},
 			{t: T.mas + 0.6, p: x([-2.0, 5.6, ZB + 22], XB), a: x([0, 5.3, ZB], XB), f: 54},
-			{t: T.bluetooth + 0.6, p: x([3.2, 6.0, ZB + 20.5], XB), a: x([0, 5.3, ZB], XB), f: 54},
-			{t: T.seisc + 0.4, p: x([-1.6, 6.0, ZB + 19.5], XB), a: x([0, 5.3, ZB], XB), f: 54},
+			{t: T.bluetooth + 0.6, p: x([3.2, 6.0, ZB + 21.5], XB), a: x([0, 5.3, ZB], XB), f: 54},
+			{t: T.seisc + 0.4, p: x([-1.6, 6.0, ZB + 21.5], XB), a: x([0, 5.3, ZB], XB), f: 54},
 			{t: T.noventa, p: x([0, 8.4, ZB + 6], XB), a: x([0, 9, ZB], XB), f: 50},
 		]},
 		// 5 · o prêmio e a chamada: de volta ao palco, até o enquadramento do começo
@@ -148,7 +148,7 @@ const Textos: React.FC<{s: number; T: D}> = ({s, T}) => {
 			<Neon s={s} de={T.nem + 0.15} ate={T.mas - 0.05} topo={235} tam={120} cor={OURO}>OUTROS PENSARAM<br />ANTES</Neon>
 			<Neon s={s} de={T.bluetooth - 0.08} ate={T.seisc - 0.35} topo={190} tam={175} cor={TURQ}>BLUETOOTH</Neon>
 			<Neon s={s} de={T.seisc - 0.33} ate={T.noventa - 0.04} topo={165} tam={200} cor={ROSA}>{String(Math.round(chave(s, [[T.seisc - 0.33, 79], [T.seisc + 0.45, 1600]]))).replace(/\B(?=(\d{3})+$)/g, '.')}<Sub tam={42}>TROCAS POR SEGUNDO</Sub></Neon>
-			<Capitulo s={s} de={T.noventa + 0.08} n={5} nome="O PRÊMIO" cor={OURO} />
+			<Capitulo s={s} de={T.noventa + 0.08} n={5} nome="O PRÊMIO" cor={TURQ} />
 			<Neon s={s} de={T.contam - 0.0} ate={T.hora - 0.1} topo={250} tam={250} cor={OURO}>1997</Neon>
 			<Neon s={s} de={T.hora - 0.03} ate={T.cta - 0.02} topo={250} tam={158} cor={ROSA}>“JÁ ERA HORA”</Neon>
 			{s > T.cta - 0.05 && (

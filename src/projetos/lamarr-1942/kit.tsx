@@ -193,7 +193,7 @@ export const Rolo: React.FC<{pos: V3; esc?: number; anda: number; cor: string; l
 	const mat = useMemo(() => {
 		const p = papel(), mapa = p.mapa.clone(), furos = p.furos.clone();
 		mapa.repeat.set(1, alt / 3); furos.repeat.set(1, alt / 3);
-		return new THREE.MeshStandardMaterial({map: mapa, emissiveMap: furos, emissive: new THREE.Color(cor), roughness: 0.85, side: THREE.DoubleSide});
+		return new THREE.MeshStandardMaterial({map: mapa, color: new THREE.Color('#6f5c6e'), emissiveMap: furos, emissive: new THREE.Color(cor), roughness: 0.85, side: THREE.DoubleSide});
 	}, [cor, alt]);
 	mat.map!.offset.y = mat.emissiveMap!.offset.y = anda;
 	mat.emissiveIntensity = 0.3 + 3 * liga;

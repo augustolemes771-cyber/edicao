@@ -76,7 +76,7 @@ export const Arquivo: React.FC<{s: number; T: D}> = ({s, T}) => {
 				{abre > 0.05 && <mesh geometry={g.pastas}><meshStandardMaterial color="#c8a468" roughness={0.9} /></mesh>}
 			</group>
 			{s < T.gaveta + 0.12 && (
-				<group position={[0, lerp(4.9, yG + 0.3, cai) + arco, zF + 1.0]} rotation={[-0.05 - cai * 0.1, Math.sin(s * 1.1) * 0.1 * (1 - cai) , Math.sin(s * 0.9) * 0.02]} scale={lerp(0.74, 0.42, cai)}>
+				<group position={[0, lerp(4.5, yG + 0.3, cai) + arco, zF + 1.0]} rotation={[-0.05 - cai * 0.1, Math.sin(s * 1.1) * 0.1 * (1 - cai) , Math.sin(s * 0.9) * 0.02]} scale={lerp(0.69, 0.42, cai)}>
 					<mesh><boxGeometry args={[3.0, 4.13, 0.03]} /><meshStandardMaterial color="#8a7c60" /></mesh>
 					<mesh position={[0, 0, 0.02]}><planeGeometry args={[3.0, 4.13]} /><meshBasicMaterial map={t.folha} color={[0.4, 0.4, 0.4]} /></mesh>
 					{s > T.aprovada && <mesh position={[0.1, -0.75, 0.035]} rotation={[0, 0, 0.16]} scale={bate(T.aprovada)}><planeGeometry args={[2.3, 0.75]} /><meshBasicMaterial map={t.ok} transparent /></mesh>}
