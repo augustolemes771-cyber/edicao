@@ -8,7 +8,7 @@ const p = (nome: string, de: number, ate: number, modo: 'sobre' | 'cheia' = 'sob
 
 const cenas: Cena[] = [
 	p('trailerBase', 0, 132, 'cheia'),
-	p('trailerLogo', 20, 24, 'sobre', {cy: 0.45, larg: 0.7}),
+	p('trailerLogo', 20, 24, 'sobre', {cy: 0.62, larg: 0.66}),
 	p('trailerLogo', 128, 132, 'sobre', {cy: 0.13, larg: 0.42}),
 ];
 

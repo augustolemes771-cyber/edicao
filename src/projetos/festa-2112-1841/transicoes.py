@@ -111,6 +111,8 @@ def janela(a, b, u):
     esc_r = float(np.hypot(acum[0, 0], acum[1, 0]))
     c = cv2.transform(c0[None, None], acum[:2])[0, 0] * k
     a1, b1, ang1 = sa * esc_r * k, sb * esc_r * k, ang + float(np.degrees(np.arctan2(acum[1, 0], acum[0, 0])))
+    cresce = 1 + 0.11 * suave((u - 0.45) / 0.3)
+    a1, b1 = a1 * cresce, b1 * cresce
     voo = float(np.clip((u - 0.16) / 0.84, 0, 1)) ** 1.6
     anda = suave(voo * 1.4)
     px, py = c[0] + (W / 2 - c[0]) * anda, c[1] + (H / 2 - c[1]) * anda
@@ -159,6 +161,17 @@ def _camada(img, alfa, e, cx, cy, dx, dy):
     return (cv2.warpAffine(img, M, (W, H), borderMode=cv2.BORDER_REFLECT),
             cv2.warpAffine(alfa, M, (W, H), borderMode=cv2.BORDER_CONSTANT))
 
+def _principal(al):
+    """Só a maior figura do recorte (tira gente vizinha e bolinhas soltas), sem buracos."""
+    sm = (al > 110).astype(np.uint8)
+    cs, _ = cv2.findContours(sm, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+    if not cs:
+        return al
+    zona = np.zeros_like(sm)
+    cv2.drawContours(zona, [max(cs, key=cv2.contourArea)], -1, 1, -1)
+    zona = cv2.dilate(zona, np.ones((7, 7), np.uint8))
+    return (al.astype(np.float32) * zona).astype(np.uint8)
+
 def _contorno(base, alfa, forca):
     sm = cv2.resize(alfa, (270, 480), interpolation=cv2.INTER_AREA)
     anel = (cv2.dilate(sm, np.ones((5, 5), np.uint8)).astype(np.float32) - sm.astype(np.float32)).clip(0, 255) / 255
@@ -168,6 +181,7 @@ def dj_chega(a, b, u, alfa_b):
     """O DJ da cena seguinte entra por cima da atual, grande, assenta; o cenário dele chega depois."""
     fundo_a = cv2.convertScaleAbs(zoom(a, 1 + 0.14 * u, 0.5, 0.45), alpha=1 - 0.45 * suave(u / 0.5))
     t = suave(u / 0.75)
+    alfa_b = _principal(alfa_b)
     pessoa, al = _camada(b, alfa_b, 1 + 0.55 * (1 - t), 0.5, 0.75, 0, 0.10 * (1 - t))
     w = suave((u - 0.45) / 0.55)
     base = cv2.addWeighted(fundo_a, 1 - w, b, w, 0) if w > 0 else fundo_a
@@ -194,21 +208,24 @@ def rastro(a, b, u, alfa_a):
     w = suave(u / 0.45)
     out = cv2.addWeighted(a, 1 - w, zoom(b, 1.14 - 0.14 * suave(u), 0.5, 0.5), w, 0)
     t = suave((u - 0.2) / 0.8)
+    rampa = np.clip(np.linspace(0, 1 / 0.16, alfa_a.shape[1], dtype=np.float32), 0, 1)
+    suave_borda = (alfa_a.astype(np.float32) * rampa[None, :]).astype(np.uint8)
     for n in (4, 3, 2, 1, 0):
-        pessoa, al = _camada(a, alfa_a, 1.0 + 0.05 * n * t, 0.5, 0.6, 1.25 * max(0.0, t - n * 0.09) ** 1.4, 0)
+        pessoa, al = _camada(a, alfa_a if n == 0 else suave_borda, 1.0 + 0.05 * n * t, 0.5, 0.6, 1.25 * max(0.0, t - n * 0.09) ** 1.4, 0)
         op = (1 - 0.19 * n) * (1 - suave((u - 0.75) / 0.25)) * (1.0 if n == 0 else suave((u - 0.2) / 0.2))
         out = mistura(out, pessoa, al.astype(np.float32) / 255 * op)
     return out
 
-def silhueta(a, b, u, alfa_a):
-    """A silhueta do DJ vira a passagem: a cena seguinte aparece dentro dela, que cresce até tomar a tela."""
-    t = suave(u)
-    _, al = _camada(a, alfa_a, 1 + 7.0 * t ** 2.4, 0.5, 0.62, 0, 0)
-    fora = cv2.convertScaleAbs(zoom(a, 1 + 0.2 * t, 0.5, 0.55), alpha=1 - 0.55 * suave(u / 0.4))
-    m = al.astype(np.float32) / 255 * suave(u / 0.28)
-    out = mistura(fora, zoom(b, 1.12 - 0.12 * t, 0.5, 0.5), m)
-    w = suave((u - 0.72) / 0.28)
-    return cv2.addWeighted(out, 1 - w, b, w, 0) if w > 0 else out
+def troca_fundo(a, b, u, alfa_a):
+    """O DJ fica parado no lugar enquanto o cenário atrás dele é empurrado pela cena seguinte; depois ele sai por baixo."""
+    W = a.shape[1]
+    x = int(round(W * suave(u / 0.62)))
+    fundo = np.hstack([a, b])[:, x:x + W].copy()
+    if 0 < x < W:
+        fundo[:, max(0, W - x - 3):W - x + 3] = 255
+    s = suave((u - 0.55) / 0.45)
+    pessoa, al = _camada(a, _principal(alfa_a), 1 + 0.06 * suave(u), 0.5, 0.6, 0, 1.05 * s * s)
+    return mistura(fundo, pessoa, al.astype(np.float32) / 255)
 
 def pb(a, b, u, alfa_a):
     """O fundo perde a cor e escurece, só o DJ fica colorido; a cena seguinte sobe por baixo."""
@@ -273,12 +290,12 @@ def fatias(a, b, u):
     return out
 
 RECORTE_DE_QUEM_ENTRA = {'dj_chega', 'clones'}
-RECORTE_DE_QUEM_SAI = {'dj_fica', 'rastro', 'silhueta', 'pb'}
+RECORTE_DE_QUEM_SAI = {'dj_fica', 'rastro', 'troca_fundo', 'pb'}
 
 # plano que ENTRA -> (tipo, meia duração em quadros, parâmetros)
 ESPECIAIS = {
     1: ('fatias', 9, ()), 5: ('janela', 12, ()),
     3: ('fumaca', 7, ()), 8: ('fumaca', 7, ()), 40: ('fumaca', 4, ()), 49: ('fumaca', 8, ()),
-    6: ('dj_chega', 8, ()), 27: ('rastro', 6, ()), 38: ('silhueta', 7, ()), 46: ('pb', 7, ()), 51: ('feixe', 8, ()), 64: ('clones', 8, ()),
+    6: ('dj_chega', 8, ()), 27: ('rastro', 6, ()), 38: ('troca_fundo', 7, ()), 46: ('pb', 7, ()), 51: ('feixe', 8, ()), 64: ('clones', 8, ()),
 }
-FUNCOES = {'fatias': fatias, 'feixe': feixe, 'rastro': rastro, 'silhueta': silhueta, 'pb': pb, 'clones': clones, 'janela': janela, 'mesa': mesa, 'iris': iris, 'fumaca': fumaca, 'dj_chega': dj_chega, 'dj_fica': dj_fica}
+FUNCOES = {'fatias': fatias, 'feixe': feixe, 'rastro': rastro, 'troca_fundo': troca_fundo, 'pb': pb, 'clones': clones, 'janela': janela, 'mesa': mesa, 'iris': iris, 'fumaca': fumaca, 'dj_chega': dj_chega, 'dj_fica': dj_fica}

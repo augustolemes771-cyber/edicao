@@ -73,12 +73,12 @@ PLANO = [
     s(2, '1956', 25.4, 1.0, 'estourado', 0.45, 0.28),
     s(4, '1943', 46.6, (1.2, 0.6), 'escuro', 0.5, 0.6),
     # ── galera (64-96) ──
-    s(4, '1944', 11.0, 1.0, 'escuro'),
+    s(4, '1945', 26.6, 1.0, 'escuro'),
     s(2, '1948', 24.0, 1.0, 'escuro', 0.5, 0.6),
     s(2, '1950', 23.0, 0.7, 'escuro'),
     s(2, '1948', 13.4, 1.0, 'estourado'),
     s(2, '1954', 4.9, 0.8, 'estourado', 0.55, 0.2),
-    split(4, ('1955', 19.6), ('1943', 14.2), ('1948', 14.4)),
+    split(4, ('1945', 31.0), ('1943', 14.2), ('1948', 14.4)),
     s(4, '1939', 28.2, (0.6, 1.5), 'drop', 0.4, 0.4),
     s(2, '1959', 31.0, 0.6, 'escuro', 0.6, 0.4),
     s(2, '1959', 34.0, 0.7, 'escuro', 0.4, 0.45),
@@ -101,7 +101,7 @@ PLANO = [
     s(2, '1939', 9.2, 1.0, 'drop', 0.4, 0.3),
     s(4, '1945', 22.8, 1.0, 'drop', 0.5, 0.3),
     s(4, '1940', 4.3, 0.8, 'escuro', 0.45, 0.25),
-    s(4, '1960', 5.9, 0.45, 'estourado', 0.5, 0.28),
+    s(4, '1945', 13.4, 0.45, 'estourado', 0.5, 0.28),
 ]
 assert abs(sum(c['b'] for c in PLANO) - 132) < 1e-6, sum(c['b'] for c in PLANO)
 
@@ -421,7 +421,7 @@ if __name__ == '__main__':
                             '-movflags', '+faststart', SAIDA + '.novo.mp4'], stdin=subprocess.PIPE)
     total = 0
     for f in quadros():
-        if total < q(33) and not q(20) <= total < q(24):   # legenda só na abertura; some enquanto a logo está na tela
+        if total < q(32) and not q(20) <= total < q(24):   # legenda só na abertura; some enquanto a logo está na tela
             f = legenda(f, total / 30)
         if total >= q(120):                      # assinatura final: parada por cima, não anda com as transições
             f = nome_fim(f, total - q(120))

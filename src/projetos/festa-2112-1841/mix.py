@@ -322,7 +322,7 @@ def montar():
 
     # abertura: o refrão de PUXA O LANÇA já no primeiro segundo (a base entra na batida 8), alternando o volume
     x = faixa('B', 46.94, 8, 0, 33, -15)
-    pontos = [(0, -4), (4, -2), (7, -5), (8, 0), (12, -3), (16, 0), (20, -3), (24, -1), (28, 0), (33, 0)]
+    pontos = [(0, 2), (4, 4), (7, -1), (8, 0), (12, -3), (16, 0), (20, -3), (24, -1), (28, 0), (33, 0)]
     env = np.interp(np.arange(len(x)) / SR / T, [p[0] for p in pontos], [p[1] for p in pontos])
     x = variavel(x, 'lp', 3500, 18000, curva=1.0) * db(env)[:, None]
     put(musica, 0, fade(x, SR // 8, SR // 5))
