@@ -5,17 +5,11 @@
   "A ficha casou a seção errada (AD 04): pela ordem das queixas e pelo conteúdo este vídeo é o AD 03 - Mounjarin Psyllium.",
   "orig.mov = gravação da criadora em 30 fps constantes e ganho só nas falas do gancho (gravadas 3-9 dB mais baixas); original intacto em bruto-criadora.mov. Gancho montado com scripts/duplas-lado.py (2 personagens no mesmo quadro, máscara RVM).",
   "Fora do final: 2 tomadas anteriores de 'O problema é que' e o recado 'Gente, editor, não coloca isso'.",
-  "Par 4: quem responde espera em câmera lenta 4x (só 1,0 s de espera gravado para 3,9 s de pergunta).",
-  "Legenda segue a fala: 'Nossa... sabe?', 'coisinha... viu?', 'daqui um pouquinho', 'tá? Melhor do que ficar misturando pó em copo, né? E virar aquela meleca', 'Só não comete'."
+  "Legenda segue a fala: 'Nossa... sabe?', 'coisinha... viu?', 'daqui um pouquinho', 'tá? Melhor do que ficar misturando pó em copo, né? E virar aquela meleca', 'Só não comete'.",
+  "Par 4 do gancho: a espera de quem responde vem de logo depois da mesma resposta (49,9-52,3 s, 1,65x, com o copo) e salta para a resposta, como no par 1; a criadora só gravou 1,0 s de espera antes dela.",
+  "CTA: em 'Mas olha, elas não duram muito, viu?' a tela volta inteira (sem o pote) porque ela se inclina e a seta fixa cobria a boca na tela dividida."
  ],
- "_pendenciasUsuario": [
-  {
-   "tipo": "desvio-ref",
-   "pediu": "2 personagens no mesmo quadro o tempo todo da pergunta",
-   "temos": "no 4º par a criadora gravou só 1,0 s de espera antes da resposta; usada em câmera lenta 4x para cobrir 3,9 s",
-   "bloqueia": false
-  }
- ],
+ "_pendenciasUsuario": [],
  "_produtoFisico": true,
  "_musica": "Espresso - Sabrina Carpenter",
  "legenda": "meio",
@@ -34,6 +28,12 @@
   },
   {
    "de": 92.14,
+   "ate": 100.32,
+   "img": "public/projetos/lo-1812-0582/mounjarin-psyllium.webp",
+   "modo": "topo"
+  },
+  {
+   "de": 102.74,
    "ate": 106.44,
    "img": "public/projetos/lo-1812-0582/mounjarin-psyllium.webp",
    "modo": "topo"
