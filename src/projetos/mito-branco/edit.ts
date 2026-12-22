@@ -28,7 +28,7 @@ export const mitoBranco = mitoEdit({
 		['Depois a festa', ['fogos', 'milhões']],
 		['E os terreiros'],
 		['Ou seja'],
-		['repete um gesto', ['!afro']],
+		['repete um gesto', ['!fé']],
 		['Agora me conta', ['cor']],
 		['E segue'],
 	],
