@@ -36,8 +36,8 @@ export const Gancho: P = ({cena}) => {
 			<Camada k={0.4}><Colina y={1060} cor="#4c5cb0" alt={60} semente={3} /><Pinheiro x={90} y={1130} s={0.9} cor="#2a4a80" /><Pinheiro x={980} y={1110} s={1.05} cor="#2a4a80" /></Camada>
 			<Camada k={0.65}><Halo y={980} r={680} cor="#ffc26a" /><Colina y={1220} cor="#8ea4e0" alt={50} semente={6} /><Pinheiro x={-20} y={1330} s={1.5} cor="#1f5560" /><Pinheiro x={1100} y={1300} s={1.5} cor="#1f5560" /></Camada>
 			<Camada>
-				<NoelPintado x={540} y={1800} s={1.6} t={t} area={direitaDe(x, t)} expressao="surpreso" olhar={-0.5} olharY={0.5} bracoE={[64, 40]} bracoD={[64, 40]} />
-				<Rolo x={x - 20} y={1290 + Math.sin(t * 7) * 46} s={0.95} rot={-8} />
+				<NoelPintado x={540} y={1870} s={1.62} t={t} area={direitaDe(x, t)} expressao="surpreso" olhar={-0.5} olharY={0.5} bracoE={[34, 116]} bracoD={[34, 116]} />
+				<Rolo x={x - 20} y={1330 + Math.sin(t * 7) * 46} s={0.95} rot={-8} />
 			</Camada>
 			<Camada k={1.4}><Colina y={1420} cor="#5a6cba" alt={26} semente={9} borda="#7f92d8" /></Camada>
 			<Neve t={t} n={50} />
@@ -54,8 +54,8 @@ const mn02: P = ({cena}) => {
 		<Quadro cena={cena} ceu="vermelho" de={[560, 940, 1.02]} para={[590, 880, 1.16]} entra="empurra" tremor={0.18} sai="circulo" texto={<Selo t={t} fase="mito" />}>
 			<Camada k={0.2}><Raios x={640} y={820} giro={t * 12} opacity={0.2} /></Camada>
 			<Camada k={0.5}>{Array.from({length: 22}, (_, i) => <circle key={i} cx={rnd(i) * 1200 - 60} cy={1700 - ((t * (160 + rnd(i) * 200) + rnd(i + 9) * 1700) % 1700)} r={12 + rnd(i + 4) * 34} fill="none" stroke={COR.creme} strokeWidth={6} opacity={0.35} />)}</Camada>
-			<Camada><Halo x={680} y={860} r={560} /><Garrafa x={690} y={1430 - (1 - k) * 1400} s={1.72} rot={6 - (1 - k) * 20} t={t} /></Camada>
-			<Camada k={1.15}><Noel x={250} y={1640} s={1.2} t={t} expressao="convencido" olhar={1} cabeca={-4} bracoD={[112, -6]} bracoE={[34, 60]} /></Camada>
+			<Camada><Halo x={680} y={860} r={560} /><Garrafa x={730} y={1430 - (1 - k) * 1400} s={1.72} rot={6 - (1 - k) * 20} t={t} /></Camada>
+			<Camada k={1.15}><Noel x={280} y={1650} s={1.2} t={t} expressao="convencido" olhar={1} cabeca={-4} bracoD={[112, -6]} bracoE={[34, 60]} /></Camada>
 			<Camada k={1.4}><path d={`M-300 1440 Q120 ${1380 + Math.sin(t * 3) * 14} 540 1430 T1400 1410 V2400 H-300Z`} fill={COR.vermelho2} /><path d={`M-300 1440 Q120 ${1380 + Math.sin(t * 3) * 14} 540 1430 T1400 1410`} stroke="#ff8d70" strokeWidth={12} fill="none" /></Camada>
 		</Quadro>
 	);
@@ -89,11 +89,11 @@ const mn04: P = ({cena}) => {
 	return (
 		<Quadro cena={cena} ceu="teatro" de={[540, 960, 1]} para={[540, 860, 1.25]} entra="tinta" texto={<><Selo t={t} fase="mito" /><Titulo t={t} y={400} linhas={[{t: 'ERA UMA VEZ...', tam: 132, em: 0.3, cor: COR.ouro}]} /></>}>
 			<Camada k={0.4}><Colina y={940} cor="#27336b" semente={2} /><Estrelas t={t} ate={900} /><Colina y={1090} cor="#4a5aa8" semente={5} alt={50} />{[120, 330, 780, 960].map((x, i) => <Pinheiro key={x} x={x} y={1180 + (i % 2) * 20} s={1.1} />)}</Camada>
-			<Camada k={0.8}><rect x={-300} y={1230} width={1700} height={900} fill="#7a4428" />{Array.from({length: 13}, (_, i) => <path key={i} d={`M${540 + (i - 6) * 110} 1230 L${540 + (i - 6) * 260} 1900`} stroke="#4f2a22" strokeWidth={8} />)}</Camada>
-			<Camada><path d="M540 -300 L200 1330 H880Z" fill="#fff0c0" opacity={0.2} /><ellipse cx={540} cy={1330} rx={340} ry={50} fill="#fff0c0" opacity={0.35} /><Noel x={540} y={1340} s={0.95 + 0.03 * Math.sin(t * 3)} t={t} cor={VERDE} expressao="alegre" bracoE={[40 + 60 * a, 30]} bracoD={[40 + 60 * a, 30]} /></Camada>
+			<Camada k={0.8}><rect x={-300} y={1170} width={1700} height={900} fill="#7a4428" />{Array.from({length: 13}, (_, i) => <path key={i} d={`M${540 + (i - 6) * 110} 1170 L${540 + (i - 6) * 260} 1900`} stroke="#4f2a22" strokeWidth={8} />)}</Camada>
+			<Camada><path d="M540 -300 L200 1270 H880Z" fill="#fff0c0" opacity={0.2} /><ellipse cx={540} cy={1270} rx={340} ry={50} fill="#fff0c0" opacity={0.35} /><Noel x={540} y={1275} s={0.95 + 0.03 * Math.sin(t * 3)} t={t} cor={VERDE} expressao="alegre" bracoE={[40 + 60 * a, 30]} bracoD={[40 + 60 * a, 30]} /></Camada>
 			<Camada k={1.15}><Cortina abre={a} t={t} /></Camada>
-			<Camada k={1.2}><Sanefa y={130 - 40 * L(t / dur)} /></Camada>
-			<Camada k={1.5}><Plateia t={t} y={1500} /></Camada>
+			<Camada k={1.2}><Sanefa y={56 - 30 * L(t / dur)} /></Camada>
+			<Camada k={1.5}><Plateia t={t} y={1440} /></Camada>
 		</Quadro>
 	);
 };
