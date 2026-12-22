@@ -14,10 +14,10 @@
    "img": "public/projetos/lo-1912-130/foto1-volume.png",
    "modo": "canto",
    "box": [
-    574,
+    600,
     40,
-    490,
-    378
+    464,
+    358
    ]
   },
   {
@@ -68,10 +68,14 @@
    "de": 61.595,
    "arquivo": "public/projetos/lo-1912-130/piii.wav",
    "dur": 0.37,
-   "volume": 1.6
+   "volume": 0.36
   }
  ],
  "cortar": [
+  [
+   91.1,
+   92.12
+  ],
   [
    122.56,
    124.2
@@ -89,7 +93,8 @@
   "Fotos recortadas da própria ref 1792771746691 (1ª = jeans, 4ª = calça roxa, 'joroba de búfalo'); a 1ª fica à direita, acima do dedo; headline ao lado dela, no topo, em 3 linhas curtas para não tapar rosto nem legenda.",
   "'b@rriga' censurada na legenda; mudo medido pela energia; transcricao-editada por causa do @ é falsa conhecida.",
   "_musica: o roteiro não pede música; é só o nome do arquivo; nenhuma música no vídeo (regra 13).",
-  "Cortado 'Perfeita.' (122,78-123,46 s): comentário da criadora sobre a tomada, fora da copy."
+  "Cortado 'Perfeita.' (122,78-123,46 s): comentário da criadora sobre a tomada, fora da copy.",
+  "Cortado 'e curruma' (91,20-91,93 s): falso começo que o Whisper engoliu (dito errado e repetido certo em 92,20 s 'e cúrcuma'), visto no espectrograma e no whisper-janela."
  ],
  "_pendenciasUsuario": []
 }
