@@ -72,7 +72,16 @@
   }
  ],
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   41.35,
+   41.5
+  ],
+  [
+   59.88,
+   60.03
+  ]
+ ],
  "_avisos": [
   "REPETIÇÃO SUSPEITA 'o intestino travado. Quando o intestino' = duas frases diferentes da copy, não é tomada.",
   "Transcrição encaixada por alinhamento forçado MMS_FA (Whisper adiantava até 4 s); original em transcricao-orig.json.",
