@@ -331,14 +331,14 @@ export const Codigo: React.FC<{s: number; T: D}> = ({s, T}) => {
 	return (
 		<group position={[XD, 0, 0]}>
 			{s < T.outro + 1 && (
-				<group rotation={[0, giro, 0]}>
+				<group position={[0, -130 * eio((s - T.agora) / 1.7), 0]} rotation={[0, giro, 0]}>
 					<mesh geometry={g.f1} material={azul} /><mesh geometry={g.f2} material={roxo} /><primitive object={g.d.m} /><primitive object={g.d.nos} />
 				</group>
 			)}
 			{/* o gene acende e ganha cópias extras, uma de cada lado */}
 			{acende > 0 && s < T.agora + 0.8 && <Brilho pos={[0, yc, 0]} tam={17} cor={LIMA} op={0.25 * acende} />}
 			{copiaK > 0 && s < T.agora + 1 && [1, -1].map((d) => (
-				<group key={d} position={[d * 5.3 * copiaK, -yc * 0.45 + yc, 1.5 * copiaK]} scale={0.45 * copiaK + 0.02} rotation={[0, 0, d * -0.08]}>
+				<group key={d} position={[d * 5.3 * copiaK, -yc * 0.45 + yc - 130 * eio((s - T.agora) / 1.7), 1.5 * copiaK]} scale={0.45 * copiaK + 0.02} rotation={[0, 0, d * -0.08]}>
 					<group rotation={[0, giro * 1.8 * d, 0]}><group position={[0, -yc + yc * 0.45 / 0.45 * 1, 0]}><mesh geometry={g.c1} material={copia} /><mesh geometry={g.c2} material={copia} /><primitive object={d > 0 ? g.cd.m : g.cd2.m} /></group></group>
 				</group>
 			))}
