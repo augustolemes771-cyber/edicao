@@ -136,6 +136,7 @@ const Textos: React.FC<{s: number; T: D}> = ({s, T}) => {
 			<Gancho op={s < 5 ? L((T.volta - 0.08 - s) / 0.16) : L((s - T.fim + 0.34) / 0.28)} />
 			<Neon s={s} de={T.volta - 0.05} ate={T.menor - 0.1} topo={225} tam={182} cor={ROSA}>VOLTA A SER<br />JOVEM</Neon>
 			<Neon s={s} de={T.menor} ate={T.final - 0.05} topo={225} tam={250} cor={AGUA} baixo="MENOR QUE A SUA UNHA">4,5 mm</Neon>
+			<Neon s={s} de={T.final + 0.12} ate={T.ponto - 0.45} topo={245} tam={150} cor={ROXO}>NO FINAL<br />VOCÊ VAI VER</Neon>
 			<Neon s={s} de={T.ponto - 0.4} ate={T.lab - 0.05} topo={225} tam={170} cor={VERMELHO} cima="ATÉ ELE TEM UM">PONTO FRACO</Neon>
 			<Capitulo s={s} de={T.lab + 0.12} n={1} nome="O POTE" cor={AGUA} />
 			<Neon s={s} de={T.anos - 0.1} ate={T.dois + 0.35} topo={425} tam={210} cor={ROXO} baixo="ITÁLIA">ANOS 80</Neon>

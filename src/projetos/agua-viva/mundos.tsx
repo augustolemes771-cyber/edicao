@@ -59,7 +59,7 @@ export const Oceano0: React.FC<{s: number; T: D; volta: boolean}> = ({s, T, volt
 	// s negativo na chamada do fim: mesma conta, chega em 0 igual ao primeiro quadro
 	const morre = volta ? 0 : eio((s - T.morrer + 0.25) / 0.45) * (1 - eo((s - T.volta) / 0.4)), anel = volta ? 0 : L((s - T.volta) / 0.2) * L((T.menor - 0.15 - s) / 0.35);
 	const dedo = volta ? -40 : chave(s, [[T.menor - 0.25, -26], [T.unha - 0.15, -0.6], [T.final + 0.1, -0.6], [T.final + 1.0, -34]]);
-	const px = volta ? 60 : lerp(34, -3, eio((s - T.final - 0.35) / 2.2));
+	const px = volta ? 60 : lerp(34, -3, eio((s - T.final - 0.2) / 1.9));
 	const boca = volta ? 0 : 0.12 + 0.88 * eio((s - T.ponto + 0.35) / 0.6);
 	return (
 		<group>
