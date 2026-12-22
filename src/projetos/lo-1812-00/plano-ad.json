@@ -9,7 +9,12 @@
  "fotos": [],
  "produto": [],
  "_roteiro": "Lorena: 18/12 AD 01 - Complexo B - Revita Beauty (NÃO mostra o produto em nenhuma parte -> B-roll do pote SEM FUNDO, pequeno, por cima, no canto de cima à direita, sem tela dividida); piii em 'perigoso' (legenda PERIG@SO); legenda vermelho padrão; seta do CTA até o fim; sem headline; sem música",
- "cortar": [],
+ "cortar": [
+  [
+   22.0,
+   22.5
+  ]
+ ],
  "manter": [
   [
    62.7,
@@ -56,6 +61,7 @@
   }
  ],
  "_avisos": [
+  "Hesitação cortada: 22,00-22,50 s do bruto, 'é...' entre 'depois' e 'não vê efeito' (o Whisper do bruto não transcreveu; palavra posta com _inserida para o cortar valer).",
   "Whisper do bruto adiantado 0,3-3,1 s: transcrição encaixada por alinhamento forçado MMS_FA (out/lo-1812-00-alinhar.py + out/lo-1812-00-preparar.py; original em transcricao-orig.json).",
   "REPETIÇÕES do ads-literal ('o problema', 'na forma', 'toma, toma, toma', 'complexo B', 'na forma de') = anáforas da própria copy, mantidas.",
   "'Revitabior/Revitabiori' (Whisper) = 'Revita Beauty', dividido em duas palavras.",

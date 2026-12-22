@@ -303,9 +303,17 @@
  {
   "text": " depois",
   "startMs": 21562,
-  "endMs": 22062,
+  "endMs": 21990,
   "timestampMs": null,
   "confidence": 0.999977
+ },
+ {
+  "text": " é,",
+  "startMs": 22000,
+  "endMs": 22400,
+  "timestampMs": null,
+  "confidence": 0.999977,
+  "_inserida": true
  },
  {
   "text": " não",
