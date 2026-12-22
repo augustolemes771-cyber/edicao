@@ -5,7 +5,10 @@
   "Transcrição encaixada por alinhamento forçado MMS_FA (Whisper adiantado até ~1,9 s); original em transcricao-orig.json.",
   "ads-literal: REPETIÇÃO SUSPEITA do nome do NAC = as duas menções da própria copy, não é tomada; nenhuma tomada engolida.",
   "Bipes medidos pela energia (150-1500 Hz e >4,5 kHz, 20 ms); legenda da palavra censurada com @.",
-  "Roteiro pede gravação ao ar livre; ela gravou dentro de casa."
+  "Roteiro pede gravação ao ar livre; ela gravou dentro de casa.",
+  "Início: ataque de voz medido em 1.09 s do bruto; manter [1.0, 1.2] para não comer a 1ª sílaba.",
+  "Legenda: a fonte Anton sumiu de out/ass/fontes; render por out/li-1912-02-montar.py (fontsdir próprio).",
+  "Portão transcricao-editada = palavras bipadas grafadas com @ (regra 14/12): alarme falso."
  ],
  "_pendenciasUsuario": [
   {
@@ -22,6 +25,10 @@
  "headline": null,
  "cortar": [],
  "manter": [
+  [
+   1.0,
+   1.2
+  ],
   [
    7.38,
    7.52

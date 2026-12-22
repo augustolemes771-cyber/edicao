@@ -5,7 +5,11 @@
   "Transcrição encaixada por alinhamento forçado MMS_FA (Whisper adiantado até ~1,9 s); original em transcricao-orig.json.",
   "ads-literal: REPETIÇÃO SUSPEITA do nome do NAC = as duas menções da própria copy, não é tomada; nenhuma tomada engolida.",
   "Bipes medidos pela energia (150-1500 Hz e >4,5 kHz, 20 ms); legenda da palavra censurada com @.",
-  "Seção AD 04: desempate com o li-1912-111 (mesma copy) pela pasta '19 12 04' e pela seção livre; o irmão ficou no AD 01."
+  "Seção AD 04: desempate com o li-1912-111 (mesma copy) pela pasta '19 12 04' e pela seção livre; o irmão ficou no AD 01.",
+  "Início: ataque de voz medido em 0.81 s do bruto; manter [0.72, 1.0] para não comer a 1ª sílaba.",
+  "B-roll do produto (PNG sem fundo, canto de cima à esquerda) sobreposto depois do render: out/li-1912-04-sobrepor.py; remontar exige refazer a sobreposição.",
+  "Legenda: a fonte Anton sumiu de out/ass/fontes; render por out/li-1912-02-montar.py (fontsdir próprio).",
+  "Portão transcricao-editada = palavras bipadas grafadas com @ (regra 14/12): alarme falso."
  ],
  "_pendenciasUsuario": [],
  "legenda": "meio",
@@ -13,6 +17,10 @@
  "headline": null,
  "cortar": [],
  "manter": [
+  [
+   0.72,
+   1.0
+  ],
   [
    8.98,
    9.3

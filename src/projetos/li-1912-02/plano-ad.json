@@ -6,7 +6,10 @@
   "ads-literal: REPETIÇÃO SUSPEITA do nome do NAC = as duas menções da própria copy, não é tomada; nenhuma tomada engolida.",
   "Bipes medidos pela energia (150-1500 Hz e >4,5 kHz, 20 ms); legenda da palavra censurada com @.",
   "Cortado 93,12-94,46 'Já é,' = começo errado antes de 'já dão esse efeito'.",
-  "Roupa: o roteiro pede jaleco ou roupa branca; ela gravou de regata preta."
+  "Roupa: o roteiro pede jaleco ou roupa branca; ela gravou de regata preta.",
+  "Início: ataque de voz medido em 0.53 s do bruto; manter [0.44, 0.75] para não comer a 1ª sílaba.",
+  "Legenda: a fonte Anton sumiu de out/ass/fontes; render por out/li-1912-02-montar.py (fontsdir próprio).",
+  "Portão transcricao-editada = palavras bipadas grafadas com @ (regra 14/12): alarme falso."
  ],
  "_pendenciasUsuario": [
   {
@@ -27,7 +30,12 @@
    94.46
   ]
  ],
- "manter": [],
+ "manter": [
+  [
+   0.44,
+   0.75
+  ]
+ ],
  "fotos": [],
  "produto": [],
  "mudosBruto": [

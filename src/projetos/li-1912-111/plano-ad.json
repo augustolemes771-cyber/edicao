@@ -7,7 +7,11 @@
   "Bipes medidos pela energia (150-1500 Hz e >4,5 kHz, 20 ms); legenda da palavra censurada com @.",
   "Ficha casou a seção AD 04; a pasta é '19 12 01' e o AD 01 (Nac - Nação Verde) tem a MESMA copy; o AD 04 já é o li-1912-04. Usada a seção AD 01: piii também em 'inflamado', sem tela dividida.",
   "Ela fala '70% da população' (copy: 80%) e não fala 'brasileira': legenda segue a fala.",
-  "Roupa: o roteiro pede jaleco ou roupa branca; ela gravou de regata preta."
+  "Roupa: o roteiro pede jaleco ou roupa branca; ela gravou de regata preta.",
+  "Início: ataque de voz medido em 0.97 s do bruto; manter [0.87, 1.2] para não comer a 1ª sílaba.",
+  "B-roll do produto (PNG sem fundo, canto de cima à esquerda) sobreposto depois do render: out/li-1912-04-sobrepor.py; remontar exige refazer a sobreposição.",
+  "Legenda: a fonte Anton sumiu de out/ass/fontes; render por out/li-1912-02-montar.py (fontsdir próprio).",
+  "Portão transcricao-editada = palavras bipadas grafadas com @ (regra 14/12): alarme falso."
  ],
  "_pendenciasUsuario": [
   {
@@ -24,6 +28,10 @@
  "headline": null,
  "cortar": [],
  "manter": [
+  [
+   0.87,
+   1.2
+  ],
   [
    15.74,
    15.92
