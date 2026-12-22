@@ -213,7 +213,7 @@ def rastro(a, b, u, alfa_a):
     t = suave((u - 0.2) / 0.8)
     rampa = np.clip(np.linspace(0, 1 / 0.16, alfa_a.shape[1], dtype=np.float32), 0, 1)
     suave_borda = (alfa_a.astype(np.float32) * rampa[None, ::-1]).astype(np.uint8)
-    for n in (4, 3, 2, 1, 0):
+    for n in (2, 1, 0):
         pessoa, al = _camada(a, suave_borda, 1.0 + 0.05 * n * t, 0.5, 0.6, -1.25 * max(0.0, t - n * 0.09) ** 1.4, 0)
         op = (1 - 0.19 * n) * (1 - suave((u - 0.75) / 0.25)) * (1.0 if n == 0 else suave((u - 0.2) / 0.2))
         out = mistura(out, pessoa, al.astype(np.float32) / 255 * op)
@@ -313,6 +313,6 @@ RECORTE_DE_QUEM_SAI = {'dj_fica', 'rastro', 'troca_fundo', 'pb'}
 ESPECIAIS = {
     1: ('fatias', 9, ()), 5: ('janela', 12, ()),
     3: ('fumaca', 7, ()), 49: ('fumaca', 8, ()),
-    6: ('dj_chega', 8, ()), 27: ('rastro', 6, ()), 38: ('virar', 7, ()), 46: ('pb', 7, ()), 51: ('feixe', 8, ()), 64: ('clones', 8, ()),
+    6: ('dj_chega', 8, ()), 27: ('rastro', 6, ()), 38: ('virar', 7, ()), 46: ('pb', 7, ()), 52: ('feixe', 8, ()), 64: ('clones', 8, ()),
 }
 FUNCOES = {'virar': virar, 'fatias': fatias, 'feixe': feixe, 'rastro': rastro, 'troca_fundo': troca_fundo, 'pb': pb, 'clones': clones, 'janela': janela, 'mesa': mesa, 'iris': iris, 'fumaca': fumaca, 'dj_chega': dj_chega, 'dj_fica': dj_fica}

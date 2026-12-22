@@ -52,10 +52,11 @@ const Base: React.FC<{cena: CenaPeca}> = ({cena}) => {
 	if (b >= 130) brilho *= 1 - 0.85 * lim((b - 130) / 2);
 	// ── clarões ──
 	let clarao = 0;
-	for (const d of DROPS) clarao = Math.max(clarao, decai(G - qb(d), 9) * 0.95);
+	for (const d of DROPS) clarao = Math.max(clarao, decai(G - qb(d), 9) * (d === 104 ? 0.3 : 0.95)); // em 104 a passagem é o feixe
 	// vácuo antes das viradas: preto por 3 quadros
-	const preto = DROPS.some((d) => G >= qb(d) - 3 && G < qb(d));
-	const facho = b >= 32 && !(b >= 96 && b < 104) ? 0.3 : b < 24 ? 0.16 : 0;
+	const preto = DROPS.some((d) => d !== 104 && G >= qb(d) - 3 && G < qb(d));
+	const facho = b >= 75.8 && b < 80.2 ? 0 : b >= 32 && // tela em três: preto e branco sem luz colorida por cima
+		 !(b >= 96 && b < 104) ? 0.3 : b < 24 ? 0.16 : 0;
 	const lado = Math.sin((b / 4) * Math.PI);
 	const video: React.CSSProperties = {position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover'};
 	const camada: React.CSSProperties = {transform: e.transform, filter: `brightness(${brilho.toFixed(3)}) saturate(${sat.toFixed(3)}) contrast(${contraste})`};

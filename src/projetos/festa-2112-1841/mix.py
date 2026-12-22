@@ -373,7 +373,7 @@ def montar():
     put(sfx, 102, rufo(102, [(102, .25), (103, .125)], 103.5) * .2)
     # virada final: som da filmagem
     put(musica, 104, fade(bloco('festa', 104, 112, -13.5), 96, 1200))
-    put(sfx, 104, impacto(1.15, com_palma=True)); put(sfx, 104, sub_drop() * .55)
+    put(sfx, 104, impacto(.6)); put(sfx, 104, sub_drop() * .25)
     # despedida: BAGUNCEIRA
     troca(bloco('festa', 111, 112, -14), 112)
     put(musica, 112, fade(faixa('A', 43.32, 112, 112, 132, -12.5), 96, 4800))
