@@ -141,6 +141,7 @@ const Textos: React.FC<{s: number; T: D}> = ({s, T}) => {
 			<Neon s={s} de={T.cap1 + 0.3} ate={T.jupiter + 0.5} topo={1010} tam={210} cor={VIOLETA}>7 a.C.</Neon>
 			<Neon s={s} de={T.tres - 0.05} ate={T.kepler - 0.2} topo={215} tam={190} cor={[OURO, AZUL, ROSA][vez - 1]}>{vez}ª VEZ</Neon>
 			<Neon s={s} de={T.kepler} ate={T.soque - 0.05} topo={225} tam={150} cor={VIOLETA}>KEPLER<Sub tam={38}>ASTRÔNOMO · SÉCULO 17</Sub></Neon>
+			<Neon s={s} de={T.viraram - 0.1} ate={T.duas - 0.1} topo={215} tam={128} cor={ROSA}>NUNCA VIRARAM<br />UM SÓ</Neon>
 			<Neon s={s} de={T.duas - 0.05} ate={T.cap2 - 0.2} topo={215} tam={128} cor={AZUL}>2 LUAS CHEIAS<Sub>DE DISTÂNCIA</Sub></Neon>
 			<Capitulo s={s} de={T.cap2 + 0.1} n={2} nome="O COMETA" cor={AZUL} />
 			<Neon s={s} de={T.cap2 + 0.3} ate={T.registra - 0.1} topo={1010} tam={210} cor={AZUL}>5 a.C.</Neon>
@@ -209,7 +210,7 @@ export const cenasEstrela = (b: Busca): Cena[] => {
 	const i = (f: string) => b.say(f).inicio;
 	const T: D = {
 		repente: i('de repente, para'), para: i('para. É assim'), biblia: i('Bíblia descreve'), astronomia: i('astronomia ainda'), final: i('no final'), luz: i('luz pra você'),
-		cap1: i('Sete antes') - 0.12, jupiter: i('Júpiter e'), saturno: i('Saturno se'), tres: i('três vezes'), vezes: i('vezes no'), ano: i('ano. Kepler'), kepler: i('Kepler fez'), soque: i('Só que'), entre: i('entre os'), duas: i('duas luas'), luas: i('luas cheias'),
+		cap1: i('Sete antes') - 0.12, jupiter: i('Júpiter e'), saturno: i('Saturno se'), tres: i('três vezes'), vezes: i('vezes no'), ano: i('ano. Kepler'), kepler: i('Kepler fez'), soque: i('Só que'), viraram: i('viraram um'), entre: i('entre os'), duas: i('duas luas'), luas: i('luas cheias'),
 		cap2: i('Cinco antes') - 0.12, china: i('China, alguém'), registra: i('registra uma'), vassoura: i('vassoura, visível'), visivel: i('visível por'), setenta: i('setenta dias'), provavel: i('Provavelmente, um'), cometa: i('cometa. Ou'),
 		cap3: i('Ou uma nova') - 0.12, acende: i('acende de'), repente2: i('acende de'), depois: i('depois se'), apaga: i('apaga. Ninguém'), ninguem: i('Ninguém sabe'), certo: i('certo. Mas'),
 		cap4: i('Mas como') - 0.12, ceu: i('céu? Um'), estudo: i('estudo recente'), simulou: i('simulou: um'), poderia: i('poderia parecer'), parado: i('parado por'), algumas: i('algumas horas'),
