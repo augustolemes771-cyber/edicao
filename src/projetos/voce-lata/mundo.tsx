@@ -179,7 +179,7 @@ const Pedacos: React.FC<{humor: Humor; q: number; s: number}> = ({humor, q, s}) 
 	const abre = suave(rampa(s, T.pedacos - 0.3, T.pedacos + 0.3));
 	return (
 		<group>
-			<mesh geometry={geoLasca} material={liso(cor, 0.12 + quente * 0.4)} rotation={[0, 0, Math.sin(q * 0.12) * 0.08]} />
+			<mesh geometry={geoLasca} material={liso(cor, 0.1 + quente * 0.2)} rotation={[0, 0, Math.sin(q * 0.12) * 0.08]} />
 			<Rosto p={[0, 0, 0.2]} e={1} humor={humor} q={q} />
 			{Array.from({length: 16}).map((_, i) => {
 				const a = i * 2.4 + q * 0.012;
@@ -193,7 +193,7 @@ const Pedacos: React.FC<{humor: Humor; q: number; s: number}> = ({humor, q, s}) 
 const Gota: React.FC<{humor: Humor; q: number; s: number}> = ({humor, q, s}) => {
 	const frio = suave(rampa(s, T.liquido, T.liquido + 0.9));
 	const c = mix('#ffa13d', '#e6ebf2', frio);
-	const m = liso(c, 0.55 - frio * 0.3, 0.12, 0.2);
+	const m = liso(c, 0.4 - frio * 0.3, 0.12, 0.2);
 	const w = Math.sin(q * 0.2) * 0.07;
 	return (
 		<group>
@@ -223,7 +223,7 @@ const Lingote: React.FC<{humor: Humor; q: number; s: number}> = ({humor, q, s}) 
 		<group position={[0, (esp - 1.6) / 2, 0]} scale={[cheio, cheio, cheio]}>
 			<Caixa t={[comp, esp, 1.9]} c={mix('#ffb057', '#c9d1db', frio)} brilho={0.35 * (1 - frio) + 0.08} rug={0.3} metal={0.25} />
 			<Caixa p={[0, esp / 2 + 0.01, -0.5]} t={[comp * 0.92, 0.02, 0.18]} c="#ffffff" op={0.5} brilho={0.4} />
-			<group position={[0, vira * (esp / 2 + 0.42), 1.0 - vira * 0.75]} rotation={[-vira * 0.75, 0, 0]} scale={[1 + vira * 0.2, 1, 1]}>
+			<group position={[0, vira * (esp / 2 + 0.62), 1.0 - vira * 0.3]} rotation={[-vira * 0.35, 0, 0]} scale={[1 + vira * 0.2, 1, 1]}>
 				<Rosto e={1.15} humor={humor} q={q} />
 			</group>
 		</group>
@@ -611,8 +611,8 @@ const Chama: React.FC<{p: V3; e: number; q: number; k: number}> = ({p, e, q, k})
 	const v = 0.8 + Math.sin(q * 0.5 + k * 2) * 0.2;
 	return (
 		<group position={p} scale={[e, e * v, e]}>
-			<Cil p={[0, 0.7, 0]} raio={0.42} topo={0.02} alt={1.5} c="#ff7a1f" brilho={0.9} lados={8} />
-			<Cil p={[0, 0.5, 0.12]} raio={0.26} topo={0.02} alt={1} c="#ffe066" brilho={1.2} lados={8} />
+			<Cil p={[0, 0.7, 0]} raio={0.42} topo={0.02} alt={1.5} c="#ff5a14" brilho={0.5} lados={8} />
+			<Cil p={[0, 0.5, 0.12]} raio={0.26} topo={0.02} alt={1} c="#ffc531" brilho={0.7} lados={8} />
 		</group>
 	);
 };
@@ -654,11 +654,11 @@ const CARRO = 11.5;
 const trajeto: [number, V3][] = [
 	[0, [0, 2.75, 0.4]],
 	[T.jogar, [0, 2.75, 0.4]],
-	[T.jogar + 0.6, [3, 6, 0.8]],
+	[T.jogar + 0.6, [3, 4.9, 0.8]],
 	[T.jogar + 1.25, [6.4, 2.75, 0.9]],
 	[T.jogar + 1.5, [6.4, 2.9, 0.9]],
 	[T.recolhe, [6.4, 2.9, 0.9]],
-	[T.recolhe + 0.5, [8, 5.4, 1]],
+	[T.recolhe + 0.5, [8.4, 6.3, 1]],
 	[T.catador + 0.1, [CARRO, 3.75, 0.5]],
 	[T.catador + 0.8, [CARRO, 3.75, 0.5]],
 	[T.coop - 0.2, [23.5, 3.75, 0.5]],
@@ -695,7 +695,8 @@ const trajeto: [number, V3][] = [
 	[T.esmaga - 0.2, [125.4, 2.4, 0]],
 	[T.esmaga + 0.35, [131, 2.4, 0]],
 	[T.fininha, [135, 2.4, 0]],
-	[T.fininha + 0.4, [137.5, 2.4, 0]],
+	[T.fininha + 0.4, [137.6, 2.4, 0]],
+	[T.rolo - 0.05, [139.4, 2.4, 0]],
 	[T.rolo + 0.1, [142, 3.1, 0]],
 	[T.rolo + 0.5, [143, 3.3, 0]],
 	[T.maquina - 0.1, [143, 3.3, 0]],
@@ -714,8 +715,8 @@ const trajeto: [number, V3][] = [
 	[T.energia + 0.9, [185.3, 1.85, 0.8]],
 	[T.brasil - 0.3, [185.3, 1.85, 0.8]],
 	[T.brasil + 0.3, [193, 4, 2]],
-	[T.brasil + 0.9, [200, 2.1, 2.2]],
-	[T.talvez - 0.3, [200, 2.1, 2.2]],
+	[T.brasil + 0.9, [200, 2.75, 2.2]],
+	[T.talvez - 0.3, [200, 2.75, 2.2]],
 	[T.talvez + 0.35, [207, 6, 2.4]],
 	[T.talvez + 0.9, [214, 4, 2.4]],
 	[T.separa - 0.2, [214, 4, 2.4]],
@@ -742,7 +743,7 @@ const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => {
 	const prata = suave(rampa(s, T.liquido, T.liquido + 1));
 	const corMetal = mix('#ff9a2e', '#f3dcc0', prata * 0.75);
 	const luzPos: V3 = vx < 60 ? [vx, 7, 5] : vx < 150 ? [116, 5, 3] : [vx, 7, 5];
-	const luzForca = vx < 10 || vx > 206 ? 60 : vx > 100 && vx < 130 ? 130 : 0;
+	const luzForca = vx < 10 || vx > 206 ? 60 : vx > 100 && vx < 130 ? 70 : 0;
 	const poeNoite = 1 - suave(rampa(s, T.catador - 1, T.coop - 1));
 	return (
 		<group>
@@ -1009,8 +1010,8 @@ const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => {
 						<Caixa p={[0, 7, -1.9]} t={[8.4, 0.7, 2]} c="#5b6678" />
 						<Cil p={[-2.6, 9.4, -2]} raio={0.7} alt={4.6} c="#8b93a3" />
 						{/* metal líquido */}
-						<Caixa p={[0, 1.7, -0.1]} t={[6.7, 1.5, 4.2]} c={corMetal} brilho={0.75} />
-						<Caixa p={[0, 2.46, -0.1]} t={[6.7, 0.04, 4.2]} c={mix('#ffd070', '#eef1f5', prata)} brilho={0.7} />
+						<Caixa p={[0, 1.7, -0.1]} t={[6.7, 1.5, 4.2]} c={corMetal} brilho={0.4} />
+						<Caixa p={[0, 2.46, -0.1]} t={[6.7, 0.04, 4.2]} c={mix('#ffd070', '#eef1f5', prata)} brilho={0.35} />
 						{Array.from({length: 9}).map((_, i) => {
 							const v = (rnd(i, 1) + q * 0.018) % 1;
 							return <Esf key={i} p={[-3 + rnd(i, 2) * 6, 1.1 + v * 1.4, 2.02]} raio={0.09 + rnd(i, 3) * 0.12} c="#fff0b8" brilho={1} />;
@@ -1173,19 +1174,19 @@ const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => {
 			{perto(193, 207) ? (
 				<group>
 					<Piso x0={193} x1={205} a="#3f9d5a" b="#4bb069" lado={1.5} />
-					<Caixa p={[200, 5.9, -0.9]} t={[7.6, 7.4, 0.4]} c="#1f3a68" />
-					<Caixa p={[200, 9.7, -0.8]} t={[8, 0.3, 0.8]} c="#ffcf3a" />
+					<Caixa p={[200, 6.1, -0.9]} t={[7.6, 5.8, 0.4]} c="#1f3a68" />
+					<Caixa p={[200, 9.1, -0.8]} t={[8, 0.3, 0.8]} c="#ffcf3a" />
 					{[-3.95, 3.95].map((k) => (
-						<Caixa key={k} p={[200 + k, 4.9, -0.8]} t={[0.3, 9.8, 0.8]} c="#ffcf3a" />
+						<Caixa key={k} p={[200 + k, 4.6, -0.8]} t={[0.3, 9.2, 0.8]} c="#ffcf3a" />
 					))}
-					<Caixa p={[200, 1.1, -0.8]} t={[7.6, 2.2, 0.9]} c="#2f8f5b" />
+					<Caixa p={[200, 1.6, -0.8]} t={[7.6, 3.2, 0.9]} c="#2f8f5b" />
 					{Array.from({length: 100}).map((_, i) => {
 						const col = i % 10;
 						const lin = Math.floor(i / 10);
 						const acesa = i < 97 && s > T.brasil + 0.5 + i * 0.036;
-						return <Lata key={i} p={[196.9 + col * 0.69, 2.95 + lin * 0.68, -0.4]} e={0.3} c={acesa ? CORES[(col + lin) % 7] : '#56627a'} />;
+						return <Lata key={i} p={[196.9 + col * 0.69, 3.75 + lin * 0.53, -0.4]} e={0.26} c={acesa ? CORES[(col + lin) % 7] : '#56627a'} />;
 					})}
-					<Caixa p={[200, 0.5, 2.2]} t={[2.6, 0.94, 1.8]} c="#ffcf3a" />
+					<Caixa p={[200, 0.8, 2.2]} t={[2.6, 1.6, 1.8]} c="#ffcf3a" />
 					{[194.6, 196.6, 203.4, 205].map((x, i) => (
 						<Arvore key={x} p={[x, 0, i % 2 ? 2.8 : -2.8]} e={i % 2 ? 0.7 : 1.3} />
 					))}
@@ -1198,16 +1199,25 @@ const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => {
 					<Festa x={215} q={q + 20} />
 					<Piso x0={224} x1={230} a="#8d6a8f" b="#a07fa3" />
 					{(() => {
-						const y = 2.86 - 6 * suave(rampa(s, T.separa - 0.1, T.separa + 0.7)) - 4 * (1 - suave(rampa(s, T.talvez + 0.2, T.talvez + 0.9)));
+						const y = 4 - 8 * suave(rampa(s, T.separa - 0.1, T.separa + 0.6)) - 6 * (1 - suave(rampa(s, T.talvez + 0.1, T.talvez + 0.9)));
+						const pele = '#c98a5e';
 						return (
 							<group position={[214, y, 2.4]}>
-								<Caixa p={[0, -0.18, 0]} t={[1.7, 0.36, 1.5]} c="#c98a5e" />
-								<Cil p={[0.35, -2.2, 0.35]} r={[-0.12, 0, 0.12]} raio={0.62} topo={0.5} alt={3.8} c="#c98a5e" />
-								<Cil p={[0.5, -3.6, 0.5]} raio={0.85} alt={2.4} c="#ffffff" />
-								{[-0.62, -0.2, 0.22, 0.64].map((x, i) => (
-									<Caixa key={x} p={[x, 0.42, -0.78]} r={[0.12, 0, 0]} t={[0.34, 1.3 - Math.abs(i - 1.5) * 0.12, 0.32]} c="#d4966a" />
+								{/* palma atrás, dedos abraçando pela direita, polegar pela esquerda, braço saindo para baixo */}
+								<Caixa p={[0.1, -0.5, -0.8]} t={[1.6, 1.5, 0.4]} c={pele} />
+								{[-0.78, -0.53, -0.28, -0.03].map((dy, i) => (
+									<group key={dy}>
+										<Caixa p={[0.86, dy - 0.1, -0.2]} t={[0.24, 0.23, 1.1]} c={pele} />
+										<Caixa p={[0.68, dy - 0.1, 0.42]} r={[0, 0.6, 0]} t={[0.5 - i * 0.03, 0.22, 0.22]} c="#d4966a" />
+									</group>
 								))}
-								<Caixa p={[-0.98, 0.3, 0.25]} r={[0, 0, 0.25]} t={[0.34, 1.1, 0.38]} c="#d4966a" />
+								<Caixa p={[-0.84, -0.4, -0.2]} t={[0.28, 0.32, 1.1]} c={pele} />
+								<Caixa p={[-0.68, -0.36, 0.42]} r={[0, -0.6, 0]} t={[0.46, 0.3, 0.24]} c="#d4966a" />
+								<group position={[0.4, -1.1, -0.7]} rotation={[0, 0, 0.42]}>
+									<Cil p={[0, -0.8, 0]} raio={0.5} topo={0.42} alt={1.9} c={pele} />
+									<Cil p={[0, -3.4, 0]} raio={0.95} topo={0.68} alt={3.6} c="#ffffff" />
+									<Cil p={[0, -1.7, 0]} raio={0.74} alt={0.28} c="#ffd34d" />
+								</group>
 							</group>
 						);
 					})()}
@@ -1332,6 +1342,7 @@ const mundo: Mundo = {
 		[T.ima + 0.6, [34.4, 5.6, 17.5], [35.8, 3.2, 0], 42],
 		[T.gruda + 0.4, [38, 5, 15.5], [37, 3.2, 0], 42],
 		[T.direto + 0.3, [-2.5, 3, 14], [1, 0.4, 0], 42, 'g'],
+		[T.prensa + 0.25, [-1.5, 3, 16], [1, 0, 0], 42, 'g'],
 		// prensa
 		[T.aperta - 0.2, [48.4, 5.2, 16], [50, 2.8, 0], 42],
 		[T.bloco, [51.2, 4.6, 14], [50, 2.6, 0], 42],
@@ -1341,7 +1352,7 @@ const mundo: Mundo = {
 		[T.picada - 0.9, [3, 4, 18], [1, 0, 0], 43, 'g'],
 		// picador
 		[T.picada + 0.1, [94, 6.6, 18.5], [95, 3.9, 0], 42],
-		[T.pedacos + 0.3, [97.6, 4.8, 13.5], [96, 2.9, 0], 42],
+		[T.pedacos + 0.2, [0.6, 2, 14], [-0.4, 0, 0], 42, 'g'],
 		[T.tinta + 0.3, [-1.6, 2.4, 13.5], [0.4, 0, 0], 42, 'g'],
 		[T.forno - 0.3, [-2.4, 3, 15], [0.8, 0.2, 0], 42, 'g'],
 		// forno
@@ -1352,7 +1363,7 @@ const mundo: Mundo = {
 		[T.esfria + 0.5, [-1.6, 3.6, 14.5], [0.6, -0.2, 0], 42, 'g'],
 		[T.enorme + 0.4, [126.4, 5.4, 14.5], [125.2, 2.4, 0], 42],
 		[T.esmaga + 0.4, [129.6, 6.2, 16], [131.4, 2.6, 0], 42],
-		[T.fininha + 0.2, [137.4, 7.4, 13.5], [136.6, 2.1, 0], 42],
+		[T.fininha + 0.2, [137.4, 6.4, 12.5], [136.8, 2.1, 0], 42],
 		[T.rolo + 0.8, [141, 5.2, 14], [142.6, 2.7, 0], 42],
 		[T.maquina - 0.2, [143.6, 5, 13.5], [143, 2.8, 0], 42],
 		// máquina de latas
@@ -1382,12 +1393,12 @@ const mundo: Mundo = {
 		{texto: 'ABERTA', de: T.aberta, ate: T.vazia, ponto: 'voce', cor: '#ffcf3a'},
 		{texto: 'VAZIA', de: T.vazia, ate: T.vazia + 1.6, ponto: 'voce', cor: '#e5484d'},
 		{texto: 'CONHECE O SEU VALOR', de: t('conhece o seu'), ate: T.coop - 0.3, ponto: 'voce', cor: '#2f8f5b'},
-		{texto: 'ÍMÃ', de: T.ima, ate: T.gruda, ponto: [37, 7.8, 0], cor: '#e5484d'},
+		{texto: 'ÍMÃ', de: T.ima, ate: T.gruda, ponto: [39.2, 6.2, 0], cor: '#e5484d'},
 		{texto: 'FERRO GRUDA', de: t('separa o que'), ate: T.gruda - 0.1, ponto: [35.5, 5.4, 0.4], cor: '#8b5e46'},
 		{texto: 'ALUMÍNIO NÃO', de: T.gruda, ate: T.direto + 0.8, ponto: 'voce', cor: COR},
 		{texto: 'CENTENAS DE LATAS', de: T.bloco, ate: T.caminhao - 0.1, ponto: [50, 3.9, 0.6], cor: '#f4b63f'},
 		{texto: 'RUMO À FÁBRICA', de: T.anda, ate: T.picada - 0.7, ponto: 'voce', cor: '#2f6fd6'},
-		{texto: 'PICADOR', de: T.picada, ate: T.tinta - 0.4, ponto: [95, 7.2, 0], cor: '#e58a3c'},
+		{texto: 'PICADOR', de: T.picada, ate: T.tinta - 0.4, ponto: [97.2, 4.5, 1], cor: '#e58a3c'},
 		{texto: 'TCHAU, TINTA', de: T.tinta, ate: T.forno - 0.2, ponto: 'voce', cor: '#9b6be0'},
 		{texto: '+600 °C', de: t('mais de seiscentos'), ate: T.derrete + 0.2, ponto: [116, 7.4, 0], cor: '#ff7a1f'},
 		{texto: 'ALUMÍNIO LÍQUIDO', de: T.liquido, ate: T.esfria - 0.1, ponto: 'voce', cor: '#aab3bf'},
@@ -1400,7 +1411,7 @@ const mundo: Mundo = {
 		{texto: 'NOVA DE NOVO', de: T.brilha, ate: T.volta + 0.1, ponto: 'voce', cor: COR},
 		{texto: 'VOCÊ', de: T.volta + 1.4, ate: T.energia - 0.4, ponto: 'voce', cor: COR},
 		{texto: 'RECICLADA', de: T.energia + 0.9, ate: T.brasil - 0.4, ponto: 'voce', cor: '#4be08a'},
-		{texto: 'DO ZERO', de: T.energia + 1.9, ate: T.brasil - 0.4, ponto: [189.2, 8.5, 0.2], cor: '#e5484d'},
+		{texto: 'DO ZERO', de: T.energia + 1.9, ate: T.brasil - 0.4, ponto: [189.2, 5.4, 1.2], cor: '#e5484d'},
 	],
 	titulos: [
 		{texto: 'VOCÊ É UMA\nLATINHA', de: -1, ate: T.gelada - 0.3},
