@@ -259,7 +259,7 @@ const Choque: React.FC<{s: number; q: number}> = ({s, q}) => {
 						const d = 2.0 * (1 - vem * vem * vem) + 0.45;
 						return (
 							<group key={l} position={[l * d, 0.3 + Math.sin(q * 0.3 + l) * 0.12, 1.2]}>
-								<Esf raio={0.86} p={[0, 0, -0.1]} c="#3b0a18" />
+								<Esf raio={0.86} p={[0, 0, -0.35]} c="#3b0a18" />
 								<Particula p={[0, 0, 0]} raio={0.8} c={l < 0 ? '#d3203f' : '#3558d8'} />
 								<Toro raio={1.15} tubo={0.05} r={[1.1, q * 0.08 * l, 0]} c="#ffffff" brilho={0.8} />
 							</group>
@@ -322,8 +322,8 @@ const Sol: React.FC<{s: number; q: number; g: V3}> = ({s, q, g}) => {
 						return <Pedra key={i} p={[Math.cos(a) * r, Math.sin(a) * r, 0.1]} r={[i, q * 0.05, 0]} raio={0.09 + rnd(i, 3) * 0.17} c={['#ff8a1f', '#fff4c4', '#f2611a'][i % 3]} brilho={0.45} />;
 					})}
 					{/* multidão */}
-					{MULTIDAO.filter((m) => s < T.quando + 0.4 || Math.hypot(m.x - g[0], m.y - g[1]) > 2.6 + m.raio).map((m) => (
-						<Particula key={m.i} p={[m.x + Math.sin(q * 0.07 + m.i) * 0.08, m.y + Math.cos(q * 0.06 + m.i * 2) * 0.08, 0.5]} raio={m.raio} c={CORES[m.i % 4]} olhos={m.raio > 0.3} />
+					{MULTIDAO.map((m) => (
+						<Particula key={m.i} p={[m.x + Math.sin(q * 0.07 + m.i) * 0.08, m.y + Math.cos(q * 0.06 + m.i * 2) * 0.08, 0.5]} raio={m.raio * Math.max(0.001, suave(rampa(Math.hypot(m.x - g[0], m.y - g[1]) - m.raio, 0.8, 1.6)))} c={CORES[m.i % 4]} olhos={m.raio > 0.3} />
 					))}
 					{BATIDAS.map((b, i) => {
 						const d = s - b.s;
@@ -363,8 +363,9 @@ const Sol: React.FC<{s: number; q: number; g: V3}> = ({s, q, g}) => {
 				const u = (rnd(i, 9) + q * (0.0022 + rnd(i, 10) * 0.002)) % 1;
 				const r = 14.6 + raio + u * (8.6 - raio * 1.6);
 				const e = Math.min(1, u * 6, (1 - u) * 8);
-				if (Math.hypot(Math.cos(a) * r - g[0], Math.sin(a) * r - g[1]) < 2 + raio && s > T.perto) return null;
-				return <Bolha key={i} p={[Math.cos(a) * r, Math.sin(a) * r, 0.1]} raio={raio * e} q={q} k={i} />;
+				const perto = suave(rampa(Math.hypot(Math.cos(a) * r - g[0], Math.sin(a) * r - g[1]) - raio, 1.6, 2.8));
+				if (perto * e < 0.01) return null;
+				return <Bolha key={i} p={[Math.cos(a) * r, Math.sin(a) * r, 0.1]} raio={raio * e * perto} q={q} k={i} />;
 			})}
 			{/* chamas e arcos da superfície */}
 			{Array.from({length: 54}).map((_, i) => {
@@ -406,7 +407,9 @@ const Aviao: React.FC<{p: V3; e?: number; q: number}> = ({p, e = 1, q}) => (
 	</group>
 );
 
-const Planetas: React.FC<{q: number}> = ({q}) => (
+// O avião anda ao lado e vai ficando para trás enquanto a fala cita os anos de viagem.
+const aviaoEm = (s: number): V3 => [hermite([[T.caminho, 50], [T.levaria - 0.5, 57], [T.levaria + 0.9, 67], [T.ceu, 70]], s), 28, 0];
+const Planetas: React.FC<{q: number; s: number}> = ({q, s}) => (
 	<group>
 		{/* a rota: pontinhos do Sol à Terra */}
 		{Array.from({length: 40}).map((_, i) => (
@@ -428,7 +431,7 @@ const Planetas: React.FC<{q: number}> = ({q}) => (
 		{Array.from({length: 34}).map((_, i) => (
 			<Pedra key={i} p={[6 + rnd(i, 1) * 78, 15 + rnd(i, 2) * 10, -8 - rnd(i, 3) * 6]} r={[q * 0.02 + i, i, 0]} raio={0.2 + rnd(i, 4) * 0.5} c={i % 2 ? '#7f7aa8' : '#5d5a88'} />
 		))}
-		<Aviao p={[64 + q * 0.0, 28.2 + Math.sin(q * 0.05) * 0.2, 0]} e={1.15} q={q} />
+		<Aviao p={aviaoEm(s)} e={1} q={q} />
 		{/* Lua */}
 		<Globo p={[83, 22, -8]} raio={2.6} c="#d9d9e2" />
 		{[0, 1, 2, 3].map((i) => (
@@ -552,7 +555,7 @@ const Terra: React.FC<{s: number; q: number}> = ({s, q}) => {
 			<group position={[106.6, G, 1.9]}>
 				<Cil p={[0, 0.25, 0]} raio={1.6} alt={0.5} lados={26} c="#ff7ab0" />
 				<Cil p={[0, 0.3, 0]} raio={1.4} alt={0.46} lados={26} c="#5fd0ff" brilho={0.2} />
-				<Toro p={[0.2, 0.6, 0.1]} r={[Math.PI / 2, 0, 0]} raio={0.5} tubo={0.2} c="#ffcf3a" />
+				<Toro p={[0.2, 0.6, 0.1]} r={[Math.PI / 2, 0, 0]} raio={0.5} tubo={0.2} c="#e5484d" />
 			</group>
 			<Esf p={[103.9, G + 0.45, 2.7]} raio={0.45} c="#e5484d" />
 			<Toro p={[103.9, G + 0.45, 2.7]} r={[0, 0.6, 0.4]} raio={0.42} tubo={0.08} c="#ffffff" />
@@ -619,7 +622,7 @@ const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => {
 			{s > T.perto && estrelas > 0
 				? Array.from({length: 320}).map((_, i) => <Esf key={i} p={[-24 + rnd(i, 1) * 150, 4 + rnd(i, 2) * 56, -26 - rnd(i, 3) * 14]} raio={(0.09 + rnd(i, 4) * 0.17) * estrelas * (Math.floor(q / 7 + i) % 6 ? 1 : 1.5)} c={i % 5 ? '#ffffff' : '#ffe3a0'} brilho={1.2} />)
 				: null}
-			{s > T.sup && s < T.nuvem ? <Planetas q={q} /> : null}
+			{s > T.sup && s < T.nuvem ? <Planetas q={q} s={s} /> : null}
 			{/* riscos de velocidade */}
 			{voo > 0
 				? Array.from({length: 22}).map((_, i) => {
@@ -639,7 +642,7 @@ const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => {
 };
 
 const ESP = ['#07081f', '#2b1a4a'];
-const AZUL = ['#3f9ff0', '#cdeeff'];
+const AZUL = ['#3f9ff0', '#86c8f5'];
 const mundo: Mundo = {
 	personagem: Faisca,
 	cenario: Cenario,
@@ -790,7 +793,7 @@ const mundo: Mundo = {
 		{texto: '+100 MIL ANOS', de: T.cem - 0.1, ate: T.quando + 0.2, ponto: [-3.4, 17.3, 2], cor: '#e5262d'},
 		{texto: 'BOLHA DE GÁS', de: T.bolhas + 0.5, ate: T.repente, ponto: 'voce', cor: '#ff7a1f'},
 		{texto: '300.000 km/s', de: T.trezentos, ate: T.caminho, ponto: 'voce', cor: '#ffcf3a'},
-		{texto: 'AVIÃO: ANOS', de: T.levaria - 0.4, ate: T.oito - 0.4, ponto: [64, 30.6, 0], cor: '#2f6fd6'},
+		{texto: 'AVIÃO: ANOS', de: T.levaria - 0.2, ate: T.levaria + 1.3, ponto: [64.5, 30, 0], cor: '#2f6fd6'},
 		{texto: '8 min 20 s', de: T.oito, ate: T.ceu + 0.3, ponto: 'voce', cor: '#ffcf3a'},
 		{texto: 'CALOR = VOCÊ', de: T.rosto + 0.3, ate: T.reclama, ponto: [JAN[0] - 0.2, G + 5.4, -3], cor: '#e5484d'},
 	],
