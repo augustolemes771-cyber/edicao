@@ -32,5 +32,9 @@ for k in range(REF + 1, len(G)):
     zona = cv2.GaussianBlur(cv2.warpAffine(cabeca, acum[:2], (1024, 1024)), (0, 0), 12)
     peso = zona * min(1.0, (k - REF) / 6)                        # entra aos poucos, sem salto
     atual = cv2.imread(os.path.join(O, f'{k}.png'), 0).astype(np.float32)
-    cv2.imwrite(os.path.join(D, f'{k}.png'), (atual * (1 - peso) + bom * peso).clip(0, 255).astype(np.uint8))
+    # soma os dois contornos (o cabelo nunca perde cobertura) e fecha as reentrâncias do alto da cabeça
+    soma = np.maximum(atual, bom * peso)
+    liso = cv2.morphologyEx(soma, cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (45, 45)))
+    liso = cv2.GaussianBlur(liso, (0, 0), 1.2)
+    cv2.imwrite(os.path.join(D, f'{k}.png'), (soma * (1 - zona) + liso * zona).clip(0, 255).astype(np.uint8))
 print('topo', topo, 'centro', cx, 'quadros', len(G))
