@@ -145,23 +145,23 @@ const Arroba: React.FC<{cena: CenaPeca}> = ({cena}) => {
 		[],
 	);
 	const dur = Math.round((cena.ate - cena.de) * 30);
-	const t = lim(frame / 40);
+	const t = lim(frame / 24); // entra no primeiro quadro e chega ao alto em 0,8 s
 	const p = 1 - (1 - t) ** 3; // chega rápido e assenta
-	const s = lim((frame - (dur - 12)) / 12); // saída: gira e sobe para fora
+	const s = lim((frame - (dur - 9)) / 9); // saída: gira e sobe para fora
 	const alto = (0.5 - (d.cy ?? 0.14)) * ALT;
 	const x = -larguraTela * 1.25 * (1 - p) + Math.sin(Math.PI * t) * larguraTela * 0.22;
 	const y = alto * p - ALT * 0.04 * (1 - p) + s * s * ALT * 0.28;
 	const z = 7 * Math.sin(Math.PI * t); // passa perto da câmera no meio do caminho
-	const parado = lim((frame - 40) / 20);
-	const giroY = -4 * Math.PI * (1 - p) + 0.22 * parado * Math.sin((frame - 40) / 22) + s * s * Math.PI * 1.5;
+	const parado = lim((frame - 24) / 20);
+	const giroY = -4 * Math.PI * (1 - p) + 0.14 * parado * Math.sin((frame - 24) / 22) + s * s * Math.PI * 1.5;
 	const giroX = 0.5 * (1 - p) - 0.06 * p;
 	return (
-		<AbsoluteFill style={{opacity: lim(frame / 5) * (1 - s), filter: 'drop-shadow(0 0 18px rgba(140,80,255,0.55)) drop-shadow(0 10px 18px rgba(0,0,0,0.7))'}}>
+		<AbsoluteFill style={{opacity: lim((frame + 1) / 3) * (1 - s), filter: 'drop-shadow(0 0 18px rgba(140,80,255,0.55)) drop-shadow(0 10px 18px rgba(0,0,0,0.7))'}}>
 			<ThreeCanvas width={width} height={height} gl={{alpha: true, antialias: true}} camera={{fov: 30, position: [0, 0, CAM], near: 0.1, far: 80}}>
 				<ambientLight intensity={0.55} />
 				<directionalLight position={[-3, 5, 9]} intensity={1.5} color="#ffffff" />
 				<directionalLight position={[6, -2, 4]} intensity={1.2} color="#59c8ff" />
-				<pointLight position={[-6 + (((frame - 40) % 60) / 60) * 12, alto, 2.5]} intensity={frame > 40 ? 18 : 0} distance={9} color="#ffffff" />
+				<pointLight position={[-6 + (((frame - 24) % 60) / 60) * 12, alto, 2.5]} intensity={frame > 24 ? 18 : 0} distance={9} color="#ffffff" />
 				<mesh geometry={geo} material={mats} position={[x, y, z]} rotation={[giroX, giroY, 0]} scale={escala} />
 			</ThreeCanvas>
 		</AbsoluteFill>
