@@ -62,7 +62,7 @@ const Base: React.FC<{cena: CenaPeca}> = ({cena}) => {
 	return (
 		<AbsoluteFill style={{backgroundColor: '#000'}}>
 			<AbsoluteFill style={camada}>
-				<OffthreadVideo src={staticFile(`${PASTA}/${VIDEO}`)} trimBefore={ini} style={video} />
+				<OffthreadVideo src={staticFile(`${PASTA}/${VIDEO}`)} trimBefore={ini} style={video} muted />
 			</AbsoluteFill>
 			{facho > 0 && (
 				<AbsoluteFill

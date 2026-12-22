@@ -166,7 +166,7 @@ def palma():
 
 def impacto(forca=1.0, com_palma=False):
     a = np.zeros((int(1.6 * SR), 2))
-    for comp, g in [(sub_boom(), 0.9), (prato(), 0.55), (clique(), 0.4)]:
+    for comp, g in [(sub_boom(), 0.9), (prato(), 0.35), (clique(), 0.4)]:
         a[:len(comp)] += comp * g
     if com_palma:
         p = palma(); a[:len(p)] += p * 0.45
@@ -343,7 +343,7 @@ def montar():
         put(sfx, b, impacto(g))
     put(sfx, 24, riser(7) * .25)
     put(sfx, 26, rufo(26, [(26, .5), (29, .25), (30, .125)], 31) * .55)
-    put(sfx, 31, prato_reverso(.75) * .7)
+    put(sfx, 31, fixo(prato_reverso(.75), 'lp', 9000, 2) * .3)
 
     def troca(ant, b):                           # virada de DJ entre as músicas
         put(musica, b, fixo(eco(ant, T / 2, .45, s(5)), 'hp', 300, 2) * .4)
