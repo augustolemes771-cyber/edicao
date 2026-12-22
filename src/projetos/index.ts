@@ -44,6 +44,12 @@ import {mitoMorango} from './mito-morango/edit';
 import {mitoPeru} from './mito-peru/edit';
 import {mitoBranco} from './mito-branco/edit';
 import {edicaoSimples22120841} from './edicao-simples-2212-0841/edit';
+import {fe1712Ad02} from './fe-1712-ad02/edit';
+import {fe1712Ad03} from './fe-1712-ad03/edit';
+import {fe1712Ad01} from './fe-1712-ad01/edit';
+import {fe1712Ad05} from './fe-1712-ad05/edit';
+import {fe1712Ad04} from './fe-1712-ad04/edit';
+import {fe1712Ad07} from './fe-1712-ad07/edit';
 
 export const projetos: Record<string, Edit> = {
 	'festa-2112-0122': festa21120122,
@@ -91,4 +97,10 @@ export const projetos: Record<string, Edit> = {
 	'mito-peru': mitoPeru,
 	'mito-branco': mitoBranco,
 	'edicao-simples-2212-0841': edicaoSimples22120841,
+	'fe-1712-ad02': fe1712Ad02,
+	'fe-1712-ad03': fe1712Ad03,
+	'fe-1712-ad01': fe1712Ad01,
+	'fe-1712-ad05': fe1712Ad05,
+	'fe-1712-ad04': fe1712Ad04,
+	'fe-1712-ad07': fe1712Ad07,
 };
