@@ -52,7 +52,9 @@
   "bruto.mov = bruto-orig.mov com a voz IA somada ao áudio, sem deslocamento (vídeo copiado).",
   "Voz IA: gancho [0.05, 6.249] s (rate +22% para caber na pausa gravada); nomes [[8.25, 9.556], [17.85, 19.082], [27.7, 28.966], [38.1, 39.521]] s; ganho 14.5 dB com limitador (ela -6.8 LUFS, IA -6.9 LUFS).",
   "Ela diz \"Vamos lá, vem comigo!\" no lugar de \"Opa, vem comigo!\": gravado assim, mantido.",
-  "manter [[11.15, 11.3], [44.05, 44.24], [54.38, 54.52], [58.92, 59.05], [64.05, 64.24]]: /s/, /f/ e pontas de palavra que o corte de pausas encostava (medido por out/v2012-ad04-buracos.py)."
+  "manter [[11.15, 11.3], [44.05, 44.24], [54.38, 54.52], [58.92, 59.05], [64.05, 64.24]]: /s/, /f/ e pontas de palavra que o corte de pausas encostava (medido por out/v2012-ad04-buracos.py).",
+  "PORTÃO audio-buraco 33,57 s (0,15 s): alarme falso = pausa natural entre \"Glicinato de magnésio.\" (IA) e \"Top 1\" (ela); ruído da sala abaixo de -58 dB depois da normalização.",
+  "PORTÃO congelado 24,1-24,8 e 32,7-33,27 s: alarme falso = ela posa sorrindo, quase parada, enquanto a IA fala o nome; todos os quadros são diferentes (diferença média 0,22-0,83 por quadro, igual ao bruto-orig no mesmo ponto)."
  ],
  "_pendenciasUsuario": []
 }

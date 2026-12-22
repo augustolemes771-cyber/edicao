@@ -62,7 +62,8 @@
   "Voz IA: gancho [0.05, 5.575] s (rate +15% para caber na pausa gravada); nomes [[8.0, 8.593], [18.35, 19.09], [26.95, 27.568], [35.55, 36.025]] s; ganho 15.7 dB com limitador (ela -6.4 LUFS, IA -6.5 LUFS).",
   "Ela diz \"Vamos lá, vem comigo!\" no lugar de \"Opa, vem comigo!\": gravado assim, mantido.",
   "cortar 107,05-107,3: \"aí\" que o Whisper inventou no silêncio depois de \"acabe\" (energia < -37 dB); nada falado saiu.",
-  "manter [[29.36, 29.55], [37.98, 38.14], [72.92, 73.03], [47.83, 47.98], [75.5, 75.66], [61.6, 61.75]]: /s/, /f/ e pontas de palavra que o corte de pausas encostava (medido por out/v2012-ad04-buracos.py)."
+  "manter [[29.36, 29.55], [37.98, 38.14], [72.92, 73.03], [47.83, 47.98], [75.5, 75.66], [61.6, 61.75]]: /s/, /f/ e pontas de palavra que o corte de pausas encostava (medido por out/v2012-ad04-buracos.py).",
+  "PORTÃO audio-buraco 15,91 s (0,14 s): alarme falso = pausa natural entre \"Magnésio.\" (IA) e \"Nota 3\" (ela), na emenda da pausa gravada; o ruído da sala (-52 dB no bruto) cai abaixo de -58 dB depois da normalização. Nenhuma palavra cortada (retranscrição do final completa)."
  ],
  "_pendenciasUsuario": []
 }
