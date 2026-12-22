@@ -389,7 +389,7 @@ def quadros():
                 alfa = mover(rec_out(f), tr, ant)
             antes = tr
             if ent and ent.get('so_entrada') and k < 2:      # piscada de luz em cada batida
-                r = cv2.convertScaleAbs(r, alpha=(1.45, 1.18)[k], beta=(18, 6)[k])
+                r = cv2.convertScaleAbs(r, alpha=(1.22, 1.08)[k], beta=(10, 3)[k])
             if k >= n - hs:
                 nova.append((r, alfa))           # fim deste plano + alça: espera a mistura com o próximo
             elif k < he:                         # mistura com o plano anterior (cauda = [-he .. he) em torno do corte)

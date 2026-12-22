@@ -143,7 +143,10 @@ def janela(a, b, u):
 def fumaca(a, b, u):
     """A cena seguinte aparece primeiro onde está claro (fumaça e luzes) e toma conta."""
     p = cv2.GaussianBlur(cv2.cvtColor(cv2.resize(a, (270, 480), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2GRAY), (0, 0), 14).astype(np.float32) / 255
-    ruido = cv2.resize(np.random.default_rng(7).random((9, 5)).astype(np.float32), (270, 480), interpolation=cv2.INTER_CUBIC)
+    rng = np.random.default_rng(7)                          # ruído em 4 camadas: textura de fumaça, sem manchas ovais
+    ruido = sum(w * cv2.resize(rng.random((5 * e, 8 * e)[::-1]).astype(np.float32), (270, 480), interpolation=cv2.INTER_CUBIC)
+                for e, w in ((1, 1.0), (2, 0.5), (4, 0.25), (8, 0.125))) / 1.875
+    ruido = (ruido - 0.5) * 1.5 + 0.5
     ruido = zoom(ruido, 1.0 + 0.5 * u, 0.5, 0.8, 0, -0.12 * u)            # a fumaça sobe
     lum = (p - p.min()) / max(0.05, float(p.max() - p.min()))
     campo = 0.55 * lum + 0.45 * np.clip(ruido, 0, 1)
@@ -264,7 +267,7 @@ def feixe(a, b, u):
     frente = -0.2 + 1.4 * suave(u)
     m = np.clip((frente - d) / 0.12 + 0.5, 0, 1)
     out = mistura(zoom(a, 1 + 0.07 * suave(u), 0.5, 0.45), zoom(b, 1.07 - 0.07 * suave(u), 0.5, 0.45), m)
-    luz = np.exp(-((d - frente) / 0.07) ** 2) * np.sin(np.pi * np.clip(u, 0, 1))
+    luz = (0.45 * np.exp(-((d - frente) / 0.025) ** 2) + 0.3 * np.exp(-((d - frente) / 0.14) ** 2)) * np.sin(np.pi * np.clip(u, 0, 1))
     H, W = out.shape[:2]
     g = cv2.resize((luz * 255).astype(np.uint8), (W, H), interpolation=cv2.INTER_LINEAR)
     return cv2.add(out, cv2.merge([g, (g * 0.8).astype(np.uint8), (g * 0.86).astype(np.uint8)]))
