@@ -3,7 +3,7 @@ import transcricao from './transcricao.json';
 
 // "Você é um raio de sol" (@lobaoooauauau). Sons: um discreto por evento.
 const t = tempos(transcricao);
-export const voceLuz = criarEdit({
+const base = criarEdit({
 	projeto: 'voce-luz',
 	peca: 'voceLuz',
 	transcricao,
@@ -34,3 +34,9 @@ export const voceLuz = criarEdit({
 		[t('E segue'), 'pro_logo', 0.5],
 	],
 });
+// No núcleo o fundo já é amarelo: ali o destaque da legenda sai em branco.
+const NO_NUCLEO = ['preso', 'quinze', 'energia.', 'nasce.'];
+export const voceLuz: typeof base = {
+	...base,
+	legenda: base.legenda && {...base.legenda, enfase: base.legenda.enfase?.map((e) => (NO_NUCLEO.includes(e.palavra) ? {...e, cor: '#ffffff'} : e))},
+};
