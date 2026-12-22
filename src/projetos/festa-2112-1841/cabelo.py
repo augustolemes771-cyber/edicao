@@ -34,11 +34,33 @@ def seguir(ks):
         ant = k
         yield k, acum
 
-feito = 0
-for k, M in list(seguir(range(REF + 1, len(G)))) + list(seguir(range(REF - 1, DE - 1, -1))) + [(REF, np.eye(3))]:
-    atual = cv2.imread(os.path.join(B, f'{k}.png'), 0).astype(np.float32)
+# Até 15,37 s (k 34) vale o recorte próprio do quadro. A troca para o contorno padrão é seca, no quadro em que os dois mais
+# coincidem; o padrão é reposicionado na cabeça e o ajuste some nos quadros seguintes (de 16,2 s em diante não muda nada).
+Ms = dict(list(seguir(range(REF + 1, len(G)))) + list(seguir(range(REF - 1, 33, -1))) + [(REF, np.eye(3))])
+ler_alfa = lambda k: cv2.imread(os.path.join(B, f'{k}.png'), 0).astype(np.float32)
+
+def padrao(k, dx=0.0, dy=0.0):
+    M = Ms[k].copy(); M[0, 2] += dx; M[1, 2] += dy
     bom = cv2.warpAffine(ref, M[:2], (1024, 1024)).astype(np.float32)
-    z = cv2.warpAffine(zona, M[:2], (1024, 1024), borderMode=cv2.BORDER_REPLICATE)   # o mesmo contorno no plano inteiro: sem passagem, sem salto
-    cv2.imwrite(os.path.join(D, f'{k}.png'), (atual * (1 - z) + bom * z).clip(0, 255).astype(np.uint8))
-    feito += 1
-print('quadros', feito, 'topo', topo, 'centro', cx)
+    z = cv2.warpAffine(zona, M[:2], (1024, 1024), borderMode=cv2.BORDER_REPLICATE)
+    return bom, z
+
+melhor = None
+for k in range(35, 45):
+    atual = ler_alfa(k)
+    for dx in range(-70, 71, 3):
+        for dy in range(-45, 46, 3):
+            bom, z = padrao(k, dx, dy)
+            novo = atual * (1 - z) + bom * z
+            erro = float((np.abs(novo - atual) > 128).sum())
+            if melhor is None or erro < melhor[0]:
+                melhor = (erro, k, dx, dy)
+_, TROCA, DX, DY = melhor
+for k in range(0, len(G)):
+    atual = ler_alfa(k)
+    if k >= TROCA:
+        resto = max(0.0, 1 - (k - TROCA) / max(1, 56 - TROCA))
+        bom, z = padrao(k, DX * resto, DY * resto)
+        atual = atual * (1 - z) + bom * z
+    cv2.imwrite(os.path.join(D, f'{k}.png'), atual.clip(0, 255).astype(np.uint8))
+print('quadros', len(G), 'troca no k', TROCA, 'ajuste', DX, DY, 'pixels diferentes', int(melhor[0]))
