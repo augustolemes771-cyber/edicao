@@ -302,7 +302,7 @@ def fase(clipe, perto, stretch=134.8 / 135):
 def montar():
     st = 134.8 / 135
     ST = 135 / 132.98          # as três músicas do DJ estão a 132,98 BPM
-    fontes = {'festa': ('IMG_1959', 28.6), 'virada': ('IMG_1940', 4.6), 'galera': ('IMG_1955', 18.0), 'respiro': ('IMG_1959', 7.4), 'festa0': ('IMG_1959', 7.4)}
+    fontes = {'festa': ('IMG_1959', 28.6), 'virada': ('IMG_1940', 6.0), 'galera': ('IMG_1955', 18.0), 'respiro': ('IMG_1959', 7.4), 'festa0': ('IMG_1959', 7.4)}
     ini = {k: fase(c, t) for k, (c, t) in fontes.items()}
     musica = np.zeros((N + 2 * SR, 2)); sfx = np.zeros((N + 3 * SR, 2))
 
@@ -360,7 +360,9 @@ def montar():
     put(musica, 64, fade(faixa('C', 54.14, 64, 64, 80, -12.5), 96, 1200))
     put(musica, 64, fade(bloco('galera', 64, 80, -28), 960, 1200))
     troca(faixa('C', 54.14, 64, 79, 80, -14), 80)
-    put(musica, 80, fade(bloco('galera', 80, 96, -14), 96, 2400))
+    x = bloco('galera', 80, 96, -14)
+    x = x * db(np.interp(np.arange(len(x)) / SR / T, [0, 8, 10, 16], [0, 0, 4, 5]))[:, None]      # a galera não murcha no fim
+    put(musica, 80, fade(x, 96, 2400))
     put(sfx, 95, whoosh(1.0) * .5)
     # respiro: a festa abafada, antes da última virada
     x = variavel(bloco('respiro', 96, 104, -18), 'lp', 3000, 700, curva=.8)

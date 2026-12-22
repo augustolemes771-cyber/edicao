@@ -209,9 +209,9 @@ def rastro(a, b, u, alfa_a):
     out = cv2.addWeighted(a, 1 - w, zoom(b, 1.14 - 0.14 * suave(u), 0.5, 0.5), w, 0)
     t = suave((u - 0.2) / 0.8)
     rampa = np.clip(np.linspace(0, 1 / 0.16, alfa_a.shape[1], dtype=np.float32), 0, 1)
-    suave_borda = (alfa_a.astype(np.float32) * rampa[None, :]).astype(np.uint8)
+    suave_borda = (alfa_a.astype(np.float32) * rampa[None, ::-1]).astype(np.uint8)
     for n in (4, 3, 2, 1, 0):
-        pessoa, al = _camada(a, alfa_a if n == 0 else suave_borda, 1.0 + 0.05 * n * t, 0.5, 0.6, 1.25 * max(0.0, t - n * 0.09) ** 1.4, 0)
+        pessoa, al = _camada(a, suave_borda, 1.0 + 0.05 * n * t, 0.5, 0.6, -1.25 * max(0.0, t - n * 0.09) ** 1.4, 0)
         op = (1 - 0.19 * n) * (1 - suave((u - 0.75) / 0.25)) * (1.0 if n == 0 else suave((u - 0.2) / 0.2))
         out = mistura(out, pessoa, al.astype(np.float32) / 255 * op)
     return out
@@ -245,14 +245,14 @@ def pb(a, b, u, alfa_a):
 
 def clones(a, b, u, alfa_b):
     """Duas cópias do DJ da cena seguinte entram pelos lados e se juntam nele."""
-    fundo = cv2.convertScaleAbs(a, alpha=1 - 0.45 * suave(u / 0.4))
+    fundo = cv2.convertScaleAbs(a, alpha=1 - 0.8 * suave(u / 0.3))
     w = suave((u - 0.6) / 0.4)
     out = cv2.addWeighted(fundo, 1 - w, b, w, 0) if w > 0 else fundo
     t = suave(u / 0.72)
     for lado in (-1, 1, 0):
         dx = lado * 0.75 * (1 - t)
         pessoa, al = _camada(b, alfa_b, 1.0, 0.5, 0.6, dx, 0)
-        op = suave(u / 0.2) * (0.6 if lado else suave((u - 0.35) / 0.3))
+        op = suave(u / 0.2) * (0.92 if lado else suave((u - 0.2) / 0.3))
         out = mistura(out, pessoa, al.astype(np.float32) / 255 * op)
     return out
 
@@ -289,13 +289,27 @@ def fatias(a, b, u):
                 out[max(0, borda - 3):borda + 4, x0:x1] = (255, 225, 235)     # fio de luz na ponta da faixa
     return out
 
+def virar(a, b, u):
+    """A tela gira como um cartão: a cena que sai fecha em perspectiva e a seguinte abre do outro lado."""
+    H, W = a.shape[:2]
+    ang = np.pi * suave(u)
+    img = a if ang < np.pi / 2 else b
+    larg = max(0.02, abs(np.cos(ang)))
+    queda = 0.09 * abs(np.sin(ang)) * H
+    x0, x1 = W * (1 - larg) / 2, W * (1 + larg) / 2
+    sinal = 1 if ang < np.pi / 2 else -1
+    dst = np.float32([(x0, max(0, sinal * queda)), (x1, max(0, -sinal * queda)), (x1, H - max(0, -sinal * queda)), (x0, H - max(0, sinal * queda))])
+    M = cv2.getPerspectiveTransform(np.float32([(0, 0), (W, 0), (W, H), (0, H)]), dst)
+    out = cv2.warpPerspective(img, M, (W, H), flags=cv2.INTER_LINEAR)
+    return cv2.convertScaleAbs(out, alpha=1 - 0.5 * abs(np.sin(ang)))
+
 RECORTE_DE_QUEM_ENTRA = {'dj_chega', 'clones'}
 RECORTE_DE_QUEM_SAI = {'dj_fica', 'rastro', 'troca_fundo', 'pb'}
 
 # plano que ENTRA -> (tipo, meia duração em quadros, parâmetros)
 ESPECIAIS = {
     1: ('fatias', 9, ()), 5: ('janela', 12, ()),
-    3: ('fumaca', 7, ()), 8: ('fumaca', 7, ()), 40: ('fumaca', 4, ()), 49: ('fumaca', 8, ()),
-    6: ('dj_chega', 8, ()), 27: ('rastro', 6, ()), 38: ('troca_fundo', 7, ()), 46: ('pb', 7, ()), 51: ('feixe', 8, ()), 64: ('clones', 8, ()),
+    3: ('fumaca', 7, ()), 49: ('fumaca', 8, ()),
+    6: ('dj_chega', 8, ()), 27: ('rastro', 6, ()), 38: ('virar', 7, ()), 46: ('pb', 7, ()), 51: ('feixe', 8, ()), 64: ('clones', 8, ()),
 }
-FUNCOES = {'fatias': fatias, 'feixe': feixe, 'rastro': rastro, 'troca_fundo': troca_fundo, 'pb': pb, 'clones': clones, 'janela': janela, 'mesa': mesa, 'iris': iris, 'fumaca': fumaca, 'dj_chega': dj_chega, 'dj_fica': dj_fica}
+FUNCOES = {'virar': virar, 'fatias': fatias, 'feixe': feixe, 'rastro': rastro, 'troca_fundo': troca_fundo, 'pb': pb, 'clones': clones, 'janela': janela, 'mesa': mesa, 'iris': iris, 'fumaca': fumaca, 'dj_chega': dj_chega, 'dj_fica': dj_fica}

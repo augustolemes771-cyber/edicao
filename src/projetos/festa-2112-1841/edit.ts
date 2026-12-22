@@ -10,7 +10,7 @@ const cenas: Cena[] = [
 	p('trailerBase', 0, 132, 'cheia'),
 	p('trailerArroba', 0, 13.5, 'sobre', {texto: '@djgabrielallves', cy: 0.14, larg: 0.86}),
 	p('trailerLogo', 20, 24, 'sobre', {cy: 0.62, larg: 0.66}),
-	p('trailerLogo', 128, 132, 'sobre', {cy: 0.13, larg: 0.42}),
+	p('trailerLogo', 128, 132, 'sobre', {cy: 0.12, larg: 0.38}),
 ];
 
 export const festa21121841: Edit = {

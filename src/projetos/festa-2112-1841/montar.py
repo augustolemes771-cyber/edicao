@@ -34,10 +34,10 @@ PLANO = [
     s(4, '1937', 58.2, 0.45, 'cine', 0.5, 0.6),
     s(3, '1949', 0.2, 0.45, 'cine', 0.4, 0.35),
     s(2, '1944', 74.4, 1.0, 'cine'),
-    s(3, '1944', 12.0, 1.0, 'cine'),
+    s(3, '1944', 12.0, 0.35, 'cine'),
     s(2, '1951', 11.9, 0.5, 'estourado', 0.4, 0.45),
     s(2, '1944', 64.1, 1.0, 'cine'),
-    s(4, '1953', 11.7, 0.45, 'estourado', 0.45, 0.3),
+    s(4, '1953', 14.0, 0.45, 'estourado', 0.45, 0.3),
     s(4, '1937', 8.6, 0.4, 'cine', 0.35, 0.35),
     # ── subida (24-32): uma cena por batida da caixa (1, depois meia, depois um quarto de batida) e vácuo ──
     s(1, '1938', 5.0, 1.5, 'drop', 0.5, 0.55),
@@ -59,13 +59,13 @@ PLANO = [
     s(1, '1953', 17.8, (0.3, 0.05), 'estourado', 0.4, 0.3),
     # ── virada 1 (32-64) ──
     dict(s(8, '1940', 0.25, 1.0, 'escuro', 0.45, 0.3), nome='atras'),          # nome 3D atrás dele
-    s(2, '1960', 4.8, 1.0, 'estourado', 0.5, 0.3),
+    s(2, '1960', 5.35, 1.0, 'estourado', 0.5, 0.3),
     s(1, '1958', 40.0, 1.0, 'drop', 0.5, 0.6),
     s(1, '1943', 40.0, 1.0, 'escuro', 0.55, 0.45),
     s(2, '1938', 10.0, 1.0, 'drop', 0.4, 0.3),
-    s(2, '1956', 30.6, 1.0, 'escuro', 0.45, 0.6),
-    s(2, '1954', 7.3, (2.0, 0.35), 'estourado', 0.45, 0.3),
-    s(1, '1958', 8.9, 1.0, 'estourado', 0.45, 0.55),
+    s(2, '1938', 26.1, 0.7, 'escuro', 0.45, 0.6),
+    s(2, '1954', 6.55, (1.2, 0.7), 'estourado', 0.45, 0.3),
+    s(1, '1958', 11.3, 1.0, 'estourado', 0.45, 0.55),
     s(1, '1951', 57.6, 1.0, 'estourado', 0.5, 0.3),
     s(4, '1944', 0.9, (1.6, 0.5), 'drop', 0.45, 0.28),
     s(1, '1956', 4.1, 1.0, 'escuro'),
@@ -73,35 +73,35 @@ PLANO = [
     s(2, '1956', 25.4, 1.0, 'estourado', 0.45, 0.28),
     s(4, '1943', 46.6, (1.2, 0.6), 'escuro', 0.5, 0.6),
     # ── galera (64-96) ──
-    s(4, '1945', 26.6, 1.0, 'escuro'),
+    s(4, '1958', 31.6, 0.6, 'escuro', 0.5, 0.6),
     s(2, '1948', 24.0, 1.0, 'escuro', 0.5, 0.6),
     s(2, '1950', 23.0, 0.7, 'escuro'),
     s(2, '1948', 13.4, 1.0, 'estourado'),
     s(2, '1954', 4.9, 0.8, 'estourado', 0.55, 0.2),
-    split(4, ('1960', 25.4), ('1943', 14.2), ('1957', 22.0)),
-    s(4, '1939', 28.2, (0.6, 1.5), 'drop', 0.4, 0.4),
+    split(4, ('1960', 26.0), ('1943', 14.15), ('1957', 24.9)),
+    s(4, '1945', 9.6, (0.7, 1.3), 'drop', 0.45, 0.35),
     s(2, '1959', 31.0, 0.6, 'escuro', 0.6, 0.4),
-    s(2, '1959', 34.0, 0.7, 'escuro', 0.4, 0.45),
+    s(2, '1951', 69.2, 0.6, 'escuro', 0.5, 0.5),
     s(4, '1937', 6.3, 1.0, 'drop', 0.45, 0.3),
-    s(4, '1955', 20.4, (0.5, 1.4), 'escuro', 0.5, 0.35),
+    s(4, '1944', 102.7, 0.6, 'escuro', 0.5, 0.4),
     # ── respiro (96-104): câmera lenta ──
-    s(4, '1955', 3.5, 0.4, 'cine', 0.5, 0.28),
+    s(4, '1955', 4.55, 0.4, 'cine', 0.5, 0.28),
     s(4, '1960', 9.2, (0.5, 0.2), 'cine', 0.6, 0.3),
     # ── virada 2 e final (104-132) ──
     s(2, '1937', 52.6, 1.0, 'drop', 0.5, 0.6),
-    s(2, '1954', 8.4, 1.0, 'estourado', 0.45, 0.3),
+    s(2, '1954', 8.85, 1.0, 'estourado', 0.45, 0.3),
     s(1, '1944', 70.3, 1.0, 'drop', 0.5, 0.55),
     s(1, '1954', 1.6, 1.0, 'estourado', 0.55, 0.2),
-    s(2, '1955', 41.8, 0.8, 'estourado', 0.45, 0.3),
+    s(2, '1955', 40.95, 0.6, 'estourado', 0.45, 0.3),
     s(1, '1951', 32.6, 1.0, 'estourado', 0.55, 0.3),
     s(1, '1948', 19.3, 1.0, 'escuro', 0.6, 0.5),
     s(2, '1956', 27.0, 1.0, 'estourado', 0.45, 0.28),
     s(1, '1944', 60.2, 1.0, 'drop', 0.5, 0.55),
-    s(1, '1955', 28.4, 1.0, 'escuro', 0.5, 0.55),
+    s(1, '1954', 21.95, 0.8, 'escuro', 0.4, 0.5),
     s(2, '1939', 9.2, 1.0, 'drop', 0.4, 0.3),
     s(4, '1945', 22.8, 1.0, 'drop', 0.5, 0.3),
     s(4, '1940', 4.3, 0.8, 'escuro', 0.45, 0.25),
-    s(4, '1945', 13.4, 0.45, 'estourado', 0.5, 0.28),
+    s(4, '1940', 17.0, 0.45, 'escuro', 0.5, 0.3),
 ]
 assert abs(sum(c['b'] for c in PLANO) - 132) < 1e-6, sum(c['b'] for c in PLANO)
 
@@ -291,8 +291,8 @@ def aplica(f, masc, sombra, op, pessoa=None):
 _cache = {}
 def nome_atras(f, k):
     if 'atras' not in _cache:
-        gab, allv = linha('GABRIEL', W * 0.56, 0.16), linha('ALLVES', W * 0.80, 0.01)
-        base = int(H * 0.276)
+        gab, allv = linha('GABRIEL', W * 0.50, 0.16), linha('ALLVES', W * 0.72, 0.01)
+        base = int(H * 0.262)
         _cache['atras'] = (camada([(allv, W / 2, base - allv.height)]), camada([(gab, W / 2, base - allv.height - gab.height - 60)]))
     a = cv2.imread(os.path.join(RAIZ, f'out/trailer/alfa/{max(0, k)}.png'), 0)
     pessoa = np.zeros((H, W), np.float32)
@@ -356,7 +356,7 @@ def legenda(f, t):
     A = np.pad(a, m)
     sombra = cv2.GaussianBlur(A, (0, 0), 18)[..., None] * 0.4
     lum = np.clip((r @ np.array([0.11, 0.59, 0.30], np.float32) - 35) / 190, 0, 1)
-    tinta = 250 - 85 * cv2.GaussianBlur(lum * (1.6 - 0.8 * lum), (0, 0), 3)        # o que está atrás marca a letra
+    tinta = 250 - 30 * cv2.GaussianBlur(lum * (1.6 - 0.8 * lum), (0, 0), 3)        # o que está atrás marca a letra
     r = r * (1 - sombra)
     r = r * (1 - A[..., None]) + tinta[..., None] * A[..., None]
     out[y0 - m:y0 + h + m, x0 - m:x0 + w + m] = r.clip(0, 255).astype(np.uint8)
@@ -395,7 +395,7 @@ def quadros():
             elif k < he:                         # mistura com o plano anterior (cauda = [-he .. he) em torno do corte)
                 a, alfa_a = cauda[k + he]
                 if ent['tipo'] != 'esp':
-                    u = suave((k + he + 0.5) / (2 * he))
+                    u = suave((k + he + 0.5) / (2 * he)) if ent['tipo'] == 'esp' or ent['forca'] < 1 else float(np.clip((k + 0.5) / 2 + 0.5, 0, 1))
                     yield cv2.addWeighted(a, 1 - u, r, u, 0)
                 else:
                     u = (k + he + 0.5) / (2 * he)
