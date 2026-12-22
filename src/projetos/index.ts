@@ -43,6 +43,7 @@ import {mitoCopa1950} from './mito-copa1950/edit';
 import {mitoMorango} from './mito-morango/edit';
 import {mitoPeru} from './mito-peru/edit';
 import {mitoBranco} from './mito-branco/edit';
+import {edicaoSimples22120841} from './edicao-simples-2212-0841/edit';
 
 export const projetos: Record<string, Edit> = {
 	'festa-2112-0122': festa21120122,
@@ -89,4 +90,5 @@ export const projetos: Record<string, Edit> = {
 	'mito-morango': mitoMorango,
 	'mito-peru': mitoPeru,
 	'mito-branco': mitoBranco,
+	'edicao-simples-2212-0841': edicaoSimples22120841,
 };
