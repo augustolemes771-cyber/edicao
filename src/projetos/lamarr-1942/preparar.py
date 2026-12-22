@@ -20,7 +20,7 @@ for i, p in enumerate(pal):
     if i + 1 == len(pal): break
     a, b = p['endMs']/1000, pal[i+1]['startMs']/1000
     fimFrase = p['text'].strip()[-1] in '.?'
-    alvo = 0.5 if pal[i+1]['text'].strip() in CAP and fimFrase else 0.36
+    alvo = 0.46 if pal[i+1]['text'].strip() in CAP and fimFrase else 0.32
     if b - a > alvo + 0.05:
         meio = a + min(0.24, alvo*0.6)          # guarda o fim da palavra
         fim = b - (alvo - (meio - a))            # e a entrada da próxima
