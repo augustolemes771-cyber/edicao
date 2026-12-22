@@ -10,15 +10,15 @@ ff('-i', M/'narracao.mp3', '-ar', SR, '-ac', 1, M/'n.wav')
 with wave.open(str(M/'n.wav')) as w: x = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32)/32768
 orig = P/'transcricao-original.json'
 pal = json.loads(orig.read_text(encoding='utf-8'))
-CAP = {'Primeira', 'Segunda', 'Ou', 'Mas', 'Prova', 'E', 'Segue'}
+CAP = {'Sete', 'Cinco', 'Ou', 'Mas', 'Prova', 'Neste', 'Segue'}
 saida = []; novo = []; pos = 0.0; fonte = 0.0
 for i, p in enumerate(pal):
     novo.append({**p, 'startMs': round((p['startMs']/1000 - fonte + pos)*1000), 'endMs': round((p['endMs']/1000 - fonte + pos)*1000)})
     if i + 1 == len(pal): break
     a, b = p['endMs']/1000, pal[i+1]['startMs']/1000
-    alvo = 0.58 if pal[i+1]['text'].strip() in CAP and p['text'].strip().endswith('.') else 0.42
-    if b - a > 0.6:
-        meio = a + min(0.28, alvo*0.6)          # guarda o fim da palavra
+    alvo = 0.46 if pal[i+1]['text'].strip() in CAP and p['text'].strip().endswith('.') else 0.3
+    if b - a > (0.47 if alvo > 0.4 else 0.31):
+        meio = a + min(0.2, alvo*0.55)          # guarda o fim da palavra
         fim = b - (alvo - (meio - a))            # e a entrada da próxima
         saida.append(x[int(fonte*SR):int(meio*SR)]); pos += meio - fonte; fonte = fim
 saida.append(x[int(fonte*SR):int((pal[-1]['endMs']/1000+0.35)*SR)])
