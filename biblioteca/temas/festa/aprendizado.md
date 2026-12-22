@@ -10,3 +10,5 @@ Regras aprendidas nos vídeos deste tema. O Claude lê isto antes de editar e ac
 - 2026-12-21 (festa-2112-1841): não usar faixas pretas de cinema (nem em trailer): tela cheia. Neste vídeo, o cliente não quer a pessoa de cabelo cacheado com cordão de cruz.
 - 2026-12-21 (festa-2112-1841): enquanto a versão nova é gerada, o player fica na última completa; codificar sempre em arquivo separado e trocar só quando pronto.
 - 2026-12-21 (festa-2112-1841): legenda de música na abertura = UMA palavra por vez no centro, sincronizada (letra pedida ao cliente, não confiar no Whisper). Transição "entrar pela mesa" = janela redonda recortada só no jog, a outra cena já atrás, a câmera passa por dentro (nada surgindo de um ponto).
+- 2026-12-21 (festa-2112-1841): contorno de cabelo de referência não vale para o plano todo sem encaixe; manter o recorte próprio enquanto estiver bom, trocar seco (sem mistura) e reposicionar o contorno na cabeça quadro a quadro; conferir ampliado cada quadro da troca.
+- 2026-12-21 (festa-2112-1841): parar a tarefa não encerra o render; conferir o processo render-job pelo id.
