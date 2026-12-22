@@ -14,7 +14,7 @@ mt = m.meta()[i]; n = mt['q1'] - mt['q0']
 G = [cv2.cvtColor(cv2.resize(f[m.CROP_Y:m.CROP_Y + m.W], (1024, 1024), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2GRAY)
      for f in m.planos(m.PLANO[i], n, 0, m.ALCA_NOME)]
 G = [(255 * (g / 255.0) ** 0.6).astype(np.uint8) for g in G]
-REF, DE = 74, 40                                  # quadro 501 do vídeo (16,7 s); a partir de 16,2 s
+REF, DE = 74, 36                                  # quadro 501 do vídeo (16,7 s); a partir de 16,2 s
 ref = cv2.imread(os.path.join(B, f'{REF}.png'), 0)
 topo = int(np.argmax((ref > 128).any(1)))
 xs = np.where(ref[topo + 60] > 128)[0]; cx = int(xs.mean())
@@ -37,7 +37,7 @@ feito = 0
 for k, M in list(seguir(range(REF + 1, len(G)))) + list(seguir(range(REF - 1, DE - 1, -1))) + [(REF, np.eye(3))]:
     atual = cv2.imread(os.path.join(B, f'{k}.png'), 0).astype(np.float32)
     bom = cv2.warpAffine(ref, M[:2], (1024, 1024)).astype(np.float32)
-    z = cv2.warpAffine(zona, M[:2], (1024, 1024)) * min(1.0, (k - DE + 1) / 10)
+    z = cv2.warpAffine(zona, M[:2], (1024, 1024)) * min(1.0, (k - DE + 1) / 3)
     cv2.imwrite(os.path.join(D, f'{k}.png'), (atual * (1 - z) + bom * z).clip(0, 255).astype(np.uint8))
     feito += 1
 print('quadros', feito, 'topo', topo, 'centro', cx)
