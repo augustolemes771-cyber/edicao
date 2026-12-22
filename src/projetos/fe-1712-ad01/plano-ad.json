@@ -4,7 +4,9 @@
  "_avisos": [
   "Gravação em 1 arquivo: as 4 queixas seguidas e depois as 4 respostas; o duplas-lado intercala na ordem da copy",
   "Tempos da transcrição por alinhamento forçado MMS_FA no original, por janelas entre pausas (out/fe-1712-ad01-alinhar-orig.py), levados ao bruto novo pelo mapa do duplas.json; texto = o que ela FALA",
-  "Marca: a ficha diz DIVERGE (Always Fit x Composto Meno); ela fala e mostra 'Composto Meno' (frasco rosa): sem B-roll"
+  "Marca: a ficha diz DIVERGE (Always Fit x Composto Meno); ela fala e mostra 'Composto Meno' (frasco rosa): sem B-roll",
+  "rosto.json: no gancho (0-25,3 s) queixo = 1420 (original em rosto-orig.json): a legenda ficaria no rosto de quem pergunta, inclinada e mais baixa",
+  "manter [30.45,30.62] /s/ de 'Sai', [56.2,56.36] fim de 'essenciais', [95.32,95.5] /s/ de 'significa': sibilantes medidas nas bordas que o corte de pausa comia"
  ],
  "_pendenciasUsuario": [],
  "split": [],
@@ -18,6 +20,18 @@
   [
    0,
    25.3
+  ],
+  [
+   30.45,
+   30.62
+  ],
+  [
+   56.2,
+   56.36
+  ],
+  [
+   95.32,
+   95.5
   ]
  ],
  "semRegravacao": true,
