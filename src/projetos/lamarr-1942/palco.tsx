@@ -131,6 +131,29 @@ const Oficina: React.FC<{s: number; T: D}> = ({s, T}) => {
 	);
 };
 
+// 1997: o troféu (estrela genérica) sobe num pedestal ao lado dela e desce antes do último quadro
+const Premio: React.FC<{s: number; T: D}> = ({s, T}) => {
+	const estrela = useMemo(() => {
+		const f = new THREE.Shape();
+		for (let i = 0; i < 10; i++) { const a = Math.PI / 2 + (i * Math.PI) / 5, r = i % 2 ? 0.22 : 0.5; if (i) f.lineTo(Math.cos(a) * r, Math.sin(a) * r); else f.moveTo(Math.cos(a) * r, Math.sin(a) * r); }
+		return new THREE.ExtrudeGeometry(f, {depth: 0.14, bevelEnabled: true, bevelSize: 0.03, bevelThickness: 0.05, bevelSegments: 3}).translate(0, 0, -0.07);
+	}, []);
+	const pe = useMemo(() => torno([[0.02, 0], [0.34, 0], [0.34, 0.14], [0.22, 0.2], [0.09, 0.34], [0.07, 0.62], [0.13, 0.74], [0.02, 0.78]], 30), []);
+	const ped = useMemo(() => torno([[0.02, 0], [0.5, 0], [0.5, 0.12], [0.36, 0.2], [0.33, 1.5], [0.46, 1.6], [0.46, 1.72], [0.02, 1.72]], 36), []);
+	const k = eo((s - T.premio + 0.35) / 0.7) * (1 - eio((s - T.cta) / 0.9));
+	if (k <= 0) return null;
+	return (
+		<group position={[-1.15, -2.9 + 2.9 * k, 1.1]}>
+			<mesh geometry={ped} material={rim('#2a1838', ROSA, 1.1, 2)} />
+			<group position={[0, 1.72, 0]} rotation={[0, s * 1.3, 0]}>
+				<mesh geometry={pe}><meshStandardMaterial color="#e0a850" metalness={0.75} roughness={0.28} emissive="#7a4a10" emissiveIntensity={0.6} /></mesh>
+				<mesh geometry={estrela} position={[0, 1.2, 0]}><meshStandardMaterial color="#ffce70" metalness={0.7} roughness={0.25} emissive="#a06a18" emissiveIntensity={0.9} /></mesh>
+			</group>
+			<Brilho pos={[0, 2.9, -0.2]} tam={3.2} cor={OURO} op={0.55 * k} />
+		</group>
+	);
+};
+
 export const Palco: React.FC<{s: number; tt: number; T: D}> = ({s, tt, T}) => {
 	const arcos = useMemo(() => [arco(3.3, 2.6), arco(3.65, 2.6), arco(4.2, 2.6)], []);
 	const cortina = useMemo(() => {
@@ -164,11 +187,12 @@ export const Palco: React.FC<{s: number; tt: number; T: D}> = ({s, tt, T}) => {
 			</group>
 			{[-1, 1].map((d) => <mesh key={d} geometry={cortina} position={[d * 7.1, 4, -4.6]}><meshStandardMaterial color="#5c1240" roughness={0.6} side={THREE.DoubleSide} emissive="#3a0826" emissiveIntensity={0.5} /></mesh>)}
 			{/* lua de estúdio atrás dela: recorta a silhueta; some quando a câmera atravessa o arco */}
-			<Brilho pos={[0, 2.9, -5]} tam={9} cor="#c23a86" op={0.62 * (s < T.casa ? 1 : s > T.cta - 0.5 ? 1 : L(1 - (s - T.casa) / 0.45))} />
+			<Brilho pos={[0, 2.9, -5]} tam={9} cor="#c23a86" op={0.62 * (s < T.casa ? 1 : s > T.noventa - 0.5 ? 1 : L(1 - (s - T.casa) / 0.45))} />
 			<CameraCinema s={tt} />
 			<Refletor s={tt} pos={[-3.0, 5.6, 1.6]} alvo={[0.1, 1.2, 0]} cor={OURO} op={0.42} />
 			<Refletor s={tt + 3} pos={[3.1, 6.2, 0.6]} alvo={[-0.1, 1.2, 0]} cor={ROSA} op={0.42} />
 			<Particulas s={tt} n={110} caixa={[[-5, 0, -9], [5, 8, 8]]} cor={OURO} tam={0.06} vel={[0.1, 0.12, 0]} op={0.7} />
+			{s > T.noventa - 0.5 && <Premio s={s} T={T} />}
 			{oficina && <Oficina s={s} T={T} />}
 			{oficina && <Holograma s={s} T={T} />}
 			{oficina && <Particulas s={s} n={120} caixa={[[-5, 0, -22], [5, 8, -9]]} cor={TURQ} tam={0.07} vel={[0.1, 0.25, 0]} op={0.7} />}
