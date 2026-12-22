@@ -1,16 +1,36 @@
-import type {Edit} from '../../motor/plano';
+import {criarEdit, tempos} from '../../pecas/voce/motor';
 import transcricao from './transcricao.json';
 
-export const voceLuz: Edit = {
-	pasta: 'projetos/voce-luz',
-	video: 'video.mp4',
-	formato: 'vertical',
-	verificarCurva: false,
-	regraCamera: false,
-	legenda: {estilo: 'palavra', enfase: []},
-	camera: (b) => [{tipo: 'foco', em: 0}],
+// "Você é um raio de sol" (@lobaoooauauau). Sons: um discreto por evento.
+const t = tempos(transcricao);
+export const voceLuz = criarEdit({
+	projeto: 'voce-luz',
+	peca: 'voceLuz',
 	transcricao,
-	// Notas faladas para a IA, no tempo original. Ex.: (o) => [[o.say('abre nota').inicio, o.say('fecha nota').fim]]
-	cortes: [],
-	cenas: (b) => [],
-};
+	enfase: ['raio', 'sol.', 'preso', 'quinze', 'energia.', 'nasce.', 'partícula.', 'multidão', 'milhares', 'cem', 'pirâmides.', 'bolhas', 'superfície.', 'Silêncio.', 'trezentos', 'oito', 'vinte', 'nuvem,', 'rosto', 'verão.', 'cortina.', 'isso.', 'Comenta.', 'segue,'],
+	sons: [
+		[0.1, 'pro_pop', 0.6],
+		[t('preso no'), 'pro_pouso', 0.5],
+		[t('quinze milhões'), 'pro_tick', 0.55],
+		[t('viram energia'), 'pro_pulso', 0.55],
+		[t('Você tenta'), 'pro_whoosh_curto', 0.5],
+		[t('bate numa'), 'pro_pouso', 0.5],
+		[t('Bate de novo'), 'pro_pop', 0.5],
+		[t('E de novo'), 'pro_pop', 0.5],
+		[t('Pra atravessar'), 'pro_swipe', 0.45],
+		[t('cem mil'), 'pro_tick', 0.55],
+		[t('as pirâmides') - 0.5, 'pro_pouso', 0.45],
+		[t('bolhas gigantes'), 'pro_whoosh', 0.5],
+		[t('a superfície'), 'pro_whoosh_curto', 0.55],
+		[t('Agora nada'), 'pro_whoosh', 0.6],
+		[t('trezentos mil'), 'pro_pop', 0.5],
+		[t('levaria anos'), 'pro_swipe', 0.45],
+		[t('oito minutos'), 'pro_tick', 0.6],
+		[t('uma nuvem'), 'pro_whoosh_curto', 0.45],
+		[t('desvia de'), 'pro_swipe', 0.5],
+		[t('no rosto'), 'pro_pop', 0.5],
+		[t('fecha a'), 'pro_whoosh_curto', 0.55],
+		[t('pra isso'), 'pro_frase', 0.4],
+		[t('E segue'), 'pro_logo', 0.5],
+	],
+});

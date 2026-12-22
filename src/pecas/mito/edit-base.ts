@@ -26,7 +26,14 @@ export const mitoEdit = (o: {projeto: string; prefixo: string; transcricao: Edit
 		musica: {arquivo: 'ambiente.wav', volumeDb: -21},
 		cortes: [],
 		cenas: (b) => {
-			const tempos = o.cenas.map(([de]) => (de === 0 ? 0 : onde(b, de)));
+			// Início de cena: a primeira ocorrência da frase DEPOIS da cena anterior.
+			const tempos: number[] = [];
+			for (const [de] of o.cenas) {
+				const antes = tempos.length ? tempos[tempos.length - 1] : -1;
+				let em = de === 0 ? 0 : onde(b, de);
+				for (let n = 2; em <= antes && typeof de === 'string'; n++) em = onde(b, `${de.split('#')[0]}#${n}`);
+				tempos.push(em);
+			}
 			return o.cenas.map(([, marcos = []], i) => {
 				const ms = marcos.map((m) => onde(b, m));
 				return {
