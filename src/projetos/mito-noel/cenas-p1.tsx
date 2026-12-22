@@ -102,14 +102,14 @@ const mn04: P = ({cena}) => {
 const mn05: P = ({cena}) => {
 	const {t} = useMito(cena);
 	return (
-		<Quadro cena={cena} ceu="oficina" de={[600, 960, 1.1]} para={[470, 930, 1.12]} texto={<Selo t={t} fase="mito" />}>
+		<Quadro cena={cena} ceu="oficina" de={[600, 960, 1.1]} para={[540, 930, 1.12]} texto={<Selo t={t} fase="mito" />}>
 			<Camada k={0.6}><Sala parede="#2f5a5c" yChao={1320} /><Halo x={300} y={760} r={560} />
 				<Quadro3 x={250} y={820} w={330} h={640} fundo="#9cc9d6"><path d="M-160 -320 L40 -320 L-160 200Z" fill="#fff" opacity={0.35} /><Noel x={20} y={470} s={0.9} t={t} vira cor="#e7dcc6" expressao="desconfiado" olhar={-0.6} /></Quadro3>
 				{[-200, -100, 0, 100, 200].map((dx) => [-1].map((s) => <circle key={dx} cx={250 + dx * 0.9} cy={410} r={20} fill="#fff1b8" opacity={0.7 + 0.3 * Math.sin(t * 9 + dx)} />))}
 			</Camada>
 			<Camada k={0.85}>
 				<path d="M560 560 H1130 M590 560 V1400 M1100 560 V1400" stroke="#c9d3e6" strokeWidth={16} strokeLinecap="round" />
-				{[VERDE, MARROM, AZUL].map((c, i) => <Cabide key={c} x={690 + i * 165} y={630} s={0.98} cor={c} rot={Math.sin(t * 3 + i) * 3.4} />)}
+				{[VERDE, MARROM, AZUL].map((c, i) => <Cabide key={c} x={655 + i * 150} y={630} s={0.9} cor={c} rot={Math.sin(t * 3 + i) * 3.4} />)}
 			</Camada>
 			<Camada k={1.1}><Noel x={440} y={1690} s={1.18} t={t} cor="#e7dcc6" expressao="desconfiado" olhar={1} olharY={-0.2} cabeca={6 * Math.sin(t * 2.4)} bracoD={[96, 14]} bracoE={[26, 128]} /></Camada>
 			<Camada k={1.4}><path d="M-300 1410 H1400 V2400 H-300Z" fill="#3b2032" /><path d="M-300 1410 H1400" stroke="#8a5636" strokeWidth={20} /></Camada>
@@ -155,12 +155,12 @@ const mn07: P = ({cena}) => {
 			<Camada k={0.25}><Halo x={760} y={900} r={620} cor="#ffe0a0" opacity={0.9} /><circle cx={760} cy={900} r={130} fill="#fff0c0" /></Camada>
 			<Camada k={0.4}><Predios y={1330} cor="#a2486e" alt={560} semente={2} t={t} luz="#ffb27a" /></Camada>
 			<Camada k={0.7}><Predios y={1330} cor="#5f2c62" alt={400} semente={5} t={t} n={7} /></Camada>
-			<Camada><rect x={-400} y={1290} width={1900} height={900} fill="#34204a" /><rect x={-400} y={1290} width={1900} height={16} fill="#8a4f7a" /><Poste x={150} y={1300} s={0.95} /><Poste x={960} y={1300} s={0.95} />
-				<Carro x={mix(-200, 830, t / dur)} y={1350} s={0.72} cor="#c24a3e" t={t} />
-				<Boneco x={330 + t * 24} y={1370} s={0.66} t={t} anda={t * 8} roupa="casaco" cor="#3f5a8a" cor2="#c98a3a" chapeu="fedora" corChapeu="#4a3a52" barba="bigode" olhar={1} />
-				<Boneco x={620 - t * 18} y={1376} s={0.64} t={t} fase={2} anda={t * 8 + 1} roupa="vestido" cor="#b8456a" cor2="#f0c060" cabelo="ondas" corCabelo="#7a4422" olhar={-1} expressao="sorriso" />
+			<Camada><rect x={-400} y={1230} width={1900} height={900} fill="#34204a" /><rect x={-400} y={1230} width={1900} height={16} fill="#8a4f7a" /><Poste x={150} y={1240} s={0.95} /><Poste x={960} y={1240} s={0.95} />
+				<Carro x={mix(560, 1010, t / dur)} y={1290} s={0.78} cor="#c24a3e" t={t} />
+				<Boneco x={170 + t * 26} y={1310} s={0.66} t={t} anda={t * 8} roupa="casaco" cor="#3f5a8a" cor2="#c98a3a" chapeu="fedora" corChapeu="#4a3a52" barba="bigode" olhar={1} />
+				<Boneco x={360 + t * 26} y={1314} s={0.64} t={t} fase={2} anda={t * 8 + 1} roupa="vestido" cor="#b8456a" cor2="#f0c060" cabelo="ondas" corCabelo="#7a4422" olhar={-1} expressao="sorriso" />
 			</Camada>
-			<Camada k={1.5}><path d="M-300 1470 H1400 V2400 H-300Z" fill="#21142f" /></Camada>
+			<Camada k={1.5}><path d="M-300 1420 H1400 V2400 H-300Z" fill="#21142f" /></Camada>
 		</Quadro>
 	);
 };
@@ -172,11 +172,10 @@ const mn08: P = ({cena}) => {
 	return (
 		<Quadro cena={cena} ceu="oficina" de={[500, 960, 1.02]} para={[580, 930, 1.12]} sai="tinta" texto={<Selo t={t} fase="mito" />}>
 			<Camada k={0.55}><Sala parede="#8a4a3a" padrao="tabua" yChao={1330} /><Janela x={800} y={620} t={t} s={0.8} noite={false} neve={false} /><Halo x={560} y={800} r={620} />
-				<g transform="translate(200 560) rotate(-3)"><rect x={-130} y={-120} width={260} height={210} fill={COR.creme} /><path d="M-100 60 L-40 0 L10 24 L96 -80" stroke={COR.vermelho} strokeWidth={14} fill="none" /><path d="M96 -80 l-40 6 l28 28Z" fill={COR.vermelho} /></g>
 			</Camada>
 			<Camada>
-				<Boneco x={870} y={1440} s={1.12} t={t} roupa="colete" cor="#fff3df" cor2="#5a6a4a" cabelo="curto" corCabelo="#5a3422" chapeu="boina" corChapeu="#5a6a4a" pele="#b97a54" olhar={-1} bracoE={[118 - eio((y - 430) / 1100) * 60, 10]} bracoD={[14, 20]} maoE={<Rolo rot={-14} s={0.72} />} />
 				<NoelPintado x={560} y={1480} s={1.12} t={t} area={acimaDe(y)} expressao="surpreso" olhar={-0.6} bracoE={[44, 20]} bracoD={[30, 14]} />
+				<Boneco x={905} y={1440} s={1.12} t={t} roupa="colete" cor="#fff3df" cor2="#5a6a4a" cabelo="curto" corCabelo="#5a3422" chapeu="boina" corChapeu="#5a6a4a" pele="#b97a54" olhar={-1} bracoE={[132 - ((y - 430) / 1070) * 84, 8]} bracoD={[14, 20]} maoE={<Rolo rot={-14} s={0.72} />} />
 			</Camada>
 			<Camada k={1.2}>
 				<LataTinta x={770} y={1440} s={0.9} />
@@ -214,7 +213,6 @@ const mn09: P = ({cena}) => {
 // 10. "E o mundo inteiro copiou.": o globo se enche de Noéis vermelhos.
 const mn10: P = ({cena}) => {
 	const {t, mola} = useMito(cena);
-	const vestido = mola(0.25, 120, 13);
 	return (
 		<Quadro cena={cena} ceu="noite" de={[540, 900, 1.2]} para={[540, 930, 1.02]} entra="empurra" texto={<Selo t={t} fase="mito" />}>
 			<Camada k={0.2}><Estrelas t={t} ate={1900} n={110} /></Camada>
@@ -225,7 +223,6 @@ const mn10: P = ({cena}) => {
 					return <g key={a} transform={`translate(540 900) rotate(${a + Math.sin(t * 2) * 3})`}><Noel x={0} y={-270 + (1 - k) * 330} s={0.36} t={t} fase={i} sombra={false} expressao="alegre" bracoE={[120 + Math.sin(t * 10 + i) * 18, 20]} bracoD={[120 - Math.sin(t * 10 + i) * 18, 20]} /></g>;
 				})}
 				<Globo x={540} y={900} r={320} giro={-20 + t * 60} />
-				<g transform={`translate(540 ${640 - (1 - vestido) * 700}) rotate(-9) scale(2.1)`} opacity={0} />
 			</Camada>
 			<Camada k={1.4}><Plateia t={t} y={1470} gorro /></Camada>
 			<Neve t={t} n={40} />
@@ -240,7 +237,7 @@ const Museu: React.FC<{t: number; cai: number; quebra: number}> = ({t, cai, queb
 		<Camada>
 			<Quadro3 x={540} y={830} w={560} h={720} rot={cai} fundo="#e8b04a">
 				<Raios x={0} y={0} giro={t * 8} cor="#fff" opacity={0.25} />
-				<Garrafa x={-170} y={330} s={0.82} rot={-6} t={t} /><Noel x={80} y={600} s={1.12} t={t} expressao={quebra ? 'surpreso' : 'alegre'} bracoE={[60, 40]} bracoD={[30, 120]} />
+				<Garrafa x={-170} y={330} s={0.82} rot={-6} t={t} /><Noel x={100} y={600} s={1.08} t={t} expressao={quebra ? 'surpreso' : 'alegre'} bracoE={[22, 14]} bracoD={[30, 120]} />
 				<path d={`M${-500 + ((t * 420) % 1500)} -400 l120 0 l-260 800 l-120 0Z`} fill="#fff" opacity={0.25} />
 				{quebra > 0 && <g stroke="#fff" strokeWidth={5} fill="none" opacity={0.85}>{Array.from({length: 13}, (_, i) => { const a = (i / 13) * 6.283 + rnd(i); const r = 520 * quebra; return <path key={i} d={`M0 -10 L${Math.cos(a) * r * 0.4 + 20 * rnd(i + 1)} ${Math.sin(a) * r * 0.4} L${Math.cos(a + 0.16) * r} ${Math.sin(a + 0.16) * r}`} />; })}<path d="M-90 -60 L-20 -110 L70 -80 L110 10 L50 80 L-60 70Z M-190 -120 L-30 -230 L170 -170 L220 20 L110 180 L-120 160Z" opacity={quebra} /></g>}
 			</Quadro3>

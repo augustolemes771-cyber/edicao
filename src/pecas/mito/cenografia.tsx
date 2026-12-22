@@ -350,7 +350,7 @@ export const Globo: React.FC<Pos & {giro: number; r?: number; mar?: string; terr
 					const a = (((lon + giro) % 360) * Math.PI) / 180;
 					const c = Math.cos(a);
 					if (c < -0.1) return null;
-					return <path key={i} transform={`translate(${Math.sin(a) * r * 0.96} ${yy}) scale(${Math.max(0.05, c) * m} ${m})`} d="M-70 -40 C-50 -90 30 -86 60 -54 C96 -30 70 6 84 34 C70 84 20 60 0 90 C-30 80 -30 40 -62 30 C-96 10 -92 -20 -70 -40Z" fill={terra} />;
+					return <path key={i} transform={`translate(${Math.sin(a) * r * 0.96} ${yy}) scale(${Math.max(0.05, c) * m * r / 210} ${m * r / 210})`} d="M-70 -40 C-50 -90 30 -86 60 -54 C96 -30 70 6 84 34 C70 84 20 60 0 90 C-30 80 -30 40 -62 30 C-96 10 -92 -20 -70 -40Z" fill={terra} />;
 				})}
 				<path d={`M${r * 0.35} ${-r} A${r} ${r} 0 0 1 ${r * 0.35} ${r} L${r} ${r} V${-r}Z`} fill={COR.tinta} opacity={0.24} />
 				<ellipse cx={-r * 0.4} cy={-r * 0.55} rx={r * 0.3} ry={r * 0.16} fill="#fff" opacity={0.2} transform={`rotate(-32 ${-r * 0.4} ${-r * 0.55})`} />
@@ -432,5 +432,35 @@ export const Poste: React.FC<Pos> = ({x = 0, y = 0, s = 1}) => (
 		<circle cy={-560} r={150} fill="#ffd98a" opacity={0.16} /><circle cy={-560} r={80} fill="#ffd98a" opacity={0.26} />
 		<path d="M-10 0 L-7 -500 H7 L10 0Z M-30 0 h60 l-10 -40 h-40Z" fill="#1d1832" />
 		<path d="M-34 -600 H34 L24 -506 H-24Z" fill="#fff1b8" /><path d="M-44 -600 H44 L0 -646Z M-28 -506 H28 V-494 H-28Z" fill="#1d1832" />
+	</g>
+);
+// Mão que desenha/escreve, vista de quem está à mesa. (x, y) = ponta da pena/lápis; o braço vem de baixo, à direita.
+export const MaoEscreve: React.FC<Pos & {pele?: string; manga?: string; pena?: boolean; cor?: string}> = ({x = 540, y = 900, s = 1, pele = COR.pele, manga = '#4a3d68', pena, cor = COR.tinta}) => (
+	<g transform={g(x, y, s)}>
+		<path d="M150 170 L620 760" stroke={COR.tinta} strokeWidth={170} opacity={0.18} transform="translate(-22 26)" />
+		<path d="M190 190 L700 830" stroke={escuro(manga, 0.3)} strokeWidth={190} /><path d="M176 196 L690 840" stroke={manga} strokeWidth={130} />
+		<path d="M150 252 L262 162" stroke="#fff3df" strokeWidth={54} strokeLinecap="round" />
+		{pena ? <g><path d="M0 0 L16 -34 L150 -250 L166 -238 L34 -22Z" fill={COR.ouro2} /><path d="M70 -140 C60 -260 170 -400 330 -450 C330 -330 260 -190 110 -110Z" fill="#fff6e6" /><path d="M84 -130 C130 -250 220 -360 330 -450 C330 -330 260 -190 110 -110Z" fill="#d9c7ae" /><path d="M150 -200 l-26 -50 M190 -262 l-20 -56 M200 -210 l64 -6" stroke="#b59f82" strokeWidth={5} /></g> : <g><path d="M0 0 L12 -34 L150 -232 L190 -204 L42 -14Z" fill={COR.ouro} /><path d="M12 -34 L42 -14 L0 0Z" fill="#f2d3a4" /><path d="M0 0 L8 -14 L15 -9Z" fill={cor} /><path d="M27 -24 L168 -220 L190 -204 L42 -14Z" fill={COR.ouro2} /></g>}
+		<path d="M44 60 C20 20 40 -20 76 -40 C110 -64 150 -52 178 -20 L250 80 C280 130 230 210 176 204 C120 204 72 140 44 60Z" fill={pele} />
+		<path d="M250 80 C280 130 230 210 176 204 C140 204 110 180 84 142 C140 160 210 140 250 80Z" fill={escuro(pele, 0.22)} />
+		<path d="M36 -6 C40 -36 70 -56 96 -44 L132 14 C118 40 90 44 76 30Z" fill={claro(pele, 0.12)} /><path d="M52 50 C70 30 110 30 124 48 M66 88 C84 68 126 68 140 86" stroke={escuro(pele, 0.3)} strokeWidth={7} strokeLinecap="round" fill="none" />
+	</g>
+);
+// Cidade antiga à beira-mar: casas de pedra, colunata e templo (serve para Roma e Mediterrâneo).
+export const CidadeAntiga: React.FC<{y: number; semente?: number; cor?: string; templo?: boolean}> = ({y, semente = 1, cor = '#f0d5a8', templo = true}) => (
+	<g>
+		{Array.from({length: 9}, (_, i) => {
+			const h = 130 + rnd(i + semente * 9) * 190;
+			const w = 150 + rnd(i + semente * 4) * 70;
+			const c = i % 3 === 1 ? claro(cor, 0.35) : i % 3 === 2 ? escuro(cor, 0.1) : cor;
+			return (
+				<g key={i} transform={`translate(${-260 + i * 175} ${y})`}>
+					<rect y={-h} width={w} height={h + 700} fill={c} /><rect x={w * 0.62} y={-h} width={w * 0.38} height={h + 700} fill={escuro(c, 0.18)} />
+					{i % 4 === 3 ? <path d={`M0 ${-h} A${w / 2} ${w / 2} 0 0 1 ${w} ${-h}Z`} fill="#c9674a" /> : <g><path d={`M-14 ${-h} L${w / 2} ${-h - 54} L${w + 14} ${-h}Z`} fill="#c9674a" /><path d={`M${w / 2} ${-h - 54} L${w + 14} ${-h} H${w * 0.56}Z`} fill="#98422f" /></g>}
+					{[0.22, 0.6].map((k) => <path key={k} d={`M${w * k} ${-h + 84} v-34 a15 15 0 0 1 30 0 v34Z`} fill="#5b3350" />)}
+				</g>
+			);
+		})}
+		{templo && <g transform={`translate(700 ${y - 60})`}><path d="M-210 -250 L0 -350 L210 -250Z" fill="#fff0d4" /><path d="M0 -350 L210 -250 H40Z" fill="#d9bf95" /><rect x={-216} y={-252} width={432} height={30} fill="#e7cfa6" />{[-180, -108, -36, 36, 108, 180].map((cx) => <g key={cx}><rect x={cx - 18} y={-222} width={36} height={300} fill="#fff0d4" /><rect x={cx + 4} y={-222} width={14} height={300} fill="#d0b388" /></g>)}</g>}
 	</g>
 );

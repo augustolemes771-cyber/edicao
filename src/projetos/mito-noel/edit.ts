@@ -22,9 +22,26 @@ const roteiro = (b: Busca): Item[] => {
 		['mn10', say('E o mundo'), [], [[say('E o mundo'), 'pro_whoosh', 0.45]]],
 		['mn11', at('Parece'), [], []],
 		['mn12', say('Mas está'), [at('errado')], [[at('errado') + 0.1, 'carimbo', 1], [at('errado') + 0.12, 'pro_quebra', 0.4]]],
+		// A versão real
+		['mn13', say('O Papai Noel já'), [at('vermelho', 3)], [[at('vermelho', 3), 'carimbo', 0.8]]],
+		['mn14', say('muito antes'), [], [[say('muito antes'), 'pro_whoosh', 0.5]]],
+		['mn15', say('Ele nasceu'), [say('São Nicolau')], [[say('São Nicolau'), 'pro_swipe', 0.4]]],
+		['mn16', say('um bispo que'), [say('mil e setecentos')], [[say('mil e setecentos'), 'pro_digita', 0.35]]],
+		['mn17', say('Em mil oitocentos'), [say('mil oitocentos')], [[say('Em mil oitocentos'), 'pro_swipe', 0.4], [say('mil oitocentos'), 'pro_digita', 0.3]]],
+		['mn18', say('um poema deu'), [], [[say('um poema deu') + 0.4, 'pro_whoosh', 0.6]]],
+		['mn19', at('Depois'), [say('Thomas Nast')], [[say('Thomas Nast') - 0.1, 'pro_swipe', 0.4]]],
+		['mn20', say('passou décadas'), [], [0, 0.72, 1.44].map((d) => [say('passou décadas') + d, 'swish', 0.45])],
+		['mn21', at('Barriga'), [], [[at('Barriga'), 'pro_pop', 0.6]]],
+		['mn22', at('barba'), [], [[at('barba'), 'pro_whoosh_curto', 0.4]]],
+		['mn23', at('oficina'), [], [[at('oficina'), 'pro_whoosh', 0.45]]],
+		['mn24', say('E casaco'), [at('vermelho', 4)], [[at('vermelho', 4) - 0.1, 'pro_swipe', 0.7]]],
+		['mn25', say('Em mil novecentos e vinte'), [say('mil novecentos', 2)], [[say('mil novecentos', 2), 'pro_digita', 0.35]]],
+		['mn26', say('o jornal'), [], [[say('o jornal'), 'pro_whoosh', 0.5], [say('o jornal') + 0.36, 'pro_pouso', 0.5]]],
+		['mn27', say('que o Papai Noel'), [], [[say('que o Papai Noel'), 'pro_whoosh_curto', 0.4]]],
+		['mn28', at('roupa', 1), [at('roupa', 1) + 0.1, at('bigode')], [[at('roupa', 1) + 0.1, 'pro_pop', 0.6], [at('bigode'), 'pro_pop', 0.6]]],
 	];
 };
-const ENFASE: [string, number?][] = [['vermelho', 1], ['Coca-Cola', 1], ['verde'], ['azul'], ['vermelho', 2], ['mundo', 1], ['perfeito'], ['errado']];
+const ENFASE: [string, number?][] = [['vermelho', 1], ['Coca-Cola', 1], ['verde'], ['azul'], ['vermelho', 2], ['mundo', 1], ['perfeito'], ['errado'], ['antes', 2], ['Nicolau'], ['anos', 1], ['renas'], ['Nast'], ['décadas'], ['grande'], ['branca'], ['Norte'], ['vermelho', 4], ['Times'], ['igual'], ['vermelha', 1], ['branco']];
 
 export const mitoNoel: Edit = {
 	pasta: 'projetos/mito-noel',
