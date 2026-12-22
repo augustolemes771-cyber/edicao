@@ -15,7 +15,7 @@ import {ANA, China, Nova, cometaChina} from './mundo-china';
 import {Terra, belemEm, cometaEm} from './mundo-terra';
 import {VENUS, Venus} from './mundo-venus';
 
-const INI: Omit<Chave, 't'> = {p: [-3.4, 5.4, 3.4], a: [-1.6, 13.4, -40], f: 58};
+const INI: Omit<Chave, 't'> = {p: [-3.6, 5.1, 5], a: [-1.6, 11.4, -40], f: 58};
 const mais = (a: V3, b: V3): V3 => [a[0] + b[0], a[1] + b[1], a[2] + b[2]];
 const trechos = (T: D): Trecho3D[] => {
 	const cc = cometaChina(T.cap3, T), bi = belemEm(T.cap4, T), b2 = belemEm(T.estudo, T), cf = cometaEm(T.cap5, T);
@@ -23,7 +23,7 @@ const trechos = (T: D): Trecho3D[] => {
 		// 0 · gancho: a caravana e a estrela que anda e para
 		{de: 0, fog: '#1a1440', dens: [[0, 0.0062]], bloom: 0.6, ks: [
 			{t: 0, ...INI},
-			{t: T.para, p: [-1.5, 6.2, -1.5], a: [1.2, 16.5, -50], f: 56},
+			{t: T.para, p: [-1.7, 5.7, 1.5], a: [1, 14.4, -50], f: 56},
 			{t: T.biblia, p: [0.5, 8, -18], a: [3.4, 22, -80], f: 54},
 			{t: T.astronomia, p: [3, 10, -34], a: [5, 30.5, -95], f: 52},
 			{t: T.luz, p: [5, 17, -46], a: [6, 34, -95], f: 50},
@@ -65,8 +65,8 @@ const trechos = (T: D): Trecho3D[] => {
 			{t: T.cap4, p: mais(bi, [0.5, 1.4, 4.6]), a: mais(bi, [0.2, 3.4, -4]), f: 60},
 			{t: T.ceu + 0.2, p: mais(b2, [0.3, 1.5, 6.6]), a: mais(b2, [0, 3.2, -4]), f: 58},
 			{t: T.simulou, p: [3, 13, 40], a: [0.4, 9.6, 0], f: 50},
-			{t: T.parado, p: [-3, 12, 45], a: [0, 9.6, 0], f: 48},
-			{t: T.algumas + 0.3, p: [-5, 12, 42], a: [-1.2, 10, 0], f: 48},
+			{t: T.parado, p: [-3, 12, 45], a: [0, 10.7, 0], f: 48},
+			{t: T.algumas + 0.3, p: [-5, 12, 42], a: [-1.2, 11, 0], f: 48},
 			{t: T.cap5, p: mais(cf, [0, 0, 5.5]), a: cf, f: 46},
 		]},
 		// 5 · prova? (de volta a Belém)

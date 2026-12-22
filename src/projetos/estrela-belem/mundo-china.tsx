@@ -93,7 +93,7 @@ export const China: React.FC<{s: number; T: D}> = ({s, T}) => {
 export const ANA: V3 = [-3.4, -4, -30];
 const GIG: V3 = [6.8, 7.5, -44];
 export const Nova: React.FC<{s: number; T: D}> = ({s, T}) => {
-	const pop = eo((s - T.acende) / 0.22), cai = eio((s - T.depois) / 1.0), forca = pop * (1 - 0.88 * cai);
+	const pop = eo((s - T.acende) / 0.22), cai = eio((s - T.depois + 0.3) / 0.8), forca = pop * (1 - 0.88 * cai);
 	const giga = useShader(`${RUIDO} uniform float uT,uB; varying vec3 vP; varying vec3 vN; varying vec3 vW; void main(){ vec3 p=normalize(vP); float f=fbm(p*4.+vec3(0.,uT*.12,0.)); float g=fbm(p*13.-uT*.1); vec3 c=mix(vec3(.65,.07,.03),vec3(1.5,.5,.14),smoothstep(.3,.75,f*.7+g*.4)); float m=max(dot(normalize(vN),normalize(cameraPosition-vW)),0.); c*=.35+.8*pow(m,.55); gl_FragColor=vec4(c+vec3(1.,.8,.5)*uB*.35*pow(1.-m,1.5),1.); }`, {uT: s, uB: forca});
 	const disco = useShader(`${RUIDO} uniform float uT,uO; varying vec3 vP; void main(){ float r=length(vP.xy); float k=(r-.5)/4.; if(k<0.||k>1.) discard; float an=atan(vP.y,vP.x)+uT*2.4/(.5+k*1.6); float f=fbm(vec3(cos(an)*3.,sin(an)*3.,k*9.)); vec3 c=mix(vec3(.75,.92,1.6),vec3(1.4,.42,.2),smoothstep(0.,.8,k)); gl_FragColor=vec4(c*(.3+1.5*f)*pow(1.-k,.8)*uO,1.); }`, {uT: s, uO: 0.42 * (1 - 0.75 * pop + 0.45 * cai)}, {transparent: true, depthWrite: false, side: THREE.DoubleSide, blending: THREE.AdditiveBlending, fog: false});
 	const u = Math.max(0, s - T.acende), raio = u > 0 ? 1.5 + 11 * (1 - Math.exp(-u * 1.1)) : 0;

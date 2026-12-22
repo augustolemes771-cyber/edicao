@@ -70,7 +70,7 @@ export const Terra: React.FC<{s: number; T: D}> = ({s, T}) => {
 		vertexShader: 'varying vec3 vP; varying vec3 vN; varying vec3 vW; void main(){ vP=position; vN=normalize(mat3(modelMatrix)*normal); vec4 w=modelMatrix*vec4(position,1.); vW=w.xyz; gl_Position=projectionMatrix*viewMatrix*w; }',
 		fragmentShader: `${RUIDO} uniform sampler2D tC; uniform vec3 uL; varying vec3 vP; varying vec3 vN; varying vec3 vW;
 		void main(){ vec3 p=normalize(vP); float lon=atan(p.x,p.z),lat=asin(clamp(p.y,-1.,1.)); float c=texture2D(tC,vec2(lon/6.28318+.5,lat/3.14159+.5)).r+(fbm(p*22.)-.5)*.16; float t=smoothstep(.485,.525,c); float costa=smoothstep(.34,.5,c)*(1.-t)+exp(-pow((c-.505)/.02,2.))*.8;
-		float f=fbm(p*9.); float al=abs(lat); vec3 terra=mix(vec3(.16,.34,.2),vec3(.72,.52,.28),smoothstep(.42,.6,f+.32*(1.-smoothstep(.08,.24,abs(al-.44))))); terra=mix(terra,vec3(.86,.92,1.),smoothstep(1.05,1.3,al+f*.25));
+		float f=fbm(p*9.); float al=abs(lat); vec3 terra=mix(vec3(.16,.34,.2),vec3(.72,.52,.28),smoothstep(.42,.6,f+.32*(1.-smoothstep(.08,.24,abs(al-.44))))); terra=mix(terra,vec3(.86,.92,1.),.72*smoothstep(1.3,1.5,al+f*.3));
 		vec3 mar=mix(vec3(.012,.05,.17),vec3(.02,.12,.3),f); vec3 col=mix(mar,terra,t)+vec3(.1,.5,.85)*costa*.35;
 		vec2 g=vec2(lon,lat)/.2618; vec2 l=abs(fract(g-.5)-.5)/fwidth(g); col+=vec3(.25,.55,1.)*(1.-min(min(l.x,l.y),1.))*.12*step(al,1.4);
 		float nuv=smoothstep(.52,.75,fbm(p*5.+vec3(3.,0.,1.))); col=mix(col,vec3(.8,.86,1.),nuv*.5);

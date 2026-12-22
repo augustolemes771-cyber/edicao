@@ -102,7 +102,7 @@ export const Planetas: React.FC<{s: number; T: D}> = ({s, T}) => {
 			{s > T.kepler - 1.2 && <Terraco s={s} T={T} />}
 			{([[LUA1, T.duas], [LUA2, T.luas]] as [V3, number][]).map(([p, t], i) => {
 				const k = eo((s - t + 0.08) / 0.4);
-				return k > 0 ? <group key={i}><Brilho pos={[p[0], p[1], p[2] - 2]} tam={9.5 * k} cor="#cfdcff" op={0.55} /><Lua pos={p} r={1.93 * k * (1 + 0.12 * Math.sin(L((s - t) / 0.5) * Math.PI))} giro={i * 1.3 + s * 0.1} brilho={1.25} /></group> : null;
+				return k > 0 ? <group key={i}><Brilho pos={[p[0], p[1], p[2] - 2]} tam={9.5 * k} cor="#9fb8ff" op={0.3} /><Lua pos={p} r={1.93 * k * (1 + 0.12 * Math.sin(L((s - t) / 0.5) * Math.PI))} giro={i * 1.3 + s * 0.1} brilho={0.62} /></group> : null;
 			})}
 			<Particulas s={s} n={240} caixa={[[-22, -26, -75], [22, 28, -8]]} cor="#c8b0ff" tam={0.28} vel={[0.5, 0.3, 0]} op={0.6} />
 		</group>
