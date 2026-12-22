@@ -87,7 +87,7 @@ const trechos = (T: D): Trecho[] => {
 			{t: T.mexe + 0.3, p: x([-0.5, 2.3, -61.2], XF), a: x([MENINO[0], 1.15, -66.4], XF), f: 48},
 			{t: T.acha, p: x([0.2, 2.1, -62.2], XF), a: x([MENINO[0], 1.1, -66.2], XF), f: 46},
 			{t: T.cinco + 1.1, p: x([1.3, 1.9, -62.7], XF), a: x([MENINO[0], 1.15, -66], XF), f: 44},
-			{t: T.resgate, p: x([0.9, 1.7, -63.5], XF), a: x([MENINO[0], 1.1, -65.8], XF), f: 42},
+			{t: T.resgate, p: x([0.9, 1.7, -63.5], XF), a: x([MENINO[0], 1.38, -65.8], XF), f: 44},
 			{t: T.ele, p: x([MENINO[0], 1.15, -64.6], XF), a: x([MENINO[0], 0.85, -65.6], XF), f: 34},
 		]},
 		// 5 · o arquivo do caso
@@ -105,7 +105,7 @@ const trechos = (T: D): Trecho[] => {
 		{de: T.cta, fog: FOG_C, dens: [[T.cta, 0.004]], treme: 0.012, q: T.fim, ks: [
 			{t: T.cta, p: [11, 7, -52], a: [0, 3.5, -10], f: 52},
 			{t: T.cta + 1.3, p: [15, 3, -36], a: [0, 3.5, -8], f: 52},
-			{t: T.porque - 0.6, p: [22, -4.5, 2], a: [0, 2.5, 6], f: 54},
+			{t: T.porque - 0.6, p: [27, -2.5, 6], a: [0, 3.5, 7], f: 54},
 			{t: T.fim - 0.7, p: [5.4, -4.9, 21.8], a: [0, -1.5, 12.8], f: 54},
 			{t: T.fim, p: Q0, a: A0, f: 54},
 		]},
@@ -177,7 +177,7 @@ const Textos: React.FC<{s: number; T: D}> = ({s, T}) => {
 			<Neon s={s} de={T.notas} ate={T.ele - 0.1} topo={250} tam={135} cor={VERDE}>ERAM DO RESGATE</Neon>
 			<Capitulo s={s} de={T.ele + 0.08} n={5} nome="O MISTÉRIO" cor={RUBRO} dura={1.15} />
 			<Neon s={s} de={T.ninguem + 0.02} ate={T.em2016 - 0.05} topo={250} tam={140} cor={VERDE}>NINGUÉM SABE</Neon>
-			<Neon s={s} de={T.em2016} ate={T.parou - 0.2} topo={250} tam={300} cor={AZUL}>2016</Neon>
+			<Neon s={s} de={T.em2016} ate={T.parou - 0.55} topo={250} tam={300} cor={AZUL}>2016</Neon>
 			<Neon s={s} de={T.parou + 0.1} ate={T.nome - 0.4} topo={250} tam={140} cor={RUBRO}>CASO SUSPENSO</Neon>
 			<Neon s={s} de={T.db - 0.05} ate={T.cta - 0.1} topo={250} tam={150} cor={RUBRO}>O NOME ERRADO</Neon>
 			{s > T.cta - 0.05 && s < T.porque + 1.15 && (

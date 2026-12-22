@@ -98,7 +98,7 @@ export const Floresta: React.FC<{s: number; T: D; fog: string; dens: number}> = 
 				</group>
 			)}
 			{/* o menino na areia */}
-			{s > T.ate && (
+			{s > T.oitenta - 0.15 && (
 				<group>
 					<Boneco pos={[MENINO[0], terreno(MENINO[0], MENINO[2]) - 0.4, MENINO[2] - 0.5]} rot={[0, 0.15, 0]} esc={0.78} terno="#e8b53a" calca="#2f5a9a" pele="#e0b08a" cabelo="#a8743a" gravata={null} luz={0.22} pose={{tronco: lerp(0.62, 0.3, sobe), pE: -1.0, jE: 2.25, pD: -1.0, jD: 2.25, bE: [lerp(-0.8, -1.25, sobe) + mao, 0, lerp(0.12, -0.35, sobe)], cE: -0.35, bD: [lerp(-0.8, -1.25, sobe) - mao, 0, lerp(-0.12, 0.35, sobe)], cD: -0.35, cab: [lerp(0.35, -0.05, sobe), 0, 0]}} />
 					<pointLight position={[MENINO[0] - 1.6, 2.6, MENINO[2] + 2.6]} intensity={6} distance={8} color="#ffe2c4" />
@@ -218,7 +218,7 @@ export const Arquivo: React.FC<{s: number; T: D; luz: number}> = ({s, T, luz}) =
 						<mesh><planeGeometry args={[1.62, 2.09]} /><meshStandardMaterial map={jornal()} roughness={0.9} side={THREE.DoubleSide} /></mesh>
 						<Letreiro texto="DAN COOPER" tam={0.15} pos={[0, 0.17, 0.05]} cor="#ffffff" forca={0.12} prof={0.3} escala={dan * (1 - db)} />
 						<Letreiro texto="D.B. COOPER" tam={0.15} pos={[0, 0.17, 0.07 + 0.3 * (1 - db)]} cor={RUBRO} forca={1.3} prof={0.3} escala={db * (1 + 0.6 * (1 - db))} />
-						{s > T.erro && [0, 1].map((i) => <mesh key={i} position={[0, 0.17 - i * 0.0, 0.13]} rotation={[0, 0, i ? -0.13 : 0.13]}><boxGeometry args={[1.45 * eo((s - T.erro - i * 0.12) / 0.2), 0.028, 0.01]} /><meshBasicMaterial color={[0.6, 2.4, 1.4]} toneMapped={false} /></mesh>)}
+						{s > T.erro && [0, 1].map((i) => <mesh key={i} position={[0, 0.17 - i * 0.0, 0.13]} rotation={[0, 0, i ? -0.13 : 0.13]}><boxGeometry args={[1.45 * eo((s - T.erro - i * 0.12) / 0.2), 0.028, 0.01]} /><meshBasicMaterial color={[0.2, 0.95, 0.5]} toneMapped={false} /></mesh>)}
 					</group>
 				)}
 				{foto > 0.01 && <mesh position={[lerp(-2.6, 0, foto), 0.42 + 0.3 * Math.sin(foto * Math.PI), lerp(1.4, 0.05, foto)]} rotation={[-Math.PI / 2, 0, lerp(1, 0.05, foto)]}><planeGeometry args={[1.2, 1.2]} /><meshBasicMaterial map={fotoCeu()} color={[0.75 + luz * 0.6, 0.75 + luz * 0.6, 0.8 + luz * 0.7]} side={THREE.DoubleSide} /></mesh>}
