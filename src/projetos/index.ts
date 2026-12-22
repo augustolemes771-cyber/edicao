@@ -38,6 +38,7 @@ import {estrelaBelem} from './estrela-belem/edit';
 import {cooper1971} from './cooper-1971/edit';
 import {aleatorios22120118} from './aleatorios-2212-0118/edit';
 import {mitoNoel} from './mito-noel/edit';
+import {vocePresente} from './voce-presente/edit';
 
 export const projetos: Record<string, Edit> = {
 	'festa-2112-0122': festa21120122,
@@ -79,4 +80,5 @@ export const projetos: Record<string, Edit> = {
 	'cooper-1971': cooper1971,
 	'aleatorios-2212-0118': aleatorios22120118,
 	'mito-noel': mitoNoel,
+	'voce-presente': vocePresente,
 };
