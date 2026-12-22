@@ -218,7 +218,7 @@ export const Boneco: React.FC<PropsBoneco> = ({
 	const passoE = anda ? Math.sin(anda) : 0;
 	const pulo = anda ? Math.abs(Math.cos(anda)) * 9 : 0;
 
-	const Perna: React.FC<{l: number; p: number}> = ({l, p}) => {
+	const perna = (l: number, p: number) => {
 		const hx = l * (40 + gordo * 12);
 		const px = hx + l * 4 + p * 34;
 		const py = -Math.max(0, p) * 26;
@@ -345,7 +345,7 @@ export const Boneco: React.FC<PropsBoneco> = ({
 		}
 	};
 
-	const Arm: React.FC<{l: -1 | 1; b: Braco; item?: React.ReactNode}> = ({l, b, item}) => {
+	const braco = (l: -1 | 1, b: Braco, item?: React.ReactNode) => {
 		const a1 = ((b[0] + resp * 1.2) * Math.PI) / 180;
 		const a2 = ((b[0] + b[1] + resp * 1.6) * Math.PI) / 180;
 		const ox = l * (sh - 14);
@@ -388,15 +388,15 @@ export const Boneco: React.FC<PropsBoneco> = ({
 	const cs = barba === 'noel' ? COR.neve : escuro(corCabelo, 0.1);
 	const corpoS = crianca ? 0.62 : 1;
 	const cabS = crianca ? 0.86 : 1;
-	const headY = (-588 + resp * 2.5) * (crianca ? corpoS : 1) - (crianca ? 0 : 0);
+	const headY = (-588 + resp * 2.5) * (crianca ? corpoS : 1);
 	const balanca = Math.sin(t * 2.1 + fase) * 2.2;
 	return (
 		<g transform={`translate(${x} ${y}) scale(${vira ? -s : s} ${s})`}>
 			{sombra && <ellipse cx={0} cy={2} rx={(130 + gordo * 60) * corpoS} ry={20} fill={COR.tinta} opacity={0.35} />}
 			<g transform={`translate(0 ${-pulo})`}>
 				<g transform={`scale(${corpoS})`}>
-					<Perna l={1} p={-passoE} />
-					<Perna l={-1} p={passoE} />
+					{perna(1, -passoE)}
+					{perna(-1, passoE)}
 					<defs>
 						<clipPath id={`${id}t`}><path d={torso} /></clipPath>
 						<clipPath id={`${id}s`}><path d={saia} /></clipPath>
@@ -455,8 +455,8 @@ export const Boneco: React.FC<PropsBoneco> = ({
 					{chapeu && <ChapeuDes tipo={chapeu} cor={corChapeu ?? cor} balanca={balanca} />}
 				</g>
 				<g transform={`scale(${corpoS})`}>
-					<Arm l={1} b={bracoD} item={maoD} />
-					<Arm l={-1} b={bracoE} item={maoE} />
+					{braco(1, bracoD, maoD)}
+					{braco(-1, bracoE, maoE)}
 				</g>
 			</g>
 		</g>
