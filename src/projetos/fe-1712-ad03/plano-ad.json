@@ -1,0 +1,39 @@
+{
+ "_roteiro": "Fernanda: 17/12 AD 03 - Fit Hair Always Fit (mostra: sem B-roll, o pote aparece na mão a partir de 'nesse suplemento aqui' até o fim); duplas/2 personagens como a ref ssstik.io_1795281074632: 1 arquivo com os 2 lados gravados (quem pergunta = blusa roxa inclinada entrando pela ESQUERDA; quem responde = quimono com a taça, joga o comprimido e diz 'Toma ...') -> scripts/duplas-lado.py entrada/lote2212/fe-1712-ad03-duplas.json (escala 1.0, sem espelho, fundo 1,15x, saiEntra); gancho 0-22,85 s; seta até o fim; sem headline (a ficha não pede)",
+ "_copy": "Eu passo ampola, máscara, shampoo antiqueda e o cabelo continua caindo no ralo do mesmo jeito. Toma biotina. Eu via meu cabelo indo pro ralo, literalmente tufos caião da minha cabeça na hora do banho. Toma B12 metilcobalamina. Meu fios estão fracos, quebradiços, sem vida. Toma zinco O problema é que, pra conseguir tudo isso, eu ia ter que comprar cada um separado: ferro num pote, zinco em outro, cobre em outro, cisteína em outro, B12 em outro. Sai caríssimo, e eu ia virar um porta-potes ambulante, tomando um monte de coisa o dia inteiro.\u000b E foi justamente por isso que eu pesquisei e descobri que existe um suplemento com tudo isso numa cápsula só. Mas antes de comprar o teu, tu precisa verificar se a fórmula traz mais do que só biotina, como ferro, zinco, cobre, selênio, cisteína e B12 na forma metilada, a metilcobalamina. \u000bA biotina, o zinco e o selênio contribuem para a manutenção de cabelos, pele e unhas normais. O ferro contribui para o transporte normal de oxigênio no organismo, e a vitamina C e o complexo B completam a fórmula. E tudo isso eu encontrei nesse suplemento aqui. O Fit Hair, da Always Fit. Só não comete o erro que eu cometi. \u000bEu comprei e paguei o preço cheio, e ele acabou de entrar em promoção.\u000bDá pra levar 1, 2 ou 3 potes, e quem leva mais de um já deixa a rotina garantida por meses. \u000bMas é uma oferta relâmpago e pode acabar a qualquer momento. Então, se o link ainda estiver aparecendo aqui embaixo pra ti, significa que ainda restam algumas unidades em estoque.\u000bMas elas não duram muito. Então corre.",
+ "_avisos": [
+  "Gravação em 1 arquivo: as 3 queixas seguidas (0-22 s) e depois as respostas (23,5-39 s); o duplas-lado intercala na ordem da copy (queixa/biotina, queixa/B12, queixa/'O problema é...').",
+  "Par 1: quem responde em câmera lenta interpolada 3,65x enquanto escuta (1,5 s de espera gravados para 5,35 s de fala): a criadora não gravou a espera.",
+  "Áudio das queixas gravado ~7 dB mais baixo que as respostas: +6 dB só de 0 a 23 s em orig.mov (bruto da criadora guardado em bruto-orig.mov).",
+  "Transcrição do bruto novo = palavras faladas do gancho + corpo do Whisper deslocado, tempos por alinhamento forçado MMS_FA (Whisper do original adiantado: mediana 0,35 s, p90 0,7 s).",
+  "rosto.json no gancho = 1440 (original em rosto-orig.json): a legenda fica abaixo do rosto das duas.",
+  "'em outro' repetido (ferro num pote, zinco em outro...) é anáfora da copy, não tomada errada."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "copy-nao-gravada",
+   "pediu": "3ª resposta 'Toma zinco' com o comprimido no copo",
+   "temos": "só 'Toma biotina' e 'Toma B12, metilcobalamina' foram gravadas",
+   "fez": "depois da 3ª queixa ela responde direto com 'O problema é que pra você conseguir tudo isso aqui...'",
+   "pergunta": "A Fernanda não gravou o 'Toma zinco' (AD 03 Fit Hair, 17/12). [deixar assim] [pedir para ela gravar]",
+   "bloqueia": false
+  }
+ ],
+ "split": [],
+ "fotos": [],
+ "produto": [],
+ "fundo": [],
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "manter": [
+  [
+   0,
+   22.85
+  ]
+ ],
+ "semRegravacao": true,
+ "cortar": [],
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter"
+}
