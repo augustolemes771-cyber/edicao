@@ -3,3 +3,5 @@ export * from './base';
 export * from './personagem';
 export * from './cenografia';
 export * from './textos';
+export * from './serie';
+export * from './objetos';
