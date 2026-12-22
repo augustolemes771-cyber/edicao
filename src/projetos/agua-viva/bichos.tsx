@@ -309,16 +309,16 @@ export const BorboletaLagarta: React.FC<{s: number; pos: V3; k: number; esc?: nu
 			))}
 			{Array.from({length: 9}).map((_, i) => {
 				const u = i / 8, r = lerp(0.13 + 0.05 * Math.sin(u * 3), i === 0 ? 0.6 : 0.52 - Math.abs(u - 0.4) * 0.14, lag), y = lerp(0.75 - u * 1.7, 2.6 - u * 5.2, lag);
-				const x = lag * (0.32 * Math.max(0, Math.sin(u * 7 - s * 5)));
+				const x = -lag * (0.32 * Math.max(0, Math.sin(u * 7 - s * 5)));
 				return (
 					<group key={i} position={[x, y, 0]}>
 						<mesh material={mat} scale={[r, r * 0.95, r]}><sphereGeometry args={[1, 20, 14]} /></mesh>
 						{lag > 0.3 && i > 0 && <mesh material={m.pinta} position={[r * 0.45, 0, r * 0.82]} scale={0.1 * lag}><sphereGeometry args={[1, 10, 8]} /></mesh>}
-						{lag > 0.3 && i > 0 && [1, -1].map((d) => <mesh key={d} material={mat} position={[-r * 1.02, 0, d * 0.22]} scale={[0.2 * lag, 0.09, 0.09]}><sphereGeometry args={[1, 8, 6]} /></mesh>)}
+						{lag > 0.3 && i > 0 && [1, -1].map((d) => <mesh key={d} material={mat} position={[r * 1.02, 0, d * 0.22]} scale={[0.2 * lag, 0.09, 0.09]}><sphereGeometry args={[1, 8, 6]} /></mesh>)}
 						{i === 0 && [1, -1].map((d) => (
 							<React.Fragment key={d}>
-								<mesh position={[lerp(0.05, 0.3, lag) * (lag > 0.3 ? 1 : d), r + 0.24, lag * d * 0.22]} rotation={[lag * d * 0.4, 0, (lag > 0.3 ? -0.5 : -d * 0.4)]} material={m.linha}><cylinderGeometry args={[0.02, 0.02, 0.6, 5]} /></mesh>
-								<mesh position={[lag > 0.3 ? r * 0.3 : d * 0.07, r * 0.45, lag > 0.3 ? d * r * 0.82 : r * 0.85]} scale={0.06 + 0.07 * lag}><sphereGeometry args={[1, 10, 8]} /><meshBasicMaterial color="#04060a" /></mesh>
+								<mesh position={lag > 0.3 ? [-r - 0.2, 0.2, d * 0.24] : [0.12 * d, r + 0.24, 0]} rotation={lag > 0.3 ? [d * 0.3, 0, 1.2] : [0, 0, -d * 0.4]} material={m.linha}><cylinderGeometry args={[0.02, 0.02, 0.6, 5]} /></mesh>
+								<mesh position={[lag > 0.3 ? -r * 0.25 : d * 0.07, r * 0.5, lag > 0.3 ? d * r * 0.8 : r * 0.85]} scale={0.06 + 0.07 * lag}><sphereGeometry args={[1, 10, 8]} /><meshBasicMaterial color="#04060a" /></mesh>
 							</React.Fragment>
 						))}
 					</group>
