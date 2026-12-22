@@ -2,14 +2,14 @@
 import React, {useMemo} from 'react';
 import * as THREE from 'three';
 import {Brilho, D, L, Oceano, Particulas, eio, eo, lerp, rnd} from '../seca-1877/base';
-import {Anel, Navio, RUIM, Sinal, TURQ, Torpedo} from './kit';
+import {Anel, Navio, RUIM, Sinal, TURQ, Torpedo, Sol} from './kit';
 
 export const XM = 1000;
 // a superfície vista de baixo: malha de luz ondulando
 const Teto: React.FC<{s: number; fog: string; dens: number}> = ({s, fog, dens}) => {
 	const m = useMemo(() => new THREE.ShaderMaterial({side: THREE.BackSide, uniforms: {uT: {value: 0}, uD: {value: 0}, uF: {value: new THREE.Color()}},
 		vertexShader: 'varying vec3 vP; void main(){ vec4 w=modelMatrix*vec4(position,1.); vP=w.xyz; gl_Position=projectionMatrix*viewMatrix*w; }',
-		fragmentShader: 'uniform float uT; uniform float uD; uniform vec3 uF; varying vec3 vP; void main(){ vec2 p=vec2(vP.x-1000.,vP.z-uT*5.)*.42; float c=0.; for(int i=0;i<4;i++){ float k=float(i); p+=vec2(sin(p.y*1.3+uT*.9+k),cos(p.x*1.2-uT*.7+k*1.7))*.55; c+=abs(sin(p.x)+cos(p.y)); } c=pow(clamp(1.25-c/4.,0.,1.),3.); vec3 col=vec3(.02,.09,.14)+vec3(.12,.75,.7)*c*1.5; float d=distance(cameraPosition,vP); gl_FragColor=vec4(mix(col,uF,1.-exp(-uD*uD*d*d)),1.); }'}), []);
+		fragmentShader: 'uniform float uT; uniform float uD; uniform vec3 uF; varying vec3 vP; void main(){ vec2 p=vec2(vP.x-1000.,vP.z-uT*5.)*.42; float c=0.; for(int i=0;i<4;i++){ float k=float(i); p+=vec2(sin(p.y*1.3+uT*.9+k),cos(p.x*1.2-uT*.7+k*1.7))*.55; c+=abs(sin(p.x)+cos(p.y)); } c=pow(clamp(1.25-c/4.,0.,1.),3.); vec3 col=vec3(.008,.05,.075)+vec3(.05,.42,.4)*min(c,1.)*.55; float d=distance(cameraPosition,vP); gl_FragColor=vec4(mix(col,uF,1.-exp(-uD*uD*d*d)),1.); }'}), []);
 	m.uniforms.uT.value = s; m.uniforms.uD.value = dens; m.uniforms.uF.value.set(fog);
 	return <mesh material={m} position={[0, -0.35, -20]} rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={[260, 260]} /></mesh>;
 };
@@ -20,7 +20,7 @@ export const Mar: React.FC<{s: number; T: D; fog: string; dens: number}> = ({s, 
 	return (
 		<group position={[XM, 0, 0]}>
 			<hemisphereLight args={['#5ab0c8', '#04121c', 1.1]} />
-			<directionalLight position={[-8, 14, 10]} intensity={1.6} color="#a8f4ff" />
+			<Sol pos={[-8, 14, 10]} f={1.6} cor="#a8f4ff" />
 			<Oceano s={s} pos={[0, 0, -30]} lado={[320, 320, 200]} fog={fog} dens={dens} fria="#1fb8b0" quente="#ff2f45" alt={0.32} />
 			<Teto s={s} fog={fog} dens={dens} />
 			<Navio pos={[-3.2, 0.1 + Math.sin(s * 1.2) * 0.08, 20]} rot={[0, 0, Math.sin(s * 0.9) * 0.02]} />

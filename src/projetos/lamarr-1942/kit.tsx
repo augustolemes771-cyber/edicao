@@ -52,7 +52,7 @@ let geoHedy: {corpo: THREE.BufferGeometry; pele: THREE.BufferGeometry; cabelo: T
 const hedy = () => {
 	if (geoHedy) return geoHedy;
 	const curva = new THREE.SplineCurve([[0.66, 0], [0.5, 0.07], [0.3, 0.26], [0.205, 0.5], [0.19, 0.7], [0.212, 0.88], [0.2, 1.0], [0.142, 1.14], [0.16, 1.25], [0.176, 1.33], [0.13, 1.4], [0.02, 1.43]].map(([x, y]) => new THREE.Vector2(x, y)));
-	const corpo = junta([new THREE.LatheGeometry(curva.getPoints(70), 44).scale(1, 1, 0.78), bola([-0.075, 1.32, 0.09], 0.075), bola([0.075, 1.32, 0.09], 0.075), osso([0, 0.05, -0.45], [0, 0.4, -0.12], 0.22, 0.12)]);
+	const corpo = junta([new THREE.LatheGeometry(curva.getPoints(70), 44).scale(1, 1, 0.78), osso([0, 0.05, -0.45], [0, 0.4, -0.12], 0.22, 0.12)]);
 	const pele = junta([
 		osso([-0.165, 1.405, 0], [0.165, 1.405, 0], 0.055, 0.055), osso([0, 1.4, 0], [0, 1.56, 0.01], 0.05, 0.042),
 		bola([0, 1.64, 0.02], 0.082, 0.112, 0.092),
@@ -258,5 +258,10 @@ export const tela = (w: number, h: number, pinta: (x: CanvasRenderingContext2D) 
 	pinta(c.getContext('2d')!);
 	const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8;
 	return t;
+};
+// luz direcional com o alvo dentro do próprio mundo (o alvo padrão é a origem da cena, longe dos mundos deslocados em x)
+export const Sol: React.FC<{pos: V3; f: number; cor: string}> = ({pos, f, cor}) => {
+	const alvo = useMemo(() => new THREE.Object3D(), []);
+	return <><primitive object={alvo} /><directionalLight position={pos} intensity={f} color={cor} target={alvo} /></>;
 };
 export {bola, caixa, torno};

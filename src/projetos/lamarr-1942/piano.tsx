@@ -3,7 +3,7 @@
 import React, {useMemo} from 'react';
 import * as THREE from 'three';
 import {Brilho, D, L, Particulas, V3, eio, eo, lerp, rnd} from '../seca-1877/base';
-import {Anel, Antheil, Facho, Fio, Hedy, Navio, OURO, ROSA, Rolo, TURQ, Torpedo, caixa, junta, luz, rim, torno} from './kit';
+import {Anel, Antheil, Facho, Fio, Hedy, Navio, OURO, ROSA, Rolo, TURQ, Torpedo, caixa, junta, luz, rim, torno, Sol} from './kit';
 
 export const XP = 2000;
 export const XR = 2500;
@@ -69,7 +69,7 @@ const Pianola: React.FC<{s: number; T: D}> = ({s, T}) => {
 
 // o pensamento: sete faixas no ar; a luz fica parada numa delas e depois começa a pular
 const Faixas: React.FC<{s: number; T: D}> = ({s, T}) => {
-	const k = eo((s - T.pensou) / 0.5), sai = L((T.piano - s) / 0.4), livre = s > T.nunca;
+	const k = eo((s - T.pensou) / 0.5), sai = L((T.com + 0.6 - s) / 0.4), livre = s > T.nunca;
 	const r = 7, n = Math.floor(s * r), f = eo((s * r - n) / 0.45), alt = (j: number) => (livre && j / r > T.nunca ? Math.floor(rnd(j, 91) * 7) : 3);
 	const y = lerp(alt(n - 1), alt(n), f);
 	if (k * sai <= 0) return null;
@@ -88,7 +88,7 @@ export const Sala: React.FC<{s: number; T: D}> = ({s, T}) => {
 	return (
 		<group position={[XP, 0, 0]}>
 			<hemisphereLight args={['#a070e0', '#241018', 1.0]} />
-			<directionalLight position={[-4, 7, 8]} intensity={1.5} color="#ffd9c0" />
+			<Sol pos={[-4, 7, 8]} f={1.5} cor="#ffd9c0" />
 			<pointLight position={[0, 5, 2.5]} intensity={26} distance={12} color={ROSA} />
 			<mesh rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={[40, 40]} /><meshStandardMaterial color="#1c0f26" roughness={0.35} metalness={0.35} /></mesh>
 			<mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.015, 1.4]}><circleGeometry args={[3.6, 64]} /><meshStandardMaterial color="#4a1236" roughness={0.9} /></mesh>
@@ -97,7 +97,7 @@ export const Sala: React.FC<{s: number; T: D}> = ({s, T}) => {
 			<group position={[0, 0, -2.05]}>{raios.map((p, i) => <Fio key={i} pts={p} cor={i % 2 ? ROSA : TURQ} r={0.028} f={0.75 + 0.45 * Math.sin(s * 2 + i)} reta />)}</group>
 			<Pianola s={s} T={T} />
 			<Hedy s={s} pos={[-2.45, 0, 1.5]} rot={0.55} />
-			<Antheil s={s} pos={[2.75, 0, 1.0]} rot={Math.PI - 0.35} />
+			<Antheil s={s} pos={[2.6, 0, 1.0]} rot={Math.PI - 0.35} />
 			<Faixas s={s} T={T} />
 			<Facho de={[-3.4, 8, 3]} ate={[-2.4, 0, 1.5]} r={1.5} cor={ROSA} op={0.3} />
 			<Facho de={[3.6, 8, 3]} ate={[2.7, 0, 1]} r={1.5} cor={TURQ} op={0.3 * eo((s - T.com) / 0.5)} />
@@ -114,10 +114,10 @@ export const Rolos: React.FC<{s: number; T: D}> = ({s, T}) => {
 	return (
 		<group position={[XR, 0, 0]}>
 			<hemisphereLight args={['#8a78e0', '#200c22', 1.1]} />
-			<directionalLight position={[3, 6, 14]} intensity={1.7} color="#fff0e0" />
-			<Rolo pos={[lerp(-1.25, 2.75, n1), lerp(7, 10.75, n1), lerp(5, 0.5, n1)]} esc={lerp(0.9, 0.78, n1) * nasce} anda={anda} cor={ROSA} liga={0.4 + 0.6 * junto} />
-			<Rolo pos={[lerp(1.25, 2.75, n2), lerp(7, 3.35, n2), lerp(5, 0.5, n2)]} esc={lerp(0.9, 0.78, n2) * nasce} anda={anda} cor={TURQ} liga={0.4 + 0.6 * junto} />
-			{n1 > 0 && <group><Navio pos={[-1.4 - (1 - n1) * 7, 10.0 + Math.sin(s * 1.3) * 0.05, 0]} rot={[0, Math.PI / 2, 0]} esc={0.215} cor={ROSA} base="#3a3050" /></group>}
+			<Sol pos={[3, 6, 14]} f={1.7} cor="#fff0e0" />
+			<Rolo pos={[lerp(-1.05, 2.75, n1), lerp(7, 10.75, n1), lerp(5, 0.5, n1)]} esc={lerp(0.9, 0.78, n1) * nasce} anda={anda} cor={ROSA} liga={0.4 + 0.6 * junto} />
+			<Rolo pos={[lerp(1.05, 2.75, n2), lerp(7, 3.35, n2), lerp(5, 0.5, n2)]} esc={lerp(0.9, 0.78, n2) * nasce} anda={anda} cor={TURQ} liga={0.4 + 0.6 * junto} />
+			{n1 > 0 && <group><Navio pos={[-1.4 - (1 - n1) * 7, 10.0 + Math.sin(s * 1.3) * 0.05, 0]} rot={[0, Math.PI / 2, 0]} esc={0.215} cor={ROSA} base="#7a68a8" /></group>}
 			{n2 > 0 && <Torpedo s={s} pos={[-1.4 - (1 - n2) * 7, 3.3 + Math.sin(s * 1.6) * 0.06, 0]} rot={[0, Math.PI / 2, 0]} esc={0.6} cor={TURQ} base="#35506a" />}
 			{/* as 88 faixas entre o navio e o torpedo: riscos de luz que viram teclas */}
 			{abre > 0 && TECLAS.map((t, i) => {

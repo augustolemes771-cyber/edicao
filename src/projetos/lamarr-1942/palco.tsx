@@ -183,7 +183,7 @@ export const Palco: React.FC<{s: number; tt: number; T: D}> = ({s, tt, T}) => {
 			<group position={[0, -0.7, -4]}>
 				<Fio pts={arcos[0]} cor={ROSA} r={0.055} f={1.9} /><Fio pts={arcos[1]} cor={OURO} r={0.03} f={1.2} /><Fio pts={arcos[2]} cor={TURQ} r={0.05} f={1.5} />
 				{lamps.map((p, i) => <mesh key={i} position={p}><sphereGeometry args={[0.075, 12, 8]} /><meshBasicMaterial color={luz(OURO, 0.5 + 1.5 * (((i - Math.floor(tt * 9)) % 3 + 3) % 3 === 0 ? 1 : 0.25))} toneMapped={false} /></mesh>)}
-				<Letreiro texto="HOLLYWOOD" tam={0.62} pos={[0, 7.65, 0]} cor={OURO} forca={1.5} prof={0.3} />
+				<Letreiro texto="HOLLYWOOD" tam={0.44} pos={[0, 5.12, -0.1]} cor={OURO} forca={1.5} prof={0.3} />
 			</group>
 			{[-1, 1].map((d) => <mesh key={d} geometry={cortina} position={[d * 7.1, 4, -4.6]}><meshStandardMaterial color="#5c1240" roughness={0.6} side={THREE.DoubleSide} emissive="#3a0826" emissiveIntensity={0.5} /></mesh>)}
 			{/* lua de estúdio atrás dela: recorta a silhueta; some quando a câmera atravessa o arco */}

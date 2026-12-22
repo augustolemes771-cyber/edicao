@@ -26,20 +26,20 @@ const trechos = (T: D): Trecho3D[] => {
 			{t: T.casa + 0.65, p: [-1.1, 3.1, -3.4], a: [0, 3.6, -15], f: 54},
 			{t: T.torpedos, p: [0.6, 3.5, -6.6], a: [0, 3.5, -15], f: 52},
 			{t: T.parente, p: [-0.5, 3.9, -7.2], a: [0, 3.6, -15], f: 52},
-			{t: T.ouvido, p: [0.3, 3.9, -9], a: [0, 3.8, -15], f: 50},
-			{t: T.mil, p: [0, 3.9, -12.2], a: [0, 3.8, -15], f: 46},
+			{t: T.ouvido, p: [0.3, 3.9, -7.9], a: [0, 3.8, -15], f: 50},
+			{t: T.mil, p: [0, 3.9, -10.6], a: [0, 3.8, -15], f: 46},
 		]},
 		// 1 · o torpedo
 		{de: T.mil, fog: '#04141c', dens: [[T.mil, 0.013], [T.torpedo - 0.45, 0.013], [T.torpedo, 0.026]], bloom: 0.55, ks: [
 			{t: T.mil, p: x([9, 12, 44], XM), a: x([-3, 4, 14], XM), f: 56},
 			{t: T.segunda, p: x([9, 6, 26], XM), a: x([-3, 3.4, 12], XM), f: 54},
-			{t: T.torpedo - 0.4, p: x([7, 1.0, 14], XM), a: x([0, -1.0, 0], XM), f: 54},
+			{t: T.torpedo - 0.4, p: x([7, 1.0, 14], XM), a: x([-1.5, 0.2, 7], XM), f: 54},
 			{t: T.torpedo + 0.3, p: x([6.2, -2.0, 5], XM), a: x([0, -2.8, 0.4], XM), f: 58},
 			{t: T.ponto, p: x([5.2, -1.9, -5.5], XM), a: x([0, -2.6, 1], XM), f: 58},
 			{t: T.inimigo - 0.35, p: x([5.4, -1.6, 3], XM), a: x([0.3, -2.4, -5], XM), f: 58},
-			{t: T.inimigo + 0.5, p: x([3.4, -1.3, 10], XM), a: x([0.6, -1.7, -14], XM), f: 56},
-			{t: T.embaralha + 0.6, p: x([2.6, -1.7, 8.6], XM), a: x([0.2, -2.6, -8], XM), f: 56},
-			{t: T.perde1, p: x([2.2, -2.0, 7.6], XM), a: x([0.3, -3.2, -4], XM), f: 56},
+			{t: T.inimigo + 0.5, p: x([1.9, -1.3, 11.5], XM), a: x([0.4, -2.2, -14], XM), f: 56},
+			{t: T.embaralha + 0.6, p: x([2.2, -1.6, 10], XM), a: x([0.1, -2.6, -8], XM), f: 56},
+			{t: T.perde1, p: x([2.4, -1.9, 9], XM), a: x([0.3, -3.2, -4], XM), f: 56},
 			{t: T.hedy, p: x([1.6, -3.4, 3.6], XM), a: x([2.6, -8, -6], XM), f: 52},
 		]},
 		// 2 · a ideia: a sala
@@ -47,15 +47,15 @@ const trechos = (T: D): Trecho3D[] => {
 			{t: T.hedy, p: x([-4.2, 2.6, 5.4], XP), a: x([-2.4, 3.2, 1.4], XP), f: 50},
 			{t: T.pensou + 0.4, p: x([-3.0, 3.1, 7.8], XP), a: x([-2.2, 3.7, 1.2], XP), f: 50},
 			{t: T.com, p: x([-1.2, 3.1, 8.6], XP), a: x([-1.5, 3.5, 1], XP), f: 51},
-			{t: T.antheil + 0.2, p: x([0.7, 2.9, 10.2], XP), a: x([0.3, 2.9, 0], XP), f: 52},
+			{t: T.antheil + 0.2, p: x([1.9, 2.9, 9.6], XP), a: x([1.35, 2.9, 0], XP), f: 52},
 			{t: T.piano, p: x([0.2, 3.0, 6.6], XP), a: x([0, 2.35, 0], XP), f: 50},
 			{t: T.dois - 0.35, p: x([0, 2.6, 3.1], XP), a: x([0, 2.25, 0], XP), f: 50},
 			{t: T.dois - 0.05, p: x([0, 2.4, 1.0], XP), a: x([0, 2.36, 0], XP), f: 48},
 		]},
 		// 2 · a ideia: os dois rolos e as 88 faixas
 		{de: T.dois - 0.05, fog: '#0e0820', dens: [[T.dois, 0.016]], bloom: 0.55, ks: [
-			{t: T.dois - 0.05, p: x([0, 7, 8.6], XR), a: x([0, 7, 0], XR), f: 60},
-			{t: T.girando, p: x([-0.8, 7.2, 13], XR), a: x([0, 6.6, 4], XR), f: 52},
+			{t: T.dois - 0.05, p: x([0, 7, 10], XR), a: x([0, 7, 0], XR), f: 60},
+			{t: T.dois + 0.55, p: x([-0.8, 7.2, 13.4], XR), a: x([0, 6.6, 4], XR), f: 52},
 			{t: T.navio, p: x([1, 7.8, 16.4], XR), a: x([0, 7.6, 0], XR), f: 52},
 			{t: T.outro + 0.4, p: x([0.6, 6.6, 17.6], XR), a: x([0, 6.8, 0], XR), f: 52},
 			{t: T.pula + 0.4, p: x([-1.2, 7.4, 17.4], XR), a: x([0, 6.9, 0], XR), f: 52},
@@ -78,12 +78,12 @@ const trechos = (T: D): Trecho3D[] => {
 			{t: T.entao, p: x([0, 3.4, 6], XB), a: x([0, 4, 0], XB), f: 60},
 			{t: T.wifi, p: x([-1.0, 3.2, 11.4], XB), a: x([0, 3.4, 0], XB), f: 52},
 			{t: T.nao2 + 0.25, p: x([0.7, 3.3, 10.4], XB), a: x([0, 3.2, 0], XB), f: 52},
-			{t: T.nem + 0.1, p: x([0.6, 3.5, 3.5], XB), a: x([0, 3.9, -14], XB), f: 54},
-			{t: T.mas - 0.4, p: x([0, 4.4, -31], XB), a: x([0, 4.4, -48], XB), f: 56},
-			{t: T.mas + 0.6, p: x([-2.0, 6.0, ZB + 18.5], XB), a: x([0, 5.7, ZB], XB), f: 54},
-			{t: T.bluetooth + 0.6, p: x([3.2, 6.6, ZB + 16], XB), a: x([0, 5.7, ZB], XB), f: 54},
-			{t: T.seisc + 0.4, p: x([-1.6, 6.4, ZB + 15], XB), a: x([0, 5.9, ZB], XB), f: 54},
-			{t: T.noventa, p: x([0, 8.6, ZB + 5], XB), a: x([0, 9.4, ZB], XB), f: 50},
+			{t: T.nem + 0.1, p: x([0.6, 3.5, 3.5], XB), a: x([0, 4.2, -14], XB), f: 54},
+			{t: T.mas - 0.4, p: x([0, 3.6, -29], XB), a: x([0, 4.6, -48], XB), f: 56},
+			{t: T.mas + 0.6, p: x([-2.0, 5.6, ZB + 22], XB), a: x([0, 5.3, ZB], XB), f: 54},
+			{t: T.bluetooth + 0.6, p: x([3.2, 6.0, ZB + 20.5], XB), a: x([0, 5.3, ZB], XB), f: 54},
+			{t: T.seisc + 0.4, p: x([-1.6, 6.0, ZB + 19.5], XB), a: x([0, 5.3, ZB], XB), f: 54},
+			{t: T.noventa, p: x([0, 8.4, ZB + 6], XB), a: x([0, 9, ZB], XB), f: 50},
 		]},
 		// 5 · o prêmio e a chamada: de volta ao palco, até o enquadramento do começo
 		{de: T.noventa, fog: FUNDO, dens: [[T.noventa, 0.018]], bloom: 0.55, ks: [
@@ -135,10 +135,11 @@ const Textos: React.FC<{s: number; T: D}> = ({s, T}) => {
 			<Neon s={s} de={T.perde1 + 0.15} ate={T.hedy - 0.05} topo={235} tam={190} cor={RUIM}>PERDIDO</Neon>
 			<Capitulo s={s} de={T.hedy + 0.12} n={2} nome="A IDEIA" cor={ROSA} />
 			<Neon s={s} de={T.nunca - 0.05} ate={T.com - 0.02} topo={235} tam={150} cor={ROSA}>NUNCA PARADO</Neon>
+			<Neon s={s} de={T.com + 0.1} ate={T.piano - 0.1} topo={215} tam={140} cor={TURQ}>GEORGE ANTHEIL<Sub>COMPOSITOR</Sub></Neon>
 			<Neon s={s} de={T.piano - 0.05} ate={T.dois - 0.1} topo={250} tam={116} cor={OURO}>PIANO AUTOMÁTICO</Neon>
 			<Neon s={s} de={T.dois + 0.05} ate={T.girando - 0.05} topo={250} tam={190} cor={ROSA}>2 ROLOS</Neon>
 			<Neon s={s} de={T.girando} ate={T.navio - 0.1} topo={250} tam={170} cor={TURQ}>EM SINCRONIA</Neon>
-			<Neon s={s} de={T.oitenta - 0.1} ate={T.agosto - 0.05} topo={165} tam={210} cor={TURQ}>88<Sub>FREQUÊNCIAS</Sub></Neon>
+			<Neon s={s} de={T.oitenta - 0.1} ate={T.agosto - 0.05} topo={205} tam={138} cor={TURQ}>88 FREQUÊNCIAS</Neon>
 			<Capitulo s={s} de={T.agosto + 0.1} n={3} nome="A GAVETA" cor={OURO} />
 			<Neon s={s} de={T.gaveta + 0.12} ate={T.os - 0.02} topo={235} tam={185} cor={RUIM}>ENGAVETADA</Neon>
 			<Neon s={s} de={T.lucraram - 0.35} ate={T.entao - 0.04} topo={235} tam={200} cor={RUIM}>LUCRO: ZERO</Neon>
@@ -149,12 +150,12 @@ const Textos: React.FC<{s: number; T: D}> = ({s, T}) => {
 			<Neon s={s} de={T.seisc - 0.33} ate={T.noventa - 0.04} topo={165} tam={200} cor={ROSA}>{String(Math.round(chave(s, [[T.seisc - 0.33, 79], [T.seisc + 0.45, 1600]]))).replace(/\B(?=(\d{3})+$)/g, '.')}<Sub tam={42}>TROCAS POR SEGUNDO</Sub></Neon>
 			<Capitulo s={s} de={T.noventa + 0.08} n={5} nome="O PRÊMIO" cor={OURO} />
 			<Neon s={s} de={T.contam - 0.0} ate={T.hora - 0.1} topo={250} tam={250} cor={OURO}>1997</Neon>
-			<Neon s={s} de={T.hora - 0.03} ate={T.cta - 0.02} topo={250} tam={180} cor={ROSA}>“JÁ ERA HORA”</Neon>
+			<Neon s={s} de={T.hora - 0.03} ate={T.cta - 0.02} topo={250} tam={158} cor={ROSA}>“JÁ ERA HORA”</Neon>
 			{s > T.cta - 0.05 && (
 				<div style={{position: 'absolute', inset: 0, opacity: cta * ctaSai}}>
-					<div style={{position: 'absolute', top: 330, width: '100%', textAlign: 'center', fontFamily: anton, fontSize: 210, lineHeight: 1, color: '#fff8ef', textShadow: sombra(ROSA)}}>SEGUE</div>
-					<div style={{position: 'absolute', top: 590, left: 60, right: 60, height: 148, borderRadius: 74, background: AMAR, boxShadow: `0 0 ${36 + 50 * toque}px ${AMAR}`, transform: `scale(${(0.8 + 0.2 * cta) * (1 + 0.06 * toque)})`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: poppins, fontWeight: 900, fontSize: 68, letterSpacing: '-0.01em', color: '#150c06'}}>@historiascommotions</div>
-					<div style={{position: 'absolute', top: 785, width: '100%', textAlign: 'center', fontFamily: poppins, fontWeight: 800, fontSize: 54, color: '#fff', textShadow: '0 4px 18px #000, 0 0 30px #000'}}>pra ver a próxima história</div>
+					<div style={{position: 'absolute', top: 225, width: '100%', textAlign: 'center', fontFamily: anton, fontSize: 210, lineHeight: 1, color: '#fff8ef', textShadow: sombra(ROSA)}}>SEGUE</div>
+					<div style={{position: 'absolute', top: 470, left: 60, right: 60, height: 148, borderRadius: 74, background: AMAR, boxShadow: `0 0 ${36 + 50 * toque}px ${AMAR}`, transform: `scale(${(0.8 + 0.2 * cta) * (1 + 0.06 * toque)})`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: poppins, fontWeight: 900, fontSize: 68, letterSpacing: '-0.01em', color: '#150c06'}}>@historiascommotions</div>
+					<div style={{position: 'absolute', top: 650, width: '100%', textAlign: 'center', fontFamily: poppins, fontWeight: 800, fontSize: 54, color: '#fff', textShadow: '0 4px 18px #000, 0 0 30px #000'}}>pra ver a próxima história</div>
 				</div>
 			)}
 		</>

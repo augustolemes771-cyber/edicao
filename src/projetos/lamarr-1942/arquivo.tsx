@@ -2,7 +2,7 @@
 import React, {useMemo} from 'react';
 import * as THREE from 'three';
 import {Brilho, D, L, Particulas, V3, eio, eo, lerp} from '../seca-1877/base';
-import {Antheil, Facho, Hedy, OURO, ROSA, RUIM, TURQ, caixa, junta, luz, rim, tela, torno} from './kit';
+import {Antheil, Facho, Hedy, OURO, ROSA, RUIM, TURQ, caixa, junta, luz, rim, tela, torno, Sol} from './kit';
 
 export const XG = 3000;
 const CW = 2.7, CH = 1.75; // módulo da gaveta
@@ -61,7 +61,7 @@ export const Arquivo: React.FC<{s: number; T: D}> = ({s, T}) => {
 	return (
 		<group position={[XG, 0, 0]}>
 			<hemisphereLight args={['#8a80d0', '#1a0c1c', 1.0]} />
-			<directionalLight position={[-4, 9, 12]} intensity={1.7} color="#ffe6cc" />
+			<Sol pos={[-4, 9, 12]} f={1.7} cor="#ffe6cc" />
 			<pointLight position={[0, 5, 5]} intensity={30} distance={12} color={fecha > 0.9 ? RUIM : TURQ} />
 			<mesh rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={[60, 60]} /><meshStandardMaterial color="#150e22" roughness={0.35} metalness={0.4} /></mesh>
 			<mesh geometry={g.corpo} material={rim('#1b2238', TURQ, 0.4, 2.2)} />
@@ -76,10 +76,10 @@ export const Arquivo: React.FC<{s: number; T: D}> = ({s, T}) => {
 				{abre > 0.05 && <mesh geometry={g.pastas}><meshStandardMaterial color="#c8a468" roughness={0.9} /></mesh>}
 			</group>
 			{s < T.gaveta + 0.12 && (
-				<group position={[0, lerp(4.9, yG + 0.3, cai) + arco, zF + 1.0]} rotation={[-0.05 - cai * 0.1, Math.sin(s * 1.1) * 0.1 * (1 - cai) , Math.sin(s * 0.9) * 0.02]} scale={lerp(1, 0.42, cai)}>
-					<mesh><boxGeometry args={[3.0, 4.13, 0.03]} /><meshStandardMaterial color="#e8d8b8" /></mesh>
-					<mesh position={[0, 0, 0.02]}><planeGeometry args={[3.0, 4.13]} /><meshBasicMaterial map={t.folha} color={[0.8, 0.8, 0.8]} /></mesh>
-					{s > T.aprovada && <mesh position={[0.1, -0.75, 0.035]} rotation={[0, 0, 0.16]} scale={bate(T.aprovada)}><planeGeometry args={[2.3, 0.75]} /><meshBasicMaterial map={t.ok} transparent toneMapped={false} /></mesh>}
+				<group position={[0, lerp(4.9, yG + 0.3, cai) + arco, zF + 1.0]} rotation={[-0.05 - cai * 0.1, Math.sin(s * 1.1) * 0.1 * (1 - cai) , Math.sin(s * 0.9) * 0.02]} scale={lerp(0.74, 0.42, cai)}>
+					<mesh><boxGeometry args={[3.0, 4.13, 0.03]} /><meshStandardMaterial color="#8a7c60" /></mesh>
+					<mesh position={[0, 0, 0.02]}><planeGeometry args={[3.0, 4.13]} /><meshBasicMaterial map={t.folha} color={[0.4, 0.4, 0.4]} /></mesh>
+					{s > T.aprovada && <mesh position={[0.1, -0.75, 0.035]} rotation={[0, 0, 0.16]} scale={bate(T.aprovada)}><planeGeometry args={[2.3, 0.75]} /><meshBasicMaterial map={t.ok} transparent /></mesh>}
 					{s > T.nao1 && <mesh position={[-0.1, 0.35, 0.045]} rotation={[0, 0, -0.14]} scale={bate(T.nao1)}><planeGeometry args={[2.5, 0.8]} /><meshBasicMaterial map={t.nao} transparent toneMapped={false} /></mesh>}
 					<Carimbo s={s} em={T.aprovada} pos={[0.1, -0.75, 0.03]} cor={TURQ} />
 					<Carimbo s={s} em={T.nao1} pos={[-0.1, 0.35, 0.03]} cor={RUIM} />
@@ -87,7 +87,7 @@ export const Arquivo: React.FC<{s: number; T: D}> = ({s, T}) => {
 			)}
 			{s > T.gaveta + 0.15 && <Brilho pos={[0, yG, 0.6]} tam={5} cor={RUIM} op={0.7 * (1 - L((s - T.gaveta - 0.15) / 0.8)) + 0.12} />}
 			{/* os dois diante do arquivo, sem nada nas mãos */}
-			<group visible={s > T.gaveta - 0.3}><Hedy s={s} pos={[-1.75, 0, 3.4]} rot={2.7} cor={ROSA} /><Antheil s={s} pos={[1.75, 0, 3.4]} rot={Math.PI + 0.35} cor={TURQ} /></group>
+			<group><Hedy s={s} pos={[-1.95, 0, 3.0]} rot={2.7} cor={ROSA} /><group scale={[-1, 1, 1]}><Antheil s={s} pos={[-1.95, 0, 3.0]} rot={Math.PI - 0.2} cor={TURQ} /></group></group>
 			<Facho de={[0, 12, 5]} ate={[0, 1.5, 0.4]} r={2.7} cor={OURO} op={0.3} />
 			<Particulas s={s} n={170} caixa={[[-6, 0, 0], [6, 11, 12]]} cor={OURO} tam={0.05} vel={[0.08, -0.12, 0]} op={0.65} />
 		</group>
