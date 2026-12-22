@@ -8,9 +8,19 @@
   "semGrafia: a correção automática trocava o 'porta-treco' que ela FALA pelo 'porta-potes' da copy (a legenda segue a fala)",
   "rosto.json: no gancho (0-30,6 s) queixo = 1420 (original em rosto-orig.json): a legenda ficaria no rosto de quem pergunta",
   "manter [82.03,82.18] /s/ de '7 formas' e [103.28,103.42] /s/ de 'significa': sibilantes que o corte de pausa comia",
-  "par 3: câmera lenta interpolada 1,74x em quem escuta (a espera gravada é menor que a pergunta)"
+  "par 3: câmera lenta interpolada 1,74x em quem escuta (a espera gravada é menor que a pergunta)",
+  "congelado (topo-esq, 4,6-6,0 / 12,1-13,1 / 19,8-21,5 / 26,2-27,9 s) é falso: canto vazio depois que o recorte de quem pergunta saiu (saiEntra, câmera em tripé); no lado de quem responde todos os quadros mudam (diferença média 4-5,6, mínimo 0,53). Portão rodado com --aviso congelado"
  ],
- "_pendenciasUsuario": [],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "roteiro: 4ª resposta 'Magnésio treonato'",
+   "temos": "o rótulo do Magnésio Active 7 (foto usada no B-roll) lista dimalato, bisglicinato, citrato, taurato, hidróxido, quelato e óxido: não tem treonato",
+   "fez": "mantida a fala como gravada e como está no roteiro",
+   "pergunta": "O AD 02 fala 'magnésio treonato', que não aparece no rótulo. [manter assim] [tirar a 4ª pergunta e resposta]",
+   "bloqueia": false
+  }
+ ],
  "split": [],
  "fotos": [],
  "produto": [
