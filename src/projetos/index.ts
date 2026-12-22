@@ -32,6 +32,10 @@ import {v1912Ad05} from './v1912-ad05/edit';
 import {v1912Ad06} from './v1912-ad06/edit';
 import {v1912Ad07} from './v1912-ad07/edit';
 import {seca1877} from './seca-1877/edit';
+import {aguaViva} from './agua-viva/edit';
+import {lamarr1942} from './lamarr-1942/edit';
+import {estrelaBelem} from './estrela-belem/edit';
+import {cooper1971} from './cooper-1971/edit';
 import {aleatorios22120118} from './aleatorios-2212-0118/edit';
 
 export const projetos: Record<string, Edit> = {
@@ -68,5 +72,9 @@ export const projetos: Record<string, Edit> = {
 	'v1912-ad06': v1912Ad06,
 	'v1912-ad07': v1912Ad07,
 	'seca-1877': seca1877,
+	'agua-viva': aguaViva,
+	'lamarr-1942': lamarr1942,
+	'estrela-belem': estrelaBelem,
+	'cooper-1971': cooper1971,
 	'aleatorios-2212-0118': aleatorios22120118,
 };
