@@ -1,0 +1,46 @@
+{
+ "n": 4,
+ "de": 5.45,
+ "ate": 69.63,
+ "itens": [
+  {
+   "rank": 4,
+   "texto": "CÚRCUMA",
+   "de": 7.463
+  },
+  {
+   "rank": 3,
+   "texto": "MAGNÉSIO",
+   "de": 19.283
+  },
+  {
+   "rank": 2,
+   "texto": "INULINA",
+   "de": 30.45
+  },
+  {
+   "rank": 1,
+   "texto": "PSYLLIUM",
+   "de": 41.35
+  }
+ ],
+ "produto": {
+  "img": "public/projetos/lo-1912-3/super-fibras-sem-fundo.png",
+  "box": [
+   790,
+   120,
+   250,
+   430
+  ],
+  "janelas": [
+   [
+    69.63,
+    95.5
+   ],
+   [
+    102.7,
+    null
+   ]
+  ]
+ }
+}

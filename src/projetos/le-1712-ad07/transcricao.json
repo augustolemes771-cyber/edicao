@@ -160,7 +160,7 @@
   "_alinhado": 0.99
  },
  {
-  "text": " perigoso.",
+  "text": " PERIG@SO.",
   "startMs": 6046,
   "endMs": 6606,
   "timestampMs": null,
@@ -2768,12 +2768,30 @@
   "_alinhado": 0.74
  },
  {
-  "text": " 5-1",
+  "text": " 5",
   "startMs": 139012,
-  "endMs": 139553,
+  "endMs": 139255,
   "timestampMs": null,
   "confidence": 0.899557,
   "_alinhado": 0.44
+ },
+ {
+  "text": " em",
+  "startMs": 139255,
+  "endMs": 139336,
+  "timestampMs": null,
+  "confidence": 0.899557,
+  "_alinhado": 0.44,
+  "_inserida": true
+ },
+ {
+  "text": " 1",
+  "startMs": 139336,
+  "endMs": 139553,
+  "timestampMs": null,
+  "confidence": 0.899557,
+  "_alinhado": 0.44,
+  "_inserida": true
  },
  {
   "text": " da",

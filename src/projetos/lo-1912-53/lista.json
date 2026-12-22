@@ -1,0 +1,46 @@
+{
+ "n": 4,
+ "de": 6.883,
+ "ate": 71.808,
+ "itens": [
+  {
+   "rank": 4,
+   "texto": "CITRATO DE MAGNÉSIO",
+   "de": 9.05
+  },
+  {
+   "rank": 3,
+   "texto": "MALATO DE MAGNÉSIO",
+   "de": 20.65
+  },
+  {
+   "rank": 2,
+   "texto": "TREONATO DE MAGNÉSIO",
+   "de": 32.35
+  },
+  {
+   "rank": 1,
+   "texto": "GLICINATO DE MAGNÉSIO",
+   "de": 44.35
+  }
+ ],
+ "produto": {
+  "img": "public/projetos/lo-1912-53/magnesio-5em1-sem-fundo.png",
+  "box": [
+   790,
+   120,
+   250,
+   430
+  ],
+  "janelas": [
+   [
+    71.808,
+    81.6
+   ],
+   [
+    91.01,
+    null
+   ]
+  ]
+ }
+}

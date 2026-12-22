@@ -1,0 +1,85 @@
+{
+ "segs": [
+  [
+   68,
+   172
+  ],
+  [
+   860,
+   915
+  ],
+  [
+   6,
+   68
+  ],
+  [
+   484,
+   508
+  ],
+  [
+   172,
+   484
+  ],
+  [
+   508,
+   860
+  ],
+  [
+   915,
+   3467
+  ]
+ ],
+ "fala": [
+  46,
+  100
+ ],
+ "calar": [
+  [
+   0,
+   5.35
+  ],
+  [
+   7.373,
+   8.193
+  ],
+  [
+   19.173,
+   20.133
+  ],
+  [
+   30.32,
+   31.16
+  ],
+  [
+   41.25,
+   41.98
+  ]
+ ],
+ "falas": [
+  {
+   "texto": "4 ingredientes que toda mulher que não consegue fazer o número 2 precisa conhecer antes de comprar mais um chá.",
+   "wav": "0.wav",
+   "inicio": 0.07
+  },
+  {
+   "texto": "Cúrcuma.",
+   "wav": "1.wav",
+   "inicio": 7.463
+  },
+  {
+   "texto": "Magnésio.",
+   "wav": "2.wav",
+   "inicio": 19.283
+  },
+  {
+   "texto": "Inulina.",
+   "wav": "3.wav",
+   "inicio": 30.45
+  },
+  {
+   "texto": "Psílium.",
+   "wav": "4.wav",
+   "inicio": 41.35
+  }
+ ]
+}
