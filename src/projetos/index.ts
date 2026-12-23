@@ -95,6 +95,9 @@ import {lo1912130} from './lo-1912-130/edit';
 import {lo19123} from './lo-1912-3/edit';
 import {lo191253} from './lo-1912-53/edit';
 import {lo1912X} from './lo-1912-x/edit';
+import {bolsaTermica1} from './bolsa-termica-1/edit';
+import {bolsaTermica2} from './bolsa-termica-2/edit';
+import {bolsaTermica3} from './bolsa-termica-3/edit';
 
 export const projetos: Record<string, Edit> = {
 	'festa-2112-0122': festa21120122,
@@ -193,4 +196,7 @@ export const projetos: Record<string, Edit> = {
 	'lo-1912-3': lo19123,
 	'lo-1912-53': lo191253,
 	'lo-1912-x': lo1912X,
+	'bolsa-termica-1': bolsaTermica1,
+	'bolsa-termica-2': bolsaTermica2,
+	'bolsa-termica-3': bolsaTermica3,
 };
