@@ -65,7 +65,7 @@ const Video1: React.FC = () => {
 		{em: latas + 2.05, de: [220, 80], para: [200, BOCA + 80], el: <Lata />},
 		{em: lanche + 0.4, de: [360, 140], para: [-60, BOCA + 30], e: 0.95, el: <Lanche />},
 		{em: lanche + 1.1, de: [-380, 150], para: [90, BOCA + 25], e: 0.95, el: <Lanche />, rot: -18},
-		...[0, 1, 2, 3, 4, 5].map((i): Voo => ({em: gelo + 1.2 + i * 0.22, de: [i % 2 ? 640 : -640, -520 - i * 20], para: [-190 + i * 76, BOCA + 45 + (i % 2) * 14], el: <Gelo />})),
+		...[0, 1, 2, 3, 4, 5].map((i): Voo => ({em: gelo + 1.2 + i * 0.22, de: [i % 2 ? 760 : -760, -520 - i * 20], para: [-190 + i * 76, BOCA + 45 + (i % 2) * 14], el: <Gelo />})),
 	];
 	const aberta = k(t, essa + 1.2, essa + 1.8) * (1 - k(t, fecha + 0.35, fecha + 0.9));
 	// Gancho: mesa cheia e bolsa; depois a câmera aproxima da bolsa.
@@ -96,7 +96,7 @@ const Video1: React.FC = () => {
 			<Titulo t={t} de={fim} ate={sac} linhas={['O que não', 'pode faltar', 'na sua?']} y={160} tam={96} />
 			<Aviso />
 			<Fecho t={t} de={sac} pergunta="O que não pode faltar na sua? Comenta!" />
-			<Legendas tr={tr1} y={1480} />
+			<Legendas tr={tr1} y={1480} ate={sac - 0.1} />
 		</AbsoluteFill>
 	);
 };
@@ -118,7 +118,7 @@ const Video2: React.FC = () => {
 	const qual = T('Qual é');
 	const sac = T('Toque na');
 	const voos: Voo[] = [
-		...[0, 1, 2, 3].map((i): Voo => ({em: T('gelo as') - 0.1 + i * 0.12, de: [-640, -620 + i * 40], para: [-150 + i * 100, BOCA + 50], el: <Gelo />})),
+		...[0, 1, 2, 3].map((i): Voo => ({em: T('gelo as') - 0.1 + i * 0.12, de: [-760, -620 + i * 40], para: [-150 + i * 100, BOCA + 50], el: <Gelo />})),
 		{em: T('as latinhas') + 0.1, de: [-360, 90], para: [-190, BOCA + 75], el: <Lata />},
 		{em: T('as latinhas') + 0.4, de: [-200, 120], para: [-70, BOCA + 85], el: <Lata cor="#f2a12e" />},
 		{em: T('as garrafas') + 0.1, de: [400, -20], para: [110, BOCA + 120], el: g(), rot: -14},
@@ -204,7 +204,7 @@ const Video2: React.FC = () => {
 			<Titulo t={t} de={qual} ate={sac} linhas={['Qual é o', 'próximo', 'passeio?']} y={160} tam={96} />
 			<Aviso />
 			<Fecho t={t} de={sac} pergunta="Qual é o seu próximo passeio? Comenta!" />
-			<Legendas tr={tr2} y={1480} />
+			<Legendas tr={tr2} y={1480} ate={sac - 0.1} />
 		</AbsoluteFill>
 	);
 };
@@ -300,7 +300,7 @@ const Video3: React.FC = () => {
 			{t >= mas && t < essa ? <div style={{position: 'absolute', top: 410, width: '100%', textAlign: 'center', fontFamily: poppins, fontWeight: 900, fontSize: 46, color: C.tinta}}>Dá pra ter uma ideia do espaço</div> : null}
 			<Aviso />
 			<Fecho t={t} de={sac} pergunta="Você achava que era menor? Responde nos comentários!" />
-			<Legendas tr={tr3} y={1480} />
+			<Legendas tr={tr3} y={1480} ate={sac - 0.1} />
 		</AbsoluteFill>
 	);
 };

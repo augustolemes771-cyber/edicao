@@ -136,7 +136,7 @@ export const Titulo: React.FC<{t: number; de: number; ate: number; linhas: strin
 	);
 };
 
-export const Legendas: React.FC<{tr: Palavra[]; y?: number}> = ({tr, y = 1350}) => {
+export const Legendas: React.FC<{tr: Palavra[]; y?: number; ate?: number}> = ({tr, y = 1350, ate = 1e9}) => {
 	const t = useT();
 	const palavras = React.useMemo(() => {
 		const l: Palavra[] = [];
@@ -161,7 +161,7 @@ export const Legendas: React.FC<{tr: Palavra[]; y?: number}> = ({tr, y = 1350}) 
 	const ms = t * 1000;
 	let i = -1;
 	for (let j = 0; j < paginas.length; j++) if (ms >= paginas[j][0].startMs - 60) i = j;
-	if (i < 0) return null;
+	if (i < 0 || t >= ate) return null;
 	const pg = paginas[i];
 	if (ms > pg[pg.length - 1].endMs + 500) return null;
 	return (
