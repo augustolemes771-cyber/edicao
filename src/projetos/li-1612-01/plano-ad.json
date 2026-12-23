@@ -1,11 +1,11 @@
 {
- "_roteiro": "Lívia: 16/12 AD 06 - Complexo B Always Fit (NÃO mostra o produto: B-roll em tela dividida em cima, para onde ela aponta, na 1ª menção e no CTA até o fim). 2 personagens como a ref ssstik.io_1795281074632: 2 arquivos -> scripts/duplas-lado.py entrada/lote2312c/li-1612-01-duplas.json (recorte 1.0, sem espelho, saiEntra pela direita, mascaraR); gancho 0-27.00 s. Seta do CTA até o fim; sem headline (a ficha não pede); sem música.",
+ "_roteiro": "Lívia: 16/12 AD 06 - Complexo B Always Fit (NÃO mostra o produto: B-roll em tela dividida em cima, para onde ela aponta, na 1ª menção e no CTA até o fim). 2 personagens como a ref ssstik.io_1795281074632: 2 arquivos -> scripts/duplas-lado.py entrada/lote2312c/li-1612-01-duplas.json (recorte 1.0, sem espelho, saiEntra pela direita, mascaraR); gancho 0-26.91 s. Seta do CTA até o fim; sem headline (a ficha não pede); sem música.",
  "_copy": "Eu acordo cansada mesmo dormindo 8 horas. Vitamina B12. Eu tô sem energia, sem ânimo pra nada. Vitamina B3. Meu cabelo e minha unha são tão fracos, quebrando por qualquer coisinha. Vitamina B7. Minha imunidade tá lá embaixo, qualquer ventinho eu já fico mal. Vitamina B6. O problema é que, pra cuidar de tudo isso (cansaço, cabelo, unha, falta de ânimo), eu ia ter que comprar cada vitamina separada. Sai caríssimo, e eu ia virar um porta-comprimidos ambulante, tomando cápsula o dia inteiro. E foi justamente por isso que eu pesquisei e descobri que existe um suplemento com o Complexo B completo, tudo numa cápsula só. Mas antes de comprar o seu, você precisa verificar se a fórmula traz a B12 e a B9 na forma ativa, que é a forma que o corpo consegue reconhecer e absorver. E vê se tem as 8 vitaminas juntas, porque quanto mais completa e simples a fórmula, mais fácil fica a sua rotina. E tudo isso eu encontrei nesse suplemento aqui. O Complexo B da Always Fit. Olha só, ele traz as vitaminas B1 até a B12 e todas juntas. Só não cometa o erro que eu cometi. Eu comprei e paguei o preço cheio, e ele acabou de entrar em promoção aqui no link abaixo. Mas é uma promoção relâmpago e o estoque voa todo dia, pode acabar a qualquer momento. Então, se o carrinho link ainda estiver aparecendo aqui embaixo pra você, deu sorte, viu? Significa que ainda restam algumas unidades. Mas elas não duram muito. Clica e garante o seu, começa a cuidar de você, porque você merece.",
  "_avisos": [
   "SEÇÃO: 'AD 06 - Complexo B - Always Fit' do bloco com ref ssstik.io_1795281074632 em rot/li.md; é a única seção Always Fit com esse gancho.",
   "orig.mov = gravação de quem responde + corpo; perguntas = orig-q.mov (16 12 06.02 sem a tomada errada 'qualquer ventinho mal,' 21,80-23,23 s).",
   "Transcrição = texto do que ela FALA, tempos por alinhamento forçado MMS_FA no bruto novo.",
-  "AVISAR O USUÁRIO: par 1, quem responde em câmera lenta 5.58x (passa de 1,85x): a criadora não gravou a espera (0.67 s gravados para 3.55 s de fala da outra)",
+  "AVISAR O USUÁRIO: par 1, quem responde em câmera lenta 4.89x (passa de 1,85x): a criadora não gravou a espera (0.76 s gravados para 3.55 s de fala da outra)",
   "AVISAR O USUÁRIO: par 2, quem responde em câmera lenta 2.17x (passa de 1,85x): a criadora não gravou a espera (1.58 s gravados para 3.36 s de fala da outra)"
  ],
  "_pendenciasUsuario": [
@@ -37,93 +37,93 @@
  "sons": [],
  "produto": [
   {
-   "de": 70.19,
-   "ate": 77.92,
-   "img": "public/projetos/li-1612-01/complexo-b-alwaysfit.jpg",
+   "de": 70.09,
+   "ate": 77.82,
+   "img": "public/projetos/li-1612-01/complexo-b-alwaysfit-topo.jpg",
    "modo": "topo"
   },
   {
-   "de": 93.74,
+   "de": 93.62,
    "ate": 999,
-   "img": "public/projetos/li-1612-01/complexo-b-alwaysfit.jpg",
+   "img": "public/projetos/li-1612-01/complexo-b-alwaysfit-topo.jpg",
    "modo": "topo"
   }
  ],
  "semRegravacao": true,
  "cortar": [
   [
-   55.36,
-   58.26
+   55.26,
+   58.16
   ]
  ],
  "manter": [
   [
    0,
-   27.0
+   26.91
   ],
   [
-   36.56,
-   36.74
+   36.47,
+   36.65
   ],
   [
-   51.8,
-   51.93
+   51.71,
+   51.84
   ],
   [
-   65.12,
-   65.24
+   65.03,
+   65.15
   ],
   [
-   71.82,
-   71.9
+   71.73,
+   71.81
   ],
   [
-   72.6,
-   72.74
+   72.51,
+   72.65
   ],
   [
-   73.7,
-   73.8
+   73.61,
+   73.71
   ],
   [
-   74.0,
-   74.1
+   73.91,
+   74.01
   ],
   [
-   77.65,
-   77.8
+   77.56,
+   77.71
   ],
   [
-   78.02,
-   78.14
+   77.93,
+   78.05
   ],
   [
-   85.3,
-   85.5
+   85.21,
+   85.41
   ],
   [
-   86.6,
-   86.74
+   86.51,
+   86.65
   ],
   [
-   88.93,
-   89.0
+   88.84,
+   88.91
   ],
   [
-   93.15,
-   93.26
+   93.06,
+   93.17
   ],
   [
-   97.42,
-   97.57
+   97.33,
+   97.48
   ],
   [
-   101.63,
-   101.7
+   101.54,
+   101.61
   ],
   [
-   102.49,
-   102.6
+   102.4,
+   102.51
   ]
  ],
  "rostoY": 809,
