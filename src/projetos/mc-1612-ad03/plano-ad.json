@@ -8,7 +8,12 @@
  "velocidade": 1.1,
  "headline": null,
  "semGrafia": true,
- "cortar": [],
+ "cortar": [
+  [
+   167.6,
+   168.6
+  ]
+ ],
  "manter": [
   [
    9.05,
@@ -26,12 +31,13 @@
    "de": 9.1,
    "arquivo": "public/projetos/mc-1612-ad03/piii.wav",
    "dur": 0.68,
-   "volume": 1.0
+   "volume": 0.6
   }
  ],
  "fotos": [],
  "produto": [],
  "split": [],
  "_avisos": [],
- "_pendenciasUsuario": []
+ "_pendenciasUsuario": [],
+ "seta": 161.6
 }
