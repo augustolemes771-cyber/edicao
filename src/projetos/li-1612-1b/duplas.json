@@ -1,6 +1,6 @@
 {
  "gancho": 25.1,
- "resto": 25.6,
+ "resto": 28.8,
  "pares": [
   {
    "q": [
@@ -19,7 +19,7 @@
     4.6,
     6.45
    ],
-   "lento": 3.29
+   "lento": 1.25
   },
   {
    "q": [
@@ -57,7 +57,7 @@
     17.35,
     19.2
    ],
-   "lento": 1.02
+   "lento": 1.0
   },
   {
    "q": [
@@ -80,9 +80,7 @@
   }
  ],
  "suave": true,
- "avisos": [
-  "AVISAR O USUÁRIO: par 1, quem responde em câmera lenta 3.29x (passa de 1,85x): a criadora não gravou a espera (1.40 s gravados para 4.50 s de fala da outra)"
- ],
+ "avisos": [],
  "congelado": [],
  "permitido": {}
 }
