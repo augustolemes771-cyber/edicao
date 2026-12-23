@@ -148,7 +148,7 @@ export const Vespera: React.FC<{s: number; T: D}> = ({s, T}) => {
 	const vel = eio((s - T.acendem + 0.15) / 1.1), arv = (i: number) => eo((s - T.arvores - i * 0.16 + 0.2) / 0.7);
 	const cA = eo((s - T.cantar + 0.45) / 0.4), cB = eo((s - T.cantando + 0.15) / 0.4), velB = eo((s - T.respondem) / 0.9);
 	const f = 0.92 + 0.08 * Math.sin(s * 8);
-	const ys = alt(0, Z_TRI) + 0.42;
+	const ys = alt(0, Z_TRI) + 0.8;
 	return (
 		<group>
 			<NoCeu s={s} />
@@ -227,7 +227,7 @@ export const Encontro: React.FC<{s: number; T: D}> = ({s, T}) => {
 			{outros.map(([l, x, z, i]) => { const c = eio((s - T.saem - 0.15 - i * 0.05) / 1.9), o = (1 - c) * (l === 'br' ? -7 : 7); return <Soldado key={i} lado={l} pos={[x + o, alt(x + o, z), z]} rot={(l === 'br' ? 1 : -1) * (c > 0.95 ? 1.1 : 1.5)} s={s} i={i} gorro={i % 2 === 1 && i % 3 === 0} anda={c > 0.02 && c < 0.98 ? 1 : 0} fase={s * 8 + i} dir={c > 0.9 ? {o: [-0.9, 0, 0], c: -0.6} : SOLTO} />; })}
 			{item(T.cigarros, T.bebida - 0.12, 1, <Cigarros />, AZEV)}{item(T.bebida, T.botoes - 0.15, -1, <Garrafa />, PINHO)}{item(T.botoes, T.relatos - 0.45, 1, <Botao />, VELA)}
 			{/* futebol: o que há são relatos */}
-			{noFut && s < T.cem + 1.2 && <group position={[0, yf, FUT[2]]}>
+			{noFut && <group position={[0, yf, FUT[2]]}>
 				<Soldado lado="br" pos={[-1.85, 0, 0]} rot={Math.PI / 2 - 0.35} esc={1.05} s={s} i={1} chute={chute(-1) * 0.9} incl={-0.06} dir={{o: [0.2, 0, 0.7], c: -0.5}} esq={{o: [-0.3, 0, 0.7], c: -0.5}} />
 				<Soldado lado="al" pos={[1.85, 0, 0]} rot={-Math.PI / 2 + 0.35} esc={1.05} s={s} i={3} gorro chute={chute(1) * 0.9} incl={-0.06} dir={{o: [0.2, 0, 0.7], c: -0.5}} esq={{o: [-0.3, 0, 0.7], c: -0.5}} />
 				<Bola pos={[bx, 0.24 + Math.sin(q * Math.PI) * 0.75, 0.25]} r={0.23} giro={bx * 4} />
@@ -288,7 +288,7 @@ export const Ordem: React.FC<{s: number; T: D}> = ({s, T}) => {
 				{/* lustre */}
 				<mesh position={[0, 4.9, 0]} material={mat('#2a2a26')}><cylinderGeometry args={[0.02, 0.02, 2.6, 6]} /></mesh><mesh position={[0, 3.65, 0]} material={mat('#1f6a4e', 0.3, 0.4, {side: THREE.DoubleSide})}><coneGeometry args={[0.7, 0.45, 28, 1, true]} /></mesh><mesh position={[0, 3.48, 0]} material={luzMat('#ffd090', 2.2)}><sphereGeometry args={[0.13, 14, 10]} /></mesh><Brilho pos={[0, 3.4, 0.2]} tam={3.4} cor="#ffb860" op={0.5 * f} />
 				<Soldado lado="br" oficial pos={[-1.5, 0.17, -1.75]} rot={0.35} esc={1.18} s={s} i={1} incl={0.12 - susto * 0.2} dir={maoS} esq={maoS} canta={susto * 0.7} bigode />
-				<Soldado lado="al" oficial pos={[1.5, 0.17, -1.75]} rot={-0.35} esc={1.18} s={s} i={4} incl={0.12 - susto * 0.2} dir={maoS} esq={maoS} canta={susto * 0.7} bigode />
+				<Soldado lado="br" oficial pos={[1.5, 0.17, -1.75]} rot={-0.35} esc={1.18} s={s} i={4} incl={0.12 - susto * 0.2} dir={maoS} esq={maoS} canta={susto * 0.7} bigode />
 				{/* a ordem sobe da mesa e recebe o carimbo */}
 				{papel > 0.01 && <group position={[0, lerp(1.15, 2.35, papel), lerp(0.2, 2.1, papel)]} rotation={[lerp(-1.5, -0.06, papel), Math.sin(s * 1.4) * 0.07, 0.03]} scale={0.55 + 0.45 * papel}>
 					<mesh material={mat('#d8cba4', 0.16)}><boxGeometry args={[1.75, 2.3, 0.03]} /></mesh>
@@ -304,10 +304,10 @@ export const Ordem: React.FC<{s: number; T: D}> = ({s, T}) => {
 				<pointLight position={[0, 5.5, -4]} intensity={26 * (1 - some) * eo((s - T.a + 0.3) / 0.4)} distance={9} color="#d8ffee" />
 				<Brilho pos={[0, 5, -36]} tam={46} cor="#1f8a68" op={0.4} />
 				<Arvore pos={[0, -0.05, 0]} esc={1.05} s={s} k={1 - apaga} frente />
-				<Letreiro texto="1915" tam={1.15} pos={[0, 4.05, -0.4]} cor={GELO} forca={1.5 - apaga * 0.8} op={eo((s - T.no) / 0.3) * L((T.a - 0.1 - s) / 0.3)} />
+				<Letreiro texto="1915" tam={0.95} pos={[0, 4.0, -0.4]} cor={GELO} forca={1.5 - apaga * 0.8} op={eo((s - T.no) / 0.3) * L((T.a - 0.1 - s) / 0.3)} />
 				{[-2.6, 2.6].map((x, i) => <Soldado key={x} lado={i ? 'al' : 'br'} pos={[x, -0.05, 0.3]} rot={(x < 0 ? -1 : 1) * lerp(0.4, 1.7, eio((s - T.quase) / 1.2))} esc={1.05} s={s} i={i * 4 + 1} cabeca={[0.25 * apaga, 0, 0]} />)}
 				{/* os generais, longe, num palanque frio que se apaga */}
-				{s > T.a - 0.5 && some < 0.99 && <group position={[0, lerp(1.2, 2.55, eo((s - T.a + 0.4) / 0.6)) - some * 0.5, -5.2]} scale={1 - some * 0.05}><mesh position={[0, -0.22, 0]} material={mat('#22443a', 0.15)}><boxGeometry args={[4.4, 0.4, 1.6]} /></mesh><mesh position={[0, -0.02, 0.8]} material={luzMat(PINHO, 1.4 * (1 - some) + 0.02)}><boxGeometry args={[4.4, 0.05, 0.04]} /></mesh>{[-1.25, 0, 1.25].map((x, i) => <Soldado key={x} lado={i === 1 ? 'al' : 'br'} oficial pos={[x, 0, 0]} rot={some * 2.6} s={s} i={i + 3} dir={{o: [0.3, 0, 0.35], c: -1.2}} esq={{o: [0.3, 0, 0.35], c: -1.2}} bigode />)}</group>}
+				{s > T.a - 0.5 && some < 0.99 && <group position={[0, lerp(1.6, 3.1, eo((s - T.a + 0.4) / 0.6)) - some * 0.5, -5.2]}>{[-1.45, 1.45].map((x, i) => <group key={x} position={[x, 0, 0]}><mesh position={[0, -0.22, 0]} material={mat('#22443a', 0.15)}><boxGeometry args={[1.9, 0.4, 1.4]} /></mesh><mesh position={[0, -0.02, 0.72]} material={luzMat([PINHO, AZEV][i], 1.4 * (1 - some) + 0.02)}><boxGeometry args={[1.9, 0.05, 0.04]} /></mesh><Soldado lado={i ? 'al' : 'br'} oficial pos={[0, 0, 0]} rot={(i ? 1 : -1) * some * 2.6} esc={1.15} s={s} i={i * 3 + 1} dir={{o: [0.3, 0, 0.35], c: -1.2}} esq={{o: [0.3, 0, 0.35], c: -1.2}} bigode /></group>)}</group>}
 				<mesh position={[0, 0.02, 3.5]} rotation={[-Math.PI / 2, 0, 0]} scale={[1.7, 1.05, 1]} material={mat('#3a2a1e', 0.05, 0.35)}><circleGeometry args={[1, 40]} /></mesh>
 				<mesh position={[0, 0.03, 3.5]} scale={[1.5, 0.14, 0.9]} material={mat('#4a3424', 0.05, 0.45)}><sphereGeometry args={[1, 30, 14]} /></mesh>
 				<Vela pos={[0, 0.14, 3.55]} s={s} k={lama} esc={2.6} halo={1.5} /><Quepe pos={[-0.62, 0.24, 3.6]} rot={[-0.12, 0.45, 0.14]} esc={1.25} /><Capacete pos={[0.64, 0.14, 3.6]} rot={[-0.1, -0.4, -0.14]} esc={1.25} />
