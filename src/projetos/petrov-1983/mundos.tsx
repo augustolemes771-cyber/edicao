@@ -30,7 +30,7 @@ const FROTA: [V3, V3, number][] = [[[0, 3.12, -0.9], [0.05, -0.62, 0.9], 0.36], 
 export const Comando: React.FC<{s: number; T: D; volta: boolean}> = ({s, T, volta}) => {
 	// na chamada s vem negativo e chega a 0 no fim: último quadro = primeiro
 	const al = volta ? eio(1 + s / 1.6) : 1 - 0.75 * eio((s - T.final) / 0.7), vai = volta ? eo(1 + s / 1.9) : 1 - eio((s - T.homem + 0.1) / 0.8), ouro = volta ? 0 : eo((s - T.enganou) / 0.7), f = 0.86 + 0.14 * Math.sin(s * 5.2);
-	const duvida = volta ? 1 : 1, tel = volta ? 0 : eio((s - T.decidir + 0.3) / 0.5) * (1 - eio((s - T.final) / 0.5));
+	const tel = volta ? 0 : eio((s - T.decidir + 0.3) / 0.5) * (1 - eio((s - T.final) / 0.5));
 	const cor = new THREE.Color('#5f94ff').lerp(new THREE.Color('#ff4030'), al);
 	return (
 		<group>
@@ -41,8 +41,8 @@ export const Comando: React.FC<{s: number; T: D; volta: boolean}> = ({s, T, volt
 			<Sala luz={al > 0.5 ? ALERTA : COBALTO} />
 			<Mapa pos={[0, 3.7, -5.3]} r={2.65} s={s} alerta={al} k={[0, 1, 2, 3, 4].map((i) => (volta ? L((s + 2.4 - i * 0.1) / 1.6) : 1) * (al > 0.3 ? 1 : 0.0001))} sol={ouro} />
 			<Brilho pos={[0, 3.7, -5.6]} tam={9 + 3 * ouro} cor={ouro > 0.3 ? SOL : al > 0.5 ? ALERTA : COBALTO} op={0.35 + 0.35 * ouro} />
-			{FROTA.map(([p, d, e], i) => { const a = vai + (volta ? 0 : s * 0.02), y = Math.sin(s * 2.4 + i * 1.3) * 0.03 * (volta ? 1 : 1); return vai > 0.02 && <Missil key={i} pos={[p[0] * lerp(0.4, 1, a), lerp(4.6, p[1], a) + y, lerp(-5, p[2], a)]} dir={d} esc={e * lerp(0.2, 1, a)} s={s} i={i} rastro={2.8} halo={0.8} />; })}
-			<Oficial pos={[0, 0, 0]} esc={1.2} s={s} dir={lerpB(APOIO, TELEFONE, tel)} esq={APOIO} aflito={duvida} boca={0.35} cabeca={[-0.04, 0.12 * Math.sin(s * 0.9), 0]} olhar={[Math.sin(s * 1.3) * 0.5, 0.6 * vai]} naMao={tel > 0.5 ? <Fone pos={[0, -0.42, 0.05]} rot={[0, Math.PI / 2, 0.5]} esc={0.8} /> : null} />
+			{FROTA.map(([p, d, e], i) => { const a = vai + (volta ? 0 : s * 0.02), y = Math.sin(s * 2.4 + i * 1.3) * 0.03; return vai > 0.02 && <Missil key={i} pos={[p[0] * lerp(0.4, 1, a), lerp(4.6, p[1], a) + y, lerp(-5, p[2], a)]} dir={d} esc={e * lerp(0.2, 1, a)} s={s} i={i} rastro={2.8} halo={0.8} />; })}
+			<Oficial pos={[0, 0, 0]} esc={1.2} s={s} dir={lerpB(APOIO, TELEFONE, tel)} esq={APOIO} aflito={1} boca={0.35} cabeca={[-0.04, 0.12 * Math.sin(s * 0.9), 0]} olhar={[Math.sin(s * 1.3) * 0.5, 0.6 * vai]} naMao={tel > 0.5 ? <Fone pos={[0, -0.42, 0.05]} rot={[0, Math.PI / 2, 0.5]} esc={0.8} /> : null} />
 			<Console pos={[0, 0, 0.95]} w={3.3} s={s} alerta={al * 0.9} /><Telefone pos={[-0.85, 0.93, 0.8]} esc={0.75} fone={tel <= 0.5} rot={0.3} />
 			{[-1, 1].map((d) => [0, 1].map((k) => <Armario key={`${d}${k}`} pos={[d * 3.35, 0, -3.9 + k * 1.7]} rot={-d * 0.9} s={s} alerta={al * 0.8} sd={k + 3 * d + 4} h={3.2} />))}
 			<Poeira s={s} />
@@ -59,6 +59,7 @@ const Pinhos: React.FC<{l: V3[]}> = ({l}) => {
 	return <primitive object={im} />;
 };
 const PINHOS: V3[] = Array.from({length: 46}, (_, i) => [(rnd(i, 1) - 0.5) * 13, 0, -0.7 - rnd(i, 2) * 5] as V3).filter(([x, , z]) => Math.hypot(x - 0.6, z + 2.6) > 2.1 && Math.hypot(x + 3.9, z + 1.6) > 1.3);
+const PIN2 = Array.from({length: 9}, (_, i) => [-3.8 + i * 0.95, 0, -4.7 + rnd(i, 3) * 0.4] as V3), PIN3 = Array.from({length: 40}, (_, i) => [(rnd(i, 1) - 0.5) * 40, -0.4, -6 - rnd(i, 2) * 22] as V3);
 export const SAT1: V3 = [10.5, 13.5, 0.5], SILO = 23;
 export const Bunker: React.FC<{s: number; T: D}> = ({s, T}) => {
 	const liga = eo((s - T.vigia) / 0.5), feixe = eo((s - T.satelite) / 0.7), cabo = (s * 0.9) % 1, abre = eio((s - T.misseis + 0.3) / 0.8);
@@ -88,7 +89,7 @@ export const Bunker: React.FC<{s: number; T: D}> = ({s, T}) => {
 				<Solo p={[0, -4.6, -3.2]} t={[8.4, 1.6, 4]} /><Solo p={[0, -2, -4.6]} t={[8.4, 4, 1.2]} />
 				{[-3.75, -1.25, 1.25, 3.75].map((x) => <Solo key={x} p={[x, -2, -2.6]} t={[Math.abs(x) > 2 ? 0.9 : 0.8, 4, 2.8]} />)}
 				{[-2.5, 0, 2.5].map((x, i) => <group key={x} position={[x, 0, -2.4]}><mesh position={[0, -1.9, 0]} material={mat('#6f86bc', 0.12, 0.7, {side: THREE.BackSide})}><cylinderGeometry args={[0.84, 0.84, 3.9, 28, 1, true, Math.PI / 2, Math.PI]} /></mesh><mesh position={[0, 0.03, 0]} rotation={[Math.PI / 2, 0, 0]} material={luzMat(COBALTO, 1.5)}><torusGeometry args={[0.86, 0.04, 8, 40]} /></mesh><Missil pos={[0, -2.1 + 0.05 * Math.sin(s * 2 + i), 0]} esc={1.55} s={s} i={i} fogo={0} /><group position={[-0.9, 0.12, 0]} rotation={[0, 0, abre * 1.9]}><Caixa p={[0.9, 0, 0]} t={[1.8, 0.16, 1.8]} m={mat('#8ba0d2', 0.12, 0.5)} /></group><pointLight position={[0, -0.8, 1.4]} intensity={7} distance={5} color="#a8c4ff" /></group>)}
-				<Pinhos l={useMemo(() => Array.from({length: 9}, (_, i) => [-3.8 + i * 0.95, 0, -4.7 + rnd(i, 3) * 0.4] as V3), [])} />
+				<Pinhos l={PIN2} />
 			</group>
 			<Poeira s={s} c={[0, -6, 0]} />
 		</group>
@@ -101,7 +102,7 @@ const Olhar: React.FC<{k: number}> = ({k}) => {
 };
 
 // ================================================================ 2 · o alarme
-export const XSIR = 5, XMON = 11, XMAP = 22;
+export const XSIR = 5, XMON = 11, XMAP = 30;
 export const Alarme: React.FC<{s: number; T: D}> = ({s, T}) => {
 	const al = eo((s - T.sirene + 0.05) / 0.25), pulsa = al * (0.7 + 0.3 * Math.sin(s * 14.8)), um = eio((s - T.um1 + 0.1) / 1.3), pisca = Math.sin(s * 15) > -0.55 ? 1 : 0.35, rev = L((s - T.sov) / (T.mas - T.sov - 0.15)), conf = eo((s - T.se) / 0.5);
 	return (
@@ -158,7 +159,7 @@ export const Decisao: React.FC<{s: number; T: D}> = ({s, T}) => {
 				<directionalLight position={[-8, 9, 8]} intensity={1.7} color="#cfe0ff" /><directionalLight position={[9, 5, -8]} intensity={1.5} color="#5a8dff" />
 				<CeuDia k={0} /><Estrelas centro={[0, 0, 0]} /><mesh geometry={colina} material={mat('#23427c', 0.07, 0.95)} position={[0, -0.6, 0]} />
 				{([[0, 0, 0, 1.25, 0], [-5.2, 0.1, -7, 1.1, 1], [4.8, 0.2, -9, 1.15, 2], [-2.2, 0.6, -17, 1.1, 3], [8.5, 0.8, -18, 1.1, 4]] as number[][]).map(([x, y, z, e, i]) => <Antena key={i} pos={[x, y - 0.4, z]} esc={e} az={Math.sin(s * 0.9 + i * 0.7) * 0.75 + (i ? 0 : 0.25)} el={0.62} feixe={0.75} />)}
-				<Pinhos l={useMemo(() => Array.from({length: 40}, (_, i) => [(rnd(i, 1) - 0.5) * 40, -0.4, -6 - rnd(i, 2) * 22] as V3), [])} />
+				<Pinhos l={PIN3} />
 			</group>}
 			{onde === 2 && <group position={[XDEC, 0, 0]}>
 				<directionalLight position={[-3, 6, 7]} intensity={1.3} color="#dfe8ff" /><pointLight position={[0, 3.6, -2.6]} intensity={30} distance={16} color={falso > 0.5 ? '#5f94ff' : '#ff4030'} /><pointLight position={[2.4, 2.6, 2.2]} intensity={10} distance={8} color={falso > 0.5 ? '#ffcf60' : '#ff4030'} />
