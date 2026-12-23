@@ -8,7 +8,8 @@
   "quem responde gravou cada resposta num clipe separado; a espera usa só o começo do clipe da própria resposta (sem atravessar o corte), em câmera lenta interpolada",
   "manter: sibilantes e fins de palavra fracos medidos nas bordas de corte (receita bordas.py)",
   "rosto.json: no gancho queixo = 1040 (original em rosto-orig.json)",
-  "legenda: 'COM O COMPLEXO B' (Whisper ouviu 'como o')"
+  "legenda: 'COM O COMPLEXO B' (Whisper ouviu 'como o')",
+  "Zoom seco 1,22x ancorado à esquerda aplicado no bruto.mov em 89,73-97,53 s (76,39-82,70 s do final) para tirar as pessoas da porta do fundo; versão sem zoom em public/projetos/ma-1912-ad07/bruto-sem-zoom.mov; rosto.json ajustado no trecho; áudio idêntico"
  ],
  "_pendenciasUsuario": [
   {
