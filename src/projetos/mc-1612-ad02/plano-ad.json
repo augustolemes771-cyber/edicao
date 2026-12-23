@@ -235,7 +235,7 @@
    "de": 10.24,
    "arquivo": "public/projetos/mc-1612-ad02/piii-longo.wav",
    "dur": 0.63,
-   "volume": 2.4
+   "volume": 1.5
   }
  ],
  "_avisos": [
@@ -243,7 +243,11 @@
   "Whisper adiantado ~0,27 s (mediana): transcrição encaixada por alinhamento forçado MMS_FA (out/mc-1612-ad01-alinhar.py); pausas refeitas pela energia fora das palavras alinhadas (out/mc-1612-ad01-pausas.py) e manter em cada bloco de fala.",
   "Repetições suspeitas do ads-literal = frases paralelas da copy, uma tomada só: mantidas (semRegravacao).",
   "Tirada da transcrição a palavra 'aí' (61,98 s, 'essas versões aí mais'): inventada pelo Whisper do bruto junto (alinhamento com confiança 0,0; a transcrição do arquivo original não a tem). O 'Mas' inicial do 1º Whisper também não existe no áudio (só ruído até 0,93 s).",
-  "Selo BIGVU coberto (x925 y1785 155x135) na sobreposição."
+  "Selo BIGVU coberto (x925 y1785 155x135) na sobreposição.",
+  "Piii: mudosBruto 10,24-10,87 medido pela energia (oclusão do /p/ 10,24-10,30; 'sa' fraco acaba em 10,86); bipe a -17 dB RMS no final contra fala -17,5/-18. O 1º render saiu com volume 2,4 (-13 dB) e foi baixado 4 dB só no trecho do bipe, sem remontar (vídeo copiado); volume 1,5 equivale.",
+  "Portão legenda-sobra 7,9 s ('ELA É PERIG@SA') = ALARME FALSO: é a palavra do piii pedido no roteiro; o Whisper não a ouve porque está bipada (ele ouve 'Ele...').",
+  "Portão frase-repetida 'eu vou te explicar' ~9 s e ~17 s = ALARME FALSO: duas frases da copy ('eu vou te explicar o que você precisa saber' no gancho e 'eu vou te explicar o porquê' no corpo), cada uma gravada uma vez.",
+  "Portão legenda-sincronia 112,5-114,9 s = Whisper do final adiantado: medido no final, voz do 'metil' em 112,6 (legenda 112,6) e /s/ do 'seis' de B6 em 113,99-114,16 (legenda B6 113,86)."
  ],
  "_pendenciasUsuario": []
 }
