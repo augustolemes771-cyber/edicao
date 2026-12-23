@@ -276,7 +276,7 @@ export const cenasPetrov = (b: Busca): Cena[] => {
 		oque: i('O que enganou a máquina O Sol') - 0.16, maquina2: i('máquina O Sol'), osol: i('O Sol'), sol: b.at('Sol'), luz: i('luz bateu'), bateu: b.at('bateu'), esat: i('e o satélite'), leu: b.at('leu'), reflexo: b.at('reflexo'),
 		depois: i('Petrov foi') - 0.16, interr: b.at('interrogado'), nao: i('e não ganhou'), premio: b.at('prêmio'), omundo: i('O mundo') - 0.1, noventa: b.at('noventa'), ele2: i('Ele pode') - 0.1, pode: i('pode ter'), evitado: b.at('evitado'), guerra3: i('guerra nuclear A'),
 		amaq: i('A máquina tinha') - 0.14, certeza: b.at('certeza'), eleteve: i('Ele teve'), duvida: b.at('dúvida'),
-		cta: i('Segue Histórias') - 0.12, handle: b.at('Motions'), porque: b.at('Porque'), fim: b.say('Porque, naquela madrugada').fim + 0.33,
+		cta: i('Segue Histórias') - 0.12, handle: b.at('Motions'), porque: b.at('Porque'), fim: b.say('Porque, naquela madrugada').fim + 0.367,
 	};
 	const sons: [number, Som, number][] = [
 		[0, 'impacto', 0.5], [T.homem - 0.05, 'pro_whoosh_curto', 0.45], [T.verdade, 'coracao', 0.5], [T.final, 'pro_swipe', 0.4], [T.enganou, 'subida', 0.4],
@@ -292,6 +292,6 @@ export const cenasPetrov = (b: Busca): Cena[] => {
 	const base = {tipo: 'peca' as const, nome: 'petrov1983', modo: 'cheia' as const, dados: {T, mistura: true}, som: null, sai: 'corte' as const};
 	return [
 		{...base, de: 0, ate: T.cta, sons: ok.filter((x) => x.em < T.cta)} as Cena,
-		{...base, de: T.cta, ate: T.fim, esconderLegenda: true, sons: ok.filter((x) => x.em >= T.cta)} as Cena,
+		{...base, de: T.cta, ate: T.fim + 0.05, esconderLegenda: true, sons: ok.filter((x) => x.em >= T.cta)} as Cena,
 	];
 };

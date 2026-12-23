@@ -255,7 +255,7 @@ export const cenasDanca = (b: Busca): Cena[] => {
 		a: i('A cura') - 0.16, autor: b.at('autoridades'), dmais: i('Dançar mais'), mont: b.at('Montaram'), pagaram: b.at('pagaram'), musicos: b.at('músicos'), so: i('Só piorou'), ha: i('Há relatos'), mortes: b.at('mortes'), ninguem: i('ninguém sabe'),
 		entao: b.at('Então') - 0.16, proib: b.at('proibiram'), lev: b.at('levaram'), sant: b.at('santuário'), la: b.at('Lá') - 0.1, sapatos: b.at('sapatos'), verm: b.at('vermelhos'), e: i('E, aos'), aos: i('aos poucos'), surto: b.at('surto'), passou: b.at('passou'),
 		foi: i('Foi veneno') - 0.16, fungo: b.at('fungo'), hist: b.at('historiador'), rej: b.at('rejeita'), para: i('Para ele'), histeria: b.at('histeria'), um: i('um povo'), fome: b.at('fome'), doente: b.at('doente'), medo: i('medo da'), sao: b.at('maldição'), ning: i('Ninguém dançava'), dan: b.at('Dançavam'), medo2: b.say('Dançavam de medo').fim - 0.45,
-		cta: i('Segue Histórias') - 0.12, handle: b.at('Motions'), porque: b.at('Porque'), fim: b.say('Porque, em mil quinhentos e dezoito').fim + 0.36,
+		cta: i('Segue Histórias') - 0.12, handle: b.at('Motions'), porque: b.at('Porque'), fim: b.say('Porque, em mil quinhentos e dezoito').fim + 0.367,
 	};
 	const sons: [number, Som, number][] = [
 		[0, 'impacto', 0.5], [T.nao, 'pro_whoosh_curto', 0.45], [T.semanas, 'subida', 0.4], [T.centenas, 'pro_pouso', 0.5], [T.final, 'pro_swipe', 0.4], [T.causado, 'coracao', 0.45],
@@ -269,6 +269,6 @@ export const cenasDanca = (b: Busca): Cena[] => {
 	const base = {tipo: 'peca' as const, nome: 'danca1518', modo: 'cheia' as const, dados: {T, mistura: true}, som: null, sai: 'corte' as const};
 	return [
 		{...base, de: 0, ate: T.cta, sons: ok.filter((x) => x.em < T.cta)} as Cena,
-		{...base, de: T.cta, ate: T.fim, esconderLegenda: true, sons: ok.filter((x) => x.em >= T.cta)} as Cena,
+		{...base, de: T.cta, ate: T.fim + 0.05, esconderLegenda: true, sons: ok.filter((x) => x.em >= T.cta)} as Cena,
 	];
 };
