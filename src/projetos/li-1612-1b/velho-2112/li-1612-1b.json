@@ -1,0 +1,260 @@
+{
+ "projeto": "li-1612-1b",
+ "arquivo": "out/li-1612-1b-final.mp4",
+ "reprova": [],
+ "aviso": [
+  {
+   "tipo": "audio-video",
+   "msg": "áudio decodificado acaba 0.10 s antes do vídeo",
+   "t": 112.36
+  },
+  {
+   "tipo": "inicio",
+   "msg": "fala começa em 0.01 s: onset pode estar cortado",
+   "t": 0.3
+  },
+  {
+   "tipo": "audio-buraco",
+   "msg": "37 buraco(s) curtos de silêncio digital em emendas/pausas: [(3.05, 0.05), (3.42, 0.04), (3.88, 0.08), (5.69, 0.04), (10.2, 0.05)]",
+   "t": 3.05
+  },
+  {
+   "tipo": "transcricao-editada",
+   "msg": "palavras da copy apagadas do transcricao.json (estão no original): ['perigoso']"
+  }
+ ],
+ "medidas": {
+  "janelas_ouvidas": 0,
+  "janelas_falhas": [],
+  "seta_origem": "frase",
+  "info": "out/ass/li-1612-1b-info.json",
+  "vel": 1.1,
+  "render_json_deste_final": false,
+  "dur_video": 112.466667,
+  "dur_audio": 112.457396,
+  "res": "1080x1920",
+  "fps": "30/1",
+  "dur_audio_decodificado": 112.363,
+  "fim_voz": 112.05,
+  "folga_fim": 0.313,
+  "nivel_fala_dB": -13.1,
+  "piso_dB": -36.2,
+  "buracos": [
+   [
+    3.05,
+    0.05
+   ],
+   [
+    3.42,
+    0.04
+   ],
+   [
+    3.88,
+    0.08
+   ],
+   [
+    5.69,
+    0.04
+   ],
+   [
+    10.2,
+    0.05
+   ],
+   [
+    11.57,
+    0.05
+   ],
+   [
+    13.33,
+    0.03
+   ],
+   [
+    16.98,
+    0.03
+   ],
+   [
+    19.37,
+    0.03
+   ],
+   [
+    26.82,
+    0.03
+   ],
+   [
+    28.86,
+    0.04
+   ],
+   [
+    34.16,
+    0.09
+   ],
+   [
+    35.29,
+    0.03
+   ],
+   [
+    42.38,
+    0.05
+   ],
+   [
+    43.18,
+    0.03
+   ],
+   [
+    45.51,
+    0.07
+   ],
+   [
+    46.16,
+    0.06
+   ],
+   [
+    50.79,
+    0.04
+   ],
+   [
+    57.16,
+    0.05
+   ],
+   [
+    59.47,
+    0.04
+   ]
+  ],
+  "buracos_fortes": [],
+  "legenda_relampago": [],
+  "palavras_legenda": 379,
+  "legenda_casadas": 378,
+  "legenda_desvio_mediano": 0.24,
+  "copy_palavras": 374,
+  "final_palavras": 378,
+  "seta_inicio": 108.22,
+  "seta_fim": 112.39,
+  "cta_rev": 108.47,
+  "cta_palavra": "link",
+  "seta_pixels": [
+   15622,
+   15618
+  ],
+  "congelado_baixo": [],
+  "congelado_outros": [],
+  "quadros_rosto": 450,
+  "quadros_total": 450,
+  "legenda_tampa_rosto": [],
+  "foto_tampa_rosto": {},
+  "cabeca_cortada": [],
+  "cortes_tomada": [
+   {
+    "de": 54.72,
+    "ate": 56.18,
+    "texto": "Então, presta"
+   }
+  ]
+ },
+ "tempos": {
+  "transcrever": 6.2,
+  "ffprobe": 6.2,
+  "audio": 6.4,
+  "legenda": 6.4,
+  "nomes": 6.4,
+  "copy": 6.4,
+  "seta": 6.7,
+  "congelado": 15.6,
+  "rosto": 23.8,
+  "folha": 24.4
+ },
+ "severidade_rebaixada": [],
+ "final": {
+  "mtime": 1797858846.8431985,
+  "size": 200180507
+ },
+ "desvios": [],
+ "plano_resumo": {
+  "headline": false,
+  "fotos": 0,
+  "produto": 0,
+  "split": 0,
+  "fundo": 0,
+  "sons": 1,
+  "semLegenda": false,
+  "duplas": false
+ },
+ "quadros": [
+  {
+   "t": 0.3,
+   "motivo": "início",
+   "luma": 125.2,
+   "arquivo": "out/conferir/li-1612-1b-folha.jpg"
+  },
+  {
+   "t": 3.05,
+   "motivo": "aviso audio-buraco",
+   "luma": 133.7,
+   "arquivo": "out/conferir/li-1612-1b-folha.jpg"
+  },
+  {
+   "t": 14.06,
+   "motivo": "grade",
+   "luma": 142.8,
+   "arquivo": "out/conferir/li-1612-1b-folha.jpg"
+  },
+  {
+   "t": 42.18,
+   "motivo": "grade",
+   "luma": 143.0,
+   "arquivo": "out/conferir/li-1612-1b-folha.jpg"
+  },
+  {
+   "t": 70.29,
+   "motivo": "grade",
+   "luma": 149.6,
+   "arquivo": "out/conferir/li-1612-1b-folha.jpg"
+  },
+  {
+   "t": 98.41,
+   "motivo": "grade",
+   "luma": 140.8,
+   "arquivo": "out/conferir/li-1612-1b-folha.jpg"
+  },
+  {
+   "t": 108.52,
+   "motivo": "seta",
+   "luma": 143.0,
+   "arquivo": "out/conferir/li-1612-1b-folha.jpg"
+  },
+  {
+   "t": 112.37,
+   "motivo": "último quadro",
+   "luma": 144.8,
+   "arquivo": "out/conferir/li-1612-1b-folha.jpg"
+  }
+ ],
+ "quadros_omitidos": [],
+ "folha": "out/conferir/li-1612-1b-folha.jpg",
+ "aprovado": true,
+ "ok": true,
+ "status": "APROVADO",
+ "falhas": [],
+ "avisos": [
+  {
+   "tipo": "audio-video",
+   "msg": "áudio decodificado acaba 0.10 s antes do vídeo",
+   "t": 112.36
+  },
+  {
+   "tipo": "inicio",
+   "msg": "fala começa em 0.01 s: onset pode estar cortado",
+   "t": 0.3
+  },
+  {
+   "tipo": "audio-buraco",
+   "msg": "37 buraco(s) curtos de silêncio digital em emendas/pausas: [(3.05, 0.05), (3.42, 0.04), (3.88, 0.08), (5.69, 0.04), (10.2, 0.05)]",
+   "t": 3.05
+  },
+  {
+   "tipo": "transcricao-editada",
+   "msg": "palavras da copy apagadas do transcricao.json (estão no original): ['perigoso']"
+  }
+ ],
+ "tempo_total_s": 24.4
+}
