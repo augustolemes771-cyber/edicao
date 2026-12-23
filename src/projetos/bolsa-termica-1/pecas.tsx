@@ -273,7 +273,7 @@ const Video3: React.FC = () => {
 						</text>
 					</g>
 				) : (
-					<BolsaCheia t={t} voos={t >= essa ? voos : []} aberta={aberta} x={540} y={1180} e={t < essa ? cresce : 0.92 - 0.12 * k(t, pra - 0.2, pra + 0.3) * (1 - k(t, ai - 0.3, ai))} pulo={70 * Math.sin(Math.PI * k(t, pra + 0.45, pra + 1)) + (t >= ai ? Math.abs(Math.sin((t - ai) * 4)) * 24 : 0)} />
+					<BolsaCheia t={t} voos={t >= essa ? voos : []} aberta={aberta} x={540} y={1180} e={t < essa ? cresce : 0.92 - 0.18 * k(t, pra - 0.2, pra + 0.3) * (1 - k(t, ai - 0.3, ai))} pulo={70 * Math.sin(Math.PI * k(t, pra + 0.45, pra + 1)) + (t >= ai ? Math.abs(Math.sin((t - ai) * 4)) * 24 : 0)} />
 				)}
 				{t < olha + 0.8 ? (
 					<text x={820 + Math.sin(t * 9) * 8} y={900} textAnchor="middle" fontFamily={anton} fontSize={240} fill={C.sol} stroke={C.tinta} strokeWidth={10} opacity={pop(t + 0.3, 0)}>
@@ -292,7 +292,7 @@ const Video3: React.FC = () => {
 			) : null}
 			<Titulo t={t} de={0} ate={olha} linhas={['Parece', 'pequena?']} tam={150} y={230} />
 			<Titulo t={t} de={olha} ate={pensa} linhas={['São', '23 litros']} tam={160} y={230} />
-			<Titulo t={t} de={pensa} ate={claro} linhas={['Em volume,', 'é como...']} y={180} tam={104} />
+			<Titulo t={t} de={pensa} ate={claro} linhas={['Em volume,', 'é como...']} y={140} tam={104} />
 			<Titulo t={t} de={claro} ate={essa} linhas={['A arrumação', 'muda com o formato']} y={220} tam={76} />
 			<Titulo t={t} de={essa} ate={pra} linhas={['Gelados', 'aí dentro']} y={170} tam={100} />
 			<Titulo t={t} de={pra} ate={ai} linhas={['Pra onde levar']} y={180} tam={100} />
