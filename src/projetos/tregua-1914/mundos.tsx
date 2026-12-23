@@ -30,10 +30,10 @@ export const Arvore0: React.FC<{s: number; T: D; volta: boolean}> = ({s, T, volt
 			<hemisphereLight args={['#6fb8a4', '#182420', 0.75]} />
 			<directionalLight position={[-9, 12, -14]} intensity={2.1} color="#7dffd0" />
 			<directionalLight position={[8, 9, 14]} intensity={0.5} color="#a8d8ff" />
-			<pointLight position={[0, 1.9, 0.9]} intensity={26 * k * f} distance={16} color="#ffb060" />
-			<pointLight position={[0, 1.4, 3.4]} intensity={11 * k * f + 1.5} distance={12} color="#ffc27a" />
+			<pointLight position={[0, 2.1, 0.7]} intensity={9 * k * f} distance={16} color="#ffb060" />
+			<pointLight position={[0, 2.6, 3.8]} intensity={7 * k * f + 1.5} distance={12} color="#ffc27a" />
 			<Campo s={s} velasA={verd} />
-			<Arvore pos={[0, 0, -1.3]} esc={1.05} s={s} k={k} />
+			<Arvore pos={[0, 0, -1.3]} esc={1.05} s={s} k={k} halo={0.62} />
 			{/* a linha entre os inimigos, que se apaga quando eles param de atirar */}
 			{linha > 0.01 && <group position={[0, 0.05, 1.1]}><mesh material={luzMat(AZEV, 1.8)} scale={[0.05 * linha, 0.02, 6 * linha]}><boxGeometry /></mesh><Brilho pos={[0, 0.1, 0.6]} tam={2.4} cor={AZEV} op={0.5 * linha} /></group>}
 			<Soldado lado="br" pos={[-1.12 * perto, 0, 0.35]} rot={0.62} esc={1.12} s={s} i={0} canta={canta} dir={PEITO} esq={VELANAMAO} cabeca={[-0.05, 0.1, 0]} />
@@ -76,7 +76,7 @@ const geoNeve = mergeGeometries([[-11.5, -TX - TW], [-TX + TW, TX - TW], [TX + T
 const geoFio = new THREE.TubeGeometry(new THREE.CatmullRomCurve3(perfilTopo.map(([x, y]) => new THREE.Vector3(x, y + (y > -2 ? 0.2 : 0), 0.14)), false, 'catmullrom', 0.1), 900, 0.028, 6);
 const Bloco: React.FC = () => {
 	const face = useShader(`${RUIDO} varying vec3 vP; varying vec3 vN; void main(){ vec3 p=vP; float n=fbm(p*1.3), y=p.y+n*1.2; float f=.5+.5*sin(y*3.4); vec3 c=mix(vec3(.17,.095,.055),vec3(.075,.05,.04),smoothstep(.2,.8,f)); c=mix(c,vec3(.03,.085,.07),smoothstep(-3.6,-6.5,y));
-		float pd=smoothstep(.74,.8,no(p*2.6+4.)); c=mix(c,vec3(.2,.21,.19),pd*.8); c*=.75+.7*fbm(p*5.); float v=smoothstep(.012,.0,abs(fract(y*.55)-.5)); c+=vec3(.05,.5,.34)*v*.5; gl_FragColor=vec4(c*1.25,1.); }`, {});
+		float pd=smoothstep(.83,.87,no(p*2.1+4.)); c=mix(c,vec3(.14,.15,.13),pd*.8); c*=.75+.7*fbm(p*5.); float v=smoothstep(.012,.0,abs(fract(y*.55)-.5)); c+=vec3(.05,.5,.34)*v*.5; gl_FragColor=vec4(c*1.25,1.); }`, {});
 	const lado = useShader(`${RUIDO} varying vec3 vP; varying vec3 vN; void main(){ vec3 n=normalize(vN); float t=fract(vP.z*1.6), r=fract(vP.y*2.2); vec3 m=mix(vec3(.2,.115,.06),vec3(.1,.06,.035),no(vec3(vP.z*3.,vP.y*14.,vP.x))); m*=smoothstep(.0,.06,r)*.8+.2; if(n.y>.6) m=vec3(.09,.06,.045)*(.7+.8*fbm(vP*4.)); if(n.y<-.3) m=vec3(.03,.045,.04); gl_FragColor=vec4(m*1.15,1.); }`, {});
 	return <mesh geometry={geoBloco}><primitive object={face} attach="material-0" /><primitive object={lado} attach="material-1" /></mesh>;
 };
@@ -104,7 +104,7 @@ const Carta: React.FC<{s: number; T: D}> = ({s, T}) => {
 			{[0.4, 0.12, -0.16, -0.44, -0.72].map((y, i) => <mesh key={y} position={[i === 4 ? -0.4 : 0, y, 0.045]} material={mat('#5a4028', 0.05)} scale={[eo((s - T.papa - 0.35 - i * 0.12) / 0.3) || 0.001, 1, 1]}><boxGeometry args={[i === 4 ? 1.2 : 2, 0.07, 0.01]} /></mesh>)}
 			<mesh position={[0.72, -1.2, 0.06]} rotation={[Math.PI / 2, 0, 0]} material={mat('#c0281e', 0.35, 0.4)}><cylinderGeometry args={[0.32, 0.34, 0.08, 24]} /></mesh>
 			<mesh position={[0.72, -1.2, 0.11]} material={mat('#ff7a5a', 0.4)}><torusGeometry args={[0.2, 0.025, 8, 24]} /></mesh>
-			{nao > 0 && [-1, 1].map((d) => <mesh key={d} position={[0, 0, 0.3]} rotation={[0, 0, d * 0.72]} scale={[lerp(2.2, 1, nao), lerp(2.2, 1, nao), 1]} material={luzMat(AZEV, 1.7)}><boxGeometry args={[0.24, 4.3, 0.09]} /></mesh>)}
+			{nao > 0 && [-1, 1].map((d) => <mesh key={d} position={[0, 0, 0.3]} rotation={[0, 0, d * 0.72]} scale={[lerp(2.2, 1, nao), lerp(2.2, 1, nao), 1]} material={luzMat('#ff1c10', 1.15)}><boxGeometry args={[0.26, 4.3, 0.09]} /></mesh>)}
 		</group>
 	);
 };
@@ -112,7 +112,7 @@ export const Maquete: React.FC<{s: number; T: D}> = ({s, T}) => {
 	const frio = 1;
 	const sac = useMemo(() => sacos([-1, 1].flatMap((d) => [1, -1].flatMap((l) => Array.from({length: 26}, (_, i) => { const x = d * TX + l * (TW + 0.32), f = i % 2; return [x, topoEm(x) + 0.3 + f * 0.25, ZF - 0.2 - Math.floor(i / 2) * 0.5 - f * 0.22, Math.PI / 2 + (rnd(i, 8) - 0.5) * 0.3] as [number, number, number, number]; })))), []);
 	const rolo = useMemo(() => geoRolo(6.4, 0.4), []);
-	const placa = eo((s - T.ninguem + 0.45) / 0.45);
+	const placa = eo((s - T.entre - 0.35) / 0.45) * (1 - eio((s - T.papa) / 0.6));
 	const gente: [Lado, number, number, number, number, boolean?][] = [['br', -7.75, -1.1, 0.5, 0], ['br', -6.75, -1.5, -0.35, 1], ['br', -7.3, -3.2, 0.2, 2], ['br', -6.4, -4.6, 0, 3], ['al', 7.7, -1.1, -0.5, 4], ['al', 6.7, -1.5, 0.35, 5, true], ['al', 7.2, -3.3, -0.2, 6], ['al', 6.4, -4.8, 0, 7, true]];
 	return (
 		<group position={[XM, 0, 0]}>
@@ -121,7 +121,7 @@ export const Maquete: React.FC<{s: number; T: D}> = ({s, T}) => {
 			<directionalLight position={[8, 5, -8]} intensity={1.2} color="#50e0b0" />
 			<pointLight position={[-TX, -0.9, 0.9]} intensity={9 + Math.sin(s * 8)} distance={8} color="#ffa850" />
 			<pointLight position={[TX, -0.9, 0.9]} intensity={9 + Math.sin(s * 7)} distance={8} color="#ffa850" />
-			<pointLight position={[0, 5, 4]} intensity={30 * L((s - T.papa) / 0.6)} distance={14} color={s > T.nao ? AZEV : '#ffc070'} />
+			<pointLight position={[0, 5, 4]} intensity={9 * L((s - T.papa) / 0.6)} distance={14} color={s > T.nao ? AZEV : '#ffc070'} />
 			<Estrelas centro={[0, 0, 0]} op={0.7} />
 			<Brilho pos={[0, 3, -30]} tam={60} cor="#1f8a68" op={0.35} />
 			<Bloco />
