@@ -123,6 +123,16 @@ import {la1612Ad04} from './la-1612-ad04/edit';
 import {la1612Ad05} from './la-1612-ad05/edit';
 import {la1612Ad06} from './la-1612-ad06/edit';
 import {ma1912Ad01} from './ma-1912-ad01/edit';
+import {ma1912Ad02} from './ma-1912-ad02/edit';
+import {ma1912Ad02b} from './ma-1912-ad02b/edit';
+import {ma1912Ad03} from './ma-1912-ad03/edit';
+import {ma1912Ad04} from './ma-1912-ad04/edit';
+import {ma1912Ad05} from './ma-1912-ad05/edit';
+import {ma1912Ad06} from './ma-1912-ad06/edit';
+import {ma1912Ad07} from './ma-1912-ad07/edit';
+import {mc1612Ad01} from './mc-1612-ad01/edit';
+import {mc1612Ad01b} from './mc-1612-ad01b/edit';
+import {mc1612Ad02} from './mc-1612-ad02/edit';
 
 export const projetos: Record<string, Edit> = {
 	'festa-2112-0122': festa21120122,
@@ -249,4 +259,14 @@ export const projetos: Record<string, Edit> = {
 	'la-1612-ad05': la1612Ad05,
 	'la-1612-ad06': la1612Ad06,
 	'ma-1912-ad01': ma1912Ad01,
+	'ma-1912-ad02': ma1912Ad02,
+	'ma-1912-ad02b': ma1912Ad02b,
+	'ma-1912-ad03': ma1912Ad03,
+	'ma-1912-ad04': ma1912Ad04,
+	'ma-1912-ad05': ma1912Ad05,
+	'ma-1912-ad06': ma1912Ad06,
+	'ma-1912-ad07': ma1912Ad07,
+	'mc-1612-ad01': mc1612Ad01,
+	'mc-1612-ad01b': mc1612Ad01b,
+	'mc-1612-ad02': mc1612Ad02,
 };
