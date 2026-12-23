@@ -21,7 +21,7 @@ const planos = (T: D): Plano[] => [
 		[T.pessoas, [-0.4, 3.6, 10.4], [0, 4.6, -10]],
 		[T.casas + 0.2, [0.4, 4.4, 7.6], [0, 3.6, -8]],
 		[T.final, [0.2, 7.4, 1.5], [0, 8.4, -24]],
-		[T.segura, [-1.0, 13.6, -14], [0, 15.4, -44]],
+		[T.segura, [-1.0, 14.6, -14], [0, 16.4, -44]],
 		[T.set, [0.8, 16.5, -21], [0, 16.6, -46]],
 	]],
 	[T.set, 0, 0.42, [
@@ -82,8 +82,8 @@ const planos = (T: D): Plano[] => [
 		[T.tubo - 0.1, [-2.2, 2.0, 12], [0, 0.4, 0]],
 		[T.puxa + 0.2, [1.2, -5.6, 11], [0, -5.6, 0]],
 		[T.solta, [1.0, -3.0, 12.5], [0, -2.2, 0]],
-		[T.chafariz - 0.1, [-0.6, 4.4, 17], [0, 4.6, 0]],
-		[T.sem, [0.8, 4.2, 15.2], [0, 4.8, 0]],
+		[T.chafariz - 0.1, [-0.6, 4.2, 17.5], [0, 3.3, 0]],
+		[T.sem, [0.8, 4.0, 16], [0, 3.4, 0]],
 	]],
 	[T.sem, 1, 0.42, [
 		[T.sem, [2.4, -4.8, 7.6], [0, -3.2, 0.7]],
@@ -91,8 +91,8 @@ const planos = (T: D): Plano[] => [
 		[T.mesmo, [-1.6, -1.4, 8.2], [0, -0.2, 0.7]],
 	]],
 	[T.mesmo, 1, 0.42, [
-		[T.mesmo, [1.8, 1.6, 12.4], [0, 4.6, 0.7]],
-		[T.agora - 0.1, [0.2, 3.2, 14], [0, 5.6, 0.7]],
+		[T.mesmo, [1.8, 3.6, 15.6], [0, 2.9, 0.7]],
+		[T.agora - 0.1, [0.2, 4.2, 17.4], [0, 3.6, 0.7]],
 	]],
 	[T.agora - 0.1, 0, 0.42, [
 		[T.agora - 0.1, [-1.4, 3.6, 13.4], [0, 4.6, -10]],
@@ -168,7 +168,7 @@ const Textos: React.FC<{s: number; T: D}> = ({s, T}) => {
 			<Capitulo s={s} de={T.desde + 0.08} ate={T.tubo - 0.1} n={5} nome="O TUBO" cor={LAMP} />
 			<Txt s={s} de={T.tubo} ate={T.solta - 0.08} tam={270} cor={GAS} cima="DESDE">2001</Txt>
 			<Txt s={s} de={T.solta} ate={T.chafariz - 0.1} tam={205} cor={GAS} cima="SOLTA O GÁS">AOS POUCOS</Txt>
-			<Txt s={s} de={T.sem + 0.08} ate={T.quem2 - 0.08} tam={230} cor={COBRE}>SEM BOMBA</Txt>
+			<Txt s={s} de={T.sem + 0.08} ate={T.quem2 - 0.08} tam={205} cor={COBRE}>SEM BOMBA</Txt>
 			<Txt s={s} de={T.quem2} ate={T.mesmo - 0.12} tam={230} cor={GAS} cima="QUEM EMPURRA É">O GÁS</Txt>
 			<Txt s={s} de={T.mesmo + 0.08} ate={T.agora - 0.2} tam={260} cor={COBRE} cima="O MESMO GÁS QUE">MATOU</Txt>
 			<Txt s={s} de={T.agora + 0.05} ate={T.cta - 0.1} tam={270} cor={LAMP} cima="AGORA TRABALHA PRA">SALVAR</Txt>
@@ -189,7 +189,7 @@ const Passagem: React.FC<{s: number; t: number; curta: boolean}> = ({s, t, curta
 	const e = u < 0 ? 1 + u / a : 1 - u / b, k = e * e * (3 - 2 * e), v = (u + a) / (a + b);
 	return (
 		<div style={{position: 'absolute', inset: 0, overflow: 'hidden'}}>
-			<div style={{position: 'absolute', inset: 0, background: '#10181a', opacity: 0.93 * k}} />
+			<div style={{position: 'absolute', inset: 0, background: '#10181a', opacity: 0.88 * k}} />
 			{Array.from({length: 9}).map((_, i) => { const y = rnd(i, 3) * 1900, x = -500 + v * 900 + rnd(i, 4) * 900, r = 420 + rnd(i, 5) * 300; return <div key={i} style={{position: 'absolute', left: x - r, top: y - r * 0.6, width: r * 2, height: r * 1.2, opacity: 0.5 * k, background: `radial-gradient(closest-side, ${i % 2 ? '#35605f' : '#4a2c20'}, transparent)`}} />; })}
 		</div>
 	);
@@ -216,7 +216,7 @@ export const lagoNyos: React.FC<{cena: CenaPeca}> = ({cena}) => {
 			</ThreeCanvas>
 			<div style={{position: 'absolute', width: 1080, height: 1920, transform: `scale(${width / 1080})`, transformOrigin: '0 0'}}>
 				<div style={{position: 'absolute', inset: 0, background: 'radial-gradient(ellipse at 50% 46%, transparent 55%, rgba(14,5,2,.5) 100%), linear-gradient(rgba(18,7,4,.6), transparent 36%)'}} />
-				{!volta && <div style={{position: 'absolute', left: 150, right: 150, top: 1270, height: 300, opacity: L((s - 0.1) / 0.4) * L((T.cta - s) / 0.3), background: 'radial-gradient(closest-side, rgba(20,8,4,.62) 0%, rgba(20,8,4,.46) 30%, rgba(20,8,4,.18) 65%, transparent 100%)'}} />}
+				{!volta && <div style={{position: 'absolute', left: 0, right: 0, top: 1210, height: 420, opacity: L((s - 0.1) / 0.4) * L((T.cta - s) / 0.3), background: 'radial-gradient(closest-side, rgba(16,12,12,.5) 0%, rgba(16,12,12,.36) 35%, rgba(16,12,12,.13) 68%, transparent 100%)'}} />}
 				<Textos s={s} T={T} />
 				{pl.slice(1).map((p, j) => <Passagem key={j} s={s} t={p[0]} curta={p[1] === pl[j][1]} />)}
 			</div>

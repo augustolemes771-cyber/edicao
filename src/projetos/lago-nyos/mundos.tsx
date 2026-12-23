@@ -20,15 +20,15 @@ export const Vale: React.FC<{s: number; T: D; volta: boolean}> = ({s, T, volta})
 	const fr = fase === 0 ? 0.66 + 0.1 * s + (volta ? 0 : 0.3 * eio((s - 0.4) / 1.8)) : fase === 2 ? chave(s, [[T.mais - 0.2, 0], [T.desce, 0.3], [T.rente, 0.62], [T.chega, 0.8], [T.chega + 1.1, 1.08]]) : 0;
 	const col = fase === 0 ? 1 - 0.75 * eio((s - T.final + 0.3) / 1) : fase === 1 ? eo((s - T.explode + 0.08) / 1.3) : fase === 2 ? 1 - 0.5 * eio((s - T.desce) / 1.5) : 0;
 	const enche = fase === 0 ? 1 - 0.6 * eio((s - T.final + 0.3) / 1) : fase === 1 ? eo((s - T.explode - 0.2) / 1) * 0.9 : fase === 2 ? 1 : fase === 3 ? 0 : 0;
-	const opV = fase === 0 ? 0.62 - 0.3 * eio((s - T.casas) / 0.9) : 0.62;
+	const opV = fase === 0 ? 0.6 - 0.4 * eio((s - T.pessoas - 0.4) / 0.9) : 0.62;
 	const luz = (i: number) => fase === 0 ? 1 - eio((s - 0.75 - i * 0.17) / 0.35) : fase === 1 ? 1 : fase === 2 ? 1 - eio((s - T.chega - 0.15 - i * 0.14) / 0.35) : fase === 6 ? eo((s - T.agora - 0.05 - i * 0.12) / 0.3) : 0.02;
 	const vila = [0, 1, 2, 3].reduce((a, i) => a + luz(i), 0) / 4;
 	const homem = fase === 2 && s > T.quem - 0.3 && s < T.tres, sobe = eio((s - T.quem + 0.2) / 1.1), tonto = eo((s - T.respira) / 0.6), cai = L((s - T.desmaia + 0.15) / 0.75);
 	const pasto = fase === 2 && s >= T.tres - 0.05, fog = FOG[0], verm = fase === 3 ? eio((s - T.depois + 0.1) / 1.9) : fase === 6 ? 0 : 0, dens = fase === 3 ? 0.006 : 0.0105;
-	const noite: [string, string, string] = ['#0c0a12', '#3a1812', '#8a3a1c'], alva: [string, string, string] = ['#17303a', '#8a4428', '#f09a56'];
+	const noite: [string, string, string] = ['#0c0a12', '#3a1812', '#8a3a1c'], alva: [string, string, string] = ['#2f6f7c', '#c97a4c', '#ffb878'];
 	const cor = (i: 0 | 1 | 2) => '#' + new THREE.Color(noite[i]).lerp(new THREE.Color(alva[i]), dia).getHexString();
-	const altos: Floco[] = homem ? Array.from({length: 60}, (_, i) => { const a = rnd(i, 1) * 6.283 + s * 0.25, r = 0.9 + rnd(i, 2) * 2.6, y = rnd(i, 3) * lerp(0.4, 2.0, sobe); return {p: [HOMEM[0] + Math.cos(a) * r, y, HOMEM[2] + Math.sin(a) * r * 0.8], t: 0.9 + rnd(i, 4) * 0.9, o: 0.42 * sobe}; }) : [];
-	const rasteiro: Floco[] = pasto ? Array.from({length: 190}, (_, i) => { const u = modulo(rnd(i, 1) + s * 0.03), z = lerp(4, 22, rnd(i, 2)); return {p: [(u - 0.5) * 22, 0.2 + rnd(i, 3) * 0.8 * eio((s - T.tres) / 1.2), z], t: 1.4 + rnd(i, 4) * 1.4, o: 0.5 * L((s - T.tres + 0.4 - (22 - z) * -0.0) / 0.9) * L(u * 8) * L((1 - u) * 8)}; }) : [];
+	const altos: Floco[] = homem ? Array.from({length: 46}, (_, i) => { const a = rnd(i, 1) * 6.283 + s * 0.25, r = 1.0 + rnd(i, 2) * 2.4, y = rnd(i, 3) * lerp(0.1, Math.sin(a) > 0 ? 0.75 : 1.9, sobe); return {p: [HOMEM[0] + Math.cos(a) * r, y, HOMEM[2] + Math.sin(a) * r * 0.8], t: 0.7 + rnd(i, 4) * 0.6, o: (Math.sin(a) > 0 ? 0.26 : 0.42) * sobe}; }) : [];
+	const rasteiro: Floco[] = pasto ? Array.from({length: 130}, (_, i) => { const u = modulo(rnd(i, 1) + s * 0.03), z = lerp(4, 22, rnd(i, 2)); return {p: [(u - 0.5) * 22, 0.1 + rnd(i, 3) * 0.35 * eio((s - T.tres) / 1.2), z], t: 0.8 + rnd(i, 4) * 0.8, o: 0.36 * L((s - T.tres + 0.4 - (22 - z) * -0.0) / 0.9) * L(u * 8) * L((1 - u) * 8)}; }) : [];
 	return (
 		<group>
 			<Ceu centro={[0, 0, -20]} topo={cor(0)} meio={cor(1)} base={cor(2)} neb={0.22 * (1 - dia)} corNeb="#ff8a48" s={s} /><Estrelas centro={[0, 0, -20]} op={0.85 * (1 - dia)} />
@@ -43,11 +43,11 @@ export const Vale: React.FC<{s: number; T: D; volta: boolean}> = ({s, T, volta})
 			{fase === 0 && ([[-1.25, 5.0, 0, 1], [0.35, 4.3, 2, 0], [1.55, 5.3, 1, 0]] as number[][]).map(([x, z, i, l]) => <Morador key={i} pos={no(x, z)} rot={Math.PI - x * 0.12} esc={1.1} s={s} i={i} dir={l ? SEGURA : SOLTO} esq={i === 1 ? APONTA : SOLTO} lampiao={l ? L(1.001 - eio((s - 0.9) / 0.5)) + 0.001 : 0} cabeca={[-0.2, 0, 0]} />)}
 			{homem && <Morador pos={[HOMEM[0], alt(HOMEM[0], HOMEM[2]), HOMEM[2]]} rot={0.05} esc={1.15} s={s} i={0} dir={SEGURA} esq={lerpB(SOLTO, TESTA, tonto * (1 - cai))} medo={1 - tonto} sono={tonto * 0.55 + 0.45 * cai} cai={cai} cabeca={[-0.05, 0.12 * Math.sin(s * 2), 0.12 * tonto * Math.sin(s * 3)]} lampiao={1.001 - tonto} />}
 			{pasto && REBANHO.map((z, i) => <Zebu key={i} pos={no(z.x, z.z)} rot={z.r} esc={1.08 + rnd(i, 6) * 0.15} s={s} i={i} deita={eo((s - T.tres - 0.45 - rnd(i, 8) * 0.8) / 0.7)} />)}
-			{fase === 6 && ([[-1.5, 3.4, 0, 0.3], [0.2, 2.8, 1, -0.05], [1.65, 3.6, 3, -0.3]] as number[][]).map(([x, z, i, r]) => <Morador key={i} pos={no(x, z)} rot={r} esc={1.12} s={s} i={i} dir={i === 0 ? SEGURA : SOLTO} esq={i === 3 ? {o: [-0.25, 0, 2.3 + Math.sin(s * 7) * 0.22], c: -0.35} : SOLTO} lampiao={i === 0 ? 1 : 0} />)}
-			{fase === 6 && <Chafariz pos={[0, NIVEL, CZ + 2]} h={17} k={1} s={s} fog={fog} esc={0.9} />}
+			{fase === 6 && ([[-1.55, 0.6, 0, 0.25], [0.1, 0.1, 1, -0.05], [1.65, 0.7, 3, -0.25]] as number[][]).map(([x, z, i, r]) => <Morador key={i} pos={no(x, z)} rot={r} esc={1.12} s={s} i={i} dir={i === 0 ? SEGURA : SOLTO} esq={i === 3 ? {o: [-0.25, 0, 2.3 + Math.sin(s * 7) * 0.22], c: -0.35} : SOLTO} lampiao={i === 0 ? 1 : 0} />)}
+			{fase === 6 && <Chafariz pos={[0, NIVEL, CZ + 2]} h={18} k={1} s={s} fog={fog} esc={1.5} />}
 			{fase !== 6 && fase !== 3 && !pasto && !homem && <Nuvem max={620} s={s} fog={fog} dens={0.0075} quente={0.25} f={[...flocosColuna(s, col, 17), ...flocosCratera(s, enche), ...(fr > 0.02 ? flocosVale(s, fr, 380, opV) : [])]} />}
-			{homem && <Nuvem max={260} s={s} fog={fog} dens={0.0075} quente={0.4} f={[...altos, ...flocosVale(s, 1.08, 200, 0.4)]} />}{pasto && <Nuvem max={330} s={s} fog={fog} dens={0.0075} quente={0.2} f={[...rasteiro, ...flocosVale(s, 1.08, 130, 0.4)]} />}
-			{fase === 0 && !volta && s > T.final && <Letreiro texto="?" tam={8} pos={[0, NIVEL + 9.5, CZ + 6]} rot={[0, Math.sin(s * 1.8) * 0.35, 0]} cor={LAMP} forca={1.5} prof={0.22} escala={eo((s - T.final) / 0.5)} />}
+			{homem && <Nuvem max={260} s={s} fog={fog} dens={0.0075} quente={0.4} f={[...altos, ...flocosVale(s, 1.08, 200, 0.4).filter((q) => q.p[2] < 1.6)]} />}{pasto && <Nuvem max={330} s={s} fog={fog} dens={0.0075} quente={0.2} f={[...rasteiro, ...flocosVale(s, 1.08, 160, 0.4).filter((q) => q.p[2] < 5)]} />}
+			{fase === 0 && !volta && s > T.final && <Letreiro texto="?" tam={6.5} pos={[0, NIVEL + 2.6, CZ + 9]} rot={[0, Math.sin(s * 1.8) * 0.35, 0]} cor={LAMP} forca={0.95} prof={0.22} escala={eo((s - T.final) / 0.5)} />}
 			<Particulas s={s} n={110} caixa={[[-12, 0, -14], [12, 9, 14]]} cor={dia > 0.3 ? '#ffd9a0' : '#d8fff4'} tam={0.07} vel={[0.25, 0.12, 0.1]} op={0.55} />
 		</group>
 	);
@@ -80,7 +80,7 @@ export const Fundo: React.FC<{s: number; T: D}> = ({s, T}) => {
 		</group>
 	);
 };
-const BORDA: V3[] = Array.from({length: 60}, (_, i) => { const a = (i / 60) * Math.PI, q = 1.5 + rnd(i, 1) * 0.5; return [Math.cos(a) * 7.6 * q, 1.2 + rnd(i, 2) * 0.8, -Math.sin(a) * 9.5 * q - 0.8] as V3; });
+const BORDA: V3[] = Array.from({length: 46}, (_, i) => { const a = (i / 60) * Math.PI, q = 1.5 + rnd(i, 1) * 0.5; return [Math.cos(a) * 7.6 * q, 1.2 + rnd(i, 2) * 0.8, -Math.sin(a) * 9.5 * q - 0.8] as V3; });
 
 // ================================================================ garrafa
 export const Refri: React.FC<{s: number; T: D}> = ({s, T}) => {
@@ -88,7 +88,7 @@ export const Refri: React.FC<{s: number; T: D}> = ({s, T}) => {
 	const espuma: Floco[] = jato > 0 ? Array.from({length: 190}, (_, i) => { const v = modulo(rnd(i, 1) + s * 0.75), a = rnd(i, 2) * 6.283, q = i % 4 === 0; return q ? {p: [Math.cos(a) * (0.35 + v * 0.55), 3.9 - v * 3.4 * jato, 0.35 + Math.abs(Math.sin(a)) * 0.45] as V3, t: 0.3 + 0.2 * v, o: 0.8 * jato * L((1 - v) * 4)} : {p: [Math.cos(a) * v * v * 1.7, 3.95 + jato * 4.4 * (1 - Math.pow(1 - v, 2)) - v * v * 0.9, Math.sin(a) * v * 0.9] as V3, t: 0.28 + v * 1.0, o: 0.85 * jato * L((1 - v) * 2.5)}; }) : [];
 	return (
 		<group>
-			<Ceu centro={[0, 0, 0]} topo="#120a0c" meio="#44190f" base="#a8481f" neb={0.12} corNeb="#ff8a48" s={s} />
+			<Ceu centro={[0, 0, 0]} topo="#120a0c" meio="#2e120c" base="#5a2412" neb={0.12} corNeb="#ff8a48" s={s} />
 			<hemisphereLight args={['#ffd8b8', '#2a140c', 0.95]} /><directionalLight position={[-5, 7, 8]} intensity={1.7} color="#fff0dc" /><pointLight position={[2.8, 3.5, -1.5]} intensity={26} distance={9} color={GAS} /><pointLight position={[-2.6, 1.4, 2.4]} intensity={12} distance={7} color="#ff8a40" /><pointLight position={[0, 5, 2]} intensity={24 * jato} distance={8} color={GAS} />
 			<Brilho pos={[0, 2.6, -3.5]} tam={8.5} cor="#ff7a34" op={0.42} /><Brilho pos={[0, 4.6, -2]} tam={8 * jato} cor={GAS} op={0.45} />
 			<mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.32, 0]} material={mat('#5a2814', 0.08, 0.7)}><circleGeometry args={[40, 60]} /></mesh>

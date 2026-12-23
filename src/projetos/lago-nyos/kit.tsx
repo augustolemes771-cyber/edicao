@@ -63,7 +63,7 @@ export const Agua: React.FC<{pos: V3; r: V3; s: number; verm?: number; espuma?: 
 	const m = useShader(`${RUIDO} uniform float uT,uR,uE,uDia; varying vec3 vP; varying vec3 vW; void main(){ float r=length(vP.xy); if(r>1.) discard; vec3 q=vec3(vP.xy*7.,uT*.25); float f=fbm(q), o=fbm(q*vec3(1.,3.5,1.)+4.);
 	 vec3 a=mix(vec3(.012,.1,.115),vec3(.05,.3,.31),smoothstep(.45,.75,o)); a+=vec3(.55,1.,.92)*pow(o,7.)*3.2; a+=vec3(1.,.55,.25)*pow(max(1.-abs(vP.x+.1)*2.2,0.),2.)*smoothstep(.52,.72,o)*.5;
 	 float an=abs(fract(r*5.-uT*.35)-.5); a+=vec3(.2,.7,.65)*smoothstep(.03,.0,an)*.16*(1.-uE);
-	 vec3 v=mix(vec3(.34,.03,.012),vec3(.85,.13,.04),smoothstep(.35,.72,f)); v+=vec3(1.,.5,.3)*pow(o,6.)*1.5; float mk=smoothstep(.12,-.12,r+(f-.5)*.7-uR*1.45+.1); vec3 c=mix(a,v,mk); c+=vec3(1.,.35,.12)*exp(-pow((r+(f-.5)*.7-uR*1.45+.1)/.05,2.))*step(.01,uR)*step(uR,.99)*.5;
+	 vec3 v=mix(vec3(.2,.016,.01),vec3(.42,.045,.02),smoothstep(.3,.75,f)); v+=vec3(1.,.45,.32)*pow(o,7.)*2.2; float mk=smoothstep(.12,-.12,r+(f-.5)*.7-uR*1.45+.1); vec3 c=mix(a,v,mk); c+=vec3(1.,.35,.12)*exp(-pow((r+(f-.5)*.7-uR*1.45+.1)/.05,2.))*step(.01,uR)*step(uR,.99)*.5;
 	 float e=smoothstep(.1,-.25,r-uE*1.1+(f-.5)*.8)*step(.01,uE); c=mix(c,vec3(.6,.95,.9)*(.55+.6*f),e*.9); c*=1.+uDia*.5; c+=vec3(.3,.9,.85)*smoothstep(.965,1.,r)*.35; gl_FragColor=vec4(c,1.); }`, {uT: s, uR: verm, uE: espuma, uDia: dia});
 	return <mesh position={pos} rotation={[-Math.PI / 2, 0, 0]} scale={r} material={m}><circleGeometry args={[1, 72]} /></mesh>;
 };
@@ -107,7 +107,7 @@ export const flocosColuna = (s: number, k: number, h = 15, n = 150): Floco[] => 
 
 // ---------------------------------------------------------------- mata: tufos arredondados e palmeiras
 const gCopa = juntar([elip([0, 0.9, 0], [0.75, 0.6, 0.7]), elip([0.45, 0.65, 0.15], [0.5, 0.42, 0.5]), elip([-0.45, 0.7, -0.1], [0.52, 0.45, 0.5]), cil(0.07, 0.1, 0.6, [0, 0.25, 0], 6)]);
-export const Mata: React.FC<{l: V3[]; cor?: string; e?: number}> = ({l, cor = '#3d4a24', e = 1}) => {
+export const Mata: React.FC<{l: V3[]; cor?: string; e?: number}> = ({l, cor = '#566a30', e = 1}) => {
 	const im = useMemo(() => { const m = new THREE.InstancedMesh(gCopa, mat(cor, 0.05, 0.95), l.length); l.forEach((p, i) => { O3.position.set(...p); O3.rotation.set(0, i, 0); O3.scale.setScalar(e * (0.7 + rnd(i, 4) * 0.8)); O3.updateMatrix(); m.setMatrixAt(i, O3.matrix); }); m.frustumCulled = false; return m; }, [l, cor, e]);
 	return <primitive object={im} />;
 };
@@ -229,14 +229,14 @@ export const Corte: React.FC<{s: number; gas?: number; ferro?: number; magma?: n
 	 float topo(float x){ float a=abs(x); return a<${BOCA.toFixed(1)}?0.:1.7*exp(-pow((a-10.)/1.9,2.))+.5*clamp((a-${BOCA.toFixed(1)})/.5,0.,1.)+.12*sin(x*2.1); }
 	 void main(){ float x=vP.x,y=vP.y; if(y>topo(x)) discard; vec3 p=vec3(x,y,0.); float f=fbm(p*.8), g=fbm(p*3.4);
 	 float q=abs(x)/${BOCA.toFixed(1)}; float fundo=${FUNDO_LAGO.toFixed(1)}*(1.-pow(min(q,1.),3.2))+(f-.5)*.5*step(q,.97); float dl=y-fundo;
-	 float yy=y+(f-.5)*2.2+.12*x; float ca=fract(yy*.36); vec3 r=mix(vec3(.1,.042,.028),vec3(.21,.1,.055),smoothstep(.2,.8,.5+.5*sin(yy*1.7))); r*=.55+.9*g; float pd=smoothstep(.72,.8,no(p*2.2+5.)); r=mix(r,vec3(.3,.17,.1)*(.6+g),pd*.6); float w=fwidth(yy*.36); r+=vec3(1.,.42,.16)*(1.-min(abs(ca-.5)/(w*1.6),1.))*.38;
+	 float yy=y+(f-.5)*2.2+.12*x; float ca=fract(yy*.36); vec3 r=mix(vec3(.1,.042,.028),vec3(.21,.1,.055),smoothstep(.2,.8,.5+.5*sin(yy*1.7))); r*=.55+.9*g; vec2 cp=p.xy*vec2(1.1,1.5)+f*.6; vec2 ci=floor(cp); float hh=fract(sin(dot(ci,vec2(12.99,78.23)))*4375.5), h2=fract(hh*57.3), h3=fract(hh*311.7); float pd=smoothstep(.04,-.04,length((fract(cp)-.5-vec2(h2-.5,h3-.5)*.45)*vec2(1.,1.25))-.1-.16*h3)*step(.45,hh); r=mix(r,vec3(.3,.16,.095)*(.45+g),pd*.65); float w=fwidth(yy*.36); r+=vec3(1.,.42,.16)*(1.-min(abs(ca-.5)/(w*1.6),1.))*.38;
 	 // câmara de magma e conduto
-	 vec2 mc=(vec2(x-.6,y+21.5)+vec2(f-.5,g-.5)*1.1)/vec2(6.4,2.9); float md=length(mc); float fl=fbm(vec3(x*.7+uT*.12,y*1.1-uT*.18,uT*.1)); vec3 lava=mix(vec3(.75,.1,.02),vec3(1.7,.78,.2),smoothstep(.35,.68,fl)); r+=vec3(1.,.28,.06)*exp(-max(md-1.,0.)*2.6)*.75*uM; r=mix(r,lava*(.35+.9*uM),smoothstep(1.04,.96,md));
-	 float cx=.6*sin(y*.55)*smoothstep(-9.,-12.,y)+.3; float cw=.2+.1*sin(y*2.3)+.35*smoothstep(-17.,-19.5,y); float cd=abs(x-cx)-cw; if(y<fundo&&y>-20.){ float on=smoothstep(-20.,-20.+uM*13.,-0.+y)*0.+1.; float pul=.5+.5*sin(y*2.4-uT*6.); vec3 cc=mix(vec3(1.2,.45,.12),vec3(.4,1.25,1.1),smoothstep(-18.5,-13.,y))*(.45+.75*pul)*uM; r+=mix(vec3(1.,.4,.1),vec3(.3,1.,.9),smoothstep(-18.,-13.,y))*exp(-max(cd,0.)*3.5)*.4*uM*on; r=mix(r,cc,smoothstep(.05,-.05,cd)); }
+	 vec2 mc=(vec2(x-.6,y+21.5)+vec2(f-.5,g-.5)*1.1)/vec2(6.4,2.9); float md=length(mc); float fl=fbm(vec3(x*.7+uT*.12,y*1.1-uT*.18,uT*.1)); vec3 lava=mix(vec3(.42,.035,.008),vec3(1.25,.42,.07),smoothstep(.38,.7,fl)); r+=vec3(1.,.28,.06)*exp(-max(md-1.,0.)*3.4)*.38*uM; r=mix(r,lava*(.3+.6*uM),smoothstep(1.04,.96,md));
+	 float cx=.6*sin(y*.55)*smoothstep(-9.,-12.,y)+.3; float cw=.2+.1*sin(y*2.3)+.35*smoothstep(-17.,-19.5,y); float cd=abs(x-cx)-cw; if(y<fundo&&y>-20.){ float on=smoothstep(-20.,-20.+uM*13.,-0.+y)*0.+1.; float pul=.5+.5*sin(y*2.4-uT*6.); vec3 cc=mix(vec3(1.2,.45,.12),vec3(.4,1.25,1.1),smoothstep(-18.5,-13.,y))*(.3+.5*pul)*uM; r+=mix(vec3(1.,.4,.1),vec3(.3,1.,.9),smoothstep(-18.,-13.,y))*exp(-max(cd,0.)*3.5)*.4*uM*on; r=mix(r,cc,smoothstep(.05,-.05,cd)); }
 	 // água: rasa clara, funda escura e carregada de gás
 	 float pr=clamp(-y/9.2,0.,1.); vec3 a=mix(vec3(.05,.33,.34),vec3(.008,.06,.075),pow(pr,.7)); a+=vec3(.16,.5,.46)*pow(fbm(vec3(x*.5,y*2.6,uT*.15)),4.)*1.6*(1.-pr);
 	 float cam=smoothstep(-4.4,-6.2,y+(f-.5)*.9+uP*1.2); a+=vec3(.16,.62,.56)*cam*uG*(.35+.55*fbm(p*1.6+vec3(0.,0.,uT*.25))); float lc=abs(y+5.+(f-.5)*.9+uP*1.2+.08*sin(x*2.+uT)); a+=vec3(.5,1.,.92)*smoothstep(.09,.0,lc)*.75*uG;
-	 float pl=fbm(vec3(x*.75+.5*sin(y*.8+uT*.6),y*.42-uT*.8,uT*.2)); float fr=smoothstep(.12,-.12,(y+9.2)/9.2-uFe*1.25+(pl-.5)*.9); a=mix(a,mix(vec3(.3,.03,.015),vec3(1.05,.2,.06),smoothstep(.36,.68,pl)),fr*step(.005,uFe)*.95);
+	 float pl=fbm(vec3(x*.75+.5*sin(y*.8+uT*.6),y*.42-uT*.8,uT*.2)); float fr=smoothstep(.12,-.12,(y+9.2)/9.2-uFe*1.25+(pl-.5)*.9); a=mix(a,mix(vec3(.17,.014,.01),vec3(.5,.06,.025),smoothstep(.34,.72,pl)),fr*step(.005,uFe)*.95);
 	 a+=vec3(.55,1.,.92)*smoothstep(.12,.0,abs(y+.06))*.8;
 	 vec3 c=mix(r,a,smoothstep(-.03,.03,dl)*step(abs(x),${BOCA.toFixed(1)})); c+=vec3(1.,.55,.25)*smoothstep(.09,.0,abs(dl))*step(abs(x),${BOCA.toFixed(1)}-.05)*.7; c+=vec3(1.,.55,.25)*smoothstep(.1,.0,topo(x)-y)*step(${BOCA.toFixed(1)},abs(x))*.7; gl_FragColor=vec4(c,1.); }`, {uT: s, uG: gas, uFe: ferro, uM: magma, uP: desce}, {side: THREE.DoubleSide});
 	return (
@@ -259,7 +259,7 @@ export const modulo = modu;
 
 // ---------------------------------------------------------------- balsa com o tubo e o chafariz
 export const Tubo: React.FC<{y0: number; y1: number; r?: number; s: number; k?: number; liga?: number}> = ({y0, y1, r = 0.34, s, k = 1, liga = 1}) => {
-	const m = useShader(`${RUIDO} uniform float uT,uL; varying vec2 vU; varying vec3 vP; varying vec3 vN; varying vec3 vW; void main(){ float d=abs(dot(normalize(vN),normalize(cameraPosition-vW))); float n=fbm(vec3(vP.x*4.,vW.y*1.6-uT*5.,1.)); float o=smoothstep(.4,.0,abs(fract(vW.y*.42-uT*1.3)-.5)); vec3 c=vec3(.12,.6,.56)*(.3+.9*n)+vec3(.55,1.,.92)*pow(n,3.)*2.4+vec3(.4,.9,.8)*o*.4; c=mix(vec3(.02,.08,.09),c,uL); c+=vec3(.8,1.,.97)*pow(1.-d,2.5)*.8; gl_FragColor=vec4(c,1.); }`, {uT: s, uL: liga});
+	const m = useShader(`${RUIDO} uniform float uT,uL; varying vec2 vU; varying vec3 vP; varying vec3 vN; varying vec3 vW; void main(){ float d=abs(dot(normalize(vN),normalize(cameraPosition-vW))); float n=fbm(vec3(vP.x*4.,vW.y*1.6-uT*5.,1.)); float o=smoothstep(.4,.0,abs(fract(vW.y*.42-uT*1.3)-.5)); vec3 c=vec3(.05,.34,.34)*(.3+.9*n)+vec3(.4,.9,.82)*pow(n,3.)*1.1+vec3(.3,.8,.72)*o*.16; c=mix(vec3(.02,.08,.09),c,uL); c+=vec3(.7,1.,.95)*pow(1.-d,2.5)*.6; gl_FragColor=vec4(c,1.); }`, {uT: s, uL: liga});
 	const h = (y1 - y0) * k, aro = mat('#ffb27a', 0.3, 0.4);
 	return h > 0.02 ? <group><mesh position={[0, y1 - h / 2, 0]} material={m}><cylinderGeometry args={[r, r, h, 24, 1, true]} /></mesh>{Array.from({length: Math.floor(h / 1.5) + 1}).map((_, i) => <mesh key={i} position={[0, y1 - i * 1.5, 0]} rotation={[Math.PI / 2, 0, 0]} material={aro}><torusGeometry args={[r + 0.035, 0.055, 8, 28]} /></mesh>)}<mesh position={[0, y1 - h, 0]} material={aro}><cylinderGeometry args={[r + 0.05, r + 0.22, 0.4, 24, 1, true]} /></mesh></group> : null;
 };
@@ -273,10 +273,10 @@ export const Balsa: React.FC<{pos: V3; s: number; esc?: number}> = ({pos, s, esc
 	</group>
 );
 export const Chafariz: React.FC<{pos: V3; h: number; k: number; s: number; fog: string; esc?: number}> = ({pos, h, k, s, fog, esc = 1}) => {
-	const T = 1.9, f = (i: number) => { const v = modu(rnd(i, 1) + s / T * (0.92 + 0.16 * rnd(i, 4))), a = rnd(i, 2) * 6.283, e = (0.35 + rnd(i, 3) * 0.65), hh = h * k * (0.62 + 0.38 * rnd(i, 5)); return {v, x: Math.cos(a) * e * v * v * h * 0.3, z: Math.sin(a) * e * v * v * h * 0.2, y: hh * 4 * v * (1 - v)}; };
+	const T = 1.9, f = (i: number) => { const v = modu(rnd(i, 1) + s / T * (0.92 + 0.16 * rnd(i, 4))), a = rnd(i, 2) * 6.283, e = (0.35 + rnd(i, 3) * 0.65), hh = h * k * (0.62 + 0.38 * rnd(i, 5)); return {v, x: Math.cos(a) * e * v * v * h * 0.36, z: Math.sin(a) * e * v * v * h * 0.2, y: hh * 4 * v * (1 - v)}; };
 	return (
 		<group position={pos}>
-			<Nuvem max={170} s={s} fog={fog} dens={0} claro="#f2fffb" escuro="#3f8f8c" f={k > 0.01 ? Array.from({length: 170}, (_, i) => { const q = f(i); return {p: [q.x * 1.05, q.y, q.z] as V3, t: esc * (0.22 + 0.075 * h * q.v), o: 0.62 * k * (1 - q.v * 0.75)}; }) : []} />
+			<Nuvem max={170} s={s} fog={fog} dens={0} claro="#f2fffb" escuro="#86c9c4" f={k > 0.01 ? Array.from({length: 170}, (_, i) => { const q = f(i); return {p: [q.x * 1.05, q.y, q.z] as V3, t: esc * (0.3 + 0.085 * h * q.v), o: 0.95 * k * (1 - q.v * 0.75)}; }) : []} />
 			<Bolhas n={150} cor="#d6fff8" forca={1.25} f={(i) => { const q = f(i + 300); return [q.x * 1.35, q.y, q.z * 1.3 + 0.1, k * esc * (0.035 + 0.05 * rnd(i, 8))]; }} />
 			<Brilho pos={[0, h * 0.45 * k, -0.6]} tam={h * 1.2 * k} cor={GAS} op={0.3} />
 		</group>
@@ -289,13 +289,13 @@ const gGarrafa = perfil(PG, 48), gLiq = (y: number) => { const ps = PG.filter(([
 const gLiquido = gLiq(3.15), gTampa = juntar([new THREE.CylinderGeometry(0.33, 0.37, 0.2, 40), ...Array.from({length: 20}, (_, i) => new THREE.SphereGeometry(0.045, 8, 6).translate(Math.cos(i * 0.314) * 0.37, -0.08, Math.sin(i * 0.314) * 0.37))]);
 export const Garrafa: React.FC<{pos: V3; esc?: number; s: number; abre: number; treme?: number}> = ({pos, esc = 1, s, abre, treme = 0}) => {
 	const vid = useShader('uniform vec3 uC; varying vec3 vN; varying vec3 vW; void main(){ vec3 n=normalize(vN),v=normalize(cameraPosition-vW); float r=pow(1.-abs(dot(n,v)),1.8); float h=smoothstep(.06,.0,abs(n.x+.55))*.55+smoothstep(.03,.0,abs(n.x-.7))*.35; gl_FragColor=vec4(uC*(r*1.5)+vec3(1.)*h,clamp(r*.9+h,0.,1.)); }', {uC: '#a8fff0'}, {transparent: true, depthWrite: false, fog: false});
-	const liq = useShader(`${RUIDO} uniform float uT,uA; varying vec3 vP; varying vec3 vN; varying vec3 vW; void main(){ float d=abs(dot(normalize(vN),normalize(cameraPosition-vW))); float f=fbm(vec3(vP.xy*2.2,uT*.4)-vec3(0.,uT*(.3+uA*2.5),0.)); vec3 c=mix(vec3(.16,.04,.015),vec3(.62,.21,.06),d*.75+f*.35); c+=vec3(1.,.5,.2)*pow(1.-d,3.)*.5; c=mix(c,vec3(.75,.98,.9)*(.45+.7*f),uA*smoothstep(1.6,3.,vP.y+f*1.2)); gl_FragColor=vec4(c,1.); }`, {uT: s, uA: abre});
-	const rot = useMemo(() => tela('nyos-rotulo', 1024, 384, (c) => { c.fillStyle = '#0f4a4c'; c.fillRect(0, 0, 1024, 384); c.fillStyle = '#f7e6c4'; c.fillRect(0, 14, 1024, 12); c.fillRect(0, 358, 1024, 12); c.textAlign = 'center'; c.textBaseline = 'middle'; for (const x of [256, 768]) { c.fillStyle = '#ff8a48'; c.beginPath(); c.moveTo(x - 150, 160); c.lineTo(x - 60, 60); c.lineTo(x - 25, 92); c.lineTo(x + 25, 92); c.lineTo(x + 60, 60); c.lineTo(x + 150, 160); c.fill(); c.fillStyle = '#7ff5e4'; c.fillRect(x - 25, 92, 50, 12); c.fillStyle = '#fff'; c.font = '900 128px "Arial Black", Arial'; c.fillText('NYOS', x, 252); } }), []);
+	const liq = useShader(`${RUIDO} uniform float uT,uA; varying vec3 vP; varying vec3 vN; varying vec3 vW; void main(){ float d=abs(dot(normalize(vN),normalize(cameraPosition-vW))); float f=fbm(vec3(vP.xy*2.2,uT*.4)-vec3(0.,uT*(.3+uA*2.5),0.)); vec3 c=mix(vec3(.05,.01,.005),vec3(.3,.07,.018),d*.75+f*.35); c+=vec3(1.,.5,.2)*pow(1.-d,3.)*.5; c=mix(c,vec3(.75,.98,.9)*(.45+.7*f),uA*smoothstep(1.6,3.,vP.y+f*1.2)); gl_FragColor=vec4(c,1.); }`, {uT: s, uA: abre});
+	const rot = useMemo(() => tela('nyos-rotulo', 1024, 384, (c) => { c.fillStyle = '#0f4a4c'; c.fillRect(0, 0, 1024, 384); c.fillStyle = '#f7e6c4'; c.fillRect(0, 14, 1024, 12); c.fillRect(0, 358, 1024, 12); c.textAlign = 'center'; c.textBaseline = 'middle'; for (const x of [256, 768]) { c.fillStyle = '#ff8a48'; c.beginPath(); c.moveTo(x - 150, 160); c.lineTo(x - 60, 60); c.lineTo(x - 25, 92); c.lineTo(x + 25, 92); c.lineTo(x + 60, 60); c.lineTo(x + 150, 160); c.fill(); c.fillStyle = '#7ff5e4'; c.fillRect(x - 25, 92, 50, 12); c.fillStyle = '#fff'; c.font = '900 112px "Arial Black", Arial'; c.fillText('NYOS', x, 252); } }), []);
 	const b = eio(abre), tx = Math.sin(s * 47) * 0.025 * treme;
 	return (
 		<group position={[pos[0] + tx, pos[1], pos[2]]} scale={esc} rotation={[0, 0, Math.sin(s * 39) * 0.018 * treme]}>
 			<mesh geometry={gLiquido} material={liq} /><Bolhas n={90} forca={0.9} f={(i) => { const v = modu(rnd(i, 1) + s * (0.05 + 0.6 * abre) * (0.6 + rnd(i, 2))), a = rnd(i, 3) * 3.1416, y = 0.15 + v * 2.95, R = (y < 2 ? 0.6 : lerp(0.6, 0.22, (y - 2) / 1.1)); return [Math.cos(a) * R * 0.92, y, Math.sin(a) * R + 0.05, (0.022 + 0.03 * rnd(i, 4)) * (1 + v * 0.7) * L(v * 12) * L((1 - v) * 9)]; }} />
-			<mesh position={[0, 1.38, 0]} rotation={[0, Math.PI * 0.5, 0]}><cylinderGeometry args={[0.735, 0.735, 0.86, 48, 1, true]} /><meshStandardMaterial map={rot} emissiveMap={rot} emissive="#fff" emissiveIntensity={0.35} roughness={0.7} /></mesh>
+			<mesh position={[0, 1.6, 0]} rotation={[0, Math.PI * 0.5, 0]}><cylinderGeometry args={[0.735, 0.735, 0.8, 48, 1, true]} /><meshStandardMaterial map={rot} emissiveMap={rot} emissive="#fff" emissiveIntensity={0.35} roughness={0.7} /></mesh>
 			<mesh geometry={gGarrafa} material={vid} renderOrder={9} />
 			<mesh geometry={gTampa} position={[1.6 * b, 4.0 + 3.6 * b - 0.8 * b * b, 0.5 * b]} rotation={[b * 5, 0, -b * 7]} material={mat('#e2452a', 0.35, 0.35)} />
 		</group>
