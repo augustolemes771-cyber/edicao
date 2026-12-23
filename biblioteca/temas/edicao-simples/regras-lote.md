@@ -127,6 +127,7 @@ Checklist curto: brief + ficha → ads-literal → whisper-janela nas suspeitas 
 - (21/12) (21/12, lote 2112f) Gancho e corpo podem vir em 2 arquivos da mesma pasta ('X 1' e 'X 2'): a ficha casa cada um sozinho e o gancho pode cair num AD de outro produto; juntar num bruto só e entregar com os 2 originais (entrega.py fechar).
 - (21/12) 'Se não tiver o produto, B-roll sem tela dividida' = produto SEM FUNDO (PNG transparente) pequeno por cima da criadora, fora do rosto e da legenda (receita le-1612-ad01-sobrepor.py); nunca modo 'cheia': foto do produto não tampa a tela (lo-1712-4/5/6 reprovados 21/12).
 - (21/12) Recorte sem fundo de pote: olhar a base ampliada sobre magenta antes de sobrepor (abas brancas retas sob o NAC, ma-1812-ad01/04); o recorte aparado está em .painel/mcf/ref/nac-nacaoverde-sem-fundo.png.
+- (23/12) (lote 2312, ma-1912-ad04/05) Duplas de 1 arquivo: no config do duplas-lado, use q, r, idleR, idleQ e resto em múltiplos de 0,1 s. Fora disso o trim do ffmpeg e o mascara_rvm arredondam para quadros diferentes (1 quadro de atraso) e sobra uma borda clara no recorte que se mexe; erodir 3 px a máscara depois (guardar mascara-rvm.mp4). Se a criadora gravou a entrada e a saída de quem pergunta, use a gravada (q começa quando ela aparece, idleQ contínuo) em vez do saiEntra.
 
 ## Com clipe da ref (tela dividida / "coloca esse vídeo")
 - Tela dividida com clipe: `split` [{de, ate, video, inicio, loop, audio?}], só quando o roteiro pede ou a ref mostra (01/12).
