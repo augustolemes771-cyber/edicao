@@ -1,16 +1,26 @@
-import type {Edit} from '../../motor/plano';
+import {criarEdit, tempos} from '../../pecas/voce/motor';
 import transcricao from './transcricao.json';
 
-export const vocePix: Edit = {
-	pasta: 'projetos/voce-pix',
-	video: 'video.mp4',
-	formato: 'vertical',
-	verificarCurva: false,
-	regraCamera: false,
-	legenda: {estilo: 'palavra', enfase: []},
-	camera: (b) => [{tipo: 'foco', em: 0}],
+// "Você é um Pix" (@lobaoooauauau). Sons: um discreto por evento.
+const t = tempos(transcricao);
+export const vocePix = criarEdit({
+	projeto: 'voce-pix',
+	peca: 'vocePix',
 	transcricao,
-	// Notas faladas para a IA, no tempo original. Ex.: (o) => [[o.say('abre nota').inicio, o.say('fecha nota').fim]]
-	cortes: [],
-	cenas: (b) => [],
-};
+	enfase: ['Pix.', 'nascer:', 'dono', 'porta', 'chave?', 'DICT,', 'túnel.', 'embaralhado,', 'SPI,', 'Natal.', 'hora.', 'trezentos', 'milhões', 'Recorde:', 'chegou.', 'ceia', 'quem?', 'segue,'],
+	sons: [
+		[0.1, 'pro_pop', 0.6],
+		[t('apertou'), 'pro_tick', 0.7],
+		[t('Primeiro'), 'pro_digita', 0.35],
+		[t('a porta abre'), 'pro_whoosh_curto', 0.55],
+		[t('Quem responde'), 'pro_swipe', 0.55],
+		[t('Agora você'), 'pro_whoosh', 0.55],
+		[t('No fim'), 'pro_pouso', 0.5],
+		[t('Na hora'), 'carimbo', 0.45],
+		[t('E olha'), 'pro_whoosh', 0.5],
+		[t('Recorde'), 'pro_frase', 0.5],
+		[t('um celular'), 'pro_pulso', 0.55],
+		[t('E o recado'), 'pro_pop', 0.5],
+		[t('E segue'), 'pro_logo', 0.5],
+	],
+});
