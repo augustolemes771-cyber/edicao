@@ -267,7 +267,7 @@ export const Causa: React.FC<{s: number; T: D}> = ({s, T}) => {
 			</group>}
 			{/* fome, doença e medo */}
 			{s > T.um - 0.6 && s < T.ning + 0.5 && <group position={[TRIO, 0, 0]}>
-				<group position={[-7, 0, 0]} scale={q(T.um + 0.15) || 0.001}>
+				<group position={[-4.7, 0, 0]} scale={q(T.um + 0.15) || 0.001}>
 					<Chao r={2.1} c={COBRE} /><pointLight position={[0, 3, 2.4]} intensity={13} distance={7} color="#ffc090" /><Brilho pos={[0, 1.4, -2]} tam={6} cor="#a04a2c" op={0.45} />
 					<mesh position={[0, 0.45, 0]} material={mat('#7a4028', 0.08)}><cylinderGeometry args={[1.35, 1.35, 0.14, 30]} /></mesh><mesh position={[0, 0.2, 0]} material={mat('#5a2c20', 0.06)}><cylinderGeometry args={[0.22, 0.4, 0.45, 12]} /></mesh>
 					<group position={[0, 0.52, 0]} rotation={[0.42, s * 0.25, 0]}><mesh geometry={geoTigela} material={mat('#c88050', 0.1, 0.75, {side: THREE.DoubleSide})} /><mesh position={[0.02, 0.17, 0.1]} material={mat('#ffe0b0', 0.3)}><sphereGeometry args={[0.05, 8, 6]} /></mesh><group position={[0.55, 0.75, 0]} rotation={[0, 0, -0.95]}><mesh position={[0, 0.35, 0]} material={mat('#e0a870', 0.12)}><cylinderGeometry args={[0.035, 0.045, 1.3, 10]} /></mesh><mesh position={[0, -0.38, 0]} scale={[0.17, 0.23, 0.07]} material={mat('#e0a870', 0.12)}><sphereGeometry args={[1, 16, 12]} /></mesh></group></group>
@@ -282,7 +282,7 @@ export const Causa: React.FC<{s: number; T: D}> = ({s, T}) => {
 						<group position={[-0.55, 0.86, 0.02]} rotation={[0, 0, -0.35]}><group quaternion={DEITADO} scale={1.3}><Cabeca /><mesh position={[0, 0.3, 0.12]} rotation={[-0.6, 0, 0]} material={mat('#a8dcff', 0.3)}><boxGeometry args={[0.27, 0.12, 0.07]} /></mesh></group></group>
 					</group>
 				</group>
-				<group position={[7.5, 0, 0]} scale={q(T.medo - 0.15) || 0.001}>
+				<group position={[5.3, 0, 0]} scale={q(T.doente + 0.3) || 0.001}>
 					<Chao r={2.6} /><Brilho pos={[0, 4.6, -4.6]} tam={15} cor="#d01c30" op={0.75} />
 					<Santo pos={[0, 0, -3.2]} esc={lerp(1.2, 1.6, eio((s - T.medo) / 1.6))} m={mat('#1a060e', 0.05, 0.95)} aureola="#ff4a4a" f={1.7} />
 					<pointLight position={[0, 2.4, 3]} intensity={11} distance={6} color="#ffb8a0" />

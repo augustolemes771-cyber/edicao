@@ -47,12 +47,14 @@ const trechos = (T: D): Trecho3D[] => {
 			[T.a + 0.8, [CURA + 0.6, 2.2, 8.2], [CURA, 2.35, 0], 50],
 			[T.dmais, [CURA - 0.3, 2.3, 7.7], [CURA, 2.35, 0], 50],
 			[T.mont - 0.15, [CURA + 0.3, 2.4, 7.4], [CURA, 2.4, 0], 50],
-			[T.mont + 0.45, [1.6, 4.6, 12.4], [0, 2.6, -2], 50],
+			[T.mont - 0.02, [CURA, 2.8, 3.6], [CURA, 2.7, -0.5], 50],
+			[T.mont, [2.2, 5.2, 14.5], [0, 2.7, -2], 50],
 			[T.pagaram + 0.3, [0.9, 3.6, 8.2], [0, 2.7, -2], 50],
 			[T.musicos + 0.3, [-0.5, 3.1, 6.6], [0, 2.7, -2], 50],
 			[T.so + 0.1, [-0.7, 3.9, 9.4], [0, 2.4, -1.5], 50],
 			[T.ha - 0.25, [0.6, 6.6, 14.6], [0, 1.9, 0], 50],
-			[T.ha + 0.45, [LUTO - 0.9, 2.2, 7.2], [LUTO, 1.0, -0.5], 50],
+			[T.ha - 0.02, [0.3, 5.0, 9.5], [0, 2.4, -2], 50],
+			[T.ha, [LUTO - 1.2, 3.2, 9.5], [LUTO, 1.3, -0.5], 50],
 			[T.mortes + 0.4, [LUTO + 0.5, 1.6, 5.8], [LUTO, 0.9, -0.5], 50],
 			[T.ninguem + 0.3, [LUTO + 0.6, 2.2, 7.4], [LUTO, 1.7, -1.5], 50],
 			[T.entao - 0.3, [LUTO - 0.3, 2.4, 6.8], [LUTO, 2.0, -2], 50],
@@ -84,13 +86,13 @@ const trechos = (T: D): Trecho3D[] => {
 			[T.para + 0.55, [ONDA - 1.0, 4.2, 9.2], [ONDA, 1.4, 0], 50],
 			[T.histeria + 0.5, [ONDA + 0.6, 8.4, 14], [ONDA, 0.9, 0], 50],
 			[T.um - 0.1, [ONDA + 1.4, 9.8, 15.5], [ONDA, 0.7, 0], 50],
-			[T.fome - 0.1, [TRIO - 7.3, 2.5, 5.4], [TRIO - 7, 1.0, 0], 50],
-			[T.fome + 0.3, [TRIO - 6.7, 2.5, 5.2], [TRIO - 6.9, 1.0, 0], 50],
+			[T.fome - 0.1, [TRIO - 5.0, 2.5, 5.4], [TRIO - 4.7, 1.0, 0], 50],
+			[T.fome + 0.3, [TRIO - 4.4, 2.5, 5.2], [TRIO - 4.6, 1.0, 0], 50],
 			[T.doente + 0.12, [TRIO - 0.3, 2.6, 5.6], [TRIO, 1.0, 0], 50],
 			[T.doente + 0.5, [TRIO + 0.3, 2.6, 5.4], [TRIO + 0.1, 1.0, 0], 50],
-			[T.medo + 0.1, [TRIO + 7.2, 1.5, 8.6], [TRIO + 7.5, 2.9, -1], 50],
-			[T.sao, [TRIO + 7.9, 1.3, 9.0], [TRIO + 7.5, 3.4, -1], 52],
-			[T.ning - 0.25, [TRIO + 7.6, 1.6, 8.4], [TRIO + 7.6, 3.4, -1], 52],
+			[T.medo + 0.1, [TRIO + 5.0, 1.5, 8.6], [TRIO + 5.3, 2.9, -1], 50],
+			[T.sao, [TRIO + 5.7, 1.3, 9.0], [TRIO + 5.3, 3.4, -1], 52],
+			[T.ning - 0.25, [TRIO + 5.4, 1.6, 8.4], [TRIO + 5.4, 3.4, -1], 52],
 			[T.ning + 0.4, [FIOS - 0.8, 2.3, 8.4], [FIOS, 1.7, 0], 50],
 			[T.dan - 0.1, [FIOS + 0.5, 2.0, 7.4], [FIOS, 1.7, 0], 50],
 			[T.medo2 + 0.1, [FIOS + 0.2, 2.4, 15.6], [FIOS, 5.5, -3], 54],
@@ -106,8 +108,8 @@ const trechos = (T: D): Trecho3D[] => {
 	];
 	return tr.map(([de, o, d, bloom, ks], i) => ({de, fog: FOG[i], dens: [[de, d]], bloom, ks: ks.map(([t, p, a, f]) => ({t, p: [p[0] + o, p[1], p[2]], a: [a[0] + o, a[1], a[2]], f}))}));
 };
-// no mundo 3 a câmera entra na capela por um clarão: são dois trechos, para não varrer o espaço entre os cenários
-const separa = (tr: Trecho3D[], T: D): Trecho3D[] => tr.flatMap((x, i) => i !== 3 ? [x] : [{...x, ks: x.ks.filter((k) => k.t < T.la - 0.01)}, {...x, de: T.la, dens: [[T.la, 0.018]] as [number, number][], ks: x.ks.filter((k) => k.t >= T.la - 0.01)}]);
+// cenários longe um do outro dentro do mesmo mundo: a câmera troca pelo clarão de vitral, sem varrer o espaço entre eles
+const separa = (tr: Trecho3D[], T: D): Trecho3D[] => ([[T.mont, 0.014], [T.ha, 0.014], [T.la, 0.018]] as [number, number][]).reduce((l, [t, d]) => l.flatMap((x, i) => x.de < t && (l[i + 1]?.de ?? 1e9) > t ? [{...x, ks: x.ks.filter((k) => k.t < t - 0.01)}, {...x, de: t, dens: [[t, d]] as [number, number][], ks: x.ks.filter((k) => k.t >= t - 0.01)}] : [x]), tr);
 
 // ---------------------------------------------------------------- textos neon
 const brilhoTxt = (c: string) => `0 0 10px ${c}, 0 0 30px ${c}, 0 0 70px ${c}, 0 6px 26px rgba(20,2,8,.9)`;
@@ -237,7 +239,7 @@ export const danca1518: React.FC<{cena: CenaPeca}> = ({cena}) => {
 				<div style={{position: 'absolute', inset: 0, background: 'radial-gradient(ellipse at 50% 46%, transparent 55%, rgba(16,2,8,.55) 100%), linear-gradient(rgba(24,3,12,.6), transparent 34%)'}} />
 				{/* sombra atrás da legenda */}
 				{i < 5 && <div style={{position: 'absolute', left: 150, right: 150, top: 1270, height: 300, opacity: L((s - 0.1) / 0.4) * L((T.cta - s) / 0.3), background: 'radial-gradient(closest-side, rgba(24,2,10,.66) 0%, rgba(24,2,10,.52) 30%, rgba(24,2,10,.2) 65%, transparent 100%)'}} />}
-				{([[T.est, '#c83a44'], [T.a, '#d86a40'], [T.entao, '#a01c34'], [T.la, '#ff9a6a'], [T.foi, '#3a7cc8'], [T.cta, '#e03040']] as [number, string][]).map(([t, c], j) => <Passagem key={j} s={s} t={t} c={c} sd={j * 10} />)}
+				{([[T.est, '#c83a44'], [T.a, '#d86a40'], [T.mont, '#e08a48'], [T.ha, '#8a1428'], [T.entao, '#a01c34'], [T.la, '#ff9a6a'], [T.foi, '#3a7cc8'], [T.cta, '#e03040']] as [number, string][]).map(([t, c], j) => <Passagem key={j} s={s} t={t} c={c} sd={j * 10} />)}
 				<Textos s={s} T={T} />
 			</div>
 		</div>
@@ -258,7 +260,7 @@ export const cenasDanca = (b: Busca): Cena[] => {
 	const sons: [number, Som, number][] = [
 		[0, 'impacto', 0.5], [T.nao, 'pro_whoosh_curto', 0.45], [T.semanas, 'subida', 0.4], [T.centenas, 'pro_pouso', 0.5], [T.final, 'pro_swipe', 0.4], [T.causado, 'coracao', 0.45],
 		[T.est - 0.4, 'pro_whoosh', 0.5], [T.julho + 0.2, 'pro_pouso', 0.45], [T.frau, 'pro_whoosh_curto', 0.4], [T.sem, 'apagao', 0.45], [T.cair, 'pro_pouso', 0.65], [T.outro - 0.1, 'subida', 0.35], [T.recomeca, 'pro_swipe', 0.4], [T.poucos + 0.2, 'pro_pop', 0.4], [T.trinta, 'pro_pop', 0.35], [T.mes, 'subida', 0.45], [T.quatro, 'impacto', 0.45],
-		[T.a - 0.4, 'pro_whoosh', 0.5], [T.dmais, 'carimbo', 0.5], [T.mont, 'pro_pouso', 0.55], [T.mont + 0.45, 'pro_pouso', 0.4], [T.musicos, 'pro_pop', 0.4], [T.so, 'boom', 0.45], [T.ha - 0.1, 'pro_whoosh_curto', 0.4], [T.mortes, 'coracao', 0.55], [T.ninguem + 0.1, 'vento', 0.55],
+		[T.a - 0.4, 'pro_whoosh', 0.5], [T.dmais, 'carimbo', 0.5], [T.mont - 0.3, 'pro_whoosh_curto', 0.4], [T.mont + 0.15, 'pro_pouso', 0.55], [T.mont + 0.45, 'pro_pouso', 0.4], [T.musicos, 'pro_pop', 0.4], [T.so, 'boom', 0.45], [T.ha - 0.1, 'pro_whoosh_curto', 0.4], [T.mortes, 'coracao', 0.55], [T.ninguem + 0.1, 'vento', 0.55],
 		[T.entao - 0.4, 'pro_whoosh', 0.5], [T.proib + 0.05, 'carimbo', 0.6], [T.lev, 'pro_swipe', 0.4], [T.sant, 'pro_frase', 0.35], [T.la - 0.35, 'pro_whoosh', 0.45], [T.sapatos, 'pro_pouso', 0.45], [T.aos, 'pro_swipe', 0.35], [T.surto, 'apagao', 0.4],
 		[T.foi - 0.4, 'pro_whoosh', 0.5], [T.fungo, 'pro_pulso', 0.45], [T.hist, 'pro_whoosh_curto', 0.35], [T.rej + 0.05, 'carimbo', 0.6], [T.para, 'pro_whoosh_curto', 0.45], [T.histeria, 'subida', 0.45], [T.fome, 'pro_pouso', 0.45], [T.doente, 'pro_pouso', 0.45], [T.medo, 'coracao', 0.6], [T.ning - 0.1, 'pro_whoosh_curto', 0.4], [T.dan, 'subida', 0.35], [T.medo2, 'boom', 0.55],
 		[T.cta - 0.35, 'pro_whoosh', 0.45], [T.handle, 'pro_pop', 0.45], [T.porque, 'subida', 0.3],
