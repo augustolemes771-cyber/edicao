@@ -1,7 +1,16 @@
 {
  "_roteiro": "Fernanda: 18/12 AD 03 - NAC Always Fit (não mostra o produto: B-roll do pote sem fundo, pequeno, por cima, sem tela dividida); piii em 'inchaço', 'gordura', 'inflamado' e 'desinflamou'; legenda vermelho (ref 1789378895428 = padrão); seta do CTA até o fim; sem headline; sem música",
  "_copy": "Tomem cuidado com essa bactéria que quase 80% da população brasileira tem, e é a H. pylori. Fica comigo que eu vou te mostrar os sintomas dela e confere para ver se está tudo certo com você. Essa bactéria causa aquela disposição que some do nada, aquele inchaço que não sai, o intestino travado, e aquela sensação de cansaço mesmo depois de dormir a noite toda. Quando ela avança, ela atrapalha até a digestão, o fígado começa a trabalhar mal, a gordura abdominal fica mais resistente, e a imunidade vai lá pra baixo, porque um corpo inflamado fica vulnerável a qualquer coisa. E se você percebeu que tem alguns desses sintomas que eu acabei de citar, é esse daqui que você tá precisando: o NAC da Always Fit. Não é remédio, é um suplemento natural. E como você vai encontrar o original? Procura o NAC da Always Fit direto aqui no link abaixo. Depois que eu passei a tomar esse daqui, o meu corpo desinflamou, melhorou muito a minha disposição, o meu sono, até mesmo a minha respiração. O NAC faz o seu corpo produzir glutationa, que é o melhor antioxidante que a gente tem, e é famoso por limpar o sistema respiratório. Aquele catarro, aquela sinusite, aquela bronquite, aquela respiração pesada? Vai embora. A fórmula ainda tem selênio, que, segundo a Anvisa, ajuda a proteger as células contra os radicais livres e apoia a manutenção do sistema imune. E nesse link aqui embaixo, o preço tá excelente. Uma cápsula ao dia, depois da refeição principal, já dão esse efeito mais duradouro, você vai se sentir bem melhor mesmo. Aproveita porque é oferta relâmpago que pode acabar a qualquer momento.",
- "_avisos": [],
+ "_avisos": [
+  "Transcrição encaixada palavra a palavra por alinhamento forçado MMS_FA (Whisper do bruto adiantado ~0,3 s, até ~1 s); original em transcricao-orig.json, nenhuma palavra da criadora apagada.",
+  "Nenhuma tomada errada: REPETIÇÃO SUSPEITA do ads-literal = as duas menções do NAC e 'desses sintomas'/'esse daqui' da própria copy.",
+  "Produto não aparece em nenhum quadro (folha a cada 3 s): B-roll = PNG sem fundo pequeno sobreposto DEPOIS do render (out/fe-1812-render.sh + out/fe-1812-sobrepor.py); remontar exige refazer a sobreposição.",
+  "Bipes medidos pela energia (blocos de 20 ms) e legenda censurada com @: a reprova/aviso transcricao-editada é a falsa conhecida (14/12).",
+  "Seta no CTA final ('E nesse link aqui'), por isso o aviso seta-atraso em relação ao 'link' do meio do vídeo.",
+  "frase-repetida 'o NAC da Always Fit' 2x = está 2x na copy.",
+  "Pote no canto de cima à DIREITA: do lado esquerdo cobria a testa.",
+  "Foto do pote: loja oficial alwaysfit.com.br (nac-alwaysfit-sem-fundo.png)."
+ ],
  "_pendenciasUsuario": [],
  "headline": null,
  "legenda": "meio",
