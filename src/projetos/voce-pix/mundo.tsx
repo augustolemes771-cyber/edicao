@@ -186,8 +186,8 @@ const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => {
 					<Caixa t={[0.22, 3.4, 0.2]} c="#8b93a3" />
 				</group>
 				{/* dois bancos pequenos e o valor passando de um para o outro */}
-				<Banco p={[-1.9, -7, 1.8]} cor="#e5484d" larg={1.4} />
-				<Banco p={[1.9, -7, 1.8]} cor="#3f7fe0" larg={1.4} />
+				<group position={[-1.9, -6.6, 0.4]} scale={0.45}><Banco p={[0, 0, 0]} cor="#e5484d" larg={2.4} /></group>
+				<group position={[1.9, -6.6, 0.4]} scale={0.45}><Banco p={[0, 0, 0]} cor="#3f7fe0" larg={2.4} /></group>
 				{s > T.tira - 0.2 && s < T.olha
 					? [0, 1, 2].map((i) => {
 							const u = lim01(transfer * 1.3 - i * 0.15);
@@ -270,8 +270,8 @@ const mundo: Mundo = {
 		[T.olha - 0.2, [60, -4.5, 0]],
 		[T.olha + 1.4, [71, 3, 0.5]],
 		[T.recorde + 2.5, [80, 3.4, 0.5]],
-		[T.chegou, [90, 3.6, 0]],
-		[T.fim, [90.3, 3.6, 0]],
+		[T.chegou, [92.2, 2.2, 0.6]],
+		[T.fim, [92.4, 2.2, 0.6]],
 	],
 	humor: [
 		[0, 'feliz'],
@@ -333,7 +333,7 @@ const mundo: Mundo = {
 		{texto: 'CHAVE: DE QUEM É?', de: T.duvida + 0.8, ate: T.dict + 0.4, ponto: 'voce', cor: '#8d5bd6'},
 		{texto: 'CATÁLOGO DE CHAVES', de: T.dict + 1, ate: T.mergulha, ponto: [26, 7, -1], cor: '#ff9b33'},
 		{texto: 'CRIPTOGRAFADO', de: T.embaralhado, ate: T.spi, ponto: [41, -0.6, 1.6], cor: '#ffcf3a'},
-		{texto: 'BANCO CENTRAL', de: T.spi + 2, ate: T.tira, ponto: [52, 5.4, -3], cor: '#2f4f86'},
+		{texto: 'BANCO CENTRAL', de: T.spi + 2, ate: T.tira, ponto: [52, 0.6, -2], cor: '#2f4f86'},
 		{texto: 'BANCO A → BANCO B', de: T.tira + 0.4, ate: T.olha, ponto: [52, -0.9, 2], cor: '#e5484d'},
 		{texto: '18 DE DEZEMBRO', de: T.dezoito, ate: T.passaram + 0.6, ponto: [77, 6, -2], cor: '#2f8fe0'},
 		{texto: '331,3 MILHÕES EM 1 DIA', de: T.passaram + 0.8, ate: T.recorde, ponto: [80, 6.6, -2], cor: '#ffcf3a'},
