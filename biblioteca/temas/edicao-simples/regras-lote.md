@@ -90,6 +90,7 @@ Checklist curto: brief + ficha → ads-literal → whisper-janela nas suspeitas 
 - (18/12) Risadas/onomatopeia gravadas ('Ahn ahn') da copy: o montar-ads as toma por regravação e corta (usar semRegravacao ou manter); o Whisper do portão não as ouve e dá legenda-sincronia falsa; falso começo audível ('Tem que') que o Whisper não transcreveu: inserir a palavra com _inserida e cortar (li-0712-05/06, 18/12).
 - (18/12) Gancho/CTA com legenda a ~1440 px: grupos de até ~11-12 caracteres ficam fora da seta (Anton 66); 'RELÂMPAGO QUE PODE' (18) cobria o 'RE'. O portão não pega seta cobrindo legenda: ler o CTA a 4 fps (lo-1712-3/4). Dois vídeos do mesmo dia com a MESMA copy em seções diferentes do roteiro (AD 01 x AD 04 NAC Nação Verde): desempatar pela roupa/cenário da coluna da criadora e conferir que os irmãos ficaram em seções diferentes.
 - (21/12) (21/12, lote 2112) Vanessa 17/12 e 19/12: o bloco de roteiro que ela gravou às vezes só está no doc comum (rot/fe.md, le.md), não no v.md dela, e a ficha casa a seção errada com casamento baixo: procurar a copy falada em todos os rot/*.md.
+- (23/12) Fala no começo que não está na _copy não é improviso até procurar o gancho em todos os rot/*.md: casamento alto não garante a seção, e os Complexo B quase iguais mudam no gancho e na cor da legenda (la-1612-ad02, 23/12)
 
 ## Formatos especiais (cada bullet entra no brief-<p>.md só quando o formato é detectado; copie a solução, não reinvente)
 - **2 personagens em TELA CHEIA, takes alternados** (CORREÇÃO DO USUÁRIO 01/12, Fernanda 23/11 AD 04, ref ssstik.io_1795524574041)
