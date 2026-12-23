@@ -55,7 +55,7 @@ const PRACA = 8.6;
 const CID: Casa[] = [[11.4, 24, 1.9], [14.6, 30, 2.0], [17.4, 34, 2.1]].flatMap(([r, n, w], f) => Array.from({length: n}, (_, i) => {
 	const a = ((i + f * 0.5) / n) * Math.PI * 2, x = Math.cos(a) * r, z = Math.sin(a) * r;
 	return {x, z, rot: Math.atan2(-x, -z), w, h: 2.6 + rnd(i, f + 2) * 1.5, d: 2, sd: i * 3 + f * 40};
-}).filter((c) => !(Math.abs(c.x) < 4.9 && c.z < -7)));
+}).filter((c) => !(Math.abs(c.x) < 4.9 && c.z < -7) && !(Math.abs(c.x) < 3 + c.z * 0.3 && c.z > 6)));
 const MULT1: Lugar[] = Array.from({length: 400}, (_, i) => { const r = 1.25 + Math.sqrt(i / 400) * (PRACA - 1.6), a = i * 2.39996; return {p: [Math.cos(a) * r, 0, Math.sin(a) * r] as V3, rot: (rnd(i, 3) - 0.5) * 2.4}; });
 const geoPenhasco = (() => { const g = new THREE.CylinderGeometry(19.6, 6, 11, 64, 8).translate(0, -5.55, 0), p = g.attributes.position; for (let i = 0; i < p.count; i++) { const y = p.getY(i), a = Math.atan2(p.getZ(i), p.getX(i)), q = L(-y / 10); if (y < -0.1) { const e = 1 + q * 0.16 * Math.sin(a * 7 + y) + q * 0.1 * Math.sin(a * 17 + y * 2); p.setX(i, p.getX(i) * e); p.setZ(i, p.getZ(i) * e); } } g.computeVertexNormals(); return g; })();
 export const Cidade: React.FC<{s: number; T: D}> = ({s, T}) => {

@@ -244,7 +244,7 @@ export const Calcada: React.FC<{raio: number; pos?: V3; passo?: number; escuro?:
 	}, [raio, passo, escuro]);
 	return <mesh geometry={g} material={m} position={pos} />;
 };
-const REBOCO = ['#b88a74', '#a87068', '#c09a80', '#98686a', '#b07a5c', '#8a6a74'], TELHA = ['#6a2028', '#7a2c28', '#5a1c2a'];
+const REBOCO = ['#b88a74', '#a87068', '#c09a80', '#98686a', '#b07a5c', '#8a6a74'], TELHA = ['#a03c40', '#b04c40', '#8c3444'];
 export type Casa = {x: number; z: number; rot: number; w: number; h: number; d: number; sd: number; y?: number};
 export const geoCasas = (l: Casa[], fino = true) => {
 	const S: THREE.BufferGeometry[] = [], J: THREE.BufferGeometry[] = [];
