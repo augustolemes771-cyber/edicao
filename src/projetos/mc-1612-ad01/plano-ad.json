@@ -233,7 +233,9 @@
   "Grafia: 'betilcobalamina' -> 'metilcobalamina' (copy). 'perig@sa' = palavra com piii.",
   "Selo BIGVU coberto (x925 y1785 155x135) na sobreposição.",
   "Piii: mudosBruto 5,67-6,27 medido pela energia (oclusão do /p/ 5,66-5,72; 'sa' final acaba em 6,24). O teste com volume 8 deu -8,5 dB; baixado para 1,4 (perto do nível da fala, -19/-20 dB).",
-  "Esperado no portão, ALARME FALSO: legenda-sobra 'PERIG@SA' (palavra bipada a pedido do roteiro) e frase-repetida 'eu vou te explicar' (duas frases da copy: '...o que você precisa saber' e '...o porquê')."
+  "Esperado no portão, ALARME FALSO: legenda-sobra 'PERIG@SA' (palavra bipada a pedido do roteiro) e frase-repetida 'eu vou te explicar' (duas frases da copy: '...o que você precisa saber' e '...o porquê').",
+  "Portão legenda-sincronia 44,1-47,4 e 80,8-82,5 s = Whisper do final adiantado, não a legenda. Energia no bruto: 'ele' 52,36 (legenda 52,36), /s/ de 'começa' 52,88-53,00, 'na' 53,44 (53,48), /f/ de 'forma' 53,64 (53,74); 'agora' 94,90 (94,94), /p/ de 'parte' 95,82-95,86 (95,86), /ch/ de 'parte' 96,14, 'mais' 96,22 (96,26).",
+  "Medido no final: bipe -15,9 dB RMS, fala -16,4 a -18,7 dB."
  ],
  "_pendenciasUsuario": []
 }
