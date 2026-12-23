@@ -164,6 +164,8 @@ export const Hospital: React.FC<{s: number; sc: number; T: D; mostra?: number}> 
 			{/* parede em volta do vidro do corredor */}
 			<mesh position={[2.4, 4.5, -3.7]} material={mat('#1a1036', 0.2)}><boxGeometry args={[20, 13, 0.2]} /></mesh><mesh position={[33.6, 4.5, -3.7]} material={mat('#1a1036', 0.2)}><boxGeometry args={[20, 13, 0.2]} /></mesh>
 			<mesh position={[18, 1.65, -3.7]} material={mat('#1a1036', 0.2)}><boxGeometry args={[11.3, 3.7, 0.2]} /></mesh><mesh position={[18, 9.8, -3.7]} material={mat('#1a1036', 0.2)}><boxGeometry args={[11.3, 6.8, 0.2]} /></mesh>
+			{/* luzes na parede entre o painel e a turma, para a panorâmica não passar no vazio */}
+			{[4.2, 5.7, 7.2, 8.7, 10.2].map((x, i) => <mesh key={x} position={[x, 3.6, -3.55]} material={luzMat(i % 2 ? ROSA : ULTRA, 0.9)}><boxGeometry args={[0.07, 5.2 - (i % 2) * 1.4, 0.05]} /></mesh>)}
 			{painel && (s < T.oit + 1 || s > T.emaior - 0.4) && <group>
 				<mesh position={[0, 3.3, -0.12]} material={mat('#2d1f55', 0.15, 0.5)}><boxGeometry args={[5.5, 5.5, 0.3]} /></mesh>{[[0, 2.62, 5.3, 0.05], [0, -2.62, 5.3, 0.05], [2.62, 0, 0.05, 5.3], [-2.62, 0, 0.05, 5.3]].map(([x, y, w, h], i) => <mesh key={i} position={[x, 3.3 + y, 0.08]} material={luzMat(ULTRA, 1.4)}><boxGeometry args={[w, h, 0.04]} /></mesh>)}
 				<Tomografia s={s} />
