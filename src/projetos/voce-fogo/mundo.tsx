@@ -180,6 +180,13 @@ const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => {
 			<Estouro k={8} centro={[0, 24, -3]} raio={5} n={60} cor={VERDE} s={s} de={T.qual} ate={T.fim + 1} q={q} />
 			<Estouro k={9} centro={[13, 27, -5]} raio={4.5} n={60} cor={AMAR} s={s} de={T.qual + 0.7} ate={T.fim + 1} q={q} />
 			<Estouro k={10} centro={[20, 20, -6]} raio={4} n={50} cor={VERM} s={s} de={T.segue - 0.5} ate={T.fim + 1} q={q} />
+			{/* as últimas brasas, quando você já não existe */}
+			{s > T.estrondo && s < T.qual + 1
+				? Array.from({length: 70}).map((_, i) => {
+						const u = s - T.estrondo;
+						return <Esf key={i} p={[ALTO[0] + (rnd(i, 1) - 0.5) * 12, ALTO[1] + 6 - rnd(i, 2) * 9 - u * (0.6 + rnd(i, 3)), (rnd(i, 4) - 0.5) * 4]} raio={0.14 * (1 - rampa(s, T.existe, T.qual + 1) * 0.75) * ((Math.floor(q / 4) + i) % 5 ? 1 : 0.4)} c={i % 3 ? '#ffb52e' : '#fff3b0'} brilho={1.2} />;
+					})
+				: null}
 			{/* a onda do som descendo devagar até a praia */}
 			{onda > 0 && onda < 1
 				? [0, 1, 2].map((i) => {
