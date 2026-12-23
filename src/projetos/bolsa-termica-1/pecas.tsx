@@ -127,7 +127,7 @@ const Video2: React.FC = () => {
 	const aberta = k(t, casa - 0.4, casa + 0.1) * (1 - k(t, fechou, fechou + 0.45));
 	const aberta2 = k(t, abrir, abrir + 0.5) * (1 - k(t, naoso - 0.4, naoso));
 	// A bolsa sai de cena andando até a praia.
-	const anda = k(t, fechou + 0.8, praia);
+	const anda = k(t, fechou + 0.9, praia + 0.35);
 	const sobe = (em: number) => -110 * Math.sin(Math.PI * k(t, em, em + 0.55));
 	const locais = [
 		{em: passeio, nome: 'Passeio', cor: '#4b8df0'},
