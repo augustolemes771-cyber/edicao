@@ -1984,12 +1984,21 @@
   "_alinhado": 1.0
  },
  {
-  "text": " diferença.",
+  "text": " diferença",
   "startMs": 95458,
   "endMs": 96199,
   "timestampMs": null,
   "confidence": 0.9994,
   "_alinhado": 0.89
+ },
+ {
+  "text": " nenhuma.",
+  "startMs": 96640,
+  "endMs": 97400,
+  "timestampMs": null,
+  "confidence": 0.9994,
+  "_alinhado": 0.89,
+  "_inserida": true
  },
  {
   "text": " Só",
