@@ -8,7 +8,8 @@
   "Whisper do bruto adiantado ~0,4 s no vídeo inteiro: tempos encaixados por alinhamento forçado MMS_FA (out/la-1712-ad06-alinhar.py); original em transcricao-orig.json.",
   "Pote com rótulo invertido: a câmera frontal gravou espelhado; mantido como gravado.",
   "semGrafia: a legenda segue a fala ('chamou muita atenção').",
-  "piii medido pela energia; palavra bipada sai com @ na legenda (alarme falso conhecido transcricao-editada)."
+  "piii medido pela energia; palavra bipada sai com @ na legenda (alarme falso conhecido transcricao-editada).",
+  "manter: pontos em que o corte de pausa comia /s/, /f/ inicial ou fim de palavra (medido por out/fe-1812-bordas2.py), e os trechos bipados."
  ],
  "_produtoFisico": true,
  "_musica": "Espresso - Sabrina Carpenter",
@@ -25,7 +26,60 @@
    89.19
   ]
  ],
- "manter": [],
+ "manter": [
+  [
+   1.8,
+   1.88
+  ],
+  [
+   2.36,
+   2.54
+  ],
+  [
+   7.58,
+   8.27
+  ],
+  [
+   14.05,
+   14.2
+  ],
+  [
+   32.51,
+   32.62
+  ],
+  [
+   43.66,
+   43.74
+  ],
+  [
+   75.1,
+   75.21
+  ],
+  [
+   75.6,
+   75.8
+  ],
+  [
+   94.36,
+   94.44
+  ],
+  [
+   108.14,
+   108.25
+  ],
+  [
+   158.76,
+   158.88
+  ],
+  [
+   162.03,
+   162.17
+  ],
+  [
+   162.53,
+   162.6
+  ]
+ ],
  "mudosBruto": [
   [
    7.63,
