@@ -1,0 +1,78 @@
+{
+ "_roteiro": "Mariana: 19/12 AD 02 - Complexo B - Revita Beauty (NÃO mostra o produto em nenhuma parte -> B-roll do pote SEM FUNDO, pequeno, por cima, no lado vazio do quadro (esquerda)); conversa amiga (blusa de oncinha) x especialista (camisa branca e óculos) em TELA CHEIA, takes alternados na ordem da copy (o roteiro diz 'pode ocupar a tela toda'); piii em 'perigoso' (legenda PERIG@SO); legenda vermelho padrão; seta do CTA até o fim; sem headline; sem música",
+ "_copy": "Amiga, hoje é meu quarto dia tomando vitamina B12 e eu fiquei com algumas dúvidas, me falaram que era perigoso. É verdade?Você pode me explicar o que eu preciso saber? Bom, muita gente toma B12 e depois fala que não vê efeito nenhum, e eu vou te explicar o porquê de uma forma bem direta. Como especialista, eu vejo que o problema não é tomar. A pessoa até vai de boa intenção, mas o problema é a absorção. Nossa, então não adianta só tomar? \u000bPior que não. A B12, a gente sabe, é essencial pra proteger os nossos nervos. Ela ajuda na memória, na disposição e na saúde do nosso cérebro. Mas tem que estar na dosagem correta. Caso isso não aconteça, não adianta nada O erro começa na forma da vitamina. \u000bComo assim, na forma? Essas versões mais baratas normalmente estão na forma de cianocobalamina. Isso significa que o nosso corpo ainda precisa converter essa vitamina pra forma ativa.\u000b E presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. A B12 não trabalha sozinha. Ela depende de duas amigas, a B6 e a B9, pra funcionar de verdade no nosso corpo. \u000bEntão é por isso que tem gente que toma, toma, toma e não sente diferença nenhuma? \u000bExatamente por isso. \u000bMas aí eu preciso comprar tudo separado? Isso deve sair caríssimo. \u000bNão precisa. Em vez de sair comprando tudo separado e virar um porta-comprimidos ambulante, tomando várias cápsulas ao dia, eu indico o Complexo B Revita Beauty.\u000bEle é um complexo B já completo.Tem a B12 na forma de metilcobalamina, a B9 na forma de metilfolato e a B6 junto. E ainda vem com as 8 vitaminas do complexo B numa cápsula só. \u000bOu seja, eu não preciso montar a fórmula sozinha? \u000bNão precisa. Já vem tudo junto, e as duas principais, a B12 e a B9, já vêm na forma ativa.\u000bOutra coisa que eu gosto na Revita Beauty é que a fórmula é bem estruturada e não contém glúten, diferente de muito produto genérico que a gente encontra por aí. É só clicar no link a abaixo e pegar o seu frasco, mas corre antes que acabe o estoque",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "split": [],
+ "fotos": [],
+ "produto": [],
+ "semRegravacao": true,
+ "cortar": [
+  [
+   109.55,
+   120.42
+  ],
+  [
+   126.1,
+   134.97
+  ]
+ ],
+ "manter": [],
+ "mudosBruto": [
+  [
+   5.43,
+   6.13
+  ]
+ ],
+ "seta": 176.2,
+ "sons": [
+  {
+   "de": 5.43,
+   "arquivo": "public/projetos/ma-1912-ad02/piii-longo.wav",
+   "dur": 0.7,
+   "volume": 1.0
+  }
+ ],
+ "_produtoSobreposto": [
+  {
+   "de": 120.45,
+   "ate": 137.2,
+   "img": "public/projetos/ma-1912-ad02/revita-pote.png",
+   "xyw": [
+    80,
+    330,
+    300
+   ]
+  },
+  {
+   "de": 176.2,
+   "ate": "fim",
+   "img": "public/projetos/ma-1912-ad02/revita-pote.png",
+   "xyw": [
+    80,
+    330,
+    300
+   ]
+  }
+ ],
+ "_avisos": [
+  "Ela gravou primeiro todas as falas da amiga (1-43 s) e depois as da especialista: bruto reordenado na conversa da copy (out/ma-1912-ad02-reordenar.py, mapa em out/ma-1912-ad02-mapa.json; antes em public/projetos/ma-1912-ad02/bruto-ordem-gravada.mov, original do Drive em bruto-original.mov).",
+  "Tomada errada 1 (bruto na ordem gravada 142,45-153,28): '...Eu indico o' (para) + 'Não, não precisa. Ao invés de sair por aí comprando tudo separado e virar um porta comprimidos ambulante' (recomeço). Fica a 1ª passagem até 'várias cápsulas ao dia' (só ela tem essa frase da copy) e a última de 'Eu indico o complexo B da Revita Beauty'.",
+  "Tomada errada 2 (159,0-167,8): 'Ele é um complexo B completo. Tem a B9 na forma metilcobalamina. Não, errei.' cortada; fica a última.",
+  "Tempos por alinhamento forçado MMS_FA (out/ma-1912-ad01-alinhar.py) e energia (out/ma-1912-ad02-aplicar.py). Palavras que o Whisper repetiu e não existem no áudio, fora da legenda: 'Ela ajuda na memória' (2ª vez) e 'A B12' antes de 'ela precisa de duas amigas'; 'direito' (114,1 s) existe no áudio e o Whisper não escreveu.",
+  "Outras REPETIÇÕES do ads-literal ('toma, toma, toma', 'o problema', 'na forma') = texto da copy, mantidas."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "copy-nao-gravada",
+   "pediu": "'Mas tem que estar na dosagem correta', 'Já vem tudo junto' e 'mas corre'",
+   "temos": "não foram faladas em nenhum trecho do bruto",
+   "fez": "vídeo segue sem essas frases; o sentido fica completo",
+   "pergunta": "Entregar assim? [Sim] [Pedir regravação]",
+   "bloqueia": false
+  }
+ ]
+}
