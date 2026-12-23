@@ -98,6 +98,11 @@ import {lo1912X} from './lo-1912-x/edit';
 import {bolsaTermica1} from './bolsa-termica-1/edit';
 import {bolsaTermica2} from './bolsa-termica-2/edit';
 import {bolsaTermica3} from './bolsa-termica-3/edit';
+import {tregua1914} from './tregua-1914/edit';
+import {gorilaInvisivel} from './gorila-invisivel/edit';
+import {danca1518} from './danca-1518/edit';
+import {petrov1983} from './petrov-1983/edit';
+import {lagoNyos} from './lago-nyos/edit';
 
 export const projetos: Record<string, Edit> = {
 	'festa-2112-0122': festa21120122,
@@ -199,4 +204,9 @@ export const projetos: Record<string, Edit> = {
 	'bolsa-termica-1': bolsaTermica1,
 	'bolsa-termica-2': bolsaTermica2,
 	'bolsa-termica-3': bolsaTermica3,
+	'tregua-1914': tregua1914,
+	'gorila-invisivel': gorilaInvisivel,
+	'danca-1518': danca1518,
+	'petrov-1983': petrov1983,
+	'lago-nyos': lagoNyos,
 };
