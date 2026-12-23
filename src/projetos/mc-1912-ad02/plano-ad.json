@@ -1,0 +1,55 @@
+{
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "produto": [],
+ "fotos": [],
+ "split": [],
+ "cortar": [
+  [
+   86.66,
+   88.24
+  ]
+ ],
+ "manter": [],
+ "mudosBruto": [
+  [
+   6.23,
+   6.87
+  ]
+ ],
+ "_produtoSobreposto": [
+  {
+   "de": 116.6,
+   "ate": 123.7,
+   "img": "public/projetos/mc-1912-ad02/revita-pote.png",
+   "xyw": [
+    752,
+    60,
+    280
+   ]
+  },
+  {
+   "de": 167.1,
+   "ate": "fim",
+   "img": "public/projetos/mc-1912-ad02/revita-pote.png",
+   "xyw": [
+    752,
+    60,
+    280
+   ]
+  }
+ ],
+ "_roteiro": "Maria Clara: 19/12 AD 02 - Complexo B - Revita Beauty (seção [340] do rot/mc.md; NÃO mostra o produto -> B-roll do pote SEM FUNDO no canto de cima à direita, lado em que ela aponta); conversa amiga x especialista em TELA CHEIA na ordem da copy: 1ª fala da amiga de roupa normal (arquivo 'AD 02 (1)', bruto-gancho.mov) + o resto de jaleco (arquivo 'AD 02', bruto-corpo.mov); piii em 'perigoso'; legenda vermelha padrão (captura 2026-12-04 114837); seta do CTA até o fim; sem headline; sem música; selo BIGVU coberto",
+ "_copy": "Amiga, hoje é meu quarto dia tomando vitamina B12 e eu fiquei com algumas dúvidas, me falaram que era perigoso. É verdade?Você pode me explicar o que eu preciso saber? Bom, muita gente toma B12 e depois fala que não vê efeito nenhum, e eu vou te explicar o porquê de uma forma bem direta. Como especialista, eu vejo que o problema não é tomar. A pessoa até vai de boa intenção, mas o problema é a absorção. Nossa, então não adianta só tomar? \u000bPior que não. A B12, a gente sabe, é essencial pra proteger os nossos nervos. Ela ajuda na memória, na disposição e na saúde do nosso cérebro. Mas tem que estar na dosagem correta. Caso isso não aconteça, não adianta nada O erro começa na forma da vitamina. \u000bComo assim, na forma? Essas versões mais baratas normalmente estão na forma de cianocobalamina. Isso significa que o nosso corpo ainda precisa converter essa vitamina pra forma ativa.\u000b E presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. A B12 não trabalha sozinha. Ela depende de duas amigas, a B6 e a B9, pra funcionar de verdade no nosso corpo. \u000bEntão é por isso que tem gente que toma, toma, toma e não sente diferença nenhuma? \u000bExatamente por isso. \u000bMas aí eu preciso comprar tudo separado? Isso deve sair caríssimo. \u000bNão precisa. Em vez de sair comprando tudo separado e virar um porta-comprimidos ambulante, tomando várias cápsulas ao dia, eu indico o Complexo B Revita Beauty.\u000bEle é um complexo B já completo.Tem a B12 na forma de metilcobalamina, a B9 na forma de metilfolato e a B6 junto. E ainda vem com as 8 vitaminas do complexo B numa cápsula só. \u000bOu seja, eu não preciso montar a fórmula sozinha? \u000bNão precisa. Já vem tudo junto, e as duas principais, a B12 e a B9, já vêm na forma ativa.\u000bOutra coisa que eu gosto na Revita Beauty é que a fórmula é bem estruturada e não contém glúten, diferente de muito produto genérico que a gente encontra por aí. É só clicar no link a abaixo e pegar o seu frasco, mas corre antes que acabe o estoque",
+ "_formato": "tela-cheia-alternada (como gravado)",
+ "sons": [
+  {
+   "de": 6.23,
+   "arquivo": "public/projetos/mc-1912-ad02/piii.wav",
+   "dur": 0.64,
+   "volume": 0.7
+  }
+ ]
+}
