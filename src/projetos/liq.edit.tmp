@@ -1,0 +1,21 @@
+import type {Edit, Som} from '../../motor/plano';
+import transcricao from './transcricao.json';
+import {tempoDe} from '../../pecas/venda2d/base';
+
+const t = tempoDe(transcricao);
+const s = (frase: string, som: Som, ganho = 0.5, d = 0) => ({em: Math.max(0, t(frase) + d), som, ganho});
+
+export const __NOME__: Edit = {
+	pasta: 'projetos/__P__',
+	video: 'video.mp4',
+	formato: 'vertical',
+	escalaFinal: 1,
+	verificarCurva: false,
+	regraCamera: false,
+	camera: () => [],
+	transcricao,
+	cortes: [],
+	cenas: () => [{tipo: 'peca', nome: '__NOME__', modo: 'cheia', de: 0, ate: __FIM__, dados: {}, sons: [
+__SONS__
+	]}],
+};
