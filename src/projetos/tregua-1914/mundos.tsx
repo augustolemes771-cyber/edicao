@@ -35,7 +35,7 @@ export const Arvore0: React.FC<{s: number; T: D; volta: boolean}> = ({s, T, volt
 			<Campo s={s} velasA={verd} />
 			<Arvore pos={[0, 0, -1.3]} esc={1.05} s={s} k={k} halo={0.62} />
 			{/* a linha entre os inimigos, que se apaga quando eles param de atirar */}
-			{linha > 0.01 && <group position={[0, 0.05, 1.1]}><mesh material={luzMat(AZEV, 1.8)} scale={[0.05 * linha, 0.02, 6 * linha]}><boxGeometry /></mesh><Brilho pos={[0, 0.1, 0.6]} tam={2.4} cor={AZEV} op={0.5 * linha} /></group>}
+			{linha > 0.01 && <group position={[0, 0.05, 1.1]}><mesh material={luzMat(AZEV, 1.8)} scale={[0.05 * linha, 0.02, 6 * linha]}><boxGeometry /></mesh></group>}
 			<Soldado lado="br" pos={[-1.12 * perto, 0, 0.35]} rot={0.62} esc={1.12} s={s} i={0} canta={canta} dir={PEITO} esq={VELANAMAO} cabeca={[-0.05, 0.1, 0]} />
 			<Soldado lado="al" pos={[1.12 * perto, 0, 0.35]} rot={-0.62} esc={1.12} s={s} i={4} canta={canta} esq={PEITO} dir={VELANAMAO} cabeca={[-0.05, -0.1, 0]} bigode />
 			<Fuzil pos={[-1.78, -0.12, 0.9]} rot={[0.1, 0.5, 0.16]} /><Fuzil pos={[1.8, -0.12, 0.8]} rot={[0.05, -0.4, -0.18]} />
@@ -307,10 +307,10 @@ export const Ordem: React.FC<{s: number; T: D}> = ({s, T}) => {
 				<pointLight position={[0, 5.5, -4]} intensity={26 * (1 - some) * eo((s - T.a + 0.3) / 0.4)} distance={9} color="#d8ffee" />
 				<Brilho pos={[0, 5, -36]} tam={46} cor="#1f8a68" op={0.4} />
 				<Arvore pos={[0, -0.05, 0]} esc={1.05} s={s} k={1 - apaga} halo={0.62} frente />
-				<Letreiro texto="1915" tam={0.95} pos={[0, 4.0, -0.4]} cor={GELO} forca={1.05 - apaga * 0.45} op={eo((s - T.no) / 0.3) * L((T.a - 0.1 - s) / 0.3)} />
+				<Letreiro texto="1915" tam={0.95} pos={[0, 4.0, -0.4]} cor={GELO} forca={1.05 - apaga * 0.45} op={eo((s - T.no) / 0.3) * L((T.a - 0.5 - s) / 0.3)} />
 				{[-2.6, 2.6].map((x, i) => <Soldado key={x} lado={i ? 'al' : 'br'} pos={[x, -0.05, 0.3]} rot={(x < 0 ? -1 : 1) * lerp(0.4, 1.7, eio((s - T.quase) / 1.2))} esc={1.05} s={s} i={i * 4 + 1} cabeca={[0.25 * apaga, 0, 0]} />)}
 				{/* os generais, longe, num palanque frio que se apaga */}
-				{s > T.a - 0.5 && some < 0.99 && <group position={[0, lerp(1.6, 3.1, eo((s - T.a + 0.4) / 0.6)) - some * 0.5, -5.2]}>{[-1.45, 1.45].map((x, i) => <group key={x} position={[x, 0, 0]}><mesh position={[0, -0.22, 0]} material={mat('#22443a', 0.15)}><boxGeometry args={[1.9, 0.4, 1.4]} /></mesh><mesh position={[0, -0.02, 0.72]} material={luzMat([PINHO, AZEV][i], 1.4 * (1 - some) + 0.02)}><boxGeometry args={[1.9, 0.05, 0.04]} /></mesh><Soldado lado={i ? 'al' : 'br'} oficial pos={[0, 0, 0]} rot={(i ? 1 : -1) * some * 2.6} esc={1.15} s={s} i={i * 3 + 1} dir={{o: [0.3, 0, 0.35], c: -1.2}} esq={{o: [0.3, 0, 0.35], c: -1.2}} bigode /></group>)}</group>}
+				{s > T.a - 0.45 && some < 0.99 && <group position={[0, lerp(1.6, 3.1, eo((s - T.a + 0.4) / 0.6)) - some * 0.5, -5.2]}>{[-1.45, 1.45].map((x, i) => <group key={x} position={[x, 0, 0]}><mesh position={[0, -0.22, 0]} material={mat('#22443a', 0.15)}><boxGeometry args={[1.9, 0.4, 1.4]} /></mesh><mesh position={[0, -0.02, 0.72]} material={luzMat([PINHO, AZEV][i], 1.4 * (1 - some) + 0.02)}><boxGeometry args={[1.9, 0.05, 0.04]} /></mesh><Soldado lado={i ? 'al' : 'br'} oficial pos={[0, 0, 0]} rot={(i ? 1 : -1) * some * 2.6} esc={1.15} s={s} i={i * 3 + 1} dir={{o: [0.3, 0, 0.35], c: -1.2}} esq={{o: [0.3, 0, 0.35], c: -1.2}} bigode /></group>)}</group>}
 				<mesh geometry={geoLama} position={[0, 0.03, 3.3]} material={mat('#33241a', 0.05, 0.75)} />
 				<Vela pos={[0, 0.14, 3.55]} s={s} k={lama} esc={2.1} halo={0.9} /><Quepe pos={[-0.62, 0.24, 3.6]} rot={[-0.12, 0.45, 0.14]} esc={1.25} /><Capacete pos={[0.64, 0.14, 3.6]} rot={[-0.1, -0.4, -0.14]} esc={1.25} />
 				{lama > 0 && Array.from({length: 26}).map((_, i) => { const a = i * 2.4, r = 1.8 + i * 0.32, z = 3.5 - Math.abs(Math.sin(a)) * r; return <Vela key={i} pos={[Math.cos(a) * r, -0.06, z]} s={s} i={i} k={eo((s - T.veio2 - 0.35 - i * 0.045) / 0.3)} esc={0.001 + 1.5 * eo((s - T.veio2 - 0.35 - i * 0.045) / 0.3)} />; })}
