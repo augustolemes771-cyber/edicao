@@ -60,5 +60,26 @@
    "dur": 0.54,
    "volume": 1.0
   }
+ ],
+ "_avisos": [
+  "2 arquivos da mesma pasta juntados num bruto só (ordem conferida pela fala): bruto-gancho.mov + bruto-corpo.mov em public/projetos/<p>/; o literal.json (Whisper do bruto juntado) confirma o texto. Tempos por alinhamento forçado MMS_FA (out/mc-1912-ad01-alinhar.py); Whisper antes do encaixe em transcricao-orig.json.",
+  "Produto: ela não mostra o pote em nenhum quadro (folhas a cada 3 s e a cada 0,5 s na 1ª menção e no CTA). Pote sem fundo com alfa no canto de cima à direita (lado em que ela aponta), na mesma passada do render (out/mc-1912-montar.py).",
+  "Selo BIGVU coberto com retângulo preto x=925 y=1785 155x135 no vídeo inteiro (pedido do usuário 16/12).",
+  "CTA: grupos da legenda quebrados com vírgula de grafia para a seta não cobrir a 1ª letra.",
+  "Sem headline: a seção não pede. Sem música (regra 13); _musica é só o nome para o arquivo.",
+  "Volume do gancho +1,0 dB ao juntar (gancho -22,3 LUFS, corpo -21,3).",
+  "semGrafia: a grafia automática trocava 'muita atenção' (falado) por 'muito a atenção' (copy); legenda segue a fala.",
+  "Repetições do ads-literal conferidas: frases diferentes da copy ('o problema não é...'/'O problema é a absorção', 'na forma da vitamina'/'na forma de cianocobalamina', 'complexo B', 'na forma de'). Nenhuma tomada cortada.",
+  "Piii: 'perigosa' 5,40-5,94 s do bruto pela energia; legenda PERIG@SA."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "copy-nao-gravada",
+   "pediu": "'Esse é o jeito correto de tomar a vitamina B12?' (1ª frase do gancho)",
+   "temos": "o arquivo começa em 'Bom, hoje é o meu quarto dia tomando vitamina B12'",
+   "fez": "montado como gravado",
+   "pergunta": "Falta a pergunta de abertura. [opção A] postar assim [opção B] pedir à Maria Clara só essa frase",
+   "bloqueia": false
+  }
  ]
 }

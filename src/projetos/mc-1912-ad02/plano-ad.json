@@ -89,5 +89,26 @@
    "dur": 0.64,
    "volume": 1.8
   }
+ ],
+ "_avisos": [
+  "2 arquivos da mesma pasta juntados num bruto só (ordem conferida pela fala): bruto-gancho.mov + bruto-corpo.mov em public/projetos/<p>/; o literal.json (Whisper do bruto juntado) confirma o texto. Tempos por alinhamento forçado MMS_FA (out/mc-1912-ad01-alinhar.py); Whisper antes do encaixe em transcricao-orig.json.",
+  "Produto: ela não mostra o pote em nenhum quadro (folhas a cada 3 s e a cada 0,5 s na 1ª menção e no CTA). Pote sem fundo com alfa no canto de cima à direita (lado em que ela aponta), na mesma passada do render (out/mc-1912-montar.py).",
+  "Selo BIGVU coberto com retângulo preto x=925 y=1785 155x135 no vídeo inteiro (pedido do usuário 16/12).",
+  "CTA: grupos da legenda quebrados com vírgula de grafia para a seta não cobrir a 1ª letra.",
+  "Sem headline: a seção não pede. Sem música (regra 13); _musica é só o nome para o arquivo.",
+  "Volume do gancho +6,9 dB ao juntar (gancho -24,7 LUFS, corpo -17,8).",
+  "cortar 86,76-88,24: recomeço 'é por isso que | a gente tem que tomar, | tem muita gente por aí que toma' (whisper-janela 84,5-91 e 85,6-88,6 confirma).",
+  "semRegravacao: o detector tirava 'Ela ajuda na memória' (frase paralela da copy). Outras repetições do ads-literal = pergunta da amiga x resposta e frases da copy; mantidas.",
+  "Piii: 'perigoso' 6,23-6,87 s do bruto pela energia; legenda PERIG@SO."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "segundo-lado",
+   "pediu": "falas da amiga com roupa normal e as da especialista de jaleco, alternando em tela cheia",
+   "temos": "só a 1ª fala da amiga foi gravada de roupa normal; as outras perguntas da amiga ('Nossa, então não adianta eu tomar?', 'Como assim na forma?', 'Ou seja, eu não preciso montar uma fórmula sozinha?') foram faladas de jaleco, no mesmo take",
+   "fez": "montado como gravado",
+   "pergunta": "As outras falas da amiga estão de jaleco. [opção A] postar assim [opção B] pedir para regravar só essas perguntas de roupa normal",
+   "bloqueia": false
+  }
  ]
 }
