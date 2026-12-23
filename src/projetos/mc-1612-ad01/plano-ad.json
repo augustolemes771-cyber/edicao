@@ -231,7 +231,9 @@
   "Whisper adiantado ~0,3 s (mediana): transcrição encaixada por alinhamento forçado MMS_FA (out/mc-1612-ad01-alinhar.py); pausas refeitas pela energia fora das palavras alinhadas (out/mc-1612-ad01-pausas.py) e manter em cada bloco de fala.",
   "Repetições suspeitas do ads-literal (7) = frases paralelas da copy, uma tomada só: mantidas (semRegravacao).",
   "Grafia: 'betilcobalamina' -> 'metilcobalamina' (copy). 'perig@sa' = palavra com piii.",
-  "Selo BIGVU coberto (x925 y1785 155x135) na sobreposição."
+  "Selo BIGVU coberto (x925 y1785 155x135) na sobreposição.",
+  "Piii: mudosBruto 5,67-6,27 medido pela energia (oclusão do /p/ 5,66-5,72; 'sa' final acaba em 6,24). O teste com volume 8 deu -8,5 dB; baixado para 1,4 (perto do nível da fala, -19/-20 dB).",
+  "Esperado no portão, ALARME FALSO: legenda-sobra 'PERIG@SA' (palavra bipada a pedido do roteiro) e frase-repetida 'eu vou te explicar' (duas frases da copy: '...o que você precisa saber' e '...o porquê')."
  ],
  "_pendenciasUsuario": []
 }
