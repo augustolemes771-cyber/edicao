@@ -4,6 +4,7 @@
  "_avisos": [
   "Tomadas cortadas: 'Olha, e tudo isso aqui ... O Super Fibras / De novo', 'O diferencial dele ... fibra, de novo', 'Então já corre. Se o link ... em estoque. De novo. Então, se o link ... lugar': fica a última de cada",
   "'que junta quatro fibras num único pote' foi gravado (o Whisper do lote engoliu; whisper-janela 90,7-93,7 s do original confirma)",
+  "A criadora diz 'Não só cometa o mesmo erro' (copy: Só não cometa): sem outra tomada; a legenda segue a fala",
   "Gravação em 1 arquivo: as 4 queixas seguidas e depois as 4 respostas; o duplas-lado intercala na ordem da copy. Entrada e saída de quem pergunta são as gravadas (sem saiEntra)",
   "Transcrição refeita: texto falado, tempos por alinhamento forçado MMS_FA no original (out/ma-1912-ad04-alinhar.py) levados ao bruto novo pelo duplas.json; transcrição do lote em transcricao-gravacao.json",
   "par 1: câmera lenta interpolada 1.82x em quem escuta (espera gravada menor que a pergunta)",
@@ -36,6 +37,14 @@
   [
    0,
    33.2
+  ],
+  [
+   38.65,
+   38.9
+  ],
+  [
+   121.5,
+   121.75
   ]
  ],
  "semRegravacao": true,
