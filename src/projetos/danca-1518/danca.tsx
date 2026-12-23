@@ -93,8 +93,8 @@ const trechos = (T: D): Trecho3D[] => {
 			[T.ning - 0.25, [TRIO + 7.6, 1.6, 8.4], [TRIO + 7.6, 3.4, -1], 52],
 			[T.ning + 0.4, [FIOS - 0.8, 2.3, 8.4], [FIOS, 1.7, 0], 50],
 			[T.dan - 0.1, [FIOS + 0.5, 2.0, 7.4], [FIOS, 1.7, 0], 50],
-			[T.medo2 + 0.1, [FIOS + 0.2, 2.4, 13.4], [FIOS, 5.0, -3], 54],
-			[T.cta - 0.25, [FIOS, 2.6, 14], [FIOS, 5.4, -3], 54],
+			[T.medo2 + 0.1, [FIOS + 0.2, 2.4, 15.6], [FIOS, 5.5, -3], 54],
+			[T.cta - 0.25, [FIOS, 2.4, 16], [FIOS, 5.6, -3], 54],
 			[T.cta, [FIOS, 3.4, 11], [FIOS, 6.2, -5], 54],
 		]],
 		[T.cta, 0, 0.016, 0.45, [
@@ -118,7 +118,7 @@ const Neon: React.FC<{s: number; de: number; ate: number; topo?: number; tam: nu
 	const bal = Math.sin((s - de) * 5.9) * 1.6 * Math.exp(-(s - de) * 1.4);
 	return (
 		<div style={{position: 'absolute', left: 50, right: 50, top: topo, textAlign: 'center', fontFamily: anton, fontSize: tam, lineHeight: 1.08, letterSpacing: '0.01em', color: '#fff8f4', opacity: k * sai, transform: `translateY(${(1 - k) * 46}px) rotate(${bal}deg) scale(${0.9 + 0.1 * k + (s - de) * 0.01})`, textShadow: brilhoTxt(cor)}}>
-			{cima && <div style={sub}>{cima}</div>}
+			{cima && <div style={{...sub, marginBottom: 20}}>{cima}</div>}
 			{children}
 			{baixo && <div style={sub}>{baixo}</div>}
 		</div>
@@ -178,7 +178,7 @@ const Textos: React.FC<{s: number; T: D}> = ({s, T}) => {
 			<Neon s={s} de={T.doente - 0.05} ate={T.medo - 0.2} tam={280} cor={VITRAL}>DOENÇA</Neon>
 			<Neon s={s} de={T.medo - 0.08} ate={T.ning - 0.1} tam={300} cor={RUBI} baixo="DA MALDIÇÃO">MEDO</Neon>
 			<Neon s={s} de={T.ning + 0.05} ate={T.dan - 0.08} tam={230} cor={COBRE} cima="NÃO ERA">ALEGRIA</Neon>
-			<Neon s={s} de={T.dan} ate={T.cta - 0.1} tam={s > T.medo2 - 0.05 ? 330 : 190} cor={RUBI} cima={s > T.medo2 - 0.05 ? 'ERA' : undefined}>{s > T.medo2 - 0.05 ? 'MEDO' : 'DANÇAVAM DE'}</Neon>
+			<Neon s={s} de={T.dan} ate={T.cta - 0.1} tam={s > T.medo2 - 0.05 ? 280 : 165} topo={205} cor={RUBI} cima={s > T.medo2 - 0.05 ? 'ERA' : undefined}>{s > T.medo2 - 0.05 ? 'MEDO' : 'DANÇAVAM DE'}</Neon>
 			{s > T.cta && ctaSai > 0 && (
 				<div style={{position: 'absolute', inset: 0, opacity: cta * ctaSai}}>
 					<div style={{position: 'absolute', top: 215, width: '100%', textAlign: 'center', fontFamily: anton, fontSize: 210, lineHeight: 1, color: '#fff8f4', textShadow: brilhoTxt(RUBI)}}>SEGUE</div>
@@ -253,7 +253,7 @@ export const cenasDanca = (b: Busca): Cena[] => {
 		a: i('A cura') - 0.16, autor: b.at('autoridades'), dmais: i('Dançar mais'), mont: b.at('Montaram'), pagaram: b.at('pagaram'), musicos: b.at('músicos'), so: i('Só piorou'), ha: i('Há relatos'), mortes: b.at('mortes'), ninguem: i('ninguém sabe'),
 		entao: b.at('Então') - 0.16, proib: b.at('proibiram'), lev: b.at('levaram'), sant: b.at('santuário'), la: b.at('Lá') - 0.1, sapatos: b.at('sapatos'), verm: b.at('vermelhos'), e: i('E, aos'), aos: i('aos poucos'), surto: b.at('surto'), passou: b.at('passou'),
 		foi: i('Foi veneno') - 0.16, fungo: b.at('fungo'), hist: b.at('historiador'), rej: b.at('rejeita'), para: i('Para ele'), histeria: b.at('histeria'), um: i('um povo'), fome: b.at('fome'), doente: b.at('doente'), medo: i('medo da'), sao: b.at('maldição'), ning: i('Ninguém dançava'), dan: b.at('Dançavam'), medo2: b.say('Dançavam de medo').fim - 0.45,
-		cta: i('Segue Histórias') - 0.12, handle: b.at('Motions'), porque: b.at('Porque'), fim: b.say('Porque, em mil quinhentos e dezoito').fim + 0.3,
+		cta: i('Segue Histórias') - 0.12, handle: b.at('Motions'), porque: b.at('Porque'), fim: b.say('Porque, em mil quinhentos e dezoito').fim + 0.36,
 	};
 	const sons: [number, Som, number][] = [
 		[0, 'impacto', 0.5], [T.nao, 'pro_whoosh_curto', 0.45], [T.semanas, 'subida', 0.4], [T.centenas, 'pro_pouso', 0.5], [T.final, 'pro_swipe', 0.4], [T.causado, 'coracao', 0.45],

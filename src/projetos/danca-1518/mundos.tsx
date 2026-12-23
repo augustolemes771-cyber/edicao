@@ -9,7 +9,7 @@ import {COBRE, CAIDO, Calcada, Carroca, Casa, Casas, Catedral, Charamela, Dancar
 export const X1 = 1000, X2 = 2000, X3 = 3000, X4 = 4000;
 export const CURA = -30, LUTO = 30; // no mundo 2: o decreto e a fila de sapatos
 export const NAVE = 70; // no mundo 3: dentro do santuário
-export const ONDA = 30, TRIO = 60, FIOS = 100; // no mundo 4
+export const ONDA = 14, TRIO = 32.5, FIOS = 54; // no mundo 4
 const TROF = ROUPAS[0];
 const olha = (x: number, z: number, a: number, b: number) => Math.atan2(a - x, b - z);
 const volta = (s: number, per = 2.6) => { const t = s / per, f = Math.floor(t); return (f + eio((t - f - 0.52) / 0.48)) * Math.PI * 2; };
@@ -126,7 +126,7 @@ export const Mercado: React.FC<{s: number; T: D}> = ({s, T}) => {
 					<Letreiro texto="A CURA" tam={0.3} pos={[0, 0.68, 0.06]} cor="#5a1420" forca={0.7} />
 					{[0.38, 0.22].map((y, i) => <mesh key={y} position={[0, y, 0.04]} scale={[eo((s - T.a - 0.7 - i * 0.12) / 0.3) || 0.001, 1, 1]} material={mat('#6a3428', 0.05)}><boxGeometry args={[1.7, 0.045, 0.01]} /></mesh>)}
 					<Letreiro texto="DANÇAR" tam={0.31} pos={[0, -0.17, 0.08]} cor={RUBI} forca={0.95} escala={esc(T.dmais - 0.05)} /><Letreiro texto="MAIS" tam={0.42} pos={[0, -0.72, 0.08]} cor={RUBI} forca={0.95} escala={esc(T.dmais + 0.3)} />
-					<mesh position={[0.85, -0.92, 0.06]} rotation={[Math.PI / 2, 0, 0]} material={mat('#c01c28', 0.35, 0.4)}><cylinderGeometry args={[0.17, 0.18, 0.07, 22]} /></mesh>
+					<mesh position={[0.98, -1.02, 0.06]} rotation={[Math.PI / 2, 0, 0]} material={mat('#c01c28', 0.35, 0.4)}><cylinderGeometry args={[0.17, 0.18, 0.07, 22]} /></mesh>
 				</group>
 				{[-1, 1].map((d, i) => <Pessoa key={d} pos={[d * 1.22, 0, 0.6]} rot={-d * 0.3} r={CONS[i]} p={APONTA(d, esc(T.autor + 0.1))} boca={0.3 + 0.3 * Math.sin(s * 9 + i * 2)} esc={1.06} />)}
 			</group>}
@@ -175,6 +175,9 @@ const geoMonte = (() => { const g = new THREE.PlaneGeometry(130, 100, 170, 130).
 const TRILHA = Array.from({length: 46}, (_, i) => { const u = i / 45, x = 3 + Math.sin(u * Math.PI * 4.5) * (11 * (1 - u) + 1), z = -10 - u * 22.5; return [x, montAlt(x, z) + 0.15, z] as V3; });
 const PINHOS = Array.from({length: 90}, (_, i) => { const x = (rnd(i, 1) - 0.5) * 70, z = i % 6 === 0 ? 3.4 + rnd(i, 2) * 1.2 : -3.5 - rnd(i, 2) * 26; return {x, z, y: montAlt(x, z), e: i % 6 === 0 ? 0.35 : 0.8 + rnd(i, 3) * 0.9}; }).filter((p) => p.y < 9.5);
 const geoPinhos = junta(PINHOS.flatMap((p) => [pint(new THREE.CylinderGeometry(0.1, 0.14, 0.7, 6).translate(0, 0.3, 0).scale(p.e, p.e, p.e).translate(p.x, p.y, p.z), '#3a1820'), ...[0, 1, 2].map((k) => pint(new THREE.ConeGeometry(0.85 - k * 0.22, 1.25, 8).translate(0, 1.1 + k * 0.72, 0).scale(p.e, p.e, p.e).translate(p.x, p.y, p.z), ['#2c3a50', '#34465e', '#3e546e'][k]))]));
+// beira da estrada: pedras, tufos e os sulcos das rodas
+const geoBeira = junta([...Array.from({length: 150}, (_, i) => { const x = -26 + rnd(i, 1) * 48, z = i % 3 ? 1.7 + rnd(i, 2) * 6.5 : -1.7 - rnd(i, 2) * 2, e = 0.06 + rnd(i, 3) * 0.16; return i % 2 ? pint(new THREE.IcosahedronGeometry(e, 0).scale(1.4, 0.8, 1).rotateY(i).translate(x, montAlt(x, z) + e * 0.3, z), ['#a06a70', '#7a4a58'][i % 4 > 1 ? 1 : 0]) : mergeTufo(x, montAlt(x, z), z, e * 2.4, i); }), ...[-0.95, 0.95].map((z) => pint(new THREE.BoxGeometry(60, 0.02, 0.16).translate(-2, 0.01, z), '#7a4440'))]);
+function mergeTufo(x: number, y: number, z: number, e: number, i: number) { return junta([-0.5, -0.2, 0.15, 0.5].map((a, k) => pint(new THREE.ConeGeometry(0.12, 1, 4).translate(0, 0.5, 0).rotateZ(a).rotateY(i + k).scale(e, e * 1.2, e).translate(x, y, z), k % 2 ? '#4a5a70' : '#3a4a60'))); }
 const geoCapela = junta([pint(new THREE.BoxGeometry(3, 2.6, 4.2).translate(0, 1.3, 0), '#c08078'), pint(new THREE.CylinderGeometry(0.02, 2.35, 1.9, 4).rotateY(Math.PI / 4).scale(1, 1, 1.35).translate(0, 3.5, 0), '#6a2028'), pint(new THREE.BoxGeometry(1.1, 4.6, 1.1).translate(0, 2.3, 2.1), '#b07068'), pint(new THREE.ConeGeometry(0.95, 2.3, 4).rotateY(Math.PI / 4).translate(0, 5.7, 2.1), '#6a2028'), pint(new THREE.BoxGeometry(0.07, 0.7, 0.07).translate(0, 7.1, 2.1), '#ffc070'), pint(new THREE.BoxGeometry(0.36, 0.07, 0.07).translate(0, 7.2, 2.1), '#ffc070')]);
 const RV = ROUPAS.map((r) => ({...r, sapato: '#e81828'}));
 const CALMO: Pose = {...PARADO, bd: [-0.7, 0, -0.35], cd: -0.75, be: [-0.7, 0, 0.35], ce: 0.75, cab: [0.25, 0, 0]};
@@ -192,7 +195,7 @@ export const Santuario: React.FC<{s: number; T: D}> = ({s, T}) => {
 			{s < T.la + 0.6 && <>
 				<directionalLight position={[10, 14, -30]} intensity={2} color="#ff8a78" />
 				<Lua pos={[-22, 34, -120]} r={12} />
-				<mesh geometry={geoMonte} material={PINT} /><mesh geometry={geoPinhos} material={PINT} />
+				<mesh geometry={geoMonte} material={PINT} /><mesh geometry={geoPinhos} material={PINT} /><mesh geometry={geoBeira} material={PINT} />
 				<group position={[3, montAlt(3, -34) - 0.4, -34]} scale={1.25}><mesh geometry={geoCapela} material={PINT} /><Lanceta pos={[0, 1.2, 2.67]} w={0.6} h={1.9} s={s} f={2} />{[-1.05, 1.05].map((q) => <Lanceta key={q} pos={[q, 0.7, 2.12]} w={0.5} h={1.5} s={s} f={2} />)}<Brilho pos={[0, 2.6, 3.4]} tam={12} cor="#ffb070" op={0.45} /></group>
 				{TRILHA.map((p, i) => <mesh key={i} position={p} material={luzMat(i % 2 ? '#ffb060' : '#ff7a50', 1.7)} scale={0.11 * eo((s - T.lev - i * 0.02) / 0.3) || 0.001}><sphereGeometry args={[1, 8, 6]} /></mesh>)}
 				{/* música proibida: tambor e viela riscados, some quando a carroça passa */}
@@ -228,6 +231,8 @@ export const Santuario: React.FC<{s: number; T: D}> = ({s, T}) => {
 const MULT4: Lugar[] = Array.from({length: 110}, (_, i) => { const r = 1.3 + Math.sqrt(i / 110) * 6.6, a = i * 2.39996; return {p: [Math.cos(a) * r, 0, Math.sin(a) * r] as V3, rot: (rnd(i, 3) - 0.5) * 0.7}; });
 const MULTF: Lugar[] = ([[-1.35, 0.4], [1.35, 0.4], [-0.75, -1.5], [0.75, -1.5], [-2.2, -1.2], [2.2, -1.2], [-1.5, -3], [0, -3.2], [1.5, -3], [-3, -2.8], [3, -2.8]] as [number, number][]).map(([x, z], i) => ({p: [x, 0, z] as V3, rot: (rnd(i, 6) - 0.5) * 0.6}));
 const Chao: React.FC<{r?: number; cor?: string; c?: string}> = ({r = 9, cor: k = '#4a1c2a', c = RUBI}) => <><mesh position={[0, -0.16, 0]} material={mat(k, 0.08, 0.5)}><cylinderGeometry args={[r, r * 0.92, 0.3, 72]} /></mesh><mesh position={[0, 0.0, 0]} rotation={[Math.PI / 2, 0, 0]} material={luzMat(c, 1.3)}><torusGeometry args={[r, 0.035, 8, 100]} /></mesh></>;
+// cabeça para -x e rosto para cima
+const DEITADO = new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().makeBasis(new THREE.Vector3(0, 0, -1), new THREE.Vector3(-1, 0, 0), new THREE.Vector3(0, 1, 0)));
 const geoTigela = new THREE.LatheGeometry([[0, 0], [0.45, 0], [0.5, 0.08], [0.95, 0.42], [1.15, 0.82], [1.07, 0.84], [0.86, 0.45], [0.4, 0.16], [0, 0.13]].map(([a, b]) => new THREE.Vector2(a, b)), 44);
 export const Causa: React.FC<{s: number; T: D}> = ({s, T}) => {
 	const [trigo, fungo] = useMemo(() => geoCenteio(), []);
@@ -273,13 +278,13 @@ export const Causa: React.FC<{s: number; T: D}> = ({s, T}) => {
 					<group rotation={[0, 0.55, 0]}>
 						<mesh position={[0, 0.42, 0]} material={mat('#7a4028', 0.08)}><boxGeometry args={[2.7, 0.16, 1.15]} /></mesh>{[-1.25, 1.25].flatMap((a) => [-0.5, 0.5].map((b) => <mesh key={`${a}${b}`} position={[a, a < 0 ? 0.55 : 0.4, b]} material={mat('#5a2c20', 0.06)}><boxGeometry args={[0.12, a < 0 ? 1.1 : 0.8, 0.12]} /></mesh>))}<mesh position={[-1.27, 0.85, 0]} material={mat('#7a4028', 0.08)}><boxGeometry args={[0.08, 0.5, 1.1]} /></mesh>
 						<mesh position={[0, 0.56, 0]} material={mat('#e8d0c0', 0.1)}><boxGeometry args={[2.5, 0.14, 1.05]} /></mesh><mesh position={[-0.92, 0.7, 0]} scale={[0.3, 0.12, 0.42]} material={mat('#fff0e6', 0.12)}><sphereGeometry args={[1, 20, 14]} /></mesh>
-						<mesh position={[0.32, 0.72 + Math.sin(s * 3) * 0.012, 0]} scale={[0.98, 0.24, 0.5]} material={mat('#3a80b0', 0.14)}><sphereGeometry args={[1, 28, 18]} /></mesh><mesh position={[-0.5, 0.82, 0]} scale={[0.14, 0.17, 0.5]} material={mat('#fff0e6', 0.12)}><sphereGeometry args={[1, 18, 12]} /></mesh>
-						<group position={[-1.02, 0.86, 0]} rotation={[0, 0, Math.PI / 2 - 0.45]}><group rotation={[-Math.PI / 2, 0, 0]}><group position={[0, -0.05, 0]}><Cabeca /></group><mesh position={[0, 0.3, 0.12]} rotation={[-0.6, 0, 0]} material={mat('#a8dcff', 0.3)}><boxGeometry args={[0.27, 0.12, 0.07]} /></mesh></group></group>
+						<mesh position={[0.32, 0.72 + Math.sin(s * 3) * 0.012, 0]} scale={[0.98, 0.24, 0.5]} material={mat('#3a80b0', 0.14)}><sphereGeometry args={[1, 28, 18]} /></mesh><mesh position={[-0.3, 0.8, 0]} scale={[0.14, 0.17, 0.5]} material={mat('#fff0e6', 0.12)}><sphereGeometry args={[1, 18, 12]} /></mesh>
+						<group position={[-0.55, 0.86, 0.02]} rotation={[0, 0, -0.35]}><group quaternion={DEITADO} scale={1.3}><Cabeca /><mesh position={[0, 0.3, 0.12]} rotation={[-0.6, 0, 0]} material={mat('#a8dcff', 0.3)}><boxGeometry args={[0.27, 0.12, 0.07]} /></mesh></group></group>
 					</group>
 				</group>
 				<group position={[7.5, 0, 0]} scale={q(T.medo - 0.15) || 0.001}>
 					<Chao r={2.6} /><Brilho pos={[0, 4.6, -4.6]} tam={15} cor="#d01c30" op={0.75} />
-					<Santo pos={[0, 0, -3.2]} esc={lerp(1.35, 1.95, eio((s - T.medo) / 1.6))} m={mat('#1a060e', 0.05, 0.95)} aureola="#ff4a4a" f={1.7} />
+					<Santo pos={[0, 0, -3.2]} esc={lerp(1.2, 1.6, eio((s - T.medo) / 1.6))} m={mat('#1a060e', 0.05, 0.95)} aureola="#ff4a4a" f={1.7} />
 					<pointLight position={[0, 2.4, 3]} intensity={11} distance={6} color="#ffb8a0" />
 					{[-0.75, 0, 0.75].map((a, i) => <Pessoa key={a} pos={[a, 0, 0.7 + (i % 2) * 0.35]} rot={Math.PI - a * 0.6} r={ROUPAS[[1, 2, 5][i]]} esc={0.72} p={{...CAIDO, tor: [0.25, 0, 0], cab: [-0.5, 0, 0], bd: [-1.9, 0, 0.1], be: [-1.9, 0, -0.1], cd: -0.5, ce: 0.5}} cai={0.2 + 0.1 * Math.sin(s * 20 + i)} />)}
 				</group>
