@@ -15,7 +15,10 @@
  "_avisos": [
   "Selo BIGVU coberto por retângulo preto já no bruto montado (equivale a x=925 y=1785 155x135 em 1080x1920), vídeo inteiro.",
   "Tempos da transcrição por alinhamento forçado MMS_FA (out/<p>-alinhar.txt); original em transcricao-orig.json.",
-  "Produto sem fundo entra por sobreposição depois do montar-ads (final-base -> final)."
+  "Produto sem fundo entra por sobreposição depois do montar-ads (final-base -> final).",
+  "frase-repetida do portão ('eu vou te explicar' 2x, ~6 s e ~13 s): são duas frases da copy com complementos diferentes ('que eu vou te explicar o que você precisa saber' no gancho e 'e eu vou te explicar o porquê' no corpo); não é tomada, nada cortado.",
+  "'toma, toma, toma', 'uma forma só. E muitas vezes uma forma' e 'o problema não é tomar... o problema é o tipo' = frases da copy; tomada única.",
+  "'ela' (22,09 s do bruto) inserida: o Whisper do bruto montado a engoliu; ouvida no corpo sozinho, no final e pelo alinhador."
  ],
  "_pendenciasUsuario": []
 }

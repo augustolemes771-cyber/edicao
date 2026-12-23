@@ -53,7 +53,11 @@
  "_avisos": [
   "Selo BIGVU coberto por retângulo preto já no bruto montado (equivale a x=925 y=1785 155x135 em 1080x1920), vídeo inteiro.",
   "Tempos da transcrição por alinhamento forçado MMS_FA (out/<p>-alinhar.txt); original em transcricao-orig.json.",
-  "Produto sem fundo entra por sobreposição depois do montar-ads (final-base -> final)."
+  "Produto sem fundo entra por sobreposição depois do montar-ads (final-base -> final).",
+  "Palavras bipadas censuradas na legenda (PERIG@SA, DIET@S) de propósito: transcricao-editada do portão é esperado. Mudos medidos pela energia: 6,40-6,98 e 105,87-106,37 s do bruto. Ela fala 'ela é perigosa' (copy: 'ele é perigoso').",
+  "REPETIÇÕES SUSPEITAS do ads-literal ('fibra que você...', 'aqui, ele...') = frases da copy; tomada única, nada cortado.",
+  "semGrafia: a correção pela copy trocaria 'muita atenção' (falado) por 'muito a atenção'; a legenda segue a fala, inclusive 'L-magnésio'.",
+  "manter: finais e inícios de palavra fracos medidos por energia (e fala, mais fibra, sem ter, vezes só, muito na)."
  ],
  "_pendenciasUsuario": [],
  "mudosBruto": [

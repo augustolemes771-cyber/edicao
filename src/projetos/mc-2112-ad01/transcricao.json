@@ -610,10 +610,18 @@
  {
   "text": " pessoa",
   "startMs": 21782,
-  "endMs": 22223,
+  "endMs": 22090,
   "timestampMs": null,
   "confidence": 0.999966,
   "_alinhado": 1.0
+ },
+ {
+  "text": " ela",
+  "startMs": 22090,
+  "endMs": 22223,
+  "timestampMs": null,
+  "confidence": 0.72,
+  "_inserida": true
  },
  {
   "text": " realmente",
