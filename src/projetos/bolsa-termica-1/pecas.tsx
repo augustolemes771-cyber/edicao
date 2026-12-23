@@ -252,13 +252,13 @@ const Video3: React.FC = () => {
 				<ellipse cx={540} cy={1180} rx={460} ry={80} fill={C.creme} />
 				{grade ? (
 					<g>
-						<rect x={90} y={500} width={900} height={820} rx={50} fill={C.noite} stroke={C.creme} strokeWidth={10} />
+						<rect x={90} y={480} width={900} height={865} rx={50} fill={C.noite} stroke={C.creme} strokeWidth={10} />
 						{Array.from({length: 23}, (_, i) => {
 							const col = i % 6;
 							const lin = Math.floor(i / 6);
 							const s = i < n ? pop(t, contaIni + (i / 23) * (claro - 0.3 - contaIni), 13) : 0;
 							const x = 180 + col * 144 + (lin === 3 ? 72 : 0);
-							const y = 700 + lin * 180;
+							const y = 680 + lin * 165;
 							return (
 								<g key={i}>
 									<rect x={x - 48} y={y - 140} width={96} height={146} rx={22} fill="none" stroke="#fff" strokeOpacity={0.18} strokeWidth={4} strokeDasharray="10 8" />
@@ -268,12 +268,12 @@ const Video3: React.FC = () => {
 								</g>
 							);
 						})}
-						<text x={540} y={1280} textAnchor="middle" fontFamily={anton} fontSize={76} fill={C.sol}>
+						<text x={540} y={1300} textAnchor="middle" fontFamily={anton} fontSize={76} fill={C.sol}>
 							{n} × 1 LITRO
 						</text>
 					</g>
 				) : (
-					<BolsaCheia t={t} voos={t >= essa ? voos : []} aberta={aberta} x={540} y={1180} e={t < essa ? cresce : 0.92} pulo={70 * Math.sin(Math.PI * k(t, pra + 0.45, pra + 1)) + (t >= ai ? Math.abs(Math.sin((t - ai) * 4)) * 24 : 0)} />
+					<BolsaCheia t={t} voos={t >= essa ? voos : []} aberta={aberta} x={540} y={1180} e={t < essa ? cresce : 0.92 - 0.12 * k(t, pra - 0.2, pra + 0.3) * (1 - k(t, ai - 0.3, ai))} pulo={70 * Math.sin(Math.PI * k(t, pra + 0.45, pra + 1)) + (t >= ai ? Math.abs(Math.sin((t - ai) * 4)) * 24 : 0)} />
 				)}
 				{t < olha + 0.8 ? (
 					<text x={820 + Math.sin(t * 9) * 8} y={900} textAnchor="middle" fontFamily={anton} fontSize={240} fill={C.sol} stroke={C.tinta} strokeWidth={10} opacity={pop(t + 0.3, 0)}>
@@ -282,7 +282,7 @@ const Video3: React.FC = () => {
 				) : null}
 			</svg>
 			{t >= pra && t < ai ? (
-				<div style={{position: 'absolute', top: 440, left: 90, right: 90, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: 28}}>
+				<div style={{position: 'absolute', top: 370, left: 90, right: 90, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: 28}}>
 					{lugares.map((l) => (
 						<div key={l.nome} style={{transform: `scale(${pop(t, l.em)})`, background: C.noite, border: `7px solid ${C.creme}`, borderRadius: 30, padding: '10px 0 18px', width: 420, textAlign: 'center', fontFamily: anton, fontSize: 66, color: '#fff', textTransform: 'uppercase'}}>
 							{l.nome}
@@ -294,10 +294,10 @@ const Video3: React.FC = () => {
 			<Titulo t={t} de={olha} ate={pensa} linhas={['São', '23 litros']} tam={160} y={230} />
 			<Titulo t={t} de={pensa} ate={claro} linhas={['Em volume,', 'é como...']} y={180} tam={104} />
 			<Titulo t={t} de={claro} ate={essa} linhas={['A arrumação', 'muda com o formato']} y={220} tam={76} />
-			<Titulo t={t} de={essa} ate={pra} linhas={['Gelados', 'aí dentro']} y={220} />
-			<Titulo t={t} de={pra} ate={ai} linhas={['Pra onde levar']} y={220} tam={100} />
-			<Titulo t={t} de={ai} ate={sac} linhas={['Achava que', 'era menor?']} y={220} />
-			{t >= mas && t < essa ? <div style={{position: 'absolute', top: 410, width: '100%', textAlign: 'center', fontFamily: poppins, fontWeight: 900, fontSize: 46, color: C.tinta}}>Dá pra ter uma ideia do espaço</div> : null}
+			<Titulo t={t} de={essa} ate={pra} linhas={['Gelados', 'aí dentro']} y={170} tam={100} />
+			<Titulo t={t} de={pra} ate={ai} linhas={['Pra onde levar']} y={180} tam={100} />
+			<Titulo t={t} de={ai} ate={sac} linhas={['Achava que', 'era menor?']} y={180} tam={104} />
+			{t >= mas && t < essa ? <div style={{position: 'absolute', top: 1372, width: '100%', textAlign: 'center', fontFamily: poppins, fontWeight: 900, fontSize: 46, color: C.tinta}}>Dá pra ter uma ideia do espaço</div> : null}
 			<Aviso />
 			<Fecho t={t} de={sac} pergunta="Você achava que era menor? Responde nos comentários!" />
 			<Legendas tr={tr3} y={1480} ate={sac - 0.1} />
