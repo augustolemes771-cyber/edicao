@@ -158,7 +158,7 @@ export const Decisao: React.FC<{s: number; T: D}> = ({s, T}) => {
 			{onde === 1 && <group position={[XRAD, 0, 0]}>
 				<directionalLight position={[-8, 9, 8]} intensity={1.7} color="#cfe0ff" /><directionalLight position={[9, 5, -8]} intensity={1.5} color="#5a8dff" />
 				<CeuDia k={0} /><Estrelas centro={[0, 0, 0]} /><mesh geometry={colina} material={mat('#23427c', 0.07, 0.95)} position={[0, -0.6, 0]} />
-				{([[0, 0, 0, 1.25, 0], [-5.2, 0.1, -7, 1.1, 1], [4.8, 0.2, -9, 1.15, 2], [-2.2, 0.6, -17, 1.1, 3], [8.5, 0.8, -18, 1.1, 4]] as number[][]).map(([x, y, z, e, i]) => <Antena key={i} pos={[x, y - 0.4, z]} esc={e} az={Math.sin(s * 0.9 + i * 0.7) * 0.75 + (i ? 0 : 0.25)} el={0.62} feixe={0.75} />)}
+				{([[0, 0, 0, 1.25, 0], [-5.2, 0.1, -7, 1.1, 1], [4.8, 0.2, -9, 1.15, 2], [-2.2, 0.6, -17, 1.1, 3], [8.5, 0.8, -18, 1.1, 4]] as number[][]).map(([x, y, z, e, i]) => <Antena key={i} pos={[x, y - 0.4, z]} esc={e} az={Math.sin((s - T.radares) * 0.9 + i * 0.7) * 0.5 + (i ? 0.5 : 0.75)} el={0.62} feixe={0.75} />)}
 				<Pinhos l={PIN3} />
 			</group>}
 			{onde === 2 && <group position={[XDEC, 0, 0]}>
@@ -181,7 +181,7 @@ export const Decisao: React.FC<{s: number; T: D}> = ({s, T}) => {
 };
 
 // ================================================================ 4 · o Sol
-export const SOLP: V3 = [7.6, 10.4, -24], NUV: V3 = [0.9, 1.25, 1.2], SAT4: V3 = [-2.1, 5.7, 3.4];
+export const SOLP: V3 = [7.6, 10.4, -24], NUV: V3 = [0.9, 1.25, 1.2], SAT4: V3 = [-1.75, 4.65, 3.4];
 const BOLAS = Array.from({length: 46}, (_, i) => { const a = rnd(i, 1) * 6.283, r = Math.sqrt(rnd(i, 2)); return {p: [Math.cos(a) * r * 1.9, (rnd(i, 3) - 0.3) * 0.26 * (1 - r * 0.6), Math.sin(a) * r * 0.95] as V3, e: (0.2 + rnd(i, 4) * 0.27) * (1.15 - r * 0.6)}; });
 const geoNuv = juntar(BOLAS.map(({p, e}) => new THREE.SphereGeometry(e, 18, 14).scale(1.25, 0.72, 1).translate(...p)));
 export const Espaco: React.FC<{s: number; T: D}> = ({s, T}) => {
@@ -190,10 +190,10 @@ export const Espaco: React.FC<{s: number; T: D}> = ({s, T}) => {
 		<group>
 			<Estrelas centro={[0, 0, 0]} /><hemisphereLight args={['#6f94ff', '#0a1230', 0.5]} />
 			<directionalLight position={SOLP} intensity={3.4} color="#ffdf9a" /><directionalLight position={[-5, 6, 12]} intensity={1.1} color="#9fbcff" />
-			<pointLight position={[NUV[0], NUV[1] + 1, NUV[2] + 0.6]} intensity={26 * bri * f} distance={7} color="#ffd060" />
+			<pointLight position={[NUV[0], NUV[1] + 1, NUV[2] + 0.6]} intensity={26 * bri * f * (1 - 0.75 * leu)} distance={7} color="#ffd060" />
 			<Estrela pos={SOLP} r={2.3} s={s} />
 			<Globo pos={[0, -9, 0]} r={10} s={s} sol={SOLP} lon={-98} tilt={0.85} />
-			<group position={NUV}><mesh geometry={geoNuv} material={mat('#dfe8ff', 0.16, 1)} /><Brilho pos={[0, 0.25, 0.5]} tam={(4.2 + Math.sin(s * 7) * 0.4) * bri} cor={SOL} op={0.95} /><Brilho pos={[0, 0.25, 0.7]} tam={1.7 * bri} cor="#fff6dc" op={1} /></group>
+			<group position={NUV}><mesh geometry={geoNuv} material={mat('#dfe8ff', 0.16, 1)} /><Brilho pos={[0, 0.25, 0.5]} tam={(4.2 + Math.sin(s * 7) * 0.4) * bri * (1 - 0.6 * leu)} cor={SOL} op={0.95} /><Brilho pos={[0, 0.25, 0.7]} tam={1.7 * bri * (1 - 0.6 * leu)} cor="#fff6dc" op={1} /></group>
 			<Feixe a={SOLP} b={[NUV[0], NUV[1] + 0.25, NUV[2]]} k={bate} r={0.07} cor={SOL} />
 			<Feixe a={[NUV[0], NUV[1] + 0.25, NUV[2] + 0.2]} b={[SAT4[0] + 0.35, SAT4[1] - 0.6, SAT4[2] - 0.3]} k={volta} r={0.055} cor={al > 0.5 ? ALERTA : SOL} />
 			<Satelite pos={[SAT4[0], SAT4[1] + Math.sin(s * 1.2) * 0.05, SAT4[2]]} alvo={s < T.osol ? [0.5, 3.4, 16] : NUV} esc={0.95} s={s} olho={al > 0.5 || s < T.osol ? ALERTA : COBALTO} />

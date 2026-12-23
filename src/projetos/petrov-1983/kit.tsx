@@ -284,7 +284,8 @@ export const Antena: React.FC<{pos: V3; esc?: number; az: number; el?: number; c
 			<mesh position={[0, 0.55, 0]} material={aco()}><cylinderGeometry args={[0.24, 0.5, 1.1, 8]} /></mesh><mesh position={[0, 1.15, 0]} material={acoC()}><cylinderGeometry args={[0.32, 0.32, 0.22, 20]} /></mesh>
 			<group position={[0, 1.75, 0]} rotation={[0, az, 0]}><Caixa p={[-0.22, -0.3, -0.12]} t={[0.08, 0.7, 0.16]} m={acoC()} /><Caixa p={[0.22, -0.3, -0.12]} t={[0.08, 0.7, 0.16]} m={acoC()} />
 				<group rotation={[-el, 0, 0]}><mesh geometry={gPrato} material={mat('#aebfe4', 0.1, 0.5, {side: THREE.DoubleSide})} /><mesh position={[0, 0, 0.58]} material={luzMat(cor, 1.5)}><torusGeometry args={[1.52, 0.018, 8, 64]} /></mesh>
-					{[0, 2.094, 4.189].map((a) => <mesh key={a} position={[Math.cos(a) * 0.42, Math.sin(a) * 0.42, 0.62]} quaternion={giroPara([-Math.cos(a) * 0.84, -Math.sin(a) * 0.84, 0.75])} material={acoC()}><cylinderGeometry args={[0.022, 0.022, 1.2, 6]} /></mesh>)}
+					{[0, 2.094, 4.189].map((a) => <mesh key={a} position={[Math.cos(a) * 0.42, Math.sin(a) * 0.42, 0.62]} quaternion={giroPara([-Math.cos(a) * 0.84, -Math.sin(a) * 0.84, 0.75])} material={mat('#dbe6ff', 0.3, 0.4)}><cylinderGeometry args={[0.02, 0.02, 1.2, 6]} /></mesh>)}
+					{Array.from({length: 12}).map((_, i) => <group key={i} rotation={[0, 0, i * 0.5236]}><mesh position={[0.79, 0, 0.235]} rotation={[0, -0.39, 0]} material={mat('#5f78b4', 0.08, 0.6)}><boxGeometry args={[1.5, 0.022, 0.03]} /></mesh></group>)}{[[0.8, 0.17], [1.2, 0.37]].map(([q, z]) => <mesh key={q} position={[0, 0, z]} material={mat('#5f78b4', 0.08, 0.6)}><torusGeometry args={[q, 0.014, 6, 48]} /></mesh>)}
 					<mesh position={[0, 0, 1.08]} material={luzMat(cor, 2)}><sphereGeometry args={[0.09, 16, 12]} /></mesh>
 					{feixe > 0.01 && <mesh position={[0, 0, 13]} rotation={[-Math.PI / 2, 0, 0]} material={F}><cylinderGeometry args={[2.6, 0.5, 24, 36, 1, true]} /></mesh>}
 				</group>
@@ -333,7 +334,7 @@ export const Globo: React.FC<{pos: V3; r: number; s: number; sol: V3; lon?: numb
 	);
 };
 export const Estrela: React.FC<{pos: V3; r: number; s: number; k?: number}> = ({pos, r, s, k = 1}) => {
-	const m = useShader(`${RUIDO} uniform float uT; varying vec3 vP; varying vec3 vN; varying vec3 vW; void main(){ vec3 p=normalize(vP); float f=fbm(p*7.+vec3(0.,uT*.12,0.)), g=fbm(p*18.-uT*.1); float d=max(dot(normalize(vN),normalize(cameraPosition-vW)),0.); vec3 c=mix(vec3(1.,.36,.04),vec3(1.,.86,.36),smoothstep(.3,.7,f*.6+g*.4)); gl_FragColor=vec4(c*(.75+.75*pow(d,.6)),1.); }`, {uT: s}, {fog: false});
+	const m = useShader(`${RUIDO} uniform float uT; varying vec3 vP; varying vec3 vN; varying vec3 vW; void main(){ vec3 p=normalize(vP); float f=fbm(p*7.+vec3(0.,uT*.12,0.)), g=fbm(p*18.-uT*.1); float d=max(dot(normalize(vN),normalize(cameraPosition-vW)),0.); vec3 c=mix(vec3(1.,.36,.04),vec3(1.,.86,.36),smoothstep(.3,.7,f*.6+g*.4)); gl_FragColor=vec4(c*(.28+.62*pow(d,.8)),1.); }`, {uT: s}, {fog: false});
 	return <group position={pos}><mesh material={m}><sphereGeometry args={[r, 64, 48]} /></mesh><Brilho pos={[0, 0, -r * 0.6]} tam={r * 5.4 * k} cor="#ffb030" op={0.8} /><Brilho pos={[0, 0, -r]} tam={r * 11 * k} cor="#ff8a20" op={0.3} /></group>;
 };
 // feixe de luz de a até b, com o quanto já andou
