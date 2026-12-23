@@ -59,12 +59,12 @@ const Video1: React.FC = () => {
 	const voos: Voo[] = [
 		{em: garrafas + 0.5, de: [-430, -40], para: [-120, BOCA + 120], el: g()},
 		{em: garrafas + 1.5, de: [430, -40], para: [130, BOCA + 120], el: g('#4b8df0'), rot: -14},
-		{em: latas + 0.1, de: [-300, 150], para: [-200, BOCA + 80], el: <Lata />},
-		{em: latas + 0.75, de: [-130, 190], para: [-60, BOCA + 90], el: <Lata cor="#9b6be0" />},
-		{em: latas + 1.4, de: [60, 190], para: [60, BOCA + 90], el: <Lata cor="#f2a12e" />},
-		{em: latas + 2.05, de: [220, 150], para: [200, BOCA + 80], el: <Lata />},
-		{em: lanche + 0.4, de: [360, 220], para: [-60, BOCA + 30], e: 0.95, el: <Lanche />},
-		{em: lanche + 1.1, de: [-380, 240], para: [90, BOCA + 25], e: 0.95, el: <Lanche />, rot: -18},
+		{em: latas + 0.1, de: [-300, 80], para: [-200, BOCA + 80], el: <Lata />},
+		{em: latas + 0.75, de: [-130, 115], para: [-60, BOCA + 90], el: <Lata cor="#9b6be0" />},
+		{em: latas + 1.4, de: [60, 115], para: [60, BOCA + 90], el: <Lata cor="#f2a12e" />},
+		{em: latas + 2.05, de: [220, 80], para: [200, BOCA + 80], el: <Lata />},
+		{em: lanche + 0.4, de: [360, 140], para: [-60, BOCA + 30], e: 0.95, el: <Lanche />},
+		{em: lanche + 1.1, de: [-380, 150], para: [90, BOCA + 25], e: 0.95, el: <Lanche />, rot: -18},
 		...[0, 1, 2, 3, 4, 5].map((i): Voo => ({em: gelo + 1.2 + i * 0.22, de: [i % 2 ? 640 : -640, -520 - i * 20], para: [-190 + i * 76, BOCA + 45 + (i % 2) * 14], el: <Gelo />})),
 	];
 	const aberta = k(t, essa + 1.2, essa + 1.8) * (1 - k(t, fecha + 0.35, fecha + 0.9));
@@ -78,7 +78,7 @@ const Video1: React.FC = () => {
 				<g transform={`translate(540 1100) scale(${zoom}) translate(-540 -1100)`}>
 					<Cozinha t={t} />
 					{/* itens esperando: pulam um a um quando são citados */}
-					<BolsaCheia t={t} voos={voos} aberta={aberta} x={540} y={1130} e={0.9} pulo={pulo} />
+					<BolsaCheia t={t} voos={voos} aberta={aberta} x={540} y={1240} e={0.86} pulo={pulo} />
 				</g>
 				{[0, 1, 2, 3, 4, 5].map((i) => {
 					const p = k(t, fecha + 1.0 + i * 0.05, fecha + 1.9 + i * 0.05);
@@ -93,7 +93,7 @@ const Video1: React.FC = () => {
 			<Titulo t={t} de={lanche} ate={gelo} linhas={['3. Lanche']} y={220} />
 			<Titulo t={t} de={gelo} ate={fecha} linhas={['4. E o gelo?']} y={220} />
 			<Titulo t={t} de={fecha} ate={fim} linhas={['Fechou!', 'É só levar']} y={220} />
-			<Titulo t={t} de={fim} ate={sac} linhas={['O que não', 'pode faltar', 'na sua?']} y={200} />
+			<Titulo t={t} de={fim} ate={sac} linhas={['O que não', 'pode faltar', 'na sua?']} y={160} tam={96} />
 			<Aviso />
 			<Fecho t={t} de={sac} pergunta="O que não pode faltar na sua? Comenta!" />
 			<Legendas tr={tr1} y={1480} />
@@ -119,10 +119,10 @@ const Video2: React.FC = () => {
 	const sac = T('Toque na');
 	const voos: Voo[] = [
 		...[0, 1, 2, 3].map((i): Voo => ({em: T('gelo as') - 0.1 + i * 0.12, de: [-640, -620 + i * 40], para: [-150 + i * 100, BOCA + 50], el: <Gelo />})),
-		{em: T('as latinhas') + 0.1, de: [-360, 170], para: [-190, BOCA + 75], el: <Lata />},
-		{em: T('as latinhas') + 0.4, de: [-200, 200], para: [-70, BOCA + 85], el: <Lata cor="#f2a12e" />},
+		{em: T('as latinhas') + 0.1, de: [-360, 90], para: [-190, BOCA + 75], el: <Lata />},
+		{em: T('as latinhas') + 0.4, de: [-200, 120], para: [-70, BOCA + 85], el: <Lata cor="#f2a12e" />},
 		{em: T('as garrafas') + 0.1, de: [400, -20], para: [110, BOCA + 120], el: g(), rot: -14},
-		{em: T('o lanche') + 0.1, de: [330, 220], para: [40, BOCA + 30], e: 0.95, el: <Lanche />},
+		{em: T('o lanche') + 0.1, de: [330, 140], para: [40, BOCA + 30], e: 0.95, el: <Lanche />},
 	];
 	const aberta = k(t, casa - 0.4, casa + 0.1) * (1 - k(t, fechou, fechou + 0.45));
 	const aberta2 = k(t, abrir, abrir + 0.5) * (1 - k(t, naoso - 0.4, naoso));
@@ -151,7 +151,7 @@ const Video2: React.FC = () => {
 						) : (
 							<g>
 								<Cozinha t={t} />
-								<BolsaCheia t={t} voos={voos} aberta={aberta} x={540 + anda * anda * 1100} y={1150} e={0.9} pulo={Math.abs(Math.sin(anda * Math.PI * 4)) * 70 * (anda > 0 ? 1 : 0)} />
+								<BolsaCheia t={t} voos={voos} aberta={aberta} x={540 + anda * anda * 1100} y={1240} e={0.86} pulo={Math.abs(Math.sin(anda * Math.PI * 4)) * 70 * (anda > 0 ? 1 : 0)} />
 							</g>
 						)}
 					</g>
@@ -201,7 +201,7 @@ const Video2: React.FC = () => {
 			<Titulo t={t} de={fechou} ate={praia} linhas={['Fechou!', 'É só levar']} y={220} />
 			<Titulo t={t} de={praia} ate={naoso} linhas={['É abrir', 'e pegar']} y={220} />
 			<Titulo t={t} de={naoso} ate={qual} linhas={['Não é', 'só praia']} y={180} tam={104} />
-			<Titulo t={t} de={qual} ate={sac} linhas={['Qual é o', 'próximo', 'passeio?']} y={210} />
+			<Titulo t={t} de={qual} ate={sac} linhas={['Qual é o', 'próximo', 'passeio?']} y={160} tam={96} />
 			<Aviso />
 			<Fecho t={t} de={sac} pergunta="Qual é o seu próximo passeio? Comenta!" />
 			<Legendas tr={tr2} y={1480} />
@@ -226,10 +226,10 @@ const Video3: React.FC = () => {
 	const cresce = 0.42 + 0.53 * k(t, olha + 0.8, olha + 1.6);
 	const voos: Voo[] = [
 		{em: T('bebidas latinhas') - 0.1, de: [-430, -20], para: [-120, BOCA + 120], el: g('#4b8df0')},
-		{em: T('latinhas garrafas') + 0.0, de: [-340, 200], para: [-200, BOCA + 80], el: <Lata />},
-		{em: T('latinhas garrafas') + 0.3, de: [-160, 220], para: [200, BOCA + 80], el: <Lata cor="#9b6be0" />},
+		{em: T('latinhas garrafas') + 0.0, de: [-340, 120], para: [-200, BOCA + 80], el: <Lata />},
+		{em: T('latinhas garrafas') + 0.3, de: [-160, 140], para: [200, BOCA + 80], el: <Lata cor="#9b6be0" />},
 		{em: T('garrafas e') + 0.0, de: [430, -20], para: [110, BOCA + 120], el: g(), rot: -14},
-		{em: T('e lanche') + 0.1, de: [320, 220], para: [0, BOCA + 30], e: 0.95, el: <Lanche />},
+		{em: T('e lanche') + 0.1, de: [320, 140], para: [0, BOCA + 30], e: 0.95, el: <Lanche />},
 	];
 	const aberta = k(t, essa, essa + 0.5) * (1 - k(t, pra - 0.1, pra + 0.4));
 	const grade = t >= pensa && t < essa - 0.05;
