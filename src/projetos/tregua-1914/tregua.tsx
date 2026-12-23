@@ -146,7 +146,7 @@ const Textos: React.FC<{s: number; T: D}> = ({s, T}) => {
 			<Neon s={s} de={T.cantar - 0.5} ate={T.do + 0.1} tam={190} cor={VELA} cima="OS ALEMÃES">CANTAM</Neon>
 			<Neon s={s} de={T.britanicos - 0.05} ate={T.eles - 0.08} tam={s > T.cantando - 0.05 ? 165 : 165} cor={PINHO} cima="OS BRITÂNICOS">{s > T.cantando - 0.05 ? 'CANTAM TAMBÉM' : 'RESPONDEM'}</Neon>
 			<Capitulo s={s} de={T.eles + 0.12} n={3} nome="O ENCONTRO" cor={AMARELO} />
-			<Neon s={s} de={T.apertam + 0.4} ate={T.trocam - 0.1} tam={165} cor={VELA}>APERTO<br />DE MÃOS</Neon>
+			<Neon s={s} de={T.apertam + 0.4} ate={T.trocam - 0.1} tam={148} cor={VELA}>APERTO DE MÃOS</Neon>
 			<Neon s={s} de={T.cigarros - 0.08} ate={T.bebida - 0.12} tam={210} cor={AZEV}>CIGARROS</Neon>
 			<Neon s={s} de={T.bebida - 0.05} ate={T.botoes - 0.15} tam={230} cor={PINHO}>BEBIDA</Neon>
 			<Neon s={s} de={T.botoes - 0.08} ate={T.relatos - 0.2} tam={230} cor={VELA} baixo="DO UNIFORME">BOTÕES</Neon>
