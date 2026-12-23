@@ -1,8 +1,8 @@
 {
- "_roteiro": "Fernanda: 18/12 AD 06 - Complexo B Revita Beauty (rot/fe.md linha 3036) (não mostra o produto: B-roll do pote sem fundo, pequeno, por cima, SEM tela dividida, na 1ª menção e no CTA até o fim); 2 personagens lado a lado como a ref ssstik.io_1795281074632: 1 arquivo com os 2 lados -> scripts/duplas-lado.py entrada/lote2312b/fe-1812-ad06-duplas.json (escala 1.0, sem espelho, saiEntra pela direita); gancho 0-19.2 s; seta do CTA até o fim; sem headline; sem música",
+ "_roteiro": "Fernanda: 18/12 AD 06 - Complexo B Revita Beauty (rot/fe.md linha 3036) (não mostra o produto: B-roll do pote sem fundo, pequeno, por cima, SEM tela dividida, na 1ª menção e no CTA até o fim); 2 personagens lado a lado como a ref ssstik.io_1795281074632: 1 arquivo com os 2 lados -> scripts/duplas-lado.py entrada/lote2312b/fe-1812-ad06-duplas.json (escala 1.0, sem espelho, saiEntra pela direita); gancho 0-19.6 s; seta do CTA até o fim; sem headline; sem música",
  "_copy": "Eu acordo com as mãos dormentes e tenho que ficar sacudindo até voltar ao normal. Vitamina B12. Se de noite o seu pé começa a formigar e não te deixa em paz. Vitamina B1. Eu sinto uma queimação que vai e volta, e não sei mais o que passar. Vitamina B6. Eu tô sempre cansada, sem disposição, e o povo acha que é preguiça. Vitamina B9. O problema é que, pra conseguir todas essas vitaminas, eu ia ter que comprar cada uma separada. Sai caríssimo, e eu ia virar um porta-comprimidos ambulante, tomando cápsula o dia inteiro. E foi justamente por isso que eu pesquisei e descobri que existe um suplemento com o complexo B todo num pote só. Mas antes de comprar o seu, você precisa verificar se a B9 e a B12 vêm na forma metilada, que é a forma ativa, a que o corpo reconhece e absorve com mais facilidade.  Porque muita gente compra qualquer um que vê por aí, usa, usa e não sente diferença nenhuma. E tudo isso eu encontrei nesse aqui: o Complexo B da Revita Beauty. Olha só, ele traz a B12 em metilcobalamina e a B9 em metilfolato que são as formas ativas. Só não cometa o erro que eu cometi. Eu comprei e paguei o preço cheio, e ele acabou de entrar em promoção. Dá pra levar 1, 2 ou 3 potes, e quem leva mais de um já deixa a rotina garantida por meses. Mas é uma oferta relâmpago e pode acabar a qualquer momento é por isso que o estoque vive esgotando. Então, se o link ainda estiver aparecendo aqui embaixo pra você, deu sorte, viu? Significa que ainda restam algumas unidades. Mas elas não duram muito. Então clica e garanta o seu.",
  "_avisos": [
-  "Transcrição por alinhamento forçado MMS_FA no original, levada ao bruto novo pelo mapa do duplas.json; Whisper original em transcricao-orig-pre-duplas.json. Texto conferido por decodificação CTC: 'oferta relâmpago' (o 'em' era invenção do Whisper), 'dormentes, tem que' (não 'dormindo, você tem que').",
+  "Transcrição por alinhamento forçado MMS_FA no original, levada ao bruto novo pelo mapa do duplas.json; Whisper original em transcricao-orig-pre-duplas.json. Texto conferido por decodificação CTC: 'oferta relâmpago' (o 'em' era invenção do Whisper), 'dormentes e tenho que' (não 'dormindo, você tem que').",
   "Produto não aparece em nenhum quadro: B-roll = PNG sem fundo sobreposto DEPOIS do render (out/fe-1812-render.sh); remontar exige refazer a sobreposição."
  ],
  "_pendenciasUsuario": [],
@@ -21,11 +21,11 @@
  "manter": [
   [
    0,
-   19.2
+   19.6
   ],
   [
-   23.73,
-   24.04
+   24.13,
+   24.44
   ]
  ]
 }
