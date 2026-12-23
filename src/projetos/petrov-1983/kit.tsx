@@ -55,14 +55,14 @@ const G = {
 const PELES = ['#dba684', '#c98f6c', '#e2b494', '#bd8462'];
 const CAB = ['#5a3d28', '#2b2020', '#8a6238', '#3c2a22'];
 export const APOIO: Braco = {o: [-0.5, 0, 0.14], c: -0.52};
-export const TELEFONE: Braco = {o: [-0.35, 0, 0.75], c: -2.45};
-export const Oficial: React.FC<{pos: V3; rot?: number; esc?: number; s: number; i?: number; dir?: Braco; esq?: Braco; cabeca?: V3; olhar?: [number, number]; aflito?: number; boca?: number; quepe?: boolean; incl?: number; naMao?: React.ReactNode; senta?: boolean; cor?: string}> = ({pos, rot = 0, esc = 1, s, i = 0, dir = SOLTO, esq = SOLTO, cabeca = [0, 0, 0], olhar = [0, 0], aflito = 0, boca = 0, quepe = true, incl = 0, naMao, senta, cor = '#7d7f58'}) => {
+export const Oficial: React.FC<{pos: V3; rot?: number; esc?: number; s: number; i?: number; dir?: Braco; esq?: Braco; cabeca?: V3; olhar?: [number, number]; aflito?: number; boca?: number; quepe?: boolean; incl?: number; tel?: number; senta?: boolean; cor?: string}> = ({pos, rot = 0, esc = 1, s, i = 0, dir = SOLTO, esq = SOLTO, cabeca = [0, 0, 0], olhar = [0, 0], aflito = 0, boca = 0, quepe = true, incl = 0, tel = 0, senta, cor = '#7d7f58'}) => {
 	const pele = mat(PELES[i % 4], 0.1, 0.65), tu = mat(cor, 0.08, 0.85), esc2 = mat('#54583a', 0.06), cab = mat(CAB[i % 4], 0.06, 0.7), azul = mat('#2f7bea', 0.3, 0.6), ouro = mat('#f0c050', 0.35, 0.35), preto = luzMat('#0a0d18');
 	const resp = Math.sin(s * 1.9 + i * 1.7), pisca = Math.abs(((s * 0.37 + i * 0.31) % 1) - 0.5) < 0.018 ? 0.12 : 1;
-	const braco = (d: number, b: Braco, item?: React.ReactNode) => (
-		<group position={[d * 0.29, 1.37, 0]} rotation={[b.o[0], b.o[1], d * b.o[2]]}>
+	// tel: braço direito dobra ao lado do rosto e o fone encosta na orelha
+	const braco = (d: number, b: Braco, t = 0) => (
+		<group position={[d * 0.29, 1.37, 0]} rotation={[b.o[0] * (1 - t), b.o[1] * (1 - t), d * lerp(b.o[2], 1.5, t)]}>
 			<mesh geometry={G.manga} material={tu} />
-			<group position={[0, -0.33, 0]} rotation={[b.c, 0, 0]}><mesh geometry={G.ante} material={tu} /><mesh geometry={G.punho} material={azul} /><mesh geometry={G.mao} material={pele} />{item}</group>
+			<group position={[0, -0.33, 0]} rotation={[b.c * (1 - t), 0, d * 2.16 * t]}><mesh geometry={G.ante} material={tu} /><mesh geometry={G.punho} material={azul} /><mesh geometry={G.mao} material={pele} /></group>
 		</group>
 	);
 	return (
@@ -71,7 +71,7 @@ export const Oficial: React.FC<{pos: V3; rot?: number; esc?: number; s: number; 
 			<group rotation={[incl, 0, resp * 0.008]}>
 				<mesh geometry={G.tunica} material={tu} /><mesh geometry={G.cinto} position={[0, 0.99, 0]} material={mat('#4a2e1c', 0.06, 0.4)} /><mesh geometry={G.camisa} material={mat('#c9c79a', 0.12)} /><mesh geometry={G.lapela} material={esc2} /><mesh geometry={G.gravata} material={mat('#1d2130', 0.04)} /><mesh geometry={G.botoes} material={ouro} />
 				{[-1, 1].map((d) => <mesh key={d} geometry={G.dragona} position={[d * 0.235, 1.462, 0]} rotation={[0, 0, -d * 0.36]} material={azul} />)}
-				<mesh geometry={G.pescoco} material={pele} />{braco(-1, dir, naMao)}{braco(1, esq)}
+				<mesh geometry={G.pescoco} material={pele} />{braco(-1, dir, tel)}{braco(1, esq)}
 				<group position={[0, 1.76, 0.02]} rotation={[cabeca[0], cabeca[1], cabeca[2] + resp * 0.012]} scale={1.18}>
 					<mesh geometry={G.cabeca} material={pele} /><mesh geometry={G.nariz} material={mat('#d08a6a', 0.12)} /><mesh geometry={G.cabelo} material={cab} />
 					{[-1, 1].map((d) => (
@@ -81,7 +81,8 @@ export const Oficial: React.FC<{pos: V3; rot?: number; esc?: number; s: number; 
 						</group>
 					))}
 					<mesh geometry={G.boca} position={[0, -0.112, 0.172]} scale={[0.044 - boca * 0.014, 0.007 + boca * 0.026, 0.014]} material={mat('#6a2620', 0.05)} />
-					{aflito > 0.4 && [[-0.15, 0.09], [0.155, 0.04]].map(([x, y], k) => { const u = (s * 0.42 + k * 0.5) % 1; return <mesh key={k} geometry={G.boca} position={[x, y - u * 0.13, 0.125]} scale={0.012 * Math.sin(u * Math.PI) + 0.0001} material={luzMat('#bfe0ff', 0.9)} />; })}
+					{aflito > 0.4 && [[-0.15, 0.09], [0.155, 0.04]].map(([x, y], k) => { const u = (s * 0.42 + k * 0.5) % 1; return <mesh key={k} geometry={G.boca} position={[x, y - u * 0.13, 0.125]} scale={0.012 * Math.sin(u * Math.PI) + 0.0001} material={mat('#9cc4ee', 0.15, 0.2)} />; })}
+					{tel > 0.6 && <Fone pos={[-0.262, -0.03, 0.05]} rot={[0, 0.25, Math.PI / 2]} esc={0.72} />}
 					{quepe && <group position={[0, 0.125, -0.005]} rotation={[-0.12, 0, 0]}><mesh geometry={G.fita} material={azul} /><mesh geometry={G.copa} position={[0, 0.035, 0]} material={tu} /><mesh geometry={G.aba} position={[0, -0.032, 0.045]} rotation={[0.34, 0, 0]} material={mat('#0d1018', 0.03, 0.2)} /><mesh geometry={G.boca} position={[0, 0.012, 0.214]} scale={[0.032, 0.032, 0.012]} material={ouro} /></group>}
 				</group>
 			</group>
@@ -246,7 +247,7 @@ export const Monitor: React.FC<{pos: V3; rot?: number; esc?: number; s: number; 
 	);
 };
 export const Sirene: React.FC<{pos: V3; esc?: number; s: number; k: number}> = ({pos, esc = 1, s, k}) => {
-	const a = s * 7.4, feixe = useShader('uniform float uK; varying vec2 vU; void main(){ gl_FragColor=vec4(vec3(1.,.13,.07)*pow(vU.y,1.8)*.85*uK,1.); }', {uK: k}, {transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide, fog: false});
+	const a = s * 7.4, feixe = useShader('uniform float uK; varying vec2 vU; void main(){ gl_FragColor=vec4(vec3(1.,.13,.07)*pow(vU.y,2.6)*.42*uK,1.); }', {uK: k}, {transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide, fog: false});
 	return (
 		<group position={pos} scale={esc}>
 			<mesh position={[0, -0.12, 0]} material={mat('#5b6f9e', 0.12, 0.4)}><cylinderGeometry args={[0.52, 0.6, 0.26, 36]} /></mesh>
@@ -260,7 +261,7 @@ export const Sirene: React.FC<{pos: V3; esc?: number; s: number; k: number}> = (
 };
 export const Relogio: React.FC<{pos: V3; r?: number; min: number; cor?: string; rot?: number}> = ({pos, r = 1, min, cor = COBALTO, rot = 0}) => (
 	<group position={pos} scale={r} rotation={[0, rot, 0]}>
-		<mesh rotation={[Math.PI / 2, 0, 0]} material={mat('#e4ecff', 0.32, 0.6)}><cylinderGeometry args={[1, 1, 0.08, 64]} /></mesh>
+		<mesh rotation={[Math.PI / 2, 0, 0]} material={mat('#93a8d6', 0.1, 0.8)}><cylinderGeometry args={[1, 1, 0.08, 64]} /></mesh>
 		<mesh position={[0, 0, 0.04]} material={mat('#26355e', 0.15, 0.4)}><torusGeometry args={[1.02, 0.08, 14, 64]} /></mesh><mesh position={[0, 0, 0.1]} material={luzMat(cor, 1.6)}><torusGeometry args={[0.95, 0.012, 8, 64]} /></mesh>
 		{Array.from({length: 12}).map((_, i) => <mesh key={i} position={[Math.sin(i * 0.5236) * 0.8, Math.cos(i * 0.5236) * 0.8, 0.05]} rotation={[0, 0, -i * 0.5236]} material={mat('#101830', 0.02)}><boxGeometry args={[i % 3 ? 0.035 : 0.07, i % 3 ? 0.1 : 0.18, 0.02]} /></mesh>)}
 		<group rotation={[0, 0, (-min / 720) * Math.PI * 2]}><Caixa p={[0, 0.22, 0.07]} t={[0.08, 0.52, 0.02]} m={mat('#101830', 0.02)} /></group>

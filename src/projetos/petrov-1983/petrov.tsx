@@ -29,11 +29,12 @@ const planos = (T: D): Plano[] => [
 		[T.set, [-5, 6.5, 17], [0, 1.4, -2], 50],
 		[T.guerra, [-1.6, 3.6, 13.5], [-0.2, 0.7, -2], 50],
 		[T.bunker, [1.6, -2.4, 10.8], [0, -3.7, -2], 50],
-		[T.stan, [0.6, -3.7, 5.6], [0, -4.1, -2], 50],
-		[T.vigia, [-0.4, -4.0, 4.2], [0, -4.1, -2], 50],
-		[T.satelite, [SAT1[0] - 4.2, 10.5, 10.5], [SAT1[0], SAT1[1] - 0.6, 0], 50],
-		[T.misseis - 0.1, [SILO - 6, 9.5, 15], [SILO - 3.2, 5.5, -2], 50],
-		[T.americ, [SILO - 0.6, 3.2, 12.6], [SILO, 0.1, -2], 50],
+		[T.stan, [0.6, -4.0, 5.8], [0, -4.5, -2], 50],
+		[T.vigia, [-0.4, -4.2, 4.0], [0, -4.6, -2], 50],
+		[T.satelite - 0.05, [SAT1[0] - 3.4, 11.2, 9.6], [SAT1[0], SAT1[1] - 0.4, 0], 50],
+		[T.satelite + 0.4, [SAT1[0] - 1.8, 11.4, 10.4], [SAT1[0] + 0.5, SAT1[1] - 0.6, 0], 50],
+		[T.misseis + 0.15, [SILO - 3.4, 6.6, 14.4], [SILO - 1.6, 2.4, -2], 50],
+		[T.americ + 0.25, [SILO - 0.6, 3.0, 12.2], [SILO, 0.1, -2], 50],
 		[T.cap2, [SILO + 0.4, 1.4, 8.6], [SILO, -0.4, -2], 50],
 	]],
 	[T.cap2, 2, 0, 0.018, 0.5, [
@@ -178,7 +179,7 @@ const Textos: React.FC<{s: number; T: D}> = ({s, T}) => {
 			<Neon s={s} de={T.misseis} ate={T.cap2 - 0.1} tam={180} cor={GELO} cima="NOS MÍSSEIS DOS">EUA</Neon>
 			<Capitulo s={s} de={T.cap2 + 0.1} ate={T.asirene - 0.05} n={2} nome="O ALERTA" cor={ALERTA} />
 			<Neon s={s} de={T.sirene - 0.05} ate={T.na - 0.08} tam={290} cor={ALERTA}>SIRENE</Neon>
-			<Neon s={s} de={T.na + 0.1} ate={T.um1 - 0.1} tam={190} cor={ALERTA} cima="A TELA DIZ">LANÇAMENTO</Neon>
+			<Neon s={s} de={T.na + 0.1} ate={T.um1 - 0.1} tam={260} cor={ALERTA}>NA TELA:</Neon>
 			<Neon s={s} de={T.um1} ate={T.mais - 0.06} tam={250} cor={ALERTA}>1 MÍSSIL</Neon>
 			<Neon s={s} de={T.mais - 0.03} ate={T.se - 0.1} tam={250} cor={ALERTA} cima="E MAIS">+4</Neon>
 			<Neon s={s} de={T.se + 0.05} ate={T.sov - 0.1} tam={210} cor={SOL} cima="SE ELE">CONFIRMAR</Neon>
