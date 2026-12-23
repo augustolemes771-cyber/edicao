@@ -58,8 +58,8 @@ const GG = {
 const F_PELO = `uniform vec3 uB,uR; uniform float uF,uG,uL; varying vec3 vP; varying vec3 vN; varying vec3 vW;
 void main(){ vec3 n=normalize(vN), v=normalize(cameraPosition-vW); float d=abs(dot(n,v)), ri=pow(clamp(1.-d,0.,1.),2.4);
  float l=.2+.8*max(dot(n,normalize(vec3(-.35,.75,.65))),0.); float topo=.45+.55*smoothstep(-.4,.7,n.y);
- vec3 c=uB*l*uL+uR*ri*uF*topo; c=mix(c,uR*(.12+ri*1.5),uG); gl_FragColor=vec4(c,mix(1.,clamp(.05+ri*.95,0.,1.),uG)); }`;
-const matProf = new THREE.MeshBasicMaterial({colorWrite: false, transparent: true});
+ vec3 c=uB*l*uL+uR*ri*uF*topo; c=mix(c,uR*(.12+ri*1.5),uG); gl_FragColor=vec4(c,mix(1.,clamp(.1+ri*1.25,0.,1.),uG)); }`;
+const matProf = new THREE.MeshBasicMaterial({colorWrite: false, transparent: true, polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 4});
 const Malha: React.FC<{g: THREE.BufferGeometry; m: THREE.Material}> = ({g, m}) => <>{m.transparent && <mesh geometry={g} material={matProf} renderOrder={5} />}<mesh geometry={g} material={m} renderOrder={m.transparent ? 6 : 0} /></>;
 export type Braco = {o: V3; c: number};
 export const lerpB = (a: Braco, b: Braco, k: number): Braco => ({o: [0, 1, 2].map((i) => lerp(a.o[i], b.o[i], k)) as V3, c: lerp(a.c, b.c, k)});
@@ -162,18 +162,18 @@ export const Icone: React.FC<{pos: V3; aberto: boolean; tam: number; op?: number
 // ---------------------------------------------------------------- olho gigante, cérebro, feixe
 export const Olho: React.FC<{pos: V3; r: number; rot?: V3; s: number; pupila?: number}> = ({pos, r, rot = [0, 0, 0], s, pupila = 0.2}) => {
 	const m = useShader(`${RUIDO} uniform float uT,uP; varying vec3 vP; varying vec3 vN; varying vec3 vW; void main(){ vec3 p=normalize(vP); float a=acos(clamp(p.z,-1.,1.)), t=atan(p.y,p.x); float fi=.5+.5*sin(t*46.+fbm(vec3(cos(t)*3.,sin(t)*3.,a*7.))*9.); float R=.52;
-		vec3 br=vec3(.62,.56,.76)*(.55+.45*smoothstep(-.5,.8,normalize(vN).y)); float v=smoothstep(.04,.0,abs(fbm(p*5.)-.5))*smoothstep(.55,1.2,a); br=mix(br,vec3(.95,.2,.45),v*.55);
-		float q=(a-uP)/(R-uP); vec3 ir=mix(vec3(.75,1.2,.12),vec3(.42,.16,1.25),smoothstep(.08,.6,q+fi*.18)); ir*=.55+.75*fi; ir*=1.-.75*smoothstep(.78,1.,q);
-		vec3 c=mix(ir,br,smoothstep(R-.015,R+.02,a)); c=mix(vec3(.015,.005,.03),c,smoothstep(uP-.012,uP+.012,a)); vec3 h=normalize(vec3(-.32,.36,.87)); c+=vec3(1.6)*smoothstep(.985,.992,dot(p,h)); c+=vec3(.5)*smoothstep(.994,.997,dot(p,normalize(vec3(.25,-.2,.95))));
+		vec3 br=vec3(.44,.38,.58)*(.5+.5*smoothstep(-.5,.8,normalize(vN).y)); float v=smoothstep(.04,.0,abs(fbm(p*5.)-.5))*smoothstep(.55,1.2,a); br=mix(br,vec3(.95,.2,.45),v*.55);
+		float q=(a-uP)/(R-uP); vec3 ir=mix(vec3(.75,1.2,.12),vec3(.42,.16,1.25),smoothstep(.08,.6,q+fi*.18)); ir*=.4+.6*fi; ir*=1.-.75*smoothstep(.78,1.,q);
+		vec3 c=mix(ir,br,smoothstep(R-.015,R+.02,a)); c=mix(vec3(.015,.005,.03),c,smoothstep(uP-.012,uP+.012,a)); vec3 h=normalize(vec3(-.32,.36,.87)); c+=vec3(1.1)*smoothstep(.989,.994,dot(p,h)); c+=vec3(.5)*smoothstep(.994,.997,dot(p,normalize(vec3(.25,-.2,.95))));
 		vec3 vv=normalize(cameraPosition-vW); c+=vec3(.56,.3,1.)*pow(clamp(1.-dot(normalize(vN),vv),0.,1.),3.)*1.1; gl_FragColor=vec4(c,1.); }`, {uT: s, uP: pupila});
 	return <group position={pos} rotation={rot} scale={r}><mesh material={m}><sphereGeometry args={[1, 72, 54]} /></mesh></group>;
 };
 const geoCerebro = (() => {
-	const g = new THREE.IcosahedronGeometry(1, 48), p = g.attributes.position, h = new Float32Array(p.count);
+	const g = new THREE.IcosahedronGeometry(1, 72), p = g.attributes.position, h = new Float32Array(p.count);
 	for (let i = 0; i < p.count; i++) {
 		const x = p.getX(i), y = p.getY(i), z = p.getZ(i), ax = Math.abs(x) * 1.2;
-		const w = 1.5 * Math.sin(y * 4.3 + z * 2.1) + 1.2 * Math.sin(z * 5.2 - ax * 3.4) + 0.8 * Math.sin(ax * 6.1 + y * 5), f = Math.pow(Math.abs(Math.sin(z * 5.4 + y * 3.4 + ax * 3 + w)), 0.55);
-		const sulco = Math.exp(-Math.pow(x / 0.055, 2)) * (y > -0.35 ? 1 : 0), k = 0.9 + 0.1 * f - 0.17 * sulco;
+		const w = 1.9 * Math.sin(y * 6.1 + z * 3.3) + 1.7 * Math.sin(z * 7.4 - ax * 5.2 + 1) + 1.2 * Math.sin(ax * 9.3 + y * 8.1), f = Math.pow(Math.abs(Math.sin(z * 4.2 + y * 3.6 + ax * 2.4 + w * 1.15)), 0.5);
+		const sulco = Math.exp(-Math.pow(x / 0.055, 2)) * (y > -0.35 ? 1 : 0), k = 0.88 + 0.12 * f - 0.17 * sulco;
 		h[i] = f * (1 - sulco);
 		p.setXYZ(i, x * k * 0.92, (y < -0.25 ? -0.25 + (y + 0.25) * 0.55 : y) * k * 0.93, z * k * 1.24);
 	}
@@ -182,7 +182,7 @@ const geoCerebro = (() => {
 	return g;
 })();
 export const Cerebro: React.FC<{pos: V3; esc: number; rot: V3; s: number; pulso: number}> = ({pos, esc, rot, s, pulso}) => {
-	const m = useShader(`uniform float uT,uK; varying vec3 vP; varying vec3 vN; varying vec3 vW; varying float vH; void main(){ vec3 n=normalize(vN),v=normalize(cameraPosition-vW); float ri=pow(clamp(1.-dot(n,v),0.,1.),2.5), l=.25+.75*max(dot(n,normalize(vec3(-.4,.7,.6))),0.); vec3 c=mix(vec3(.10,.03,.3),vec3(.62,.3,.85),smoothstep(.25,.95,vH))*l; float on=.5+.5*sin(vP.z*4.-uT*5.); c+=vec3(1.1,.15,.55)*(1.-smoothstep(.1,.45,vH))*(.45+.5*on); c+=vec3(.7,1.,.15)*uK*(1.-smoothstep(.0,.6,vH))*1.2; c+=vec3(.56,.36,1.)*ri*1.2; gl_FragColor=vec4(c,1.); }`, {uT: s, uK: pulso}, {},
+	const m = useShader(`uniform float uT,uK; varying vec3 vP; varying vec3 vN; varying vec3 vW; varying float vH; void main(){ vec3 n=normalize(vN),v=normalize(cameraPosition-vW); float ri=pow(clamp(1.-dot(n,v),0.,1.),2.5), l=.25+.75*max(dot(n,normalize(vec3(-.4,.7,.6))),0.); vec3 c=mix(vec3(.07,.015,.2),vec3(.46,.2,.62),smoothstep(.35,.95,vH))*l; float on=.5+.5*sin(vP.z*4.-uT*5.); c+=vec3(1.1,.15,.55)*(1.-smoothstep(.12,.42,vH))*(.3+.5*on); c+=vec3(.7,1.,.15)*uK*(1.-smoothstep(.05,.45,vH))*.5; c+=vec3(.56,.36,1.)*ri*1.2; gl_FragColor=vec4(c,1.); }`, {uT: s, uK: pulso}, {},
 		'attribute float aH; varying float vH; varying vec3 vP; varying vec3 vN; varying vec3 vW; void main(){ vH=aH; vP=position; vN=normalize(mat3(modelMatrix)*normal); vec4 w=modelMatrix*vec4(position,1.); vW=w.xyz; gl_Position=projectionMatrix*viewMatrix*w; }');
 	return <group position={pos} rotation={rot} scale={esc * (1 + 0.02 * Math.sin(s * 6))}><mesh geometry={geoCerebro} material={m} /><mesh position={[0, -0.52, -0.72]} scale={[0.5, 0.3, 0.38]} material={mat('#7a3ab0', 0.3)}><sphereGeometry args={[1, 24, 18]} /></mesh><mesh position={[0, -0.78, -0.32]} rotation={[0.35, 0, 0]} material={mat('#6a32a0', 0.3)}><cylinderGeometry args={[0.15, 0.11, 0.7, 16]} /></mesh></group>;
 };
