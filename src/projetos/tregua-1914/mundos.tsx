@@ -299,6 +299,7 @@ export const Ordem: React.FC<{s: number; T: D}> = ({s, T}) => {
 					{carimbo > 0 && <group position={[0, -0.08, 0.06]} rotation={[0, 0, 0.16]} scale={lerp(2, 1, carimbo)}>{[[0, 0.27, 1.72, 0.05], [0, -0.27, 1.72, 0.05], [0.86, 0, 0.05, 0.59], [-0.86, 0, 0.05, 0.59]].map(([x, y, w, h], i) => <mesh key={i} position={[x, y, 0]} material={luzMat('#e8140a', 1)}><boxGeometry args={[w, h, 0.03]} /></mesh>)}<Letreiro texto="PROIBIDO" tam={0.245} pos={[0, 0, 0]} cor="#e8140a" forca={1} /></group>}
 				</group>}
 			</group>}
+			{s > T.proib && s < T.a && [[42.4, -3.5, 1.3], [44.6, -1.2, 0.8], [46.6, -5, 1.6]].map(([x, z, e], i) => <Toco key={x} pos={[x, -0.1, z]} esc={e} rot={i * 2} />)}
 			{/* 1915: a árvore que se apaga; depois, a vela na lama entre os dois chapéus */}
 			{s > T.no - 0.9 && <group position={[FIMX, 0, 0]}>
 				<pointLight position={[0, 1.8, 1.2]} intensity={8 * (1 - apaga) * f} distance={13} color="#ffb060" />
@@ -310,9 +311,9 @@ export const Ordem: React.FC<{s: number; T: D}> = ({s, T}) => {
 				{[-2.6, 2.6].map((x, i) => <Soldado key={x} lado={i ? 'al' : 'br'} pos={[x, -0.05, 0.3]} rot={(x < 0 ? -1 : 1) * lerp(0.4, 1.7, eio((s - T.quase) / 1.2))} esc={1.05} s={s} i={i * 4 + 1} cabeca={[0.25 * apaga, 0, 0]} />)}
 				{/* os generais, longe, num palanque frio que se apaga */}
 				{s > T.a - 0.5 && some < 0.99 && <group position={[0, lerp(1.6, 3.1, eo((s - T.a + 0.4) / 0.6)) - some * 0.5, -5.2]}>{[-1.45, 1.45].map((x, i) => <group key={x} position={[x, 0, 0]}><mesh position={[0, -0.22, 0]} material={mat('#22443a', 0.15)}><boxGeometry args={[1.9, 0.4, 1.4]} /></mesh><mesh position={[0, -0.02, 0.72]} material={luzMat([PINHO, AZEV][i], 1.4 * (1 - some) + 0.02)}><boxGeometry args={[1.9, 0.05, 0.04]} /></mesh><Soldado lado={i ? 'al' : 'br'} oficial pos={[0, 0, 0]} rot={(i ? 1 : -1) * some * 2.6} esc={1.15} s={s} i={i * 3 + 1} dir={{o: [0.3, 0, 0.35], c: -1.2}} esq={{o: [0.3, 0, 0.35], c: -1.2}} bigode /></group>)}</group>}
-				<mesh geometry={geoLama} position={[0, 0.03, 3.3]} material={mat('#33241a', 0.05, 0.75)} />{[[-1.25, 4.1, 0.5], [1.35, 4.2, 0.42], [0.15, 4.45, 0.36]].map(([x, z, q]) => <mesh key={x} position={[x, 0.13, z]} rotation={[-Math.PI / 2, 0, 0]} scale={[q, q * 0.55, 1]} material={mat('#1c4a40', 0.12, 0.12)}><circleGeometry args={[1, 30]} /></mesh>)}
+				<mesh geometry={geoLama} position={[0, 0.03, 3.3]} material={mat('#33241a', 0.05, 0.75)} />
 				<Vela pos={[0, 0.14, 3.55]} s={s} k={lama} esc={2.1} halo={0.9} /><Quepe pos={[-0.62, 0.24, 3.6]} rot={[-0.12, 0.45, 0.14]} esc={1.25} /><Capacete pos={[0.64, 0.14, 3.6]} rot={[-0.1, -0.4, -0.14]} esc={1.25} />
-				{lama > 0 && Array.from({length: 26}).map((_, i) => { const a = i * 2.4, r = 1.8 + i * 0.32, z = 3.5 - Math.abs(Math.sin(a)) * r; return <Vela key={i} pos={[Math.cos(a) * r, 0.02, z]} s={s} i={i} k={eo((s - T.veio2 - 0.35 - i * 0.045) / 0.3)} esc={1.5} />; })}
+				{lama > 0 && Array.from({length: 26}).map((_, i) => { const a = i * 2.4, r = 1.8 + i * 0.32, z = 3.5 - Math.abs(Math.sin(a)) * r; return <Vela key={i} pos={[Math.cos(a) * r, -0.06, z]} s={s} i={i} k={eo((s - T.veio2 - 0.35 - i * 0.045) / 0.3)} esc={0.001 + 1.5 * eo((s - T.veio2 - 0.35 - i * 0.045) / 0.3)} />; })}
 			</group>}
 			<Neve s={s} n={260} /><Neve s={s} c={[FIMX, 0, 0]} n={300} />
 		</group>
