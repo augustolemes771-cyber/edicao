@@ -5,7 +5,8 @@
   "REPETIÇÕES SUSPEITAS do ads-literal (5) = frases paralelas da copy (o problema/ajuda na/na forma/Complexo B/toma toma), transcrição lida inteira; uma tomada só, sem cortes de tomada.",
   "Whisper do bruto adiantado 0,3 a 1,4 s: transcrição encaixada por alinhamento forçado MMS_FA (original em transcricao-orig.json).",
   "piii: 'perigoso' medido na energia (9.26-9.84 s do bruto); legenda censurada PERIG@SO de propósito (transcricao-editada esperado).",
-  "Legenda azul em Montserrat Black: a captura do EDITOR usa sans geométrica pesada e ele pede 'a mesma tipografia da foto'."
+  "Legenda azul em Montserrat Black: a captura do EDITOR usa sans geométrica pesada e ele pede 'a mesma tipografia da foto'.",
+  "Aviso legenda-sincronia 'TOMA TOMA E NÃO SENTE' é falso: legenda (78,85/79,37/79,87/80,53 s do bruto) bate com o ataque medido na energia; quem erra é o Whisper do final."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
@@ -13,6 +14,10 @@
  "headline": null,
  "cortar": [],
  "manter": [
+  [
+   0.76,
+   0.95
+  ],
   [
    84.34,
    84.46
