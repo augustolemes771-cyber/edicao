@@ -1,0 +1,32 @@
+{
+ "_roteiro": "Fernanda: 18/12 AD 05 - Complexo B Revita Beauty (seção AD 05 - Complexo B - Revita de rot/fe.md; não mostra o produto: B-roll do pote sem fundo, pequeno, por cima, sem tela dividida); 2 personagens como a ref ssstik.io_1795281074632: 1 arquivo com os 2 lados -> duplas-lado (entrada/lote2312b/fe-1812-ad05-duplas.json, escala 1.0, saiEntra pela esquerda, mascaraR); gancho 0-22,91 s; comprimido no copo em cada resposta; legenda vermelho padrão; seta do CTA até o fim; sem headline; sem música",
+ "_copy": "Eu deito pra dormir e meus pés começam a queimar, parece que tão pegando fogo. Vitamina B12. Fica aquele formigamento nos pés e nas mãos, que vai e volta. Vitamina B6. Eu como banana todo dia e, mesmo assim, a cãibra me pega. Vitamina B1. Eu ando tão esquecida que nem lembro o que almocei ontem. Vitamina B9. O problema é que, pra conseguir todas essas vitaminas, eu ia ter que comprar cada uma separada. Sai caríssimo, e eu ia virar um porta-comprimidos ambulante, tomando cápsula o dia inteiro. E foi justamente por isso que eu pesquisei e descobri que existe um suplemento com o complexo B completo, tudo num pote só. Mas antes de comprar o seu, você precisa verificar se a fórmula traz a B12 e a B9 na forma metilada, que é a forma ativa, aquela que o corpo reconhece e aproveita. E se traz a B6 e a B1 junto, porque elas trabalham em conjunto. E tudo isso eu encontrei nesse aqui: o Complexo B da Revita Beauty. Olha só, são as 8 vitaminas do complexo B, uma cápsula por dia, e o potinho dura 2 meses. Só não cometa o erro que eu cometi. Eu comprei pagando o preço cheio, e logo depois ele entrou em promoção. Dá pra levar 1, 2 ou 3 potes, e quem leva mais de um já deixa a rotina garantida por meses. Mas é oferta relâmpago e pode acabar a qualquer momento. Se o link ainda estiver aparecendo aqui embaixo pra você, é porque ainda tem unidade. Então corre.",
+ "_avisos": [
+  "orig.mov = gravação da criadora; bruto.mov = gancho em duplas + corpo.",
+  "Transcrição por alinhamento forçado MMS_FA no bruto novo, na ordem da conversa; o 'Vitamina B1' repetido pelo Whisper em 55-60 s do original é alucinação (sem voz ali); 'porta comprimido' = o que ela fala.",
+  "Máscara de quem responde afinada (mascara-fina.mp4) para tirar a borda clara entre as duas.",
+  "ads-literal: REPETIÇÃO SUSPEITA = as duas menções de 'Complexo B' da própria copy.",
+  "B-roll = PNG sem fundo sobreposto DEPOIS do render (out/fe-1812-render.sh); remontar exige refazer a sobreposição.",
+  "AVISAR O USUÁRIO: par 1, quem responde em câmera lenta 1.87x (passa de 1,85x): a criadora não gravou a espera (2.12 s gravados para 3.90 s de fala da outra)"
+ ],
+ "_pendenciasUsuario": [],
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "semRegravacao": true,
+ "semGrafia": true,
+ "cortar": [],
+ "manter": [
+  [
+   0,
+   22.91
+  ]
+ ],
+ "fotos": [],
+ "produto": [],
+ "sons": [],
+ "split": [],
+ "seta": 83.6,
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter"
+}
