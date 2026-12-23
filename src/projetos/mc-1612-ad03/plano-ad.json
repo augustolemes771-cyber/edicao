@@ -81,7 +81,24 @@
  "fotos": [],
  "produto": [],
  "split": [],
- "_avisos": [],
- "_pendenciasUsuario": [],
+ "_avisos": [
+  "Legenda no formato da captura 2026-12-13 105041 (branca, borda preta, marcação azul #0C62D6, Montserrat Black = sem serifa geométrica como na foto) por out/mc-1612-ad03-montar-azul.py.",
+  "Legenda encaixada por alinhamento forçado MMS_FA (Whisper adiantado até 1 s); original em transcricao-orig.json. 'perigosa' censurada na legenda (PERIG@SA) de propósito: transcricao-editada é esperado.",
+  "REPETIÇÕES do ads-literal = frases paralelas da copy, mantidas; nenhuma tomada errada.",
+  "Selo BIGVU coberto com retângulo preto; pote sem fundo sobreposto depois do montar-ads (out/mc-1612-ad03-sobrepor.py).",
+  "2 arquivos emendados em 15,233 s: bruto-gancho.mov (+2,3 dB) + corpo (mc-1612-ad03b).",
+  "Whisper: 'RevitaVilt' = 'Revita Beauty'; 'cionocobalamina' = 'cianocobalamina'.",
+  "SEM CTA: a gravação 'AD 03 (1)' acaba no meio de 'O produto...' (153,36 s); o pedaço solto (167,6 s do bruto único em diante) foi cortado e o vídeo termina em 'que a gente encontra por aí'. Seta posta na última frase (161,6 s) até o fim."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "audio-bruto",
+   "pediu": "'É produto original, bem embalado e com pronta entrega. Já deixei o link aqui abaixo. É só apertar e pegar a sua.' com a seta até o fim",
+   "temos": "o arquivo 'AD 03 (1)' no Drive termina cortado em 'O produto...' (153,4 s): o CTA não foi gravado/enviado",
+   "fez": "terminou na última frase completa, com a seta na frase final",
+   "pergunta": "O AD 03 da Maria Clara veio sem o final (chamada para o link). [pedir para ela gravar/enviar só o final] [usar o final do AD 02 dela, mesma fala] [postar assim]",
+   "bloqueia": false
+  }
+ ],
  "seta": 161.6
 }

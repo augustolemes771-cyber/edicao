@@ -60,6 +60,12 @@
  "fotos": [],
  "produto": [],
  "split": [],
- "_avisos": [],
+ "_avisos": [
+  "Legenda no formato da captura 2026-12-13 105041 (branca, borda preta, marcação azul #0C62D6, Montserrat Black = sem serifa geométrica como na foto) por out/mc-1612-ad03-montar-azul.py.",
+  "Legenda encaixada por alinhamento forçado MMS_FA (Whisper adiantado até 1 s); original em transcricao-orig.json. 'perigosa' censurada na legenda (PERIG@SA) de propósito: transcricao-editada é esperado.",
+  "REPETIÇÕES do ads-literal = frases paralelas da copy, mantidas; nenhuma tomada errada.",
+  "Selo BIGVU coberto com retângulo preto; pote sem fundo sobreposto depois do montar-ads (out/mc-1612-ad03-sobrepor.py).",
+  "Whisper: 'precisa ser parado' = 'precisa separado' (grafia corrigida). O 'B' de 'complexo B' (126,24-126,43 s) era cortado como pausa: protegido com manter."
+ ],
  "_pendenciasUsuario": []
 }
