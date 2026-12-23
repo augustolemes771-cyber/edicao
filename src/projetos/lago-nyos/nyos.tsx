@@ -87,17 +87,17 @@ const planos = (T: D): Plano[] => [
 	]],
 	[T.sem, 1, 0.42, [
 		[T.sem, [2.4, -4.8, 7.6], [0, -3.2, 0.7]],
-		[T.quem2, [-1.0, -3.4, 6.8], [0, -2.2, 0.7]],
-		[T.mesmo, [-1.6, -1.4, 8.2], [0, -0.2, 0.7]],
+		[T.quem2, [-1.0, -4.0, 6.8], [0, -3.4, 0.7]],
+		[T.mesmo, [-1.6, -3.0, 7.8], [0, -2.9, 0.7]],
 	]],
 	[T.mesmo, 1, 0.42, [
 		[T.mesmo, [1.8, 3.6, 15.6], [0, 2.9, 0.7]],
 		[T.agora - 0.1, [0.2, 4.2, 17.4], [0, 3.6, 0.7]],
 	]],
 	[T.agora - 0.1, 0, 0.42, [
-		[T.agora - 0.1, [-1.4, 3.6, 13.4], [0, 4.6, -10]],
-		[T.salvar, [0.3, 2.9, 11.6], [0, 4.4, -10]],
-		[T.cta, [0.6, 2.7, 10.6], [0, 4.3, -10]],
+		[T.agora - 0.1, [-1.4, 3.6, 13.4], [0, 5.2, -10]],
+		[T.salvar, [0.3, 2.9, 11.6], [0, 5.0, -10]],
+		[T.cta, [0.6, 2.7, 10.8], [0, 5.0, -10]],
 	]],
 	[T.cta, 0, 0.42, [
 		[T.cta, [-1.6, 5.0, 17.4], [0, 5.4, -10]],
@@ -171,7 +171,7 @@ const Textos: React.FC<{s: number; T: D}> = ({s, T}) => {
 			<Txt s={s} de={T.sem + 0.08} ate={T.quem2 - 0.08} tam={205} cor={COBRE}>SEM BOMBA</Txt>
 			<Txt s={s} de={T.quem2} ate={T.mesmo - 0.12} tam={230} cor={GAS} cima="QUEM EMPURRA É">O GÁS</Txt>
 			<Txt s={s} de={T.mesmo + 0.08} ate={T.agora - 0.2} tam={260} cor={COBRE} cima="O MESMO GÁS QUE">MATOU</Txt>
-			<Txt s={s} de={T.agora + 0.05} ate={T.cta - 0.1} tam={270} cor={LAMP} cima="AGORA TRABALHA PRA">SALVAR</Txt>
+			<Txt s={s} de={T.agora + 0.05} ate={T.cta - 0.1} tam={205} cor={LAMP} cima="AGORA TRABALHA PRA">SALVAR</Txt>
 			{s > T.cta && ctaSai > 0 && (
 				<div style={{position: 'absolute', inset: 0, opacity: cta * ctaSai}}>
 					<div style={{position: 'absolute', top: 215, width: '100%', textAlign: 'center', fontFamily: anton, fontSize: 210, lineHeight: 1, color: '#fff8f0', textShadow: brilhoTxt(GAS)}}>SEGUE</div>
@@ -216,7 +216,7 @@ export const lagoNyos: React.FC<{cena: CenaPeca}> = ({cena}) => {
 			</ThreeCanvas>
 			<div style={{position: 'absolute', width: 1080, height: 1920, transform: `scale(${width / 1080})`, transformOrigin: '0 0'}}>
 				<div style={{position: 'absolute', inset: 0, background: 'radial-gradient(ellipse at 50% 46%, transparent 55%, rgba(14,5,2,.5) 100%), linear-gradient(rgba(18,7,4,.6), transparent 36%)'}} />
-				{!volta && <div style={{position: 'absolute', left: 0, right: 0, top: 1210, height: 420, opacity: L((s - 0.1) / 0.4) * L((T.cta - s) / 0.3), background: 'radial-gradient(closest-side, rgba(16,12,12,.5) 0%, rgba(16,12,12,.36) 35%, rgba(16,12,12,.13) 68%, transparent 100%)'}} />}
+				{!volta && <div style={{position: 'absolute', left: 0, right: 0, top: 1210, height: 420, opacity: L((s - 0.1) / 0.4) * L((T.cta - s) / 0.3), background: 'radial-gradient(closest-side, rgba(16,12,12,.3) 0%, rgba(16,12,12,.22) 35%, rgba(16,12,12,.08) 68%, transparent 100%)'}} />}
 				<Textos s={s} T={T} />
 				{pl.slice(1).map((p, j) => <Passagem key={j} s={s} t={p[0]} curta={p[1] === pl[j][1]} />)}
 			</div>
