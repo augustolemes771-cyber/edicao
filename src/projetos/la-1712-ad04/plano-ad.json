@@ -1,0 +1,42 @@
+{
+ "_roteiro": "Larissa: 17/12 AD 04 - Rejuvex Ultra (Life In) (mostra o produto na mão até o fim: sem B-roll). 2 personagens como a ref ssstik.io_1795281074632: 1 arquivo com os 2 lados -> scripts/duplas-lado.py entrada/lote2312b/la-1712-ad04-duplas.json (escala 1.0, sem espelho, quem pergunta fica ouvindo como na ref, mascaraR); gancho 0-26.5 s. Seta do CTA até o fim; sem headline (a ficha não pede); sem música.",
+ "_copy": "Eu passo creme e a minha pele continua parecendo velha do mesmo jeito. Toma colágeno hidrolisado. \u000bMeu bigodinho chinês já não dava mais pra esconder, e o meu olho tava caindo. Toma ácido hialurônico. \u000bMinha mão, o tchauzinho do braço, o colo e o pescoço, tudo com aspecto de mexerica velha. A pele mole, sem sustentação. Toma resveratrol. Eu sentia que o tempo tava me cobrando mais rápido do que deveria. O problema é que, pra conseguir tudo isso, eu ia ter que comprar cada um separado: colágeno num pote, ácido hialurônico em outro, resveratrol em outro, retinol em outro, biotina em outro.\u000b Sai caríssimo, e eu ia virar uma porta-potes ambulante, tomando um monte de coisa o dia inteiro. E foi justamente por isso que eu pesquisei e descobri que existe um suplemento com tudo isso numa cápsula só.\u000b Mas antes de comprar o teu, tu precisa verificar se a fórmula traz mais do que só colágeno, como ácido hialurônico, resveratrol, retinol e biotina. O colágeno hidrolisado dá suporte estrutural à pele, o ácido hialurônico ajuda na retenção de água, a biotina atua também em cabelos e unhas, e o resveratrol e o retinol são antioxidantes que combatem os radicais livres. E tudo isso eu encontrei nesse suplemento aqui. O Rejuvex Ultra, da Life In Suplementos. Só não comete o erro que eu cometi. Eu comprei e paguei o preço cheio, e ele acabou de entrar em promoção.\u000bDá pra levar 1, 2 ou 3 potes, e quem leva mais de um já deixa a rotina garantida por meses. Mas é uma oferta relâmpago e pode acabar a qualquer momento. Então, se o link ainda estiver aparecendo aqui embaixo pra ti, significa que ainda restam algumas unidades em estoque.\u000b Mas elas não duram muito. Então corre.",
+ "_avisos": [
+  "orig.mov = gravação da criadora. Transcrição por alinhamento forçado MMS_FA no original, levada ao bruto novo pelo mapa do duplas.json; texto = o que ela FALA.",
+  "Tomada repetida \"O problema é que para conseguir tudo isso, eu ia ter que comprar cada um separado\" (65.9-75.5 s do original): fica 1 vez, emendada nas pausas (68.2 e 73.2 s).",
+  "AVISAR O USUÁRIO: par 3, quem responde em câmera lenta 1.89x (passa de 1,85x): a criadora não gravou a espera (3.90 s gravados para 7.30 s de fala da outra)"
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "Roupas dos personagens diferentes",
+   "temos": "as duas com a MESMA blusa marrom; só os óculos diferenciam quem responde",
+   "fez": "montado como gravado, as duas no mesmo quadro",
+   "pergunta": "As duas personagens estão com a mesma blusa. [aceitar assim] [pedir regravação do gancho]",
+   "bloqueia": false
+  }
+ ],
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "split": [],
+ "fotos": [],
+ "fundo": [],
+ "sons": [],
+ "produto": [],
+ "semRegravacao": true,
+ "cortar": [
+  [
+   33.95,
+   38.78
+  ]
+ ],
+ "manter": [
+  [
+   0,
+   26.5
+  ]
+ ]
+}
