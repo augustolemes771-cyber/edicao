@@ -8,7 +8,9 @@
   "manter 55.47-55.62 (/s/ de 'estão'), 84.74-84.88 (fim de 'prática'), 120.04-120.17 (/s/ de 'principais').",
   "A criadora acrescentou no começo 'Você não tá velha? Será que tá faltando só isso no seu corpo?', que não está na copy: mantido como gravado.",
   "O comprimido no copo de vidro, pedido à criadora no 1º parágrafo, não aparece em nenhum quadro: material não gravado.",
-  "semGrafia: legenda segue a fala ('muita atenção', não 'muito a atenção')."
+  "semGrafia: legenda segue a fala ('muita atenção', não 'muito a atenção').",
+  "Piii: no 1º final (volume 0,23) saiu a -21,4 dB, abaixo da fala vizinha; +5,5 dB aplicados só na janela 9,066-9,632 s do final (vídeo copiado, áudio AAC refeito) -> -15,9 dB, p90 da fala -15,0. Volume do plano atualizado para 0,43, equivalente numa remontagem.",
+  "Avisos legenda-sincronia do portão (3,5-7,5 e 13,7-15,5 s) são falsos: energia do bruto (/ʒ/ de 'hoje' em 6,40 e de 'gente' em 18,21-18,28 s) bate com a legenda; o Whisper do final adianta as palavras para dentro da pausa."
  ],
  "_pendenciasUsuario": [],
  "estiloLegenda": "vermelho",
@@ -44,7 +46,7 @@
    "de": 10.885,
    "arquivo": "public/projetos/la-1612-ad02/piii.wav",
    "dur": 0.635,
-   "volume": 0.23
+   "volume": 0.43
   }
  ],
  "fotos": [],
