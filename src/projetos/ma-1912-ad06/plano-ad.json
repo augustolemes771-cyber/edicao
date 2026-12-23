@@ -5,11 +5,20 @@
   "Gravação em 1 arquivo: as 4 queixas seguidas e depois as 4 respostas; o duplas-lado intercala na ordem da copy",
   "Transcrição = texto falado com tempos por alinhamento forçado MMS_FA no original (out/ma-1912-alinhar.py), levados ao bruto novo pelo mapa do duplas.json",
   "cortar: tomada 'Olha só, é uma oferta relâmpago e ela pode acabar a qualquer momento. De novo.' (158,0-164,1 s do original); fica a última. A 1ª tomada da imunidade ('Minha imunidade está lá embaixo, mesmo dormindo. Desculpa', 31-35 s do original) ficou fora do gancho",
-  "par 1: quem responde ouve em câmera lenta interpolada 5,5x (só 1,06 s de espera gravada antes da 1ª resposta)",
+  "quem responde gravou cada resposta num clipe separado; a espera usa só o começo do clipe da própria resposta (sem atravessar o corte), em câmera lenta interpolada",
   "rosto.json: no gancho queixo = 1080 e picos da mão (> 1250) trocados pela mediana dos vizinhos (original em rosto-orig.json)",
   "legenda: 'O que sai caríssimo' (ela diz algo como 'o que sai (é o) caríssimo'); 'Revita Beauty' e 'potes' corrigidos do Whisper ('evita built', 'spots')"
  ],
- "_pendenciasUsuario": [],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "quem responde ouvindo, na tela, enquanto a outra fala (como na ref)",
+   "temos": "espera gravada curta antes de cada resposta",
+   "fez": "espera em câmera lenta interpolada (5,5x; 1,95x; 3,7x; 2,9x)",
+   "pergunta": "Está bom assim ou a criadora passa a gravar uns 5 s ouvindo calada antes de cada resposta? [está bom] [pedir para gravar]",
+   "bloqueia": false
+  }
+ ],
  "split": [],
  "fotos": [],
  "produto": [
