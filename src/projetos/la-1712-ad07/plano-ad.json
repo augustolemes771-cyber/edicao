@@ -1,0 +1,43 @@
+{
+ "_roteiro": "Larissa: 17/12 AD 07 - Magnésio 5 em 1 Soufit (MOSTRA o pote de 'esse produto aqui' ~127 s até o fim: sem B-roll); camiseta branca no vídeo todo; piii em 'perigoso'; legenda branca, borda preta e marcação vermelha; seta do CTA até o fim; sem headline; sem música.",
+ "_copy": "Bom, hoje é meu quarto dia tomando magnésio e toma cuidado com o que você tá comprando, porque ele é perigoso. Fica comigo que eu vou te explicar o que você precisa saber antes de começar a usar. Bom, muita gente toma magnésio e fala que depois não vê diferença nenhuma, e eu vou te explicar o porquê de uma forma bem direta. Eu sempre fui a que mais se cuida das minhas amigas. Comida certinha, caminhada, tudo em dia, e mesmo assim chegava no fim do dia com o corpo travado, o ombro tenso e a perna pesada. A rotina estressante, a noite mal dormida, aquela sensação de que o corpo não desliga. Eu tentei chá, banho quente, alongamento de internet, e continuava do mesmo jeito. E o problema não era falta de cuidado. Eu até fazia tudo com a melhor das intenções. O problema é o que pode estar faltando no prato. O magnésio é o que auxilia no funcionamento muscular e neuromuscular. Ele ajuda a completar o que a alimentação do dia a dia muitas vezes não entrega. Por isso ele é tão procurado por quem vive na correria e quer cuidar do corpo. Só que o erro começa na forma. O magnésio em pó, normalmente, é aquele que você precisa preparar, tem gosto que nem todo mundo aguenta e você enjoa de tomar. E aí você toma um dia, esquece no outro, e nunca cria constância. E suplemento só faz sentido quando você toma todo dia, de preferência no mesmo horário. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. Magnésio não é tudo igual. Se você pega qualquer um na prateleira sem olhar o rótulo, não sabe o que está levando. E é exatamente por isso que muita gente toma, toma, toma e não sabe nem o que está tomando. Mas agora vem a parte prática. Em vez de comprar tudo separado, que sai caro, e virar um porta-suplementos ambulante, esse produto aqui, o Magnésio 5 em 1 da Soufit, me chamou muito a atenção. Ele tem os 5 magnésios que o corpo humano precisa. Ou seja, você não precisa montar a fórmula sozinha. São 2 cápsulas e pronto. Outra coisa que eu gosto é que é em cápsula: não tem pó, não tem copo pra lavar e não tem gosto ruim pra encarar. Foi o que a minha amiga me indicou, e magnésio é um tipo de suplemento muito usado lá fora. Já deixei o link aqui embaixo. Se estiver aparecendo, é porque ainda tem estoque disponível.",
+ "_avisos": [
+  "Tomada errada cortada 86,34-87,70 s: 'E é aí que você toma...', refeita a seguir. Outras REPETIÇÕES SUSPEITAS = frases paralelas da copy.",
+  "'O' que o Whisper pôs em 145,04 s é silêncio (energia -48 a -54 dB): tirado; a fala é 'o gosto, que é em cápsula'.",
+  "Música só no nome do arquivo (regra 13).",
+  "Whisper do bruto adiantado ~0,4 s no vídeo inteiro: tempos encaixados por alinhamento forçado MMS_FA (out/la-1712-ad06-alinhar.py); original em transcricao-orig.json.",
+  "Pote com rótulo invertido: a câmera frontal gravou espelhado; mantido como gravado.",
+  "semGrafia: a legenda segue a fala ('chamou muita atenção').",
+  "piii medido pela energia; palavra bipada sai com @ na legenda (alarme falso conhecido transcricao-editada)."
+ ],
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "_pendenciasUsuario": [],
+ "estiloLegenda": "vermelho",
+ "velocidade": 1.1,
+ "headline": null,
+ "fotos": [],
+ "produto": [],
+ "semGrafia": true,
+ "cortar": [
+  [
+   86.27,
+   89.19
+  ]
+ ],
+ "manter": [],
+ "mudosBruto": [
+  [
+   7.63,
+   8.25
+  ]
+ ],
+ "sons": [
+  {
+   "de": 7.63,
+   "arquivo": "public/projetos/la-1712-ad07/piii.wav",
+   "dur": 0.62,
+   "volume": 1.0
+  }
+ ]
+}
