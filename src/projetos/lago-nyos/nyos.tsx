@@ -235,7 +235,7 @@ export const cenasNyos = (b: Busca): Cena[] => {
 		eogas: i('E o gás') - 0.16, veio: b.at('Veio'), magma: b.at('magma'), abaixo: i('bem abaixo'), ficava: b.at('Ficava'), preso: b.at('preso'), pressao: i('pela pressão'), refri: i('como num') - 0.1, naquela: i('Naquela noite, a'), abriu: b.at('abriu'),
 		desde: b.at('Desde') - 0.16, tubo: i('um tubo'), puxa: b.at('puxa'), solta: i('e solta'), chafariz: b.at('chafariz'), sem: i('Sem bomba') - 0.12, quem2: i('quem empurra'),
 		mesmo: i('O mesmo') - 0.12, agora: i('agora trabalha'), salvar: b.at('salvar'),
-		cta: i('Segue Histórias') - 0.12, handle: b.at('Motions'), porque: b.at('Porque'), fim: b.say('Porque, naquela noite').fim + 0.33,
+		cta: i('Segue Histórias') - 0.12, handle: b.at('Motions'), porque: b.at('Porque'), fim: b.say('Porque, naquela noite').fim + 0.367,
 	};
 	const sons: [number, Som, number][] = [
 		[0, 'grave', 0.5], [T.pessoas, 'apagao', 0.4], [T.casas, 'pro_whoosh_curto', 0.4], [T.final, 'pro_swipe', 0.4], [T.segura, 'subida', 0.35],
@@ -251,6 +251,6 @@ export const cenasNyos = (b: Busca): Cena[] => {
 	const base = {tipo: 'peca' as const, nome: 'lagoNyos', modo: 'cheia' as const, dados: {T, mistura: true}, som: null, sai: 'corte' as const};
 	return [
 		{...base, de: 0, ate: T.cta, sons: ok.filter((x) => x.em < T.cta)} as Cena,
-		{...base, de: T.cta, ate: T.fim, esconderLegenda: true, sons: ok.filter((x) => x.em >= T.cta)} as Cena,
+		{...base, de: T.cta, ate: T.fim + 0.05, esconderLegenda: true, sons: ok.filter((x) => x.em >= T.cta)} as Cena,
 	];
 };
