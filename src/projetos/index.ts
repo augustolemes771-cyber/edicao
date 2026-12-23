@@ -113,6 +113,16 @@ import {edicaoSimples23120809} from './edicao-simples-2312-0809/edit';
 import {vocePix} from './voce-pix/edit';
 import {voceTartaruga} from './voce-tartaruga/edit';
 import {voceFogo} from './voce-fogo/edit';
+import {la1612Ad02} from './la-1612-ad02/edit';
+import {fe1812Ad03} from './fe-1812-ad03/edit';
+import {fe1812Ad02} from './fe-1812-ad02/edit';
+import {la1612Ad01} from './la-1612-ad01/edit';
+import {fe1812Ad01} from './fe-1812-ad01/edit';
+import {la1612Ad03} from './la-1612-ad03/edit';
+import {la1612Ad04} from './la-1612-ad04/edit';
+import {la1612Ad05} from './la-1612-ad05/edit';
+import {la1612Ad06} from './la-1612-ad06/edit';
+import {ma1912Ad01} from './ma-1912-ad01/edit';
 
 export const projetos: Record<string, Edit> = {
 	'festa-2112-0122': festa21120122,
@@ -229,4 +239,14 @@ export const projetos: Record<string, Edit> = {
 	'voce-pix': vocePix,
 	'voce-tartaruga': voceTartaruga,
 	'voce-fogo': voceFogo,
+	'la-1612-ad02': la1612Ad02,
+	'fe-1812-ad03': fe1812Ad03,
+	'fe-1812-ad02': fe1812Ad02,
+	'la-1612-ad01': la1612Ad01,
+	'fe-1812-ad01': fe1812Ad01,
+	'la-1612-ad03': la1612Ad03,
+	'la-1612-ad04': la1612Ad04,
+	'la-1612-ad05': la1612Ad05,
+	'la-1612-ad06': la1612Ad06,
+	'ma-1912-ad01': ma1912Ad01,
 };
