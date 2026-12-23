@@ -1,6 +1,6 @@
 {
- "gancho": 20.08,
- "resto": 53.2,
+ "gancho": 20.2,
+ "resto": 53.1,
  "saiEntra": {
   "dur": 0.35,
   "apos": 0.08,
@@ -12,83 +12,83 @@
   {
    "q": [
     0.0,
-    2.75
+    2.8
    ],
    "falaQ": [
-    0.1,
-    2.65
+    0.15,
+    2.7
    ],
    "r": [
-    2.75,
-    4.23
+    2.8,
+    4.2
    ],
    "falaR": [
-    2.85,
-    4.03
+    2.92,
+    4.1
    ],
    "lento": 1.0
   },
   {
    "q": [
-    4.23,
-    7.34
+    4.2,
+    7.4
    ],
    "falaQ": [
-    4.58,
-    7.24
+    4.64,
+    7.3
    ],
    "r": [
-    7.34,
-    8.81
+    7.4,
+    8.8
    ],
    "falaR": [
-    7.44,
-    8.54
+    7.48,
+    8.58
    ],
-   "lento": 1.75
+   "lento": 1.76
   },
   {
    "q": [
-    8.81,
-    12.96
+    8.8,
+    13.1
    ],
    "falaQ": [
-    9.16,
-    12.86
+    9.22,
+    12.92
    ],
    "r": [
-    12.96,
-    14.5
+    13.1,
+    14.6
    ],
    "falaR": [
-    13.06,
-    14.26
+    13.16,
+    14.36
    ],
-   "lento": 2.63
+   "lento": 2.61
   },
   {
    "q": [
-    14.5,
-    18.63
+    14.6,
+    18.8
    ],
    "falaQ": [
-    14.85,
-    18.53
+    15.02,
+    18.7
    ],
    "r": [
-    18.63,
-    20.08
+    18.8,
+    20.2
    ],
    "falaR": [
-    18.74,
-    19.83
+    18.96,
+    20.05
    ],
-   "lento": 1.21
+   "lento": 1.25
   }
  ],
  "suave": true,
  "avisos": [
-  "AVISAR O USUÁRIO: par 3, quem responde em câmera lenta 2.63x (passa de 1,85x): a criadora não gravou a espera (1.61 s gravados para 4.15 s de fala da outra)"
+  "AVISAR O USUÁRIO: par 3, quem responde em câmera lenta 2.61x (passa de 1,85x): a criadora não gravou a espera (1.68 s gravados para 4.30 s de fala da outra)"
  ],
  "congelado": [],
  "permitido": {}
