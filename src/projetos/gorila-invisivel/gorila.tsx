@@ -12,7 +12,7 @@ import {LILAS, LIMA, ROSA, ULTRA} from './kit';
 import {CER, Gancho, Hospital, Mente, TURMA, VIU, Video99, X1, X2, X3, gorilaX} from './mundos';
 
 const FOG = '#0d0720';
-const P0: V3 = [0.1, 1.65, 6.6], A0: V3 = [0, 1.45, 0];
+const P0: V3 = [0.1, 1.7, 6.9], A0: V3 = [0, 1.62, 0];
 // tempo da cena no replay: rebobina e toca de novo os 83%
 const replay = (s: number, T: D) => s < T.nos ? lerp(T.emaior - 0.05, T.oit, eio((s - T.agora) / (T.nos - T.agora))) : T.oit + Math.min(T.voce - T.nos, s - T.nos) * ((1.55 / (T.voce - T.nos)));
 const trechos = (T: D): Trecho3D[] => {
@@ -21,8 +21,8 @@ const trechos = (T: D): Trecho3D[] => {
 	const tr: [number, number, number, [number, V3, V3, number][]][] = [
 		[0, 0, 0.5, [
 			[0, P0, A0, 50],
-			[T.metade, [0.5, 1.6, 6.1], [0.45, 1.45, 0], 50],
-			[T.nao + 0.3, [0.9, 1.7, 6.3], [0.9, 1.5, 0], 50],
+			[T.metade, [0.5, 1.65, 6.6], [0.45, 1.62, 0], 50],
+			[T.nao + 0.3, [0.9, 1.7, 6.7], [0.9, 1.65, 0], 50],
 			[T.talvez + 0.3, [0.2, 2.0, 7.4], [0, 1.6, -1], 50],
 			[T.final, [-0.6, 2.3, 8.0], [0, 1.7, -1], 50],
 			[T.passou + 0.2, [0.2, 1.9, 7.6], [0.1, 1.6, 0], 50],
@@ -39,9 +39,9 @@ const trechos = (T: D): Trecho3D[] => {
 			[T.tarefa, [-0.7, 2.3, 7.2], [0, 1.4, -1.6], 50],
 			[T.branco, [0.9, 2.9, 7.3], [0, 1.25, -1.6], 50],
 			[T.alguem, [0.5, 1.9, 7.4], [0.2, 1.35, -0.6], 50],
-			[T.entra, [0.1, 1.6, 6.5], [0.1, 1.35, 0], 50],
-			[T.bate + 0.35, [-0.25, 1.55, 5.2], [0, 1.4, 0.5], 50],
-			[T.vai + 0.35, [-0.3, 1.8, 7.0], [-0.3, 1.5, 0], 50],
+			[T.entra, [0.1, 1.7, 6.7], [0.1, 1.6, 0], 50],
+			[T.bate + 0.35, [-0.25, 1.65, 5.9], [0, 1.65, 0.5], 50],
+			[T.vai + 0.35, [-0.3, 1.8, 7.2], [-0.3, 1.6, 0], 50],
 			[T.cerca, [0, 2.35, 12.0], [0, 2.1, 0], 50],
 			[T.cerca + 0.75, [0.5, 3.3, 24.0], [0, 1.9, 11], 50],
 			[T.mas - 0.4, [-0.5, 3.1, 23.0], [0, 1.9, 11], 50],
@@ -53,9 +53,9 @@ const trechos = (T: D): Trecho3D[] => {
 			[T.em + 0.5, [1.2, 2.7, 10.6], [0, 2.8, 0], 50],
 			[T.gor2 + 0.1, [0.9, 3.3, 7.4], [0.5, 3.35, 0], 50],
 			[T.tomo + 0.4, [0.5, 3.2, 8.6], [0.1, 3.2, 0], 50],
-			[T.q48, [-0.3, 3.4, 6.7], [-0.05, 3.4, 0], 50],
-			[T.nod, [0.25, 3.35, 5.9], [-0.05, 3.4, 0], 50],
-			[T.oit - 0.45, [0.8, 3.4, 6.6], [0.3, 3.4, 0], 50],
+			[T.q48, [-0.3, 3.4, 7.8], [-0.05, 3.4, 0], 50],
+			[T.nod, [0.2, 3.35, 7.0], [-0.05, 3.4, 0], 50],
+			[T.oit - 0.45, [0.6, 3.4, 7.3], [0.1, 3.4, 0], 50],
 			[T.oit + 0.1, HA, HB, 50],
 			[T.emaior - 0.15, [TURMA - 0.35, 3.6, 13.0], [TURMA, 3.35, 0], 50],
 			[T.emaior + 0.45, [0.7, 3.0, 9.2], [0.2, 3.2, 0], 50],
@@ -133,7 +133,7 @@ const Placar: React.FC<{s: number; T: D}> = ({s, T}) => {
 	return (
 		<div style={{position: 'absolute', top: 225, left: 0, right: 0, textAlign: 'center', opacity: k}}>
 			<div style={{fontFamily: poppins, fontWeight: 800, fontSize: 46, letterSpacing: '0.08em', color: '#fff', textShadow: '0 3px 16px #000'}}>PASSES DO TIME DE BRANCO</div>
-			<div style={{fontFamily: anton, fontSize: 250, lineHeight: 1.1, color: '#fdfbff', transform: `scale(${1 + bate * 0.12})`, textShadow: brilhoTxt(LIMA)}}>{n}</div>
+			<div style={{fontFamily: anton, fontSize: 225, lineHeight: 1.1, color: '#fdfbff', transform: `scale(${1 + bate * 0.12})`, textShadow: brilhoTxt(LIMA)}}>{n}</div>
 		</div>
 	);
 };
@@ -143,17 +143,17 @@ const Textos: React.FC<{s: number; T: D}> = ({s, T}) => {
 	return (
 		<>
 			<Titulo op={s < 5 ? L((T.talvez - 0.12 - s) / 0.16) : L((s - T.fim + 0.32) / 0.27)} />
-			<Neon s={s} de={T.talvez - 0.05} ate={T.final - 0.12} tam={250} cor={LIMA} cima="TALVEZ">NEM VOCÊ</Neon>
+			<Neon s={s} de={T.talvez - 0.05} ate={T.final - 0.12} tam={222} cor={LIMA} cima="TALVEZ">NEM VOCÊ</Neon>
 			<Neon s={s} de={T.final - 0.05} ate={T.mil - 0.1} tam={200} cor={ROSA} cima="NO FINAL">EU TE<br />MOSTRO</Neon>
 			<Capitulo s={s} de={T.mil + 0.12} n={1} nome="O VÍDEO" cor={LIMA} />
 			<Neon s={s} de={T.mil + 1.6} ate={T.video - 0.1} tam={270} cor={ULTRA} baixo="DOIS PSICÓLOGOS">1999</Neon>
-			<Neon s={s} de={T.video} ate={T.contar - 0.15} tam={170} cor={ULTRA} cima="UM VÍDEO SIMPLES">PASSES DE BOLA</Neon>
+			<Neon s={s} de={T.video} ate={T.contar - 0.15} tam={150} cor={ULTRA} cima="UM VÍDEO SIMPLES">PASSES DE BOLA</Neon>
 			<Placar s={s} T={T} />
 			<Neon s={s} de={T.cerca} ate={T.mas - 0.08} tam={230} cor={ROSA} cima="CERCA DE METADE">NÃO VIU</Neon>
 			<Capitulo s={s} de={T.mas + 0.12} n={2} nome="OS ESPECIALISTAS" cor={ROSA} dur={1.45} />
 			<Neon s={s} de={T.em + 0.1} ate={T.gor2 - 0.1} tam={270} cor={ULTRA} baixo="TOMOGRAFIAS DE PULMÃO">2013</Neon>
 			<Neon s={s} de={T.gor2} ate={T.q48 - 0.1} tam={150} cor={LILAS} cima="ESCONDERAM">UM GORILA AQUI</Neon>
-			<Neon s={s} de={T.q48} ate={T.oit - 0.1} tam={260} cor={ROSA} baixo="O TAMANHO DE UM NÓDULO">48 VEZES</Neon>
+			<Neon s={s} de={T.q48} ate={T.oit - 0.1} tam={260} cor={ROSA} baixo="O TAMANHO DO NÓDULO MÉDIO">48 VEZES</Neon>
 			<Neon s={s} de={T.oit} ate={T.emaior - 0.05} tam={290} cor={ROSA} baixo="NÃO VIRAM O GORILA" topo={205}>83%</Neon>
 			<Neon s={s} de={T.emaior + 0.15} ate={T.nome - 0.08} tam={150} cor={LIMA} cima="12 DOS 20 QUE NÃO VIRAM">OLHARAM PRA ELE</Neon>
 			<Capitulo s={s} de={T.nome + 0.12} n={3} nome="O NOME DISSO" cor={ULTRA} dur={0.72} />
@@ -194,7 +194,7 @@ const Replay: React.FC<{s: number; T: D}> = ({s, T}) => {
 const Iris: React.FC<{s: number; t: number; a: string; b: string}> = ({s, t, a, b}) => {
 	const u = s - t;
 	if (u < -0.42 || u > 0.42) return null;
-	const k = u < 0 ? Math.pow(L((u + 0.42) / 0.42), 2.6) : 0, R = u < 0 ? 12 + 2900 * k : 0, h = u >= 0 ? 1500 * Math.pow(L(u / 0.42), 1.5) + 8 : 0, r1 = u < 0 ? R * 0.42 : h, r2 = u < 0 ? R : h * 1.55 + 40, giro = u * 40, cx = 540, cy = 900;
+	const k = u < 0 ? Math.pow(L((u + 0.42) / 0.42), 2.6) : 0, R = u < 0 ? 12 + 2900 * k : 0, h = u >= 0 ? 1500 * Math.pow(L(u / 0.42), 1.5) + 8 : 0, r1 = u < 0 ? R * 0.42 : h, r2 = u < 0 ? R : h * 1.6 + 420 * L(1 - u / 0.3), giro = u * 40, cx = 540, cy = 900;
 	const circ = (r: number) => `M ${cx - r} ${cy} a ${r} ${r} 0 1 0 ${2 * r} 0 a ${r} ${r} 0 1 0 ${-2 * r} 0 Z`;
 	return (
 		<svg width={1080} height={1920} style={{position: 'absolute', inset: 0, opacity: u < 0 ? L((u + 0.42) / 0.08) : L((0.42 - u) / 0.12)}}>

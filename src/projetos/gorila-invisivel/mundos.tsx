@@ -100,9 +100,9 @@ export const Video99: React.FC<{s: number; T: D}> = ({s, T}) => {
 			<Piso pos={[0, -0.6, 22]} quadra={0} tam={[60, 27]} />
 			<pointLight position={[0, 3, 12.5]} intensity={18} distance={13} color="#a47cff" /><pointLight position={[0, 5.5, 18]} intensity={22} distance={14} color="#ffb0d8" />
 			{/* os dois psicólogos, sem retratar ninguém */}
-			{fora > 0 && [-1, 1].map((d) => <Pessoa key={d} pos={[d * 1.75, -0.6, 13.3]} rot={d > 0 ? -0.55 : 0.55} esc={1.15} s={s} i={d > 0 ? 4 : 3} camisa={d > 0 ? '#7a4ae0' : '#d83a86'} short="#1c1230" oculos={d < 0} dir={d > 0 ? {o: [-0.35, 0, 0.2], c: -1.3} : {o: [-0.7, 0, 0.1], c: -1.2 + Math.sin(s * 5) * 0.2}} esq={d > 0 ? {o: [-0.5, 0, 1.2 + Math.sin(s * 3) * 0.06], c: -0.4} : SOLTO} />)}
+			{fora > 0 && [-1, 1].map((d) => <Pessoa key={d} liso pos={[d * 1.32, -0.6, 13.2]} rot={d > 0 ? -0.55 : 0.55} esc={1.05} s={s} i={d > 0 ? 4 : 3} camisa={d > 0 ? '#7a4ae0' : '#d83a86'} short="#1c1230" oculos={d < 0} dir={d > 0 ? {o: [-0.35, 0, 0.2], c: -1.3} : {o: [-0.7, 0, 0.1], c: -1.2 + Math.sin(s * 5) * 0.2}} esq={d > 0 ? {o: [-0.5, 0, 1.2 + Math.sin(s * 3) * 0.06], c: -0.4} : SOLTO} />)}
 			{/* a plateia: metade não viu */}
-			{s > T.vai && [0, 1].map((f) => [0, 1, 2, 3, 4].map((c) => { const n = f * 5 + c, x = (c - 2) * 1.02 + (f ? 0.1 : -0.1), z = 14.4 + f * 1.9, viu = [1, 0, 1, 0, 0, 0, 1, 1, 0, 1][n] === 1, k = eo((s - T.cerca - 0.12 - n * 0.075) / 0.25); return <group key={n} position={[x, -0.6 + f * -0.05, z]}><Pessoa pos={[0, -0.42, 0]} rot={Math.PI} s={s} i={n} camisa={['#7a4ae0', '#d83a86', '#4a6ad8', '#b04ac8', '#6a3ac0'][(n * 2) % 5]} /><mesh position={[0, 0.5, 0.33]} material={mat('#2c1d52', 0.18)}><boxGeometry args={[0.74, 0.95, 0.09]} /></mesh><Icone pos={[0, 1.95, 0]} aberto={viu} tam={0.27 * k * (1 + 0.05 * Math.sin(s * 6 + n))} /></group>; }))}
+			{s > T.vai && [0, 1].map((f) => [0, 1, 2, 3, 4].map((c) => { const n = f * 5 + c, x = (c - 2) * 0.83 + (f ? 0.1 : -0.1), z = 14.4 + f * 1.9, viu = [1, 0, 1, 0, 0, 0, 1, 1, 0, 1][n] === 1, k = eo((s - T.cerca - 0.12 - n * 0.075) / 0.25); return <group key={n} position={[x, -0.6 + f * -0.05, z]}><Pessoa pos={[0, -0.42, 0]} rot={Math.PI} s={s} i={n} camisa={['#7a4ae0', '#d83a86', '#4a6ad8', '#b04ac8', '#6a3ac0'][(n * 2) % 5]} /><mesh position={[0, 0.5, 0.33]} material={mat('#2c1d52', 0.18)}><boxGeometry args={[0.66, 0.95, 0.09]} /></mesh><Icone pos={[0, 1.95, 0]} aberto={viu} tam={0.23 * k * (1 + 0.05 * Math.sin(s * 6 + n))} /></group>; }))}
 		</group>
 	);
 };
@@ -112,11 +112,11 @@ export const GCT: V3 = [0.98, 3.75, 0.16]; // gorila dentro do pulmão, no paine
 const Tomografia: React.FC<{s: number}> = ({s}) => {
 	const m = useShader(`${RUIDO} uniform float uT; varying vec2 vU; float el(vec2 p,vec2 c,vec2 r,float a){ p-=c; p=mat2(cos(a),-sin(a),sin(a),cos(a))*p; return length(p/r); }
 		void main(){ vec2 p=(vU-.5)*2.; float w=(fbm(vec3(p*3.,1.))-.5)*.09; float corpo=el(p,vec2(0.,0.),vec2(.95,.76),0.)+w*.5; float n=fbm(vec3(p*14.,2.)); vec3 c=vec3(.012,.006,.035);
-		float t=1.-smoothstep(.97,1.,corpo); c=mix(c,vec3(.30,.24,.46)*(.7+.6*n),t); float mus=1.-smoothstep(.86,.89,corpo); c=mix(c,vec3(.46,.38,.64)*(.75+.5*n),mus);
-		for(int i=0;i<11;i++){ float a=-2.75+float(i)*.55; vec2 q=vec2(cos(a)*.81,sin(a)*.64); float b=el(p,q,vec2(.085,.032),-(a+1.57)); c=mix(c,vec3(.95,.88,1.05),1.-smoothstep(.75,1.,b)); }
+		float t=1.-smoothstep(.97,1.,corpo); c=mix(c,vec3(.12,.085,.21)*(.7+.6*n),t); float mus=1.-smoothstep(.86,.89,corpo); c=mix(c,vec3(.21,.16,.33)*(.7+.6*n),mus);
+		for(int i=0;i<11;i++){ float a=-2.75+float(i)*.55; vec2 q=vec2(cos(a)*.81,sin(a)*.64); float b=el(p,q,vec2(.085,.032),-(a+1.57)); c=mix(c,vec3(.68,.6,.8),1.-smoothstep(.75,1.,b)); }
 		float pe=el(p,vec2(-.43,.05),vec2(.345,.52),-.12)+w, pd=el(p,vec2(.43,.07),vec2(.345,.53),.12)+w; float pu=min(pe,pd); float pl=1.-smoothstep(.96,1.,pu);
-		vec3 ar=vec3(.03,.018,.075)+vec3(.05,.03,.10)*fbm(vec3(p*7.,uT*.25)); float vz=smoothstep(.69,.78,no(vec3(p*21.,uT*.5)))*.75+smoothstep(.03,.0,abs(fbm(vec3(p*4.5,3.+uT*.08))-.5))*.3; ar+=vec3(.62,.52,.85)*vz; c=mix(c,ar,pl); c+=vec3(.56,.36,1.)*exp(-abs(pu-.98)*26.)*.5*t;
-		float cor=el(p,vec2(-.04,.02),vec2(.17,.3),.25)+w; c=mix(c,vec3(.66,.55,.84)*(.8+.4*n),1.-smoothstep(.93,1.,cor)); float es=el(p,vec2(0.,-.5),vec2(.13,.11),0.); c=mix(c,vec3(1.,.94,1.1),1.-smoothstep(.85,1.,es)); c=mix(c,vec3(.1,.06,.2),1.-smoothstep(.0,.35,es));
+		vec3 ar=vec3(.03,.018,.075)+vec3(.05,.03,.10)*fbm(vec3(p*7.,uT*.25)); float vz=0.; for(int k=0;k<2;k++){ float e=k==0?7.:13.; vec2 g=p*e, ig=floor(g); vec2 o=vec2(h31(vec3(ig,float(k)+1.)),h31(vec3(ig,float(k)+5.)))*.6+.2; float ra=.05+.17*h31(vec3(ig,float(k)+9.)); ra*=.8+.2*sin(uT*1.5+o.x*20.); vz+=smoothstep(ra,ra*.55,length(fract(g)-o))*.7; } vz=min(vz,.8)+smoothstep(.022,.0,abs(fbm(vec3(p*3.6,3.+uT*.05))-.5))*.32; ar+=vec3(.42,.34,.62)*vz; c=mix(c,ar,pl); c+=vec3(.56,.36,1.)*exp(-abs(pu-.98)*26.)*.5*t;
+		float cor=el(p,vec2(-.04,.02),vec2(.17,.3),.25)+w; c=mix(c,vec3(.3,.22,.44)*(.75+.5*n),1.-smoothstep(.93,1.,cor)); float es=el(p,vec2(0.,-.5),vec2(.13,.11),0.); c=mix(c,vec3(.72,.64,.84),1.-smoothstep(.85,1.,es)); c=mix(c,vec3(.1,.06,.2),1.-smoothstep(.0,.35,es));
 		c*=.93+.07*sin(vU.y*500.); float vr=exp(-pow((fract(uT*.22)-vU.y)/.012,2.)); c+=vec3(.6,1.,.15)*vr*.25; gl_FragColor=vec4(c*.95,1.); }`, {uT: s});
 	return <mesh position={[0, 3.3, 0.06]} material={m}><planeGeometry args={[5, 5]} /></mesh>;
 };
@@ -130,7 +130,7 @@ const Turma: React.FC<{s: number; sc: number; T: D; todos?: number}> = ({s, sc, 
 		{Array.from({length: 24}).map((_, n) => {
 			const f = Math.floor(n / 6), c = n % 6, viu = VIRAM.includes(n), k = eo((sc - T.oit - 0.25 - (n * 7 % 24) * 0.055) / 0.25), x = (c - 2.5) * 1.04 + (f % 2 ? 0.18 : -0.18), y = f * 0.42, z = 1.7 - f * 1.15;
 			const cor = todos || viu || k < 0.5 ? '#ece6ff' : '#40305f';
-			return <group key={n} position={[x, y, z]}><Pessoa pos={[0, 0, 0]} rot={-x * 0.04} s={s} i={n} jaleco oculos={n % 4 === 0} camisa={cor} brilho={todos || (viu && k > 0.5) ? 0.22 : 0.1} short="#241844" /><Icone pos={[0, 2.18, 0.05]} aberto={viu || todos > 0} tam={0.17 * (todos ? eo((todos * 2 - n * 0.045) / 0.3) : k)} /></group>;
+			return <group key={n} position={[x, y, z]}><Pessoa pos={[0, 0, 0]} rot={-x * 0.04} s={s} i={n} jaleco oculos={n % 4 === 0} camisa={cor} brilho={todos || (viu && k > 0.5) ? 0.22 : 0.1} short="#241844" /><Icone pos={[0, 2.18, 0.05]} aberto={viu || todos > 0} tam={0.21 * (todos ? eo((todos * 2 - n * 0.045) / 0.3) : k)} /></group>;
 		})}
 		{[0, 1, 2, 3].map((f) => <group key={f} position={[0, f * 0.42 - 0.21, 1.7 - f * 1.15]}><mesh material={mat('#21143f', 0.16)}><boxGeometry args={[7.6, 0.42, 1.15]} /></mesh><mesh position={[0, 0.19, 0.58]} material={luzMat(todos ? LIMA : ULTRA, 0.9)}><boxGeometry args={[7.6, 0.03, 0.02]} /></mesh></group>)}
 	</>
@@ -169,7 +169,7 @@ export const Hospital: React.FC<{s: number; sc: number; T: D; mostra?: number}> 
 				<mesh position={[0, 3.3, -0.12]} material={mat('#2d1f55', 0.15, 0.5)}><boxGeometry args={[5.5, 5.5, 0.3]} /></mesh>{[[0, 2.62, 5.3, 0.05], [0, -2.62, 5.3, 0.05], [2.62, 0, 0.05, 5.3], [-2.62, 0, 0.05, 5.3]].map(([x, y, w, h], i) => <mesh key={i} position={[x, 3.3 + y, 0.08]} material={luzMat(ULTRA, 1.4)}><boxGeometry args={[w, h, 0.04]} /></mesh>)}
 				<Tomografia s={s} />
 				<Brilho pos={[0, 3.3, -1.5]} tam={13} cor={ULTRA} op={0.35} /><pointLight position={[0, 3.3, 2]} intensity={13} distance={8} color="#a88cff" />
-				{ap > 0.01 && <Gorila pos={[GCT[0], GCT[1] - 0.5 * ap, GCT[2]]} esc={[0.5 * ap, 0.5 * ap, 0.06]} s={s} rim={alvo > 0.5 ? LIMA : LILAS} forca={0.9 + alvo} luz={1} cor={alvo > 0.5 ? '#a8d84a' : '#9a8cc0'} bate={0.5} />}
+				{ap > 0.01 && <Gorila pos={[GCT[0], GCT[1] - 0.5 * ap, GCT[2]]} esc={[0.5 * ap, 0.5 * ap, 0.06]} s={s} rim={alvo > 0.5 ? LIMA : LILAS} forca={0.9 + alvo} luz={1} cor={alvo > 0.5 ? '#7fae2a' : '#6d5f96'} bate={0.5} />}
 				{/* o tamanho: 48 nódulos médios dão um gorila */}
 				{s > T.q48 - 0.3 && s < T.emaior && <group position={[-1.42, 2.95, 0.28]}>{PEQ.map((p, i) => { const k = eo((q48 * 1.25 - i / 48) / 0.12); return k > 0.01 && <mesh key={i} position={[p.x, p.y + (1 - k) * 1.2, 0]} scale={0.068 * k} material={i === 0 && nod > 0.1 ? luzMat(LIMA, 1.7) : luzMat(ROSA, 1.05)}><sphereGeometry args={[1, 14, 10]} /></mesh>; })}{nod > 0.01 && <mesh scale={lerp(3, 1, nod)} material={luzMat(LIMA, 1.5)}><torusGeometry args={[0.15, 0.018, 8, 32]} /></mesh>}</group>}
 				{s > T.emaior && <><mesh geometry={trilha} material={luzMat(ROSA, 1.3)} /><mesh position={pt} material={luzMat('#ffffff', 1.6)}><sphereGeometry args={[0.075, 16, 12]} /></mesh><Brilho pos={[pt.x, pt.y, 0.45]} tam={0.9} cor={ROSA} op={0.9} />{alvo > 0.01 && <mesh position={[GCT[0], GCT[1], 0.42]} scale={lerp(2.4, 1, alvo)} material={luzMat(LIMA, 1.5)}><torusGeometry args={[0.72, 0.03, 8, 56]} /></mesh>}</>}

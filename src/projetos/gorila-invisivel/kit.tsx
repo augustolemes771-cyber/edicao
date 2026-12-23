@@ -42,7 +42,7 @@ const lisa = (c: V3, e: V3) => new THREE.SphereGeometry(1, 28, 20).scale(...e).t
 const juntar = (l: THREE.BufferGeometry[]) => mergeGeometries(l.map((g) => (g.index ? g.toNonIndexed() : g)));
 const GG = {
 	tronco: juntar([pelo([0, 0.98, 0], [0.39, 0.4, 0.33], 11), pelo([0, 1.33, -0.01], [0.49, 0.34, 0.35], 12), pelo([-0.42, 1.46, 0], [0.2, 0.19, 0.2], 7), pelo([0.42, 1.46, 0], [0.2, 0.19, 0.2], 7), pelo([0, 1.6, -0.06], [0.27, 0.17, 0.22], 7)]),
-	peito: juntar([lisa([-0.15, 1.36, 0.23], [0.19, 0.16, 0.14]), lisa([0.15, 1.36, 0.23], [0.19, 0.16, 0.14]), lisa([0, 1.12, 0.24], [0.2, 0.15, 0.115])]),
+	peito: juntar([lisa([0, 1.33, 0.225], [0.33, 0.19, 0.155]), lisa([0, 1.12, 0.225], [0.25, 0.24, 0.145])]),
 	perna: juntar([pelo([0, -0.16, 0], [0.18, 0.27, 0.19], 7), pelo([0, -0.46, 0.01], [0.145, 0.23, 0.15], 7)]),
 	pe: lisa([0, -0.72, 0.09], [0.12, 0.07, 0.21]),
 	braco: pelo([0, -0.2, 0], [0.155, 0.31, 0.165], 8),
@@ -56,15 +56,17 @@ const GG = {
 	pupila: juntar([lisa([-0.06, 0.022, 0.229], [0.015, 0.018, 0.008]), lisa([0.06, 0.022, 0.229], [0.015, 0.018, 0.008])]),
 };
 const F_PELO = `uniform vec3 uB,uR; uniform float uF,uG,uL; varying vec3 vP; varying vec3 vN; varying vec3 vW;
-void main(){ vec3 n=normalize(vN), v=normalize(cameraPosition-vW); float d=abs(dot(n,v)), ri=pow(1.-d,2.4);
+void main(){ vec3 n=normalize(vN), v=normalize(cameraPosition-vW); float d=abs(dot(n,v)), ri=pow(clamp(1.-d,0.,1.),2.4);
  float l=.2+.8*max(dot(n,normalize(vec3(-.35,.75,.65))),0.); float topo=.45+.55*smoothstep(-.4,.7,n.y);
  vec3 c=uB*l*uL+uR*ri*uF*topo; c=mix(c,uR*(.12+ri*1.5),uG); gl_FragColor=vec4(c,mix(1.,clamp(.05+ri*.95,0.,1.),uG)); }`;
+const matProf = new THREE.MeshBasicMaterial({colorWrite: false, transparent: true});
+const Malha: React.FC<{g: THREE.BufferGeometry; m: THREE.Material}> = ({g, m}) => <>{m.transparent && <mesh geometry={g} material={matProf} renderOrder={5} />}<mesh geometry={g} material={m} renderOrder={m.transparent ? 6 : 0} /></>;
 export type Braco = {o: V3; c: number};
 export const lerpB = (a: Braco, b: Braco, k: number): Braco => ({o: [0, 1, 2].map((i) => lerp(a.o[i], b.o[i], k)) as V3, c: lerp(a.c, b.c, k)});
 export const Gorila: React.FC<{pos: V3; rot?: number; esc?: number | V3; s: number; anda?: number; fase?: number; bate?: number; acena?: number; rim?: string; forca?: number; luz?: number; fantasma?: number; cabeca?: V3; op?: number; cor?: string}> = ({pos, rot = 0, esc = 1, s, anda = 0, fase = 0, bate = 0, acena = 0, rim = ULTRA, forca = 1.2, luz = 1, fantasma = 0, cabeca = [0, 0, 0], cor}) => {
 	const u = {uR: rim, uF: forca, uG: fantasma, uL: luz};
 	const M = useShader(F_PELO, {...u, uB: cor ?? '#3b3150'}), P = useShader(F_PELO, {...u, uB: cor ?? '#8a7c9c', uF: forca * 0.3}), C = useShader(F_PELO, {...u, uB: cor ?? '#b0a0ba', uF: forca * 0.25});
-	[M, P, C].forEach((m) => { m.transparent = fantasma > 0.01; m.depthWrite = fantasma < 0.6; });
+	[M, P, C].forEach((m) => { m.transparent = fantasma > 0.01; m.depthWrite = true; });
 	const p = Math.sin(fase) * 0.62 * anda, r = Math.sin(s * 2) * 0.02, b = Math.sin(s * 19) * bate;
 	const braco = (d: number) => {
 		const solto: Braco = {o: [-d * p * 0.9 + 0.05, 0, 0.2], c: -0.35 - 0.15 * anda}, soco: Braco = {o: [-0.72 - d * b * 0.32, 0, 0.12], c: -1.95 - d * b * 0.3}, oi: Braco = {o: [-0.2, 0, 2.25 + Math.sin(s * 9) * 0.2], c: -0.5};
@@ -73,20 +75,20 @@ export const Gorila: React.FC<{pos: V3; rot?: number; esc?: number | V3; s: numb
 		// no soco o antebraço vira para dentro, na direção do peito
 		return (
 			<group position={[d * 0.5, 1.5, 0]} rotation={[q.o[0], d * -0.55 * bate, d * q.o[2]]}>
-				<mesh geometry={GG.braco} material={M} />
-				<group position={[0, -0.42, 0]} rotation={[q.c, 0, d * -0.5 * bate]}><mesh geometry={GG.ante} material={M} /><mesh geometry={GG.mao} material={P} /></group>
+				<Malha g={GG.braco} m={M} />
+				<group position={[0, -0.42, 0]} rotation={[q.c, 0, d * -0.5 * bate]}><Malha g={GG.ante} m={M} /><Malha g={GG.mao} m={P} /></group>
 			</group>
 		);
 	};
 	return (
 		<group position={[pos[0], pos[1] + Math.abs(Math.cos(fase)) * 0.05 * anda, pos[2]]} rotation={[0, rot, 0]} scale={esc}>
-			{[-1, 1].map((d) => <group key={d} position={[d * 0.19, 0.79, 0]} rotation={[d * p, 0, d * 0.06]}><mesh geometry={GG.perna} material={M} /><mesh geometry={GG.pe} material={P} /></group>)}
+			{[-1, 1].map((d) => <group key={d} position={[d * 0.19, 0.79, 0]} rotation={[d * p, 0, d * 0.06]}><Malha g={GG.perna} m={M} /><Malha g={GG.pe} m={P} /></group>)}
 			<group rotation={[0.05 - 0.09 * bate, 0, r + Math.sin(fase) * 0.05 * anda + b * 0.03]}>
-				<mesh geometry={GG.tronco} material={M} /><mesh geometry={GG.peito} material={P} />
+				<Malha g={GG.tronco} m={M} /><Malha g={GG.peito} m={P} />
 				{braco(-1)}{braco(1)}
 				<group position={[0, 1.83, 0.09]} rotation={[cabeca[0] - 0.1 * bate, cabeca[1], cabeca[2] + r]} scale={1.18}>
-					<mesh geometry={GG.cabeca} material={M} /><mesh geometry={GG.rosto} material={P} /><mesh geometry={GG.focinho} material={C} />
-					{fantasma < 0.5 && !cor && <><mesh geometry={GG.escuro} material={luzMat('#120a1c')} /><mesh geometry={GG.olho} material={luzMat('#fff2e0', 0.95 * Math.min(1, luz))} /><mesh geometry={GG.pupila} material={luzMat('#0a0612')} /></>}
+					<Malha g={GG.cabeca} m={M} /><Malha g={GG.rosto} m={P} /><Malha g={GG.focinho} m={C} />
+					{fantasma < 0.5 && !cor && <><mesh geometry={GG.escuro} material={luzMat('#120a1c')} /><mesh geometry={GG.olho} material={luzMat('#fff2e0', 0.5)} /><mesh geometry={GG.pupila} material={luzMat('#0a0612')} /></>}
 				</group>
 			</group>
 		</group>
@@ -116,13 +118,13 @@ const G = {
 	esfera: new THREE.SphereGeometry(1, 16, 12),
 	lente: new THREE.TorusGeometry(0.052, 0.009, 8, 22),
 	gola: juntar([new THREE.BoxGeometry(0.07, 0.34, 0.02).rotateZ(0.32).translate(-0.085, 1.29, 0.205), new THREE.BoxGeometry(0.07, 0.34, 0.02).rotateZ(-0.32).translate(0.085, 1.29, 0.205)]),
-	numero: juntar([new THREE.BoxGeometry(0.2, 0.04, 0.02), new THREE.BoxGeometry(0.04, 0.24, 0.02).translate(0, -0.11, 0)]),
+	numero: juntar([new THREE.BoxGeometry(0.2, 0.04, 0.02), new THREE.BoxGeometry(0.045, 0.27, 0.02).rotateZ(-0.38).translate(0.035, -0.125, 0)]),
 };
 const PELES = ['#e0a884', '#a8704c', '#c88a64', '#7a4c34', '#d89a78', '#8e5c40'];
 const CAB = ['#2a1a2c', '#1a1020', '#7a4030', '#120c18', '#c08a50', '#3a2230'];
 export const SOLTO: Braco = {o: [0.06, 0, 0.14], c: -0.25};
 export const SEGURA: Braco = {o: [-1.0, 0, -0.18], c: -0.65};
-export const Pessoa: React.FC<{pos: V3; rot?: number; esc?: number; s: number; i?: number; camisa?: string; brilho?: number; short?: string; jaleco?: boolean; oculos?: boolean; dir?: Braco; esq?: Braco; anda?: number; fase?: number; cabeca?: V3; incl?: number; escuro?: number}> = ({pos, rot = 0, esc = 1, s, i = 0, camisa = '#f4f0ff', brilho = 0.12, short = '#3a2a66', jaleco, oculos, dir = SOLTO, esq = SOLTO, anda = 0, fase = 0, cabeca = [0, 0, 0], incl = 0}) => {
+export const Pessoa: React.FC<{pos: V3; rot?: number; esc?: number; s: number; i?: number; camisa?: string; brilho?: number; short?: string; jaleco?: boolean; liso?: boolean; oculos?: boolean; dir?: Braco; esq?: Braco; anda?: number; fase?: number; cabeca?: V3; incl?: number; escuro?: number}> = ({pos, rot = 0, esc = 1, s, i = 0, camisa = '#f4f0ff', brilho = 0.12, short = '#3a2a66', jaleco, liso, oculos, dir = SOLTO, esq = SOLTO, anda = 0, fase = 0, cabeca = [0, 0, 0], incl = 0}) => {
 	const pele = mat(PELES[i % 6], 0.1, 0.65), cab = mat(CAB[(i * 5 + 1) % 6], 0.08, 0.7), cam = mat(camisa, brilho, 0.75), sh = mat(short, 0.08), preto = luzMat('#140a1e'), p = Math.sin(fase) * 0.5 * anda, bal = Math.sin(s * 2.1 + i * 1.9);
 	const braco = (d: number, b: Braco) => (
 		<group position={[d * 0.29, 1.36, 0]} rotation={[b.o[0], b.o[1], d * b.o[2]]}>
@@ -134,7 +136,7 @@ export const Pessoa: React.FC<{pos: V3; rot?: number; esc?: number; s: number; i
 		<group position={[pos[0], pos[1] + Math.abs(Math.cos(fase)) * 0.05 * anda, pos[2]]} rotation={[0, rot, 0]} scale={esc}>
 			{[-1, 1].map((d) => <group key={d} position={[d * 0.125, 0.75, 0]} rotation={[d * p, 0, d * 0.05]}><mesh geometry={G.coxa} material={sh} /><mesh geometry={G.perna} material={jaleco ? sh : pele} /><mesh geometry={G.tenis} material={jaleco ? mat('#241834') : cam} /><mesh geometry={G.sola} material={jaleco ? mat('#120a1c') : mat('#f0eaff', 0.2)} /></group>)}
 			<group rotation={[incl, 0, bal * 0.015]}>
-				{jaleco ? <><mesh geometry={G.jaleco} material={cam} /><mesh geometry={G.gola} material={mat('#5a3fb0', 0.25)} /><mesh position={[0.13, 1.12, 0.215]} material={mat(ROSA, 0.5)}><boxGeometry args={[0.08, 0.05, 0.015]} /></mesh></> : <><mesh geometry={G.short} material={sh} /><mesh geometry={G.camisa} material={cam} /><mesh geometry={G.numero} position={[0, 1.24, 0.2]} material={sh} /></>}
+				{jaleco ? <><mesh geometry={G.jaleco} material={cam} /><mesh geometry={G.gola} material={mat('#5a3fb0', 0.25)} /><mesh position={[0.13, 1.12, 0.215]} material={mat(ROSA, 0.5)}><boxGeometry args={[0.08, 0.05, 0.015]} /></mesh></> : <><mesh geometry={G.short} material={sh} /><mesh geometry={G.camisa} material={cam} />{liso ? <mesh geometry={G.gola} material={mat('#f0eaff', 0.2)} /> : <mesh geometry={G.numero} position={[0, 1.26, 0.2]} material={sh} />}</>}
 				{braco(-1, dir)}{braco(1, esq)}
 				<mesh geometry={G.pescoco} position={[0, 1.52, 0]} material={pele} />
 				<group position={[0, 1.74, 0.01]} rotation={[cabeca[0] + bal * 0.02, cabeca[1], cabeca[2]]}>
@@ -163,7 +165,7 @@ export const Olho: React.FC<{pos: V3; r: number; rot?: V3; s: number; pupila?: n
 		vec3 br=vec3(.62,.56,.76)*(.55+.45*smoothstep(-.5,.8,normalize(vN).y)); float v=smoothstep(.04,.0,abs(fbm(p*5.)-.5))*smoothstep(.55,1.2,a); br=mix(br,vec3(.95,.2,.45),v*.55);
 		float q=(a-uP)/(R-uP); vec3 ir=mix(vec3(.75,1.2,.12),vec3(.42,.16,1.25),smoothstep(.08,.6,q+fi*.18)); ir*=.55+.75*fi; ir*=1.-.75*smoothstep(.78,1.,q);
 		vec3 c=mix(ir,br,smoothstep(R-.015,R+.02,a)); c=mix(vec3(.015,.005,.03),c,smoothstep(uP-.012,uP+.012,a)); vec3 h=normalize(vec3(-.32,.36,.87)); c+=vec3(1.6)*smoothstep(.985,.992,dot(p,h)); c+=vec3(.5)*smoothstep(.994,.997,dot(p,normalize(vec3(.25,-.2,.95))));
-		vec3 vv=normalize(cameraPosition-vW); c+=vec3(.56,.3,1.)*pow(1.-max(dot(normalize(vN),vv),0.),3.)*1.1; gl_FragColor=vec4(c,1.); }`, {uT: s, uP: pupila});
+		vec3 vv=normalize(cameraPosition-vW); c+=vec3(.56,.3,1.)*pow(clamp(1.-dot(normalize(vN),vv),0.,1.),3.)*1.1; gl_FragColor=vec4(c,1.); }`, {uT: s, uP: pupila});
 	return <group position={pos} rotation={rot} scale={r}><mesh material={m}><sphereGeometry args={[1, 72, 54]} /></mesh></group>;
 };
 const geoCerebro = (() => {
@@ -180,14 +182,14 @@ const geoCerebro = (() => {
 	return g;
 })();
 export const Cerebro: React.FC<{pos: V3; esc: number; rot: V3; s: number; pulso: number}> = ({pos, esc, rot, s, pulso}) => {
-	const m = useShader(`uniform float uT,uK; varying vec3 vP; varying vec3 vN; varying vec3 vW; varying float vH; void main(){ vec3 n=normalize(vN),v=normalize(cameraPosition-vW); float ri=pow(1.-max(dot(n,v),0.),2.5), l=.25+.75*max(dot(n,normalize(vec3(-.4,.7,.6))),0.); vec3 c=mix(vec3(.10,.03,.3),vec3(.62,.3,.85),smoothstep(.25,.95,vH))*l; float on=.5+.5*sin(vP.z*4.-uT*5.); c+=vec3(1.1,.15,.55)*(1.-smoothstep(.1,.45,vH))*(.45+.5*on); c+=vec3(.7,1.,.15)*uK*(1.-smoothstep(.0,.6,vH))*1.2; c+=vec3(.56,.36,1.)*ri*1.2; gl_FragColor=vec4(c,1.); }`, {uT: s, uK: pulso}, {},
+	const m = useShader(`uniform float uT,uK; varying vec3 vP; varying vec3 vN; varying vec3 vW; varying float vH; void main(){ vec3 n=normalize(vN),v=normalize(cameraPosition-vW); float ri=pow(clamp(1.-dot(n,v),0.,1.),2.5), l=.25+.75*max(dot(n,normalize(vec3(-.4,.7,.6))),0.); vec3 c=mix(vec3(.10,.03,.3),vec3(.62,.3,.85),smoothstep(.25,.95,vH))*l; float on=.5+.5*sin(vP.z*4.-uT*5.); c+=vec3(1.1,.15,.55)*(1.-smoothstep(.1,.45,vH))*(.45+.5*on); c+=vec3(.7,1.,.15)*uK*(1.-smoothstep(.0,.6,vH))*1.2; c+=vec3(.56,.36,1.)*ri*1.2; gl_FragColor=vec4(c,1.); }`, {uT: s, uK: pulso}, {},
 		'attribute float aH; varying float vH; varying vec3 vP; varying vec3 vN; varying vec3 vW; void main(){ vH=aH; vP=position; vN=normalize(mat3(modelMatrix)*normal); vec4 w=modelMatrix*vec4(position,1.); vW=w.xyz; gl_Position=projectionMatrix*viewMatrix*w; }');
 	return <group position={pos} rotation={rot} scale={esc * (1 + 0.02 * Math.sin(s * 6))}><mesh geometry={geoCerebro} material={m} /><mesh position={[0, -0.52, -0.72]} scale={[0.5, 0.3, 0.38]} material={mat('#7a3ab0', 0.3)}><sphereGeometry args={[1, 24, 18]} /></mesh><mesh position={[0, -0.78, -0.32]} rotation={[0.35, 0, 0]} material={mat('#6a32a0', 0.3)}><cylinderGeometry args={[0.15, 0.11, 0.7, 16]} /></mesh></group>;
 };
 const geoCone = new THREE.ConeGeometry(1, 1, 48, 1, true).translate(0, -0.5, 0);
 const BAIXO = new THREE.Vector3(0, -1, 0);
 export const Feixe: React.FC<{a: V3; b: V3; r: number; cor: string; op?: number}> = ({a, b, r, cor, op = 0.3}) => {
-	const m = useShader('uniform vec3 uC; uniform float uO; varying vec2 vU; varying vec3 vN; varying vec3 vW; void main(){ vec3 v=normalize(cameraPosition-vW); float e=pow(abs(dot(normalize(vN),v)),1.6); gl_FragColor=vec4(uC,uO*e*(.12+.88*pow(vU.y,1.3))); }', {uC: cor, uO: op}, {transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide});
+	const m = useShader('uniform vec3 uC; uniform float uO; varying vec2 vU; varying vec3 vN; varying vec3 vW; void main(){ vec3 v=normalize(cameraPosition-vW); float e=pow(clamp(abs(dot(normalize(vN+vec3(1e-5)),v)),.0001,1.),1.6); gl_FragColor=vec4(uC,uO*e*(.12+.88*pow(clamp(vU.y,.0001,1.),1.3))); }', {uC: cor, uO: op}, {transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide});
 	const {q, h} = useMemo(() => { const d = new THREE.Vector3(b[0] - a[0], b[1] - a[1], b[2] - a[2]), h = d.length(); return {q: new THREE.Quaternion().setFromUnitVectors(BAIXO, d.normalize()), h}; }, [a[0], a[1], a[2], b[0], b[1], b[2]]); // eslint-disable-line
 	return op <= 0.003 ? null : <mesh geometry={geoCone} material={m} position={a} quaternion={q} scale={[r, h, r]} />;
 };
