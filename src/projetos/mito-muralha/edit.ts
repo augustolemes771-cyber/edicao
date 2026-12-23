@@ -1,16 +1,32 @@
-import type {Edit} from '../../motor/plano';
+import {mitoEdit} from '../../pecas/mito/edit-base';
 import transcricao from './transcricao.json';
 
-export const mitoMuralha: Edit = {
-	pasta: 'projetos/mito-muralha',
-	video: 'video.mp4',
-	formato: 'vertical',
-	verificarCurva: false,
-	regraCamera: false,
-	legenda: {estilo: 'palavra', enfase: []},
-	camera: (b) => [{tipo: 'foco', em: 0}],
+// "A Muralha da China é vista do espaço?" · mito x verdade (@augusto7kkkkk).
+export const mitoMuralha = mitoEdit({
+	projeto: 'mito-muralha',
+	prefixo: 'mm',
 	transcricao,
-	// Notas faladas para a IA, no tempo original. Ex.: (o) => [[o.say('abre nota').inicio, o.say('fecha nota').fim]]
-	cortes: [],
-	cenas: (b) => [],
-};
+	enfase: ['muralha', 'espaço', 'Lua', 'errado', 'estreita', 'cor', 'não', 'certeza', 'cidades', 'vista'],
+	cenas: [
+		[0],
+		['Te contaram', ['!assim']],
+		['É a única', ['cima']],
+		['Tem gente', ['Lua']],
+		['Parece lógico', ['!errado']],
+		['A muralha é muito', ['estreita']],
+		['E foi feita', ['cor']],
+		['Da Lua', ['nenhuma']],
+		['Um astronauta da Apollo', ['esfera']],
+		['Mais perto', ['difícil']],
+		['Em dois mil', ['astronauta']],
+		['Voltou', ['!não']],
+		['No ano seguinte', ['fotografou', 'lente']],
+		['E nem ele', ['certeza']],
+		['Sabe o que'],
+		['Cidades', ['Aeroportos', 'Represas', 'Estradas']],
+		['Ou seja', ['!vista']],
+		['Agora me conta', ['escola']],
+		['Marca quem'],
+		['E segue'],
+	],
+});
