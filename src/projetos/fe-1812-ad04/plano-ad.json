@@ -1,0 +1,56 @@
+{
+ "_roteiro": "Fernanda: 18/12 AD 04 - NAC Nação Verde (seção AD 04 - Nac - Nação Verde de rot/fe.md; não mostra o produto: B-roll do pote sem fundo, pequeno, por cima, sem tela dividida); tela dividida com o clipe de cima da ref 1797506818475 do início até o fim de 'pylori'; piii em 'desinflamou'; legenda vermelho (ref 1789378895428 = padrão); seta do CTA até o fim; sem headline; sem música",
+ "_copy": "Existe uma bactéria que quase 80% da população brasileira tem, e é a H. pylori. E ela causa esses sintomas: refluxo, gases acumulados, muco, aquele catarro chato que fica aqui enchendo o saco.\u000b Quando ela avança, ela atrapalha até mesmo na digestão, a boca fica com cheiro ruim, sensação de amargo, e leva também a gripes e dores de garganta, porque um corpo inflamado derruba a sua imunidade. E se você percebeu que tem alguns desses sintomas que eu acabei de citar, é esse daqui que você tá precisando: o NAC da Nação Verde. Não é remédio, é um suplemento natural. E como você vai encontrar o original?\u000b Procura o NAC da Nação Verde direto aqui no link abaixo. \u000bDepois que eu passei a tomar esse daqui, o meu corpo desinflamou, melhorou muito a minha disposição, o meu sono, até mesmo a minha respiração. O NAC faz o seu corpo produzir glutationa, que é o melhor antioxidante que a gente tem, e é famoso por limpar o sistema respiratório.\u000b Aquele catarro, aquela sinusite, aquela bronquite, aquela respiração pesada? Vai embora. E nesse link aqui embaixo que eu tô deixando pra você, o preço tá excelente.\u000b Duas cápsulas ao dia, depois das principais refeições, já dão esse efeito mais duradouro, você vai se sentir bem melhor mesmo.\u000b Aproveita porque é oferta relâmpago que pode acabar a qualquer momento.",
+ "_avisos": [
+  "Transcrição encaixada por alinhamento forçado MMS_FA (Whisper adiantado até ~0,8 s); original em transcricao-orig.json, nenhuma palavra apagada.",
+  "ads-literal: REPETIÇÃO SUSPEITA = as duas menções do NAC e 'desses sintomas'/'desse aqui' da própria copy; nenhuma tomada errada.",
+  "B-roll = PNG sem fundo sobreposto DEPOIS do render (out/fe-1812-render.sh + out/fe-1812-sobrepor.py); remontar exige refazer a sobreposição.",
+  "Clipe da ref (0,1-3,9 s, antes do clarão da ref) em câmera lenta interpolada 1,5x para cobrir o gancho sem loop: clipe-ref-lento.mp4.",
+  "Palavra bipada com @ na legenda: transcricao-editada do portão é o alarme falso conhecido (14/12)."
+ ],
+ "_pendenciasUsuario": [],
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "cortar": [],
+ "manter": [
+  [
+   0.5,
+   0.66
+  ],
+  [
+   9.0,
+   9.28
+  ]
+ ],
+ "fotos": [],
+ "produto": [],
+ "mudosBruto": [
+  [
+   47.19,
+   47.94
+  ]
+ ],
+ "sons": [
+  {
+   "de": 47.19,
+   "arquivo": "public/projetos/fe-1812-ad04/piii-longo.wav",
+   "dur": 0.78,
+   "volume": 0.36
+  }
+ ],
+ "split": [
+  {
+   "de": 0.0,
+   "ate": 5.8,
+   "video": "public/projetos/fe-1812-ad04/clipe-ref-lento.mp4",
+   "inicio": 0,
+   "mudoOk": true
+  }
+ ],
+ "seta": 66.19,
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "rostoY": 725,
+ "olhosY": 611
+}
