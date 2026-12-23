@@ -14,10 +14,10 @@ import {CER, Gancho, Hospital, Mente, TURMA, VIU, Video99, X1, X2, X3, gorilaX} 
 const FOG = '#0d0720';
 const P0: V3 = [0.1, 1.7, 6.9], A0: V3 = [0, 1.62, 0];
 // tempo da cena no replay: rebobina e toca de novo os 83%
-const replay = (s: number, T: D) => s < T.nos ? lerp(T.emaior - 0.05, T.oit, eio((s - T.agora) / (T.nos - T.agora))) : T.oit + Math.min(T.voce - T.nos, s - T.nos) * ((1.55 / (T.voce - T.nos)));
+const replay = (s: number, T: D) => s < T.nos ? lerp(T.emaior - 0.05, T.oit, eio((s - T.agora) / (T.nos - T.agora))) : T.oit + Math.min(T.voce - T.nos, s - T.nos) * ((1.98 / (T.voce - T.nos)));
 const trechos = (T: D): Trecho3D[] => {
 	const gx = gorilaX(replay(T.voce, T), T);
-	const HA: V3 = [TURMA + 0.35, 3.7, 13.6], HB: V3 = [TURMA, 3.35, 0];
+	const HA: V3 = [TURMA + 0.35, 3.7, 14.3], HB: V3 = [TURMA, 3.35, 0];
 	const tr: [number, number, number, [number, V3, V3, number][]][] = [
 		[0, 0, 0.5, [
 			[0, P0, A0, 50],
@@ -57,21 +57,21 @@ const trechos = (T: D): Trecho3D[] => {
 			[T.nod, [0.2, 3.35, 7.0], [-0.05, 3.4, 0], 50],
 			[T.oit - 0.45, [0.6, 3.4, 7.3], [0.1, 3.4, 0], 50],
 			[T.oit + 0.1, HA, HB, 50],
-			[T.emaior - 0.15, [TURMA - 0.35, 3.6, 13.0], [TURMA, 3.35, 0], 50],
+			[T.emaior - 0.15, [TURMA - 0.35, 3.6, 13.7], [TURMA, 3.35, 0], 50],
 			[T.emaior + 0.45, [0.7, 3.0, 9.2], [0.2, 3.2, 0], 50],
 			[T.olhou + 0.35, [1.1, 3.6, 5.6], [0.72, 3.6, 0], 50],
 			[T.nome - 0.3, [0.75, 3.7, 4.9], [0.85, 3.65, 0], 50],
 			[T.nome, [0.98, 3.8, 2.4], [0.98, 3.75, 0], 50],
 		]],
 		[T.nome, X3, 0.5, [
-			[T.nome, [0.6, 4.6, 12], [0, 4.4, -3], 52],
-			[T.ceg + 0.2, [-0.9, 4.2, 8.6], [0, 4.2, -3], 50],
-			[T.olho - 0.35, [0.5, 4.0, 8.9], [0, 3.6, -3], 50],
-			[T.olho + 0.45, [-0.3, 3.8, 11.0], [0, 2.75, -1], 50],
-			[T.mas2 - 0.1, [0.8, 3.7, 10.6], [0.4, 2.7, -1], 50],
-			[T.cer + 0.35, [CER - 0.8, 3.5, 10.2], [CER, 3.1, 0], 50],
-			[T.espera, [CER + 0.7, 3.3, 9.5], [CER, 3.0, 0], 50],
-			[T.dep - 0.2, [CER + 1.2, 3.3, 9.8], [CER + 0.3, 3.0, 0], 50],
+			[T.nome, [0.6, 4.8, 12], [0, 5.0, -3], 52],
+			[T.ceg + 0.2, [-0.9, 4.7, 8.9], [0, 5.35, -3], 50],
+			[T.olho - 0.35, [0.5, 4.5, 9.2], [0, 4.9, -3], 50],
+			[T.olho + 0.45, [-0.3, 4.0, 11.4], [0, 3.6, -1], 50],
+			[T.mas2 - 0.1, [0.8, 3.9, 11.0], [0.4, 3.55, -1], 50],
+			[T.cer + 0.35, [CER - 0.8, 3.6, 11.0], [CER, 3.65, 0], 50],
+			[T.espera, [CER + 0.7, 3.5, 10.4], [CER, 3.6, 0], 50],
+			[T.dep - 0.2, [CER + 1.2, 3.5, 10.6], [CER + 0.3, 3.5, 0], 50],
 			[T.dep + 0.5, [VIU - 0.8, 3.0, 11.0], [VIU, 2.5, 0], 50],
 			[T.todos, [VIU + 0.4, 2.7, 10.0], [VIU, 2.35, 0], 50],
 			[T.agora - 0.3, [VIU - 0.2, 2.7, 9.4], [VIU, 2.35, 0], 50],
@@ -155,17 +155,17 @@ const Textos: React.FC<{s: number; T: D}> = ({s, T}) => {
 			<Neon s={s} de={T.gor2} ate={T.q48 - 0.1} tam={150} cor={LILAS} cima="ESCONDERAM">UM GORILA AQUI</Neon>
 			<Neon s={s} de={T.q48} ate={T.oit - 0.1} tam={260} cor={ROSA} baixo="O TAMANHO DO NÓDULO MÉDIO">48 VEZES</Neon>
 			<Neon s={s} de={T.oit} ate={T.emaior - 0.05} tam={290} cor={ROSA} baixo="NÃO VIRAM O GORILA" topo={205}>83%</Neon>
-			<Neon s={s} de={T.emaior + 0.15} ate={T.nome - 0.08} tam={150} cor={LIMA} cima="12 DOS 20 QUE NÃO VIRAM">OLHARAM PRA ELE</Neon>
+			<Neon s={s} de={T.emaior + 0.15} ate={T.nome - 0.08} tam={138} cor={LIMA} cima="12 DOS 20 QUE NÃO VIRAM">OLHARAM PRA ELE</Neon>
 			<Capitulo s={s} de={T.nome + 0.12} n={3} nome="O NOME DISSO" cor={ULTRA} dur={0.72} />
 			<Neon s={s} de={T.ceg - 0.05} ate={T.olho - 0.12} tam={178} cor={ROSA} baixo="POR DESATENÇÃO">CEGUEIRA</Neon>
 			<Neon s={s} de={T.olho} ate={T.mas2 - 0.1} tam={210} cor={LIMA} cima="O OLHO">PASSA</Neon>
 			<Neon s={s} de={T.cer - 0.05} ate={T.dep - 0.1} tam={158} cor={ROSA} cima="O CÉREBRO SÓ PROCURA">O QUE ESPERA</Neon>
 			<Neon s={s} de={T.dep + 0.05} ate={T.todos - 0.12} tam={210} cor={ULTRA} cima="DEPOIS">AVISADOS</Neon>
 			<Neon s={s} de={T.todos - 0.05} ate={T.agora - 0.05} tam={200} cor={LIMA}>TODOS VIRAM</Neon>
-			<Neon s={s} de={T.agora + 0.12} ate={T.nos - 0.08} tam={190} cor={ROSA} cima="AGORA">VOLTA COMIGO</Neon>
+			<Neon s={s} de={T.agora + 0.12} ate={T.nos - 0.08} tam={158} cor={ROSA} cima="AGORA">VOLTA COMIGO</Neon>
 			<Neon s={s} de={T.nos} ate={T.umg - 0.05} tam={290} cor={ROSA} baixo="OLHA LÁ ATRÁS" topo={205}>83%</Neon>
 			<Neon s={s} de={T.umg + 0.05} ate={T.voce - 0.1} tam={165} cor={LIMA} cima="PASSOU LÁ ATRÁS">UM GORILA</Neon>
-			<Neon s={s} de={T.voce - 0.03} ate={T.cta - 0.08} tam={250} cor={LIMA}>VOCÊ VIU?</Neon>
+			<Neon s={s} de={T.voce - 0.03} ate={T.cta - 0.08} tam={205} cor={LIMA}>VOCÊ VIU?</Neon>
 			{rebob && <Replay s={s} T={T} />}
 			{s > T.cta && ctaSai > 0 && (
 				<div style={{position: 'absolute', inset: 0, opacity: cta * ctaSai}}>
@@ -183,7 +183,7 @@ const Replay: React.FC<{s: number; T: D}> = ({s, T}) => {
 	return (
 		<div style={{position: 'absolute', inset: 0, opacity: k}}>
 			{[[60, 180, 0], [930, 180, 90], [930, 1555, 180], [60, 1555, 270]].map(([x, y, r]) => <div key={r + '' + x} style={{position: 'absolute', left: x, top: y, width: 90, height: 90, borderLeft: `7px solid ${LILAS}`, borderTop: `7px solid ${LILAS}`, transform: `rotate(${r}deg)`, opacity: 0.85}} />)}
-			<div style={{position: 'absolute', left: 90, top: 1090, display: 'flex', alignItems: 'center', gap: 16, fontFamily: poppins, fontWeight: 800, fontSize: 38, letterSpacing: '0.1em', color: '#fff', textShadow: '0 3px 14px #000', opacity: Math.sin(s * 9) > -0.6 ? 1 : 0.35}}>
+			<div style={{position: 'absolute', left: 80, top: 1075, padding: '10px 26px', borderRadius: 40, background: 'rgba(12,4,32,.82)', display: 'flex', alignItems: 'center', gap: 16, fontFamily: poppins, fontWeight: 800, fontSize: 38, letterSpacing: '0.1em', color: '#fff', textShadow: '0 3px 14px #000', opacity: Math.sin(s * 9) > -0.6 ? 1 : 0.35}}>
 				<svg width={52} height={34}>{reb > 0.5 ? <path d="M24 0 L0 17 L24 34 Z M50 0 L26 17 L50 34 Z" fill={ROSA} /> : <path d="M8 0 L42 17 L8 34 Z" fill={LIMA} />}</svg>REPLAY
 			</div>
 			{reb > 0 && Array.from({length: 9}).map((_, i) => <div key={i} style={{position: 'absolute', left: 0, right: 0, top: ((rnd(i, 3) + s * (0.9 + rnd(i, 4))) % 1) * 1920, height: 5 + rnd(i, 5) * 26, background: `linear-gradient(90deg, transparent, ${i % 2 ? ULTRA : ROSA}, transparent)`, opacity: 0.34 * reb}} />)}
@@ -198,9 +198,12 @@ const Iris: React.FC<{s: number; t: number; a: string; b: string}> = ({s, t, a, 
 	const circ = (r: number) => `M ${cx - r} ${cy} a ${r} ${r} 0 1 0 ${2 * r} 0 a ${r} ${r} 0 1 0 ${-2 * r} 0 Z`;
 	return (
 		<svg width={1080} height={1920} style={{position: 'absolute', inset: 0, opacity: u < 0 ? L((u + 0.42) / 0.08) : L((0.42 - u) / 0.12)}}>
-			{u < 0 ? <><circle cx={cx} cy={cy} r={r2} fill={a} /><circle cx={cx} cy={cy} r={r2 * 0.72} fill={b} opacity={0.75} /></> : <><path d={`M -10 -10 H 1090 V 1930 H -10 Z ${circ(h)}`} fillRule="evenodd" fill="#0d0524" /><path d={`${circ(r2)} ${circ(h)}`} fillRule="evenodd" fill={a} opacity={0.85} /></>}
+			<defs><radialGradient id="pup" gradientUnits="userSpaceOnUse" cx={cx} cy={cy} r={1150}><stop offset="0" stopColor="#f3e8ff" /><stop offset="0.05" stopColor={b} /><stop offset="0.22" stopColor={a} /><stop offset="0.6" stopColor="#2a1266" /><stop offset="1" stopColor="#0d0524" /></radialGradient></defs>
+			{u < 0 ? <><circle cx={cx} cy={cy} r={r2} fill={a} /><circle cx={cx} cy={cy} r={r2 * 0.72} fill={b} opacity={0.75} /></> : <><path d={`M -10 -10 H 1090 V 1930 H -10 Z ${circ(h)}`} fillRule="evenodd" fill="url(#pup)" /><path d={`${circ(r2)} ${circ(h)}`} fillRule="evenodd" fill={a} opacity={0.85} /></>}
 			<g transform={`rotate(${giro} ${cx} ${cy})`}>{Array.from({length: 84}).map((_, i) => { const an = (i / 84) * Math.PI * 2, x = Math.cos(an), y = Math.sin(an), f = r1 + (r2 - r1) * (0.5 + 0.5 * rnd(i, 3)); return <line key={i} x1={cx + x * r1} y1={cy + y * r1} x2={cx + x * f} y2={cy + y * f} stroke={i % 3 ? '#efe4ff' : b} strokeWidth={Math.max(1.5, r2 * 0.012)} opacity={0.6} />; })}</g>
-			{u < 0 && <><circle cx={cx} cy={cy} r={r1} fill="#0d0524" /><circle cx={cx} cy={cy} r={r1} fill="none" stroke={b} strokeWidth={6 + r1 * 0.03} opacity={0.9} /></>}
+			{u < 0 && <><circle cx={cx} cy={cy} r={r1} fill="url(#pup)" /><circle cx={cx} cy={cy} r={r1} fill="none" stroke={b} strokeWidth={6 + r1 * 0.03} opacity={0.9} /></>}
+			{/* dentro da pupila: riscos de luz correndo para fora */}
+			{Math.abs(u) < 0.2 && Array.from({length: 46}).map((_, i) => { const an = rnd(i, 7) * Math.PI * 2, d = ((rnd(i, 8) + u * 2.6 + 2) % 1) * 1250 + 60, x = Math.cos(an), y = Math.sin(an), c = 40 + d * 0.28; return d + c < r1 || (u >= 0 && d > h) ? <line key={`r${i}`} x1={cx + x * d} y1={cy + y * d} x2={cx + x * (d + c)} y2={cy + y * (d + c)} stroke={i % 3 ? '#e9dcff' : b} strokeWidth={2 + d * 0.008} strokeLinecap="round" opacity={0.75 * L((0.2 - Math.abs(u)) / 0.08)} /> : null; })}
 			{u >= 0 && <circle cx={cx} cy={cy} r={h} fill="none" stroke={b} strokeWidth={14} />}
 		</svg>
 	);

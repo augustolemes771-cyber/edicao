@@ -97,10 +97,9 @@ export const Video99: React.FC<{s: number; T: D}> = ({s, T}) => {
 			{s > T.alguem - 0.6 && s < T.vai + 3 && <Gorila pos={[gx, 0, 0.55]} rot={bate > 0.3 ? 0 : -1.25} esc={1.12} s={s} anda={andando} fase={s * 7} bate={bate} rim="#a878ff" forca={1.4} luz={1.15} />}
 			<pointLight position={[0, 3, 5]} intensity={12} distance={10} color="#ffe6f2" />
 			<Televisao s={s} op={s < T.tarefa || s > T.cerca - 0.6 ? 0.8 : 0} />
-			<Piso pos={[0, -0.6, 22]} quadra={0} tam={[60, 27]} />
 			<pointLight position={[0, 3, 12.5]} intensity={18} distance={13} color="#a47cff" /><pointLight position={[0, 5.5, 18]} intensity={22} distance={14} color="#ffb0d8" />
 			{/* os dois psicólogos, sem retratar ninguém */}
-			{fora > 0 && [-1, 1].map((d) => <Pessoa key={d} liso pos={[d * 1.32, -0.6, 13.2]} rot={d > 0 ? -0.55 : 0.55} esc={1.05} s={s} i={d > 0 ? 4 : 3} camisa={d > 0 ? '#7a4ae0' : '#d83a86'} short="#1c1230" oculos={d < 0} dir={d > 0 ? {o: [-0.35, 0, 0.2], c: -1.3} : {o: [-0.7, 0, 0.1], c: -1.2 + Math.sin(s * 5) * 0.2}} esq={d > 0 ? {o: [-0.5, 0, 1.2 + Math.sin(s * 3) * 0.06], c: -0.4} : SOLTO} />)}
+			{fora > 0 && [-1, 1].map((d) => <Pessoa key={d} liso pos={[d * 1.42, 0, 13]} rot={d > 0 ? -0.55 : 0.55} esc={0.92} s={s} i={d > 0 ? 4 : 3} camisa={d > 0 ? '#7a4ae0' : '#d83a86'} short="#1c1230" oculos={d < 0} dir={d > 0 ? {o: [-0.35, 0, 0.2], c: -1.3} : {o: [-0.7, 0, 0.1], c: -1.2 + Math.sin(s * 5) * 0.2}} esq={d > 0 ? {o: [-0.5, 0, 1.2 + Math.sin(s * 3) * 0.06], c: -0.4} : SOLTO} />)}
 			{/* a plateia: metade não viu */}
 			{s > T.vai && [0, 1].map((f) => [0, 1, 2, 3, 4].map((c) => { const n = f * 5 + c, x = (c - 2) * 0.83 + (f ? 0.1 : -0.1), z = 14.4 + f * 1.9, viu = [1, 0, 1, 0, 0, 0, 1, 1, 0, 1][n] === 1, k = eo((s - T.cerca - 0.12 - n * 0.075) / 0.25); return <group key={n} position={[x, -0.6 + f * -0.05, z]}><Pessoa pos={[0, -0.42, 0]} rot={Math.PI} s={s} i={n} camisa={['#7a4ae0', '#d83a86', '#4a6ad8', '#b04ac8', '#6a3ac0'][(n * 2) % 5]} /><mesh position={[0, 0.5, 0.33]} material={mat('#2c1d52', 0.18)}><boxGeometry args={[0.66, 0.95, 0.09]} /></mesh><Icone pos={[0, 1.95, 0]} aberto={viu} tam={0.23 * k * (1 + 0.05 * Math.sin(s * 6 + n))} /></group>; }))}
 		</group>
@@ -145,7 +144,7 @@ const Corredor: React.FC<{s: number; sc: number; T: D; mostra: number}> = ({s, s
 			<pointLight position={[0, 6.2, -4.3]} intensity={16} distance={10} color="#b090ff" />
 			{/* É ESTE: o gorila que passa de verdade enquanto a tela mostra os 83% */}
 			{dentro && <Gorila pos={[x, 3.48, -5]} rot={lerp(1.3, 0, para)} esc={1.12} s={s} anda={1 - para} fase={x * 2.3} bate={0} acena={para} rim={mostra > 0.4 ? LIMA : '#8f6cf0'} forca={0.75 + mostra * 1.5} luz={0.95 + mostra * 0.7} />}
-			{dentro && mostra > 0.01 && <><mesh position={[x, 4.65, -4.3]} scale={lerp(2, 1, mostra)} material={luzMat(LIMA, 1.4)}><torusGeometry args={[1.42, 0.045, 10, 64]} /></mesh><Brilho pos={[x, 4.6, -5.9]} tam={6 * mostra} cor={LIMA} op={0.4} /></>}
+			{dentro && mostra > 0.01 && <><mesh position={[x, 4.62, -3.3]} scale={lerp(2, 1, mostra)} material={luzMat(LIMA, 1.4)}><torusGeometry args={[1.3, 0.042, 10, 64]} /></mesh><Brilho pos={[x, 4.6, -5.9]} tam={6 * mostra} cor={LIMA} op={0.4} /></>}
 			{/* vidro: caixilhos */}
 			{[-5.6, -2.8, 0, 2.8, 5.6].map((d) => <mesh key={d} position={[d, 4.95, -3.5]} material={mat('#6a4cc0', 0.3)}><boxGeometry args={[0.07, 3, 0.07]} /></mesh>)}
 			{[3.48, 6.4].map((y) => <mesh key={y} position={[0, y, -3.5]} material={luzMat(ULTRA, 0.85)}><boxGeometry args={[11.2, 0.05, 0.08]} /></mesh>)}
@@ -169,7 +168,7 @@ export const Hospital: React.FC<{s: number; sc: number; T: D; mostra?: number}> 
 				<mesh position={[0, 3.3, -0.12]} material={mat('#2d1f55', 0.15, 0.5)}><boxGeometry args={[5.5, 5.5, 0.3]} /></mesh>{[[0, 2.62, 5.3, 0.05], [0, -2.62, 5.3, 0.05], [2.62, 0, 0.05, 5.3], [-2.62, 0, 0.05, 5.3]].map(([x, y, w, h], i) => <mesh key={i} position={[x, 3.3 + y, 0.08]} material={luzMat(ULTRA, 1.4)}><boxGeometry args={[w, h, 0.04]} /></mesh>)}
 				<Tomografia s={s} />
 				<Brilho pos={[0, 3.3, -1.5]} tam={13} cor={ULTRA} op={0.35} /><pointLight position={[0, 3.3, 2]} intensity={13} distance={8} color="#a88cff" />
-				{ap > 0.01 && <Gorila pos={[GCT[0], GCT[1] - 0.5 * ap, GCT[2]]} esc={[0.5 * ap, 0.5 * ap, 0.06]} s={s} rim={alvo > 0.5 ? LIMA : LILAS} forca={0.9 + alvo} luz={1} cor={alvo > 0.5 ? '#7fae2a' : '#6d5f96'} bate={0.5} />}
+				{ap > 0.01 && <Gorila pos={[GCT[0], GCT[1] - 0.5 * ap, GCT[2]]} esc={[0.5 * ap, 0.5 * ap, 0.06]} s={s} rim={alvo > 0.5 ? LIMA : LILAS} forca={0.22 + alvo * 0.35} luz={1} cor={alvo > 0.5 ? '#7fae2a' : '#6d5f96'} bate={0.5} />}
 				{/* o tamanho: 48 nódulos médios dão um gorila */}
 				{s > T.q48 - 0.3 && s < T.emaior && <group position={[-1.42, 2.95, 0.28]}>{PEQ.map((p, i) => { const k = eo((q48 * 1.25 - i / 48) / 0.12); return k > 0.01 && <mesh key={i} position={[p.x, p.y + (1 - k) * 1.2, 0]} scale={0.068 * k} material={i === 0 && nod > 0.1 ? luzMat(LIMA, 1.7) : luzMat(ROSA, 1.05)}><sphereGeometry args={[1, 14, 10]} /></mesh>; })}{nod > 0.01 && <mesh scale={lerp(3, 1, nod)} material={luzMat(LIMA, 1.5)}><torusGeometry args={[0.15, 0.018, 8, 32]} /></mesh>}</group>}
 				{s > T.emaior && <><mesh geometry={trilha} material={luzMat(ROSA, 1.3)} /><mesh position={pt} material={luzMat('#ffffff', 1.6)}><sphereGeometry args={[0.075, 16, 12]} /></mesh><Brilho pos={[pt.x, pt.y, 0.45]} tam={0.9} cor={ROSA} op={0.9} />{alvo > 0.01 && <mesh position={[GCT[0], GCT[1], 0.42]} scale={lerp(2.4, 1, alvo)} material={luzMat(LIMA, 1.5)}><torusGeometry args={[0.72, 0.03, 8, 56]} /></mesh>}</>}
@@ -194,7 +193,7 @@ export const Mente: React.FC<{s: number; T: D}> = ({s, T}) => {
 			{/* arcos de luz ao fundo, para o cenário ter profundidade */}
 			{Array.from({length: 14}).map((_, i) => <mesh key={i} position={[-6 + i * 3.4, 0, -11 - (i % 3) * 3]} material={luzMat(i % 3 === 1 ? ROSA : ULTRA, 0.55)}><torusGeometry args={[4.2 + (i % 3) * 1.6, 0.035, 8, 60, Math.PI]} /></mesh>)}
 			{s < T.cer + 0.8 && <group>
-				<Brilho pos={[0, 5.3, -7]} tam={17} cor={ULTRA} op={0.5} />
+				<Brilho pos={[0, 5.3, -7]} tam={17} cor={ULTRA} op={0.32} />
 				<Olho pos={EY} r={2.1} s={s} rot={[lerp(0.05, 0.72, olhando), Math.atan2(dx, 6) * olhando + Math.sin(s * 1.7) * 0.05 * (1 - olhando), 0]} pupila={lerp(0.19, 0.26, olhando) - pisca * 0.05} />
 				<Feixe a={[EY[0] + dx * 0.12, EY[1] - 0.9, EY[2] + 1.7]} b={alvo} r={1.35} cor={LIMA} op={0.42 * feixe} />
 				{feixe > 0.05 && <mesh position={[alvo[0], 0.02, alvo[2]]} rotation={[-Math.PI / 2, 0, 0]}><circleGeometry args={[1.35, 48]} /><meshBasicMaterial color={LIMA} transparent opacity={0.2 * feixe} blending={THREE.AdditiveBlending} depthWrite={false} /></mesh>}
@@ -204,7 +203,7 @@ export const Mente: React.FC<{s: number; T: D}> = ({s, T}) => {
 			{/* o cérebro deixa entrar só o que espera: as bolas passam pelo anel, o gorila é barrado */}
 			{s > T.mas2 - 0.6 && s < T.avis + 0.5 && <group position={[CER, 0, 0]}>
 				<Brilho pos={[0, 5, -3]} tam={13} cor={ROSA} op={0.35} />
-				<Cerebro pos={[0, 5.0, -0.5]} esc={1.55} rot={[0.12, -1.05 + Math.sin(s * 0.9) * 0.12, 0]} s={s} pulso={0.5 + 0.5 * Math.sin(s * 9)} />
+				<Cerebro pos={[0, 4.75, -0.5]} esc={1.5} rot={[0.12, -1.05 + Math.sin(s * 0.9) * 0.12, 0]} s={s} pulso={0.5 + 0.5 * Math.sin(s * 9)} />
 				<group position={[0, 2.95, 0.3]} rotation={[Math.PI / 2 - 0.35, 0, 0]}><mesh material={luzMat(LIMA, 1.5)}><torusGeometry args={[1.0, 0.055, 10, 56]} /></mesh><mesh material={luzMat(ULTRA, 1.1)}><torusGeometry args={[1.18, 0.025, 8, 56]} /></mesh></group>
 				{Array.from({length: 7}).map((_, i) => { const t = ((s * 0.85 + i / 7) % 1 + 1) % 1, a = i * 2.4; return <Bola key={i} pos={[Math.cos(a) * 0.55 * (1 - t * 0.6), lerp(0.2, 4.5, t), 0.35 + Math.sin(a) * 0.4 * (1 - t)]} r={0.21 * L(t * 8) * L((1 - t) * 6) + 0.001} giro={s * 3 + i} halo={0.55} />; })}
 				{[-1, 1].map((d) => { const t = L((s - T.so + 0.5 + (d > 0 ? -0.25 : 0)) / 0.55), v = Math.max(0, s - T.so - 0.05 - (d > 0 ? 0.25 : 0)); return <group key={d} position={[d * (0.95 + v * 0.55), lerp(0, 1.15, eo(t)) - Math.min(1.15, v * v * 2.6), 0.9]} rotation={[0, 0, -d * Math.min(0.5, v * 0.9)]}><Gorila pos={[0, 0, 0]} esc={0.72} s={s} rot={-d * 0.4} rim={ROSA} forca={1.6} luz={1.2} fantasma={L(v * 1.6) * 0.92} bate={0.3} /></group>; })}
