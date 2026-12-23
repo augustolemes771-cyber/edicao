@@ -35,7 +35,7 @@ const Colher: React.FC<{x: number; y: number}> = ({x, y}) => (
 	</g>
 );
 
-const t0 = {causa: t('Tudo por'), tarde: t('Era tarde'), apertei: t('Apertei o'), virei1: t('Virei uma'), virei2: t('Virei duas'), quando: t('Quando vi'), preto: t('O pão'), gelado: t('e o queijo'), mana: t('Minha irmã apareceu'), como: t('como você'), sem: t('Eu não tive'), reforco: t('Então fui'), grill: t('Grill Arno'), placas: t('Placas antiaderentes'), tampa: t('A tampa'), alca: t('A alça'), trava: t('e tem trava'), luz: t('E a luzinha'), noite: t('Na noite'), sentou: t('Ela sentou'), faz: t('faz o meu'), agora: t('Agora sim'), voltei: t('Voltei pra'), quer: t('Quer ver'), confere: t('Confere a')};
+const t0 = {causa: t('Tudo por'), tarde: t('Era tarde'), apertei: t('Apertei o'), virei1: t('Virei uma'), virei2: t('Virei duas'), quando: t('Quando vi'), preto: t('O pão ficou'), gelado: t('e o queijo'), mana: t('Minha irmã apareceu'), como: t('como você'), sem: t('Eu não tive'), reforco: t('Então fui'), grill: t('Grill Arno'), placas: t('Placas antiaderentes'), tampa: t('A tampa'), alca: t('A alça'), trava: t('e tem trava'), luz: t('E a luzinha'), noite: t('Na noite'), sentou: t('Ela sentou'), faz: t('faz o meu'), agora: t('Agora sim'), voltei: t('Voltei pra'), quer: t('Quer ver'), confere: t('Confere a')};
 
 const BALOES: Balao[] = [
 	{de: t0.grill, texto: 'Grill Arno', sub: 'Compact Uno'},

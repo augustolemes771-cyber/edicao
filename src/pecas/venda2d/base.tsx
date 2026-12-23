@@ -306,7 +306,7 @@ export const Vitrine: React.FC<{s: number; foto?: string; razao?: number; alt?: 
 				{atual?.alvo && (
 					<ellipse cx={540 - larg / 2 + atual.alvo[0] * larg} cy={topo + atual.alvo[1] * h} rx={150 * mola(t - atual.de)} ry={115 * mola(t - atual.de)} fill="none" stroke="#ffe066" strokeWidth={14} strokeDasharray="42 24" strokeDashoffset={-q * 3} />
 				)}
-				{ilustrativa && <text x={540} y={1690} textAnchor="middle" fontFamily={poppins} fontWeight={700} fontSize={38} fill="#fff" stroke={TRACO} strokeWidth={8} paintOrder="stroke">Imagem ilustrativa</text>}
+				{ilustrativa && <text x={540} y={1335} textAnchor="middle" fontFamily={poppins} fontWeight={700} fontSize={38} fill="#fff" stroke={TRACO} strokeWidth={8} paintOrder="stroke">Imagem ilustrativa</text>}
 			</Cena2D>
 			{atual && (
 				<div key={atual.texto} style={{position: 'absolute', left: 60, right: 60, top: 1500, display: 'flex', justifyContent: 'center'}}>
