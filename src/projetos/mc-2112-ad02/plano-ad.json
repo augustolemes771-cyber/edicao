@@ -44,9 +44,9 @@
    "volume": 0.45
   },
   {
-   "de": 105.87,
+   "de": 105.81,
    "arquivo": "public/projetos/mc-2112-ad02/piii.wav",
-   "dur": 0.5,
+   "dur": 0.56,
    "volume": 0.45
   }
  ],
@@ -54,7 +54,7 @@
   "Selo BIGVU coberto por retângulo preto já no bruto montado (equivale a x=925 y=1785 155x135 em 1080x1920), vídeo inteiro.",
   "Tempos da transcrição por alinhamento forçado MMS_FA (out/<p>-alinhar.txt); original em transcricao-orig.json.",
   "Produto sem fundo entra por sobreposição depois do montar-ads (final-base -> final).",
-  "Palavras bipadas censuradas na legenda (PERIG@SA, DIET@S) de propósito: transcricao-editada do portão é esperado. Mudos medidos pela energia: 6,40-6,98 e 105,87-106,37 s do bruto. Ela fala 'ela é perigosa' (copy: 'ele é perigoso').",
+  "Palavras bipadas censuradas na legenda (PERIG@SA, DIET@S) de propósito: transcricao-editada do portão é esperado. Mudos medidos pela energia: 6,40-6,98 e 105,81-106,37 s do bruto. Ela fala 'ela é perigosa' (copy: 'ele é perigoso').",
   "REPETIÇÕES SUSPEITAS do ads-literal ('fibra que você...', 'aqui, ele...') = frases da copy; tomada única, nada cortado.",
   "semGrafia: a correção pela copy trocaria 'muita atenção' (falado) por 'muito a atenção'; a legenda segue a fala, inclusive 'L-magnésio'.",
   "manter: finais e inícios de palavra fracos medidos por energia (e fala, mais fibra, sem ter, vezes só, muito na)."
@@ -66,7 +66,7 @@
    6.98
   ],
   [
-   105.87,
+   105.81,
    106.37
   ]
  ],
