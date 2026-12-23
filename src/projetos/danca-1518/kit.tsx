@@ -390,12 +390,12 @@ export const geoSapato = (cor: string) => {
 	const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(p, 3)); g.setIndex(id); g.computeVertexNormals();
 	const sola = new THREE.Shape(); Z.forEach(([z, w], i) => (i ? sola.lineTo(w + 0.02, z) : sola.moveTo(w, z - 0.02))); [...Z].reverse().forEach(([z, w]) => sola.lineTo(-w - 0.02, z));
 	return junta([pint(g, cor), pint(new THREE.ExtrudeGeometry(sola, {depth: 0.05, bevelEnabled: false}).rotateX(Math.PI / 2).translate(0, 0.05, 0), '#5a2418'),
-		pint(new THREE.TorusGeometry(0.142, 0.03, 8, 30).scale(1, 1.45, 1).rotateX(Math.PI / 2 + 0.09).translate(0, 0.468, -0.25), '#ffd0a8'), pint(new THREE.CircleGeometry(0.14, 26).scale(1, 1.45, 1).rotateX(-Math.PI / 2 + 0.09).translate(0, 0.474, -0.25), '#2a060a'),
+		pint(new THREE.TorusGeometry(0.142, 0.03, 8, 30).scale(1, 1.45, 1).rotateX(Math.PI / 2 + 0.09).translate(0, 0.468, -0.25), '#c87850'), pint(new THREE.CircleGeometry(0.14, 26).scale(1, 1.45, 1).rotateX(-Math.PI / 2 + 0.09).translate(0, 0.474, -0.25), '#2a060a'),
 		pint(new THREE.TorusGeometry(0.2, 0.026, 8, 24, Math.PI).scale(0.98, 1.72, 1).translate(0, 0.07, 0.04), '#8a1420'), pint(cx(0.09, 0.02, 0.09).rotateX(0.42).translate(0, 0.418, 0.045), '#ffc070'),
 		pint(cx(0.034, 0.014, 0.21).rotateX(0.27).translate(0, 0.262, 0.31), '#ffe0b0'), pint(cx(0.13, 0.014, 0.034).rotateX(0.27).translate(0, 0.272, 0.28), '#ffe0b0')]);
 };
 const gSap = new Map<string, THREE.BufferGeometry>();
-export const Sapato: React.FC<{pos: V3; rot?: V3; esc?: number; cor?: string}> = ({pos, rot = [0, 0, 0], esc = 1, cor = '#e01828'}) => { let g = gSap.get(cor); if (!g) gSap.set(cor, (g = geoSapato(cor))); return <mesh geometry={g} material={PINT} position={pos} rotation={rot} scale={esc} />; };
+export const Sapato: React.FC<{pos: V3; rot?: V3; esc?: number; cor?: string}> = ({pos, rot = [0, 0, 0], esc = 1, cor = '#c80a1c'}) => { let g = gSap.get(cor); if (!g) gSap.set(cor, (g = geoSapato(cor))); return <mesh geometry={g} material={PINT} position={pos} rotation={rot} scale={esc} />; };
 
 // ---------------------------------------------------------------- cavalo e carroça (andam para +x)
 const geoCav = (() => {
@@ -426,9 +426,9 @@ export const Carroca: React.FC<{pos: V3; s: number; rot?: V3; anda?: number; chi
 export const geoCenteio = () => {
 	const l: THREE.BufferGeometry[] = [pint(new THREE.CylinderGeometry(0.05, 0.08, 7, 10).translate(0, -2.6, 0), '#c88a48')], fungo: THREE.BufferGeometry[] = [];
 	for (let i = 0; i < 26; i++) {
-		const y = i * 0.17, a = i * Math.PI * 0.5 + (i % 4 < 2 ? 0.2 : -0.2), r = 0.2 * (1 - i / 60), mau = [5, 11, 14, 19].includes(i);
+		const y = i * 0.17, a = i * Math.PI * 0.5 + (i % 4 < 2 ? 0.2 : -0.2), r = 0.2 * (1 - i / 60), mau = [4, 7, 10, 15, 18].includes(i);
 		const M = new THREE.Matrix4().makeRotationY(a).multiply(new THREE.Matrix4().makeTranslation(r, y, 0)).multiply(new THREE.Matrix4().makeRotationZ(-0.42));
-		if (mau) fungo.push(new THREE.CapsuleGeometry(0.1, 0.75, 6, 14).translate(0, 0.42, 0).applyMatrix4(new THREE.Matrix4().makeRotationZ(-0.35)).applyMatrix4(M));
+		if (mau) fungo.push(new THREE.CapsuleGeometry(0.13, 0.85, 6, 14).translate(0, 0.45, 0).applyMatrix4(new THREE.Matrix4().makeRotationZ(-0.35)).applyMatrix4(M));
 		else l.push(pint(el(0.13, 0.27, 0.11, 14).translate(0, 0.14, 0).applyMatrix4(M), i % 2 ? '#e8b060' : '#d89848'));
 		l.push(pint(new THREE.CylinderGeometry(0.004, 0.012, 1.5, 5).translate(0, 1.0, 0).applyMatrix4(M), '#f0c888'));
 	}

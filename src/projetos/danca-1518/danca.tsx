@@ -44,9 +44,9 @@ const trechos = (T: D): Trecho3D[] => {
 		]],
 		[T.a, X2, 0.014, 0.45, [
 			[T.a, [CURA + 0.6, 4.6, 11.5], [CURA, 2.8, -1], 52],
-			[T.a + 0.8, [CURA + 0.8, 2.2, 7.6], [CURA, 2.35, 0], 50],
-			[T.dmais, [CURA - 0.4, 2.3, 7.0], [CURA, 2.35, 0], 50],
-			[T.mont - 0.4, [CURA + 0.4, 2.5, 6.6], [CURA, 2.5, 0], 50],
+			[T.a + 0.8, [CURA + 0.6, 2.2, 8.2], [CURA, 2.35, 0], 50],
+			[T.dmais, [CURA - 0.3, 2.3, 7.7], [CURA, 2.35, 0], 50],
+			[T.mont - 0.4, [CURA + 0.3, 2.4, 7.4], [CURA, 2.4, 0], 50],
 			[T.mont + 0.3, [1.6, 4.6, 12.4], [0, 2.6, -2], 50],
 			[T.pagaram + 0.3, [0.9, 3.6, 8.2], [0, 2.7, -2], 50],
 			[T.musicos + 0.3, [-0.5, 3.1, 6.6], [0, 2.7, -2], 50],
@@ -59,9 +59,9 @@ const trechos = (T: D): Trecho3D[] => {
 			[T.entao, [LUTO, 2.8, 3.4], [LUTO, 2.8, -4], 50],
 		]],
 		[T.entao, X3, 0.0075, 0.45, [
-			[T.entao, [-9, 3.4, 13.5], [-9, 3.1, 0], 52],
-			[T.proib + 0.1, [-8.7, 3.1, 9.6], [-8.9, 3.0, 0], 50],
-			[T.lev - 0.05, [-8.6, 2.9, 10], [-8.6, 2.8, 0], 50],
+			[T.entao, [-4, 3.4, 13.5], [-4, 3.1, 0], 52],
+			[T.proib + 0.1, [-3.7, 3.1, 9.6], [-3.9, 3.0, 0], 50],
+			[T.lev - 0.05, [-4, 2.9, 10], [-4, 2.8, 0], 50],
 			[T.lev + 0.6, [cx(T.lev + 0.6) + 1.6, 2.6, 11.5], [cx(T.lev + 0.6) + 1.2, 2.5, -2], 50],
 			[T.sant, [cx(T.sant) + 1.8, 2.9, 12.8], [cx(T.sant) + 1.4, 4.2, -6], 52],
 			[T.la - 0.5, [3.4, 7.5, 6], [3, 11, -30], 50],
@@ -131,7 +131,7 @@ const Capitulo: React.FC<{s: number; de: number; ate?: number; n: number; nome: 
 		<div style={{position: 'absolute', top: 215, left: 0, right: 0, textAlign: 'center', opacity: k * sai, fontFamily: poppins, textShadow: '0 3px 16px rgba(0,0,0,.85)'}}>
 			<div style={{fontWeight: 700, fontSize: 34, letterSpacing: '0.32em', color: '#fff', marginRight: '-0.32em'}}>CAPÍTULO {n}</div>
 			<div style={{height: 5, width: 380 * k, margin: '14px auto', borderRadius: 3, background: cor, boxShadow: `0 0 18px ${cor}`}} />
-			<div style={{fontWeight: 900, fontSize: 60, letterSpacing: '0.05em', color: cor, textShadow: `0 0 24px ${cor}, 0 3px 16px rgba(0,0,0,.85)`}}>{nome}</div>
+			<div style={{fontWeight: 900, fontSize: 60, letterSpacing: '0.05em', color: '#fff8f4', textShadow: brilhoTxt(cor)}}>{nome}</div>
 		</div>
 	);
 };

@@ -125,10 +125,10 @@ export const Mercado: React.FC<{s: number; T: D}> = ({s, T}) => {
 					{[-1, 1].map((d) => <mesh key={d} position={[0, d * 1.2, 0]} rotation={[0, 0, Math.PI / 2]} material={mat('#8a4a2c', 0.1)}><cylinderGeometry args={[0.1, 0.1, 2.7, 14]} /></mesh>)}
 					<Letreiro texto="A CURA" tam={0.3} pos={[0, 0.68, 0.06]} cor="#5a1420" forca={0.7} />
 					{[0.38, 0.22].map((y, i) => <mesh key={y} position={[0, y, 0.04]} scale={[eo((s - T.a - 0.7 - i * 0.12) / 0.3) || 0.001, 1, 1]} material={mat('#6a3428', 0.05)}><boxGeometry args={[1.7, 0.045, 0.01]} /></mesh>)}
-					<Letreiro texto="DANÇAR" tam={0.36} pos={[0, -0.17, 0.08]} cor={RUBI} forca={0.95} escala={esc(T.dmais - 0.05)} /><Letreiro texto="MAIS" tam={0.42} pos={[0, -0.72, 0.08]} cor={RUBI} forca={0.95} escala={esc(T.dmais + 0.3)} />
+					<Letreiro texto="DANÇAR" tam={0.31} pos={[0, -0.17, 0.08]} cor={RUBI} forca={0.95} escala={esc(T.dmais - 0.05)} /><Letreiro texto="MAIS" tam={0.42} pos={[0, -0.72, 0.08]} cor={RUBI} forca={0.95} escala={esc(T.dmais + 0.3)} />
 					<mesh position={[0.85, -0.92, 0.06]} rotation={[Math.PI / 2, 0, 0]} material={mat('#c01c28', 0.35, 0.4)}><cylinderGeometry args={[0.17, 0.18, 0.07, 22]} /></mesh>
 				</group>
-				{[-1, 1].map((d, i) => <Pessoa key={d} pos={[d * 1.45, 0, 0.55]} rot={-d * 0.35} r={CONS[i]} p={APONTA(d, esc(T.autor + 0.1))} boca={0.3 + 0.3 * Math.sin(s * 9 + i * 2)} esc={1.06} />)}
+				{[-1, 1].map((d, i) => <Pessoa key={d} pos={[d * 1.22, 0, 0.6]} rot={-d * 0.3} r={CONS[i]} p={APONTA(d, esc(T.autor + 0.1))} boca={0.3 + 0.3 * Math.sin(s * 9 + i * 2)} esc={1.06} />)}
 			</group>}
 			{/* o palco */}
 			{s > T.mont - 0.7 && s < T.ha + 0.7 && <group>
@@ -150,9 +150,9 @@ export const Mercado: React.FC<{s: number; T: D}> = ({s, T}) => {
 			</group>}
 			{/* os que não voltaram: sapatos vazios e velas que se apagam */}
 			{s > T.ha - 0.6 && <group position={[LUTO, 0, 0]}>
-				<Calcada raio={18} escuro="#b89098" />
+				<Calcada raio={18} escuro="#b89098" /><Casas l={PREF} />
 				<pointLight position={[0, 2.6, 2.5]} intensity={16} distance={10} color="#ff9a78" />
-				<Brilho pos={[0, 4.5, -9]} tam={15} cor="#a01424" op={0.55} />
+				<Brilho pos={[0, 3.2, -4.7]} tam={8} cor="#a01424" op={0.6} />
 				{Array.from({length: 15}).map((_, i) => {
 					const f = Math.floor(i / 3), x = (i % 3 - 1) * (1.15 + f * 0.12) + (rnd(i, 1) - 0.5) * 0.15, z = 1.7 - f * 1.5, ap = 1 - eio((s - T.ninguem - i * 0.07) / 0.4), fl = 1 + 0.14 * Math.sin(s * 11 + i * 2);
 					return (
@@ -163,7 +163,7 @@ export const Mercado: React.FC<{s: number; T: D}> = ({s, T}) => {
 						</group>
 					);
 				})}
-				<Letreiro texto="?" tam={2.6} pos={[0, 3.2, -4.6]} cor={RUBI} forca={1.25} escala={esc(T.ninguem)} rot={[0, Math.sin(s * 1.4) * 0.3, 0]} />
+				<Letreiro texto="?" tam={2.1} pos={[0, 2.55, -3.6]} cor={RUBI} forca={1.25} escala={esc(T.ninguem)} rot={[0, Math.sin(s * 1.4) * 0.3, 0]} />
 			</group>}
 		</group>
 	);
@@ -171,7 +171,7 @@ export const Mercado: React.FC<{s: number; T: D}> = ({s, T}) => {
 
 // ================================================================ 3 · a subida e o santuário
 const montAlt = (x: number, z: number) => { const d = Math.hypot((x - 3) / 1.15, z + 34), b = Math.max(0, 1 - d / 27); return 15.5 * Math.pow(b, 1.35) * (1 + 0.12 * Math.sin(x * 0.7) * Math.cos(z * 0.5)) + 0.25 * Math.sin(x * 0.45) * Math.cos(z * 0.6) * L((Math.abs(z) - 2) / 3); };
-const geoMonte = (() => { const g = new THREE.PlaneGeometry(130, 100, 170, 130).rotateX(-Math.PI / 2).translate(0, 0, -30), p = g.attributes.position, c = new Float32Array(p.count * 3), a = new THREE.Color('#5a2838'), b = new THREE.Color('#a8505a'), q = new THREE.Color(); for (let i = 0; i < p.count; i++) { const x = p.getX(i), z = p.getZ(i), y = montAlt(x, z); p.setY(i, y - 0.02); q.copy(a).lerp(b, L(y / 14 + (rnd(i, 1) - 0.5) * 0.15)); if (Math.abs(z) < 1.5) q.set('#a86a58').multiplyScalar(0.85 + rnd(i, 2) * 0.25); c.set([q.r, q.g, q.b], i * 3); } g.setAttribute('color', new THREE.BufferAttribute(c, 3)); g.computeVertexNormals(); return g; })();
+const geoMonte = (() => { const g = new THREE.PlaneGeometry(130, 100, 170, 130).rotateX(-Math.PI / 2).translate(0, 0, -30), p = g.attributes.position, c = new Float32Array(p.count * 3), a = new THREE.Color('#8a4454'), b = new THREE.Color('#c0626a'), q = new THREE.Color(); for (let i = 0; i < p.count; i++) { const x = p.getX(i), z = p.getZ(i), y = montAlt(x, z); p.setY(i, y - 0.02); q.copy(a).lerp(b, L(y / 14 + (rnd(i, 1) - 0.5) * 0.15)); if (Math.abs(z) < 1.5) q.set('#d89478').multiplyScalar(0.85 + rnd(i, 2) * 0.25); c.set([q.r, q.g, q.b], i * 3); } g.setAttribute('color', new THREE.BufferAttribute(c, 3)); g.computeVertexNormals(); return g; })();
 const TRILHA = Array.from({length: 46}, (_, i) => { const u = i / 45, x = 3 + Math.sin(u * Math.PI * 4.5) * (11 * (1 - u) + 1), z = -10 - u * 22.5; return [x, montAlt(x, z) + 0.15, z] as V3; });
 const PINHOS = Array.from({length: 90}, (_, i) => { const x = (rnd(i, 1) - 0.5) * 70, z = i % 6 === 0 ? 3.4 + rnd(i, 2) * 1.2 : -3.5 - rnd(i, 2) * 26; return {x, z, y: montAlt(x, z), e: i % 6 === 0 ? 0.35 : 0.8 + rnd(i, 3) * 0.9}; }).filter((p) => p.y < 9.5);
 const geoPinhos = junta(PINHOS.flatMap((p) => [pint(new THREE.CylinderGeometry(0.1, 0.14, 0.7, 6).translate(0, 0.3, 0).scale(p.e, p.e, p.e).translate(p.x, p.y, p.z), '#3a1820'), ...[0, 1, 2].map((k) => pint(new THREE.ConeGeometry(0.85 - k * 0.22, 1.25, 8).translate(0, 1.1 + k * 0.72, 0).scale(p.e, p.e, p.e).translate(p.x, p.y, p.z), ['#2c3a50', '#34465e', '#3e546e'][k]))]));
@@ -179,7 +179,7 @@ const geoCapela = junta([pint(new THREE.BoxGeometry(3, 2.6, 4.2).translate(0, 1.
 const RV = ROUPAS.map((r) => ({...r, sapato: '#e81828'}));
 const CALMO: Pose = {...PARADO, bd: [-0.7, 0, -0.35], cd: -0.75, be: [-0.7, 0, 0.35], ce: 0.75, cab: [0.25, 0, 0]};
 const CIRC: [number, number, number][] = [[-1.75, 1.5, 0], [1.75, 1.5, 2], [-2.6, 0.1, 4], [2.6, 0.1, 1], [-1.2, 3.0, 5], [1.2, 3.0, 4], [-3.1, -1.3, 3], [3.1, -1.3, 5]];
-export const carroX = (s: number, T: D) => lerp(-8.5, 5.5, L((s - T.lev + 0.4) / (T.la - T.lev + 0.4)));
+export const carroX = (s: number, T: D) => lerp(-12, 4.5, L((s - T.lev + 0.4) / (T.la - T.lev + 0.4)));
 export const Santuario: React.FC<{s: number; T: D}> = ({s, T}) => {
 	const x = carroX(s, T), proib = (s - T.proib) / 0.3, somem = eio((s - T.lev + 0.1) / 0.4), sap = eo((s - T.la - 0.1) / 0.7), calmo = (i: number) => eio((s - T.aos + 0.35 - i * 0.24) / 0.7);
 	const geral = eio((s - T.surto) / 1.0);
@@ -196,8 +196,8 @@ export const Santuario: React.FC<{s: number; T: D}> = ({s, T}) => {
 				<group position={[3, montAlt(3, -34) - 0.4, -34]} scale={1.25}><mesh geometry={geoCapela} material={PINT} /><Lanceta pos={[0, 1.2, 2.67]} w={0.6} h={1.9} s={s} f={2} />{[-1.05, 1.05].map((q) => <Lanceta key={q} pos={[q, 0.7, 2.12]} w={0.5} h={1.5} s={s} f={2} />)}<Brilho pos={[0, 2.6, 3.4]} tam={12} cor="#ffb070" op={0.45} /></group>
 				{TRILHA.map((p, i) => <mesh key={i} position={p} material={luzMat(i % 2 ? '#ffb060' : '#ff7a50', 1.7)} scale={0.11 * eo((s - T.lev - i * 0.02) / 0.3) || 0.001}><sphereGeometry args={[1, 8, 6]} /></mesh>)}
 				{/* música proibida: tambor e viela riscados, some quando a carroça passa */}
-				{somem < 0.99 && <group position={[-9, 3.2 + somem * 5, 2.2]} scale={1 - somem * 0.5}><pointLight position={[0, 1, 3]} intensity={14} distance={8} color="#ffc0a0" /><Tambor pos={[-0.35, -0.25, 0]} rot={[0.35, s * 0.4, -0.15]} esc={3.1} /><Viela pos={[0.75, -0.25, 0.5]} rot={[-0.05, -0.3, -0.35]} esc={2.6} /><Xis pos={[0.1, 0, 1.3]} tam={1.2} k={proib} /></group>}
-				<pointLight position={[x + 1, 3.6, 3.6]} intensity={22} distance={12} color="#ffc098" />
+				{somem < 0.99 && <group position={[-4, 3.2 + somem * 5, 2.2]} scale={1 - somem * 0.5}><pointLight position={[0, 1, 3]} intensity={14} distance={8} color="#ffc0a0" /><Tambor pos={[-0.35, -0.25, 0]} rot={[0.35, s * 0.4, -0.15]} esc={3.1} /><Viela pos={[0.75, -0.25, 0.5]} rot={[-0.05, -0.3, -0.35]} esc={2.6} /><Xis pos={[0.1, 0, 1.3]} tam={1.2} k={proib} /></group>}
+				<pointLight position={[x + 3.6, 3.2, 3.4]} intensity={18} distance={10} color="#ffc098" /><pointLight position={[x + 0.5, 3.8, 4.4]} intensity={26} distance={14} color="#ffc098" />
 				<Carroca pos={[x, 0, 0]} s={s}>
 					{[[-1.05, -0.3, 0], [-0.3, 0.3, 1], [0.45, -0.3, 2], [1.1, 0.25, 4]].map(([a, b, r], i) => <Dancarino key={i} pos={[a, 0, b]} rot={0.3 + Math.sin(s * 2 + i) * 0.5} r={ROUPAS[r]} s={s} i={i * 1.3} esc={0.95} />)}
 				</Carroca>
@@ -206,7 +206,7 @@ export const Santuario: React.FC<{s: number; T: D}> = ({s, T}) => {
 			{/* dentro do santuário */}
 			{s > T.la - 0.6 && <group position={[NAVE, 0, 0]}>
 				<Calcada raio={16} passo={4} escuro="#c8a0a8" />
-				<pointLight position={[0, 3.2, 4.2]} intensity={20} distance={12} color="#ffc8a8" /><pointLight position={[0, 6.5, -3]} intensity={26} distance={16} color="#ff5a58" /><pointLight position={[-4, 3, -1]} intensity={12} distance={9} color={VITRAL} />
+				<pointLight position={[0.5, 5.6, 7.5]} intensity={34} distance={15} color="#ffd4c0" /><pointLight position={[0, 6.5, -3]} intensity={26} distance={16} color="#ff5a58" /><pointLight position={[-4, 3, -1]} intensity={12} distance={9} color={VITRAL} />
 				<mesh position={[0, 7, -7]} material={mat('#6a343c', 0.08, 0.95)}><boxGeometry args={[18, 16, 0.6]} /></mesh>
 				<Rosacea pos={[0, 7.3, -6.6]} r={2.35} s={s} f={1.25} gira={s * 0.06} />
 				{[-3.55, 3.55].map((q) => <Lanceta key={q} pos={[q, 1.6, -6.6]} w={1.25} h={5} s={s} f={1.05} />)}
@@ -215,7 +215,7 @@ export const Santuario: React.FC<{s: number; T: D}> = ({s, T}) => {
 				<Santo pos={[0, 1.3, -3.7]} esc={0.98} m={mat('#a8683c', 0.14, 0.7)} f={1.6} />
 				{[-0.95, 0.95].map((q, i) => <group key={q} position={[q, 1.3, -3.2]}><mesh position={[0, 0.16, 0]} material={mat('#fff0dc', 0.3)}><cylinderGeometry args={[0.05, 0.06, 0.32, 10]} /></mesh><mesh position={[0, 0.41, 0]} scale={[0.035, 0.1, 0.035]} material={luzMat('#ffa050', 2.4)}><sphereGeometry args={[1, 10, 8]} /></mesh><Brilho pos={[0, 0.42, 0.1]} tam={1.3 + 0.1 * Math.sin(s * 9 + i)} cor="#ff9a50" op={0.55} /></group>)}
 				{/* o par de sapatos vermelhos desce no raio de luz e vai para os pés de todos */}
-				{sap > 0.01 && geral < 0.99 && s < T.aos + 0.35 && <group position={[0, lerp(5, 1.75, sap) + Math.sin(s * 2) * 0.05, 3.4]} rotation={[0.42, Math.sin(s * 1.1) * 0.35 - 0.35, 0]} scale={(1 - eio((s - T.aos + 0.05) / 0.35)) * 1.25 || 0.001}><Sapato pos={[-0.24, 0, 0]} rot={[0, 0.06, 0]} /><Sapato pos={[0.24, 0, 0.1]} rot={[0, -0.12, 0]} /><Brilho pos={[0, 0.2, -0.9]} tam={3.6} cor={RUBI} op={0.4} /></group>}
+				{sap > 0.01 && geral < 0.99 && s < T.aos + 0.35 && <group position={[0, lerp(5, 2.0, sap) + Math.sin(s * 2) * 0.05, 2.6]} rotation={[0.42, Math.sin(s * 1.1) * 0.35 - 0.35, 0]} scale={(1 - eio((s - T.aos + 0.05) / 0.35)) * 1.25 || 0.001}><Sapato pos={[-0.24, 0, 0]} rot={[0, 0.06, 0]} /><Sapato pos={[0.24, 0, 0.1]} rot={[0, -0.12, 0]} /><Brilho pos={[0, 0.2, -0.9]} tam={3.2} cor={RUBI} op={0.25} /></group>}
 				{CIRC.map(([a, b, r], i) => { const c = calmo(i), ph = s * 5.9 + i * 2.1; return <group key={i}><Pessoa pos={[a, 0, b]} rot={olha(a, b, 0, 9) + Math.sin(s * 1.6 + i) * 0.5 * (1 - c)} r={RV[r]} p={mist(danca(ph), CALMO, c)} pulo={Math.abs(Math.cos(ph)) * 0.1 * (1 - c)} roda={0.3 * (1 - c)} boca={0.6 * (1 - c)} /><Fita s={s} pos={[a, 0, b]} cor={RUBI} r={0.75} fase={i} larg={0.06} op={0.8 * (1 - c)} /></group>; })}
 				<Pessoa pos={[0, 0, 1.9]} rot={0} r={RV[0]} p={mist(danca(s * 5.9), CALMO, calmo(5))} pulo={Math.abs(Math.cos(s * 5.9)) * 0.1 * (1 - calmo(5))} esc={eo((s - T.aos + 0.1) / 0.4) * 1.08 || 0.001} boca={0.6 * (1 - calmo(5))} />
 				<Particulas s={s} n={170} caixa={[[-5, 0, -6], [5, 9, 6]]} cor="#ffc8a0" tam={0.07} vel={[0.1, -0.2, 0.05]} op={0.8} />
@@ -247,8 +247,8 @@ export const Causa: React.FC<{s: number; T: D}> = ({s, T}) => {
 				<Brilho pos={[0, 5, -4]} tam={13} cor={acende > 0.5 ? '#a81430' : '#a0602c'} op={0.5} />
 				{[[-2.6, -3.4, 0.7], [2.7, -4, 0.75], [-1.2, -6, 0.8], [1.5, -7, 0.85], [-4.2, -7, 0.9], [4.4, -8, 0.9]].map(([a, b, e], i) => <mesh key={i} geometry={trigo} material={PINT} position={[a, 3.7, b]} rotation={[0, i * 1.3, Math.sin(s * 1.2 + i) * 0.06]} scale={e} />)}
 				<group position={[0, 3.6 - cai * 1.6, 0]} rotation={[0, Math.sin(s * 0.7) * 0.4 + 0.3, Math.sin(s * 1.3) * 0.04 + cai * 0.55]}>
-					<mesh geometry={trigo} material={PINT} /><mesh geometry={fungo} material={mat('#5a1a5a', 0.35 + 0 * acende, 0.45)} />
-					{acende > 0.02 && [5, 11, 14, 19].map((i) => <Brilho key={i} pos={[Math.cos(i * 1.57) * 0.4, i * 0.17 + 0.4, 0.5]} tam={1.5 * acende * (0.85 + 0.15 * Math.sin(s * 7 + i))} cor={RUBI} op={0.65} />)}
+					<mesh geometry={trigo} material={PINT} /><mesh geometry={fungo} material={mat('#7a2a9a', 0.5, 0.4)} />
+					{acende > 0.02 && [4, 7, 10, 15, 18].map((i) => <Brilho key={i} pos={[Math.cos(i * 1.57) * 0.5, i * 0.17 + 0.5, 0.4]} tam={1.5 * acende * (0.85 + 0.15 * Math.sin(s * 7 + i))} cor={RUBI} op={0.65} />)}
 				</group>
 				<Xis pos={[0, 5.2, 1.8]} tam={1.55} k={rej} />
 				<Particulas s={s} n={130} caixa={[[-5, 0, -6], [5, 10, 5]]} cor={acende > 0.5 ? '#ff5a6a' : '#ffc890'} tam={0.09} vel={[0.3, 0.3, 0.1]} />
