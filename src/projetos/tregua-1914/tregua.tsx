@@ -46,23 +46,23 @@ const trechos = (T: D): Trecho3D[] => {
 			[T.arvores + 0.4, [1.4, 2.1, -8.0], [0.8, 1.6, -15.5], 50],
 			[T.cantar, [0.4, 2.0, -9.2], [0.1, 1.7, -16], 50],
 			[T.do - 0.1, [0.3, 3.0, -7.2], [0.6, 2.2, -16], 52],
-			[T.do + 0.55, [0.4, 3.9, -0.5], [13, 2.2, 0], 56],
+			[T.do + 0.5, [-5.2, 3.2, 0], [8, 2.6, 0.5], 56],
 			[T.britanicos + 0.35, [0, 2.9, 6.2], [0, 1.6, 16], 52],
 			[T.cantando, [-0.5, 2.2, 8.2], [-0.1, 1.6, 16], 50],
 			[T.eles - 0.4, [0.7, 2.1, 9.2], [0.1, 1.7, 16], 50],
 			[T.eles, [0, 2.6, 12.4], [0, 2.3, 17], 50],
 		]],
 		[T.eles, 0, 0.012, 0.42, [
-			[T.eles, [0, 5.4, 15], [0, 1.6, 0], 54],
-			[T.saem + 0.7, [1.8, 2.4, 9], [0, 1.5, 0], 50],
+			[T.eles, [0, 4.6, 14], [0, 1.6, 0], 54],
+			[T.saem + 0.3, [1.5, 2.6, 10], [0, 1.6, 0], 50],
 			[T.apertam + 0.1, [0.9, 1.7, 5.0], [0, 1.5, 0], 50],
 			[T.maos + 0.3, [-0.3, 1.65, 3.9], [0, 1.5, 0], 50],
 			[T.trocam + 0.2, [-0.8, 1.85, 4.9], [0, 1.6, 0], 50],
 			[T.bebida, [0.7, 1.8, 4.6], [0, 1.6, 0], 50],
 			[T.botoes + 0.45, [-0.3, 1.85, 4.4], [0, 1.6, 0], 50],
 			[T.relatos - 0.3, [0, 3.1, 8.6], [0, 1.4, 1.5], 52],
-			[T.relatos + 0.45, [0.5, 2.5, 15.2], [0, 1.5, 7.6], 50],
-			[T.futebol + 0.35, [-0.5, 2.5, 14.8], [0, 1.5, 7.6], 50],
+			[T.relatos + 0.45, [0.4, 2.5, 15.2], [0, 1.6, 7.6], 54],
+			[T.futebol + 0.35, [-0.4, 2.5, 15], [0, 1.6, 7.6], 54],
 			[T.cem + 0.1, [0, 6.6, 18], [0, 1.2, -2], 52],
 			[T.so - 0.5, [0, 12.5, 21], [0, 0.5, -10], 54],
 			[T.so, [0, 14, 17], [0, 2, -14], 54],
@@ -77,7 +77,7 @@ const trechos = (T: D): Trecho3D[] => {
 			[T.veio + 0.2, [HQ + 0.6, 2.6, 6.9], [HQ, 2.4, 0], 50],
 			[T.proib, [HQ - 0.35, 2.55, 6.5], [HQ, 2.5, 1], 50],
 			[T.no - 0.25, [HQ + 0.5, 2.6, 6.1], [HQ, 2.45, 1], 50],
-			[T.no + 0.6, [FIMX - 1.4, 3.0, 11.5], [FIMX, 2.6, 0], 50],
+			[T.no + 0.4, [FIMX - 1.2, 3.0, 11.5], [FIMX, 2.6, 0], 50],
 			[T.quase + 0.5, [FIMX + 0.7, 2.6, 9.8], [FIMX, 2.5, 0], 50],
 			[T.a, [FIMX + 0.6, 2.9, 10.2], [FIMX, 3.2, -2], 50],
 			[T.generais + 0.2, [FIMX - 0.4, 3.0, 9.4], [FIMX, 3.2, -3], 50],
@@ -155,7 +155,7 @@ const Textos: React.FC<{s: number; T: D}> = ({s, T}) => {
 			<Capitulo s={s} de={T.so + 0.12} n={4} nome="A ORDEM" cor={AZEV} />
 			<Neon s={s} de={T.mortes - 0.15} ate={T.e2 + 0.05} tam={150} cor={AZEV} cima="NÃO VALEU">EM TODO LUGAR</Neon>
 			<Neon s={s} de={T.horror - 0.1} ate={T.veio - 0.05} tam={150} cor={AZEV} cima="OS COMANDANTES">HORRORIZADOS</Neon>
-			<Neon s={s} de={T.proib + 0.25} ate={T.no - 0.08} tam={175} cor={AZEV} cima="COM O INIMIGO">NADA DE AMIZADE</Neon>
+			<Neon s={s} de={T.proib + 0.25} ate={T.no - 0.08} tam={132} cor={AZEV} cima="COM O INIMIGO">NADA DE AMIZADE</Neon>
 			<Neon s={s} de={T.quase - 0.05} ate={T.a - 0.12} tam={165} cor={GELO} cima="NO ANO SEGUINTE">QUASE NADA</Neon>
 			<Neon s={s} de={T.a + 0.1} ate={T.veio2 - 0.1} tam={150} cor={AZEV} cima="NÃO VEIO">DOS GENERAIS</Neon>
 			<Neon s={s} de={T.veio2 + 0.05} ate={T.cta - 0.1} tam={170} cor={VELA} cima="VEIO DE QUEM">ESTAVA<br />NA LAMA</Neon>
