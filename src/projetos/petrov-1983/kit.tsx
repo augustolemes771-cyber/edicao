@@ -250,8 +250,8 @@ export const Sirene: React.FC<{pos: V3; esc?: number; s: number; k: number}> = (
 	return (
 		<group position={pos} scale={esc}>
 			<mesh position={[0, -0.12, 0]} material={mat('#5b6f9e', 0.12, 0.4)}><cylinderGeometry args={[0.52, 0.6, 0.26, 36]} /></mesh>
-			<mesh position={[0, 0.4, 0]} material={mat('#ff3a26', 0.25 + 0.8 * k, 0.2, {transparent: true, opacity: 0.5})}><capsuleGeometry args={[0.4, 0.34, 10, 32]} /></mesh>
-			<group rotation={[0, a, 0]}><mesh position={[0, 0.4, 0]} material={luzMat('#ff6a4a', 0.4 + 2.2 * k)}><sphereGeometry args={[0.17, 20, 16]} /></mesh>{k > 0.02 && [0, Math.PI].map((r) => <group key={r} rotation={[0, r, 0]}><mesh position={[2.6, 0.4, 0]} rotation={[0, 0, Math.PI / 2]} material={feixe}><cylinderGeometry args={[0.14, 1.15, 5, 28, 1, true]} /></mesh></group>)}</group>
+			<mesh position={[0, 0.4, 0]} material={mat('#ff3a26', Math.round((0.25 + 0.8 * k) * 10) / 10, 0.2, {transparent: true, opacity: 0.5})}><capsuleGeometry args={[0.4, 0.34, 10, 32]} /></mesh>
+			<group rotation={[0, a, 0]}><mesh position={[0, 0.4, 0]} material={luzMat('#ff6a4a', Math.round((0.4 + 2.2 * k) * 10) / 10)}><sphereGeometry args={[0.17, 20, 16]} /></mesh>{k > 0.02 && [0, Math.PI].map((r) => <group key={r} rotation={[0, r, 0]}><mesh position={[2.6, 0.4, 0]} rotation={[0, 0, Math.PI / 2]} material={feixe}><cylinderGeometry args={[0.14, 1.15, 5, 28, 1, true]} /></mesh></group>)}</group>
 			{[0, 1, 2, 3, 4, 5].map((i) => <mesh key={i} position={[Math.cos(i * 1.047) * 0.47, 0.36, Math.sin(i * 1.047) * 0.47]} material={mat('#8398c6', 0.12, 0.35)}><cylinderGeometry args={[0.02, 0.02, 0.8, 8]} /></mesh>)}
 			{[0.2, 0.62].map((y) => <mesh key={y} position={[0, y, 0]} rotation={[Math.PI / 2, 0, 0]} material={mat('#8398c6', 0.12, 0.35)}><torusGeometry args={[0.47, 0.02, 8, 36]} /></mesh>)}
 			{k > 0.02 && <Brilho pos={[0, 0.4, 0.4]} tam={(2.6 + Math.sin(a * 2) * 0.6) * k} cor={ALERTA} op={0.75} />}
@@ -299,7 +299,7 @@ export const Satelite: React.FC<{pos: V3; alvo: V3; esc?: number; s: number; olh
 		<group position={pos} quaternion={q} scale={esc}>
 			<mesh rotation={[Math.PI / 2, 0, 0]} material={mat('#d8b660', 0.22, 0.35)}><cylinderGeometry args={[0.42, 0.5, 1.2, 24]} /></mesh>
 			<mesh position={[0, 0, 0.95]} rotation={[Math.PI / 2, 0, 0]} material={mat('#8da2d2', 0.12, 0.35)}><cylinderGeometry args={[0.44, 0.34, 0.75, 28, 1, true]} /></mesh><mesh position={[0, 0, 1.33]} material={luzMat(olho, 1.5)}><torusGeometry args={[0.44, 0.025, 8, 40]} /></mesh>
-			<mesh position={[0, 0, 1.12]} material={mat('#0a1430', 0.1, 0.08)}><sphereGeometry args={[0.36, 28, 20]} /></mesh><mesh position={[0, 0, 1.44]} material={luzMat(olho, 1 + 1.4 * k)}><sphereGeometry args={[0.13, 20, 14]} /></mesh><Brilho pos={[0, 0, 1.6]} tam={1.7 * k} cor={olho} op={0.8} />
+			<mesh position={[0, 0, 1.12]} material={mat('#0a1430', 0.1, 0.08)}><sphereGeometry args={[0.36, 28, 20]} /></mesh><mesh position={[0, 0, 1.44]} material={luzMat(olho, Math.round((1 + 1.4 * k) * 10) / 10)}><sphereGeometry args={[0.13, 20, 14]} /></mesh><Brilho pos={[0, 0, 1.6]} tam={1.7 * k} cor={olho} op={0.8} />
 			{[-1, 1].map((d) => <group key={d} position={[d * 1.55, 0, -0.15]} rotation={[0.5, 0, 0]}><mesh geometry={gPainel} material={mat('#1d49b8', 0.35, 0.25)} />{[-0.7, -0.35, 0, 0.35, 0.7].map((x) => <Caixa key={x} p={[x, 0, 0.025]} t={[0.018, 0.72, 0.01]} m={luzMat('#8fb4ff', 0.9)} />)}<Caixa p={[0, 0, 0.025]} t={[1.9, 0.018, 0.01]} m={luzMat('#8fb4ff', 0.9)} /></group>)}
 			<mesh position={[0, 0.62, -0.4]} rotation={[-0.6, 0, 0]} material={mat('#c9d6f2', 0.15, 0.4, {side: THREE.DoubleSide})}><sphereGeometry args={[0.32, 24, 10, 0, 6.29, 0, 1.1]} /></mesh>
 			<mesh position={[0, -0.6, -0.3]} material={luzMat(ALERTA, Math.sin(s * 6) > 0 ? 2 : 0.4)}><sphereGeometry args={[0.05, 10, 8]} /></mesh>
