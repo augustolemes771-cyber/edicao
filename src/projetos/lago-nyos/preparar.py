@@ -52,7 +52,7 @@ ronco = np.interp(tt, [0, 0.4, 3, EXP-0.1, EXP+0.15, EXP+2, EXP+6, CHEGA+4, FIM-
 rr = np.cumsum(rng.standard_normal(n)); rr = rr - np.convolve(rr[::48], np.ones(200)/200, 'same').repeat(48)[:n] if n % 48 == 0 else rr - np.interp(np.arange(n), np.arange(0, n, 48), np.convolve(rr[::48], np.ones(200)/200, 'same'))
 grava('g.wav', gri); grava('b.wav', borb); grava('r.wav', rr/np.abs(rr).max()*0.8*ronco)
 ff('-i', M/'g.wav', '-i', M/'b.wav', '-i', M/'r.wav', '-f', 'lavfi', '-i', f'anoisesrc=d={FIM}:c=pink:a=0.6:seed=8',
-   '-filter_complex', f"[0]aecho=0.7:0.4:120|260:0.3|0.2[g];[1]lowpass=f=1400,aecho=0.7:0.4:60:0.3[b];[2]lowpass=f=170[r];[3]bandpass=f=420:width_type=h:w=380,tremolo=f=0.13:d=0.5,volume=0.6[v];[g][b][r][v]amix=inputs=4:normalize=0,afade=t=in:d=0.3,afade=t=out:st={FIM-0.5}:d=0.5,alimiter=limit=0.9", '-ar', SR, '-ac', 2, M/'ambiente.wav')
+   '-filter_complex', f"[0]aecho=0.7:0.4:120|260:0.3|0.2[g];[1]lowpass=f=1400,aecho=0.7:0.4:60:0.3[b];[2]lowpass=f=170[r];[3]bandpass=f=420:width_type=h:w=380,tremolo=f=0.13:d=0.5,volume=0.6[v];[g][b][r][v]amix=inputs=4:normalize=0,volume=11dB,afade=t=in:d=0.3,afade=t=out:st={FIM-0.5}:d=0.5,alimiter=limit=0.9", '-ar', SR, '-ac', 2, M/'ambiente.wav')
 for k in 'gbrn': (M/f'{k}.wav').unlink()
 print('duração', round(FIM, 2))
 for p in novo: print(f"{p['startMs']/1000:.2f} {p['text'].strip()}", end=' | ')
