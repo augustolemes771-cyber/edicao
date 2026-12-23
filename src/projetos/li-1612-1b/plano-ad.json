@@ -7,7 +7,8 @@
   "Ficha casou [346] pela transcrição velha de 21/12 (outra gravação com o mesmo nome de projeto). Seção certa: rot/li.md linha 3293, AD 07 - Complexo B - Revita (ordem B7, B6, B12, B3).",
   "Transcrição do bruto novo: fala real, tempos por alinhamento forçado MMS_FA nos dois originais, levados pelo mapa do duplas.json.",
   "A taça fica na frente de quem pergunta (mascara-taca.mp4 = RVM de quem responde + contorno fixo da taça).",
-  "AVISAR O USUÁRIO: na 1ª pergunta, quem escuta está em câmera lenta interpolada 5,6x (só 0,7 s calada gravada antes da 1ª resposta); o preparo da fala está em velocidade normal."
+  "AVISAR O USUÁRIO: na 1ª pergunta, quem escuta está em câmera lenta interpolada 5,6x (só 0,7 s calada gravada antes da 1ª resposta); o preparo da fala está em velocidade normal.",
+  "manter do corpo = finais de palavra e /s/ que o corte de pausa comia (caríssimo, completo, juntas, meses, momento, significa, estoque, muito), medidos pela energia."
  ],
  "_pendenciasUsuario": [],
  "legenda": "meio",
@@ -34,7 +35,43 @@
  "manter": [
   [
    0,
-   25.1
+   25.2
+  ],
+  [
+   26.8,
+   27.0
+  ],
+  [
+   30.75,
+   31.05
+  ],
+  [
+   41.8,
+   42.0
+  ],
+  [
+   73.8,
+   73.95
+  ],
+  [
+   87.75,
+   88.02
+  ],
+  [
+   92.7,
+   92.88
+  ],
+  [
+   96.7,
+   97.0
+  ],
+  [
+   99.85,
+   100.05
+  ],
+  [
+   102.15,
+   102.42
   ]
  ],
  "semRegravacao": true,
