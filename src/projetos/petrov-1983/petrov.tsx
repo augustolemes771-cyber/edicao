@@ -198,9 +198,9 @@ const Textos: React.FC<{s: number; T: D}> = ({s, T}) => {
 			<Neon s={s} de={T.reflexo + 0.1} ate={T.depois - 0.1} tam={165} cor={ALERTA} cima="LEU COMO">"LANÇAMENTO"</Neon>
 			<Capitulo s={s} de={T.depois + 0.1} ate={T.interr - 0.05} n={5} nome="O DEPOIS" cor={COBALTO} />
 			<Neon s={s} de={T.interr} ate={T.nao - 0.08} tam={200} cor={ALERTA}>INTERROGADO</Neon>
-			<Neon s={s} de={T.nao + 0.05} ate={T.omundo - 0.1} tam={230} cor={SOL} baixo="NA ÉPOCA">SEM PRÊMIO</Neon>
+			<Neon s={s} de={T.nao + 0.05} ate={T.omundo - 0.1} tam={190} cor={SOL} baixo="NA ÉPOCA">SEM PRÊMIO</Neon>
 			<Neon s={s} de={T.omundo + 0.15} ate={T.ele2 - 0.1} tam={250} cor={COBALTO} cima="REVELADO SÓ NOS">ANOS 90</Neon>
-			<Neon s={s} de={T.pode} ate={T.amaq - 0.1} tam={s > T.guerra3 - 0.05 ? 175 : 190} cor={SOL} cima={s > T.guerra3 - 0.05 ? 'UMA' : 'ELE PODE TER'}>{s > T.guerra3 - 0.05 ? 'GUERRA NUCLEAR' : 'EVITADO'}</Neon>
+			<Neon s={s} de={T.pode} ate={T.amaq - 0.1} tam={s > T.guerra3 - 0.05 ? 152 : 190} cor={SOL} cima={s > T.guerra3 - 0.05 ? 'UMA' : 'ELE PODE TER'}>{s > T.guerra3 - 0.05 ? 'GUERRA NUCLEAR' : 'EVITADO'}</Neon>
 			<Neon s={s} de={T.amaq + 0.1} ate={T.eleteve - 0.08} tam={240} cor={ALERTA} cima="A MÁQUINA TINHA">CERTEZA</Neon>
 			<Neon s={s} de={T.eleteve + 0.1} ate={T.cta - 0.1} tam={260} topo={215} cor={SOL} cima="ELE TEVE">DÚVIDA</Neon>
 			{s > T.cta && ctaSai > 0 && (

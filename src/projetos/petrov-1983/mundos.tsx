@@ -198,8 +198,8 @@ export const Espaco: React.FC<{s: number; T: D}> = ({s, T}) => {
 			<Feixe a={[NUV[0], NUV[1] + 0.25, NUV[2] + 0.2]} b={[SAT4[0] + 0.35, SAT4[1] - 0.6, SAT4[2] - 0.3]} k={volta} r={0.055} cor={al > 0.5 ? ALERTA : SOL} />
 			<Satelite pos={[SAT4[0], SAT4[1] + Math.sin(s * 1.2) * 0.05, SAT4[2]]} alvo={s < T.osol ? [0.5, 3.4, 16] : NUV} esc={0.95} s={s} olho={al > 0.5 || s < T.osol ? ALERTA : COBALTO} />
 			{/* o que o satélite acha que viu: mira vermelha e um míssil que não existe */}
-			{leu > 0.01 && <group position={[NUV[0], NUV[1] + 0.3, NUV[2] + 1.1]} scale={lerp(1.9, 1, leu)} rotation={[0, 0, s * 0.5]}><mesh material={luzMat(ALERTA, 2)}><torusGeometry args={[1.15, 0.03, 8, 64]} /></mesh>{[0, 1, 2, 3].map((i) => <mesh key={i} position={[Math.cos(i * 1.571) * 1.15, Math.sin(i * 1.571) * 1.15, 0]} rotation={[0, 0, i * 1.571]} material={luzMat(ALERTA, 2)}><boxGeometry args={[0.5, 0.05, 0.03]} /></mesh>)}</group>}
-			{mi > 0.01 && <group position={[NUV[0], NUV[1] + 0.4 + mi * 1.35, NUV[2] + 0.4]}><Fantasmas l={[[0, -0.85, 0]]} k={() => (Math.sin(s * 31) > -0.7 ? 1 : 0.6)} esc={0.85} cor="#ff4a34" /></group>}
+			{leu > 0.01 && <group position={[NUV[0], NUV[1] + 0.95, NUV[2] + 1.1]} scale={lerp(1.9, 1, leu)} rotation={[0, 0, s * 0.5]}><mesh material={luzMat(ALERTA, 2)}><torusGeometry args={[1.15, 0.03, 8, 64]} /></mesh>{[0, 1, 2, 3].map((i) => <mesh key={i} position={[Math.cos(i * 1.571) * 1.15, Math.sin(i * 1.571) * 1.15, 0]} rotation={[0, 0, i * 1.571]} material={luzMat(ALERTA, 2)}><boxGeometry args={[0.5, 0.05, 0.03]} /></mesh>)}</group>}
+			{mi > 0.01 && <group position={[NUV[0], NUV[1] + 0.4 + mi * 1.35, NUV[2] + 0.4]}><Fantasmas l={[[0, -0.85, 0], [0, -0.85, 0.01], [0.01, -0.85, 0], [0, -0.85, -0.01]]} k={() => (Math.sin(s * 31) > -0.7 ? 1 : 0.6)} esc={0.85} cor="#ff4a34" /></group>}
 			<Particulas s={s} n={90} caixa={[[-7, 0, -6], [7, 10, 10]]} cor="#cfe0ff" tam={0.05} vel={[0.2, 0.05, 0]} op={0.6} />
 		</group>
 	);
@@ -218,14 +218,14 @@ const Jornal: React.FC<{p: V3; r: V3; e?: number; i: number}> = ({p, r, e = 1, i
 };
 const gCone = new THREE.CylinderGeometry(0.28, 2.1, 4.4, 40, 1, true);
 const Lampada: React.FC<{pos: V3; k?: number; cor?: string; bal?: number}> = ({pos, k = 1, cor = '#ffe2a0', bal = 0}) => {
-	const m = useShader('uniform vec3 uC; uniform float uK; varying vec2 vU; void main(){ gl_FragColor=vec4(uC*pow(vU.y,1.7)*.42*uK,1.); }', {uC: cor, uK: k}, {transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide, fog: false});
+	const m = useShader('uniform vec3 uC; uniform float uK; varying vec2 vU; void main(){ gl_FragColor=vec4(uC*pow(vU.y,1.7)*.2*uK,1.); }', {uC: cor, uK: k}, {transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide, fog: false});
 	return <group position={[pos[0], pos[1] + 3, pos[2]]} rotation={[0, 0, bal]}><group position={[0, -3, 0]}><mesh position={[0, 1.6, 0]} material={mat('#22305a')}><cylinderGeometry args={[0.02, 0.02, 3, 6]} /></mesh><mesh position={[0, 0.02, 0]} material={mat('#4668b8', 0.15, 0.4, {side: THREE.DoubleSide})}><coneGeometry args={[0.5, 0.42, 30, 1, true]} /></mesh><mesh position={[0, -0.13, 0]} material={luzMat('#fff0c8', 2.2)}><sphereGeometry args={[0.13, 16, 12]} /></mesh><mesh geometry={gCone} position={[0, -2.35, 0]} material={m} /></group></group>;
 };
 const Porta: React.FC<{k: number}> = ({k}) => (
 	<group>
 		<Caixa p={[0, 0.95, 0]} t={[2.6, 0.16, 1.9]} m={mat('#2f52b0', 0.12, 0.5)} /><Caixa p={[0, 1.04, 0]} t={[2.3, 0.04, 1.6]} m={mat('#16255c', 0.12, 0.95)} />
 		{/* marca de onde a medalha estaria */}
-		<mesh position={[0, 1.075, 0.12]} rotation={[-Math.PI / 2, 0, 0]} material={luzMat(SOL, 1.1 + 0.2)}><torusGeometry args={[0.42, 0.018, 8, 5 * 12]} /></mesh>{Array.from({length: 14}).map((_, i) => <Caixa key={i} p={[Math.cos(i * 0.4488) * 0.3, 1.07, 0.12 + Math.sin(i * 0.4488) * 0.3]} t={[0.05, 0.01, 0.05]} m={luzMat(SOL, 0.8)} />)}
+		{Array.from({length: 16}).map((_, i) => <mesh key={i} position={[Math.cos(i * 0.3927) * 0.44, 1.07, 0.1 + Math.sin(i * 0.3927) * 0.44]} rotation={[0, -i * 0.3927, 0]} material={luzMat(SOL, 1.2)}><boxGeometry args={[0.03, 0.01, 0.1]} /></mesh>)}{[-0.1, 0.1].map((x) => <mesh key={x} position={[x, 1.07, -0.56]} material={mat(ALERTA, 0.3)}><boxGeometry args={[0.14, 0.012, 0.36]} /></mesh>)}
 		<group position={[0, 1.03, -0.95]} rotation={[-1.25 * k + 1.4 * (1 - k), 0, 0]}><Caixa p={[0, 0.95, 0]} t={[2.6, 1.9, 0.12]} m={mat('#2f52b0', 0.12, 0.5)} /><Caixa p={[0, 0.95, 0.07]} t={[2.3, 1.6, 0.03]} m={mat('#c8d6f6', 0.15, 0.7)} /></group>
 		<Caixa p={[0, 0.43, 0]} t={[1.9, 0.86, 1.4]} m={mat('#3d5184', 0.08, 0.8)} />
 	</group>
@@ -236,7 +236,7 @@ export const Depois: React.FC<{s: number; T: D}> = ({s, T}) => {
 		<group>
 			<hemisphereLight args={['#86a8ff', '#141c38', onde === 2 ? 0.2 : 0.7]} />
 			{onde === 0 && <group>
-				<directionalLight position={[-6, 6, 6]} intensity={0.9} color="#9fbcff" /><pointLight position={[0, 3.6, 0.7]} intensity={24} distance={9} color="#ffdc98" /><pointLight position={[XMED, 3.8, 1.4]} intensity={24} distance={9} color="#ffdc98" /><pointLight position={[-3, 2, 3]} intensity={9} distance={8} color="#4f8bff" />
+				<directionalLight position={[-6, 6, 6]} intensity={0.9} color="#9fbcff" /><pointLight position={[0, 3.9, 1.6]} intensity={17} distance={9} color="#ffdc98" /><pointLight position={[XMED, 3.8, 1.4]} intensity={24} distance={9} color="#ffdc98" /><pointLight position={[-3, 2, 3]} intensity={9} distance={8} color="#4f8bff" />
 				<Sala w={9} z={-4} h={6} prof={14} />
 				<Lampada pos={[0, 4.2, 0.3]} bal={Math.sin(s * 1.7) * 0.05} />
 				<Oficial pos={[0, 0.02, -0.9]} esc={1.15} s={s} dir={APOIO} esq={APOIO} aflito={0.8} cabeca={[0.06, 0.16 * Math.sin(s * 1.6), 0]} olhar={[Math.sin(s * 2.4), 0]} quepe={false} senta />
@@ -250,7 +250,7 @@ export const Depois: React.FC<{s: number; T: D}> = ({s, T}) => {
 			{onde === 1 && <group position={[XJOR, 0, 0]}>
 				<directionalLight position={[-4, 7, 8]} intensity={1.7} color="#eaf1ff" /><pointLight position={[2.6, 3, 3]} intensity={16} distance={10} color="#ffcf60" /><pointLight position={[-3, 1, 1]} intensity={16} distance={10} color="#4f8bff" />
 				<Brilho pos={[0, 2.4, -7]} tam={15} cor={COBALTO} op={0.5} /><mesh rotation={[-Math.PI / 2, 0, 0]} material={mat('#101d44', 0.1, 0.6)}><planeGeometry args={[60, 40]} /></mesh><gridHelper args={[60, 40, '#2a5cd0', '#1c3a86']} position={[0, 0.01, 0]} />
-				{[[0, 2.2, 0.6, 0, 1.15], [-1.75, 1.7, -1.0, 0.12, 1], [1.85, 1.9, -1.2, 0.2, 1], [-1.2, 4.0, -2.4, 0.34, 1], [1.4, 4.2, -2.8, 0.44, 1], [-3.4, 3.2, -4, 0.3, 1], [3.6, 3.4, -4.4, 0.5, 1], [0.2, 5.8, -4.8, 0.6, 1]].map(([x, y, z, d, e], i) => { const k = eo((s - T.omundo - d) / 0.55); return k > 0.01 && <Jornal key={i} i={0} p={[x, lerp(9, y, k) + Math.sin(s * 1.5 + i) * 0.06, z]} r={[0.02, (i % 2 ? 0.28 : -0.22) * (i ? 1 : 0.3) + (1 - k) * 6, (i % 2 ? -0.07 : 0.06)]} e={e} />; })}
+				{[[0, 2.2, 0.6, 0, 1.15], [-1.75, 1.7, -1.0, 0.12, 1], [1.85, 1.9, -1.2, 0.2, 1], [-3.3, 2.5, -3, 0.3, 1], [3.4, 2.7, -3.4, 0.44, 1], [-0.9, 3.0, -3.6, 0.5, 1], [1.2, 3.2, -4.2, 0.6, 1]].map(([x, y, z, d, e], i) => { const k = eo((s - T.omundo - d) / 0.55); return k > 0.01 && <Jornal key={i} i={0} p={[x, lerp(9, y, k) + Math.sin(s * 1.5 + i) * 0.06, z]} r={[0.02, (i % 2 ? 0.28 : -0.22) * (i ? 1 : 0.3) + (1 - k) * 6, (i % 2 ? -0.07 : 0.06)]} e={e} />; })}
 				<Poeira s={s} />
 			</group>}
 			{onde === 2 && <group position={[XTER, 0, 0]}>
