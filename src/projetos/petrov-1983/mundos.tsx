@@ -10,7 +10,7 @@ import {ALERTA, APOIO, Antena, Armario, Braco, COBALTO, Caixa, Console, Estrela,
 const O3 = new THREE.Object3D();
 const QUEIXO: Braco = {o: [-0.62, 0, -0.42], c: -2.05};
 const Poeira: React.FC<{s: number; c?: V3; cor?: string; n?: number}> = ({s, c = [0, 0, 0], cor = '#9cc0ff', n = 130}) => <Particulas s={s} n={n} caixa={[[c[0] - 6, c[1], c[2] - 8], [c[0] + 6, c[1] + 7, c[2] + 6]]} cor={cor} tam={0.05} vel={[0.12, 0.06, 0.04]} op={0.55} />;
-const conc = () => mat('#3d5184', 0.06, 0.9);
+const conc = () => mat('#2b3a62', 0.05, 0.92);
 // piso com placas e reflexo falso, paredes com colunas e tubos de luz
 const Sala: React.FC<{w?: number; z?: number; h?: number; prof?: number; luz?: string; x?: number}> = ({w = 9, z = -6, h = 7.6, prof = 18, luz = COBALTO, x = 0}) => {
 	const piso = useShader(`${RUIDO} uniform vec3 uC; varying vec3 vW; void main(){ vec2 g=vW.xz/1.1; vec2 d=fwidth(g); vec2 l=abs(fract(g-.5)-.5)/max(d,vec2(1e-4)); float li=1.-min(min(l.x,l.y),1.); vec2 id=floor(g); vec3 c=vec3(.035,.06,.14)*(.8+.5*h31(vec3(id,1.))); c+=uC*li*.13; float dist=distance(cameraPosition,vW); c+=uC*.1*exp(-pow((vW.x-${x.toFixed(1)})/2.6,2.))*exp(-max(vW.z-(${z.toFixed(1)}),0.)*.16); gl_FragColor=vec4(c*exp(-dist*.02),1.); }`, {uC: luz});
@@ -26,7 +26,7 @@ const Sala: React.FC<{w?: number; z?: number; h?: number; prof?: number; luz?: s
 };
 
 // ================================================================ gancho e chamada: cinco mísseis saem do radar
-const FROTA: [V3, V3, number][] = [[[0, 3.12, -0.9], [0.05, -0.62, 0.9], 0.36], [[-0.78, 2.82, -0.5], [-0.3, -0.75, 0.8], 0.4], [[0.8, 2.86, -0.5], [0.3, -0.75, 0.8], 0.4], [[-1.32, 2.15, 0.1], [-0.42, -0.8, 0.7], 0.44], [[1.34, 2.18, 0.1], [0.42, -0.8, 0.7], 0.44]];
+const FROTA: [V3, V3, number][] = [[[0, 3.12, -0.9], [0.05, -0.62, 0.9], 0.36], [[-0.78, 2.82, -0.5], [-0.3, -0.75, 0.8], 0.4], [[0.8, 2.86, -0.5], [0.3, -0.75, 0.8], 0.4], [[-1.12, 2.2, 0], [-0.42, -0.8, 0.7], 0.44], [[1.14, 2.22, 0], [0.42, -0.8, 0.7], 0.44]];
 export const Comando: React.FC<{s: number; T: D; volta: boolean}> = ({s, T, volta}) => {
 	// na chamada s vem negativo e chega a 0 no fim: último quadro = primeiro
 	const al = volta ? eio(1 + s / 1.6) : 1 - 0.75 * eio((s - T.final) / 0.7), vai = volta ? eo(1 + s / 1.9) : 1 - eio((s - T.homem + 0.1) / 0.8), ouro = volta ? 0 : eo((s - T.enganou) / 0.7), f = 0.86 + 0.14 * Math.sin(s * 5.2);
@@ -36,7 +36,7 @@ export const Comando: React.FC<{s: number; T: D; volta: boolean}> = ({s, T, volt
 		<group>
 			<hemisphereLight args={['#8fb0ff', '#1a2242', 0.85]} />
 			<directionalLight position={[-3, 6, 7]} intensity={1.25} color="#dfe8ff" />
-			<pointLight position={[0, 3.6, -2.6]} intensity={34 * f} distance={16} color={cor} />
+			<pointLight position={[0, 3.6, -2.6]} intensity={17 * f} distance={14} color={cor} />
 			<pointLight position={[2.6, 2.6, 2.2]} intensity={11 * al * f} distance={9} color="#ff3a28" /><pointLight position={[-2.6, 2, 2.2]} intensity={9} distance={9} color="#5a8dff" />
 			<Sala luz={al > 0.5 ? ALERTA : COBALTO} />
 			<Mapa pos={[0, 3.7, -5.3]} r={2.65} s={s} alerta={al} k={[0, 1, 2, 3, 4].map((i) => (volta ? L((s + 2.4 - i * 0.1) / 1.6) : 1) * (al > 0.3 ? 1 : 0.0001))} sol={ouro} />
@@ -109,7 +109,7 @@ export const Alarme: React.FC<{s: number; T: D}> = ({s, T}) => {
 		<group>
 			<hemisphereLight args={['#8fb0ff', '#1a2242', 0.75]} /><directionalLight position={[2, 6, 9]} intensity={0.95} color="#dfe8ff" />
 			<pointLight position={[XSIR, 3.4, 1.8]} intensity={30 * pulsa} distance={11} color="#ff3020" /><pointLight position={[0, 3.2, 2.6]} intensity={12} distance={8} color="#7fa8ff" />
-			<pointLight position={[XMON, 2.8, 2.6]} intensity={14 * al * pisca} distance={8} color="#ff3a28" /><pointLight position={[XMAP, 4, 3]} intensity={26} distance={16} color="#ff5a44" /><pointLight position={[XMAP - 2, 2.6, 8.4]} intensity={11} distance={8} color="#86acff" />
+			<pointLight position={[XMON, 2.8, 2.6]} intensity={14 * al * pisca} distance={8} color="#ff3a28" /><pointLight position={[XMAP, 4, 3]} intensity={14} distance={14} color="#ff5a44" /><pointLight position={[XMAP - 2, 2.6, 8.4]} intensity={11} distance={8} color="#86acff" />
 			{/* parede de concreto com relógio e sirene */}
 			<Caixa p={[6, 3, -0.7]} t={[24, 9, 0.4]} m={conc()} />{Array.from({length: 9}).map((_, i) => <Caixa key={i} p={[-5 + i * 2.75, 3, -0.46]} t={[0.12, 9, 0.12]} m={mat('#5a72b0', 0.08, 0.8)} />)}
 			{[5.05, 5.35, 0.9].map((y, i) => <mesh key={y} position={[6, y, -0.3]} rotation={[0, 0, Math.PI / 2]} material={mat(i === 1 ? '#7a92cc' : '#54699e', 0.1, 0.4)}><cylinderGeometry args={[0.09, 0.09, 24, 12]} /></mesh>)}
@@ -162,7 +162,7 @@ export const Decisao: React.FC<{s: number; T: D}> = ({s, T}) => {
 				<Pinhos l={PIN3} />
 			</group>}
 			{onde === 2 && <group position={[XDEC, 0, 0]}>
-				<directionalLight position={[-3, 6, 7]} intensity={1.3} color="#dfe8ff" /><pointLight position={[0, 3.6, -2.6]} intensity={30} distance={16} color={falso > 0.5 ? '#5f94ff' : '#ff4030'} /><pointLight position={[2.4, 2.6, 2.2]} intensity={10} distance={8} color={falso > 0.5 ? '#ffcf60' : '#ff4030'} />
+				<directionalLight position={[-3, 6, 7]} intensity={1.3} color="#dfe8ff" /><pointLight position={[0, 3.6, -2.6]} intensity={16} distance={14} color={falso > 0.5 ? '#5f94ff' : '#ff4030'} /><pointLight position={[2.4, 2.6, 2.2]} intensity={10} distance={8} color={falso > 0.5 ? '#ffcf60' : '#ff4030'} />
 				<Sala luz={falso > 0.5 ? COBALTO : ALERTA} /><Mapa pos={[0, 3.7, -5.3]} r={2.65} s={s} alerta={1 - falso} k={falso > 0.6 ? [] : [0.85, 0.8, 0.78, 0.74, 0.7]} missil={0.14} /><Brilho pos={[0, 3.7, -5.6]} tam={9} cor={falso > 0.5 ? COBALTO : ALERTA} op={0.4} />
 				<Oficial pos={[0, 0, 0]} esc={1.2} s={s} dir={TELEFONE} esq={APOIO} aflito={0.5 - 0.35 * falso} boca={0.25 + 0.5 * Math.abs(Math.sin(s * 9)) * falso} cabeca={[-0.04, -0.12, 0.04]} naMao={<Fone pos={[0, -0.42, 0.05]} rot={[0, Math.PI / 2, 0.5]} esc={0.8} />} />
 				<Console pos={[0, 0, 0.95]} w={3.3} s={s} alerta={0.9 * (1 - falso)} /><Telefone pos={[-0.85, 0.93, 0.8]} esc={0.75} fone={false} rot={0.3} />{[-1, 1].map((d) => <Armario key={d} pos={[d * 3.35, 0, -2.6]} rot={-d * 0.9} s={s} alerta={0.8 * (1 - falso)} sd={d + 4} h={3.2} />)}<Poeira s={s} />

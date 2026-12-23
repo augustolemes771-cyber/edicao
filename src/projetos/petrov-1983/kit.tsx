@@ -41,7 +41,7 @@ const G = {
 	mao: juntar([elip([0, -0.34, 0], [0.05, 0.08, 0.065]), elip([0, -0.41, 0.012], [0.045, 0.055, 0.045]), elip([0, -0.32, 0.06], [0.022, 0.05, 0.024])]),
 	perna: new THREE.CylinderGeometry(0.105, 0.08, 0.6, 14).translate(0, -0.3, 0),
 	sapato: elip([0, -0.63, 0.06], [0.085, 0.065, 0.17]),
-	cabeca: juntar([elip([0, 0, 0], [0.185, 0.215, 0.195]), elip([0, -0.1, 0.03], [0.14, 0.12, 0.15]), elip([-0.187, -0.01, 0], [0.025, 0.05, 0.035]), elip([0.187, -0.01, 0], [0.025, 0.05, 0.035])]),
+	cabeca: juntar([elip([0, 0, 0], [0.185, 0.215, 0.195]), elip([0, -0.085, 0.015], [0.152, 0.135, 0.17]), elip([-0.187, -0.01, 0], [0.025, 0.05, 0.035]), elip([0.187, -0.01, 0], [0.025, 0.05, 0.035])]),
 	nariz: elip([0, -0.03, 0.205], [0.029, 0.045, 0.036]),
 	cabelo: new THREE.SphereGeometry(0.203, 28, 16, 0, Math.PI * 2, 0, 1.7).scale(1, 1.03, 1.02).rotateX(-0.42),
 	olho: elip([0, 0, 0], [0.04, 0.035, 0.018]),
@@ -50,11 +50,11 @@ const G = {
 	boca: elip([0, 0, 0], [1, 1, 1]),
 	aba: new THREE.CylinderGeometry(0.205, 0.225, 0.02, 28, 1, false, -Math.PI / 2, Math.PI).scale(0.95, 1, 0.95),
 	fita: new THREE.CylinderGeometry(0.212, 0.206, 0.085, 32),
-	copa: perfil([[0.21, 0], [0.31, 0.1], [0.315, 0.125], [0.28, 0.15], [0, 0.17]], 34).scale(1, 1, 0.98),
+	copa: perfil([[0.21, 0], [0.272, 0.075], [0.276, 0.098], [0.245, 0.122], [0, 0.14]], 34).scale(1, 1, 0.98),
 };
 const PELES = ['#dba684', '#c98f6c', '#e2b494', '#bd8462'];
 const CAB = ['#5a3d28', '#2b2020', '#8a6238', '#3c2a22'];
-export const APOIO: Braco = {o: [-0.72, 0, 0.12], c: -0.72};
+export const APOIO: Braco = {o: [-0.5, 0, 0.14], c: -0.52};
 export const TELEFONE: Braco = {o: [-0.35, 0, 0.75], c: -2.45};
 export const Oficial: React.FC<{pos: V3; rot?: number; esc?: number; s: number; i?: number; dir?: Braco; esq?: Braco; cabeca?: V3; olhar?: [number, number]; aflito?: number; boca?: number; quepe?: boolean; incl?: number; naMao?: React.ReactNode; senta?: boolean; cor?: string}> = ({pos, rot = 0, esc = 1, s, i = 0, dir = SOLTO, esq = SOLTO, cabeca = [0, 0, 0], olhar = [0, 0], aflito = 0, boca = 0, quepe = true, incl = 0, naMao, senta, cor = '#7d7f58'}) => {
 	const pele = mat(PELES[i % 4], 0.1, 0.65), tu = mat(cor, 0.08, 0.85), esc2 = mat('#54583a', 0.06), cab = mat(CAB[i % 4], 0.06, 0.7), azul = mat('#2f7bea', 0.3, 0.6), ouro = mat('#f0c050', 0.35, 0.35), preto = luzMat('#0a0d18');
@@ -76,7 +76,7 @@ export const Oficial: React.FC<{pos: V3; rot?: number; esc?: number; s: number; 
 					<mesh geometry={G.cabeca} material={pele} /><mesh geometry={G.nariz} material={mat('#d08a6a', 0.12)} /><mesh geometry={G.cabelo} material={cab} />
 					{[-1, 1].map((d) => (
 						<group key={d} position={[d * 0.07, 0.022, 0.176]} rotation={[0, d * 0.25, 0]}>
-							<mesh geometry={G.olho} scale={[1, pisca * (1 + aflito * 0.22), 1]} material={luzMat('#f4f7ff', 0.72)} />{pisca > 0.5 && <mesh geometry={G.iris} position={[olhar[0] * 0.016, olhar[1] * 0.014, 0]} material={preto} />}
+							<mesh geometry={G.olho} scale={[1, pisca * (1 + aflito * 0.22), 1]} material={mat('#dfe6f4', 0.12, 0.5)} />{pisca > 0.5 && <mesh geometry={G.iris} position={[olhar[0] * 0.016, olhar[1] * 0.014, 0]} material={preto} />}
 							<mesh geometry={G.sobr} position={[0, 0.062 + aflito * 0.014, 0.012]} rotation={[0, 0, -d * (0.05 + aflito * 0.38)]} material={cab} />
 						</group>
 					))}
@@ -165,10 +165,10 @@ export const Mapa: React.FC<{pos: V3; r: number; s: number; alerta?: number; k?:
 		vertexShader: 'varying vec2 vU; void main(){ vU=uv*2.-1.; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }',
 		fragmentShader: `uniform sampler2D tC; uniform float uT,uA,uS; uniform vec2 uM; varying vec2 vU;
 		void main(){ float r=length(vU); if(r>1.) discard; float an=atan(vU.x,-vU.y), lat=90.-r*68., lon=an+.6458; float c=texture2D(tC,vec2(lon/6.28318+.5,lat/180.+.5)).r;
-		vec3 az=mix(vec3(.16,.42,1.),vec3(1.,.16,.1),uA*.82); float t=smoothstep(.49,.52,c), co=exp(-pow((c-.505)/.022,2.));
-		vec3 col=vec3(.012,.035,.11)+az*(t*.2+co*.75); vec2 px=fract(vU*46.)-.5; col+=az*t*.28*smoothstep(.3,.15,length(px));
+		vec3 az=mix(vec3(.16,.42,1.),vec3(1.,.13,.05),uA); float t=smoothstep(.49,.52,c), co=exp(-pow((c-.505)/.022,2.));
+		vec3 col=vec3(.012,.035,.11)+az*(t*.1+co*.8); vec2 px=fract(vU*46.)-.5; col+=az*t*.2*smoothstep(.3,.15,length(px));
 		float an2=r*4.; float w=fwidth(an2); col+=az*.32*(1.-min(abs(fract(an2-.5)-.5)/w,1.)); float ra=an/.5236; col+=az*.22*(1.-min(abs(fract(ra-.5)-.5)/max(fwidth(ra),.0001),1.))*step(.08,r)*step(fwidth(ra),.5);
-		float v=fract((an/6.28318)+uT*.33); col+=az*pow(v,7.)*.55; float dm=length(vU-uM); float o=fract(uT*.9); col+=mix(vec3(.6,.8,1.),vec3(1.,.5,.3),uA)*(smoothstep(.02,.012,dm)*2.+(1.-o)*smoothstep(.012,.0,abs(dm-o*.2)));
+		float v=fract((an/6.28318)+uT*.33); col+=az*pow(v,16.)*.6; float dm=length(vU-uM); float o=fract(uT*.9); col+=mix(vec3(.6,.8,1.),vec3(1.,.5,.3),uA)*(smoothstep(.02,.012,dm)*2.+(1.-o)*smoothstep(.012,.0,abs(dm-o*.2)));
 		col*=.88+.12*sin(vU.y*420.); col+=vec3(1.,.78,.2)*uS*smoothstep(.7,1.,r); gl_FragColor=vec4(col,1.); }`,
 	}), [tex]);
 	m.uniforms.uT.value = s; m.uniforms.uA.value = alerta; m.uniforms.uS.value = sol;
