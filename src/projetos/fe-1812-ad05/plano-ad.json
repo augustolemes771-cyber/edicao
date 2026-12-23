@@ -7,7 +7,9 @@
   "Máscara de quem responde afinada (mascara-fina.mp4) para tirar a borda clara entre as duas.",
   "ads-literal: REPETIÇÃO SUSPEITA = as duas menções de 'Complexo B' da própria copy.",
   "B-roll = PNG sem fundo sobreposto DEPOIS do render (out/fe-1812-render.sh); remontar exige refazer a sobreposição.",
-  "AVISAR O USUÁRIO: par 1, quem responde em câmera lenta 1.87x (passa de 1,85x): a criadora não gravou a espera (2.12 s gravados para 3.90 s de fala da outra)"
+  "AVISAR O USUÁRIO: par 1, quem responde em câmera lenta 1.87x (passa de 1,85x): a criadora não gravou a espera (2.12 s gravados para 3.90 s de fala da outra)",
+  "Portão 'congelado' topo-esq = parede vazia depois que quem pergunta sai da tela (saiEntra); alarme falso conhecido (03/12).",
+  "Portão 'legenda-sincronia' no gancho = Whisper do final estica palavras nas pausas da conversa; prova: alinhamento de cada fala isolada (out/fe-1812-ad05-porfala.py) difere no máximo 0,04 s da legenda."
  ],
  "_pendenciasUsuario": [],
  "headline": null,
