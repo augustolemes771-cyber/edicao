@@ -25,7 +25,7 @@ const Astronauta: React.FC<{x: number; y: number; s?: number; t: number; triste?
 );
 const Espaco: React.FC<{t: number}> = ({t}) => (<Camada k={0.3}><Estrelas t={t} n={110} ate={1700} /></Camada>);
 
-export const pecas = serie('mm', [
+export const pecas = serie('mu', [
 	{ceu: 'noite', titulo: [['DÁ PRA VER', -1, undefined, 140], ['DO ESPAÇO?', -1, COR.vermelho, 150]], art: ({t}) => (<><Espaco t={t} /><Camada><Globo x={540} y={1230 - t * 20} r={330 - t * 14} giro={t * 14 + 200} /><Astronauta x={830} y={720} s={0.55} t={t} /></Camada></>)},
 	{ceu: 'vermelho', tremor: 'm0', raios: COR.creme, titulo: [['TE CONTARAM', 0.1, undefined, 128], ['ASSIM', 'm0', COR.tinta, 160]], art: ({t}) => (<Camada><Folha x={540} y={1000} w={680} h={650} rot={-3 + t * 1.5}><Txt x={0} y={-200} tam={66}>LIVRO DA ESCOLA</Txt><g transform="scale(0.32)"><Muralha y={220} /></g></Folha></Camada>)},
 	{ceu: 'aurora', titulo: [['A ÚNICA', 0.05, undefined, 150], ['OBRA VISÍVEL', 'm0', COR.ouro2, 130]], art: ({t}) => (<><Camada k={0.5}><Colina y={1180} cor="#2f5f55" semente={3} /></Camada><Camada><Muralha y={1180} s={1 + t * 0.03} /></Camada></>)},

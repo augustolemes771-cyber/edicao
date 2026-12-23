@@ -4,7 +4,7 @@ import transcricao from './transcricao.json';
 // "A Muralha da China é vista do espaço?" · mito x verdade (@augusto7kkkkk).
 export const mitoMuralha = mitoEdit({
 	projeto: 'mito-muralha',
-	prefixo: 'mm',
+	prefixo: 'mu',
 	transcricao,
 	enfase: ['muralha', 'espaço', 'Lua', 'errado', 'estreita', 'cor', 'não', 'certeza', 'cidades', 'vista'],
 	cenas: [
