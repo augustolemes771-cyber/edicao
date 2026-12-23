@@ -1,5 +1,5 @@
 {
- "_roteiro": "Fernanda: 18/12 AD 01 - NAC Nação Verde (seção AD 04 - Nac - Nação Verde de rot/fe.md) (não mostra o produto: B-roll do pote sem fundo, pequeno, por cima, sem tela dividida); tela dividida com o clipe de cima da ref 1797506818475 do início até o fim de 'pylori'; piii em 'desinflamou'; legenda vermelho (ref 1789378895428 = padrão); seta do CTA até o fim; sem headline; sem música",
+ "_roteiro": "Fernanda: 18/12 AD 01 - NAC Nação Verde (seção AD 01 - Nac - Nação Verde de rot/fe.md; não mostra o produto: B-roll do pote sem fundo, pequeno, por cima); tela cheia desde o início; piii em 'inflamado' e 'desinflamou'; legenda vermelho (ref 1789378895428 = padrão); seta do CTA até o fim; sem headline; sem música",
  "_copy": "Existe uma bactéria que quase 80% da população brasileira tem, e é a H. pylori. E ela causa esses sintomas: refluxo, gases acumulados, muco, aquele catarro chato que fica aqui enchendo o saco.\u000b Quando ela avança, ela atrapalha até mesmo na digestão, a boca fica com cheiro ruim, sensação de amargo, e leva também a gripes e dores de garganta, porque um corpo inflamado derruba a sua imunidade. E se você percebeu que tem alguns desses sintomas que eu acabei de citar, é esse daqui que você tá precisando: o NAC da Nação Verde. Não é remédio, é um suplemento natural. E como você vai encontrar o original?\u000b Procura o NAC da Nação Verde direto aqui no link abaixo. \u000bDepois que eu passei a tomar esse daqui, o meu corpo desinflamou, melhorou muito a minha disposição, o meu sono, até mesmo a minha respiração. O NAC faz o seu corpo produzir glutationa, que é o melhor antioxidante que a gente tem, e é famoso por limpar o sistema respiratório.\u000b Aquele catarro, aquela sinusite, aquela bronquite, aquela respiração pesada? Vai embora. E nesse link aqui embaixo que eu tô deixando pra você, o preço tá excelente.\u000b Duas cápsulas ao dia, depois das principais refeições, já dão esse efeito mais duradouro, você vai se sentir bem melhor mesmo.\u000b Aproveita porque é oferta relâmpago que pode acabar a qualquer momento.",
  "_avisos": [
   "Transcrição encaixada palavra a palavra por alinhamento forçado MMS_FA (Whisper do bruto adiantado ~0,3 s, até ~1 s); original em transcricao-orig.json, nenhuma palavra da criadora apagada.",
@@ -7,8 +7,7 @@
   "Produto não aparece em nenhum quadro (folha a cada 3 s): B-roll = PNG sem fundo pequeno sobreposto DEPOIS do render (out/fe-1812-render.sh + out/fe-1812-sobrepor.py); remontar exige refazer a sobreposição.",
   "Bipes medidos pela energia (blocos de 20 ms) e legenda censurada com @: a reprova/aviso transcricao-editada é a falsa conhecida (14/12).",
   "Seta no CTA final ('E nesse link aqui'), por isso o aviso seta-atraso em relação ao 'link' do meio do vídeo.",
-  "Seção certa: AD 04 - Nac - Nação Verde (ela fala Nação Verde, copy idêntica), embora o arquivo se chame AD01.",
-  "Clipe da ref (4 s) em loop até o fim de 'pylori', crop sem a tarja e sem o apresentador, mudo."
+  "Seção AD 01 - Nac - Nação Verde (o arquivo é AD01; a ficha casou a AD 04, de copy igual): sem tela dividida."
  ],
  "_pendenciasUsuario": [],
  "headline": null,
@@ -45,11 +44,21 @@
  "produto": [],
  "mudosBruto": [
   [
+   24.59,
+   25.24
+  ],
+  [
    48.73,
    49.53
   ]
  ],
  "sons": [
+  {
+   "de": 24.59,
+   "arquivo": "public/projetos/fe-1812-ad01/piii-longo.wav",
+   "dur": 0.68,
+   "volume": 0.36
+  },
   {
    "de": 48.73,
    "arquivo": "public/projetos/fe-1812-ad01/piii-longo.wav",
@@ -58,16 +67,6 @@
   }
  ],
  "seta": 71.17,
- "split": [
-  {
-   "de": 0.0,
-   "ate": 5.78,
-   "video": "public/projetos/fe-1812-ad01/ssstik.io_1797506818475.mp4",
-   "inicio": 0.1,
-   "len": 3.85,
-   "crop": "576:370:0:0"
-  }
- ],
  "rostoY": 921,
  "olhosY": 820,
  "_produtoFisico": true,
