@@ -1,1521 +1,2082 @@
 [
  {
+  "text": "Eu",
+  "startMs": 160,
+  "endMs": 320,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 0.99
+ },
+ {
+  "text": "acordo",
+  "startMs": 400,
+  "endMs": 841,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 1.0
+ },
+ {
+  "text": "cansada,",
+  "startMs": 901,
+  "endMs": 1482,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 1.0
+ },
+ {
+  "text": "mesmo",
+  "startMs": 1602,
+  "endMs": 1982,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 1.0
+ },
+ {
+  "text": "dormindo",
+  "startMs": 2022,
+  "endMs": 2423,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 0.67
+ },
+ {
+  "text": "8",
+  "startMs": 2563,
+  "endMs": 2743,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 0.62
+ },
+ {
+  "text": "horas.",
+  "startMs": 2803,
+  "endMs": 3204,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 0.85
+ },
+ {
   "text": "Vitamina",
-  "startMs": 580,
-  "endMs": 1540,
+  "startMs": 4105,
+  "endMs": 4826,
   "timestampMs": null,
-  "confidence": 0.892208
+  "confidence": 1,
+  "_alinhado": 0.26
  },
  {
-  "text": " B12,",
-  "startMs": 1540,
-  "endMs": 4780,
+  "text": "B12.",
+  "startMs": 5186,
+  "endMs": 5827,
   "timestampMs": null,
-  "confidence": 0.980866
+  "confidence": 1,
+  "_alinhado": 0.01
  },
  {
-  "text": " vitamina",
-  "startMs": 4780,
-  "endMs": 5580,
+  "text": "Eu",
+  "startMs": 6508,
+  "endMs": 6748,
   "timestampMs": null,
-  "confidence": 0.617892
+  "confidence": 1,
+  "_alinhado": 0.43
  },
  {
-  "text": " B3,",
-  "startMs": 5580,
-  "endMs": 7010,
+  "text": "tô",
+  "startMs": 6808,
+  "endMs": 6888,
   "timestampMs": null,
-  "confidence": 0.999815
+  "confidence": 1,
+  "_alinhado": 0.58
  },
  {
-  "text": " vitamina",
-  "startMs": 7010,
-  "endMs": 12010,
+  "text": "sem",
+  "startMs": 7048,
+  "endMs": 7228,
   "timestampMs": null,
-  "confidence": 0.981181
+  "confidence": 1,
+  "_alinhado": 0.7
  },
  {
-  "text": " B7,",
-  "startMs": 12010,
-  "endMs": 15530,
+  "text": "energia,",
+  "startMs": 7288,
+  "endMs": 7809,
   "timestampMs": null,
-  "confidence": 0.999605
+  "confidence": 1,
+  "_alinhado": 0.96
  },
  {
-  "text": " vitamina",
-  "startMs": 15530,
-  "endMs": 20890,
+  "text": "sem",
+  "startMs": 7949,
+  "endMs": 8129,
   "timestampMs": null,
-  "confidence": 0.990405
+  "confidence": 1,
+  "_alinhado": 0.92
  },
  {
-  "text": " B6.",
-  "startMs": 20890,
-  "endMs": 22860,
+  "text": "ânimo",
+  "startMs": 8250,
+  "endMs": 8550,
   "timestampMs": null,
-  "confidence": 0.998534
+  "confidence": 1,
+  "_alinhado": 0.99
  },
  {
-  "text": " O",
-  "startMs": 23800,
-  "endMs": 24380,
+  "text": "pra",
+  "startMs": 8610,
+  "endMs": 8730,
   "timestampMs": null,
-  "confidence": 0.995796
+  "confidence": 1,
+  "_alinhado": 0.98
  },
  {
-  "text": " problema",
-  "startMs": 24380,
-  "endMs": 24480,
+  "text": "nada.",
+  "startMs": 8830,
+  "endMs": 9191,
   "timestampMs": null,
-  "confidence": 0.999895
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " é",
-  "startMs": 24480,
-  "endMs": 24640,
+  "text": "Vitamina",
+  "startMs": 9972,
+  "endMs": 10732,
   "timestampMs": null,
-  "confidence": 0.999929
+  "confidence": 1,
+  "_alinhado": 0.77
  },
  {
-  "text": " que",
-  "startMs": 24640,
-  "endMs": 24900,
+  "text": "B3.",
+  "startMs": 11073,
+  "endMs": 11834,
   "timestampMs": null,
-  "confidence": 0.999992
+  "confidence": 1,
+  "_alinhado": 0.1
  },
  {
-  "text": " para",
-  "startMs": 24900,
-  "endMs": 25220,
+  "text": "Meu",
+  "startMs": 12715,
+  "endMs": 12955,
   "timestampMs": null,
-  "confidence": 0.932307
+  "confidence": 1,
+  "_alinhado": 0.69
  },
  {
-  "text": " cuidar",
-  "startMs": 25220,
-  "endMs": 25710,
+  "text": "cabelo",
+  "startMs": 13015,
+  "endMs": 13496,
   "timestampMs": null,
-  "confidence": 0.999857
+  "confidence": 1,
+  "_alinhado": 0.75
  },
  {
-  "text": " de",
-  "startMs": 25710,
-  "endMs": 25960,
+  "text": "e",
+  "startMs": 13496,
+  "endMs": 13516,
   "timestampMs": null,
-  "confidence": 0.999783
+  "confidence": 1,
+  "_alinhado": 0.93
  },
  {
-  "text": " tudo",
-  "startMs": 25960,
-  "endMs": 26280,
+  "text": "minhas",
+  "startMs": 13576,
+  "endMs": 13956,
   "timestampMs": null,
-  "confidence": 0.99984
+  "confidence": 1,
+  "_alinhado": 0.78
  },
  {
-  "text": " isso,",
-  "startMs": 26280,
-  "endMs": 26690,
+  "text": "unhas",
+  "startMs": 13996,
+  "endMs": 14196,
   "timestampMs": null,
-  "confidence": 0.999918
+  "confidence": 1,
+  "_alinhado": 0.38
  },
  {
-  "text": " cansaço,",
-  "startMs": 26690,
-  "endMs": 27510,
+  "text": "estão",
+  "startMs": 14257,
+  "endMs": 14497,
   "timestampMs": null,
-  "confidence": 0.995562
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " cabelo,",
-  "startMs": 27510,
-  "endMs": 28170,
+  "text": "fracas,",
+  "startMs": 14617,
+  "endMs": 15057,
   "timestampMs": null,
-  "confidence": 0.999872
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " unha,",
-  "startMs": 28170,
-  "endMs": 28970,
+  "text": "quebrando",
+  "startMs": 15138,
+  "endMs": 15618,
   "timestampMs": null,
-  "confidence": 0.999375
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " falta",
-  "startMs": 28970,
-  "endMs": 29060,
+  "text": "por",
+  "startMs": 15658,
+  "endMs": 15778,
   "timestampMs": null,
-  "confidence": 0.998725
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " de",
-  "startMs": 29060,
-  "endMs": 29260,
+  "text": "qualquer",
+  "startMs": 15818,
+  "endMs": 16219,
   "timestampMs": null,
-  "confidence": 0.99987
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " ânimo,",
-  "startMs": 29260,
-  "endMs": 30050,
+  "text": "coisinha.",
+  "startMs": 16319,
+  "endMs": 16880,
   "timestampMs": null,
-  "confidence": 0.999373
+  "confidence": 1,
+  "_alinhado": 0.96
  },
  {
-  "text": " eu",
-  "startMs": 30050,
-  "endMs": 30400,
+  "text": "Vitamina",
+  "startMs": 17580,
+  "endMs": 18361,
   "timestampMs": null,
-  "confidence": 0.557048
+  "confidence": 1,
+  "_alinhado": 0.86
  },
  {
-  "text": " ia",
-  "startMs": 30400,
-  "endMs": 30500,
+  "text": "B7.",
+  "startMs": 18802,
+  "endMs": 19543,
   "timestampMs": null,
-  "confidence": 0.936488
+  "confidence": 1,
+  "_alinhado": 0.18
  },
  {
-  "text": " ter",
-  "startMs": 30500,
-  "endMs": 30640,
+  "text": "Minha",
+  "startMs": 20324,
+  "endMs": 20604,
   "timestampMs": null,
-  "confidence": 0.982605
+  "confidence": 1,
+  "_alinhado": 0.96
  },
  {
-  "text": " que",
-  "startMs": 30640,
-  "endMs": 30750,
+  "text": "imunidade",
+  "startMs": 20644,
+  "endMs": 21285,
   "timestampMs": null,
-  "confidence": 0.977351
+  "confidence": 1,
+  "_alinhado": 0.9
  },
  {
-  "text": " comprar",
-  "startMs": 30750,
-  "endMs": 31110,
+  "text": "tá",
+  "startMs": 21325,
+  "endMs": 21425,
   "timestampMs": null,
-  "confidence": 0.993794
+  "confidence": 1,
+  "_alinhado": 0.52
  },
  {
-  "text": " cada",
-  "startMs": 31110,
-  "endMs": 31580,
+  "text": "lá",
+  "startMs": 21545,
+  "endMs": 21625,
   "timestampMs": null,
-  "confidence": 0.996175
+  "confidence": 1,
+  "_alinhado": 0.49
  },
  {
-  "text": " vitamina",
-  "startMs": 31580,
-  "endMs": 32120,
+  "text": "embaixo.",
+  "startMs": 21625,
+  "endMs": 22206,
   "timestampMs": null,
-  "confidence": 0.999039
+  "confidence": 1,
+  "_alinhado": 0.82
  },
  {
-  "text": " separada.",
-  "startMs": 32120,
-  "endMs": 32900,
+  "text": "Qualquer",
+  "startMs": 22326,
+  "endMs": 22706,
   "timestampMs": null,
-  "confidence": 0.998812
+  "confidence": 1,
+  "_alinhado": 0.97
  },
  {
-  "text": " Sai",
-  "startMs": 32900,
-  "endMs": 33050,
+  "text": "ventinho,",
+  "startMs": 22746,
+  "endMs": 23207,
   "timestampMs": null,
-  "confidence": 0.974572
+  "confidence": 1,
+  "_alinhado": 0.98
  },
  {
-  "text": " caríssimo",
-  "startMs": 33050,
-  "endMs": 33560,
+  "text": "eu",
+  "startMs": 23307,
+  "endMs": 23387,
   "timestampMs": null,
-  "confidence": 0.999323
+  "confidence": 1,
+  "_alinhado": 0.99
  },
  {
-  "text": " e",
-  "startMs": 33560,
-  "endMs": 33600,
+  "text": "fico",
+  "startMs": 23507,
+  "endMs": 23808,
   "timestampMs": null,
-  "confidence": 0.390033
+  "confidence": 1,
+  "_alinhado": 0.99
  },
  {
-  "text": " eu",
-  "startMs": 33600,
-  "endMs": 33700,
+  "text": "mal.",
+  "startMs": 23868,
+  "endMs": 24128,
   "timestampMs": null,
-  "confidence": 0.967495
+  "confidence": 1,
+  "_alinhado": 0.96
  },
  {
-  "text": " ia",
-  "startMs": 33700,
-  "endMs": 33800,
+  "text": "Vitamina",
+  "startMs": 24869,
+  "endMs": 25630,
   "timestampMs": null,
-  "confidence": 0.997288
+  "confidence": 1,
+  "_alinhado": 0.13
  },
  {
-  "text": " virar",
-  "startMs": 33800,
-  "endMs": 34050,
+  "text": "B6.",
+  "startMs": 25950,
+  "endMs": 26731,
   "timestampMs": null,
-  "confidence": 0.99898
+  "confidence": 1,
+  "_alinhado": 0.02
  },
  {
-  "text": " um",
-  "startMs": 34050,
-  "endMs": 34150,
+  "text": "O",
+  "startMs": 27732,
+  "endMs": 27752,
   "timestampMs": null,
-  "confidence": 0.997427
+  "confidence": 1,
+  "_alinhado": 0.93
  },
  {
-  "text": " porta",
-  "startMs": 34150,
-  "endMs": 34410,
+  "text": "problema",
+  "startMs": 27912,
+  "endMs": 28573,
   "timestampMs": null,
-  "confidence": 0.996862
+  "confidence": 1,
+  "_alinhado": 0.91
  },
  {
-  "text": " comprimida",
-  "startMs": 34410,
-  "endMs": 34920,
+  "text": "é",
+  "startMs": 28813,
+  "endMs": 28833,
   "timestampMs": null,
-  "confidence": 0.66065
+  "confidence": 1,
+  "_alinhado": 0.98
  },
  {
-  "text": " ambulante,",
-  "startMs": 34920,
-  "endMs": 35480,
+  "text": "que",
+  "startMs": 28974,
+  "endMs": 29074,
   "timestampMs": null,
-  "confidence": 0.99942
+  "confidence": 1,
+  "_alinhado": 0.99
  },
  {
-  "text": " tomando",
-  "startMs": 35480,
-  "endMs": 35830,
+  "text": "para",
+  "startMs": 29354,
+  "endMs": 29694,
   "timestampMs": null,
-  "confidence": 0.999594
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " cápsula",
-  "startMs": 35830,
-  "endMs": 36230,
+  "text": "cuidar",
+  "startMs": 29755,
+  "endMs": 30095,
   "timestampMs": null,
-  "confidence": 0.996096
+  "confidence": 1,
+  "_alinhado": 0.86
  },
  {
-  "text": " o",
-  "startMs": 36230,
-  "endMs": 36280,
+  "text": "de",
+  "startMs": 30135,
+  "endMs": 30215,
   "timestampMs": null,
-  "confidence": 0.999886
+  "confidence": 1,
+  "_alinhado": 0.99
  },
  {
-  "text": " dia",
-  "startMs": 36280,
-  "endMs": 36430,
+  "text": "tudo",
+  "startMs": 30295,
+  "endMs": 30575,
   "timestampMs": null,
-  "confidence": 0.999382
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " inteiro.",
-  "startMs": 36430,
-  "endMs": 37100,
+  "text": "isso,",
+  "startMs": 30736,
+  "endMs": 30956,
   "timestampMs": null,
-  "confidence": 0.999947
+  "confidence": 1,
+  "_alinhado": 0.97
  },
  {
-  "text": " E",
-  "startMs": 37100,
-  "endMs": 37170,
+  "text": "cansaço,",
+  "startMs": 31036,
+  "endMs": 31737,
   "timestampMs": null,
-  "confidence": 0.999956
+  "confidence": 1,
+  "_alinhado": 0.85
  },
  {
-  "text": " foi",
-  "startMs": 37170,
-  "endMs": 37750,
+  "text": "cabelo,",
+  "startMs": 31797,
+  "endMs": 32358,
   "timestampMs": null,
-  "confidence": 0.999899
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " justamente",
-  "startMs": 37750,
-  "endMs": 38240,
+  "text": "unha,",
+  "startMs": 32538,
+  "endMs": 32778,
   "timestampMs": null,
-  "confidence": 0.999973
+  "confidence": 1,
+  "_alinhado": 0.87
  },
  {
-  "text": " por",
-  "startMs": 38240,
-  "endMs": 38360,
+  "text": "falta",
+  "startMs": 32838,
+  "endMs": 33078,
   "timestampMs": null,
-  "confidence": 0.99999
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " isso",
-  "startMs": 38360,
-  "endMs": 38660,
+  "text": "de",
+  "startMs": 33138,
+  "endMs": 33239,
   "timestampMs": null,
-  "confidence": 0.999989
+  "confidence": 1,
+  "_alinhado": 0.99
  },
  {
-  "text": " que",
-  "startMs": 38660,
-  "endMs": 38870,
+  "text": "ânimo,",
+  "startMs": 33339,
+  "endMs": 33559,
   "timestampMs": null,
-  "confidence": 0.999922
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " eu",
-  "startMs": 38870,
-  "endMs": 39030,
+  "text": "eu",
+  "startMs": 33859,
+  "endMs": 33919,
   "timestampMs": null,
-  "confidence": 0.999996
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " pesquisei",
-  "startMs": 39030,
-  "endMs": 39690,
+  "text": "ia",
+  "startMs": 33939,
+  "endMs": 34019,
   "timestampMs": null,
-  "confidence": 0.999775
+  "confidence": 1,
+  "_alinhado": 0.13
  },
  {
-  "text": " e",
-  "startMs": 39690,
-  "endMs": 39760,
+  "text": "ter",
+  "startMs": 34080,
+  "endMs": 34180,
   "timestampMs": null,
-  "confidence": 0.999996
+  "confidence": 1,
+  "_alinhado": 0.66
  },
  {
-  "text": " descobri",
-  "startMs": 39760,
-  "endMs": 40360,
+  "text": "que",
+  "startMs": 34200,
+  "endMs": 34280,
   "timestampMs": null,
-  "confidence": 0.999533
+  "confidence": 1,
+  "_alinhado": 0.99
  },
  {
-  "text": " que",
-  "startMs": 40360,
-  "endMs": 40580,
+  "text": "comprar",
+  "startMs": 34320,
+  "endMs": 34640,
   "timestampMs": null,
-  "confidence": 0.999992
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " existe",
-  "startMs": 40580,
-  "endMs": 41030,
+  "text": "cada",
+  "startMs": 34840,
+  "endMs": 35201,
   "timestampMs": null,
-  "confidence": 0.999928
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " um",
-  "startMs": 41030,
-  "endMs": 41180,
+  "text": "vitamina",
+  "startMs": 35281,
+  "endMs": 35781,
   "timestampMs": null,
-  "confidence": 0.999983
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " suplemento",
-  "startMs": 41180,
-  "endMs": 41930,
+  "text": "separada.",
+  "startMs": 35862,
+  "endMs": 36442,
   "timestampMs": null,
-  "confidence": 0.99996
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " com",
-  "startMs": 41930,
-  "endMs": 42390,
+  "text": "Sai",
+  "startMs": 36743,
+  "endMs": 36923,
   "timestampMs": null,
-  "confidence": 0.999962
+  "confidence": 1,
+  "_alinhado": 0.97
  },
  {
-  "text": " complexo",
-  "startMs": 42390,
+  "text": "caríssimo",
+  "startMs": 37023,
+  "endMs": 37564,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 1.0
+ },
+ {
+  "text": "e",
+  "startMs": 37604,
+  "endMs": 37624,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 0.94
+ },
+ {
+  "text": "eu",
+  "startMs": 37644,
+  "endMs": 37684,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 0.27
+ },
+ {
+  "text": "ia",
+  "startMs": 37724,
+  "endMs": 37804,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 0.09
+ },
+ {
+  "text": "virar",
+  "startMs": 37824,
+  "endMs": 38124,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 0.77
+ },
+ {
+  "text": "um",
+  "startMs": 38124,
+  "endMs": 38184,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 0.97
+ },
+ {
+  "text": "porta-comprimidos",
+  "startMs": 38264,
+  "endMs": 38925,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 0.79
+ },
+ {
+  "text": "ambulante,",
+  "startMs": 38925,
+  "endMs": 39366,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 0.95
+ },
+ {
+  "text": "tomando",
+  "startMs": 39406,
+  "endMs": 39666,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 0.75
+ },
+ {
+  "text": "cápsula",
+  "startMs": 39746,
+  "endMs": 40127,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 0.78
+ },
+ {
+  "text": "o",
+  "startMs": 40127,
+  "endMs": 40147,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 0.83
+ },
+ {
+  "text": "dia",
+  "startMs": 40167,
+  "endMs": 40247,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 0.33
+ },
+ {
+  "text": "inteiro.",
+  "startMs": 40247,
+  "endMs": 40647,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 0.87
+ },
+ {
+  "text": "E",
+  "startMs": 41028,
+  "endMs": 41048,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 0.99
+ },
+ {
+  "text": "foi",
+  "startMs": 41108,
+  "endMs": 41268,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 0.99
+ },
+ {
+  "text": "justamente",
+  "startMs": 41308,
+  "endMs": 41768,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 0.99
+ },
+ {
+  "text": "por",
+  "startMs": 41808,
+  "endMs": 41949,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 1.0
+ },
+ {
+  "text": "isso",
+  "startMs": 42029,
+  "endMs": 42249,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 1.0
+ },
+ {
+  "text": "que",
+  "startMs": 42549,
+  "endMs": 42629,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 0.98
+ },
+ {
+  "text": "eu",
+  "startMs": 42649,
   "endMs": 42730,
   "timestampMs": null,
-  "confidence": 0.481972
+  "confidence": 1,
+  "_alinhado": 0.77
  },
  {
-  "text": " B",
-  "startMs": 42730,
-  "endMs": 42830,
+  "text": "pesquisei",
+  "startMs": 42850,
+  "endMs": 43470,
   "timestampMs": null,
-  "confidence": 0.998641
+  "confidence": 1,
+  "_alinhado": 0.95
  },
  {
-  "text": " completo,",
-  "startMs": 42830,
-  "endMs": 43730,
+  "text": "e",
+  "startMs": 43611,
+  "endMs": 43631,
   "timestampMs": null,
-  "confidence": 0.999691
+  "confidence": 1,
+  "_alinhado": 0.98
  },
  {
-  "text": " tudo",
-  "startMs": 43730,
-  "endMs": 43970,
+  "text": "descobri",
+  "startMs": 43731,
+  "endMs": 44231,
   "timestampMs": null,
-  "confidence": 0.941567
+  "confidence": 1,
+  "_alinhado": 0.99
  },
  {
-  "text": " numa",
-  "startMs": 43970,
-  "endMs": 44110,
+  "text": "que",
+  "startMs": 44251,
+  "endMs": 44311,
   "timestampMs": null,
-  "confidence": 0.997676
+  "confidence": 1,
+  "_alinhado": 0.66
  },
  {
-  "text": " cápsula",
-  "startMs": 44110,
-  "endMs": 44890,
+  "text": "existe",
+  "startMs": 44351,
+  "endMs": 44552,
   "timestampMs": null,
-  "confidence": 0.9996
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " só.",
-  "startMs": 44890,
-  "endMs": 45380,
+  "text": "um",
+  "startMs": 44572,
+  "endMs": 44632,
   "timestampMs": null,
-  "confidence": 0.999859
+  "confidence": 1,
+  "_alinhado": 0.99
  },
  {
-  "text": " Mas",
-  "startMs": 45380,
-  "endMs": 45580,
+  "text": "suplemento",
+  "startMs": 44712,
+  "endMs": 45313,
   "timestampMs": null,
-  "confidence": 0.998411
+  "confidence": 1,
+  "_alinhado": 0.88
  },
  {
-  "text": " antes",
-  "startMs": 45580,
-  "endMs": 46030,
+  "text": "com",
+  "startMs": 45553,
+  "endMs": 45813,
   "timestampMs": null,
-  "confidence": 0.998751
+  "confidence": 1,
+  "_alinhado": 0.99
  },
  {
-  "text": " de",
-  "startMs": 46030,
-  "endMs": 46100,
+  "text": "Complexo",
+  "startMs": 45873,
+  "endMs": 46374,
   "timestampMs": null,
-  "confidence": 0.999996
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " comprar",
-  "startMs": 46100,
-  "endMs": 46540,
+  "text": "B",
+  "startMs": 46434,
+  "endMs": 46454,
   "timestampMs": null,
-  "confidence": 0.999821
+  "confidence": 1,
+  "_alinhado": 0.99
  },
  {
-  "text": " o",
-  "startMs": 46540,
-  "endMs": 46610,
+  "text": "completo,",
+  "startMs": 46674,
+  "endMs": 47215,
   "timestampMs": null,
-  "confidence": 0.999939
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " seu,",
-  "startMs": 46610,
-  "endMs": 46940,
+  "text": "tudo",
+  "startMs": 47575,
+  "endMs": 47956,
   "timestampMs": null,
-  "confidence": 0.999586
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " você",
-  "startMs": 46940,
-  "endMs": 47280,
+  "text": "numa",
+  "startMs": 47996,
+  "endMs": 48156,
   "timestampMs": null,
-  "confidence": 0.999922
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " precisa",
-  "startMs": 47280,
-  "endMs": 47760,
+  "text": "cápsula",
+  "startMs": 48236,
+  "endMs": 48636,
   "timestampMs": null,
-  "confidence": 0.999884
+  "confidence": 1,
+  "_alinhado": 0.99
  },
  {
-  "text": " verificar",
-  "startMs": 47760,
-  "endMs": 48370,
+  "text": "só.",
+  "startMs": 48717,
+  "endMs": 48817,
   "timestampMs": null,
-  "confidence": 0.999969
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " se",
-  "startMs": 48370,
-  "endMs": 48580,
+  "text": "Mas",
+  "startMs": 49357,
+  "endMs": 49577,
   "timestampMs": null,
-  "confidence": 0.999851
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " a",
-  "startMs": 48580,
-  "endMs": 48650,
+  "text": "antes",
+  "startMs": 49638,
+  "endMs": 49818,
   "timestampMs": null,
-  "confidence": 0.996077
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " fórmula",
-  "startMs": 48650,
-  "endMs": 49110,
+  "text": "de",
+  "startMs": 49838,
+  "endMs": 49898,
   "timestampMs": null,
-  "confidence": 0.998182
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " traz",
-  "startMs": 49110,
-  "endMs": 49380,
+  "text": "comprar",
+  "startMs": 49938,
+  "endMs": 50238,
   "timestampMs": null,
-  "confidence": 0.999148
+  "confidence": 1,
+  "_alinhado": 0.99
  },
  {
-  "text": " a",
-  "startMs": 49380,
-  "endMs": 49450,
+  "text": "o",
+  "startMs": 50258,
+  "endMs": 50278,
   "timestampMs": null,
-  "confidence": 0.913739
+  "confidence": 1,
+  "_alinhado": 0.99
  },
  {
-  "text": " B12",
-  "startMs": 49450,
-  "endMs": 49930,
+  "text": "seu,",
+  "startMs": 50318,
+  "endMs": 50438,
   "timestampMs": null,
-  "confidence": 0.99975
+  "confidence": 1,
+  "_alinhado": 0.99
  },
  {
-  "text": " e",
-  "startMs": 49930,
-  "endMs": 50000,
+  "text": "você",
+  "startMs": 50438,
+  "endMs": 50599,
   "timestampMs": null,
-  "confidence": 0.999697
+  "confidence": 1,
+  "_alinhado": 0.38
  },
  {
-  "text": " a",
-  "startMs": 50000,
-  "endMs": 50140,
+  "text": "precisa",
+  "startMs": 50619,
+  "endMs": 50819,
   "timestampMs": null,
-  "confidence": 0.99843
+  "confidence": 1,
+  "_alinhado": 0.38
  },
  {
-  "text": " B9",
-  "startMs": 50140,
-  "endMs": 50340,
+  "text": "verificar",
+  "startMs": 50959,
+  "endMs": 51660,
   "timestampMs": null,
-  "confidence": 0.999865
+  "confidence": 1,
+  "_alinhado": 0.99
  },
  {
-  "text": " na",
-  "startMs": 50340,
-  "endMs": 50620,
+  "text": "se",
+  "startMs": 51940,
+  "endMs": 52000,
   "timestampMs": null,
-  "confidence": 0.997954
+  "confidence": 1,
+  "_alinhado": 0.86
  },
  {
-  "text": " forma",
-  "startMs": 50620,
-  "endMs": 50820,
+  "text": "a",
+  "startMs": 52040,
+  "endMs": 52060,
   "timestampMs": null,
-  "confidence": 0.852549
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " ativa,",
-  "startMs": 50820,
-  "endMs": 51460,
+  "text": "fórmula",
+  "startMs": 52181,
+  "endMs": 52501,
   "timestampMs": null,
-  "confidence": 0.995391
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " que",
-  "startMs": 51520,
-  "endMs": 52030,
+  "text": "traz",
+  "startMs": 52541,
+  "endMs": 52801,
   "timestampMs": null,
-  "confidence": 0.991083
+  "confidence": 1,
+  "_alinhado": 0.85
  },
  {
-  "text": " é",
-  "startMs": 52030,
-  "endMs": 52110,
+  "text": "a",
+  "startMs": 52961,
+  "endMs": 52981,
   "timestampMs": null,
-  "confidence": 0.999487
+  "confidence": 1,
+  "_alinhado": 0.99
  },
  {
-  "text": " a",
-  "startMs": 52110,
-  "endMs": 52140,
+  "text": "B12",
+  "startMs": 53042,
+  "endMs": 53562,
   "timestampMs": null,
-  "confidence": 0.999958
+  "confidence": 1,
+  "_alinhado": 0.92
  },
  {
-  "text": " que",
-  "startMs": 52140,
-  "endMs": 52570,
+  "text": "e",
+  "startMs": 53582,
+  "endMs": 53602,
   "timestampMs": null,
-  "confidence": 0.999981
+  "confidence": 1,
+  "_alinhado": 0.02
  },
  {
-  "text": " o",
-  "startMs": 52570,
-  "endMs": 52610,
+  "text": "a",
+  "startMs": 53622,
+  "endMs": 53642,
   "timestampMs": null,
-  "confidence": 0.999989
+  "confidence": 1,
+  "_alinhado": 0.98
  },
  {
-  "text": " corpo",
-  "startMs": 52610,
-  "endMs": 53170,
+  "text": "B9",
+  "startMs": 53702,
+  "endMs": 54143,
   "timestampMs": null,
-  "confidence": 0.999855
+  "confidence": 1,
+  "_alinhado": 0.78
  },
  {
-  "text": " consegue",
-  "startMs": 53170,
-  "endMs": 54090,
+  "text": "na",
+  "startMs": 54183,
+  "endMs": 54243,
   "timestampMs": null,
-  "confidence": 0.999638
+  "confidence": 1,
+  "_alinhado": 0.99
  },
  {
-  "text": " reconhecer",
-  "startMs": 54090,
-  "endMs": 55240,
+  "text": "forma",
+  "startMs": 54343,
+  "endMs": 54563,
   "timestampMs": null,
-  "confidence": 0.981764
+  "confidence": 1,
+  "_alinhado": 0.8
  },
  {
-  "text": " e",
-  "startMs": 55240,
-  "endMs": 55350,
+  "text": "ativa,",
+  "startMs": 54583,
+  "endMs": 55024,
   "timestampMs": null,
-  "confidence": 0.987321
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " absorver",
-  "startMs": 55350,
-  "endMs": 56290,
+  "text": "que",
+  "startMs": 55384,
+  "endMs": 55444,
   "timestampMs": null,
-  "confidence": 0.999847
+  "confidence": 1,
+  "_alinhado": 0.98
  },
  {
-  "text": " e",
-  "startMs": 56290,
-  "endMs": 56680,
+  "text": "é",
+  "startMs": 55484,
+  "endMs": 55504,
   "timestampMs": null,
-  "confidence": 0.586729
+  "confidence": 1,
+  "_alinhado": 0.0
  },
  {
-  "text": " ver",
-  "startMs": 56680,
-  "endMs": 56780,
+  "text": "a",
+  "startMs": 55504,
+  "endMs": 55524,
   "timestampMs": null,
-  "confidence": 0.918489
+  "confidence": 1,
+  "_alinhado": 0.96
  },
  {
-  "text": " se",
-  "startMs": 56780,
-  "endMs": 56980,
+  "text": "que",
+  "startMs": 55604,
+  "endMs": 55685,
   "timestampMs": null,
-  "confidence": 0.99988
+  "confidence": 1,
+  "_alinhado": 0.93
  },
  {
-  "text": " tem",
-  "startMs": 56980,
-  "endMs": 57290,
+  "text": "o",
+  "startMs": 55745,
+  "endMs": 55765,
   "timestampMs": null,
-  "confidence": 0.999914
+  "confidence": 1,
+  "_alinhado": 0.95
  },
  {
-  "text": " as",
-  "startMs": 57290,
-  "endMs": 57520,
+  "text": "corpo",
+  "startMs": 55825,
+  "endMs": 56065,
   "timestampMs": null,
-  "confidence": 0.99996
+  "confidence": 1,
+  "_alinhado": 0.98
  },
  {
-  "text": " oito",
-  "startMs": 57520,
-  "endMs": 57970,
+  "text": "consegue",
+  "startMs": 56105,
+  "endMs": 56626,
   "timestampMs": null,
-  "confidence": 0.614725
+  "confidence": 1,
+  "_alinhado": 0.68
  },
  {
-  "text": " vitaminas",
-  "startMs": 57970,
-  "endMs": 58840,
+  "text": "reconhecer",
+  "startMs": 56626,
+  "endMs": 57106,
   "timestampMs": null,
-  "confidence": 0.999889
+  "confidence": 1,
+  "_alinhado": 0.41
  },
  {
-  "text": " juntas.",
-  "startMs": 58840,
-  "endMs": 60180,
+  "text": "que",
+  "startMs": 58308,
+  "endMs": 58368,
   "timestampMs": null,
-  "confidence": 0.999912
+  "confidence": 1,
+  "_alinhado": 0.93
  },
  {
-  "text": " Porque",
-  "startMs": 60180,
-  "endMs": 60830,
+  "text": "é",
+  "startMs": 58408,
+  "endMs": 58428,
   "timestampMs": null,
-  "confidence": 0.999748
+  "confidence": 1,
+  "_alinhado": 0.0
  },
  {
-  "text": " quanto",
-  "startMs": 60830,
-  "endMs": 60940,
+  "text": "a",
+  "startMs": 58428,
+  "endMs": 58448,
   "timestampMs": null,
-  "confidence": 0.999754
+  "confidence": 1,
+  "_alinhado": 0.96
  },
  {
-  "text": " mais",
-  "startMs": 60940,
-  "endMs": 61330,
+  "text": "que",
+  "startMs": 58528,
+  "endMs": 58608,
   "timestampMs": null,
-  "confidence": 0.999928
+  "confidence": 1,
+  "_alinhado": 0.96
  },
  {
-  "text": " completa",
-  "startMs": 61330,
-  "endMs": 61690,
+  "text": "o",
+  "startMs": 58668,
+  "endMs": 58688,
   "timestampMs": null,
-  "confidence": 0.99716
+  "confidence": 1,
+  "_alinhado": 0.98
  },
  {
-  "text": " e",
-  "startMs": 61690,
-  "endMs": 61740,
+  "text": "corpo",
+  "startMs": 58748,
+  "endMs": 59048,
   "timestampMs": null,
-  "confidence": 0.999962
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " simples",
-  "startMs": 61740,
-  "endMs": 62190,
+  "text": "consegue",
+  "startMs": 59109,
+  "endMs": 59709,
   "timestampMs": null,
-  "confidence": 0.999813
+  "confidence": 1,
+  "_alinhado": 0.99
  },
  {
-  "text": " a",
-  "startMs": 62190,
-  "endMs": 62310,
+  "text": "reconhecer",
+  "startMs": 59809,
+  "endMs": 60610,
   "timestampMs": null,
-  "confidence": 0.998376
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " fórmula,",
-  "startMs": 62310,
-  "endMs": 62850,
+  "text": "e",
+  "startMs": 60650,
+  "endMs": 60670,
   "timestampMs": null,
-  "confidence": 0.999819
+  "confidence": 1,
+  "_alinhado": 0.99
  },
  {
-  "text": " mais",
-  "startMs": 62850,
-  "endMs": 62940,
+  "text": "absorver.",
+  "startMs": 60730,
+  "endMs": 61291,
   "timestampMs": null,
-  "confidence": 0.999975
+  "confidence": 1,
+  "_alinhado": 0.99
  },
  {
-  "text": " fácil",
-  "startMs": 62940,
-  "endMs": 63260,
+  "text": "E",
+  "startMs": 61812,
+  "endMs": 61832,
   "timestampMs": null,
-  "confidence": 0.999908
+  "confidence": 1,
+  "_alinhado": 0.98
  },
  {
-  "text": " fica",
-  "startMs": 63260,
-  "endMs": 63730,
+  "text": "vê",
+  "startMs": 61892,
+  "endMs": 61972,
   "timestampMs": null,
-  "confidence": 0.999847
+  "confidence": 1,
+  "_alinhado": 0.99
  },
  {
-  "text": " a",
-  "startMs": 63730,
-  "endMs": 63790,
+  "text": "se",
+  "startMs": 62072,
+  "endMs": 62152,
   "timestampMs": null,
-  "confidence": 0.998839
+  "confidence": 1,
+  "_alinhado": 0.74
  },
  {
-  "text": " sua",
-  "startMs": 63790,
-  "endMs": 63980,
+  "text": "tem",
+  "startMs": 62192,
+  "endMs": 62312,
   "timestampMs": null,
-  "confidence": 0.999989
+  "confidence": 1,
+  "_alinhado": 0.7
  },
  {
-  "text": " rotina.",
-  "startMs": 63980,
-  "endMs": 64620,
+  "text": "as",
+  "startMs": 62352,
+  "endMs": 62533,
   "timestampMs": null,
-  "confidence": 0.999817
+  "confidence": 1,
+  "_alinhado": 0.66
  },
  {
-  "text": " E",
-  "startMs": 64620,
-  "endMs": 64700,
+  "text": "oito",
+  "startMs": 62613,
+  "endMs": 62833,
   "timestampMs": null,
-  "confidence": 0.999989
+  "confidence": 1,
+  "_alinhado": 0.95
  },
  {
-  "text": " tudo",
-  "startMs": 64700,
-  "endMs": 65270,
+  "text": "vitaminas",
+  "startMs": 62853,
+  "endMs": 63353,
   "timestampMs": null,
-  "confidence": 0.999979
+  "confidence": 1,
+  "_alinhado": 0.98
  },
  {
-  "text": " isso",
-  "startMs": 65270,
-  "endMs": 65380,
+  "text": "juntas.",
+  "startMs": 63394,
+  "endMs": 63734,
   "timestampMs": null,
-  "confidence": 0.999996
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " eu",
-  "startMs": 65380,
-  "endMs": 65770,
+  "text": "Porque",
+  "startMs": 63754,
+  "endMs": 63934,
   "timestampMs": null,
-  "confidence": 0.999744
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " encontrei",
-  "startMs": 65770,
-  "endMs": 66300,
+  "text": "quanto",
+  "startMs": 64014,
+  "endMs": 64234,
   "timestampMs": null,
-  "confidence": 0.999903
+  "confidence": 1,
+  "_alinhado": 0.97
  },
  {
-  "text": " nesse",
-  "startMs": 66300,
-  "endMs": 66830,
+  "text": "mais",
+  "startMs": 64335,
+  "endMs": 64595,
   "timestampMs": null,
-  "confidence": 0.99958
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " suplemento",
-  "startMs": 66830,
-  "endMs": 67590,
+  "text": "completa",
+  "startMs": 64655,
+  "endMs": 65075,
   "timestampMs": null,
-  "confidence": 0.999989
+  "confidence": 1,
+  "_alinhado": 0.87
  },
  {
-  "text": " aqui,",
-  "startMs": 67590,
-  "endMs": 68100,
+  "text": "e",
+  "startMs": 65095,
+  "endMs": 65116,
   "timestampMs": null,
-  "confidence": 0.999992
+  "confidence": 1,
+  "_alinhado": 0.95
  },
  {
-  "text": " o",
-  "startMs": 68100,
-  "endMs": 68180,
+  "text": "simples",
+  "startMs": 65216,
+  "endMs": 65536,
   "timestampMs": null,
-  "confidence": 0.838729
+  "confidence": 1,
+  "_alinhado": 0.99
  },
  {
-  "text": " complexo",
-  "startMs": 68180,
-  "endMs": 68860,
+  "text": "a",
+  "startMs": 65596,
+  "endMs": 65616,
   "timestampMs": null,
-  "confidence": 0.849834
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " B",
-  "startMs": 68860,
-  "endMs": 68940,
+  "text": "fórmula,",
+  "startMs": 65696,
+  "endMs": 66037,
   "timestampMs": null,
-  "confidence": 0.999979
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " da",
-  "startMs": 68940,
-  "endMs": 69440,
+  "text": "mais",
+  "startMs": 66557,
+  "endMs": 66878,
   "timestampMs": null,
-  "confidence": 0.99915
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " Always",
-  "startMs": 69440,
-  "endMs": 69840,
+  "text": "fácil",
+  "startMs": 66978,
+  "endMs": 67278,
   "timestampMs": null,
-  "confidence": 0.72513
+  "confidence": 1,
+  "_alinhado": 0.72
  },
  {
-  "text": " Fit.",
-  "startMs": 69840,
-  "endMs": 70220,
+  "text": "fica",
+  "startMs": 67298,
+  "endMs": 67478,
   "timestampMs": null,
-  "confidence": 0.945946
+  "confidence": 1,
+  "_alinhado": 0.96
  },
  {
-  "text": " Olha",
-  "startMs": 70220,
-  "endMs": 70500,
+  "text": "a",
+  "startMs": 67518,
+  "endMs": 67538,
   "timestampMs": null,
-  "confidence": 0.999891
+  "confidence": 1,
+  "_alinhado": 0.34
  },
  {
-  "text": " só,",
-  "startMs": 70500,
-  "endMs": 70880,
+  "text": "sua",
+  "startMs": 67558,
+  "endMs": 67678,
   "timestampMs": null,
-  "confidence": 0.999996
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " ele",
-  "startMs": 70880,
-  "endMs": 71060,
+  "text": "rotina.",
+  "startMs": 67739,
+  "endMs": 68159,
   "timestampMs": null,
-  "confidence": 0.99996
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " traz",
-  "startMs": 71060,
-  "endMs": 71360,
+  "text": "E",
+  "startMs": 68600,
+  "endMs": 68620,
   "timestampMs": null,
-  "confidence": 0.999653
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " as",
-  "startMs": 71360,
-  "endMs": 71480,
+  "text": "tudo",
+  "startMs": 68720,
+  "endMs": 69000,
   "timestampMs": null,
-  "confidence": 0.923224
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " vitaminas",
-  "startMs": 71480,
-  "endMs": 72110,
+  "text": "isso",
+  "startMs": 69140,
+  "endMs": 69421,
   "timestampMs": null,
-  "confidence": 0.999773
+  "confidence": 1,
+  "_alinhado": 0.94
  },
  {
-  "text": " B1",
-  "startMs": 72110,
-  "endMs": 72440,
+  "text": "eu",
+  "startMs": 69521,
+  "endMs": 69601,
   "timestampMs": null,
-  "confidence": 0.999914
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " até",
-  "startMs": 72440,
-  "endMs": 72740,
+  "text": "encontrei",
+  "startMs": 69621,
+  "endMs": 70041,
   "timestampMs": null,
-  "confidence": 0.999851
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " a",
-  "startMs": 72740,
-  "endMs": 72760,
+  "text": "nesse",
+  "startMs": 70221,
+  "endMs": 70782,
   "timestampMs": null,
-  "confidence": 0.997387
+  "confidence": 1,
+  "_alinhado": 0.96
  },
  {
-  "text": " B12",
-  "startMs": 72760,
-  "endMs": 73220,
+  "text": "suplemento",
+  "startMs": 70862,
+  "endMs": 71363,
   "timestampMs": null,
-  "confidence": 0.999939
+  "confidence": 1,
+  "_alinhado": 0.99
  },
  {
-  "text": " e",
-  "startMs": 73220,
-  "endMs": 73290,
+  "text": "aqui,",
+  "startMs": 71403,
+  "endMs": 71543,
   "timestampMs": null,
-  "confidence": 0.999962
+  "confidence": 1,
+  "_alinhado": 0.61
  },
  {
-  "text": " todas",
-  "startMs": 73290,
-  "endMs": 73320,
+  "text": "o",
+  "startMs": 71943,
+  "endMs": 71963,
   "timestampMs": null,
-  "confidence": 0.999956
+  "confidence": 1,
+  "_alinhado": 0.99
  },
  {
-  "text": " juntas.",
-  "startMs": 73320,
-  "endMs": 74340,
+  "text": "Complexo",
+  "startMs": 72044,
+  "endMs": 72684,
   "timestampMs": null,
-  "confidence": 0.999975
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " Só",
-  "startMs": 74340,
-  "endMs": 74490,
+  "text": "B",
+  "startMs": 72764,
+  "endMs": 72784,
   "timestampMs": null,
-  "confidence": 0.974989
+  "confidence": 1,
+  "_alinhado": 0.99
  },
  {
-  "text": " não",
-  "startMs": 74490,
-  "endMs": 74700,
+  "text": "da",
+  "startMs": 72985,
+  "endMs": 73065,
   "timestampMs": null,
-  "confidence": 0.999992
+  "confidence": 1,
+  "_alinhado": 0.9
  },
  {
-  "text": " comete",
-  "startMs": 74700,
-  "endMs": 75000,
+  "text": "Always",
+  "startMs": 73205,
+  "endMs": 73485,
   "timestampMs": null,
-  "confidence": 0.99674
+  "confidence": 1,
+  "_alinhado": 0.34
  },
  {
-  "text": " o",
-  "startMs": 75000,
-  "endMs": 75050,
+  "text": "Fit.",
+  "startMs": 73505,
+  "endMs": 73726,
   "timestampMs": null,
-  "confidence": 0.999992
+  "confidence": 1,
+  "_alinhado": 0.75
  },
  {
-  "text": " mesmo",
-  "startMs": 75050,
-  "endMs": 75460,
+  "text": "Olha",
+  "startMs": 74166,
+  "endMs": 74326,
   "timestampMs": null,
-  "confidence": 0.999912
+  "confidence": 1,
+  "_alinhado": 0.97
  },
  {
-  "text": " erro",
-  "startMs": 75460,
-  "endMs": 75520,
+  "text": "só,",
+  "startMs": 74426,
+  "endMs": 74526,
   "timestampMs": null,
-  "confidence": 0.999775
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " que",
-  "startMs": 75520,
-  "endMs": 75670,
+  "text": "ele",
+  "startMs": 74647,
+  "endMs": 74767,
   "timestampMs": null,
-  "confidence": 0.999998
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " eu",
-  "startMs": 75670,
-  "endMs": 75780,
+  "text": "traz",
+  "startMs": 74787,
+  "endMs": 74987,
   "timestampMs": null,
-  "confidence": 0.999992
+  "confidence": 1,
+  "_alinhado": 0.99
  },
  {
-  "text": " cometi,",
-  "startMs": 75780,
-  "endMs": 76170,
+  "text": "as",
+  "startMs": 74987,
+  "endMs": 75047,
   "timestampMs": null,
-  "confidence": 0.999388
+  "confidence": 1,
+  "_alinhado": 0.05
  },
  {
-  "text": " hein?",
-  "startMs": 76170,
-  "endMs": 76620,
+  "text": "vitaminas",
+  "startMs": 75067,
+  "endMs": 75548,
   "timestampMs": null,
-  "confidence": 0.991499
+  "confidence": 1,
+  "_alinhado": 0.92
  },
  {
-  "text": " Eu",
-  "startMs": 76680,
-  "endMs": 76750,
+  "text": "B1",
+  "startMs": 75608,
+  "endMs": 75968,
   "timestampMs": null,
-  "confidence": 0.974611
+  "confidence": 1,
+  "_alinhado": 0.64
  },
  {
-  "text": " comprei",
-  "startMs": 76750,
-  "endMs": 77270,
+  "text": "até",
+  "startMs": 76128,
+  "endMs": 76288,
   "timestampMs": null,
-  "confidence": 0.999077
+  "confidence": 1,
+  "_alinhado": 0.99
  },
  {
-  "text": " e",
-  "startMs": 77270,
-  "endMs": 77290,
+  "text": "a",
+  "startMs": 76349,
+  "endMs": 76369,
   "timestampMs": null,
-  "confidence": 0.84985
+  "confidence": 1,
+  "_alinhado": 0.99
  },
  {
-  "text": " paguei",
-  "startMs": 77290,
-  "endMs": 77780,
+  "text": "B12",
+  "startMs": 76429,
+  "endMs": 76849,
   "timestampMs": null,
-  "confidence": 0.998367
+  "confidence": 1,
+  "_alinhado": 0.87
  },
  {
-  "text": " preço",
-  "startMs": 77780,
-  "endMs": 78100,
+  "text": "e",
+  "startMs": 76949,
+  "endMs": 76969,
   "timestampMs": null,
-  "confidence": 0.995674
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " cheio",
-  "startMs": 78100,
-  "endMs": 78490,
+  "text": "todas",
+  "startMs": 77089,
+  "endMs": 77410,
   "timestampMs": null,
-  "confidence": 0.999163
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " e",
-  "startMs": 78490,
-  "endMs": 78500,
+  "text": "juntas.",
+  "startMs": 77450,
+  "endMs": 77870,
   "timestampMs": null,
-  "confidence": 0.788053
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " ele",
-  "startMs": 78500,
-  "endMs": 78950,
+  "text": "Só",
+  "startMs": 78191,
+  "endMs": 78271,
   "timestampMs": null,
-  "confidence": 0.999884
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " acabou",
-  "startMs": 78950,
-  "endMs": 79160,
+  "text": "não",
+  "startMs": 78351,
+  "endMs": 78471,
   "timestampMs": null,
-  "confidence": 0.999958
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " de",
-  "startMs": 79160,
-  "endMs": 79240,
+  "text": "comete",
+  "startMs": 78531,
+  "endMs": 78891,
   "timestampMs": null,
-  "confidence": 0.999996
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " entrar",
-  "startMs": 79240,
-  "endMs": 79620,
+  "text": "o",
+  "startMs": 78912,
+  "endMs": 78932,
   "timestampMs": null,
-  "confidence": 0.99995
+  "confidence": 1,
+  "_alinhado": 0.98
  },
  {
-  "text": " em",
-  "startMs": 79620,
-  "endMs": 80120,
+  "text": "mesmo",
+  "startMs": 78972,
+  "endMs": 79192,
   "timestampMs": null,
-  "confidence": 0.999956
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " promoção",
-  "startMs": 80120,
-  "endMs": 80460,
+  "text": "erro",
+  "startMs": 79232,
+  "endMs": 79352,
   "timestampMs": null,
-  "confidence": 0.999941
+  "confidence": 1,
+  "_alinhado": 0.93
  },
  {
-  "text": " aqui",
-  "startMs": 80460,
-  "endMs": 80730,
+  "text": "que",
+  "startMs": 79352,
+  "endMs": 79412,
   "timestampMs": null,
-  "confidence": 0.999121
+  "confidence": 1,
+  "_alinhado": 0.97
  },
  {
-  "text": " no",
-  "startMs": 80730,
-  "endMs": 80860,
+  "text": "eu",
+  "startMs": 79432,
+  "endMs": 79472,
   "timestampMs": null,
-  "confidence": 0.999926
+  "confidence": 1,
+  "_alinhado": 0.77
  },
  {
-  "text": " link",
-  "startMs": 80860,
-  "endMs": 81130,
+  "text": "cometi,",
+  "startMs": 79492,
+  "endMs": 79893,
   "timestampMs": null,
-  "confidence": 0.999983
+  "confidence": 1,
+  "_alinhado": 0.99
  },
  {
-  "text": " abaixo.",
-  "startMs": 81130,
-  "endMs": 81900,
+  "text": "hein?",
+  "startMs": 79953,
+  "endMs": 80113,
   "timestampMs": null,
-  "confidence": 0.999668
+  "confidence": 1,
+  "_alinhado": 0.24
  },
  {
-  "text": " Mas",
-  "startMs": 81900,
-  "endMs": 82220,
+  "text": "Eu",
+  "startMs": 80433,
+  "endMs": 80513,
   "timestampMs": null,
-  "confidence": 0.999924
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " é",
-  "startMs": 82220,
-  "endMs": 82560,
+  "text": "comprei",
+  "startMs": 80593,
+  "endMs": 81074,
   "timestampMs": null,
-  "confidence": 0.999968
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " uma",
-  "startMs": 82560,
-  "endMs": 83040,
+  "text": "e",
+  "startMs": 81114,
+  "endMs": 81134,
   "timestampMs": null,
-  "confidence": 0.999987
+  "confidence": 1,
+  "_alinhado": 0.01
  },
  {
-  "text": " promoção",
-  "startMs": 83040,
-  "endMs": 83810,
+  "text": "paguei",
+  "startMs": 81154,
+  "endMs": 81454,
   "timestampMs": null,
-  "confidence": 0.999969
+  "confidence": 1,
+  "_alinhado": 0.95
  },
  {
-  "text": " relâmpago.",
-  "startMs": 83810,
-  "endMs": 85240,
+  "text": "preço",
+  "startMs": 81535,
+  "endMs": 81815,
   "timestampMs": null,
-  "confidence": 0.999626
+  "confidence": 1,
+  "_alinhado": 0.8
  },
  {
-  "text": " O",
-  "startMs": 85240,
-  "endMs": 85330,
+  "text": "cheio",
+  "startMs": 81935,
+  "endMs": 82255,
   "timestampMs": null,
-  "confidence": 0.999928
+  "confidence": 1,
+  "_alinhado": 0.94
  },
  {
-  "text": " estoque",
-  "startMs": 85330,
-  "endMs": 85940,
+  "text": "e",
+  "startMs": 82255,
+  "endMs": 82275,
   "timestampMs": null,
-  "confidence": 0.997067
+  "confidence": 1,
+  "_alinhado": 0.66
  },
  {
-  "text": " voa",
-  "startMs": 85940,
-  "endMs": 86370,
+  "text": "ele",
+  "startMs": 82295,
+  "endMs": 82436,
   "timestampMs": null,
-  "confidence": 0.999895
+  "confidence": 1,
+  "_alinhado": 0.94
  },
  {
-  "text": " todo",
-  "startMs": 86370,
-  "endMs": 86550,
+  "text": "acabou",
+  "startMs": 82476,
+  "endMs": 83116,
   "timestampMs": null,
-  "confidence": 0.999828
+  "confidence": 1,
+  "_alinhado": 0.94
  },
  {
-  "text": " dia,",
-  "startMs": 86550,
-  "endMs": 86940,
+  "text": "de",
+  "startMs": 83176,
+  "endMs": 83257,
   "timestampMs": null,
-  "confidence": 0.999945
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " pode",
-  "startMs": 86940,
-  "endMs": 87570,
+  "text": "entrar",
+  "startMs": 83317,
+  "endMs": 83557,
   "timestampMs": null,
-  "confidence": 0.999821
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " acabar",
-  "startMs": 87570,
-  "endMs": 87860,
+  "text": "em",
+  "startMs": 83577,
+  "endMs": 83637,
   "timestampMs": null,
-  "confidence": 0.999977
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " a",
-  "startMs": 87860,
-  "endMs": 87950,
+  "text": "promoção",
+  "startMs": 83697,
+  "endMs": 84258,
   "timestampMs": null,
-  "confidence": 0.999977
+  "confidence": 1,
+  "_alinhado": 0.87
  },
  {
-  "text": " qualquer",
-  "startMs": 87950,
-  "endMs": 88270,
+  "text": "aqui",
+  "startMs": 84338,
+  "endMs": 84518,
   "timestampMs": null,
-  "confidence": 0.999939
+  "confidence": 1,
+  "_alinhado": 0.99
  },
  {
-  "text": " momento.",
-  "startMs": 88270,
-  "endMs": 89640,
+  "text": "no",
+  "startMs": 84558,
+  "endMs": 84638,
   "timestampMs": null,
-  "confidence": 0.999987
+  "confidence": 1,
+  "_alinhado": 0.98
  },
  {
-  "text": " Então,",
-  "startMs": 89640,
-  "endMs": 90200,
+  "text": "link",
+  "startMs": 84698,
+  "endMs": 84878,
   "timestampMs": null,
-  "confidence": 0.999964
+  "confidence": 1,
+  "_alinhado": 0.66
  },
  {
-  "text": " se",
-  "startMs": 90200,
-  "endMs": 90250,
+  "text": "abaixo.",
+  "startMs": 84918,
+  "endMs": 85439,
   "timestampMs": null,
-  "confidence": 0.99999
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " o",
-  "startMs": 90250,
-  "endMs": 90300,
+  "text": "Mas",
+  "startMs": 86781,
+  "endMs": 87061,
   "timestampMs": null,
-  "confidence": 1
+  "confidence": 1,
+  "_alinhado": 0.99
  },
  {
-  "text": " carrinho",
-  "startMs": 90300,
-  "endMs": 90780,
+  "text": "é",
+  "startMs": 87121,
+  "endMs": 87141,
   "timestampMs": null,
-  "confidence": 0.991076
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " laranja",
-  "startMs": 90780,
-  "endMs": 91090,
+  "text": "uma",
+  "startMs": 87221,
+  "endMs": 87321,
   "timestampMs": null,
-  "confidence": 0.996711
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " estiver",
-  "startMs": 91090,
-  "endMs": 91480,
+  "text": "promoção",
+  "startMs": 87381,
+  "endMs": 87822,
   "timestampMs": null,
-  "confidence": 0.979441
+  "confidence": 1,
+  "_alinhado": 0.87
  },
  {
-  "text": " aparecendo",
-  "startMs": 91480,
-  "endMs": 92050,
+  "text": "relâmpago.",
+  "startMs": 87942,
+  "endMs": 88783,
   "timestampMs": null,
-  "confidence": 0.999548
+  "confidence": 1,
+  "_alinhado": 0.98
  },
  {
-  "text": " aqui",
-  "startMs": 92050,
-  "endMs": 92280,
+  "text": "O",
+  "startMs": 89063,
+  "endMs": 89083,
   "timestampMs": null,
-  "confidence": 0.999979
+  "confidence": 1,
+  "_alinhado": 0.94
  },
  {
-  "text": " embaixo",
-  "startMs": 92280,
-  "endMs": 92640,
+  "text": "estoque",
+  "startMs": 89123,
+  "endMs": 89584,
   "timestampMs": null,
-  "confidence": 0.999983
+  "confidence": 1,
+  "_alinhado": 0.83
  },
  {
-  "text": " pra",
-  "startMs": 92640,
-  "endMs": 92850,
+  "text": "voa",
+  "startMs": 89724,
+  "endMs": 90105,
   "timestampMs": null,
-  "confidence": 0.743077
+  "confidence": 1,
+  "_alinhado": 0.94
  },
  {
-  "text": " você,",
-  "startMs": 92850,
-  "endMs": 93320,
+  "text": "todo",
+  "startMs": 90225,
+  "endMs": 90505,
   "timestampMs": null,
-  "confidence": 0.999971
+  "confidence": 1,
+  "_alinhado": 0.92
  },
  {
-  "text": " ó,",
-  "startMs": 93320,
-  "endMs": 93540,
+  "text": "dia,",
+  "startMs": 90545,
+  "endMs": 90845,
   "timestampMs": null,
-  "confidence": 0.71474
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " significa",
-  "startMs": 93540,
-  "endMs": 94280,
+  "text": "pode",
+  "startMs": 91246,
+  "endMs": 91566,
   "timestampMs": null,
-  "confidence": 0.999174
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " que",
-  "startMs": 94280,
-  "endMs": 94680,
+  "text": "acabar",
+  "startMs": 91606,
+  "endMs": 92007,
   "timestampMs": null,
-  "confidence": 1
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " ainda",
-  "startMs": 94680,
-  "endMs": 94980,
+  "text": "a",
+  "startMs": 92047,
+  "endMs": 92067,
   "timestampMs": null,
-  "confidence": 0.999994
+  "confidence": 1,
+  "_alinhado": 0.99
  },
  {
-  "text": " tem",
-  "startMs": 94980,
-  "endMs": 95190,
+  "text": "qualquer",
+  "startMs": 92127,
+  "endMs": 92587,
   "timestampMs": null,
-  "confidence": 0.998464
+  "confidence": 1,
+  "_alinhado": 0.98
  },
  {
-  "text": " alguns",
-  "startMs": 95190,
-  "endMs": 95750,
+  "text": "momento.",
+  "startMs": 92687,
+  "endMs": 93248,
   "timestampMs": null,
-  "confidence": 0.999704
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " em",
-  "startMs": 95750,
-  "endMs": 95880,
+  "text": "Então,",
+  "startMs": 93769,
+  "endMs": 94169,
   "timestampMs": null,
-  "confidence": 0.999727
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " estoque.",
-  "startMs": 95880,
-  "endMs": 96680,
+  "text": "se",
+  "startMs": 94389,
+  "endMs": 94470,
   "timestampMs": null,
-  "confidence": 0.998308
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " Você",
-  "startMs": 96680,
-  "endMs": 96940,
+  "text": "o",
+  "startMs": 94510,
+  "endMs": 94530,
   "timestampMs": null,
-  "confidence": 0.972155
+  "confidence": 1,
+  "_alinhado": 1.0
  },
  {
-  "text": " deu",
-  "startMs": 96940,
-  "endMs": 97320,
+  "text": "carrinho",
+  "startMs": 94570,
+  "endMs": 94910,
   "timestampMs": null,
-  "confidence": 0.999916
+  "confidence": 1,
+  "_alinhado": 0.96
  },
  {
-  "text": " sorte,",
-  "startMs": 97320,
-  "endMs": 97450,
+  "text": "laranja",
+  "startMs": 94930,
+  "endMs": 95210,
   "timestampMs": null,
-  "confidence": 0.999962
+  "confidence": 1,
+  "_alinhado": 0.62
  },
  {
-  "text": " viu?",
-  "startMs": 97450,
-  "endMs": 97780,
+  "text": "estiver",
+  "startMs": 95210,
+  "endMs": 95451,
   "timestampMs": null,
-  "confidence": 0.999971
+  "confidence": 1,
+  "_alinhado": 0.84
  },
  {
-  "text": " Clique",
-  "startMs": 97780,
-  "endMs": 98440,
+  "text": "aparecendo",
+  "startMs": 95471,
+  "endMs": 95871,
   "timestampMs": null,
-  "confidence": 0.987468
+  "confidence": 1,
+  "_alinhado": 0.66
  },
  {
-  "text": " já",
-  "startMs": 98440,
-  "endMs": 98580,
+  "text": "aqui",
+  "startMs": 95871,
+  "endMs": 95991,
   "timestampMs": null,
-  "confidence": 0.999844
+  "confidence": 1,
+  "_alinhado": 0.9
  },
  {
-  "text": " e",
-  "startMs": 98580,
-  "endMs": 98930,
+  "text": "embaixo",
+  "startMs": 95991,
+  "endMs": 96312,
   "timestampMs": null,
-  "confidence": 0.999918
+  "confidence": 1,
+  "_alinhado": 0.71
  },
  {
-  "text": " aproveite.",
-  "startMs": 98930,
-  "endMs": 99760,
+  "text": "pra",
+  "startMs": 96332,
+  "endMs": 96472,
   "timestampMs": null,
-  "confidence": 0.999763
+  "confidence": 1,
+  "_alinhado": 0.88
+ },
+ {
+  "text": "você,",
+  "startMs": 96532,
+  "endMs": 96832,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 0.99
+ },
+ {
+  "text": "ó,",
+  "startMs": 96992,
+  "endMs": 97013,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 0.62
+ },
+ {
+  "text": "significa",
+  "startMs": 97573,
+  "endMs": 98514,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 0.99
+ },
+ {
+  "text": "que",
+  "startMs": 98714,
+  "endMs": 98795,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 0.92
+ },
+ {
+  "text": "ainda",
+  "startMs": 98815,
+  "endMs": 99015,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 0.98
+ },
+ {
+  "text": "tem",
+  "startMs": 99095,
+  "endMs": 99235,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 0.75
+ },
+ {
+  "text": "alguns",
+  "startMs": 99335,
+  "endMs": 99656,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 0.99
+ },
+ {
+  "text": "em",
+  "startMs": 99696,
+  "endMs": 99756,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 0.25
+ },
+ {
+  "text": "estoque.",
+  "startMs": 99776,
+  "endMs": 100256,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 0.83
+ },
+ {
+  "text": "Você",
+  "startMs": 100336,
+  "endMs": 100537,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 1.0
+ },
+ {
+  "text": "deu",
+  "startMs": 100597,
+  "endMs": 100717,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 0.98
+ },
+ {
+  "text": "sorte,",
+  "startMs": 100777,
+  "endMs": 101117,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 0.99
+ },
+ {
+  "text": "viu?",
+  "startMs": 101157,
+  "endMs": 101318,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 0.81
+ },
+ {
+  "text": "Clique",
+  "startMs": 101698,
+  "endMs": 101998,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 0.93
+ },
+ {
+  "text": "já",
+  "startMs": 102078,
+  "endMs": 102199,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 1.0
+ },
+ {
+  "text": "e",
+  "startMs": 102619,
+  "endMs": 102639,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 0.99
+ },
+ {
+  "text": "aproveite.",
+  "startMs": 102719,
+  "endMs": 103320,
+  "timestampMs": null,
+  "confidence": 1,
+  "_alinhado": 0.99
  }
 ]

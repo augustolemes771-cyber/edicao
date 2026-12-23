@@ -1,0 +1,65 @@
+{
+ "_roteiro": "Lívia: 16/12 AD 06 - Complexo B Always Fit (NÃO mostra o produto: B-roll em tela dividida em cima, para onde ela aponta, na 1ª menção e no CTA até o fim). 2 personagens como a ref ssstik.io_1795281074632: 2 arquivos -> scripts/duplas-lado.py entrada/lote2312c/li-1612-01-duplas.json (recorte 1.0, sem espelho, saiEntra pela direita, mascaraR); gancho 0-27.00 s. Seta do CTA até o fim; sem headline (a ficha não pede); sem música.",
+ "_copy": "Eu acordo cansada mesmo dormindo 8 horas. Vitamina B12. Eu tô sem energia, sem ânimo pra nada. Vitamina B3. Meu cabelo e minha unha são tão fracos, quebrando por qualquer coisinha. Vitamina B7. Minha imunidade tá lá embaixo, qualquer ventinho eu já fico mal. Vitamina B6. O problema é que, pra cuidar de tudo isso (cansaço, cabelo, unha, falta de ânimo), eu ia ter que comprar cada vitamina separada. Sai caríssimo, e eu ia virar um porta-comprimidos ambulante, tomando cápsula o dia inteiro. E foi justamente por isso que eu pesquisei e descobri que existe um suplemento com o Complexo B completo, tudo numa cápsula só. Mas antes de comprar o seu, você precisa verificar se a fórmula traz a B12 e a B9 na forma ativa, que é a forma que o corpo consegue reconhecer e absorver. E vê se tem as 8 vitaminas juntas, porque quanto mais completa e simples a fórmula, mais fácil fica a sua rotina. E tudo isso eu encontrei nesse suplemento aqui. O Complexo B da Always Fit. Olha só, ele traz as vitaminas B1 até a B12 e todas juntas. Só não cometa o erro que eu cometi. Eu comprei e paguei o preço cheio, e ele acabou de entrar em promoção aqui no link abaixo. Mas é uma promoção relâmpago e o estoque voa todo dia, pode acabar a qualquer momento. Então, se o carrinho link ainda estiver aparecendo aqui embaixo pra você, deu sorte, viu? Significa que ainda restam algumas unidades. Mas elas não duram muito. Clica e garante o seu, começa a cuidar de você, porque você merece.",
+ "_avisos": [
+  "SEÇÃO: 'AD 06 - Complexo B - Always Fit' do bloco com ref ssstik.io_1795281074632 em rot/li.md; é a única seção Always Fit com esse gancho.",
+  "orig.mov = gravação de quem responde + corpo; perguntas = orig-q.mov (16 12 06.02 sem a tomada errada 'qualquer ventinho mal,' 21,80-23,23 s).",
+  "Transcrição = texto do que ela FALA, tempos por alinhamento forçado MMS_FA no bruto novo.",
+  "AVISAR O USUÁRIO: par 1, quem responde em câmera lenta 5.58x (passa de 1,85x): a criadora não gravou a espera (0.67 s gravados para 3.55 s de fala da outra)",
+  "AVISAR O USUÁRIO: par 2, quem responde em câmera lenta 2.17x (passa de 1,85x): a criadora não gravou a espera (1.58 s gravados para 3.36 s de fala da outra)"
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "Roupas dos personagens diferentes",
+   "temos": "as duas personagens de camiseta branca; só os óculos mudam (quem responde usa, quem pergunta não)",
+   "fez": "montado como gravado",
+   "pergunta": "As duas estão com camiseta branca, só os óculos mudam. [aceitar assim] [pedir regravação do gancho]",
+   "bloqueia": false
+  },
+  {
+   "tipo": "desvio-ref",
+   "pediu": "Joga o comprimido no copo de vidro em cada resposta, igual à ref",
+   "temos": "gravação sem copo e sem comprimido: ela só fala o nome da vitamina olhando para quem pergunta",
+   "fez": "montado como gravado, sem inventar o copo",
+   "pergunta": "Ela não gravou o copo nem o comprimido. [aceitar assim] [pedir regravação do gancho]",
+   "bloqueia": false
+  }
+ ],
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "split": [],
+ "fotos": [],
+ "fundo": [],
+ "sons": [],
+ "produto": [
+  {
+   "de": 70.19,
+   "ate": 77.92,
+   "img": "public/projetos/li-1612-01/complexo-b-alwaysfit.jpg",
+   "modo": "topo"
+  },
+  {
+   "de": 93.74,
+   "ate": 999,
+   "img": "public/projetos/li-1612-01/complexo-b-alwaysfit.jpg",
+   "modo": "topo"
+  }
+ ],
+ "semRegravacao": true,
+ "cortar": [
+  [
+   55.36,
+   58.26
+  ]
+ ],
+ "manter": [
+  [
+   0,
+   27.0
+  ]
+ ]
+}
