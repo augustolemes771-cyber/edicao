@@ -110,6 +110,9 @@ import {vendaLiquidificador} from './venda-liquidificador/edit';
 import {vendaGrill} from './venda-grill/edit';
 import {vendaMicroondas} from './venda-microondas/edit';
 import {edicaoSimples23120809} from './edicao-simples-2312-0809/edit';
+import {vocePix} from './voce-pix/edit';
+import {voceTartaruga} from './voce-tartaruga/edit';
+import {voceFogo} from './voce-fogo/edit';
 
 export const projetos: Record<string, Edit> = {
 	'festa-2112-0122': festa21120122,
@@ -223,4 +226,7 @@ export const projetos: Record<string, Edit> = {
 	'venda-grill': vendaGrill,
 	'venda-microondas': vendaMicroondas,
 	'edicao-simples-2312-0809': edicaoSimples23120809,
+	'voce-pix': vocePix,
+	'voce-tartaruga': voceTartaruga,
+	'voce-fogo': voceFogo,
 };
