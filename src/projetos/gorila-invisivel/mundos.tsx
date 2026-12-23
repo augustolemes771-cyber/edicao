@@ -131,7 +131,7 @@ const Turma: React.FC<{s: number; sc: number; T: D; todos?: number}> = ({s, sc, 
 			const cor = todos || viu || k < 0.5 ? '#ece6ff' : '#40305f';
 			return <group key={n} position={[x, y, z]}><Pessoa pos={[0, 0, 0]} rot={-x * 0.04} s={s} i={n} jaleco oculos={n % 4 === 0} camisa={cor} brilho={todos || (viu && k > 0.5) ? 0.22 : 0.1} short="#241844" /><Icone pos={[0, 2.18, 0.05]} aberto={viu || todos > 0} tam={0.21 * (todos ? eo((todos * 2 - n * 0.045) / 0.3) : k)} /></group>;
 		})}
-		{[0, 1, 2, 3].map((f) => <group key={f} position={[0, f * 0.42 - 0.21, 1.7 - f * 1.15]}><mesh material={mat('#21143f', 0.16)}><boxGeometry args={[7.6, 0.42, 1.15]} /></mesh><mesh position={[0, 0.19, 0.58]} material={luzMat(todos ? LIMA : ULTRA, 0.9)}><boxGeometry args={[7.6, 0.03, 0.02]} /></mesh></group>)}
+		{[0, 1, 2, 3].map((f) => <group key={f} position={[0, f * 0.42 - 0.195, 1.7 - f * 1.15]}><mesh material={mat('#21143f', 0.16)}><boxGeometry args={[7.6, 0.42, 1.15]} /></mesh><mesh position={[0, 0.19, 0.58]} material={luzMat(todos ? LIMA : ULTRA, 0.9)}><boxGeometry args={[7.6, 0.03, 0.02]} /></mesh></group>)}
 	</>
 );
 const Corredor: React.FC<{s: number; sc: number; T: D; mostra: number}> = ({s, sc, T, mostra}) => {

@@ -98,12 +98,12 @@ const trechos = (T: D): Trecho3D[] => {
 
 // ---------------------------------------------------------------- textos neon
 const brilhoTxt = (c: string) => `0 0 10px ${c}, 0 0 30px ${c}, 0 0 70px ${c}, 0 6px 26px rgba(8,2,24,.95)`;
-const Neon: React.FC<{s: number; de: number; ate: number; topo?: number; tam: number; cor: string; children: React.ReactNode; cima?: string; baixo?: string}> = ({s, de, ate, topo = 225, tam, cor, children, cima, baixo}) => {
+const Neon: React.FC<{s: number; de: number; ate: number; topo?: number; tam: number; cor: string; children: React.ReactNode; cima?: string; baixo?: string; folga?: number}> = ({s, de, ate, topo = 225, tam, cor, children, cima, baixo, folga = 0}) => {
 	if (s < de || s > ate) return null;
 	const k = eo((s - de) / 0.26), sai = L((ate - s) / 0.14), sub: React.CSSProperties = {fontFamily: poppins, fontWeight: 800, fontSize: 48, letterSpacing: '0.1em', lineHeight: 1.3};
 	return (
 		<div style={{position: 'absolute', left: 50, right: 50, top: topo, textAlign: 'center', fontFamily: anton, fontSize: tam, lineHeight: 1.08, letterSpacing: '0.01em', color: '#fdfbff', opacity: k * sai, filter: k < 1 ? `blur(${(1 - k) * 14}px)` : undefined, transform: `scale(${1.22 - 0.22 * k + (s - de) * 0.01})`, textShadow: brilhoTxt(cor)}}>
-			{cima && <div style={sub}>{cima}</div>}
+			{cima && <div style={{...sub, marginBottom: folga}}>{cima}</div>}
 			{children}
 			{baixo && <div style={sub}>{baixo}</div>}
 		</div>
@@ -149,7 +149,7 @@ const Textos: React.FC<{s: number; T: D}> = ({s, T}) => {
 			<Neon s={s} de={T.mil + 1.6} ate={T.video - 0.1} tam={270} cor={ULTRA} baixo="DOIS PSICÓLOGOS">1999</Neon>
 			<Neon s={s} de={T.video} ate={T.contar - 0.15} tam={150} cor={ULTRA} cima="UM VÍDEO SIMPLES">PASSES DE BOLA</Neon>
 			<Placar s={s} T={T} />
-			<Neon s={s} de={T.cerca} ate={T.mas - 0.08} tam={230} cor={ROSA} cima="CERCA DE METADE">NÃO VIU</Neon>
+			<Neon s={s} de={T.cerca} ate={T.mas - 0.08} tam={215} folga={34} topo={205} cor={ROSA} cima="CERCA DE METADE">NÃO VIU</Neon>
 			<Capitulo s={s} de={T.mas + 0.12} n={2} nome="OS ESPECIALISTAS" cor={ROSA} dur={1.45} />
 			<Neon s={s} de={T.em + 0.1} ate={T.gor2 - 0.1} tam={270} cor={ULTRA} baixo="TOMOGRAFIAS DE PULMÃO">2013</Neon>
 			<Neon s={s} de={T.gor2} ate={T.q48 - 0.1} tam={150} cor={LILAS} cima="ESCONDERAM">UM GORILA AQUI</Neon>
@@ -229,7 +229,8 @@ export const gorilaInvisivel: React.FC<{cena: CenaPeca}> = ({cena}) => {
 					{i === 4 && <Hospital s={s} sc={replay(s, T)} T={T} mostra={Math.max(0.001, eo((s - T.umg + 0.05) / 0.4))} />}
 					{i === 5 && <Gancho s={s - T.fim} T={T} volta />}
 				</React.Fragment>
-				<Diretor s={s} trechos={tr} />
+				{/* na chamada a câmera também usa o relógio que termina em 0: o balanço de mão emenda com o primeiro quadro */}
+				{i === 5 ? <Diretor s={s - T.fim} trechos={[{...tr[5], de: T.cta - T.fim, dens: [[0, 0.016]], ks: tr[5].ks.map((c) => ({...c, t: c.t - T.fim}))}]} /> : <Diretor s={s} trechos={tr} />}
 			</ThreeCanvas>
 			<div style={{position: 'absolute', width: 1080, height: 1920, transform: `scale(${k})`, transformOrigin: '0 0'}}>
 				<div style={{position: 'absolute', inset: 0, background: 'radial-gradient(ellipse at 50% 46%, transparent 55%, rgba(8,2,24,.55) 100%), linear-gradient(rgba(8,2,24,.6), transparent 34%)'}} />
