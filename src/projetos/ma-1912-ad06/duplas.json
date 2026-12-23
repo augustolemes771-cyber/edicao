@@ -45,7 +45,7 @@
     12.03,
     13.91
    ],
-   "lento": 1.18
+   "lento": 1.95
   },
   {
    "q": [
@@ -64,7 +64,7 @@
     19.06,
     20.37
    ],
-   "lento": 1.78
+   "lento": 3.67
   },
   {
    "q": [
@@ -83,12 +83,15 @@
     25.15,
     26.68
    ],
-   "lento": 1.16
+   "lento": 2.91
   }
  ],
  "suave": true,
  "avisos": [
-  "AVISAR O USUÁRIO: par 1, quem responde em câmera lenta 5.50x (passa de 1,85x): a criadora não gravou a espera (1.06 s gravados para 5.65 s de fala da outra)"
+  "AVISAR O USUÁRIO: par 1, quem responde em câmera lenta 5.50x (passa de 1,85x): a criadora não gravou a espera (1.06 s gravados para 5.65 s de fala da outra)",
+  "AVISAR O USUÁRIO: par 2, quem responde em câmera lenta 1.95x (passa de 1,85x): a criadora não gravou a espera (2.25 s gravados para 4.33 s de fala da outra)",
+  "AVISAR O USUÁRIO: par 3, quem responde em câmera lenta 3.67x (passa de 1,85x): a criadora não gravou a espera (1.28 s gravados para 4.58 s de fala da outra)",
+  "AVISAR O USUÁRIO: par 4, quem responde em câmera lenta 2.91x (passa de 1,85x): a criadora não gravou a espera (1.55 s gravados para 4.41 s de fala da outra)"
  ],
  "congelado": [],
  "permitido": {}
