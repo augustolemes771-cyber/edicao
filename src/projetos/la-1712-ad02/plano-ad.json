@@ -1,0 +1,42 @@
+{
+ "_roteiro": "Larissa: 17/12 AD 02 - Magnésio Active 7 (Revita Beauty) (NÃO mostra o produto: B-roll em tela dividida em cima, na 1ª menção e no CTA até o fim, como o EDITOR pede). 2 personagens como a ref ssstik.io_1795281074632: 1 arquivo com os 2 lados -> scripts/duplas-lado.py entrada/lote2312b/la-1712-ad02-duplas.json (escala 1.0, sem espelho, quem pergunta fica ouvindo como na ref, mascaraR); gancho 0-39.5 s. Seta do CTA até o fim; sem headline (a ficha não pede); sem música.",
+ "_copy": "Eu chego no fim do dia com a bateria igual a de celular com 1%, sem disposição pra nada. Magnésio dimalato. Eu tô com o corpo pesado, a musculatura cansada, parece que eu carreguei o mundo nas costas. Magnésio citrato. Minha cabeça não desliga, eu vivo no modo automático, esgotada, sem paciência com ninguém. Magnésio bisglicinato. Eu tô sem ânimo, sem vontade de nada, e meu marido já acha que eu tô desanimada com a nossa vida. Magnésio treonato. O problema é que, pra conseguir todos esses tipos de magnésio, eu ia ter que comprar cada um separado. Sai caríssimo, e eu ia virar um porta-potes ambulante, tomando um monte de coisa o dia inteiro. E foi justamente por isso que eu pesquisei e descobri que existe um suplemento com 7 formas de magnésio, tudo num pote só, em cápsulas. Mas antes de comprar o seu, você precisa verificar se a fórmula traz diferentes formas de magnésio, como dimalato, bisglicinato, quelato e etc… O magnésio contribui para o metabolismo energético, para a redução do cansaço e da fadiga e para o funcionamento do sistema nervoso e dos músculos. E tudo isso eu encontrei nesse suplemento aqui. O Magnésio Active 7, da Revita Beauty. Olha só, ele traz 7 formas de magnésio juntas, em 60 cápsulas. Só não cometa o erro que eu cometi. Eu comprei e paguei o preço cheio, e ele acabou de entrar em promoção. Dá pra levar 1, 2 ou 3 potes, e quem leva mais de um já deixa a rotina garantida por meses. Mas é uma oferta relâmpago e pode acabar a qualquer momento. Então, se o link ainda estiver aparecendo aqui embaixo pra você, significa que ainda restam algumas unidades em estoque. Mas elas não duram muito. Então corre.",
+ "_avisos": [
+  "orig.mov = gravação da criadora. Transcrição por alinhamento forçado MMS_FA no original, levada ao bruto novo pelo mapa do duplas.json; texto = o que ela FALA.",
+  "AVISAR O USUÁRIO: par 1, quem responde em câmera lenta 3.42x (passa de 1,85x): a criadora não gravou a espera (2.20 s gravados para 7.40 s de fala da outra)",
+  "AVISAR O USUÁRIO: par 2, quem responde em câmera lenta 3.13x (passa de 1,85x): a criadora não gravou a espera (2.40 s gravados para 7.40 s de fala da outra)",
+  "AVISAR O USUÁRIO: par 3, quem responde em câmera lenta 2.38x (passa de 1,85x): a criadora não gravou a espera (3.10 s gravados para 7.30 s de fala da outra)"
+ ],
+ "_pendenciasUsuario": [],
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "split": [],
+ "fotos": [],
+ "fundo": [],
+ "sons": [],
+ "produto": [
+  {
+   "de": 80.7,
+   "ate": 92.55,
+   "img": "public/projetos/la-1712-ad02/magnesio-active7.jpg",
+   "modo": "topo"
+  },
+  {
+   "de": 109.98,
+   "ate": 999,
+   "img": "public/projetos/la-1712-ad02/magnesio-active7.jpg",
+   "modo": "topo"
+  }
+ ],
+ "semRegravacao": true,
+ "cortar": [],
+ "manter": [
+  [
+   0,
+   39.5
+  ]
+ ]
+}
