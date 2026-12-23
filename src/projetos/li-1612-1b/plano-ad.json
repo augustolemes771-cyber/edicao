@@ -8,7 +8,9 @@
   "Transcrição do bruto novo: fala real, tempos por alinhamento forçado MMS_FA nos dois originais, levados pelo mapa do duplas.json.",
   "A taça fica na frente de quem pergunta (mascara-taca.mp4 = RVM de quem responde + contorno fixo da taça).",
   "AVISAR O USUÁRIO: na 1ª pergunta, quem escuta está em câmera lenta interpolada 5,6x (só 0,7 s calada gravada antes da 1ª resposta); o preparo da fala está em velocidade normal.",
-  "manter do corpo = finais de palavra e /s/ que o corte de pausa comia (caríssimo, completo, juntas, meses, momento, significa, estoque, muito), medidos pela energia."
+  "manter do corpo = finais de palavra e /s/ que o corte de pausa comia (caríssimo, completo, juntas, meses, momento, significa, estoque, muito), medidos pela energia.",
+  "Portão 'congelado' topo-esq 0-3,3 s: não há quadro repetido (diferença média entre quadros 0,05-0,9 no rosto, quadros interpolados); é a espera de quem responde, quieta, em 5,6x (limite da regra 6x). Só há 0,7 s calada gravados antes da 1ª resposta.",
+  "Portão 'legenda-sincronia' 4,3-19,2 s: falso. O Whisper estica as palavras para dentro das pausas; as 4 respostas alinhadas em janelas separadas (confiança 0,98) dão os mesmos tempos da legenda e batem com a energia."
  ],
  "_pendenciasUsuario": [],
  "legenda": "meio",
@@ -22,13 +24,13 @@
   {
    "de": 63.85,
    "ate": 74.1,
-   "img": "public/projetos/li-1612-1b/revita-complexo-b.jpg",
+   "img": "public/projetos/li-1612-1b/revita-complexo-b-topo.jpg",
    "modo": "topo"
   },
   {
    "de": 93.3,
    "ate": 999,
-   "img": "public/projetos/li-1612-1b/revita-complexo-b.jpg",
+   "img": "public/projetos/li-1612-1b/revita-complexo-b-topo.jpg",
    "modo": "topo"
   }
  ],
