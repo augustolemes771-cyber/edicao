@@ -103,6 +103,7 @@ import {gorilaInvisivel} from './gorila-invisivel/edit';
 import {danca1518} from './danca-1518/edit';
 import {petrov1983} from './petrov-1983/edit';
 import {lagoNyos} from './lago-nyos/edit';
+import {mitoAranha} from './mito-aranha/edit';
 
 export const projetos: Record<string, Edit> = {
 	'festa-2112-0122': festa21120122,
@@ -209,4 +210,5 @@ export const projetos: Record<string, Edit> = {
 	'danca-1518': danca1518,
 	'petrov-1983': petrov1983,
 	'lago-nyos': lagoNyos,
+	'mito-aranha': mitoAranha,
 };
