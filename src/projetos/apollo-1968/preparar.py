@@ -1,0 +1,54 @@
+# Narração (scripts/narrar.py, +18%) -> aperta as pausas longas entre frases, acerta os tempos das palavras e gera video.mp4 + ambiente.wav.
+import json, subprocess, wave
+from pathlib import Path
+import numpy as np
+RAIZ = Path(__file__).resolve().parents[3]
+P = RAIZ / 'src/projetos/apollo-1968'; M = RAIZ / 'public/projetos/apollo-1968'
+SR = 48000
+def ff(*a): subprocess.run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', *map(str, a)], check=True)
+def grava(nome, sinal):
+    with wave.open(str(M/nome), 'wb') as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(sinal, -1, 1)*32767).astype(np.int16).tobytes())
+ff('-i', M/'narracao.mp3', '-ar', SR, '-ac', 1, M/'n.wav')
+with wave.open(str(M/'n.wav')) as w: x = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32)/32768
+pal = json.loads((P/'transcricao-original.json').read_text(encoding='utf-8'))
+CAP = {'Dezembro', 'Na', 'A', 'Até', 'Uma', 'Naquela', 'Anos', 'Segue'}
+saida = []; novo = []; pos = 0.0; fonte = 0.0
+for i, p in enumerate(pal):
+    novo.append({**p, 'startMs': round((p['startMs']/1000 - fonte + pos)*1000), 'endMs': round((p['endMs']/1000 - fonte + pos)*1000)})
+    if i + 1 == len(pal): break
+    a, b = p['endMs']/1000, pal[i+1]['startMs']/1000
+    alvo = 0.5 if pal[i+1]['text'].strip() in CAP and p['text'].strip()[-1] in '.?' else 0.36
+    if b - a > 0.45:
+        meio = a + min(0.28, alvo*0.6)          # guarda o fim da palavra
+        fim = b - (alvo - (meio - a))            # e a entrada da próxima
+        saida.append(x[int(fonte*SR):int(meio*SR)]); pos += meio - fonte; fonte = fim
+saida.append(x[int(fonte*SR):int((pal[-1]['endMs']/1000+0.35)*SR)])
+f = int(0.012*SR); partes = []
+for t in saida:
+    t = t.copy(); t[:f] *= np.linspace(0, 1, f); t[-f:] *= np.linspace(1, 0, f); partes.append(t)
+FIM = novo[-1]['endMs']/1000 + 0.35
+y = np.concatenate(partes); y = np.concatenate([y, np.zeros(max(0, int(FIM*SR)-len(y)), np.float32)])[:int(FIM*SR)]
+grava('n.wav', y)
+(P/'transcricao.json').write_text(json.dumps(novo, ensure_ascii=False, indent=1), encoding='utf-8')
+ff('-f', 'lavfi', '-i', f'color=c=0x05070f:s=1080x1920:r=30:d={FIM:.3f}', '-i', M/'n.wav', '-vf', 'noise=alls=2:allf=t', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '30', '-g', 15, '-bf', 0, '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '256k', '-shortest', M/'video.mp4')
+# ambiente sintetizado: ronco grave de nave, chiado de rádio (some atrás da Lua), bipes de telemetria, e um acorde de ar quando a Terra nasce. Sem melodia.
+ini = lambda palavra, n=0: [q for q in novo if q['text'].strip().startswith(palavra)][n]['startMs']/1000
+MUDO = ini('mudo'); VOLTA = ini('missão'); TERRA = ini('bola')
+rng = np.random.default_rng(1968); n = int(FIM*SR); tt = np.arange(n)/SR
+radio = np.interp(tt, [0, MUDO-0.3, MUDO, VOLTA-0.3, VOLTA+0.4, FIM], [1, 1, 0.04, 0.04, 1, 1])
+ch = rng.standard_normal(n); ch = (ch - np.convolve(ch, np.ones(12)/12, 'same'))*0.012*(0.6+0.4*np.sin(2*np.pi*0.37*tt))*radio
+bip = np.zeros(n); t = 1.3
+while t < FIM-0.4:
+    a = int(t*SR); m = int(0.09*SR); q = np.arange(m)/SR
+    bip[a:a+m] += np.sin(2*np.pi*2475*q)*np.minimum(1, q*300)*np.minimum(1, (0.09-q)*300)*0.035
+    t += rng.uniform(2.4, 4.6)
+bip *= radio
+zumbido = (np.sin(2*np.pi*55*tt)+0.6*np.sin(2*np.pi*82.6*tt)+0.35*np.sin(2*np.pi*110.4*tt))*0.09*(0.8+0.2*np.sin(2*np.pi*0.11*tt))
+ar = sum(np.sin(2*np.pi*f*tt + k) for k, f in enumerate((220, 277.2, 329.6, 440.5)))*0.018*np.interp(tt, [0, TERRA-0.2, TERRA+1.5, TERRA+9, TERRA+11, FIM], [0, 0, 1, 1, 0.25, 0.1])
+y2 = ch + bip + zumbido + ar
+f2 = int(0.4*SR); y2[:f2] *= np.linspace(0, 1, f2); y2[-f2:] *= np.linspace(1, 0, f2)
+grava('a.wav', y2)
+ff('-i', M/'a.wav', '-filter_complex', 'volume=8dB,alimiter=limit=0.9', '-ar', SR, '-ac', 2, M/'ambiente.wav')
+for k in 'an': (M/f'{k}.wav').unlink()
+print('duração', round(FIM, 2))
+for p in novo: print(f"{p['startMs']/1000:.2f} {p['text'].strip()}", end=' | ')
