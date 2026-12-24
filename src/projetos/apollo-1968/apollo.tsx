@@ -132,8 +132,8 @@ const Textos: React.FC<{s: number; T: D}> = ({s, T}) => {
 			<Txt s={s} de={T.vespera - 0.05} ate={T.final - 0.1} tam={230} cor={AMBAR} cima="NA VÉSPERA DE">NATAL</Txt>
 			<Txt s={s} de={T.final} ate={T.set - 0.1} tam={185} cor={CIANO} cima="NO FINAL">O QUE ELES<br />ACHARAM LÁ?</Txt>
 			<Capitulo s={s} de={T.set + 0.08} ate={T.apollo - 0.1} n={1} nome="A PARTIDA" cor={AMBAR} />
-			<Txt s={s} de={T.set + 0.08 > T.apollo - 0.1 ? T.set : T.apollo - 0.05} ate={T.deixa - 0.06} tam={270} cor={AMBAR} cima="DEZEMBRO DE 1968">APOLLO 8</Txt>
-			<Txt s={s} de={T.deixa} ate={T.longe0 - 0.1} tam={250} cor={CIANO} cima="TRÊS" baixo="A BORDO">ASTRONAUTAS</Txt>
+			<Txt s={s} de={T.apollo - 0.05} ate={T.astronautas - 0.45} tam={270} cor={AMBAR} cima="DEZEMBRO DE 1968">APOLLO 8</Txt>
+			<Txt s={s} de={T.astronautas - 0.4} ate={T.longe0 - 0.1} tam={185} cor={CIANO} cima="TRÊS" baixo="A BORDO">ASTRONAUTAS</Txt>
 			<Txt s={s} de={T.longe0 + 0.1} ate={T.natal - 0.1} tam={250} cor={CIANO} cima="NINGUÉM FOI">TÃO LONGE</Txt>
 			<Capitulo s={s} de={T.natal + 0.08} ate={T.passam - 0.1} n={2} nome="O SILÊNCIO" cor={LILAS} />
 			<Txt s={s} de={T.passam} ate={T.radio - 0.08} tam={240} cor={LILAS} cima="ELES PASSAM">POR TRÁS</Txt>

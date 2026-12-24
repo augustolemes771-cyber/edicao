@@ -27,17 +27,17 @@ const Anel: React.FC<{pos: V3; r: number; op: number; cor: string}> = ({pos, r, 
 // 0 · a Lua vista de longe: a nave contorna e some atrás dela (s negativo = emenda do fim)
 export const Orbita: React.FC<{s: number; T: D}> = ({s, T}) => {
 	const ida = s >= T.natal;
-	const a = ida ? chaveOrbita(s, T) : 1.95 - eo((s + 1) / 6) * 0.35 + s * -0.11;
+	const a = ida ? chaveOrbita(s, T) : 1.5 - eo((s + 1) / 6) * 0.25 + s * -0.04;
 	const R = 8.6;
-	const pos: V3 = [Math.cos(a) * R, 0.7, Math.sin(a) * R];
+	const pos: V3 = [Math.cos(a) * R, -0.4, Math.sin(a) * R];
 	const radio = ida ? L((T.mudo - s) / 0.3) : 0.8;
 	return (
 		<>
 			<Luzes />
 			<Fundo s={s} />
-			<Lua pos={[0, 0, 0]} r={6} luz={[-0.8, 0.35, 0.45]} giro={s * 0.012} />
+			<Lua pos={[0, 0, 0]} r={6} luz={[-0.95, 0.35, 0.15]} giro={s * 0.012} brilho={0.62} />
 			<Brilho pos={[-3, 1.5, -9]} tam={30} cor="#4a6cff" op={0.22} />
-			<Nave pos={pos} esc={0.8} rot={[0, -a - Math.PI / 2, 0]} s={s} fogo={ida && s < T.passam ? 0.5 : 0} />
+			<Nave pos={pos} esc={1.15} rot={[0, -a - Math.PI / 2, 0]} s={s} fogo={ida && s < T.passam ? 0.5 : 0} />
 			{[0, 1, 2].map((i) => { const u = (s * 0.9 + i / 3 + 9) % 1; return <Anel key={i} pos={pos} r={0.5 + u * 2.6} op={(1 - u) * radio * 0.6} cor={CIANO} />; })}
 			<Planeta pos={[-24, 7, -55]} r={2.6} s={s} />
 		</>
@@ -115,8 +115,9 @@ export const Cabine: React.FC<{s: number; T: D}> = ({s, T}) => {
 				const l = i % 2 ? 1 : -1, x = l * (2.45 + (Math.floor(i / 2) % 4) * 0.28), y = 0.2 + Math.floor(i / 8) * 0.42, on = rnd(i, 3 + Math.floor(s * 2 + rnd(i, 1) * 5)) > 0.55;
 				return <mesh key={i} position={[x, y, -2.85]}><boxGeometry args={[0.11, 0.11, 0.08]} /><meshBasicMaterial color={on ? (i % 3 ? [2.2, 1.3, 0.3] : [0.3, 1.8, 2.2]) : [0.08, 0.1, 0.14]} toneMapped={false} /></mesh>;
 			})}
-			<Astronauta pos={[lerp(-1.5, -1.05, vira), -0.55, 0.2]} rot={lerp(0.7, -0.25, vira)} braco={pega} s={s} />
-			<Camera pos={[lerp(1.3, -0.35, pega), lerp(0.2, 0.95, pega) + Math.sin(s * 1.9) * 0.06 * (1 - pega), lerp(0.6, -0.65, pega)]} rot={[lerp(0.3, 0, pega), lerp(s * 0.5, -0.12, pega), lerp(0.4, 0, pega)]} esc={1} flash={flash} />
+			<pointLight position={[1.2, 3, 3.4]} intensity={10} color="#dfe8ff" />
+			<Astronauta pos={[lerp(-1.0, -0.7, vira), -0.3, 1.3]} rot={lerp(0.6, -0.25, vira)} braco={pega} s={s} />
+			<Camera pos={[lerp(0.85, 0.3, pega), lerp(0.5, 1.3, pega) + Math.sin(s * 1.9) * 0.06 * (1 - pega), lerp(1.0, 0.9, pega)]} rot={[lerp(0.3, 0, pega), lerp(s * 0.5, -0.12, pega), lerp(0.4, 0, pega)]} esc={1} flash={flash} />
 			<Particulas s={s} n={90} caixa={[[-3, -1, -2.5], [3, 5, 3]]} cor="#bcd6ff" tam={0.035} vel={[0.1, 0.06, 0.03]} op={0.5} />
 		</>
 	);
@@ -151,8 +152,8 @@ export const Sala: React.FC<{s: number; T: D}> = ({s, T}) => {
 			<mesh position={[0, 2.3, -0.6]}><boxGeometry args={[3.5, 2.5, 1.3]} /><meshStandardMaterial color="#4a2e1d" roughness={0.45} metalness={0.2} /></mesh>
 			<mesh position={[-0.35, 2.3, 0.07]}><planeGeometry args={[2.5, 2.05]} /><meshBasicMaterial color={[0.05 * pisca, 0.07 * pisca, 0.11 * pisca]} toneMapped={false} /></mesh>
 			<group position={[-0.35, 2.3, 0.1]} scale={[1, 1, 0.05]}>
-				<Lua pos={[0, -1.55, 0]} r={1.2} luz={[-0.5, 0.8, 0.6]} giro={s * 0.05} brilho={pisca} />
-				<Planeta pos={[0.45, 0.42, 0]} r={0.3} s={s} brilho={pisca} />
+				<Lua pos={[0, -0.5, 0]} r={0.5} luz={[-0.5, 0.8, 0.6]} giro={s * 0.05} brilho={pisca} />
+				<Planeta pos={[0.4, 0.45, 0]} r={0.34} s={s} brilho={pisca} />
 			</group>
 			{Array.from({length: 18}).map((_, i) => <mesh key={i} position={[-0.35, 1.35 + i * 0.112 + ((s * 0.3) % 0.112), 0.2]}><planeGeometry args={[2.5, 0.012]} /><meshBasicMaterial color="#000" transparent opacity={0.35} /></mesh>)}
 			{[2.9, 2.35].map((y) => <mesh key={y} position={[1.35, y, 0.1]} rotation={[Math.PI / 2, 0, 0]}><cylinderGeometry args={[0.13, 0.13, 0.14, 20]} /><meshStandardMaterial color="#c9a35a" metalness={0.8} roughness={0.3} /></mesh>)}
