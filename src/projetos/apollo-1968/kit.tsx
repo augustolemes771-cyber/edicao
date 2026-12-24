@@ -123,6 +123,9 @@ export const Camera: React.FC<{pos: V3; rot?: V3; esc?: number; flash: number}> 
 		<mesh position={[0, 0, 0.27]}><boxGeometry args={[0.5, 0.42, 0.06]} />{metal('#23252c', 0.05)}</mesh>
 		<mesh position={[0, 0, -0.42]} rotation={[Math.PI / 2, 0, 0]}><cylinderGeometry args={[0.19, 0.22, 0.42, 28]} />{metal('#1a1b20', 0.05)}</mesh>
 		<mesh position={[0, 0, -0.64]}><circleGeometry args={[0.14, 28]} /><meshBasicMaterial color={[0.3, 0.9, 1.6]} toneMapped={false} side={THREE.DoubleSide} /></mesh>
+		<mesh position={[0, 0.37, 0.02]}><cylinderGeometry args={[0.14, 0.19, 0.2, 4]} />{metal('#3a3d46', 0.05)}</mesh>
+		<mesh position={[0.36, 0.02, 0]} rotation={[0, 0, Math.PI / 2]}><cylinderGeometry args={[0.13, 0.13, 0.09, 24]} />{metal('#d0d4de', 0.12)}</mesh>
+		<mesh position={[0, 0, -0.66]}><torusGeometry args={[0.2, 0.025, 10, 32]} />{metal('#d0d4de', 0.2)}</mesh>
 		{flash > 0.02 && <Brilho pos={[0, 0, -0.8]} tam={1.2 + 2 * flash} cor="#cfefff" op={flash * 0.7} />}
 	</group>
 );

@@ -117,7 +117,7 @@ export const Cabine: React.FC<{s: number; T: D}> = ({s, T}) => {
 			})}
 			<pointLight position={[1.2, 3, 3.4]} intensity={10} color="#dfe8ff" />
 			<Astronauta pos={[lerp(-1.0, -0.7, vira), -0.3, 1.3]} rot={lerp(0.6, -0.25, vira)} braco={pega} s={s} />
-			<Camera pos={[lerp(0.85, 0.3, pega), lerp(0.5, 1.3, pega) + Math.sin(s * 1.9) * 0.06 * (1 - pega), lerp(1.0, 0.9, pega)]} rot={[lerp(0.3, 0, pega), lerp(s * 0.5, -0.12, pega), lerp(0.4, 0, pega)]} esc={1} flash={flash} />
+			<Camera pos={[lerp(0.85, 0.3, pega), lerp(0.5, 1.3, pega) + Math.sin(s * 1.9) * 0.06 * (1 - pega), lerp(1.0, 0.9, pega)]} rot={[lerp(0.3, 0, pega), lerp(0.6 + s * 0.4, 1.05, pega), lerp(0.4, 0, pega)]} esc={1} flash={flash} />
 			<Particulas s={s} n={90} caixa={[[-3, -1, -2.5], [3, 5, 3]]} cor="#bcd6ff" tam={0.035} vel={[0.1, 0.06, 0.03]} op={0.5} />
 		</>
 	);
