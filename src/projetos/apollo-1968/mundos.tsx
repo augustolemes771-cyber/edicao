@@ -95,7 +95,7 @@ export const Rasante: React.FC<{s: number; T: D}> = ({s, T}) => (
 
 // 3 · cabine: janela redonda, o astronauta, a câmera
 export const Cabine: React.FC<{s: number; T: D}> = ({s, T}) => {
-	const vira = eo((s - T.olha + 0.2) / 0.8), pega = eio((s - T.pega + 0.2) / 0.6);
+	const vira = eo((s - T.olha + 0.2) / 0.8), pega = eio((s - T.camera + 0.35) / 0.6);
 	const sobe = eio((s - (T.ate + 0.4)) / (T.bola - T.ate - 0.4));
 	const flash = s > T.dispara ? Math.max(0, 1 - (s - T.dispara) / 0.35) : 0;
 	return (
