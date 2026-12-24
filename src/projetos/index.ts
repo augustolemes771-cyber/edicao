@@ -151,6 +151,12 @@ import {fe1812Ad05} from './fe-1812-ad05/edit';
 import {fe1812Ad07} from './fe-1812-ad07/edit';
 import {la1712Ad03} from './la-1712-ad03/edit';
 import {la1712Ad04} from './la-1712-ad04/edit';
+import {aleatorios23122232} from './aleatorios-2312-2232/edit';
+import {la1712Ad06} from './la-1712-ad06/edit';
+import {la1712Ad07} from './la-1712-ad07/edit';
+import {li161201} from './li-1612-01/edit';
+import {li161202} from './li-1612-02/edit';
+import {apollo1968} from './apollo-1968/edit';
 
 export const projetos: Record<string, Edit> = {
 	'festa-2112-0122': festa21120122,
@@ -305,4 +311,10 @@ export const projetos: Record<string, Edit> = {
 	'fe-1812-ad07': fe1812Ad07,
 	'la-1712-ad03': la1712Ad03,
 	'la-1712-ad04': la1712Ad04,
+	'aleatorios-2312-2232': aleatorios23122232,
+	'la-1712-ad06': la1712Ad06,
+	'la-1712-ad07': la1712Ad07,
+	'li-1612-01': li161201,
+	'li-1612-02': li161202,
+	'apollo-1968': apollo1968,
 };
