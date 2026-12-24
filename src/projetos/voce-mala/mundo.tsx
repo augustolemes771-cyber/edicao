@@ -208,7 +208,7 @@ const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => {
 				<Caixa key={x} p={[x, 2.5, -0.6]} t={[0.4, 3.4, 1.4]} c="#3dbd6a" />
 			))}
 			{s > T.raio && s < T.passou ? <Caixa p={[31 + Math.sin(q * 0.12) * 1.6, 2.2, 0.7]} t={[0.08, 2.8, 0.08]} c="#3dff8a" brilho={1.6} /> : null}
-			<Pessoa p={[34.4, 0, 1.2]} e={0.95} roupa="#2b3650" bracoE={s > T.abrem && s < T.passou ? 1.8 : 0.4} />
+			<Pessoa p={[34.4, 0, -1]} e={0.95} roupa="#2b3650" bracoE={s > T.abrem && s < T.passou ? 1.8 : 0.4} />
 			<Caixa p={[34.2, 3, -0.8]} t={[1.6, 1.1, 0.2]} c="#10182b" />
 			<Caixa p={[34.2, 3, -0.66]} t={[1.3, 0.8, 0.05]} c={s > T.estranho ? '#ff9b33' : '#3fb0ff'} brilho={0.7} />
 			{/* relógio de Guarulhos */}
