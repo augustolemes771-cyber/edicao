@@ -57,10 +57,10 @@ const TRAJ: [number, V3][] = [
 	[T.grande + 1.4, [41, 1.9, 0]],
 	[T.carrinho + 0.3, [42, 2.1, 0]],
 	[T.plat - 0.1, [53, 2.1, 0]],
-	[T.plat + 1.6, [56, 5, 0]],
-	[T.truque + 1, [59, 5, 0]],
-	[T.pousa - 0.4, [59, 5, 0]],
-	[T.pousa + 0.9, [88, 13, 0]],
+	[T.plat + 1.6, [56, 4.15, 1.5]],
+	[T.truque + 1, [58, 4.15, 1.5]],
+	[T.pousa - 0.4, [58, 4.15, 1.5]],
+	[T.pousa + 0.9, [88, 12, 1.5]],
 	[T.conexao + 0.6, [99, 3, 0]],
 	[T.trocar, [101, 2.1, 0]],
 	[T.tempo + 1.2, [108, 2.1, 0]],
@@ -165,7 +165,7 @@ const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => {
 	// o avião espera em x=58 e depois voa junto com a mala
 	const m = onde(s);
 	const voando = s > T.pousa - 0.4 && s < T.conexao + 0.8;
-	const aviao: V3 = voando ? [m[0] - 1, m[1] + 0.4, 0] : s >= T.conexao + 0.8 ? [97, 5.4, -6] : [58, 5.4, 0];
+	const aviao: V3 = voando ? [m[0], m[1] + 1.25, 0] : s >= T.conexao + 0.8 ? [97, 5.4, -6] : [58, 5.4, 0];
 	const sobe = suave(rampa(s, T.plat, T.plat + 1.6));
 	const corre = suave(rampa(s, T.trocar, T.tempo + 1.4));
 	const relogio = -rampa(s, T.trocar, T.tempo + 1) * Math.PI * 1.9;
@@ -338,10 +338,10 @@ const mundo: Mundo = {
 		{texto: 'VOCÊ', de: 0.4, ate: T.balcao, ponto: 'voce', cor: VERM},
 		{texto: 'ETIQUETA: 10 NÚMEROS', de: T.balcao + 1.2, ate: T.esteira, ponto: 'voce', cor: '#1d1d1d'},
 		{texto: 'BASTIDORES', de: T.parede + 0.4, ate: T.leitores, ponto: 'voce', cor: ESC},
-		{texto: 'LEITOR DE ETIQUETA', de: T.leitores + 0.2, ate: T.raio, ponto: [17, 6.6, 0], cor: VERM},
+		{texto: 'LEITOR DE ETIQUETA', de: T.leitores + 0.2, ate: T.raio, ponto: [17, 5.3, 0], cor: VERM},
 		{texto: 'RAIO X', de: T.raio + 0.6, ate: T.estranho + 0.6, ponto: [31, 4.8, 0], cor: '#3dbd6a'},
 		{texto: 'UMA PESSOA CONFERE', de: T.estranho + 1, ate: T.abrem, ponto: [34.2, 3.8, -0.6], cor: '#ff9b33'},
-		{texto: 'ABERTA NA SUA FRENTE', de: T.abrem + 0.2, ate: T.passou, ponto: 'voce', cor: VERM},
+		{texto: 'ABERTA NA SUA FRENTE', de: T.abrem + 0.2, ate: T.passou, ponto: [31, 4.9, 0], cor: VERM},
 		{texto: '≈ 2 MIN 30 s EM GRU', de: T.leva - 0.4, ate: T.grande, ponto: 'voce', cor: VERM},
 		{texto: 'CONTÊINER', de: T.grande + 1, ate: T.plat, ponto: 'voce', cor: METAL},
 		{texto: 'PORÃO', de: T.plat + 1.4, ate: T.truque, ponto: 'voce', cor: ESC},

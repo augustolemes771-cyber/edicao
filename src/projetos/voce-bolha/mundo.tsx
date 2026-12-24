@@ -70,7 +70,7 @@ const TRAJ: [number, V3][] = [
 
 const Bolha: React.FC<{humor: Humor; q: number; s: number}> = ({humor, q}) => (
 	<group>
-		<Esf raio={0.95} c="#fff6c8" op={0.45} brilho={0.45} />
+		<Esf raio={0.95} c="#fff6c8" op={0.6} brilho={0.85} />
 		<Toro raio={0.97} tubo={0.07} c="#ffffff" brilho={0.8} />
 		<Esf p={[-0.45, 0.5, 0.7]} raio={0.18} escala={[1, 0.7, 0.4]} c="#ffffff" brilho={1.2} />
 		<Rosto p={[0, 0, 0.96]} e={1} humor={humor} q={q} />
@@ -129,7 +129,7 @@ const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => {
 					})
 				: null}
 			{/* medidor de pressão */}
-			<group position={[4.6, 7, 0]}>
+			<group position={[3.4, 7, 0.6]}>
 				<Cil r={[Math.PI / 2, 0, 0]} raio={1.1} alt={0.3} c="#ffffff" lados={28} />
 				<Toro raio={1.1} tubo={0.12} c="#2b3650" />
 				<group rotation={[0, 0, 2 - suave(rampa(s, T.pressao, T.pressao + 1)) * 3.6 + suave(rampa(s, T.despenca, T.despenca + 0.5)) * 3.4 + Math.sin(q * 0.4) * 0.04]}>
@@ -138,7 +138,7 @@ const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => {
 			</group>
 			{/* pneu para comparar */}
 			{s > T.pneu - 0.2 && s < T.meia ? (
-				<group position={[-4.6, 2, 1]} scale={suave(rampa(s, T.pneu - 0.2, T.pneu + 0.3))} rotation={[0, 0, -q * 0.03]}>
+				<group position={[-2.6, 1.6, 2]} scale={suave(rampa(s, T.pneu - 0.2, T.pneu + 0.3))} rotation={[0, 0, -q * 0.03]}>
 					<Toro raio={1.2} tubo={0.5} c="#1d1d1d" />
 					<Cil r={[Math.PI / 2, 0, 0]} raio={0.7} alt={0.5} c="#b9c0ca" lados={10} />
 					{[0, 1, 2].map((i) => (
@@ -155,8 +155,8 @@ const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => {
 			) : null}
 
 			{/* taça em corte */}
-			<Caixa p={[16, 8, -2.2]} t={[7.6, 16.4, 0.2]} c="#3a2450" />
-			<Caixa p={[16, 8, -1]} t={[7.4, 16, 1.4]} c={LIQ} op={0.28} />
+			<Caixa p={[16, 8, -2.2]} t={[7.6, 16.4, 0.2]} c="#a9701a" />
+			<Caixa p={[16, 8, -1]} t={[7.4, 16, 1.4]} c={LIQ} op={0.35} />
 			<Caixa p={[16, SUP, -0.6]} t={[7.6, 0.14, 1.8]} c="#fff6c8" brilho={0.6} />
 			{[-3.8, 3.8].map((x) => (
 				<Cil key={x} p={[16 + x, 9, -0.4]} raio={0.14} alt={18.4} c={VIDRO} op={0.8} brilho={0.3} />
@@ -249,8 +249,8 @@ const mundo: Mundo = {
 	escala: [
 		[0, 1.1],
 		[T.antes, 1.1],
-		[T.diss + 0.8, 0.55],
-		[T.precisa, 0.55],
+		[T.diss + 0.8, 0.95],
+		[T.precisa, 0.8],
 		[T.fibra + 1, 0.3],
 		[T.ar, 0.001],
 		[T.nasce - 0.2, 0.001],
@@ -300,8 +300,8 @@ const mundo: Mundo = {
 	pilulas: [
 		{texto: 'VOCÊ', de: 0.4, ate: T.antes, ponto: 'voce', cor: LIQ},
 		{texto: 'GÁS DISSOLVIDO', de: T.diss, ate: T.pressao, ponto: 'voce', cor: LIQ},
-		{texto: 'PRESSÃO: ≈ 5 ATM', de: T.pressao + 0.6, ate: T.pneu, ponto: [4.6, 8.3, 0], cor: '#e5484d'},
-		{texto: '2× O PNEU DE UM CARRO', de: T.pneu + 0.3, ate: T.meia, ponto: [-4, 3.6, 1], cor: '#1d1d1d'},
+		{texto: 'PRESSÃO: ≈ 5 ATM', de: T.pressao + 0.6, ate: T.pneu, ponto: [3.4, 8.3, 0.6], cor: '#e5484d'},
+		{texto: '2× O PNEU DE UM CARRO', de: T.pneu + 0.3, ate: T.meia, ponto: [-2.4, 3.4, 2], cor: '#1d1d1d'},
 		{texto: 'ROLHA: +50 km/h', de: T.rolha + 0.5, ate: T.sair, ponto: [2, 15, 0], cor: '#c99a63'},
 		{texto: 'FIBRA NA TAÇA', de: T.fibra + 0.8, ate: T.ar, ponto: [17.6, 1.6, 0.4], cor: '#b9a77a'},
 		{texto: 'AR PRESO', de: T.ar + 0.6, ate: T.nasce, ponto: [16, 1.4, 0.6], cor: '#8fd0f5'},
@@ -309,7 +309,7 @@ const mundo: Mundo = {
 		{texto: 'ATÉ ≈ 30 POR SEGUNDO', de: T.trinta + 0.6, ate: T.sobe, ponto: [17.4, 4.6, 0], cor: LIQ},
 		{texto: 'CRESCENDO', de: T.engorda, ate: T.maior, ponto: 'voce', cor: '#3dbd6a'},
 		{texto: 'AROMA', de: T.cheiro + 0.6, ate: T.milhao, ponto: 'voce', cor: CHEIRO},
-		{texto: '≈ 1 MILHÃO DE BOLHAS', de: T.milhao + 1.2, ate: T.cima, ponto: [16, 13, 0], cor: LIQ},
+		{texto: '≈ 1 MILHÃO DE BOLHAS', de: T.milhao + 1.2, ate: T.cima, ponto: [16, 7, 0], cor: LIQ},
 		{texto: 'POP!', de: T.estoura + 0.2, ate: T.gotas, ponto: [16, 18.4, 0], cor: '#e5484d'},
 		{texto: 'GOTINHAS COM AROMA', de: T.gotas + 0.8, ate: T.brinde, ponto: [14.6, 20, 0.5], cor: CHEIRO},
 	],
