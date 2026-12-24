@@ -226,7 +226,7 @@ export const cenasApollo = (b: Busca): Cena[] => {
 		ele: i('Ele pega') - 0.12, camera: b.at('câmera'), dispara: b.at('dispara'),
 		naquela: b.at('Naquela') - 0.16, tres2: i('os três'), tv: i('ao vivo'), leram: i('E leram'), mundo: b.at('mundo'),
 		anos: b.at('Anos') - 0.16, viemos: b.at('viemos'), descobrimos: i('e descobrimos'),
-		cta: i('Segue Histórias') - 0.12, handle: b.at('Motions'), porque: b.at('Porque'), fim: b.say('Porque, há cinquenta').fim + 0.6,
+		cta: i('Segue Histórias') - 0.12, handle: b.at('Motions'), porque: b.at('Porque'), fim: b.say('há cinquenta e oito anos').fim + 0.35,
 	};
 	const sons: [number, Som, number][] = [
 		[0, 'grave', 0.5], [T.atras, 'apagao', 0.4], [T.vespera, 'pro_pouso', 0.4], [T.final, 'pro_swipe', 0.4],
@@ -244,6 +244,6 @@ export const cenasApollo = (b: Busca): Cena[] => {
 	const base = {tipo: 'peca' as const, nome: 'apollo8', modo: 'cheia' as const, dados: {T, mistura: true}, som: null, sai: 'corte' as const};
 	return [
 		{...base, de: 0, ate: T.cta, sons: ok.filter((x) => x.em < T.cta)} as Cena,
-		{...base, de: T.cta, ate: T.fim + 0.05, esconderLegenda: true, sons: ok.filter((x) => x.em >= T.cta)} as Cena,
+		{...base, de: T.cta, ate: T.fim + 0.15, esconderLegenda: true, sons: ok.filter((x) => x.em >= T.cta)} as Cena,
 	];
 };
