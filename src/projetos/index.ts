@@ -106,6 +106,11 @@ import {lagoNyos} from './lago-nyos/edit';
 import {mitoAranha} from './mito-aranha/edit';
 import {mitoEinstein} from './mito-einstein/edit';
 import {mitoMuralha} from './mito-muralha/edit';
+import {mitoNapoleao} from './mito-napoleao/edit';
+import {mitoCerebro} from './mito-cerebro/edit';
+import {mitoManga} from './mito-manga/edit';
+import {mitoRaio} from './mito-raio/edit';
+import {mitoBateria} from './mito-bateria/edit';
 import {vendaLiquidificador} from './venda-liquidificador/edit';
 import {vendaGrill} from './venda-grill/edit';
 import {vendaMicroondas} from './venda-microondas/edit';
@@ -266,6 +271,11 @@ export const projetos: Record<string, Edit> = {
 	'mito-aranha': mitoAranha,
 	'mito-einstein': mitoEinstein,
 	'mito-muralha': mitoMuralha,
+	'mito-napoleao': mitoNapoleao,
+	'mito-cerebro': mitoCerebro,
+	'mito-manga': mitoManga,
+	'mito-raio': mitoRaio,
+	'mito-bateria': mitoBateria,
 	'venda-liquidificador': vendaLiquidificador,
 	'venda-grill': vendaGrill,
 	'venda-microondas': vendaMicroondas,
