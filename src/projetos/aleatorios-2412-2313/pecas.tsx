@@ -16,7 +16,7 @@ const solta = (dt: number, dur: number) => (dt < 0 ? 0 : Math.pow(1 - lim(dt / d
 
 // batida do puxão e o ponto da água (0 a 1) onde o peixe estourou
 const GOLPES = [
-	{n: 0, x: 0.31, y: 0.43},
+	{n: 0, x: 0.29, y: 0.41},
 	{n: 5, x: 0.41, y: 0.22},
 	{n: 9, x: 0.39, y: 0.46},
 	{n: 14, x: 0.82, y: 0.6},
@@ -32,7 +32,7 @@ const RAJADA = [
 	{n: 34, x: 0.55, y: 0.45},
 	{n: 35, x: 0.55, y: 0.45},
 ];
-const CORTES = [2.3, 4.2, 5.7, ...[0, 4, 8, 12, 16, 20, 26, 30, 31, 32, 33, 34, 35, 36].map(b)];
+const CORTES = [2.3, 3.9, 5.2, ...[0, 4, 8, 12, 16, 20, 26, 30, 31, 32, 33, 34, 35, 36].map(b)];
 
 const useT = (cena: CenaPeca) => {
 	const frame = useCurrentFrame();
@@ -55,7 +55,8 @@ const Base: React.FC<{cena: CenaPeca}> = ({cena}) => {
 	let borrao = 0;
 	if (suspense) {
 		escala = 1.02 + 0.14 * Math.pow(t / DROP, 1.6);
-		oy = 0.45;
+		oy = t < 5.2 ? 0.45 : 0.4;
+		ox = t < 5.2 ? 0.5 : 0.3;
 	} else {
 		const fraco = nb >= 36 ? 0.35 : 1;
 		escala += fraco * 0.045 * solta((nb % 1) * BEAT, 0.3);
@@ -63,7 +64,7 @@ const Base: React.FC<{cena: CenaPeca}> = ({cena}) => {
 	for (const g of [...GOLPES, ...RAJADA]) {
 		const dt = t - b(g.n);
 		const curto = g.n >= 30;
-		const dur = curto ? BEAT : 2.2 * BEAT;
+		const dur = curto ? BEAT : 1.15 * BEAT;
 		if (dt < -0.02 || dt >= dur) continue;
 		const entra = lim((dt + 0.02) / 0.1);
 		const sai = 1 - lim((dt - dur + 0.2) / 0.2);
@@ -111,11 +112,11 @@ const Base: React.FC<{cena: CenaPeca}> = ({cena}) => {
 // Anel que fecha em cima do estouro + riscos de velocidade saindo do ponto.
 const Mira: React.FC<{cena: CenaPeca}> = ({cena}) => {
 	const {t, width, height} = useT(cena);
-	const g = GOLPES.find((x) => t >= b(x.n) - 0.05 && t < b(x.n) + 1.5 * BEAT);
+	const g = GOLPES.find((x) => t >= b(x.n) - 0.05 && t < b(x.n) + 0.8 * BEAT);
 	if (!g) return null;
 	const dt = t - b(g.n) + 0.05;
 	const fecha = 1 - Math.pow(1 - lim(dt / 0.18), 3);
-	const op = 1 - lim((dt - 1.2 * BEAT) / (0.3 * BEAT));
+	const op = 1 - lim((dt - 0.6 * BEAT) / (0.2 * BEAT));
 	const cx = g.x * width;
 	const cy = g.y * height;
 	const r = width * (0.34 - 0.21 * fecha);
