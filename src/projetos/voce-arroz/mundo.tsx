@@ -203,7 +203,7 @@ const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => {
 				: null}
 			{/* relógio das duas horas */}
 			{s > T.regra - 0.2 && s < T.depois ? (
-				<group position={[0, 5, -0.5]} scale={suave(rampa(s, T.regra - 0.2, T.regra + 0.3))}>
+				<group position={[0, 6.3, -0.5]} scale={suave(rampa(s, T.regra - 0.2, T.regra + 0.3))}>
 					<Cil r={[Math.PI / 2, 0, 0]} raio={1.3} alt={0.25} c="#ffffff" lados={30} />
 					<Toro raio={1.3} tubo={0.13} c={s > T.calor ? '#e5484d' : '#2b3650'} />
 					<group rotation={[0, 0, -(s < T.calor ? suave(rampa(s, T.regra, T.regra + 1.6)) * (Math.PI / 3) : Math.PI / 3 - suave(rampa(s, T.calor, T.calor + 0.8)) * (Math.PI / 6))]}>
@@ -297,8 +297,8 @@ const mundo: Mundo = {
 		[0, [1.5, 0.9, 10], [0, 0, 0], 46, 'g'],
 		[T.dentro + 0.8, [-0.8, -0.2, 7], [0, -0.3, 0], 44, 'g'],
 		[T.esporo + 0.6, [0.6, 0, 6.4], [0, -0.3, 0], 44, 'g'],
-		[T.terra + 1.4, [-22, 4, 24], [-22, 0.5, 0], 50],
-		[T.panela - 0.3, [-20, 2, 22], [-22, -0.5, 0], 50],
+		[T.terra + 1, [0, -0.2, 24], [0, -3.7, 0], 50, 'g'],
+		[T.panela - 0.3, [2, -2.2, 22], [0, -4.7, 0], 50, 'g'],
 		[T.panela + 1.6, [1, 2, 12], [0, 0, 0], 48, 'g'],
 		[T.nao + 0.6, [-1, 0.4, 8], [0, -0.3, 0], 46, 'g'],
 		[T.ceia + 1.6, [0, 4, 19], [0, 3, 0], 50],
@@ -308,7 +308,7 @@ const mundo: Mundo = {
 		[T.horas + 1.5, [1.5, 1.5, 17], [0, 0.2, 0], 48, 'g'],
 		[T.toxina + 1.2, [-2, 0.6, 11], [0, 0, 0], 46, 'g'],
 		[T.cheiro + 1.5, [1.6, 0.4, 9], [0, 0, 0], 46, 'g'],
-		[T.regra + 1, [0, 2.6, 17], [0, 1.6, 0], 48, 'g'],
+		[T.regra + 1, [0, 3, 18], [0, 2, 0], 48, 'g'],
 		[T.depois + 2, [-2, 1.6, 19], [0, 0.2, 0], 48, 'g'],
 		[T.almoco - 0.3, [1.5, 0.8, 16], [0, 0, 0], 48, 'g'],
 		[T.almoco + 2, [1.5, 3, 16], [0.6, 0.8, 0], 48, 'g'],
@@ -329,8 +329,8 @@ const mundo: Mundo = {
 		{texto: '4 °C A 60 °C', de: T.graus + 0.4, ate: T.uma, ponto: [2.6, 4.4, 0.2], cor: '#e5484d'},
 		{texto: 'DOBRA ATÉ A CADA 20 MIN', de: T.uma, ate: T.toxina, ponto: [0, 4.6, 0], cor: ESPORO},
 		{texto: 'TOXINA', de: T.toxina + 1, ate: T.regra, ponto: [1.6, 3.2, 0.5], cor: TOX},
-		{texto: 'NO MÁXIMO 2 HORAS', de: T.regra + 0.8, ate: T.calor, ponto: [0, 6.6, 0], cor: '#2b3650'},
-		{texto: 'CALOR FORTE: 1 HORA', de: T.calor + 0.3, ate: T.depois, ponto: [0, 6.6, 0], cor: '#e5484d'},
+		{texto: 'NO MÁXIMO 2 HORAS', de: T.regra + 0.8, ate: T.calor, ponto: [0, 8.1, 0], cor: '#2b3650'},
+		{texto: 'CALOR FORTE: 1 HORA', de: T.calor + 0.3, ate: T.depois, ponto: [0, 8.1, 0], cor: '#e5484d'},
 		{texto: 'POTE RASO E TAMPADO', de: T.depois + 2, ate: T.almoco, ponto: [15, 1.6, 0.8], cor: '#3dbd6a'},
 		{texto: 'CALOR MATA A BACTÉRIA', de: T.mata + 0.4, ate: T.resiste, ponto: [28, 5, 0], cor: '#e5484d'},
 		{texto: 'A TOXINA PODE FICAR', de: T.resiste + 0.3, ate: T.cedo, ponto: [28, 5, 0], cor: TOX},
