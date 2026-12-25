@@ -164,6 +164,7 @@ import {li161202} from './li-1612-02/edit';
 import {apollo1968} from './apollo-1968/edit';
 import {voceMala} from './voce-mala/edit';
 import {voceBolha} from './voce-bolha/edit';
+import {aleatorios24122313} from './aleatorios-2412-2313/edit';
 
 export const projetos: Record<string, Edit> = {
 	'festa-2112-0122': festa21120122,
@@ -331,4 +332,5 @@ export const projetos: Record<string, Edit> = {
 	'apollo-1968': apollo1968,
 	'voce-mala': voceMala,
 	'voce-bolha': voceBolha,
+	'aleatorios-2412-2313': aleatorios24122313,
 };
