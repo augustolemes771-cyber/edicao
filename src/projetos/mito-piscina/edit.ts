@@ -1,16 +1,30 @@
-import type {Edit} from '../../motor/plano';
+import {mitoEdit} from '../../pecas/mito/edit-base';
 import transcricao from './transcricao.json';
 
-export const mitoPiscina: Edit = {
-	pasta: 'projetos/mito-piscina',
-	video: 'video.mp4',
-	formato: 'vertical',
-	verificarCurva: false,
-	regraCamera: false,
-	legenda: {estilo: 'palavra', enfase: []},
-	camera: (b) => [{tipo: 'foco', em: 0}],
+// "Entrar na água depois de comer afoga?" · mito x verdade (@augusto7kkkkk).
+export const mitoPiscina = mitoEdit({
+	projeto: 'mito-piscina',
+	prefixo: 'mpis',
 	transcricao,
-	// Notas faladas para a IA, no tempo original. Ex.: (o) => [[o.say('abre nota').inicio, o.say('fecha nota').fim]]
-	cortes: [],
-	cenas: (b) => [],
-};
+	enfase: ['afoga', 'hora', 'errado', 'nenhum', '1908', 'enjoo', 'bebida', 'álcool', 'criança'],
+	cenas: [
+		[0],
+		['Te contaram', ['!afunda']],
+		['A explicação', ['pernas']],
+		['Mas está', ['!errado']],
+		['O corpo', ['sobra']],
+		['Em 2011', ['revisaram']],
+		['E não acharam', ['!nenhum']],
+		['Então de onde', ['medo']],
+		['Um dos primeiros', ['escoteiros']],
+		['Ele mandava', ['meia']],
+		['O aviso', ['toalha']],
+		['Só tem', ['enjoo']],
+		['E o perigo', ['!bebida']],
+		['O álcool', ['afogamentos']],
+		['Neste verão', ['!Bebeu']],
+		['E criança', ['adulto']],
+		['Me conta', ['mandava']],
+		['E segue'],
+	],
+});
