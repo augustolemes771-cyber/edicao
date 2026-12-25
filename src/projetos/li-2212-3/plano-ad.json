@@ -14,6 +14,10 @@
   [
    40.8,
    44.7
+  ],
+  [
+   66.7,
+   67.78
   ]
  ],
  "manter": [
@@ -116,7 +120,9 @@
   "Transcrição encaixada por alinhamento forçado MMS_FA (Whisper adiantava até ~1,3 s); original em transcricao-orig.json.",
   "Palavras bipadas censuradas com @ na legenda (reprova transcricao-editada do portão é esperada).",
   "semGrafia: a legenda segue a fala gravada.",
-  "manter: bordas de fala medidas pela energia (inícios e fins de palavra colados no corte de pausa)."
+  "manter: bordas de fala medidas pela energia (inícios e fins de palavra colados no corte de pausa).",
+  "cortar 40,8-44,7: 1ª tomada de 'mas o problema é que ela está colocando pra dentro pra sustentar esse treino'; fica a última.",
+  "cortar 66,70-67,78: falso começo 'Essas versões nor...' que o Whisper engoliu (achado pelo alinhamento); fica 'Essas versões comuns, normalmente'."
  ],
  "seta": 156.95
 }
