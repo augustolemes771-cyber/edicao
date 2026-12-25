@@ -1,0 +1,53 @@
+{
+ "_roteiro": "Lívia: 21/12 AD 07 - Complexo B Revita Beauty (NÃO mostra o produto: B-roll do pote SEM FUNDO sobreposto por out/li-2112-07-sobrepor.py); sem legenda, sem headline; partes em AZUL (gancho e nomes) na voz IA edge-tts pt-BR-FranciscaNeural misturada no bruto (out/li-2112-07-ia.py, ia-bruto.json); lista 1-4 à esquerda (B6=4, B9=3, B7=2, B12=1); seta até o fim; sem música",
+ "_copy": "4 vitaminas do complexo B que toda mulher que acorda cansada, mesmo dormindo 8 horas, precisa conhecer antes de comprar mais um café. Opa, vem comigo! Vitamina B6, nota 4. Auxilia no metabolismo e no funcionamento do sistema imune. Mas sozinha ela não dá conta, por isso essa nota. . Vitamina B9, nota 3. Auxilia na formação das células vermelhas do sangue e na síntese de aminoácidos. Vitamina B7, top 2. Auxilia no metabolismo energético e na manutenção da pele e do cabelo. Vitamina B12, top 1. Contribui pro metabolismo de energia, pra formação das células e pra redução do cansaço e da fadiga. Só que as vitaminas do complexo B funcionam melhor juntas, e comprar tudo isso separado, uma vitamina num pote, outra em outro, mais uma terceira, sai caro. Faz a conta. E você ainda vira um porta-comprimidos ambulante. Por isso eu peguei o Complexo B Revita Beauty aqui. Ele junta as 8 vitaminas do complexo B numa cápsula só, com B9 e B12 na forma ativa. É 1 cápsula por dia, depois da refeição principal. Tá saindo bem mais em conta do que comprar tudo separado. Pra não correr o risco de pegar um produto que não é o original, eu recomendo pegar por aqui. Você clica no link aqui embaixo e cai direto na página do produto, com a ficha completa. Clica e garante o seu antes que acabe.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "semLegenda": true,
+ "headline": null,
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "cortar": [],
+ "manter": [
+  [
+   0,
+   8.12
+  ],
+  [
+   9.36,
+   10.45
+  ],
+  [
+   16.95,
+   18.2
+  ],
+  [
+   24.5,
+   25.7
+  ],
+  [
+   31.65,
+   32.8
+  ]
+ ],
+ "fotos": [],
+ "produto": [],
+ "sons": [],
+ "_avisos": [
+  "Voz IA feminina (edge-tts Francisca), a mesma dos ADs iguais já feitos; nível igualado ao da fala dela.",
+  "Gancho da IA sobre os primeiros 8 s calados que ela gravou (dedo levantado, mão no queixo), em ordem, sem vai e volta; os 3,2 s seguintes (ela pondo os óculos) saíram.",
+  "Ela deixou só 0,5 s antes de 'Nota 4': 0,43 s calados dela (27,33-27,77 do original, antes de 'Top 2') foram movidos para lá, sem repetir, para caber 'Vitamina B6'; nomes da IA até 40% mais rápidos para caber nas pausas.",
+  "Repetições do ads-literal são frases da copy.",
+  "_musica é só o nome do arquivo; nenhuma música entra no vídeo (regra 13)."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "voz na IA, mesma voz da ref",
+   "temos": "sem ElevenLabs (sem créditos); a voz exata da ref não está disponível",
+   "fez": "voz neural grátis Francisca (pt-BR feminina), a mesma dos ADs iguais já entregues",
+   "pergunta": "A voz IA serve? [manter Francisca] [outra voz que você mandar]",
+   "bloqueia": false
+  }
+ ]
+}
