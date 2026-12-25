@@ -8,7 +8,11 @@
   "A palavra 'Tchau, tchau' do Whisper no fim do original é invenção (sem voz depois de 117,5 s).",
   "manter nas bordas com /s/ de 'se' e de 'significa' que o corte de pausa comia.",
   "Rótulo do pote aparece espelhado (gravação com câmera frontal); mantido como gravado.",
-  "AVISAR O USUÁRIO: par 1, quem responde em câmera lenta ~1,87x (espera gravada curta); par 4, câmera lenta ~1,7x e a resposta reaproveita a 2ª gravação."
+  "Par 4: espera de quem responde sem a taça (39,08-40,03 + transição de 9 quadros por fluxo óptico + 29,57-31,74 do original), câmera lenta 1,56x; config em entrada/lote2512/fe-1912-ad05-duplas-p4.json. A resposta reaproveita a 2ª gravação.",
+  "Congelado topo-esq no gancho: é a parede/estante do fundo, com movimento no resto do quadro; alarme falso confirmado pelo verificador.",
+  "frase-repetida \"super fibras da soul\": a copy pede a resposta 4 vezes; alarme falso confirmado pelo verificador.",
+  "AVISAR O USUÁRIO: par 1, quem responde em câmera lenta ~1,87x (espera gravada curta).",
+  "Par 4: espera de quem responde sem a taça (39,08-40,03 + transição de 9 quadros por fluxo óptico + 29,57-31,74 do original), câmera lenta 1,56x; config em entrada/lote2512/fe-1912-ad05-duplas-p4.json. A resposta reaproveita a 2ª gravação."
  ],
  "_pendenciasUsuario": [
   {
