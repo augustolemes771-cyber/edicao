@@ -16,8 +16,8 @@ const solta = (dt: number, dur: number) => (dt < 0 ? 0 : Math.pow(1 - lim(dt / d
 
 // batida do puxão e o ponto da água (0 a 1) onde o peixe estourou
 const GOLPES = [
-	{n: 0, x: 0.41, y: 0.22},
-	{n: 5, x: 0.31, y: 0.43},
+	{n: 0, x: 0.31, y: 0.43},
+	{n: 5, x: 0.41, y: 0.22},
 	{n: 9, x: 0.39, y: 0.46},
 	{n: 14, x: 0.82, y: 0.6},
 	{n: 17, x: 0.5, y: 0.4},
