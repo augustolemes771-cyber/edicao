@@ -693,7 +693,7 @@
   "confidence": 0.999304
  },
  {
-  "text": " insulina",
+  "text": " inulina",
   "startMs": 65290,
   "endMs": 66030,
   "timestampMs": null,
@@ -1303,57 +1303,106 @@
  },
  {
   "text": " Você",
-  "startMs": 110040,
-  "endMs": 110460,
+  "startMs": 109400,
+  "endMs": 109814,
   "timestampMs": null,
-  "confidence": 0.984481
+  "confidence": 0.95
  },
  {
   "text": " dilui",
-  "startMs": 110460,
-  "endMs": 111570,
+  "startMs": 109814,
+  "endMs": 110228,
+  "timestampMs": null,
+  "confidence": 0.95
+ },
+ {
+  "text": " um",
+  "startMs": 110228,
+  "endMs": 110642,
+  "timestampMs": null,
+  "confidence": 0.95
+ },
+ {
+  "text": " dosador",
+  "startMs": 110642,
+  "endMs": 111057,
+  "timestampMs": null,
+  "confidence": 0.95
+ },
+ {
+  "text": " em",
+  "startMs": 111057,
+  "endMs": 111471,
+  "timestampMs": null,
+  "confidence": 0.95
+ },
+ {
+  "text": " 200",
+  "startMs": 111471,
+  "endMs": 111885,
+  "timestampMs": null,
+  "confidence": 0.95
+ },
+ {
+  "text": " ml",
+  "startMs": 111885,
+  "endMs": 112300,
+  "timestampMs": null,
+  "confidence": 0.95
+ },
+ {
+  "text": " Você",
+  "startMs": 117100,
+  "endMs": 117400,
+  "timestampMs": null,
+  "confidence": 0.95
+ },
+ {
+  "text": " dilui",
+  "startMs": 117600,
+  "endMs": 117800,
   "timestampMs": null,
   "confidence": 0.997518
  },
  {
   "text": " um",
-  "startMs": 111570,
-  "endMs": 112020,
+  "startMs": 117900,
+  "endMs": 118400,
   "timestampMs": null,
   "confidence": 0.997377
  },
  {
   "text": " dosador",
-  "startMs": 112020,
-  "endMs": 113580,
+  "startMs": 118500,
+  "endMs": 118600,
   "timestampMs": null,
   "confidence": 0.999792
  },
  {
   "text": " em",
-  "startMs": 113580,
-  "endMs": 114030,
+  "startMs": 118700,
+  "endMs": 119200,
   "timestampMs": null,
   "confidence": 0.997231
  },
  {
   "text": " 200",
-  "startMs": 114030,
-  "endMs": 116050,
+  "startMs": 119300,
+  "endMs": 119500,
   "timestampMs": null,
   "confidence": 0.997067
  },
  {
   "text": " ml",
-  "startMs": 116050,
-  "endMs": 116930,
+  "startMs": 119550,
+  "endMs": 119600,
   "timestampMs": null,
   "confidence": 0.926263
  },
  {
   "text": " de",
-  "startMs": 116930,
-  "endMs": 116950,
+  "startMs": 119700,
+  "endMs": 119900,
   "timestampMs": null,
   "confidence": 0.468691
  },
