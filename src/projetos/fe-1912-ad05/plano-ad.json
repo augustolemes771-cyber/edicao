@@ -6,6 +6,8 @@
   "Transcrição por alinhamento forçado MMS_FA no bruto novo; Whisper original em transcricao-orig-pre-duplas.json. Legenda segue a fala.",
   "Só 3 respostas 'Super Fibras da Soufit' gravadas (26,80, 31,86 e 36,78 s do original) para 4 perguntas; a 4ª resposta reaproveita a 2ª tomada.",
   "A palavra 'Tchau, tchau' do Whisper no fim do original é invenção (sem voz depois de 117,5 s).",
+  "manter nas bordas com /s/ de 'se' e de 'significa' que o corte de pausa comia.",
+  "Rótulo do pote aparece espelhado (gravação com câmera frontal); mantido como gravado.",
   "AVISAR O USUÁRIO: par 1, quem responde em câmera lenta ~1,87x (espera gravada curta); par 4, câmera lenta ~1,7x e a resposta reaproveita a 2ª gravação."
  ],
  "_pendenciasUsuario": [
@@ -29,6 +31,14 @@
   [
    0,
    24.93
+  ],
+  [
+   46.19,
+   46.35
+  ],
+  [
+   97.08,
+   97.3
   ]
  ],
  "fotos": [],
