@@ -16,21 +16,21 @@ const solta = (dt: number, dur: number) => (dt < 0 ? 0 : Math.pow(1 - lim(dt / d
 
 // batida do puxão e o ponto da água (0 a 1) onde o peixe estourou
 const GOLPES = [
-	{n: 0, x: 0.29, y: 0.41},
-	{n: 5, x: 0.41, y: 0.22},
-	{n: 9, x: 0.39, y: 0.46},
+	{n: 0, x: 0.28, y: 0.4},
+	{n: 5, x: 0.34, y: 0.43},
+	{n: 9, x: 0.17, y: 0.47},
 	{n: 14, x: 0.82, y: 0.6},
-	{n: 17, x: 0.5, y: 0.4},
-	{n: 21, x: 0.7, y: 0.4},
-	{n: 27, x: 0.45, y: 0.44},
+	{n: 17, x: 0.3, y: 0.31},
+	{n: 21, x: 0.71, y: 0.39},
+	{n: 27, x: 0.45, y: 0.39},
 ];
 const RAJADA = [
-	{n: 30, x: 0.41, y: 0.22},
-	{n: 31, x: 0.39, y: 0.46},
-	{n: 32, x: 0.4, y: 0.45},
-	{n: 33, x: 0.3, y: 0.36},
-	{n: 34, x: 0.55, y: 0.45},
-	{n: 35, x: 0.55, y: 0.45},
+	{n: 30, x: 0.34, y: 0.43},
+	{n: 31, x: 0.17, y: 0.47},
+	{n: 32, x: 0.71, y: 0.39},
+	{n: 33, x: 0.28, y: 0.4},
+	{n: 34, x: 0.3, y: 0.31},
+	{n: 35, x: 0.45, y: 0.39},
 ];
 const CORTES = [2.3, 3.9, 5.2, ...[0, 4, 8, 12, 16, 20, 26, 30, 31, 32, 33, 34, 35, 36].map(b)];
 
@@ -56,7 +56,7 @@ const Base: React.FC<{cena: CenaPeca}> = ({cena}) => {
 	if (suspense) {
 		escala = 1.02 + 0.14 * Math.pow(t / DROP, 1.6);
 		oy = t < 5.2 ? 0.45 : 0.4;
-		ox = t < 5.2 ? 0.5 : 0.3;
+		ox = t < 5.2 ? 0.5 : 0.28;
 	} else {
 		const fraco = nb >= 36 ? 0.35 : 1;
 		escala += fraco * 0.045 * solta((nb % 1) * BEAT, 0.3);
