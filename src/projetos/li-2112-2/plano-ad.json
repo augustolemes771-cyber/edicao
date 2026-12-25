@@ -72,13 +72,99 @@
   }
  ],
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   1.07,
+   1.25
+  ],
+  [
+   3.35,
+   3.45
+  ],
+  [
+   5.12,
+   5.3
+  ],
+  [
+   8.38,
+   8.5
+  ],
+  [
+   10.84,
+   11.0
+  ],
+  [
+   14.66,
+   14.85
+  ],
+  [
+   15.8,
+   15.95
+  ],
+  [
+   16.48,
+   16.65
+  ],
+  [
+   22.7,
+   22.95
+  ],
+  [
+   28.4,
+   28.56
+  ],
+  [
+   36.68,
+   36.9
+  ],
+  [
+   40.3,
+   40.46
+  ],
+  [
+   41.65,
+   41.86
+  ],
+  [
+   53.28,
+   53.42
+  ],
+  [
+   53.86,
+   54.05
+  ],
+  [
+   57.28,
+   57.36
+  ],
+  [
+   73.78,
+   74.05
+  ],
+  [
+   83.85,
+   83.96
+  ],
+  [
+   84.17,
+   84.42
+  ],
+  [
+   94.9,
+   95.08
+  ],
+  [
+   105.3,
+   105.55
+  ]
+ ],
  "_avisos": [
   "Transcrição encaixada por alinhamento forçado MMS_FA (out/li-2112-1-alinhar.py); original em transcricao-orig.json.",
   "'b@rriga' censurada na legenda; mudo 51,97-52,42 medido pela energia (transcricao-editada por causa do @ é falsa conhecida).",
   "Fotos recortadas da própria ref 1792771746691 (1ª = jeans, 4ª = desenho da calça roxa, 'joroba de búfalo'), sem tela dividida; a 1ª fica à direita, acima do dedo dela; headline no topo como na ref 1789378895428.",
   "Sem tomada errada: 'o intestino travado. Quando o intestino' é a copy.",
-  "_musica é só o nome do arquivo; nenhuma música entra no vídeo (regra 13)."
+  "_musica é só o nome do arquivo; nenhuma música entra no vídeo (regra 13).",
+  "manter curtos: /s/ e vogais fracas de começo/fim de palavra que o corte de pausas comia (medidos pela energia, out/li-2112-1-bordas.py)."
  ],
  "_pendenciasUsuario": []
 }
