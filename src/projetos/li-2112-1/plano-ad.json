@@ -65,7 +65,7 @@
   },
   {
    "de": 80.33,
-   "ate": 999,
+   "ate": 96.8,
    "img": "public/projetos/li-2112-1/mounjarin-psyllium.webp",
    "modo": "topo"
   }
@@ -94,6 +94,94 @@
   [
    1.02,
    1.15
+  ],
+  [
+   5.44,
+   5.6
+  ],
+  [
+   9.02,
+   9.3
+  ],
+  [
+   10.9,
+   11.06
+  ],
+  [
+   13.74,
+   13.95
+  ],
+  [
+   16.1,
+   16.3
+  ],
+  [
+   18.76,
+   18.95
+  ],
+  [
+   25.25,
+   25.42
+  ],
+  [
+   41.74,
+   41.9
+  ],
+  [
+   44.4,
+   44.7
+  ],
+  [
+   46.95,
+   47.1
+  ],
+  [
+   52.95,
+   53.08
+  ],
+  [
+   55.76,
+   55.95
+  ],
+  [
+   59.08,
+   59.25
+  ],
+  [
+   62.05,
+   62.2
+  ],
+  [
+   68.15,
+   68.26
+  ],
+  [
+   70.0,
+   70.1
+  ],
+  [
+   70.26,
+   70.45
+  ],
+  [
+   72.38,
+   72.6
+  ],
+  [
+   73.36,
+   73.55
+  ],
+  [
+   78.3,
+   78.55
+  ],
+  [
+   79.85,
+   80.06
+  ],
+  [
+   93.27,
+   93.45
   ]
  ],
  "_avisos": [
@@ -101,7 +189,8 @@
   "Transcrição encaixada por alinhamento forçado MMS_FA (out/li-2112-1-alinhar.py); original em transcricao-orig.json.",
   "'b@rriga' censurada na legenda; mudo 42,62-43,10 medido pela energia (transcricao-editada por causa do @ é falsa conhecida).",
   "Fotos recortadas da própria ref 1792771746691 (1ª = jeans, 4ª = desenho da calça roxa, 'joroba de búfalo'), sem tela dividida; headline no topo como na ref 1789378895428.",
-  "_musica é só o nome do arquivo; nenhuma música entra no vídeo (regra 13)."
+  "_musica é só o nome do arquivo; nenhuma música entra no vídeo (regra 13).",
+  "manter curtos: /s/ e vogais fracas de começo/fim de palavra que o corte de pausas comia (medidos pela energia, out/li-2112-1-bordas.py)."
  ],
  "_pendenciasUsuario": [],
  "rostoY": 884,
