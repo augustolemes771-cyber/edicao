@@ -154,7 +154,7 @@
   "confidence": 0.99954
  },
  {
-  "text": " uns",
+  "text": " os",
   "startMs": 7424,
   "endMs": 7524,
   "timestampMs": null,
@@ -917,11 +917,18 @@
   "confidence": 0.99991
  },
  {
-  "text": " coisa",
+  "text": " coisa,",
   "startMs": 52800,
-  "endMs": 53240,
+  "endMs": 53200,
   "timestampMs": null,
   "confidence": 0.999969
+ },
+ {
+  "text": " ela",
+  "startMs": 53200,
+  "endMs": 53420,
+  "timestampMs": null,
+  "confidence": 0.768544
  },
  {
   "text": " tem",

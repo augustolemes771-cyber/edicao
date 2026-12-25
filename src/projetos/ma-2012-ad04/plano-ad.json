@@ -1,0 +1,56 @@
+{
+ "_roteiro": "Mariana: 20/12 AD 04 - Super Fibras (Soufit) (não mostra o produto: B-roll do pote SEM FUNDO no canto, como na ref); sem legenda, sem headline, sem música; partes em AZUL (gancho e nomes) na voz IA edge-tts Francisca (a mesma da ref 1797688850702) misturada nas pausas gravadas; lista numerada 1-4 à esquerda como na ref; seta do CTA até o fim",
+ "_copy": "4 ingredientes que toda mulher que não consegue fazer o número 2 precisa conhecer antes de comprar mais um chá. Opa, vem comigo! Cúrcuma, nota 4. Ingrediente muito usado em rotinas de bem-estar e alimentação equilibrada. Mas sozinha ela não dá conta, por isso essa nota. Magnésio, nota 3. Mineral que contribui pro metabolismo de energia e pro funcionamento normal do corpo no dia a dia. Inulina, top 2. Fibra prebiótica de origem vegetal, que cuida da sua alimentação por dentro, e não só por fora. Psyllium, top 1. Fibra da casca da semente, uma das mais usadas em dietas ricas em fibras. Contribui pra aumentar a ingestão diária de forma prática. Só que comprar tudo isso separado, um psyllium num pote, uma inulina em outro, um magnésio em outro, uma cúrcuma em outro, sai caro. Faz a conta. E você ainda vira um porta-comprimidos ambulante. Por isso eu peguei o Super Fibras aqui, da Soufit. Ele junta 4 tipos de fibra e ainda vem com magnésio, L-glutamina e cúrcuma, tudo no mesmo dosador. São 5,7g de fibras, 100mg de magnésio e 1000mg de L-glutamina por dose. É sem lactose, sem glúten e tem sabor agradável. Você dilui 1 dosador em 200ml de água e pronto. Tá saindo bem mais em conta comprar por aqui do que em farmácia. Pra não correr o risco de pegar um produto que não é o original, eu recomendo pegar da loja oficial aqui.\u000b Você clica no link aqui abaixo e cai direto na página do produto, com a ficha completa. Clica e garante o seu antes que acabe.",
+ "semLegenda": true,
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "cortar": [
+  [
+   96.25,
+   102.55
+  ],
+  [
+   114.4,
+   121.62
+  ]
+ ],
+ "manter": [
+  [
+   0,
+   6.12
+  ],
+  [
+   11.77,
+   12.55
+  ],
+  [
+   26.67,
+   27.58
+  ],
+  [
+   40.57,
+   41.38
+  ],
+  [
+   52.55,
+   53.2
+  ]
+ ],
+ "_avisos": [
+  "Ela gravou só 1 s calada antes do 'Opa': o gancho da IA usa 2,2 s + 2,8 s das pausas das duas regravações dela (que não entram no vídeo), só para a frente e sem repetir, mais o começo original. Tempos do bruto novo = original + 5,0 s.",
+  "cortar 96,25-102,55: 'São 7,5... De novo.'; cortar 114,40-121,62: 'Você dilui um dosador em 200 ml' (1ª tomada, engolida pelo Whisper; regravada inteira logo depois)."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "Voz na IA, mesma voz da ref, nas partes em azul",
+   "temos": "sem ElevenLabs (sem créditos)",
+   "fez": "voz neural grátis Francisca (a mesma dos ADs iguais já entregues)",
+   "pergunta": "A voz Francisca serve? [manter Francisca] [outra voz que você mandar]",
+   "bloqueia": false
+  }
+ ]
+}

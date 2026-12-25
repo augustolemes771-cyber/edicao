@@ -1,0 +1,52 @@
+{
+ "_roteiro": "Mariana: 20/12 AD 03 - Fit Hair (Always Fit) (não mostra o produto: B-roll do pote SEM FUNDO no canto, como na ref); sem legenda, sem headline, sem música; partes em AZUL (gancho e nomes) na voz IA edge-tts Francisca (a mesma da ref 1797688850702) misturada nas pausas gravadas; lista numerada 1-4 à esquerda como na ref; seta do CTA até o fim",
+ "_copy": "4 nutrientes que toda mulher com queda de cabelo precisa conhecer antes de comprar mais uma ampola. Opa, vem comigo! Biotina, nota 4. Contribui pro metabolismo e pra manutenção de cabelo e pele. Mas sozinha ela não dá conta, por isso essa nota Zinco bisglicinato, nota 3. Contribui pra manutenção de cabelos e unhas normais e dá aquela sensação de fio mais firme. Cisteína, top 2. A proteína que forma o cabelo, que cuida por dentro, e não só por fora. Ferro bisglicinato, top 1. Contribui pro transporte de oxigênio até a raiz e contribui para redução de cabelos quebradiços e fracos Só que comprar tudo isso separado, ferro num pote, zinco em outro, uma cisteína em outro, uma biotina em outro, sai caro. Faz a conta. E você ainda vira um porta-comprimidos ambulante. Por isso eu peguei o Fit Hair aqui, da Always Fit. \u000bEle junta mais de 15 nutrientes na mesma fórmula: essas 4 e mais cobre, selênio, B12 metilcobalamina (a forma ativa), vitamina C, vitamina E, o complexo B e colágeno hidrolisado, tudo na mesma cápsula. \u000bO produto segue as normas da Anvisa e os minerais vêm na forma bisglicinato, que é uma forma de alta absorção.\u000b Tá saindo bem mais em conta comprar por aqui do que em farmácia. \u000bPra não correr o risco de pegar um produto que não é o original, eu recomendo pegar da loja oficial aqui. Você clica no link aqui abaixo e cai direto na página do produto, com a ficha completa.\u000b Clica e garante o seu antes que acabe.",
+ "semLegenda": true,
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "cortar": [
+  [
+   108.62,
+   111.35
+  ]
+ ],
+ "manter": [
+  [
+   0,
+   5.12
+  ],
+  [
+   6.78,
+   7.62
+  ],
+  [
+   21.52,
+   23.02
+  ],
+  [
+   34.34,
+   35.22
+  ],
+  [
+   43.57,
+   45.05
+  ]
+ ],
+ "_avisos": [
+  "Ela gravou só 1,8 s calada antes do 'Opa': o gancho da IA usa 3,3 s da pausa seguinte dela (3,55-6,85 s), só para a frente e sem repetir, mais o começo original.",
+  "cortar 108,62-111,35: 'você clica no... De novo.' (tomada errada, regravada logo depois)."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "Voz na IA, mesma voz da ref, nas partes em azul",
+   "temos": "sem ElevenLabs (sem créditos)",
+   "fez": "voz neural grátis Francisca (a mesma dos ADs iguais já entregues)",
+   "pergunta": "A voz Francisca serve? [manter Francisca] [outra voz que você mandar]",
+   "bloqueia": false
+  }
+ ]
+}

@@ -45,7 +45,7 @@
    "modo": "canto",
    "box": [
     65,
-    1330,
+    1450,
     950,
     176
    ]
@@ -88,11 +88,16 @@
    "de": 47.42,
    "arquivo": "public/projetos/ma-2012-ad01/piii.wav",
    "dur": 0.47,
-   "volume": 1.0
+   "volume": 0.35
   }
  ],
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   0.88,
+   1.02
+  ]
+ ],
  "legenda": "meio",
  "estiloLegenda": "vermelho",
  "headline": null,
