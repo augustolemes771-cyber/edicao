@@ -42,7 +42,8 @@
   "manter: bordas em que o corte de pausa comia /s/ ou voz (medido em blocos de 20 ms, out/v2212-ad04-bordas.py).",
   "B-roll sem fundo sobreposto depois do montar-ads (base out/v2212-ad04-final-base.mp4). Remontar exige refazer a sobreposição.",
   "Pote no canto de cima à direita (x 815, y 110, 245 px): na 1ª versão (x 720, 280 px) encostava no rosto em 'esse daqui é um magnésio já completo'.",
-  "Início: manter 0,44-0,62 s para não comer o /t/ de 'Tomei' (sibilante sobe a partir de 0,50 s)."
+  "Início: manter 0,44-0,62 s para não comer o /t/ de 'Tomei' (sibilante sobe a partir de 0,50 s).",
+  "Vírgula de grafia em 'treonato,' para a legenda não juntar o 'E' que vem depois da pausa. Reprova legenda-sincronia 63,1-67,2 s da remontagem anterior = Whisper do final ~0,9 s adiantado: energia do final mostra 'treonato' até 64,12, pausa 64,12-64,28, 'e' 64,28 e 'cada' 64,48 (legenda: 64,34 e 64,48)."
  ],
  "_pendenciasUsuario": [],
  "_produtoSobreposto": {
