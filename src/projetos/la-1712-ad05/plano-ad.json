@@ -1,14 +1,73 @@
 {
  "_roteiro": "Larissa: 17/12 AD 05 - Creatina 3 em 1 Soufit (MOSTRA os potes de 'Em vez de comprar tudo separado' até o fim: sem B-roll); gancho com roupa normal, corpo de jaleco; piii em 'pochete' e 'bucho'; legenda vermelho (letras brancas, borda preta, marcação vermelha); seta do CTA até o fim; sem headline; sem música",
  "_copy": "Bom, hoje é meu quarto dia tomando creatina e tome cuidado com o que você tá comprando, porque tem muita coisa errada por aí. Fica comigo que eu vou te explicar o que você precisa saber antes de começar a usar. Bom, muita gente toma creatina e fala que depois não vê efeito nenhum, e eu vou te explicar o porquê de uma forma bem direta. Eu sempre fui a mais tabarreta das minhas amigas. Reta, com pochete marcando e sem nada de corpo. Eu tentei academia, hipercalórico, treino doido da internet, e eu só ganhava bucho. E o problema não era tomar. Eu até tomava com a melhor das intenções. O problema é o que vem junto. A creatina é a que satura os estoques de energia rápida do músculo. Ela deixa o glúteo e o braço mais cheios. Por isso ela é tão procurada por quem treina e não vê o corpo mudar. Só que o erro começa na forma. A creatina pura, sozinha, normalmente é aquela que tem gosto arenoso e que você enjoa de tomar. E aí você toma um dia, esquece no outro, e nunca satura. E a creatina só funciona quando você toma todo dia, no mesmo horário. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. Treino bom não é só músculo. Se você treina ansiosa, com a cabeça a mil, sem foco, o treino não rende. E se você não relaxa depois, não recupera. A creatina não trabalha sozinha. Ela precisa de duas amigas: a L-Teanina e o GABA. E é exatamente por isso que muita gente treina, treina, treina e não sente diferença nenhuma. Mas agora vem a parte prática. Em vez de comprar tudo separado, que sai caríssimo, e virar um porta-suplementos ambulante, esse produto aqui, a Creatina 3 em 1 da Soufit, me chamou muito a atenção. Ela tem 5g de creatina monohidratada, a dose-padrão validada pela ciência, mais 200mg de L-Teanina e 300mg de GABA. Tudo numa dose só, no sabor Pink Lemonade. Ou seja, você não precisa montar a fórmula sozinha. A creatina cuida do músculo. Foi o que a minha amiga me indicou, e é um suplemento muito usado lá fora. Já deixei o link aqui embaixo. Se estiver aparecendo, é porque ainda tem estoque disponível.",
- "_avisos": [],
+ "_avisos": [
+  "Transcrição encaixada palavra a palavra por alinhamento forçado MMS_FA; original do Whisper em transcricao-orig.json.",
+  "Bipes medidos pela energia (blocos de 20 ms); palavra censurada com @ na legenda: a reprova transcricao-editada é a falsa conhecida (14/12).",
+  "REPETIÇÃO SUSPEITA do ads-literal = repetições da própria copy; uma tomada só, nada cortado por tomada.",
+  "Whisper do bruto travou em 70-128 s (repetiu frases que ela não disse duas vezes e pulou 'Então, presta atenção... treino bom'): trecho reescrito pela fala ouvida em whisper-janela 69-95, 94-120 e 118-146 s. As palavras tiradas são alucinação, não fala.",
+  "Potes com rótulo invertido: a câmera frontal gravou espelhado; mantido como gravado."
+ ],
  "_pendenciasUsuario": [],
  "headline": null,
  "legenda": "meio",
  "estiloLegenda": "vermelho",
  "semGrafia": true,
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   0.72,
+   0.82
+  ],
+  [
+   3.86,
+   4.12
+  ],
+  [
+   25.48,
+   26.13
+  ],
+  [
+   32.9,
+   33.48
+  ],
+  [
+   40.55,
+   40.7
+  ],
+  [
+   52.68,
+   52.8
+  ],
+  [
+   66.82,
+   67.02
+  ],
+  [
+   78.64,
+   78.74
+  ],
+  [
+   81.48,
+   81.62
+  ],
+  [
+   112.2,
+   112.32
+  ],
+  [
+   121.9,
+   121.97
+  ],
+  [
+   128.42,
+   128.56
+  ],
+  [
+   141.83,
+   141.94
+  ]
+ ],
  "fotos": [],
  "produto": [],
  "mudosBruto": [
@@ -35,7 +94,7 @@
    "volume": 0.36
   }
  ],
- "seta": 139.79,
+ "seta": 139.97,
  "_produtoFisico": true,
  "_musica": "Espresso - Sabrina Carpenter"
 }
