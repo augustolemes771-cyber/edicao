@@ -17,14 +17,28 @@
    98.95
   ]
  ],
- "manter": [],
+ "manter": [
+  [
+   3.2,
+   3.5
+  ],
+  [
+   13.2,
+   13.42
+  ],
+  [
+   60.7,
+   60.86
+  ]
+ ],
  "split": [],
  "fotos": [],
  "produto": [],
  "_avisos": [
   "Transcrição encaixada por alinhamento forçado MMS_FA (Whisper adiantava até 2,3 s); original em transcricao-orig.json.",
   "MARCA DIVERGE: a pasta/título diz Revita, a ficha chuta Creatina Soufit; ela fala e mostra o Magnésio 5 em 1 da Soufit. Sem B-roll.",
-  "cortar 52,3-54,3: tomada engolida pelo Whisper ('E essa é uma forma', recomeçada). cortar 90,2-98,95: 1ª tomada da frase do produto ('esse produto aqui, ó, o magnésio 5 em 1 da Soufit... Esse aqui, ó.'); fica a última."
+  "cortar 52,3-54,3: tomada engolida pelo Whisper ('E essa é uma forma', recomeçada). cortar 90,2-98,95: 1ª tomada da frase do produto ('esse produto aqui, ó, o magnésio 5 em 1 da Soufit... Esse aqui, ó.'); fica a última.",
+  "manter: palavras fracas que o corte de pausa comeria (medidas pelo alinhamento e energia)."
  ],
  "semGrafia": true
 }

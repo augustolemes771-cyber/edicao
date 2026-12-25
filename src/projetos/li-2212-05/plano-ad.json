@@ -8,7 +8,20 @@
  "_musica": "Espresso - Sabrina Carpenter",
  "_pendenciasUsuario": [],
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   14.35,
+   14.52
+  ],
+  [
+   37.1,
+   37.23
+  ],
+  [
+   63.9,
+   64.1
+  ]
+ ],
  "split": [],
  "fotos": [],
  "produto": [
@@ -41,6 +54,7 @@
  "_avisos": [
   "Transcrição encaixada por alinhamento forçado MMS_FA (Whisper adiantava até 1,7 s); original em transcricao-orig.json.",
   "REPETIÇÕES do ads-literal = frases paralelas da copy; nenhuma tomada errada.",
-  "Render por out/la-1812-ad03b-montar.py (montar-ads com fotos em yuva420p) para manter a transparência do PNG."
+  "Render por out/la-1812-ad03b-montar.py (montar-ads com fotos em yuva420p) para manter a transparência do PNG.",
+  "manter: palavras fracas que o corte de pausa comeria (medidas pelo alinhamento e energia)."
  ]
 }

@@ -13,14 +13,28 @@
    57.9
   ]
  ],
- "manter": [],
+ "manter": [
+  [
+   18.1,
+   18.27
+  ],
+  [
+   63.68,
+   63.97
+  ],
+  [
+   102.78,
+   102.9
+  ]
+ ],
  "split": [],
  "fotos": [],
  "produto": [],
  "_avisos": [
   "Transcrição encaixada por alinhamento forçado MMS_FA (Whisper adiantava até 3,3 s); original em transcricao-orig.json.",
   "cortar 54,95-57,9: tomada engolida pelo Whisper ('Isso significa que se você toma, mas', recomeçada); fica a última.",
-  "'toma, toma, toma' é da copy."
+  "'toma, toma, toma' é da copy.",
+  "manter: palavras fracas que o corte de pausa comeria (medidas pelo alinhamento e energia)."
  ],
  "semGrafia": true
 }
