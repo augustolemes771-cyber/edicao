@@ -321,7 +321,7 @@ const mundo: Mundo = {
 	],
 	pilulas: [
 		{texto: 'VOCÊ', de: 0.4, ate: T.dentro, ponto: 'voce', cor: '#c9a86a'},
-		{texto: 'ESPORO DORMINDO', de: T.esporo, ate: T.terra, ponto: [0, 0.1, 1.3], cor: ESPORO},
+		{texto: 'ESPORO DORMINDO', de: T.esporo, ate: T.terra, ponto: 'voce', cor: ESPORO},
 		{texto: 'VIVE NA TERRA', de: T.terra + 1, ate: T.panela, ponto: [-22, -1.6, 3.4], cor: ESPORO},
 		{texto: '100 °C: QUASE TUDO MORRE', de: T.panela + 1, ate: T.nao, ponto: [-11, 5.2, 0], cor: '#e5484d'},
 		{texto: 'O ESPORO SOBREVIVE', de: T.nao, ate: T.ceia, ponto: 'voce', cor: ESPORO},
