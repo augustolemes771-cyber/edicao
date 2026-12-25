@@ -3,3 +3,4 @@
 Regras aprendidas nos vídeos deste tema. O Claude lê isto antes de editar e acrescenta uma linha datada quando o usuário aprova ou corrige algo.
 
 - 2026-12-24 (aleatorios-2412-2313): áudio do iPhone nos .mov é a 2ª trilha (a 1ª é apple_apac, que o ffmpeg não abre).
+- 2026-12-24 (aleatorios-2412-2313): 1ª prévia entregue em Drive/Pesca gabriel/previas (28 s, batida aos 7,1 s, 7 fisgadas na batida); aguardando o retorno. Modo Studio não vale para a prévia quando ele pede no Drive.
