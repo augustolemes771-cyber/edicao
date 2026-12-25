@@ -53,22 +53,24 @@
  ],
  "mudosBruto": [
   [
-   53.17,
+   53.13,
    53.92
   ]
  ],
  "sons": [
   {
-   "de": 53.17,
+   "de": 53.13,
    "arquivo": "public/projetos/la-1812-ad03b/piii.wav",
-   "dur": 0.75,
-   "volume": 0.35
+   "dur": 0.79,
+   "volume": 0.3
   }
  ],
  "_avisos": [
   "Transcrição encaixada por alinhamento forçado MMS_FA (Whisper adiantava até ~1 s); original em transcricao-orig.json. Palavra bipada censurada com @ na legenda (transcricao-editada do portão é esperada).",
   "cortar 44,3-50,1: 'Depois que eu comecei a tomar esse daqui, o meu corpo desinflamou' dita 2 vezes; fica a última.",
-  "Clipe da ref (3,85 s) em ritmo 1,65x mais lento para cobrir a divisão inteira sem emenda de loop."
+  "Clipe da ref (3,85 s) em ritmo 1,65x mais lento para cobrir a divisão inteira sem emenda de loop.",
+  "Render por out/la-1812-ad03b-montar.py (montar-ads com as fotos em yuva420p): o montar-ads padrão perde a transparência do PNG.",
+  "Seta no CTA final ('E nesse link aqui embaixo', 72,47 s), depois do 'desinflamou', na ordem da coluna EDITOR; o aviso seta-atraso conta do 1º 'link'."
  ],
  "rostoY": 621,
  "olhosY": 555
