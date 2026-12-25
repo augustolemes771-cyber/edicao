@@ -151,7 +151,7 @@ const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => {
 			{[-1, 1].map((l) =>
 				[0, 1, 2, 3].map((k) => {
 					const u = (((q * 0.006 + k / 4 + (l > 0 ? 0.1 : 0)) % 1) + 1) % 1;
-					const z = -18 + u * 17;
+					const z = -18 + u * 13;
 					return (
 						<group key={`${l}${k}`} position={[0, 0.15, z]}>
 							<Caixa p={[l * 16, 0, 0]} t={[23, 0.18 + Math.sin(u * Math.PI) * 0.5, 0.45]} c="#ffffff" op={0.85} brilho={0.5} />
@@ -178,7 +178,7 @@ const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => {
 					})
 				: null}
 			{nome > 0 && s < T.pare
-				? [-10, -16, -28].map((z, i) => <Seta key={z} p={[0, 0.5, z - ((q * 0.04) % 3)]} a={Math.PI} c={i % 2 ? AMAR : VERM} e={nome} />)
+				? [-10, -16, -28].map((z, i) => <Seta key={z} p={[0, -1.3, z - ((q * 0.04) % 3)]} a={Math.PI} c={i % 2 ? AMAR : VERM} e={nome} />)
 				: null}
 			{/* saída: de lado, e depois de volta com as ondas */}
 			{s > T.lado && s < T.sentiu
@@ -219,7 +219,9 @@ const mundo: Mundo = {
 		[T.falha + 1, [5, 22, 10], [0, -2, -9], 50],
 		[T.retorno + 0.8, [0, 20, 14], [0, -1, -12], 50],
 		[T.pe + 1, [-2, 4, 10], [0, -0.6, 0], 46, 'g'],
-		[T.percebe + 1.5, [1, 6, -13], [0, 0.4, 6], 50, 'g'],
+		[T.pe + 2.4, [-9, 7, 4], [0, 0, 0], 50, 'g'],
+		[T.percebe, [-8, 7, -8], [0, 0.2, 3], 50, 'g'],
+		[T.percebe + 1.7, [1, 6, -13], [0, 0.4, 6], 50, 'g'],
 		[T.chegar + 1.5, [9, 9, 9], [0, 0, -1], 50, 'g'],
 		[T.instinto + 1, [-1, 5, 11], [0, 0, 0], 46, 'g'],
 		[T.contra + 2, [3, 4, 10], [0, 0, 0], 46, 'g'],
@@ -230,7 +232,7 @@ const mundo: Mundo = {
 		[T.canal, [-1, 17, 15], [1, -1, -1], 52, 'g'],
 		[T.depois + 1.2, [-5, 12, 14], [0, -1, 1], 50, 'g'],
 		[T.empurram + 0.8, [-6, 6, 10], [0, 0, 0], 48, 'g'],
-		[T.melhor + 1.5, [-5, 7, -13], [1.4, 1.8, 3], 50, 'g'],
+		[T.melhor + 1.5, [-6, 9, -17], [1.4, 3.4, 3], 52, 'g'],
 		[T.sentiu + 1.2, [1, 3, 10], [0, 0, 0], 46, 'g'],
 		[T.fim, [-1, 3.2, 10.5], [0, 0, 0], 46, 'g'],
 	],
