@@ -1,5 +1,5 @@
 {
- "gancho": 21.3,
+ "gancho": 21.6,
  "resto": 40.8,
  "pares": [
   {
@@ -13,75 +13,75 @@
    ],
    "r": [
     4.3,
-    5.8
+    6.1
    ],
    "falaR": [
-    4.5,
-    5.6
+    4.8,
+    5.9
    ],
-   "lento": 3.39
+   "lento": 4.45
   },
   {
    "q": [
-    5.8,
-    9.0
+    6.1,
+    9.3
    ],
    "falaQ": [
-    6.48,
-    8.85
+    6.78,
+    9.15
    ],
    "r": [
-    9.0,
-    10.4
+    9.3,
+    10.7
    ],
    "falaR": [
-    9.17,
-    10.13
+    9.47,
+    10.43
    ],
    "lento": 1.3
   },
   {
    "q": [
-    10.4,
-    13.8
+    10.7,
+    14.1
    ],
    "falaQ": [
-    10.98,
-    13.65
+    11.28,
+    13.95
    ],
    "r": [
-    13.8,
-    15.8
+    14.1,
+    16.1
    ],
    "falaR": [
-    14.05,
-    15.6
+    14.35,
+    15.9
    ],
    "lento": 1.5
   },
   {
    "q": [
-    15.8,
-    19.9
+    16.1,
+    20.2
    ],
    "falaQ": [
-    16.5,
-    19.72
+    16.8,
+    20.02
    ],
    "r": [
-    19.9,
-    21.3
+    20.2,
+    21.6
    ],
    "falaR": [
-    20.07,
-    21.0
+    20.37,
+    21.3
    ],
    "lento": 1.83
   }
  ],
  "suave": true,
  "avisos": [
-  "AVISAR O USUÁRIO: par 1, quem responde em câmera lenta 3.39x (passa de 1,85x): a criadora não gravou a espera (1.30 s gravados para 4.30 s de fala da outra)"
+  "AVISAR O USUÁRIO: par 1, quem responde em câmera lenta 4.45x só no trecho parado (1.00 s gravado para 4.30 s de fala da outra); o gesto de levantar a taça roda em 1.0x"
  ],
  "congelado": [],
  "permitido": {}
