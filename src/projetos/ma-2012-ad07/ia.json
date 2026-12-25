@@ -1,0 +1,46 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "desloca": 6.200000000000003,
+ "segs": [
+  [
+   27.6,
+   30.4
+  ],
+  [
+   39.3,
+   42.7
+  ],
+  [
+   0.0,
+   109.76666666666667
+  ]
+ ],
+ "falas": [
+  {
+   "texto": "4 vitaminas do complexo B que toda mulher que acorda cansada, mesmo dormindo 8 horas, precisa conhecer antes de comprar mais um café.",
+   "inicio": 0.08,
+   "fim": 8.382
+  },
+  {
+   "texto": "Vitamina B6,",
+   "inicio": 12.921,
+   "fim": 14.18
+  },
+  {
+   "texto": "Vitamina B9,",
+   "inicio": 24.946,
+   "fim": 26.12
+  },
+  {
+   "texto": "Vitamina B7,",
+   "inicio": 36.808,
+   "fim": 38.08
+  },
+  {
+   "texto": "Vitamina B12,",
+   "inicio": 49.069,
+   "fim": 50.3
+  }
+ ],
+ "ganho_db": 1.0
+}
