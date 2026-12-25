@@ -36,6 +36,7 @@
  "_avisos": [
   "Ela gravou primeiro todas as falas da amiga (0-29 s) e depois todas as da especialista: bruto.mov reordenado na conversa da copy; gravação intacta em bruto-orig.mov.",
   "'Hum, entendi.' (fora da copy) ficou como reação da amiga antes de 'Então é por isso'.",
+  "'deve sair caríssimo' e 'porta comprimido' corrigidos no texto (o Whisper ouviu 'ser aí' e 'comprimida'; decodificação CTC = 'sai').",
   "Tempos por alinhamento forçado MMS_FA (Whisper original em transcricao-whisper.json).",
   "REPETIÇÕES SUSPEITAS do ads-literal = pergunta da amiga x resposta da especialista e frases paralelas da copy; nenhuma tomada errada."
  ],
