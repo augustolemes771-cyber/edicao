@@ -18,8 +18,14 @@ def mascara(Y, U, V):
         ys = fatia[0]
         area = (rot[fatia] == i).sum()
         cy = ndimage.center_of_mass(rot[fatia] == i)[0] + ys.start
-        fica[i] = area > 250 and ys.start < .42 * h and cy < .52 * h
-    m = fica[rot].astype(np.float32)
+        fica[i] = area > 1300 and ys.start < .42 * h and cy < .52 * h
+    ceu = fica[rot]
+    # manchas creme dentro das nuvens: claras e encostadas no céu já achado
+    perto = (y > 165) & (v <= 140) & (u >= 105)
+    perto[int(.52 * h):] = False
+    if ceu.any():
+        ceu = ndimage.binary_dilation(ceu, iterations=30, mask=perto | ceu)
+    m = ceu.astype(np.float32)
     m *= np.clip((y - 138) / 25, 0, 1)
     return ndimage.gaussian_filter(m, 1.2)
 
