@@ -51,7 +51,9 @@
  "_roteiro": "Fernanda: 19/12 AD 01 - Complexo B Revita Beauty (rot/fe.md linha 3052). Não mostra o produto em nenhum quadro: B-roll do pote SEM FUNDO, pequeno, no canto de cima à esquerda, sobreposto depois do render, em 'esse produto aqui' até 'já completo' e do CTA até o fim; piii em 'perigosa' (legenda PERIG@SA); legenda branca, borda preta, marcação vermelha (captura do EDITOR = padrão); seta do CTA até o fim; sem headline; sem música.",
  "_avisos": [
   "Tempos do Whisper trocados por alinhamento forçado MMS_FA (original em transcricao-whisper.json).",
-  "REPETIÇÕES SUSPEITAS do ads-literal = frases paralelas da copy; nenhuma tomada errada."
+  "REPETIÇÕES SUSPEITAS do ads-literal = frases paralelas da copy; nenhuma tomada errada.",
+  "Portão 'frase-repetida' ('vou te explicar agora') é falsa: são duas frases DIFERENTES da copy ('eu vou te explicar o que você precisa saber...' e 'eu vou te explicar o porquê...') e ela acrescentou 'agora' nas duas; cada uma segue para o seu complemento.",
+  "Portão 'legenda-sincronia' 52,1-54,4 e 83,7-85,8 s: falso, medido pela energia no bruto (B6 em 61,8-62,4; 'a sua fórmula' /s/ 99,86 e /f/ 100,04)."
  ],
  "seta": 118.81,
  "_produtoSobreposto": [
