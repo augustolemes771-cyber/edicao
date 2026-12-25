@@ -1,6 +1,6 @@
 [
  {
-  "text": "Hoje",
+  "text": " Hoje",
   "startMs": 620,
   "endMs": 620,
   "timestampMs": null,
@@ -49,8 +49,15 @@
   "confidence": 0.999003
  },
  {
-  "text": " superfibras",
+  "text": " Super",
   "startMs": 2710,
+  "endMs": 3250,
+  "timestampMs": null,
+  "confidence": 0.965663
+ },
+ {
+  "text": " Fibras",
+  "startMs": 3250,
   "endMs": 3790,
   "timestampMs": null,
   "confidence": 0.965663
@@ -2051,8 +2058,15 @@
   "confidence": 0.75346
  },
  {
-  "text": " Superfibras",
+  "text": " Super",
   "startMs": 99400,
+  "endMs": 99810,
+  "timestampMs": null,
+  "confidence": 0.945012
+ },
+ {
+  "text": " Fibras",
+  "startMs": 99810,
   "endMs": 100220,
   "timestampMs": null,
   "confidence": 0.945012
@@ -2695,8 +2709,15 @@
   "confidence": 0.992208
  },
  {
-  "text": " Superfibras,",
+  "text": " Super",
   "startMs": 136550,
+  "endMs": 136945,
+  "timestampMs": null,
+  "confidence": 0.999205
+ },
+ {
+  "text": " Fibras,",
+  "startMs": 136945,
   "endMs": 137340,
   "timestampMs": null,
   "confidence": 0.999205
