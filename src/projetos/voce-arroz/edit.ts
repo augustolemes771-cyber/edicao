@@ -1,16 +1,25 @@
-import type {Edit} from '../../motor/plano';
+import {criarEdit, tempos} from '../../pecas/voce/motor';
 import transcricao from './transcricao.json';
 
-export const voceArroz: Edit = {
-	pasta: 'projetos/voce-arroz',
-	video: 'video.mp4',
-	formato: 'vertical',
-	verificarCurva: false,
-	regraCamera: false,
-	legenda: {estilo: 'palavra', enfase: []},
-	camera: (b) => [{tipo: 'foco', em: 0}],
+// "Você é o arroz que sobrou da ceia" (@lobaoooauauau). Sons: um discreto por evento.
+const t = tempos(transcricao);
+export const voceArroz = criarEdit({
+	projeto: 'voce-arroz',
+	peca: 'voceArroz',
 	transcricao,
-	// Notas faladas para a IA, no tempo original. Ex.: (o) => [[o.say('abre nota').inicio, o.say('fecha nota').fim]]
-	cortes: [],
-	cenas: (b) => [],
-};
+	enfase: ['arroz.', 'ceia', 'dormindo.', 'esporo,', 'não.', 'acorda.', 'dobrar', 'vinte', 'milhares.', 'toxina.', 'duas', 'uma.', 'geladeira,', 'virada.', 'resistir.', 'três', 'Lixo.', 'Comenta.', 'segue,'],
+	sons: [
+		[0.1, 'pro_pop', 0.6],
+		[t('Mas dentro'), 'pro_frase', 0.45],
+		[t('A panela'), 'pro_swipe', 0.5],
+		[t('Agora a ceia'), 'pro_whoosh', 0.5],
+		[t('O esporo acorda'), 'pro_pulso', 0.55],
+		[t('Uma vira duas'), 'pro_tick', 0.6],
+		[t('Sem cheiro'), 'pro_quebra', 0.4],
+		[t('Por isso'), 'pro_digita', 0.35],
+		[t('Depois disso'), 'pro_swipe', 0.5],
+		[t('Aqui vem'), 'pro_whoosh', 0.55],
+		[t('Passou a madrugada'), 'pro_pouso', 0.55],
+		[t('E segue'), 'pro_logo', 0.5],
+	],
+});
