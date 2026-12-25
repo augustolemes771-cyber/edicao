@@ -9,3 +9,4 @@ Regras aprendidas nos vídeos deste tema. O Claude lê isto antes de editar e ac
 - 2026-12-24 (aleatorios-2412-2313): a batida da música cai no instante em que a linha estica na água e faz o rastro (é a fisgada), não no estouro do peixe.
 - 2026-12-24 (aleatorios-2412-2313): APROVADO do segundo 20 em diante (rajada de um golpe por batida + comemoração em tempo real). Depois da 1ª fisgada, as demais caem no 'toma' da música (começo do compasso).
 - 2026-12-25 (aleatorios-2412-2313): sem efeito de mira/anel no estouro; o usuário pediu para tirar.
+- 2026-12-25 (aleatorios-2412-2313): APROVADO para render, com cor e céu tratados (montar.py + ceu.py: céu azul, verdes mais vivos; água e pessoas intactas).
