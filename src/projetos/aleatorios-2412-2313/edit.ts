@@ -19,7 +19,6 @@ const sons = [
 
 const cenas: Cena[] = [
 	{...p('pescaBase', 0, b(46), 'cheia'), sons},
-	p('pescaMira', 0, b(30)),
 	// suspense: só o "espera", junto da voz, no estouro perto da isca
 	texto(5.25, DROP - 0.1, 'espera…', 'calma'),
 	// nas fisgadas não entra texto (pedido de 24/12); só a comemoração no fim
