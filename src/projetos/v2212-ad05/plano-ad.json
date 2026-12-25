@@ -5,7 +5,20 @@
  "legenda": "meio",
  "headline": null,
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   45.17,
+   45.28
+  ],
+  [
+   48.55,
+   48.68
+  ],
+  [
+   89.6,
+   89.77
+  ]
+ ],
  "produto": [],
  "fotos": [],
  "split": [],
@@ -16,7 +29,8 @@
  "_avisos": [
   "SEÇÃO: a ficha casou v.md [342] (Magnésio Revita, 0,41), errada: a fala é 'Tomei o famoso Complexo B do TikTok por 30 dias', copy do 'AD 05 - Complexo B - Revita' de fe.md; o número também bate.",
   "Transcrição: o Whisper do bruto adiantava as palavras ~0,3 s (até 0,9 s). Tempos encaixados por alinhamento forçado MMS_FA (out/mc-2112-alinhar.py) antes do 1º montar; original em transcricao-orig.json.",
-  "Tomadas: uma tomada só; as repetições suspeitas (o problema não é/mas o problema é; B9 e a B12; Complexo B) são da copy. Nada cortado."
+  "Tomadas: uma tomada só; as repetições suspeitas (o problema não é/mas o problema é; B9 e a B12; Complexo B) são da copy. Nada cortado.",
+  "manter: bordas em que o corte de pausa comia /s/ ou voz (medido em blocos de 20 ms, out/v2212-ad04-bordas.py)."
  ],
  "_pendenciasUsuario": []
 }
