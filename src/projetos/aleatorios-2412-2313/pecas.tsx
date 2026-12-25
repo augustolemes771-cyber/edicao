@@ -17,9 +17,9 @@ const solta = (dt: number, dur: number) => (dt < 0 ? 0 : Math.pow(1 - lim(dt / d
 // batida do puxão e o ponto da água (0 a 1) onde o peixe estourou
 const GOLPES = [
 	{n: 0, x: 0.41, y: 0.22},
-	{n: 5, x: 0.3, y: 0.36},
+	{n: 5, x: 0.31, y: 0.43},
 	{n: 9, x: 0.39, y: 0.46},
-	{n: 14, x: 0.74, y: 0.47},
+	{n: 14, x: 0.82, y: 0.6},
 	{n: 17, x: 0.5, y: 0.4},
 	{n: 21, x: 0.7, y: 0.4},
 	{n: 27, x: 0.45, y: 0.44},
@@ -151,7 +151,7 @@ const Texto: React.FC<{cena: CenaPeca}> = ({cena}) => {
 	const calma = d.estilo === 'calma';
 	const golpe = d.estilo === 'golpe';
 	const escala = calma ? 1 + 0.05 * (t / dur) : 1 + (1 - e) * 1.1;
-	const tam = width * (calma ? 0.075 : golpe ? 0.19 : 0.12) * Math.min(1, 11 / Math.max(11, d.texto.length * (golpe ? 1.5 : 1)));
+	const tam = width * (calma ? 0.075 : golpe ? 0.19 : 0.12) * (calma ? 1 : Math.min(1, 11 / Math.max(11, d.texto.length * (golpe ? 1.5 : 1))));
 	return (
 		<div style={{position: 'absolute', top: height * 0.66, width, textAlign: 'center', fontFamily: 'AntonPesca', textTransform: 'uppercase', opacity: op, transform: `scale(${escala}) rotate(${golpe ? -4 : 0}deg)`, textShadow: '0 6px 24px rgba(0,0,0,0.75)'}}>
 			{d.pequeno ? <div style={{fontSize: width * 0.055, color: '#fff', letterSpacing: width * 0.012}}>{d.pequeno}</div> : null}
