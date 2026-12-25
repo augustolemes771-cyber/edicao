@@ -254,7 +254,7 @@ const mundo: Mundo = {
 		{texto: '2. PEÇA SOCORRO', de: T.braco + 0.4, ate: T.lado, ponto: 'voce', cor: VERDE},
 		{texto: '3. NADE DE LADO', de: T.lado + 1.2, ate: T.depois, ponto: 'voce', cor: VERDE},
 		{texto: 'VOLTE PELAS ONDAS', de: T.depois + 1, ate: T.melhor, ponto: 'voce', cor: VERDE},
-		{texto: 'GUARDA-VIDAS', de: T.melhor + 1.3, ate: T.sentiu, ponto: [14.6, 6.4, 1.8], cor: VERM},
+		{texto: 'GUARDA-VIDAS', de: T.melhor + 1, ate: T.melhor + 2.8, ponto: [14.6, 6.4, 1.8], cor: VERM},
 	],
 	titulos: [
 		{texto: 'VOCÊ É UM\nBANHISTA', de: 0, ate: 4.2},
