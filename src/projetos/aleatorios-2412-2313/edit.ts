@@ -13,8 +13,8 @@ const sons = [
 	...[0.7, 2.55, 4.4, 5.35, 6.25].map((t) => som(t, 'coracao', 0.9)),
 	som(DROP - 1.6, 'subida', 0.7),
 	som(DROP, 'boom', 1),
-	...[5, 9, 14, 17, 21, 27].map((n) => som(b(n), 'impacto', 0.7)),
-	...[4, 8, 12, 16, 20, 26, 30, 36].map((n) => som(b(n) - 0.12, 'pro_whoosh_curto', 0.6)),
+	...[4, 8, 12, 16, 20, 26].map((n) => som(b(n), 'impacto', 0.7)),
+	...[3, 7, 11, 15, 19, 25, 30, 36].map((n) => som(b(n) - 0.12, 'pro_whoosh_curto', 0.6)),
 ];
 
 const cenas: Cena[] = [
