@@ -132,9 +132,9 @@ export const Policia: React.FC<{s: number; T: D}> = ({s, T}) => {
 				const px = h ? 0 : (rnd(i, 1) - 0.5) * 11, py = h ? 3 : ((rnd(i, 2) * 8 + t * (0.6 + rnd(i, 3))) % 8), pz = h ? 1.4 : -3 + rnd(i, 4) * 4;
 				const giro = h ? (1 - eo(t / 0.8)) * 9 : 0;
 				return <group key={i} position={[px, py, pz]} rotation={[h ? 0 : Math.sin(t + i) * 0.4, h ? 0 : t * (rnd(i, 5) - 0.5), giro + (h ? -0.06 : rnd(i, 6) - 0.5)]} scale={h ? 1.7 * eo(t / 0.8) + 0.05 : 0.8}>
-					<mesh><planeGeometry args={[1.5, 2]} /><meshBasicMaterial color={[0.62, 0.58, 0.48]} side={THREE.DoubleSide} toneMapped={false} /></mesh>
+					<mesh><planeGeometry args={[1.5, 2]} /><meshBasicMaterial color={[0.27, 0.245, 0.19]} side={THREE.DoubleSide} toneMapped={false} /></mesh>
 					<mesh position={[0, 0.82, 0.01]}><planeGeometry args={[1.3, 0.18]} /><meshBasicMaterial color="#14100c" /></mesh>
-					<Quadro p={[0, 0.12, 0.02]} esc={0.36} moldura={false} luz={0.85} />
+					<Quadro p={[0, 0.12, 0.02]} esc={0.36} moldura={false} luz={0.5} />
 					{[-0.56, -0.68, -0.8].map((y) => <mesh key={y} position={[0, y, 0.01]}><planeGeometry args={[1.25, 0.05]} /><meshBasicMaterial color="#3a3228" /></mesh>)}
 				</group>;
 			})}
