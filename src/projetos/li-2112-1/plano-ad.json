@@ -1,0 +1,107 @@
+{
+ "_roteiro": "Lívia: 21/12 AD 01 - Mounjarin Psyllium (não mostra o produto: B-roll em tela dividida na 1ª menção e no CTA); headline branca (formato da ref 1789378895428), 3 fotos da ref 1792771746691 sem tela dividida, piii em 'barriga', legenda vermelho padrão, seta do CTA até o fim, sem música",
+ "_copy": "Essa é uma mensagem pra todas as mulheres que têm esse volume aqui. Se você tem isso, você não tá simplesmente com uns números a mais. Você pode estar com o intestino travado. Quando o intestino não funciona direito, a pessoa pode apresentar esse volume, a calça apertando no fim do dia, aquela sensação de peso, ir ao banheiro dia sim, dia não, ter mais vontade de comer doce e ter aquela famosa corcova de búfalo. Eu sei disso porque eu já passei por essas mudanças. Principalmente depois que eu tive meu primeiro bebê. Mas eu já vinha há muito tempo vendo muitas pessoas aqui no TikTok falando sobre uma coisa simples que ajuda a barriga a ficar mais leve e o intestino a funcionar melhor. E essa coisa tem chamado atenção aqui no TikTok Shop, com muita gente comentando e avaliando. E é esse Mounjarin Psyllium. Ele tem psyllium, que é uma fibra solúvel de origem vegetal. Ela absorve água e forma um gel aqui dentro, e isso ajuda o intestino a funcionar com mais regularidade e deixa a digestão mais leve. E a fórmula é simples: só psyllium, em cápsula, sem glúten, sem lactose e sem corantes artificiais, produzido no Brasil sob as normas da ANVISA. Eu vou deixar aqui embaixo o link da loja oficial dele aqui dentro do TikTok Shop, pra garantir uma compra segura e o produto original. Tá com uma promoção rolando agora. Então se eu fosse você, eu aproveitaria pra não perder o preço.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "headline": null,
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "fotos": [
+  {
+   "de": 0,
+   "ate": 5.5,
+   "img": "public/projetos/li-2112-1/headline.png",
+   "modo": "canto",
+   "box": [
+    65,
+    80,
+    950,
+    176
+   ]
+  },
+  {
+   "de": 2.2,
+   "ate": 5.5,
+   "img": "public/projetos/li-2112-1/foto1-volume.png",
+   "modo": "canto",
+   "box": [
+    16,
+    272,
+    480,
+    370
+   ]
+  },
+  {
+   "de": 14.85,
+   "ate": 16.33,
+   "img": "public/projetos/li-2112-1/foto4-calca.png",
+   "modo": "canto",
+   "box": [
+    16,
+    110,
+    430,
+    514
+   ]
+  },
+  {
+   "de": 26.65,
+   "ate": 28.85,
+   "img": "public/projetos/li-2112-1/foto-corcova.png",
+   "modo": "canto",
+   "box": [
+    205,
+    130,
+    670,
+    379
+   ]
+  }
+ ],
+ "produto": [
+  {
+   "de": 53.45,
+   "ate": 62.0,
+   "img": "public/projetos/li-2112-1/mounjarin-psyllium.webp",
+   "modo": "topo"
+  },
+  {
+   "de": 80.33,
+   "ate": 999,
+   "img": "public/projetos/li-2112-1/mounjarin-psyllium.webp",
+   "modo": "topo"
+  }
+ ],
+ "mudosBruto": [
+  [
+   42.62,
+   43.1
+  ]
+ ],
+ "sons": [
+  {
+   "de": 42.62,
+   "arquivo": "public/projetos/li-2112-1/piii.wav",
+   "dur": 0.48,
+   "volume": 1.6
+  }
+ ],
+ "cortar": [
+  [
+   38.05,
+   40.45
+  ]
+ ],
+ "manter": [
+  [
+   1.02,
+   1.15
+  ]
+ ],
+ "_avisos": [
+  "cortar 38,05-40,45: tomada recomeçada 'sobre uma coisa que simples,' (fica 'sobre uma coisa simples que ajuda'); o Whisper tinha engolido, palavras inseridas pela janela 36,8-46,6.",
+  "Transcrição encaixada por alinhamento forçado MMS_FA (out/li-2112-1-alinhar.py); original em transcricao-orig.json.",
+  "'b@rriga' censurada na legenda; mudo 42,62-43,10 medido pela energia (transcricao-editada por causa do @ é falsa conhecida).",
+  "Fotos recortadas da própria ref 1792771746691 (1ª = jeans, 4ª = desenho da calça roxa, 'joroba de búfalo'), sem tela dividida; headline no topo como na ref 1789378895428.",
+  "_musica é só o nome do arquivo; nenhuma música entra no vídeo (regra 13)."
+ ],
+ "_pendenciasUsuario": []
+}
