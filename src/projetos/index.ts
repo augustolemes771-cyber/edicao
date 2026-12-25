@@ -172,6 +172,11 @@ import {mitoAcucar} from './mito-acucar/edit';
 import {mitoPiscina} from './mito-piscina/edit';
 import {voceArroz} from './voce-arroz/edit';
 import {voceRepuxo} from './voce-repuxo/edit';
+import {fe1912Ad02} from './fe-1912-ad02/edit';
+import {fe1912Ad04} from './fe-1912-ad04/edit';
+import {fe1912Ad06} from './fe-1912-ad06/edit';
+import {fe1912Ad01} from './fe-1912-ad01/edit';
+import {fe1912Ad05} from './fe-1912-ad05/edit';
 
 export const projetos: Record<string, Edit> = {
 	'festa-2112-0122': festa21120122,
@@ -347,4 +352,9 @@ export const projetos: Record<string, Edit> = {
 	'mito-piscina': mitoPiscina,
 	'voce-arroz': voceArroz,
 	'voce-repuxo': voceRepuxo,
+	'fe-1912-ad02': fe1912Ad02,
+	'fe-1912-ad04': fe1912Ad04,
+	'fe-1912-ad06': fe1912Ad06,
+	'fe-1912-ad01': fe1912Ad01,
+	'fe-1912-ad05': fe1912Ad05,
 };
