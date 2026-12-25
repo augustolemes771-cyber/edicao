@@ -4,6 +4,8 @@
 import json, os, subprocess, sys, wave
 import numpy as np
 from scipy.interpolate import PchipInterpolator
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from ceu import bonito
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 P = os.path.join(RAIZ, 'public', 'projetos', 'aleatorios-2412-2313')
@@ -117,7 +119,7 @@ def main():
         lento, rl = quadros(clip, de, ate, 96) if min(vel) < .7 else (None, 0)
         for s, v in zip(ts, vel):
             fr, r = (lento, rl) if lento and v < .7 else (normal, rn)
-            enc.stdin.write(fr[min(len(fr) - 1, max(0, int(round((s - de) * r))))])
+            enc.stdin.write(bonito(fr[min(len(fr) - 1, max(0, int(round((s - de) * r))))]))
         print(f'{k + 1}/{len(SEGS)} IMG_{clip} quadros {f}-{fim} vel {min(vel):.2f}-{max(vel):.2f}', flush=True)
         f = fim
     enc.stdin.close(); enc.wait()
