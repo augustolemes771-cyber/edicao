@@ -1,0 +1,88 @@
+{
+ "gancho": 21.3,
+ "resto": 40.8,
+ "pares": [
+  {
+   "q": [
+    0.0,
+    4.3
+   ],
+   "falaQ": [
+    0.1,
+    4.15
+   ],
+   "r": [
+    4.3,
+    5.8
+   ],
+   "falaR": [
+    4.5,
+    5.6
+   ],
+   "lento": 3.39
+  },
+  {
+   "q": [
+    5.8,
+    9.0
+   ],
+   "falaQ": [
+    6.48,
+    8.85
+   ],
+   "r": [
+    9.0,
+    10.4
+   ],
+   "falaR": [
+    9.17,
+    10.13
+   ],
+   "lento": 1.12
+  },
+  {
+   "q": [
+    10.4,
+    13.8
+   ],
+   "falaQ": [
+    10.98,
+    13.65
+   ],
+   "r": [
+    13.8,
+    15.8
+   ],
+   "falaR": [
+    14.05,
+    15.6
+   ],
+   "lento": 1.36
+  },
+  {
+   "q": [
+    15.8,
+    19.9
+   ],
+   "falaQ": [
+    16.5,
+    19.72
+   ],
+   "r": [
+    19.9,
+    21.3
+   ],
+   "falaR": [
+    20.07,
+    21.0
+   ],
+   "lento": 1.83
+  }
+ ],
+ "suave": true,
+ "avisos": [
+  "AVISAR O USUÁRIO: par 1, quem responde em câmera lenta 3.39x (passa de 1,85x): a criadora não gravou a espera (1.30 s gravados para 4.30 s de fala da outra)"
+ ],
+ "congelado": [],
+ "permitido": {}
+}
