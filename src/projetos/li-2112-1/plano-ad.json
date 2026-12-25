@@ -81,7 +81,7 @@
    "de": 42.62,
    "arquivo": "public/projetos/li-2112-1/piii.wav",
    "dur": 0.48,
-   "volume": 1.6
+   "volume": 0.7
   }
  ],
  "cortar": [
@@ -190,7 +190,8 @@
   "'b@rriga' censurada na legenda; mudo 42,62-43,10 medido pela energia (transcricao-editada por causa do @ é falsa conhecida).",
   "Fotos recortadas da própria ref 1792771746691 (1ª = jeans, 4ª = desenho da calça roxa, 'joroba de búfalo'), sem tela dividida; headline no topo como na ref 1789378895428.",
   "_musica é só o nome do arquivo; nenhuma música entra no vídeo (regra 13).",
-  "manter curtos: /s/ e vogais fracas de começo/fim de palavra que o corte de pausas comia (medidos pela energia, out/li-2112-1-bordas.py)."
+  "manter curtos: /s/ e vogais fracas de começo/fim de palavra que o corte de pausas comia (medidos pela energia, out/li-2112-1-bordas.py).",
+  "piii com volume 0,7: medido no final e igualado ao nível da fala (com 1,6 ficava ~8 dB acima)."
  ],
  "_pendenciasUsuario": [],
  "rostoY": 884,

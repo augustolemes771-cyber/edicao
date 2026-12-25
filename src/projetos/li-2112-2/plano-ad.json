@@ -68,7 +68,7 @@
    "de": 51.97,
    "arquivo": "public/projetos/li-2112-2/piii.wav",
    "dur": 0.45,
-   "volume": 1.6
+   "volume": 0.7
   }
  ],
  "cortar": [],
@@ -164,7 +164,8 @@
   "Fotos recortadas da própria ref 1792771746691 (1ª = jeans, 4ª = desenho da calça roxa, 'joroba de búfalo'), sem tela dividida; a 1ª fica à direita, acima do dedo dela; headline no topo como na ref 1789378895428.",
   "Sem tomada errada: 'o intestino travado. Quando o intestino' é a copy.",
   "_musica é só o nome do arquivo; nenhuma música entra no vídeo (regra 13).",
-  "manter curtos: /s/ e vogais fracas de começo/fim de palavra que o corte de pausas comia (medidos pela energia, out/li-2112-1-bordas.py)."
+  "manter curtos: /s/ e vogais fracas de começo/fim de palavra que o corte de pausas comia (medidos pela energia, out/li-2112-1-bordas.py).",
+  "piii com volume 0,7: medido no final e igualado ao nível da fala (com 1,6 ficava ~8 dB acima)."
  ],
  "_pendenciasUsuario": []
 }
