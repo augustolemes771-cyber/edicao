@@ -11,7 +11,7 @@ def mascara(Y, U, V):
     u = U.reshape(h, 2, w, 2).mean((1, 3))
     v = V.reshape(h, 2, w, 2).mean((1, 3))
     # claro, não quente (pele, areia, telha) e não verde (mata, água)
-    m = (y > 138) & (v <= 132.5) & (u >= 123.5) & ~((u < 126) & (v < 124))
+    m = (y > 138) & (v <= 134) & (u >= 118) & ~((u < 126) & (v < 123))
     rot, n = ndimage.label(ndimage.binary_opening(m))
     fica = np.zeros(n + 1, bool)
     for i, fatia in enumerate(ndimage.find_objects(rot), 1):

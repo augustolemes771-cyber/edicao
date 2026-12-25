@@ -86,8 +86,8 @@ const Base: React.FC<{cena: CenaPeca}> = ({cena}) => {
 	// coração: a tela escurece e volta a cada duas batidas no suspense
 	const pulso = suspense ? solta((((t - DROP) % (2 * BEAT)) + 2 * BEAT) % (2 * BEAT), 0.5) : 0;
 	const filtro = suspense
-		? `saturate(${(0.55 + 0.2 * (t / DROP)).toFixed(3)}) contrast(1.12) brightness(${(0.86 - 0.06 * pulso).toFixed(3)})`
-		: `saturate(1.28) contrast(1.1) brightness(0.98)`;
+		? `saturate(${(0.88 + 0.12 * (t / DROP)).toFixed(3)}) contrast(1.1) brightness(${(0.93 - 0.06 * pulso).toFixed(3)})`
+		: `saturate(1.16) contrast(1.08) brightness(1)`;
 	const fim = lim((t - (b(46) - 0.5)) / 0.5);
 	return (
 		<AbsoluteFill style={{backgroundColor: '#000'}}>
