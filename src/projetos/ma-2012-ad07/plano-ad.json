@@ -1,0 +1,49 @@
+{
+ "_roteiro": "Mariana: 20/12 AD 07 - Complexo B Revita Beauty (não mostra o produto: B-roll do pote SEM FUNDO pequeno no canto, como a ref); sem legenda, sem headline; partes em AZUL (gancho e nomes) na voz IA; lista numerada como a ref; seta do CTA até o fim",
+ "_copy": "4 vitaminas do complexo B que toda mulher que acorda cansada, mesmo dormindo 8 horas, precisa conhecer antes de comprar mais um café. Opa, vem comigo! Vitamina B6, nota 4. Auxilia no metabolismo e no funcionamento do sistema imune. Mas sozinha ela não dá conta, por isso essa nota. . Vitamina B9, nota 3. Auxilia na formação das células vermelhas do sangue e na síntese de aminoácidos. Vitamina B7, top 2. Auxilia no metabolismo energético e na manutenção da pele e do cabelo. Vitamina B12, top 1. Contribui pro metabolismo de energia, pra formação das células e pra redução do cansaço e da fadiga. Só que as vitaminas do complexo B funcionam melhor juntas, e comprar tudo isso separado, uma vitamina num pote, outra em outro, mais uma terceira, sai caro. Faz a conta. E você ainda vira um porta-comprimidos ambulante. Por isso eu peguei o Complexo B Revita Beauty aqui. Ele junta as 8 vitaminas do complexo B numa cápsula só, com B9 e B12 na forma ativa. É 1 cápsula por dia, depois da refeição principal. Tá saindo bem mais em conta do que comprar tudo separado. Pra não correr o risco de pegar um produto que não é o original, eu recomendo pegar por aqui. Você clica no link aqui embaixo e cai direto na página do produto, com a ficha completa. Clica e garante o seu antes que acabe.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "semLegenda": true,
+ "headline": null,
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "cortar": [],
+ "manter": [
+  [
+   0,
+   8.9
+  ],
+  [
+   12.84,
+   14.3
+  ],
+  [
+   24.87,
+   26.25
+  ],
+  [
+   36.73,
+   38.2
+  ],
+  [
+   48.99,
+   50.45
+  ]
+ ],
+ "_avisos": [
+  "Voz IA edge-tts Francisca (feminina, como a da ref), nível igualado ao da fala dela; tempos em ia.json (out/ma-2012-ad05-prep.py).",
+  "Gancho da IA sobre trechos calados dela, contínuos, só para a frente, sem vai e volta e sem repetir (ia.json segs).",
+  "Lista e pote sem fundo sobrepostos depois do montar-ads (out/ma-2012-ad05-lista.py sobre final-base).",
+  "_musica é só o nome do arquivo; nenhuma música no áudio (regra 13)."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "voz na IA, mesma voz da ref",
+   "temos": "sem ElevenLabs; a voz exata da ref não está disponível",
+   "fez": "voz neural grátis Francisca (pt-BR feminina), a mesma dos ADs iguais já entregues",
+   "pergunta": "A voz IA serve? [manter Francisca] [outra voz que você mandar]",
+   "bloqueia": false
+  }
+ ]
+}

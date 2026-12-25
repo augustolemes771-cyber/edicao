@@ -1,0 +1,51 @@
+{
+ "_roteiro": "Mariana: 20/12 AD 06 - Creatina 3 em 1 (Soufit) (não mostra o produto: B-roll do pote SEM FUNDO pequeno no canto, como a ref); sem legenda, sem headline; partes em AZUL (gancho e nomes) na voz IA; lista numerada como a ref; seta do CTA até o fim",
+ "_copy": "Quem tem bunda grande, pula esse vídeo. Esse aqui é pra magrinha reta, falsa magra, que treina, treina e o bumbum não aparece, e precisa conhecer 3 ativos antes de comprar mais um hipercalórico. Opa, vem comigo! Gaba, nota 3. Apoia o relaxamento neural depois do esforço, te preparando pro resto do dia. Mas sozinho ele não dá conta, por isso essa nota. L-Teanina, top 2. Aumenta o foco no treino, sem aquela aceleração do café. Você treina concentrada e relaxada. Creatina Monohidratada, top 1. Ela satura os estoques de energia rápida do músculo, deixando glúteo e braço mais cheios e a última série mais possível. É a dose-padrão validada pela ciência. Só que comprar tudo isso separado, uma creatina num pote, a teanina em outro, o GABA em um terceiro, sai caro. Faz a conta. E você ainda vira um porta-suplementos ambulante. Por isso eu peguei a Creatina 3 em 1 aqui, da Soufit. Ela junta 5g de creatina monohidratada, 200mg de L-teanina e 300mg de GABA numa dose só, no sabor Pink Lemonade. Sem cafeína e sem aquele gosto arenoso da creatina pura. É só colocar o scoop em 200ml de água e tomar. Tá saindo bem mais em conta comprar por aqui do que em loja de suplemento. Pra não correr o risco de pegar um produto que não é o original, eu recomendo pegar da loja oficial aqui. Você clica no link aqui abaixo e cai direto na página do produto, com a ficha completa. Clica e garante a sua antes que acabe.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "semLegenda": true,
+ "headline": null,
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "cortar": [
+  [
+   65.36,
+   77.34
+  ]
+ ],
+ "manter": [
+  [
+   0,
+   9.78
+  ],
+  [
+   14.25,
+   14.9
+  ],
+  [
+   27.32,
+   28.3
+  ],
+  [
+   38.97,
+   40.68
+  ]
+ ],
+ "_avisos": [
+  "Voz IA edge-tts Francisca (feminina, como a da ref), nível igualado ao da fala dela; tempos em ia.json (out/ma-2012-ad05-prep.py).",
+  "Gancho da IA sobre trechos calados dela, contínuos, só para a frente, sem vai e volta e sem repetir (ia.json segs).",
+  "Lista e pote sem fundo sobrepostos depois do montar-ads (out/ma-2012-ad05-lista.py sobre final-base).",
+  "_musica é só o nome do arquivo; nenhuma música no áudio (regra 13).",
+  "Tomada errada cortada: \"Faz a conta, e você ainda vira um... (gaguejo) de novo\", fica a última."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "voz na IA, mesma voz da ref",
+   "temos": "sem ElevenLabs; a voz exata da ref não está disponível",
+   "fez": "voz neural grátis Francisca (pt-BR feminina), a mesma dos ADs iguais já entregues",
+   "pergunta": "A voz IA serve? [manter Francisca] [outra voz que você mandar]",
+   "bloqueia": false
+  }
+ ]
+}

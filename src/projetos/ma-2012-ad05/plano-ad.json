@@ -1,0 +1,49 @@
+{
+ "_roteiro": "Mariana: 20/12 AD 05 - Magnésio 5 em 1 (Soufit) (não mostra o produto: B-roll do pote SEM FUNDO pequeno no canto, como a ref); sem legenda, sem headline; partes em AZUL (gancho e nomes) na voz IA; lista numerada como a ref; seta do CTA até o fim",
+ "_copy": "4 tipos de magnésio que toda mulher que vive tensa e não consegue relaxar à noite precisa conhecer antes de comprar mais um chá. Opa, vem comigo! Citrato de magnésio, nota 4. Forma muito usada em rotinas de bem-estar. Mas sozinha ela não dá conta, por isso essa nota. Malato de Magnésio, nota 3. Contribui pro relaxamento muscular e pro metabolismo de energia, ajudando o corpo a se recuperar do dia a dia. Treonato de Magnésio, top 2. Apoia o equilíbrio do sistema nervoso e a função neuromuscular, pra você desacelerar por dentro, e não só por fora. Glicinato de Magnésio, top 1. Uma das formas mais usadas em rotinas noturnas. Contribui pra redução do estresse e da tensão e pra melhoria da qualidade do sono. Só que comprar tudo isso separado, um magnésio num pote, outro magnésio em outro, mais um terceiro, sai caro. Faz a conta. E você ainda vira um porta-comprimidos ambulante. Por isso eu peguei o Magnésio 5 em 1 aqui, da Soufit. Ele junta 5 tipos de magnésio numa combinação que atua no equilíbrio do sistema nervoso e na recuperação muscular. \u000bTá saindo bem mais em conta comprar por aqui do que em farmácia. Pra não correr o risco de pegar um produto que não é o original, eu recomendo pegar da loja oficial aqui. Você clica no link aqui abaixo e cai direto na página do produto, com a ficha completa.\u000bClica e garante o seu antes que acabe.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "semLegenda": true,
+ "headline": null,
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "cortar": [],
+ "manter": [
+  [
+   0,
+   7.86
+  ],
+  [
+   10.88,
+   12.4
+  ],
+  [
+   22.2,
+   23.67
+  ],
+  [
+   34.49,
+   35.98
+  ],
+  [
+   46.26,
+   47.9
+  ]
+ ],
+ "_avisos": [
+  "Voz IA edge-tts Francisca (feminina, como a da ref), nível igualado ao da fala dela; tempos em ia.json (out/ma-2012-ad05-prep.py).",
+  "Gancho da IA sobre trechos calados dela, contínuos, só para a frente, sem vai e volta e sem repetir (ia.json segs).",
+  "Lista e pote sem fundo sobrepostos depois do montar-ads (out/ma-2012-ad05-lista.py sobre final-base).",
+  "_musica é só o nome do arquivo; nenhuma música no áudio (regra 13)."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "voz na IA, mesma voz da ref",
+   "temos": "sem ElevenLabs; a voz exata da ref não está disponível",
+   "fez": "voz neural grátis Francisca (pt-BR feminina), a mesma dos ADs iguais já entregues",
+   "pergunta": "A voz IA serve? [manter Francisca] [outra voz que você mandar]",
+   "bloqueia": false
+  }
+ ]
+}
