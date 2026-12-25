@@ -170,6 +170,7 @@ import {melado1919} from './melado-1919/edit';
 import {monalisa1911} from './monalisa-1911/edit';
 import {mitoAcucar} from './mito-acucar/edit';
 import {mitoPiscina} from './mito-piscina/edit';
+import {voceArroz} from './voce-arroz/edit';
 
 export const projetos: Record<string, Edit> = {
 	'festa-2112-0122': festa21120122,
@@ -343,4 +344,5 @@ export const projetos: Record<string, Edit> = {
 	'monalisa-1911': monalisa1911,
 	'mito-acucar': mitoAcucar,
 	'mito-piscina': mitoPiscina,
+	'voce-arroz': voceArroz,
 };
