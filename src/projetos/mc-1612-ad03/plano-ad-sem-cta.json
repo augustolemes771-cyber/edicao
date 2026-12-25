@@ -1,0 +1,105 @@
+{
+ "_roteiro": "Maria Clara: 16/12 AD 03 - Complexo B Revita Beauty (NÃO mostra o produto: B-roll do pote SEM FUNDO sobreposto por cima depois do montar-ads); Gravado em 2 arquivos: 'AD 03' = gancho (roupa normal) e 'AD 03 (1)' = corpo (blusa clara), emendados em 15,233 s. Legenda branca, borda preta, marcação AZUL (captura do EDITOR); piii em 'perigosa'; seta até o fim; sem headline; selo BIGVU coberto; sem música.",
+ "_copy": "Esse é o jeito correto de tomar a vitamina B12? Bom, hoje é meu quarto dia tomando vitamina B12 e tome cuidado, ele é perig@so. Fica comigo que eu vou te explicar o que você precisa saber antes de começar a usar. Bom, muita gente toma B12 e fala que depois não vê efeito nenhum, e eu vou te explicar o porquê de uma forma bem direta. Como especialista, eu vejo que o problema não é tomar. A pessoa até vai na boa intenção, mas o problema é a absorção. A B12, a gente sabe, é essencial pra proteger os nossos nervos. Ela ajuda na memória, ajuda na disposição, na saúde do nosso cérebro. Por isso ela é tão procurada por quem sente aquele formigamento, aquele choquezinho nas mãos, aquela neuropatia. Só que o erro começa na forma da vitamina. Essas versões mais baratas normalmente estão na forma de cianocobalamina. Isso significa que o nosso corpo ainda precisa converter essa vitamina pra forma ativa. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. A B12 não trabalha sozinha. Ela depende de duas amigas, a B6 e a B9, pra funcionar de verdade no nosso corpo. E é exatamente por isso que muita gente toma, toma, toma e não sente diferença nenhuma. Mas agora vem a parte prática. Em vez de sair comprando tudo separado, que sai caríssimo, e virar um porta-comprimidos ambulante tomando várias cápsulas ao dia, esse produto aqui, o Complexo B Revita Beauty, me chamou muito a atenção. Esse aqui é um complexo B já completo. Ele tem a B12 na forma de metilcobalamina, a B9 na forma de metilfolato e a B6 junto. E ainda vem com as 8 vitaminas do complexo B numa cápsula só. Ou seja, você não precisa montar a fórmula sozinha. Já vem tudo junto, e as duas principais, a B12 e a B9, já vêm na forma ativa. Outra coisa que eu gosto na Revita Beauty é que a fórmula é bem estruturada e não contém glúten, diferente de muito produto genérico que a gente encontra por aí. É produto original, bem embalado e com pronta entrega. Já deixei o link aqui abaixo. É só apertar e pegar a sua.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "velocidade": 1.1,
+ "headline": null,
+ "semGrafia": true,
+ "cortar": [
+  [
+   167.6,
+   168.6
+  ]
+ ],
+ "manter": [
+  [
+   4.57,
+   4.7
+  ],
+  [
+   9.05,
+   9.82
+  ],
+  [
+   17.5,
+   17.7
+  ],
+  [
+   34.5,
+   34.7
+  ],
+  [
+   39.0,
+   39.22
+  ],
+  [
+   48.5,
+   48.64
+  ],
+  [
+   54.35,
+   54.56
+  ],
+  [
+   56.2,
+   56.4
+  ],
+  [
+   78.0,
+   78.17
+  ],
+  [
+   119.1,
+   119.32
+  ],
+  [
+   156.25,
+   156.5
+  ],
+  [
+   156.7,
+   157.0
+  ]
+ ],
+ "mudosBruto": [
+  [
+   9.1,
+   9.78
+  ]
+ ],
+ "sons": [
+  {
+   "de": 9.1,
+   "arquivo": "public/projetos/mc-1612-ad03/piii.wav",
+   "dur": 0.68,
+   "volume": 0.6
+  }
+ ],
+ "fotos": [],
+ "produto": [],
+ "split": [],
+ "_avisos": [
+  "Legenda no formato da captura 2026-12-13 105041 (branca, borda preta, marcação azul #0C62D6, Montserrat Black = sem serifa geométrica como na foto) por out/mc-1612-ad03-montar-azul.py.",
+  "Legenda encaixada por alinhamento forçado MMS_FA (Whisper adiantado até 1 s); original em transcricao-orig.json. 'perigosa' censurada na legenda (PERIG@SA) de propósito: transcricao-editada é esperado.",
+  "REPETIÇÕES do ads-literal = frases paralelas da copy, mantidas; nenhuma tomada errada.",
+  "Selo BIGVU coberto com retângulo preto; pote sem fundo sobreposto depois do montar-ads (out/mc-1612-ad03-sobrepor.py).",
+  "2 arquivos emendados em 15,233 s: bruto-gancho.mov (+2,3 dB) + corpo (mc-1612-ad03b).",
+  "Whisper: 'RevitaVilt' = 'Revita Beauty'; 'cionocobalamina' = 'cianocobalamina'.",
+  "SEM CTA: a gravação 'AD 03 (1)' acaba no meio de 'O produto...' (153,36 s); o pedaço solto (167,6 s do bruto único em diante) foi cortado e o vídeo termina em 'que a gente encontra por aí'. Seta posta na última frase (161,6 s) até o fim.",
+  "'nenhuma' (96,64-97,40 s) era falada e o Whisper do bruto não escreveu: inserida na legenda, medida pela energia e whisper-janela."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "audio-bruto",
+   "pediu": "'É produto original, bem embalado e com pronta entrega. Já deixei o link aqui abaixo. É só apertar e pegar a sua.' com a seta até o fim",
+   "temos": "o arquivo 'AD 03 (1)' no Drive termina cortado em 'O produto...' (153,4 s): o CTA não foi gravado/enviado",
+   "fez": "terminou na última frase completa, com a seta na frase final",
+   "pergunta": "O AD 03 da Maria Clara veio sem o final (chamada para o link). [pedir para ela gravar/enviar só o final] [usar o final do AD 02 dela, mesma fala] [postar assim]",
+   "bloqueia": false
+  }
+ ],
+ "seta": 161.6
+}
