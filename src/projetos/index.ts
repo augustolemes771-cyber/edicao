@@ -177,6 +177,12 @@ import {fe1912Ad04} from './fe-1912-ad04/edit';
 import {fe1912Ad06} from './fe-1912-ad06/edit';
 import {fe1912Ad01} from './fe-1912-ad01/edit';
 import {fe1912Ad05} from './fe-1912-ad05/edit';
+import {fe1912Ad07} from './fe-1912-ad07/edit';
+import {v2212Ad01} from './v2212-ad01/edit';
+import {v2212Ad02} from './v2212-ad02/edit';
+import {v2212Ad03} from './v2212-ad03/edit';
+import {v2212Ad04} from './v2212-ad04/edit';
+import {v2212Ad05} from './v2212-ad05/edit';
 
 export const projetos: Record<string, Edit> = {
 	'festa-2112-0122': festa21120122,
@@ -357,4 +363,10 @@ export const projetos: Record<string, Edit> = {
 	'fe-1912-ad06': fe1912Ad06,
 	'fe-1912-ad01': fe1912Ad01,
 	'fe-1912-ad05': fe1912Ad05,
+	'fe-1912-ad07': fe1912Ad07,
+	'v2212-ad01': v2212Ad01,
+	'v2212-ad02': v2212Ad02,
+	'v2212-ad03': v2212Ad03,
+	'v2212-ad04': v2212Ad04,
+	'v2212-ad05': v2212Ad05,
 };
