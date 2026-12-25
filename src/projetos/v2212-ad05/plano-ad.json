@@ -31,7 +31,9 @@
   "Transcrição: o Whisper do bruto adiantava as palavras ~0,3 s (até 0,9 s). Tempos encaixados por alinhamento forçado MMS_FA (out/mc-2112-alinhar.py) antes do 1º montar; original em transcricao-orig.json.",
   "Tomadas: uma tomada só; as repetições suspeitas (o problema não é/mas o problema é; B9 e a B12; Complexo B) são da copy. Nada cortado.",
   "manter: bordas em que o corte de pausa comia /s/ ou voz (medido em blocos de 20 ms, out/v2212-ad04-bordas.py).",
-  "rosto.json: 1 leitura falsa de queixo (1667 px, mão) trocada pela média dos vizinhos (rosto-orig.json guardado), senão a legenda pulava para o pé da tela em A PARTE PRÁTICA."
+  "rosto.json: 1 leitura falsa de queixo (1667 px, mão) trocada pela média dos vizinhos (rosto-orig.json guardado), senão a legenda pulava para o pé da tela em A PARTE PRÁTICA.",
+  "Portão: REPROVA audio-buraco 3,69 s = alarme falso. É a oclusão do /p/ de 'provar' no gancho; não há corte ali (1º corte do vídeo em 6,92 s do bruto). O bruto tem a mesma queda em 4,50-4,59 s (-49 a -57 dB, vizinhos -5 a -10 dB); no final 3,67-3,74 s (-60 a -65 dB, por causa do ganho).",
+  "Portão: aviso legenda-sincronia 57,8-60,2 s = Whisper do final adiantado. Energia do bruto: 'B' acaba em 66,75, silêncio 66,80-66,95, 'não' ataca em 66,96; a legenda põe 'não' em 67,06."
  ],
  "_pendenciasUsuario": []
 }
