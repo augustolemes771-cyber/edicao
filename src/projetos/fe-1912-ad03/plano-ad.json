@@ -5,7 +5,8 @@
   "orig.mov = gravação da criadora; bruto.mov = gancho em duplas + corpo, com o volume das falas do gancho igualado ao corpo.",
   "Transcrição por alinhamento forçado MMS_FA no bruto novo; Whisper original em transcricao-orig-pre-duplas.json. Legenda segue a fala.",
   "A criadora gravou 5 respostas para 4 perguntas (26,54, 29,20, 35,76, 41,88 e 52,34 s): na 1ª levantada da taça ela joga 2 comprimidos e fala 2 vezes. Ficou a 1ª (completa, com a espera contínua em velocidade normal) e saiu a de 29,20 s.",
-  "'se ele não vem, se ele não vem' do Whisper é invenção: ela fala uma vez só (alinhamento + whisper-janela 72,5-78,5 s)."
+  "'se ele não vem, se ele não vem' do Whisper é invenção: ela fala uma vez só (alinhamento + whisper-janela 72,5-78,5 s).",
+  "manter nas bordas com /f/ de 'fruta' e /s/ de 'significa' que o corte de pausa comia."
  ],
  "_pendenciasUsuario": [],
  "_produtoFisico": true,
@@ -19,6 +20,14 @@
   [
    0,
    18.28
+  ],
+  [
+   26.05,
+   26.15
+  ],
+  [
+   81.13,
+   81.3
   ]
  ],
  "fotos": [],
