@@ -1,0 +1,74 @@
+{
+ "_roteiro": "Larissa: 18/12 AD 04 - NAC Nação Verde (arquivo '18 12 AD03'; não mostra o produto: B-roll SEM FUNDO de canto, sem tela dividida, acima do dedo na 1ª menção e do CTA ao fim); tela dividida com o clipe de cima da ref 1797506818475 do início até o fim de 'pylori'; piii em desinflamou; legenda vermelho padrão (ref 1789378895428); seta do CTA até o fim; sem headline; sem música",
+ "_copy": "Existe uma bactéria que quase 80% da população brasileira tem, e é a H. pylori. E ela causa esses sintomas: refluxo, gases acumulados, muco, aquele catarro chato que fica aqui enchendo o saco.\u000b Quando ela avança, ela atrapalha até mesmo na digestão, a boca fica com cheiro ruim, sensação de amargo, e leva também a gripes e dores de garganta, porque um corpo inflamado derruba a sua imunidade. E se você percebeu que tem alguns desses sintomas que eu acabei de citar, é esse daqui que você tá precisando: o NAC da Nação Verde. Não é remédio, é um suplemento natural. E como você vai encontrar o original?\u000b Procura o NAC da Nação Verde direto aqui no link abaixo. \u000bDepois que eu passei a tomar esse daqui, o meu corpo desinflamou, melhorou muito a minha disposição, o meu sono, até mesmo a minha respiração. O NAC faz o seu corpo produzir glutationa, que é o melhor antioxidante que a gente tem, e é famoso por limpar o sistema respiratório.\u000b Aquele catarro, aquela sinusite, aquela bronquite, aquela respiração pesada? Vai embora. E nesse link aqui embaixo que eu tô deixando pra você, o preço tá excelente.\u000b Duas cápsulas ao dia, depois das principais refeições, já dão esse efeito mais duradouro, você vai se sentir bem melhor mesmo.\u000b Aproveita porque é oferta relâmpago que pode acabar a qualquer momento.",
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "_pendenciasUsuario": [],
+ "cortar": [
+  [
+   44.3,
+   50.1
+  ]
+ ],
+ "manter": [],
+ "split": [
+  {
+   "de": 0,
+   "ate": 6.3,
+   "video": "public/projetos/la-1812-ad03b/ref-topo-lento.mp4",
+   "inicio": 0,
+   "mudoOk": true
+  }
+ ],
+ "fotos": [],
+ "produto": [
+  {
+   "de": 30.78,
+   "ate": 37.87,
+   "img": "public/projetos/la-1812-ad03b/nac-nacaoverde-sem-fundo.png",
+   "modo": "canto",
+   "box": [
+    752,
+    150,
+    300,
+    594
+   ]
+  },
+  {
+   "de": 72.47,
+   "ate": 89.9,
+   "img": "public/projetos/la-1812-ad03b/nac-nacaoverde-sem-fundo.png",
+   "modo": "canto",
+   "box": [
+    868,
+    30,
+    200,
+    396
+   ]
+  }
+ ],
+ "mudosBruto": [
+  [
+   53.17,
+   53.92
+  ]
+ ],
+ "sons": [
+  {
+   "de": 53.17,
+   "arquivo": "public/projetos/la-1812-ad03b/piii.wav",
+   "dur": 0.75,
+   "volume": 0.35
+  }
+ ],
+ "_avisos": [
+  "Transcrição encaixada por alinhamento forçado MMS_FA (Whisper adiantava até ~1 s); original em transcricao-orig.json. Palavra bipada censurada com @ na legenda (transcricao-editada do portão é esperada).",
+  "cortar 44,3-50,1: 'Depois que eu comecei a tomar esse daqui, o meu corpo desinflamou' dita 2 vezes; fica a última.",
+  "Clipe da ref (3,85 s) em ritmo 1,65x mais lento para cobrir a divisão inteira sem emenda de loop."
+ ],
+ "rostoY": 621,
+ "olhosY": 555
+}
