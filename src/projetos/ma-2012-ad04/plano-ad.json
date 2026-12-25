@@ -9,6 +9,10 @@
  "_musica": "Espresso - Sabrina Carpenter",
  "cortar": [
   [
+   70.28,
+   72.5
+  ],
+  [
    96.25,
    102.55
   ],
@@ -41,7 +45,8 @@
  ],
  "_avisos": [
   "Ela gravou só 1 s calada antes do 'Opa': o gancho da IA usa 2,2 s + 2,8 s das pausas das duas regravações dela (que não entram no vídeo), só para a frente e sem repetir, mais o começo original. Tempos do bruto novo = original + 5,0 s.",
-  "cortar 96,25-102,55: 'São 7,5... De novo.'; cortar 114,40-121,62: 'Você dilui um dosador em 200 ml' (1ª tomada, engolida pelo Whisper; regravada inteira logo depois)."
+  "cortar 96,25-102,55: 'São 7,5... De novo.'; cortar 114,40-121,62: 'Você dilui um dosador em 200 ml' (1ª tomada, engolida pelo Whisper; regravada inteira logo depois).",
+  "cortar 70,28-72,50 (bruto novo): ela falou 'Uma insulina em outro' em vez de 'inulina' (reprovado pelo verificador); saiu só essa frase, a enumeração segue com magnésio e cúrcuma. Falta de 'uma inulina em outro' no final é intencional."
  ],
  "_pendenciasUsuario": [
   {
