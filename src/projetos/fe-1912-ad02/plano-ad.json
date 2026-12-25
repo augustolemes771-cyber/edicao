@@ -1,0 +1,48 @@
+{
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "split": [],
+ "fotos": [],
+ "produto": [],
+ "fundo": [],
+ "semRegravacao": true,
+ "cortar": [],
+ "manter": [],
+ "mudosBruto": [
+  [
+   5.42,
+   6.04
+  ]
+ ],
+ "sons": [
+  {
+   "de": 5.42,
+   "arquivo": "public/projetos/fe-1912-ad02/piii-longo.wav",
+   "dur": 0.62,
+   "volume": 1.0
+  }
+ ],
+ "_pendenciasUsuario": [],
+ "_copy": "Amiga, hoje é meu quarto dia tomando vitamina B12 e eu fiquei com algumas dúvidas, me falaram que era perigoso. É verdade?Você pode me explicar o que eu preciso saber? Bom, muita gente toma B12 e depois fala que não vê efeito nenhum, e eu vou te explicar o porquê de uma forma bem direta. Como especialista, eu vejo que o problema não é tomar. A pessoa até vai de boa intenção, mas o problema é a absorção.  Nossa, então não adianta só tomar?  \u000bPior que não. A B12, a gente sabe, é essencial pra proteger os nossos nervos. Ela ajuda na memória, na disposição e na saúde do nosso cérebro. Mas tem que estar na dosagem correta. Caso isso não aconteça, não adianta nada O erro começa na forma da vitamina.   \u000bComo assim, na forma? Essas versões mais baratas normalmente estão na forma de cianocobalamina. Isso significa que o nosso corpo ainda precisa converter essa vitamina pra forma ativa.\u000b E presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. A B12 não trabalha sozinha. Ela depende de duas amigas, a B6 e a B9, pra funcionar de verdade no nosso corpo. \u000bEntão é por isso que tem gente que toma, toma, toma e não sente diferença nenhuma? \u000bExatamente por isso. \u000bMas aí eu preciso comprar tudo separado? Isso deve sair caríssimo. \u000bNão precisa. Em vez de sair comprando tudo separado e virar um porta-comprimidos ambulante, tomando várias cápsulas ao dia, eu indico o Complexo B Revita Beauty.\u000bEle é um complexo B já completo.Tem a B12 na forma de metilcobalamina, a B9 na forma de metilfolato e a B6 junto. E ainda vem com as 8 vitaminas do complexo B numa cápsula só.  \u000bOu seja, eu não preciso montar a fórmula sozinha? \u000bNão precisa. Já vem tudo junto, e as duas principais, a B12 e a B9, já vêm na forma ativa.\u000bOutra coisa que eu gosto na Revita Beauty é que a fórmula é bem estruturada e não contém glúten, diferente de muito produto genérico que a gente encontra por aí. É só clicar no link a abaixo e pegar o seu frasco, mas corre antes que acabe o estoque",
+ "_roteiro": "Fernanda: 19/12 AD 02 - Complexo B Revita Beauty (rot/fe.md linha 3060). Conversa amiga x especialista em TELA CHEIA, takes alternados na ordem da copy ('pode ocupar a tela toda'); não mostra o produto: B-roll do pote SEM FUNDO, pequeno, no canto de cima à esquerda, sobreposto depois do render, em 'eu te indico o complexo B' até 'já completo' e do CTA até o fim; piii em 'perigoso' (legenda PERIG@SO); legenda branca, borda preta, marcação vermelha; seta do CTA até o fim; sem headline; sem música.",
+ "_avisos": [
+  "Ela gravou primeiro todas as falas da amiga (0-29 s) e depois todas as da especialista: bruto.mov reordenado na conversa da copy; gravação intacta em bruto-orig.mov.",
+  "'Hum, entendi.' (fora da copy) ficou como reação da amiga antes de 'Então é por isso'.",
+  "Tempos por alinhamento forçado MMS_FA (Whisper original em transcricao-whisper.json).",
+  "REPETIÇÕES SUSPEITAS do ads-literal = pergunta da amiga x resposta da especialista e frases paralelas da copy; nenhuma tomada errada."
+ ],
+ "seta": 130.98,
+ "_produtoSobreposto": [
+  [
+   91.8,
+   97.6
+  ],
+  [
+   130.9,
+   "fim"
+  ]
+ ]
+}
