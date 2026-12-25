@@ -1,5 +1,5 @@
 {
- "_roteiro": "Larissa: 20/12 AD 01 - Mounjarin Psyllium (não mostra o produto: B-roll em foto de canto, acima do dedo na 1ª menção e do CTA ao fim); headline branca (ref 1789378895428), 3 fotos da ref 1792771746691 sem tela dividida, piii em 'barriga', legenda vermelho padrão, seta do CTA até o fim, sem música",
+ "_roteiro": "Larissa: 20/12 AD 01 - Mounjarin Psyllium (não mostra o produto: B-roll SEM FUNDO de canto, acima do dedo na 1ª menção e do CTA ao fim); headline branca (ref 1789378895428), 3 fotos da ref 1792771746691 sem tela dividida, piii em 'barriga', legenda vermelho padrão, seta do CTA até o fim, sem música",
  "_copy": "Essa é uma mensagem pra todas as mulheres que têm esse volume aqui. Se você tem isso, você não tá simplesmente com uns números a mais. Você pode estar com o intestino travado. Quando o intestino não funciona direito, a pessoa pode apresentar esse volume, a calça apertando no fim do dia, aquela sensação de peso, ir ao banheiro dia sim, dia não, ter mais vontade de comer doce e ter aquela famosa corcova de búfalo. Eu sei disso porque eu já passei por essas mudanças. Principalmente depois que eu tive meu primeiro bebê. Mas eu já vinha há muito tempo vendo muitas pessoas aqui no TikTok falando sobre uma coisa simples que ajuda a barriga a ficar mais leve e o intestino a funcionar melhor. E essa coisa tem chamado atenção aqui no TikTok Shop, com muita gente comentando e avaliando. E é esse Mounjarin Psyllium. Ele tem psyllium, que é uma fibra solúvel de origem vegetal. Ela absorve água e forma um gel aqui dentro, e isso ajuda o intestino a funcionar com mais regularidade e deixa a digestão mais leve. E a fórmula é simples: só psyllium, em cápsula, sem glúten, sem lactose e sem corantes artificiais, produzido no Brasil sob as normas da ANVISA. Eu vou deixar aqui embaixo o link da loja oficial dele aqui dentro do TikTok Shop, pra garantir uma compra segura e o produto original. Tá com uma promoção rolando agora. Então se eu fosse você, eu aproveitaria pra não perder o preço.",
  "legenda": "meio",
  "estiloLegenda": "vermelho",
@@ -77,24 +77,24 @@
   {
    "de": 55.23,
    "ate": 61.1,
-   "img": "public/projetos/la-2012-ad01/mounjarin-psyllium.png",
+   "img": "public/projetos/la-2012-ad01/mounjarin-psyllium-sem-fundo.png",
    "modo": "canto",
    "box": [
-    790,
+    798,
     120,
-    270,
+    252,
     536
    ]
   },
   {
    "de": 80.07,
    "ate": 95.9,
-   "img": "public/projetos/la-2012-ad01/mounjarin-psyllium.png",
+   "img": "public/projetos/la-2012-ad01/mounjarin-psyllium-sem-fundo.png",
    "modo": "canto",
    "box": [
-    790,
+    798,
     120,
-    270,
+    252,
     536
    ]
   }
@@ -115,6 +115,7 @@
  ],
  "_avisos": [
   "Transcrição encaixada por alinhamento forçado MMS_FA (Whisper adiantava até ~1 s); original em transcricao-orig.json. Palavra bipada censurada com @ na legenda (transcricao-editada do portão é esperada).",
-  "Fotos recortadas da própria ref 1792771746691 (1ª, 4ª e 'joroba de búfalo'), sem tela dividida; headline no peito como na ref do AD, no formato da ref 1789378895428 (caixa branca, caixa alta)."
+  "Fotos recortadas da própria ref 1792771746691 (1ª, 4ª e 'joroba de búfalo'), sem tela dividida; headline no peito como na ref do AD, no formato da ref 1789378895428 (caixa branca, caixa alta).",
+  "Pote com recorte sem fundo (mounjarin-psyllium-sem-fundo.png); render por out/la-1812-ad03b-montar.py (yuva420p), senão volta a caixa branca."
  ]
 }
