@@ -55,7 +55,7 @@
   {
    "de": 71.6,
    "ate": 80.2,
-   "img": "public/projetos/ma-2012-ad02/produto.png",
+   "img": "public/projetos/ma-2012-ad02/super-fibras.png",
    "modo": "canto",
    "box": [
     24,
@@ -67,7 +67,7 @@
   {
    "de": 123.2,
    "ate": 139.9,
-   "img": "public/projetos/ma-2012-ad02/produto.png",
+   "img": "public/projetos/ma-2012-ad02/super-fibras.png",
    "modo": "canto",
    "box": [
     24,
@@ -97,7 +97,12 @@
    101.05
   ]
  ],
- "manter": [],
+ "manter": [
+  [
+   101.06,
+   101.4
+  ]
+ ],
  "legenda": "meio",
  "estiloLegenda": "vermelho",
  "headline": null,
