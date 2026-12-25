@@ -735,7 +735,14 @@
   "confidence": 0.999966
  },
  {
-  "text": " NACDA",
+  "text": " NAC",
+  "startMs": 40510,
+  "endMs": 41140,
+  "timestampMs": null,
+  "confidence": 0.876993
+ },
+ {
+  "text": " da",
   "startMs": 40510,
   "endMs": 41140,
   "timestampMs": null,
@@ -868,7 +875,14 @@
   "confidence": 0.684817
  },
  {
-  "text": " NACDA",
+  "text": " NAC",
+  "startMs": 48230,
+  "endMs": 48650,
+  "timestampMs": null,
+  "confidence": 0.999447
+ },
+ {
+  "text": " da",
   "startMs": 48230,
   "endMs": 48650,
   "timestampMs": null,
@@ -1036,46 +1050,11 @@
   "confidence": 0.999872
  },
  {
-  "text": " disposição.",
+  "text": " disposição,",
   "startMs": 57680,
   "endMs": 57720,
   "timestampMs": null,
   "confidence": 0.970402
- },
- {
-  "text": " Eu",
-  "startMs": 57750,
-  "endMs": 57830,
-  "timestampMs": null,
-  "confidence": 0.122899
- },
- {
-  "text": " tenho",
-  "startMs": 57830,
-  "endMs": 58110,
-  "timestampMs": null,
-  "confidence": 0.572635
- },
- {
-  "text": " a",
-  "startMs": 58110,
-  "endMs": 58160,
-  "timestampMs": null,
-  "confidence": 0.365481
- },
- {
-  "text": " minha",
-  "startMs": 58160,
-  "endMs": 58460,
-  "timestampMs": null,
-  "confidence": 0.818043
- },
- {
-  "text": " disposição,",
-  "startMs": 58460,
-  "endMs": 59230,
-  "timestampMs": null,
-  "confidence": 0.973149
  },
  {
   "text": " o",
@@ -1141,14 +1120,14 @@
   "confidence": 0.522081
  },
  {
-  "text": " NACDA",
+  "text": " NAC",
   "startMs": 61600,
   "endMs": 61920,
   "timestampMs": null,
   "confidence": 0.99902
  },
  {
-  "text": " Faz",
+  "text": " faz",
   "startMs": 61920,
   "endMs": 62120,
   "timestampMs": null,
@@ -1860,12 +1839,5 @@
   "endMs": 101440,
   "timestampMs": null,
   "confidence": 0.999931
- },
- {
-  "text": " Obrigado.",
-  "startMs": 101510,
-  "endMs": 103260,
-  "timestampMs": null,
-  "confidence": 0.19876
  }
 ]
