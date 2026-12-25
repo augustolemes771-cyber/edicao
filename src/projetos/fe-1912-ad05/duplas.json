@@ -1,0 +1,88 @@
+{
+ "gancho": 24.93,
+ "resto": 40.1,
+ "saiEntra": {
+  "dur": 0.35,
+  "lado": "direita",
+  "px": 1080
+ },
+ "pares": [
+  {
+   "q": [
+    0.0,
+    3.12
+   ],
+   "falaQ": [
+    0.05,
+    3.03
+   ],
+   "r": [
+    3.12,
+    5.4
+   ],
+   "falaR": [
+    3.2,
+    5.3
+   ]
+  },
+  {
+   "q": [
+    5.4,
+    9.88
+   ],
+   "falaQ": [
+    5.75,
+    9.77
+   ],
+   "r": [
+    9.88,
+    11.99
+   ],
+   "falaR": [
+    10.0,
+    11.84
+   ]
+  },
+  {
+   "q": [
+    12.0,
+    15.05
+   ],
+   "falaQ": [
+    12.35,
+    14.93
+   ],
+   "r": [
+    15.05,
+    17.47
+   ],
+   "falaR": [
+    15.17,
+    17.33
+   ]
+  },
+  {
+   "q": [
+    17.47,
+    22.82
+   ],
+   "falaQ": [
+    17.82,
+    22.7
+   ],
+   "r": [
+    22.82,
+    24.93
+   ],
+   "falaR": [
+    22.94,
+    24.78
+   ]
+  }
+ ],
+ "suave": true,
+ "avisos": [
+  "AVISAR O USUÁRIO: par 1, quem responde em câmera lenta ~1,87x (espera gravada curta); par 4, câmera lenta ~1,7x e a resposta reaproveita a 2ª gravação."
+ ],
+ "congelado": 0
+}
