@@ -14,7 +14,7 @@ const planos = (T: D): Plano[] => [
 	[T.noFinal, 0, 0.55, [[T.noFinal, [8, 9, 14], [0, 1.5, -2]], [T.boston, [2, 11, 17], [0, 1.5, -4]]]],
 	[T.boston, 1, 0.55, [[T.boston, [12, 10, 20], [0, 4, -3]], [T.tanque, [4, 4, 15], [0, 4.6, -3]], [T.nove, [-6, 6, 13], [0, 4.4, -3]], [T.ele, [-7, 3, 11], [0, 4, -3]], [T.rangia, [-3, 2.4, 10], [0, 4, -3]], [T.vazava, [1.5, 4, 8.5], [0, 3.6, -1]], [T.moradores, [4.6, 2.0, 8.5], [0.4, 1.3, 0]], [T.solucao, [-3.5, 1.8, 8], [0, 1.6, 0]]]],
 	[T.solucao, 2, 0.5, [[T.solucao, [5.5, 3, 11], [0, 2.6, -2]], [T.pintar, [1, 2.4, 9.5], [0, 2.4, -2]], [T.assim, [-5, 5, 12], [0, 4, -3]], [T.dia, [0, 6, 17], [0, 4.4, -3]]]],
-	[T.dia, 3, 0.55, [[T.dia, [0, 6, 6], [0, 4, -16]], [T.estourou, [0, 4.5, 3], [0, 4, -16]], [T.onda, [-2, 9, 15], [0, 1.5, -10]], [T.arrancou, [3, 3.4, 11], [-1, 1.8, -3]], [T.trem, [-7, 6, 9], [0, 3.4, -7]], [T.noFrio, [-2, 3, 12], [0, 2.4, -4]]]],
+	[T.dia, 3, 0.55, [[T.dia, [0, 6, 6], [0, 4, -16]], [T.estourou, [1.5, 10.5, 5], [0, 2, -14]], [T.onda, [-2, 9, 15], [0, 1.5, -10]], [T.arrancou, [3, 3.4, 11], [-1, 1.8, -3]], [T.trem, [-7, 6, 9], [0, 3.4, -7]], [T.noFrio, [-2, 3, 12], [0, 2.4, -4]]]],
 	[T.noFrio, 4, 0.5, [[T.noFrio, [6, 6, 12], [0, 0.5, -3]], [T.engrossava, [3, 2.4, 6], [1, 0.6, 0]], [T.quem, [-2.5, 2.6, 6.5], [-0.2, 0.9, -0.5]], [T.vinte, [0, 1.8, 4.6], [-0.1, 0.5, -0.6]], [T.cerca, [1, 7, 11], [0, 0.6, -3]], [T.empresa, [0, 9, 13], [0, 0.6, -4]]]],
 	[T.empresa, 5, 0.5, [[T.empresa, [-5, 3, 9], [-1, 2.4, -1]], [T.bomba, [-2.6, 2.6, 6.5], [-1.5, 2.3, 0]], [T.seis, [5, 5, 12], [0, 3, -2]], [T.decisao, [0, 4, 10.5], [0, 3.4, -2]], [T.culpa, [2.4, 3.2, 7.5], [0.6, 2.6, -1]], [T.tem, [0, 4, 11], [0, 3, -2]]]],
 	[T.tem, 2, 0.5, [[T.tem, [-6, 4, 12], [0, 3.6, -3]], [T.alguem, [-1, 3, 10.5], [0, 3, -2]], [T.cta, [2, 3.4, 10], [0, 3.4, -2]]]],
@@ -68,7 +68,7 @@ export const cenasMelado = (b: Busca): Cena[] => {
 		solucao: i('A solução') - 0.14, pintar: b.at('Pintar'), assim: b.at('Assim'), ninguem: b.at('ninguém'),
 		dia: i('No dia') - 0.14, aco: i('o aço'), estourou: b.at('estourou'), onda: i('A onda'), arrancou: b.at('Arrancou'), trem: b.at('Entortou'),
 		noFrio: i('No frio') - 0.14, engrossava: b.at('engrossava'), quem: b.at('Quem'), vinte: b.at('Vinte'), cerca: b.at('Cerca'),
-		empresa: i('A empresa culpou') - 0.16, bomba: b.at('bomba'), seis: b.at('Seis'), decisao: b.at('decisão'), culpa: i('a culpa'),
+		empresa: i('A empresa culpou') - 0.16, bomba: b.at('bomba'), seis: i('Seis anos'), decisao: b.at('decisão'), culpa: i('a culpa'),
 		tem: i('Tem tragédia') - 0.14, alguem: i('E alguém'),
 		cta: i('Segue Histórias') - 0.12, handle: b.at('Motions'), fim: b.say('pra ver a próxima').fim + 0.45,
 	};

@@ -9,11 +9,13 @@ export const AMBAR = '#ffaa33';
 export const CIANO = '#5fe3ff';
 export const VERM = '#ff4a3a';
 
-const Luzes: React.FC<{f?: number; frio?: string; quente?: string}> = ({f = 2.2, frio = CIANO, quente = '#ffdcae'}) => (
+const Luzes: React.FC<{f?: number; frio?: string; quente?: string}> = ({f = 3.2, frio = CIANO, quente = '#ffdcae'}) => (
 	<>
-		<ambientLight intensity={0.55} color="#8f86b0" />
+		<ambientLight intensity={1.0} color="#9a90c4" />
+		<hemisphereLight args={['#7fb6ff', '#3a1a08', 0.9]} />
 		<directionalLight position={[-8, 12, 10]} intensity={f} color={quente} />
 		<directionalLight position={[10, 5, -10]} intensity={1.6} color={frio} />
+		<directionalLight position={[2, 6, 14]} intensity={0.9} color="#ffb070" />
 	</>
 );
 const Chao: React.FC<{cor?: string; grade?: string}> = ({cor = '#17100e', grade = '#6a3a18'}) => (
@@ -39,17 +41,21 @@ const Casa: React.FC<{p: V3; l: number; h: number; k: number; cai?: number}> = (
 		</group>
 	);
 };
-const CASAS = Array.from({length: 18}, (_, i) => ({x: (i % 2 ? 1 : -1) * (5.6 + rnd(i, 1) * 1.6), z: 8 - Math.floor(i / 2) * 3.6, l: 2.6 + rnd(i, 2), h: 2.6 + rnd(i, 3) * 2.8}));
+const CASAS = Array.from({length: 18}, (_, i) => ({x: (i % 2 ? 1 : -1) * (4.3 + rnd(i, 1) * 0.9), z: 8 - Math.floor(i / 2) * 3.6, l: 2.6 + rnd(i, 2), h: 2.6 + rnd(i, 3) * 2.8}));
 const Rua: React.FC<{frente?: number}> = ({frente = -999}) => (
 	<>
 		{CASAS.map((c, i) => <Casa key={i} p={[c.x, 0, c.z]} l={c.l} h={c.h} k={i} cai={eo((frente - c.z + 0.5) / 7)} />)}
-		{[-3.6, 3.6].flatMap((x) => [6, -2, -10].map((z) => <group key={`${x}${z}`} position={[x, 0, z]}><Caixa p={[0, 1.4, 0]} t={[0.1, 2.8, 0.1]} c="#1c1c24" /><Brilho pos={[0, 2.9, 0]} tam={1.3} cor={AMBAR} /></group>))}
+		{[-2.7, 2.7].flatMap((x) => [6, -2, -10].map((z) => <group key={`${x}${z}`} position={[x, 0, z]}><Caixa p={[0, 1.4, 0]} t={[0.1, 2.8, 0.1]} c="#1c1c24" /><Brilho pos={[0, 2.9, 0]} tam={1.3} cor={AMBAR} /></group>))}
 	</>
 );
 
 // a onda de melado: superfície que vem de z negativo até "frente"
 export const Onda: React.FC<{s: number; frente: number; alt: number; larg?: number; y?: number}> = ({s, frente, alt, larg = 26, y = 0}) => {
-	const geo = useMemo(() => new THREE.PlaneGeometry(1, 1, 90, 130), []);
+	const geo = useMemo(() => {
+		const g = new THREE.PlaneGeometry(1, 1, 90, 130);
+		g.setAttribute('color', new THREE.BufferAttribute(new Float32Array(g.attributes.position.count * 3), 3));
+		return g;
+	}, []);
 	const ref = useRef({s, frente, alt});
 	ref.current = {s, frente, alt};
 	useFrame(() => {
@@ -64,13 +70,17 @@ export const Onda: React.FC<{s: number; frente: number; alt: number; larg?: numb
 			const crista = 1 + 0.45 * Math.exp(-Math.pow((d - 3.2) / 2.4, 2));
 			const rug = Math.sin(x * 0.9 + z * 0.6 - t * 3) * 0.28 + Math.sin(x * 2.1 - z * 1.4 + t * 2.2) * 0.12;
 			p.setXYZ(i, x, Math.max(0, h * bico * crista * (0.75 - 0.25 * v) + rug * bico), z);
+			// veios claros e a crista acesa, para a onda ter volume
+			const luz = Math.min(1, Math.exp(-Math.pow((d - 2.6) / 1.1, 2)) + Math.pow(Math.max(0, Math.sin(x * 1.4 + Math.sin(z * 0.8 + t) * 1.6)), 10) * 0.7 + Math.exp(-d * d * 3) * 0.8);
+			(geo.attributes.color as THREE.BufferAttribute).setXYZ(i, 0.07 + 0.75 * luz, 0.018 + 0.27 * luz, 0.004 + 0.03 * luz);
 		}
 		p.needsUpdate = true;
+		geo.attributes.color.needsUpdate = true;
 		geo.computeVertexNormals();
 	});
 	return (
 		<group position={[0, y, 0]}>
-			<mesh geometry={geo} frustumCulled={false}><meshStandardMaterial color="#4a1d06" emissive="#2a0c00" metalness={0.55} roughness={0.14} side={THREE.DoubleSide} /></mesh>
+			<mesh geometry={geo} frustumCulled={false}><meshStandardMaterial vertexColors emissive="#220a00" metalness={0.45} roughness={0.16} side={THREE.DoubleSide} /></mesh>
 		</group>
 	);
 };
@@ -84,6 +94,7 @@ export const Tanque: React.FC<{p: V3; s: number; tinta: number; vaza: number; tr
 			{tinta > 0.01 && <mesh position={[0, (H * tinta) / 2, 0]}><cylinderGeometry args={[R * 1.004, R * 1.004, H * tinta, 48, 1, true]} /><meshStandardMaterial color="#5b3013" emissive="#1d0d04" roughness={0.55} metalness={0.2} /></mesh>}
 			{tinta > 0.01 && tinta < 0.99 && <mesh position={[0, H * tinta, 0]} rotation={[Math.PI / 2, 0, 0]}><torusGeometry args={[R * 1.01, 0.05, 8, 64]} /><meshBasicMaterial color={[3, 1.6, 0.4]} toneMapped={false} /></mesh>}
 			<mesh position={[0, H + 0.5, 0]}><coneGeometry args={[R * 1.04, 1, 48]} /><meshStandardMaterial color="#4c5464" metalness={0.7} roughness={0.4} /></mesh>
+			{[[R * 1.35, [0.3, 1.8, 2.6]], [R * 1.9, [2.4, 1.1, 0.2]]].map(([r, c]) => <mesh key={r as number} position={[0, 0.05, 0]} rotation={[Math.PI / 2, 0, 0]}><torusGeometry args={[r as number, 0.035, 8, 96]} /><meshBasicMaterial color={c as V3} toneMapped={false} /></mesh>)}
 			{[1.2, 2.6, 4, 5.4, 6.8].map((y) => (
 				<group key={y}>
 					<mesh position={[0, y, 0]} rotation={[Math.PI / 2, 0, 0]}><torusGeometry args={[R + 0.02, 0.06, 8, 64]} /><meshStandardMaterial color="#333947" metalness={0.8} /></mesh>
@@ -127,7 +138,7 @@ export const RuaOnda: React.FC<{s: number; T: D}> = ({s}) => {
 			<Chao />
 			<Rua frente={frente} />
 			<Onda s={s} frente={frente} alt={3.6} larg={11} />
-			{[-3, 2.4].map((x, i) => <Gente key={x} pos={[x, 0, Math.max(frente, -6) + 6.5 + i]} rot={0.2 - i * 0.4} fase={s * 11 + i} tipo={i} cor="#12080a" />)}
+			{[-3, 2.4].map((x, i) => <Gente key={x} pos={[x, 0, Math.max(frente, -6) + 6.5 + i]} rot={0.2 - i * 0.4} fase={s * 11 + i} tipo={i} cor="#6a3a48" />)}
 			<Particulas s={s} n={120} caixa={[[-7, 0, -12], [7, 9, 10]]} cor={AMBAR} tam={0.09} vel={[0.1, 0.3, 0.6]} />
 		</>
 	);
@@ -143,7 +154,7 @@ export const Bairro: React.FC<{s: number; T: D}> = ({s, T}) => {
 			<Chao grade="#23406a" />
 			<Tanque p={[0, 0, -3]} s={s} tinta={0} vaza={vaza} treme={s > T.rangia && s < T.vazava ? 1 : 0} />
 			{Array.from({length: 14}).map((_, i) => <Casa key={i} p={[(i % 2 ? 1 : -1) * (7 + rnd(i, 1) * 6), 0, -12 + Math.floor(i / 2) * 3]} l={2.4} h={2 + rnd(i, 3) * 2} k={i} />)}
-			{s > T.moradores - 0.3 && [[-2.6, 0.3], [2.3, -0.3], [3.5, 0.6]].map(([x, r], i) => <group key={i}><Gente pos={[x, 0, 1.9 + i * 0.2]} rot={Math.PI + r} fase={s * 2 + i} tipo={i} cor="#2a1c30" anda={0.2} /><Balde p={[x * 0.82, 0.18, 1.3]} /></group>)}
+			{s > T.moradores - 0.3 && [[-2.6, 0.3], [2.3, -0.3], [3.5, 0.6]].map(([x, r], i) => <group key={i}><Gente pos={[x, 0, 1.9 + i * 0.2]} rot={Math.PI + r} fase={s * 2 + i} tipo={i} cor="#6a4a78" anda={0.2} /><Balde p={[x * 0.82, 0.18, 1.3]} /></group>)}
 			<Particulas s={s} n={90} caixa={[[-10, 0, -10], [10, 12, 8]]} cor="#9fc4ff" tam={0.07} vel={[0.2, 0.15, 0]} />
 		</>
 	);
@@ -202,7 +213,7 @@ export const Armadilha: React.FC<{s: number; T: D}> = ({s, T}) => {
 			<mesh position={[1.7, 0.75 - u * 0.4, 0.5]} rotation={[0.3, -0.4, s * 0.05]}><torusGeometry args={[0.9, 0.11, 10, 32]} /><meshStandardMaterial color="#8a5a30" emissive="#2a1808" /></mesh>
 			{[0, 1, 2, 3].map((i) => <Caixa key={i} p={[1.7, 0.75 - u * 0.4, 0.5]} t={[1.8, 0.09, 0.09]} c="#8a5a30" r={[0.3, -0.4, (i * Math.PI) / 4 + s * 0.05]} />)}
 			<Caixa p={[-2, 0.55 - u * 0.3, -0.5]} t={[1, 1, 1]} c="#a06c38" r={[0.3, 0.7, 0.25]} />
-			<Gente pos={[-0.1, -0.15 - u * 0.75, -0.6]} rot={0.3} fase={s * 2.2} tipo={1} cor="#1a0d10" anda={0.3} esc={1.25} />
+			<Gente pos={[-0.1, -0.15 - u * 0.75, -0.6]} rot={0.3} fase={s * 2.2} tipo={1} cor="#8a5a6a" anda={0.3} esc={1.25} />
 			<Particulas s={s} n={320} caixa={[[-9, 0, -12], [9, 10, 8]]} cor="#eaf6ff" tam={0.09} vel={[0.3, -0.9, 0]} />
 		</>
 	);
