@@ -120,8 +120,8 @@ const mundo: Mundo = {
 	humor: [[0, 'feliz'], [T.fora, 'assustada'], [T.ordem, 'feliz'], [T.sair, 'enjoada'], [T.vapor, 'aliviada'], [T.umido, 'assustada'], [T.fica, 'enjoada'], [T.insol, 'tonta'], [T.virada, 'assustada'], [T.enquanto, 'aliviada'], [T.antes, 'feliz']],
 	camera: [
 		[0, [1, 1, 10], [0, 0, 0], 46, 'g'],
-		[T.fora + 1.2, [3, 10, 26], [2, 0, 0], 52],
-		[T.dentro + 1, [-2, -5, 15], [-1, -6, 0], 50],
+		[T.fora + 1.2, [2, -1, 25], [1, -3, 0], 52],
+		[T.dentro + 1, [0, -5, 16], [-1, -7, 0], 50],
 		[T.cerebro + 1.2, [-13, -4.5, 16], [-14, -6, 0], 46],
 		[T.ordem + 1.5, [-7, -4, 24], [-7, -6, 0], 52],
 		[T.sobe + 0.6, [1.5, 0.5, 11], [0, 0, 0], 48, 'g'],
@@ -142,7 +142,7 @@ const mundo: Mundo = {
 	],
 	pilulas: [
 		{texto: 'VOCÊ', de: 0.4, ate: T.fora, ponto: 'voce', cor: AGUA},
-		{texto: 'CALOR EXTREMO', de: T.fora + 1, ate: T.dentro, ponto: [0, 6, 0], cor: VERM},
+		{texto: 'CALOR EXTREMO', de: T.fora + 1, ate: T.dentro, ponto: [2, 0.5, 2], cor: VERM},
 		{texto: 'TERMOSTATO DO CÉREBRO', de: T.cerebro + 1, ate: T.sobe, ponto: [-14, -3, 3], cor: AMAR},
 		{texto: 'PORO', de: T.sair - 0.6, ate: T.sair + 1.4, ponto: [1.2, 0.2, 2], cor: '#c97f60'},
 		{texto: 'EVAPORAR = ESFRIAR', de: T.vapor + 0.8, ate: T.quente, ponto: 'voce', cor: '#8fd0f5'},
