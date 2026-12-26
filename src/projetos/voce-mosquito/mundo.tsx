@@ -87,7 +87,7 @@ const Balde: React.FC<{virado: number}> = ({virado}) => (
 
 const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => {
 	const nivel = s < T.secou ? 5 : s < T.chuva ? 5 - suave(rampa(s, T.secou, T.secou + 1.4)) * 4.9 : 0.1 + suave(rampa(s, T.chuva, T.sobe + 1.4)) * 5.6;
-	const seco = suave(rampa(s, T.basta + 1.6, T.basta + 2.4));
+	const seco = suave(rampa(s, T.virada + 0.4, T.virada + 1.6));
 	const virado = suave(rampa(s, T.cabeca, T.cabeca + 1.2));
 	return (
 		<group>
