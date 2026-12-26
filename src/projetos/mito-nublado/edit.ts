@@ -8,6 +8,6 @@ export const mitoNublado = mitoEdit({
 	enfase: ['queima', 'errado', 'ultravioleta', 'sombra', 'três', 'refletem'],
 	cenas: [
 [0],
-['Te contaram', ['proteção']], ['Céu cinza', ['praia']], ['Mas está', ['!errado']], ['O que queima', ['ultravioleta']], ['E ela', ['sente']], ['Segundo a', ['nuvens']], ['Por isso', ['aviso']], ['E tem outra', ['refletem']], ['Ou seja', ['baixo']], ['O que fazer', ['!sombra']], ['Use roupa', ['óculos']], ['No que', ['protetor']], ['Vale olhar', ['índice']], ['A partir', ['recomendada']], ['Então céu', ['!livre']], ['Me conta', ['vermelho']], ['E segue'],
+['Te contaram', ['proteção']], ['Céu cinza', ['praia']], ['Mas está', ['!errado']], ['O que queima', ['ultravioleta']], ['E ela', ['sente']], ['Segundo a', ['nuvens']], ['Por isso', ['aviso']], ['E tem outra', ['refletem']], ['Ou seja', ['baixo']], ['O que fazer', ['!sombra']], ['Use roupa', ['óculos']], ['No que', ['protetor']], ['Vale para', ['chegando']], ['Vale olhar', ['índice']], ['A partir', ['recomendada']], ['Então céu', ['!livre']], ['Me conta', ['vermelho']], ['E segue'],
 	],
 });
