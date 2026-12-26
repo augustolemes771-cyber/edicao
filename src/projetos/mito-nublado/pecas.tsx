@@ -2,8 +2,8 @@
 import React from 'react';
 import {Boneco, COR, Camada, Mar, Nuvem, Placa, Tique, Txt, mix, serie} from '../../pecas/mito';
 
-const Nuvens: React.FC<{t: number; y?: number}> = ({t, y = 720}) => (
-	<g>{[150, 420, 700, 950].map((x, i) => <Nuvem key={x} x={x + Math.sin(t * 0.8 + i) * 40 + t * 12} y={y + (i % 2) * 60} s={1.25} cor="#cbd3e0" opacity={1} />)}</g>
+const Nuvens: React.FC<{t: number; y?: number}> = ({t, y = 625}) => (
+	<g>{[150, 420, 700, 950].map((x, i) => <Nuvem key={x} x={x + Math.sin(t * 0.8 + i) * 40 + t * 12} y={y + (i % 2) * 40} s={1.25} cor="#cbd3e0" opacity={1} />)}</g>
 );
 // Raios ultravioleta descendo (ou subindo, refletidos).
 const UV: React.FC<{t: number; de?: number; ate?: number; sobe?: boolean; n?: number}> = ({t, de = 760, ate = 1140, sobe, n = 7}) => (
@@ -28,7 +28,7 @@ export const pecas = serie('mnub', [
 	{ceu: 'entardecer', fase: 'verdade', titulo: [['O CALOR', 0.05, undefined, 150], ['NÃO AVISA', 'm0', COR.vermelho, 150]], art: ({t, mola, m}) => (<Camada><g transform="translate(540 1030)"><rect x={-45} y={-300} width={90} height={380} rx={45} fill={COR.creme} /><circle cy={120} r={90} fill={COR.creme} /><circle cy={120} r={60} fill="#3d7fd6" /><rect x={-18} y={-80 + Math.sin(t * 3) * 10} width={36} height={180} fill="#3d7fd6" /></g><Tique x={780} y={820} x2 s={1.5} p={mola(m(0))} /></Camada>)},
 	{ceu: 'dia', fase: 'verdade', titulo: [['ÁGUA E AREIA', 0.05, undefined, 130], ['REFLETEM', 'm0', COR.vermelho, 160]], art: ({t}) => (<Camada><Mar y={1000} t={t} /><Areia y={1180} /><UV t={t} de={700} ate={980} n={6} /><UV t={t} de={820} ate={1130} sobe n={4} /></Camada>)},
 	{ceu: 'dia', fase: 'verdade', titulo: [['VEM TAMBÉM', 0.05, undefined, 140], ['DE BAIXO', 'm0', COR.vermelho, 170]], art: ({t}) => (<Camada><Areia /><Pessoa t={t} e="surpreso" /><UV t={t} de={760} ate={1190} sobe n={8} /></Camada>)},
-	{ceu: 'verde', fase: 'verdade', tremor: 'm0', titulo: [['PROCURE', 0.05, undefined, 150], ['SOMBRA', 'm0', COR.ouro2, 190]], art: ({t}) => (<Camada><Areia /><Pessoa t={t} x={470} /><Sombra x={700} y={820} t={t} /></Camada>)},
+	{ceu: 'verde', fase: 'verdade', tremor: 'm0', titulo: [['PROCURE', 0.05, undefined, 150], ['SOMBRA', 'm0', COR.ouro2, 190]], art: ({t}) => (<Camada><Areia /><Pessoa t={t} x={320} /><Sombra x={710} y={820} t={t} /></Camada>)},
 	{ceu: 'aurora', fase: 'verdade', titulo: [['ROUPA, CHAPÉU', 0.05, undefined, 120], ['E ÓCULOS', 'm0', COR.vermelho, 160]], art: ({t}) => (<Camada><Areia /><Boneco x={540} y={1360} t={t} roupa="casaco" cor="#dc3331" chapeu="fedora" corChapeu="#d9b36a" oculos expressao="sorriso" bracoD={[110, 40]} /></Camada>)},
 	{ceu: 'oficina', fase: 'verdade', titulo: [['NO QUE SOBROU', 0.05, undefined, 120], ['PROTETOR', 'm0', COR.ouro2, 170]], art: ({t}) => (<Camada><g transform={`translate(540 1000) rotate(${Math.sin(t * 3) * 6})`}><rect x={-60} y={-260} width={120} height={70} rx={14} fill={COR.creme} /><rect x={-140} y={-195} width={280} height={400} rx={60} fill="#ffb02e" /><Txt x={0} y={-20} tam={76}>PROTETOR</Txt><Txt x={0} y={90} tam={90} cor={COR.vermelho}>FPS</Txt></g></Camada>)},
 	{ceu: 'noite', fase: 'verdade', titulo: [['ATÉ NO', 0.05, undefined, 150], ['MORMAÇO', 'm0', COR.ouro2, 170]], art: ({t}) => (<Camada><Nuvens t={t} /><Areia /><Pessoa t={t} e="surpreso" /><UV t={t} de={860} /></Camada>)},

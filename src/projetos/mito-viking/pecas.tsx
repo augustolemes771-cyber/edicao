@@ -13,7 +13,7 @@ const Capacete: React.FC<{x: number; y: number; s?: number; chifre?: boolean; br
 );
 const Guerreiro: React.FC<{x: number; t: number; chifre?: boolean; s?: number; fase?: number; e?: 'bravo' | 'sorriso' | 'surpreso' | 'desconfiado' | 'alegre'}> = ({x, t, chifre, s = 0.95, fase = 0, e = 'bravo'}) => (
 	<g><Boneco x={x} y={1360} s={s} t={t} fase={fase} roupa="tunica" cor="#8a3a2a" barba="cheia" corBarba="#c9752f" corCabelo="#c9752f" cabelo="longo" expressao={e} bracoD={[60, 70]} />
-		<Capacete x={x} y={1360 - 490 * s} s={0.55 * s} chifre={chifre} /></g>
+		<Capacete x={x} y={1360 - 645 * s} s={0.55 * s} chifre={chifre} /></g>
 );
 const Tela: React.FC<{t: number; ano: string}> = ({t, ano}) => (
 	<g><Cortina abre={Math.min(1, t / 0.8)} t={t} /><Placa x={540} y={720} texto={ano} /></g>

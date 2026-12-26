@@ -16,10 +16,10 @@ const Vinho: React.FC<{x: number; y: number; s?: number; t?: number}> = ({x, y, 
 const Seta: React.FC<{x: number; y: number; s?: number}> = ({x, y, s = 1}) => <path transform={`translate(${x} ${y}) scale(${s})`} d="M-80 -28 H20 V-68 L96 0 L20 68 V28 H-80Z" fill={COR.creme} />;
 const Grupo: React.FC<{t: number; a: 'c' | 'v'; b: 'c' | 'v'; nome: string}> = ({t, a, b, nome}) => (
 	<Camada>
-		<Placa x={540} y={760} texto={nome} />
-		{a === 'c' ? <Caneca x={260} y={1040} t={t} /> : <Vinho x={260} y={1040} s={1.2} t={t} />}
+		<Placa x={540} y={760} texto={nome} w={680} />
+		{a === 'c' ? <Caneca x={300} y={1040} s={0.9} t={t} /> : <Vinho x={300} y={1040} s={1.2} t={t} />}
 		<Seta x={540} y={1040} />
-		{b === 'c' ? <Caneca x={820} y={1040} t={t} /> : <Vinho x={820} y={1040} s={1.2} t={t} />}
+		{b === 'c' ? <Caneca x={770} y={1040} s={0.9} t={t} /> : <Vinho x={770} y={1040} s={1.2} t={t} />}
 	</Camada>
 );
 const Zonzo: React.FC<{x: number; y: number; t: number}> = ({x, y, t}) => (
@@ -38,7 +38,7 @@ export const pecas = serie('mres', [
 	{ceu: 'aurora', fase: 'verdade', numero: {valor: '90', rotulo: 'VOLUNTÁRIOS', sub: 'EM 3 GRUPOS', y: 280, tam: 300}, art: ({t}) => (<Camada>{Array.from({length: 9}, (_, i) => <Boneco key={i} x={130 + i * 102} y={1220 + (i % 2) * 90} s={0.4} t={t} fase={i} cor={['#dc3331', '#2a8260', '#d9922b'][Math.floor(i / 3)]} expressao="sorriso" />)}</Camada>)},
 	{ceu: 'oficina', fase: 'verdade', titulo: [['GRUPO 1', 0.05, undefined, 150]], art: ({t}) => <Grupo t={t} a="c" b="v" nome="CERVEJA, DEPOIS VINHO" />},
 	{ceu: 'teatro', fase: 'verdade', titulo: [['GRUPO 2', 0.05, undefined, 150]], art: ({t}) => <Grupo t={t} a="v" b="c" nome="VINHO, DEPOIS CERVEJA" />},
-	{ceu: 'entardecer', fase: 'verdade', titulo: [['GRUPO 3', 0.05, undefined, 150], ['UMA SÓ', 'm0', COR.vermelho, 150]], art: ({t}) => (<Camada><Caneca x={340} y={1040} s={1.2} t={t} /><Txt x={545} y={1060} tam={100} cor={COR.creme}>OU</Txt><Vinho x={760} y={1040} s={1.3} t={t} /></Camada>)},
+	{ceu: 'entardecer', fase: 'verdade', titulo: [['GRUPO 3', 0.05, undefined, 150], ['UMA SÓ', 'm0', COR.vermelho, 150]], art: ({t}) => (<Camada><Caneca x={340} y={1040} s={1.2} t={t} /><Txt x={585} y={1060} tam={90} cor={COR.creme}>OU</Txt><Vinho x={760} y={1040} s={1.3} t={t} /></Camada>)},
 	{ceu: 'noite', fase: 'verdade', titulo: [['1 SEMANA DEPOIS', 0.05, undefined, 110], ['TROCARAM', 'm0', COR.ouro2, 160]], art: ({t}) => (<Camada><g transform={`rotate(${t * 70} 540 1000)`}><path d="M360 1000 A180 180 0 0 1 720 1000" stroke={COR.creme} strokeWidth={40} fill="none" /><path d="M720 1000 A180 180 0 0 1 360 1000" stroke={COR.ouro} strokeWidth={40} fill="none" /><path d="M680 990 L760 990 L720 1060Z" fill={COR.creme} /><path d="M400 1010 L320 1010 L360 940Z" fill={COR.ouro} /></g></Camada>)},
 	{ceu: 'verde', fase: 'verdade', tremor: 'm0', titulo: [['A ORDEM NÃO', 0.05, undefined, 130], ['FEZ DIFERENÇA', 'm0', COR.vermelho, 120]], art: ({t, mola, m}) => (<Camada><Caneca x={260} y={1040} t={t} /><Txt x={540} y={1110} tam={240} cor={COR.ouro}>=</Txt><Vinho x={820} y={1040} s={1.3} t={t} /><Tique x={540} y={780} s={1.4} p={mola(m(0))} /></Camada>)},
 	{ceu: 'frio', fase: 'verdade', titulo: [['O QUE PESOU:', 0.05, undefined, 130], ['O EXAGERO', 'm0', COR.vermelho, 150]], art: ({t}) => (<Camada><Ressacado t={t} /></Camada>)},
