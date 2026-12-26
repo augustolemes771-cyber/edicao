@@ -183,6 +183,11 @@ import {v2212Ad02} from './v2212-ad02/edit';
 import {v2212Ad03} from './v2212-ad03/edit';
 import {v2212Ad04} from './v2212-ad04/edit';
 import {v2212Ad05} from './v2212-ad05/edit';
+import {mitoAguaviva} from './mito-aguaviva/edit';
+import {mitoRessaca} from './mito-ressaca/edit';
+import {mitoColher} from './mito-colher/edit';
+import {mitoNublado} from './mito-nublado/edit';
+import {mitoViking} from './mito-viking/edit';
 
 import {li22121b} from './li-2212-1b/edit';
 import {li22122} from './li-2212-2/edit';
@@ -420,4 +425,9 @@ export const projetos: Record<string, Edit> = {
 	'v2212-ad03': v2212Ad03,
 	'v2212-ad04': v2212Ad04,
 	'v2212-ad05': v2212Ad05,
+	'mito-aguaviva': mitoAguaviva,
+	'mito-ressaca': mitoRessaca,
+	'mito-colher': mitoColher,
+	'mito-nublado': mitoNublado,
+	'mito-viking': mitoViking,
 };
