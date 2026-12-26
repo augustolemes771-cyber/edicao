@@ -74,9 +74,9 @@ const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => (
 		{/* a nuvem gigante, atrás do personagem */}
 		{Array.from({length: 130}).map((_, i) => {
 			const y = 24 + rnd(i, 1) * 32;
-			const meia = y > 47 ? 20 : 11 + rnd(i, 4) * 4;
+			const meia = y > 47 ? 24 : 15 + rnd(i, 4) * 6;
 			const lado = (rnd(i, 2) - 0.5) * 2 * meia;
-			return <Pedra key={i} raio={2 + rnd(i, 3) * 2.4} p={[lado + Math.sin(q * 0.01 + i) * 0.3, y, -9 - rnd(i, 5) * 8]} c={y < 30 ? '#6c7690' : y < 44 ? '#8d98b3' : '#b9c3da'} />;
+			return <Pedra key={i} raio={2 + rnd(i, 3) * 2.4} p={[lado + Math.sin(q * 0.01 + i) * 0.3, y, -18 - rnd(i, 5) * 10]} c={y < 30 ? '#4f5874' : y < 44 ? '#66729a' : '#93a0c4'} />;
 		})}
 		{/* vento que sobe dentro da nuvem */}
 		{s > T.cair - 0.5 && s < T.virada
@@ -87,7 +87,7 @@ const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => (
 			<Esf key={i} raio={0.14 + rnd(i, 8) * 0.12} c={i % 4 ? '#4ab8f0' : GELO} brilho={0.5} p={[-7 + rnd(i, 6) * 14, 33 + rnd(i, 7) * 17 + Math.sin(q * 0.04 + i) * 0.4, -2.5 - rnd(i, 9) * 3]} />
 		))}
 		{s > T.abaixo + 0.5 && s < T.bate + 0.7 ? <Pedra p={[5 - suave(rampa(s, T.abaixo + 1, T.bate + 0.6)) * 4, 42, 0]} raio={0.6} c={GELO} brilho={0.6} /> : null}
-		{s > T.camadas && s < T.golfe ? <Cebola p={[0.4, 40.2, -1]} e={suave(rampa(s, T.camadas, T.camadas + 0.6)) * 0.85} /> : null}
+		{s > T.camadas && s < T.golfe ? <Cebola p={[-2.6, 40.6, 0]} e={suave(rampa(s, T.camadas, T.camadas + 0.6)) * 0.75} /> : null}
 		{/* bola de golfe para comparar */}
 		{s > T.golfe && s < T.pesada ? (
 			<group position={[2.4, 46, 0]}>
