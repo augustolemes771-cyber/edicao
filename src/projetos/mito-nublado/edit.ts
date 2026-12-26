@@ -1,16 +1,13 @@
-import type {Edit} from '../../motor/plano';
+import {mitoEdit} from '../../pecas/mito/edit-base';
 import transcricao from './transcricao.json';
 
-export const mitoNublado: Edit = {
-	pasta: 'projetos/mito-nublado',
-	video: 'video.mp4',
-	formato: 'vertical',
-	verificarCurva: false,
-	regraCamera: false,
-	legenda: {estilo: 'palavra', enfase: []},
-	camera: (b) => [{tipo: 'foco', em: 0}],
+export const mitoNublado = mitoEdit({
+	projeto: 'mito-nublado',
+	prefixo: 'mnub',
 	transcricao,
-	// Notas faladas para a IA, no tempo original. Ex.: (o) => [[o.say('abre nota').inicio, o.say('fecha nota').fim]]
-	cortes: [],
-	cenas: (b) => [],
-};
+	enfase: ['queima', 'errado', 'ultravioleta', 'sombra', 'três', 'refletem'],
+	cenas: [
+[0],
+['Te contaram', ['proteção']], ['Céu cinza', ['praia']], ['Mas está', ['!errado']], ['O que queima', ['ultravioleta']], ['E ela', ['sente']], ['Segundo a', ['nuvens']], ['Por isso', ['aviso']], ['E tem outra', ['refletem']], ['Ou seja', ['baixo']], ['O que fazer', ['!sombra']], ['Use roupa', ['óculos']], ['No que', ['protetor']], ['Vale olhar', ['índice']], ['A partir', ['recomendada']], ['Então céu', ['!livre']], ['Me conta', ['vermelho']], ['E segue'],
+	],
+});

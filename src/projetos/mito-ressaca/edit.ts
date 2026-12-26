@@ -1,16 +1,13 @@
-import type {Edit} from '../../motor/plano';
+import {mitoEdit} from '../../pecas/mito/edit-base';
 import transcricao from './transcricao.json';
 
-export const mitoRessaca: Edit = {
-	pasta: 'projetos/mito-ressaca',
-	video: 'video.mp4',
-	formato: 'vertical',
-	verificarCurva: false,
-	regraCamera: false,
-	legenda: {estilo: 'palavra', enfase: []},
-	camera: (b) => [{tipo: 'foco', em: 0}],
+export const mitoRessaca = mitoEdit({
+	projeto: 'mito-ressaca',
+	prefixo: 'mres',
 	transcricao,
-	// Notas faladas para a IA, no tempo original. Ex.: (o) => [[o.say('abre nota').inicio, o.say('fecha nota').fim]]
-	cortes: [],
-	cenas: (b) => [],
-};
+	enfase: ['ressaca', 'errado', 'Cambridge', 'ordem', 'menos', 'Noventa'],
+	cenas: [
+[0],
+['Te contaram', ['ordem']], ['Cerveja e depois', ['!contrário']], ['Mas está', ['!errado']], ['Pesquisadores', ['testaram']], ['Noventa', ['três']], ['Um bebeu', ['vinho']], ['Outro fez', ['contrário']], ['O terceiro', ['só']], ['Uma semana', ['inverteram']], ['E o resultado', ['!diferença']], ['O que pesou', ['vomitar']], ['Só tem', ['branco']], ['Ele não', ['destilados']], ['Mas trocar', ['excesso']], ['No Réveillon', ['!menos']], ['Me conta', ['aprendeu']], ['E segue'],
+	],
+});

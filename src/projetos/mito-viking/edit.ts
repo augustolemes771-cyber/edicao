@@ -1,16 +1,13 @@
-import type {Edit} from '../../motor/plano';
+import {mitoEdit} from '../../pecas/mito/edit-base';
 import transcricao from './transcricao.json';
 
-export const mitoViking: Edit = {
-	pasta: 'projetos/mito-viking',
-	video: 'video.mp4',
-	formato: 'vertical',
-	verificarCurva: false,
-	regraCamera: false,
-	legenda: {estilo: 'palavra', enfase: []},
-	camera: (b) => [{tipo: 'foco', em: 0}],
+export const mitoViking = mitoEdit({
+	projeto: 'mito-viking',
+	prefixo: 'mvik',
 	transcricao,
-	// Notas faladas para a IA, no tempo original. Ex.: (o) => [[o.say('abre nota').inicio, o.say('fecha nota').fim]]
-	cortes: [],
-	cenas: (b) => [],
-};
+	enfase: ['chifres', 'errado', 'nunca', 'Wagner', 'bronze', 'real'],
+	cenas: [
+[0],
+['Te contaram', ['chifres']], ['Está no', ['torcida']], ['Mas está', ['!errado']], ['Os textos', ['!nunca']], ['E os poucos', ['nenhum']], ['Então de', ['imagem']], ['Ela ganhou', ['força']], ['As óperas', ['Wagner']], ['Numa montagem', ['palco']], ['O figurino', ['repetiu']], ['Só que', ['!verdade']], ['Na Dinamarca', ['bronze']], ['Mas eles', ['novecentos']], ['Muito, muito', ['viking']], ['Ou seja', ['!errado']], ['Me conta', ['imaginava']], ['E segue'],
+	],
+});
