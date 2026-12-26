@@ -183,7 +183,7 @@ export const MundoNoTempo: React.FC<{m: Mundo; s: number; q: number}> = ({m, s, 
 					if (!vis) return null;
 					const e = suave(Math.min(rampa(s, p.de, p.de + 0.3), 1 - rampa(s, p.ate - 0.2, p.ate)));
 					const meia = (p.texto.length * 25 + 90) / 2 + 16;
-					return <PilulaTela key={p.texto + p.de} texto={p.texto} x={Math.max(meia, Math.min(width - meia, x))} y={Math.max(330, Math.min(height * 0.66, y))} p={e} cor={p.cor ?? '#2f8fe0'} />;
+					return <PilulaTela key={p.texto + p.de} texto={p.texto} x={Math.max(meia, Math.min(width - meia, x))} y={Math.max(440, Math.min(height * 0.66, y))} p={e} cor={p.cor ?? '#2f8fe0'} />;
 				})}
 			{m.titulos
 				.filter((t) => s >= t.de && s <= t.ate)
