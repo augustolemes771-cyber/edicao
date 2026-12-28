@@ -1,16 +1,25 @@
 {
- "_roteiro": "Vanessa: 28/12 AD 01 - Super Fibras - Soufit (MOSTRA o produto: pote na mesa desde 0 s e na mão a partir de ~24 s -> sem B-roll); sem headline e sem legendas; piii em 'inchado' (2x); seta do CTA até o fim; produto físico: sem música no vídeo.",
+ "_roteiro": "Vanessa: 28/12 AD 01 - Super Fibras - Soufit (MOSTRA o produto: pote na mesa desde 0 s e na mão a partir de ~24 s -> sem B-roll); sem headline e sem legendas; seta do CTA até o fim; produto físico: sem música no vídeo.",
  "_copy": "Se você tá pensando em usar isso daqui, ó, pra passar bem o carnaval, mas aí você tá indo no banheiro só uma vez ou outra, você tá inchado aqui, ó, e super inchado aqui também, escuta só o que que eu vou te falar. Eu não sabia que o que faltava na minha rotina era a fibra, e do tipo certo, tá? O psyllium. Ao invés de você ficar aí, ó, tentando encher no prato de salada, tomando um monte de coisa diferente, a Soufit lançou o Super Fibras, que junta psyllium, inulina, tudo num pote só, e ainda vem com magnésio, L-glutamina e cúrcuma. O psyllium é uma fibra que absorve água, e aí ela forma um gel no estômago, isso ajuda na regularidade do intestino, e a cada dose já tem 5,7 gramas de fibra. Isso é sem glúten, tá? Sem lactose, tem um sabor super gostoso, e ele dissolve muito fácil. Um dosador, em 200ml de água, mexeu, tomou e pronto. Isso facilita demais eu manter a minha rotina todos os dias. Então, se você tá com dificuldade de ter fibra na sua rotina e tá percebendo essas coisinhas também, eu super te recomendo esse aqui, ó, o Super Fibras da Soufit, tá? Eu vou deixar o link pra você aqui embaixo, pra você ver com os seus próprios olhos, tá? Olha o preço e vê se tem desconto extra também.",
  "_produtoFisico": true,
  "_musica": "Espresso - Sabrina Carpenter",
  "_avisos": [
   "Ficha casou a seção errada (AD 02 Mounjarin Psyllium, nota 0,36): ela fala e mostra o Super Fibras da Soufit. Seção mais próxima: AD 01 - Super fibras (rot/v.md linha 2988), mesma ref, mesmo 'sem headline e sem legendas'. O texto falado (gancho do carnaval) não existe em nenhum entrada/*/rot/*.md: _copy = a própria fala.",
-  "piii em 'inchado': pedido na seção irmã (AD 02 Mounjarin, 'inchada'); a seção do Super Fibras tem 'flácido' no lugar e não pede piii. Ela falou 'inchado' 2x -> piii nas duas.",
+  "Sem piii: a seção AD 01 - Super fibras não pede (a copy diz 'flácido'); o pedido é da AD 02 Mounjarin, que a ficha casou por engano. Ela falou 'inchado' 2x: versão com piii guardada em out/v2812-ad01-alternativa-com-piii.mp4 (tempos em piii-opcional.json).",
   "Transcrição retemporizada por alinhamento forçado MMS_FA (Whisper até ~0,6 s adiantado); original em transcricao-orig.json.",
   "REPETIÇÕES SUSPEITAS 7,61-9,81 e 69,29-71,15 conferidas com whisper-janela: 'inchado aqui, ó, e super inchado aqui também' e 'pra você aqui embaixo, pra você ver' são a fala seguida, não regravação.",
   "manter: 10,82 (/s/ de 'Escuta'), 43,81 (/s/ de 'cinco'), 47,86 (/s/ de 'Sem') e 59,62 (/s/ final de 'dias') estavam sendo comidos pelo corte de pausa (energia >4,5 kHz)."
  ],
- "_pendenciasUsuario": [],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "AD 01 - Super fibras: sem piii (copy diz 'flácido')",
+   "temos": "ela falou 'inchado' 2x; nas seções em que a copy tem 'inchada' o roteiro pede piii",
+   "fez": "sem piii",
+   "pergunta": "Vanessa 28/12 AD 01: pôr piii em 'inchado'? [deixar sem] [pôr piii: versão já pronta]",
+   "bloqueia": false
+  }
+ ],
  "semLegenda": true,
  "headline": null,
  "cortar": [],
@@ -34,28 +43,5 @@
  ],
  "fotos": [],
  "produto": [],
- "mudosBruto": [
-  [
-   7.69,
-   8.13
-  ],
-  [
-   9.53,
-   9.99
-  ]
- ],
- "sons": [
-  {
-   "de": 7.69,
-   "arquivo": "public/projetos/v2812-ad01/piii.wav",
-   "dur": 0.44,
-   "volume": 0.28
-  },
-  {
-   "de": 9.53,
-   "arquivo": "public/projetos/v2812-ad01/piii.wav",
-   "dur": 0.46,
-   "volume": 0.28
-  }
- ]
+ "sons": []
 }
