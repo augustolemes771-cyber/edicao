@@ -1,0 +1,41 @@
+{
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "_roteiro": "Vanessa: 28/12 AD 03 - Mounjar Natural (MOSTRA o produto: frasco na mesa desde o início e na mão de 'lançaram o Mounjar natural' ~31 s em diante -> sem B-roll); gancho com seringa e mesa cheia como a ref ssstik 1796430544985; sem headline e sem legendas; piii em 'inchado' (7,68-8,21 s do bruto); seta do CTA até o fim; sem música.",
+ "_copy": "Se você pensa em usar isso daqui ó, pra passar bem o seu carnaval, mas aí você tá indo no banheiro só uma vez ou outra, tá inchado aqui ó, e aqui também, aquela pochetezinha que não sai do lugar por mais que você se cuide, vem cá, escuta só o que que eu vou te falar, eu não sabia que o que faltava na minha rotina não era qualquer fibra, era um suporte completo pro meu intestino e pro meu metabolismo junto. Ao invés de você ficar aí ó, tentando encher no prato de salada, tomando aquele monte de coisa diferente, lançaram o Mounjar natural, olha só, ele reúne numa cápsula só, o psyllium, a berberina, a garcínia e o feno grego. O psyllium é a fibra que absorve água, e aí ela forma um gel no estômago, isso ajuda na saciedade e na regularidade do intestino. A berberina e o feno grego ajudam a equilibrar o metabolismo, e a garcínia dá aquela força a mais contra a vontade de ficar beliscando. Ele é sem glúten, sem lactose, sem corante artificial, e como ele é em cápsula, não tem pó, não tem sabor ruim, não tem que misturar em nada, tomou e pronto. Isso facilita demais eu manter a minha rotina todos os dias. E não é só o intestino que agradece, viu? Eu sinto que a minha roupa não marca mais do jeito que marcava, eu me sinto muito mais leve. E isso vai direto na autoestima também, porque não precisa ser só mais um ano do mesmo jeito. Então, se você tá com dificuldade de ter fibra na sua rotina, e tá percebendo esse inchaço, essa pochete que não sai por nada, eu vou te recomendar esse, ó, é o Mounjar Natural, tá? Eu vou deixar o link pra você aqui, ó, ver com seus próprios olhos, tá? Olha o preço e vê se você não tem um descontinho extra aí também.",
+ "_avisos": [
+  "Roteiro exato NÃO existe em nenhum entrada/*/rot/*.md (carnaval + Mounjar Natural). A ficha casou a [320] (Mounjarin Psyllium), mesma ref e mesma estrutura, outro produto: usadas dela as instruções do EDITOR. _copy = a própria fala.",
+  "'pochetezinha' (~10,8 s), 'inchaço' (~91,8 s) e 'pochete' (~92,7 s) ficam audíveis: o roteiro localizado só pede piii em 'inchada'.",
+  "ads-literal 36,79-41,63 'o psyllium ... O psyllium': lista de ativos e depois a explicação, não é regravação."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "piiii só na palavra 'inchada' (roteiro do Mounjarin Psyllium; o do Mounjar Natural com carnaval não foi achado)",
+   "temos": "a criadora também fala 'pochetezinha', 'inchaço' e 'pochete'",
+   "fez": "piii só em 'inchado'; as outras três ficaram audíveis",
+   "pergunta": "Colocar piiii também em 'pochete' e 'inchaço'? [deixar como está] [colocar nas três]",
+   "bloqueia": false
+  }
+ ],
+ "semLegenda": true,
+ "headline": null,
+ "cortar": [],
+ "manter": [],
+ "fotos": [],
+ "produto": [],
+ "mudosBruto": [
+  [
+   7.68,
+   8.21
+  ]
+ ],
+ "sons": [
+  {
+   "de": 7.68,
+   "arquivo": "public/projetos/v2812-ad03/piii.wav",
+   "dur": 0.53,
+   "volume": 9.0
+  }
+ ]
+}
