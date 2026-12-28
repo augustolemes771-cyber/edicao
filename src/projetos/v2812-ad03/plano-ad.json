@@ -6,7 +6,8 @@
  "_avisos": [
   "Roteiro exato NÃO existe em nenhum entrada/*/rot/*.md (carnaval + Mounjar Natural). A ficha casou a [320] (Mounjarin Psyllium), mesma ref e mesma estrutura, outro produto: usadas dela as instruções do EDITOR. _copy = a própria fala.",
   "'pochetezinha' (~10,8 s), 'inchaço' (~91,8 s) e 'pochete' (~92,7 s) ficam audíveis: o roteiro localizado só pede piii em 'inchada'.",
-  "ads-literal 36,79-41,63 'o psyllium ... O psyllium': lista de ativos e depois a explicação, não é regravação."
+  "ads-literal 36,79-41,63 'o psyllium ... O psyllium': lista de ativos e depois a explicação, não é regravação.",
+  "manter 0,36-0,60 e 'Se' retemporizado de 0,02 para 0,39 s: o corte comia o começo do /s/ de 'Se' (medido por energia >4,5 kHz) e deixava um fragmento mudo antes."
  ],
  "_pendenciasUsuario": [
   {
@@ -21,7 +22,12 @@
  "semLegenda": true,
  "headline": null,
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   0.36,
+   0.6
+  ]
+ ],
  "fotos": [],
  "produto": [],
  "mudosBruto": [
