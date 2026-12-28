@@ -193,6 +193,10 @@ import {voceMega} from './voce-mega/edit';
 import {voceSuor} from './voce-suor/edit';
 import {voceMosquito} from './voce-mosquito/edit';
 import {voceMeianoite} from './voce-meianoite/edit';
+import {v2212Ad06} from './v2212-ad06/edit';
+import {v2812Ad01} from './v2812-ad01/edit';
+import {v2812Ad02} from './v2812-ad02/edit';
+import {v2812Ad03} from './v2812-ad03/edit';
 
 import {li22121b} from './li-2212-1b/edit';
 import {li22122} from './li-2212-2/edit';
@@ -440,4 +444,8 @@ export const projetos: Record<string, Edit> = {
 	'voce-suor': voceSuor,
 	'voce-mosquito': voceMosquito,
 	'voce-meianoite': voceMeianoite,
+	'v2212-ad06': v2212Ad06,
+	'v2812-ad01': v2812Ad01,
+	'v2812-ad02': v2812Ad02,
+	'v2812-ad03': v2812Ad03,
 };
