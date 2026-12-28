@@ -1,16 +1,13 @@
-import type {Edit} from '../../motor/plano';
+import {mitoEdit} from '../../pecas/mito/edit-base';
 import transcricao from './transcricao.json';
 
-export const mitoMega: Edit = {
-	pasta: 'projetos/mito-mega',
-	video: 'video.mp4',
-	formato: 'vertical',
-	verificarCurva: false,
-	regraCamera: false,
-	legenda: {estilo: 'palavra', enfase: []},
-	camera: (b) => [{tipo: 'foco', em: 0}],
+export const mitoMega = mitoEdit({
+	projeto: 'mito-mega',
+	prefixo: 'mmeg',
 	transcricao,
-	// Notas faladas para a IA, no tempo original. Ex.: (o) => [[o.say('abre nota').inicio, o.say('fecha nota').fim]]
-	cortes: [],
-	cenas: (b) => [],
-};
+	enfase: ['errado', 'zero', 'falácia', 'metade', 'mesma', 'dividido', 'minúscula'],
+	cenas: [
+[0],
+['Te contaram', ['aparecer']], ['Aí muita', ['sumidos']], ['Mas está', ['!errado']], ['Cada sorteio', ['zero']], ['As bolinhas', ['lembram']], ['Isso tem', ['falácia']], ['Pensa numa', ['cinco']], ['Na sexta', ['metade']], ['Na Mega', ['sessenta']], ['São mais', ['milhões']], ['E cada', ['mesma']], ['Até a', ['seis']], ['Só que', ['detalhe']], ['Se muita', ['!dividido']], ['Então a', ['ganhar']], ['Ela pode', ['pessoas']], ['E a chance', ['minúscula']], ['Me conta', ['sempre']], ['E segue'],
+	],
+});

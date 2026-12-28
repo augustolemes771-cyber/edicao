@@ -1,16 +1,13 @@
-import type {Edit} from '../../motor/plano';
+import {mitoEdit} from '../../pecas/mito/edit-base';
 import transcricao from './transcricao.json';
 
-export const mitoTouro: Edit = {
-	pasta: 'projetos/mito-touro',
-	video: 'video.mp4',
-	formato: 'vertical',
-	verificarCurva: false,
-	regraCamera: false,
-	legenda: {estilo: 'palavra', enfase: []},
-	camera: (b) => [{tipo: 'foco', em: 0}],
+export const mitoTouro = mitoEdit({
+	projeto: 'mito-touro',
+	prefixo: 'mtou',
 	transcricao,
-	// Notas faladas para a IA, no tempo original. Ex.: (o) => [[o.say('abre nota').inicio, o.say('fecha nota').fim]]
-	cortes: [],
-	cenas: (b) => [],
-};
+	enfase: ['vermelho', 'errado', 'movimento', 'ignorou', 'tradição', 'público'],
+	cenas: [
+[0],
+['Te contaram', ['furioso']], ['Está no', ['brincadeira']], ['Mas está', ['!errado']], ['O boi', ['menos']], ['Ele tem', ['dois']], ['Para ele', ['salta']], ['O que chama', ['movimento']], ['Um programa', ['testou']], ['Colocaram', ['branco']], ['O touro atacou', ['último']], ['Depois', ['parada']], ['Outras', ['mexendo']], ['O touro correu', ['mexia']], ['A pessoa', ['!ignorou']], ['Então por', ['vermelha']], ['Principalmente', ['tradição']], ['Quem vê', ['público']], ['Me conta', ['achava']], ['E segue'],
+	],
+});

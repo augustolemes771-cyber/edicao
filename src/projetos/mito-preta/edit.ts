@@ -1,16 +1,13 @@
-import type {Edit} from '../../motor/plano';
+import {mitoEdit} from '../../pecas/mito/edit-base';
 import transcricao from './transcricao.json';
 
-export const mitoPreta: Edit = {
-	pasta: 'projetos/mito-preta',
-	video: 'video.mp4',
-	formato: 'vertical',
-	verificarCurva: false,
-	regraCamera: false,
-	legenda: {estilo: 'palavra', enfase: []},
-	camera: (b) => [{tipo: 'foco', em: 0}],
+export const mitoPreta = mitoEdit({
+	projeto: 'mito-preta',
+	prefixo: 'mpre',
 	transcricao,
-	// Notas faladas para a IA, no tempo original. Ex.: (o) => [[o.say('abre nota').inicio, o.say('fecha nota').fim]]
-	cortes: [],
-	cenas: (b) => [],
-};
+	enfase: ['preta', 'preto', 'branco', 'mesmo', 'formato', 'largo', 'chaminé', 'atenção'],
+	cenas: [
+[0],
+['Te contaram', ['mal']], ['E é', ['luz']], ['Só que', ['história']], ['Cientistas', ['Neguev']], ['Voluntários', ['meio-dia']], ['Uns de', ['branco']], ['O calor', ['!mesmo']], ['O estudo saiu', ['Nature']], ['O segredo', ['formato']], ['O manto', ['largo']], ['O tecido', ['fora']], ['Mas o ar', ['embora']], ['É como', ['chaminé']], ['Mas atenção', ['!atenção']], ['O estudo testou', ['justa']], ['Ou seja', ['importa']], ['No calor', ['água']], ['Me conta', ['usa']], ['E segue'],
+	],
+});
