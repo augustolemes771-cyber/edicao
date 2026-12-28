@@ -1,6 +1,6 @@
 // "Dom Pérignon inventou o champanhe?" · mito x verdade (@augusto7kkkkk). Personagens desenhados.
 import React from 'react';
-import {Boneco, COR, Camada, Estante, Fogos, Folha, Jornal, Placa, Tique, Txt, Vela, mix, serie} from '../../pecas/mito';
+import {Boneco, COR, Camada, Fogos, Folha, Jornal, Placa, Tique, Txt, Vela, mix, serie} from '../../pecas/mito';
 
 const Garrafa: React.FC<{x: number; y: number; s?: number; rot?: number; t: number; bolhas?: boolean}> = ({x, y, s = 1, rot = 0, t, bolhas = true}) => (
 	<g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`}>
@@ -26,7 +26,7 @@ export const pecas = serie('mdom', [
 	{ceu: 'vermelho', tremor: 'm0', raios: COR.creme, titulo: [['TE CONTARAM', 0.05, undefined, 128], ['ELE CRIOU', 'm0', COR.tinta, 160]], art: ({t}) => (<Camada><Garrafa x={540} y={1050} t={t} s={mix(1, 1.15, t / 3)} rot={Math.sin(t * 3) * 4} /></Camada>)},
 	{ceu: 'roxo', titulo: [['"BEBENDO', 0.05, undefined, 150], ['ESTRELAS!"', 'm0', COR.ouro2, 160]], art: ({t}) => (<Camada><Monge x={540} t={t} e="alegre" />{Array.from({length: 10}, (_, i) => <Txt key={i} x={130 + i * 92} y={700 + Math.sin(t * 3 + i * 2) * 80} tam={60 + (i % 3) * 30} cor={COR.ouro}>★</Txt>)}</Camada>)},
 	{ceu: 'vermelho', tremor: 'm0', raios: COR.creme, carimbo: {texto: 'MITO', em: 'm0', y: 960, s: 1.6}, titulo: [['MAS ESTÁ', 0.05, undefined, 150]], art: ({t}) => (<Camada><Monge x={540} t={t} e="surpreso" garrafa /></Camada>)},
-	{ceu: 'oficina', fase: 'verdade', titulo: [['BOLHA ERA', 0.05, undefined, 150], ['PROBLEMA', 'm0', COR.vermelho, 170]], art: ({t}) => (<Camada><Estante x={540} y={760} n={3} w={720} /><Garrafa x={540} y={1100} t={t} s={0.7} rot={Math.sin(t * 25) * 3} /></Camada>)},
+	{ceu: 'oficina', fase: 'verdade', titulo: [['BOLHA ERA', 0.05, undefined, 150], ['PROBLEMA', 'm0', COR.vermelho, 170]], art: ({t}) => (<Camada>{[230, 850].map((x) => <g key={x} transform={`translate(${x} 1060)`}><ellipse rx={130} ry={180} fill={COR.madeira} /><path d="M-122 -70 H122 M-122 70 H122" stroke={COR.tinta} strokeWidth={18} /><path d="M-45 -168 V168 M45 -168 V168" stroke={COR.madeira2} strokeWidth={8} /></g>)}<Garrafa x={540} y={1100} t={t} s={0.7} rot={Math.sin(t * 25) * 3} /></Camada>)},
 	{ceu: 'oficina', fase: 'verdade', titulo: [['ELE QUERIA', 0.05, undefined, 140], ['EVITAR AS BOLHAS', 'm0', COR.ouro2, 108]], art: ({t, mola, m}) => (<Camada><Vela x={220} y={1300} t={t} /><Monge x={600} t={t} e="desconfiado" garrafa /><Tique x={840} y={730} x2 s={1.3} p={mola(m(0))} /></Camada>)},
 	{ceu: 'papel', fase: 'verdade', claro: true, titulo: [['A FRASE VEIO', 0.05, undefined, 125], ['DE ANÚNCIO', 'm0', COR.vermelho, 145]], art: ({t}) => (<Camada><Folha x={540} y={950} w={560} h={600} rot={Math.sin(t * 1.6) * 3}><Txt x={0} y={-180} tam={80}>ANÚNCIO</Txt><Garrafa x={0} y={80} s={0.45} t={t} /></Folha></Camada>)},
 	{ceu: 'noite', fase: 'verdade', numero: {valor: '1820', rotulo: 'E POUCO', sub: 'A LENDA GANHOU FORÇA', y: 280, tam: 280}, art: ({t}) => (<Camada><Jornal x={540} y={1010} s={0.5 + t * 0.03} rot={Math.sin(t * 2) * 3} nome="A LENDA" manchete={['O MONGE', 'GENIAL']} /></Camada>)},
