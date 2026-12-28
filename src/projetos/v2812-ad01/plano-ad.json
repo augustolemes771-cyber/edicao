@@ -1,0 +1,17 @@
+{
+ "_roteiro": "Vanessa: 28/12 AD 01 - Super Fibras - Soufit (MOSTRA o produto: pote na mesa desde 0 s e na mão a partir de ~24 s -> sem B-roll); sem headline e sem legendas; piii em 'inchado' (2x); seta do CTA até o fim; produto físico: sem música no vídeo.",
+ "_copy": "Se você tá pensando em usar isso daqui, ó, pra passar bem o carnaval, mas aí você tá indo no banheiro só uma vez ou outra, você tá inchado aqui, ó, e super inchado aqui também, escuta só o que que eu vou te falar. Eu não sabia que o que faltava na minha rotina era a fibra, e do tipo certo, tá? O psyllium. Ao invés de você ficar aí, ó, tentando encher no prato de salada, tomando um monte de coisa diferente, a Soufit lançou o Super Fibras, que junta psyllium, inulina, tudo num pote só, e ainda vem com magnésio, L-glutamina e cúrcuma. O psyllium é uma fibra que absorve água, e aí ela forma um gel no estômago, isso ajuda na regularidade do intestino, e a cada dose já tem 5,7 gramas de fibra. Isso é sem glúten, tá? Sem lactose, tem um sabor super gostoso, e ele dissolve muito fácil. Um dosador, em 200ml de água, mexeu, tomou e pronto. Isso facilita demais eu manter a minha rotina todos os dias. Então, se você tá com dificuldade de ter fibra na sua rotina e tá percebendo essas coisinhas também, eu super te recomendo esse aqui, ó, o Super Fibras da Soufit, tá? Eu vou deixar o link pra você aqui embaixo, pra você ver com os seus próprios olhos, tá? Olha o preço e vê se tem desconto extra também.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "_avisos": [
+  "Ficha casou a seção errada (AD 02 Mounjarin Psyllium, nota 0,36): ela fala e mostra o Super Fibras da Soufit. Seção mais próxima: AD 01 - Super fibras (rot/v.md linha 2988), mesma ref, mesmo 'sem headline e sem legendas'. O texto falado (gancho do carnaval) não existe em nenhum entrada/*/rot/*.md: _copy = a própria fala.",
+  "piii em 'inchado': pedido na seção irmã (AD 02 Mounjarin, 'inchada'); a seção do Super Fibras tem 'flácido' no lugar e não pede piii. Ela falou 'inchado' 2x -> piii nas duas."
+ ],
+ "_pendenciasUsuario": [],
+ "semLegenda": true,
+ "headline": null,
+ "cortar": [],
+ "manter": [],
+ "fotos": [],
+ "produto": []
+}
