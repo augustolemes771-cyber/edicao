@@ -5,10 +5,10 @@
   "orig.mov = gravação da criadora; bruto.mov = conversa montada por out/v2212-ad06-compor.py com o plano entrada/lote2812/v2212-ad06-conversa.json (recorte no lugar gravado, escala 1.0, sem espelho, as duas sempre na tela como na ref). Volume das falas igualado entre as duas.",
   "Transcrição por alinhamento forçado MMS_FA no bruto novo; Whisper do original em transcricao-orig-pre-duplas.json. Legenda segue a fala.",
   "A ficha casou a seção AD 02 (monólogo), mas ela gravou as falas da paciente (o que eu faço / como identificar / já tomou / onde compro), que só existem na seção de 2 personagens.",
-  "Paciente em câmera lenta 1,59x por 9,5 s (escuta depois de 'você já tomou?').",
   "Rótulo do pote espelhado (câmera frontal), mantido como gravado.",
   "manter curtos = /s/, /v/ e fins de palavra fracos medidos pela energia que o corte de pausa comia (acumulados, digestivo, faço, se, Always, vai).",
-  "legenda-sincronia do portão (oficial/parceria e amargo/e ela): Whisper adiantado depois de pausa; energia do original mostra a voz voltando em 291,82 s e 226,25 s, onde a legenda entra."
+  "legenda-sincronia do portão (oficial/parceria e amargo/e ela): Whisper adiantado depois de pausa; energia do original mostra a voz voltando em 291,82 s e 226,25 s, onde a legenda entra.",
+  "28/12, correção do verificador: escuta da paciente troca só nos cortes de pausa (37,63; 40,20; 63,70; 67,03; 72,17 s do bruto) e a posição muda ali para os dedos não cobrirem o rosto; sem câmera lenta. O trecho 7,77-12,9 s do original (escuta) aparece 2 vezes: no gancho e em 67-72 s do bruto."
  ],
  "_pendenciasUsuario": [],
  "_produtoFisico": true,
