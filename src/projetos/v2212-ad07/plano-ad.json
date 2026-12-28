@@ -1,0 +1,26 @@
+{
+ "_roteiro": "Vanessa: 22/12 AD 07 - NAC Nação Verde (seção 'AD 07 - NAC - Nação Verde' do doc comum, entrada/lote2512/rot/fe.md linha 3213; a ficha casou v.md [241] 'AD 02', copy errada). NÃO mostra o produto: foto do pote SEM FUNDO, sem tela dividida, no formato da captura 2026-12-21 102835, em 'é esse daqui que você tá precisando... NAC da Nação Verde' e no 'tomar esse daqui' em que ela aponta. 2 personagens lado a lado o vídeo inteiro (especialista de jaleco x paciente de vermelho, ref ssstik.io_1797858127306): 1 arquivo com os 2 lados -> entrada/lote2812/v2212-ad07-duplas.json + out/v2212-ad07-compor.py (escala 1.0, sem espelho, máscaras RVM). Legenda branca, borda preta, marcação vermelha; seta do CTA até o fim; sem headline; sem música.",
+ "_copy": "Existe uma bactéria que quase 80% da população brasileira tem, e é a H. pylori. E ela causa esses sintomas: refluxo, gases acumulados, muco, aquele catarro chato que fica aqui enchendo o saco. Quando ela se multiplica rapidamente, ela atrapalha até mesmo na digestão, a boca fica com cheiro ruim, sensação de amargo, e leva também a gripes e dores de garganta. Nossa, eu tenho alguns desses sintomas. O que eu faço? Se você percebeu que tem alguns desses sintomas que eu acabei de citar, é esse daqui que você tá precisando: o NAC da Nação Verde. Ele faz o seu corpo produzir glutationa, que é o melhor antioxidante que o nosso corpo poderia produzir, mas que muitas vezes a gente não consegue produzir em grande escala. E como eu vou identificar se esse é o original? Você compra aqui no link abaixo, direto na loja. É suplemento natural, só N-acetilcisteína, sem açúcar, sem glúten e sem lactose. Você já tomou? Depois que eu passei a tomar esse daqui, o meu corpo desinflamou, melhorou muito a minha disposição, o meu sono, a minha imunidade foi lá em cima e até aquele inchaço chato de retenção de líquido diminuiu. E a minha respiração também, porque esse NAC é famoso por limpar o sistema respiratório. Aquele catarro, aquela sinusite, aquela respiração pesada? Tudo que termina com \"ite\" ele vai ajudar. E onde eu compro? Aperte no link aqui embaixo. São 2 cápsulas por dia, de preferência depois da principal refeição, e o ideal é usar com constância. Você vai se sentir bem melhor mesmo. Aproveita porque é oferta relâmpago e pode acabar à meia-noite.",
+ "_avisos": [
+  "Seção: ela fala 'Nossa, eu tenho alguns desses sintomas', 'E você já tomou?', 'E onde eu compro?' e grava os dois lados: é o AD 07 do doc comum, não o AD 02 do v.md (mesmo gancho).",
+  "Transcrição escrita da fala gravada e alinhada por MMS_FA trecho a trecho (out/v2212-ad07-alinhar.py); o Whisper repetia 'Aperta aqui no link abaixo' nos silêncios.",
+  "Tomada do CTA parada em 'constância' (131,9-139,5 s do original) fora; vale a refeita (150,4-169,9 s).",
+  "Foto do produto sobreposta depois do montar-ads (PNG com transparência): out/v2212-ad07-final-base.mp4 -> out/v2212-ad07-final.mp4; remontar exige refazer a sobreposição.",
+  "_musica: o roteiro não pede música; é só o nome do arquivo; nenhuma música entra no vídeo (regra 13)."
+ ],
+ "_pendenciasUsuario": [],
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "semRegravacao": true,
+ "cortar": [],
+ "manter": [],
+ "mudosBruto": [],
+ "sons": [],
+ "fotos": [],
+ "produto": [],
+ "split": [],
+ "seta": 99.1,
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter"
+}
