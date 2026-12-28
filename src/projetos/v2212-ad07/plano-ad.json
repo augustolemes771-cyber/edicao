@@ -35,5 +35,22 @@
  "split": [],
  "seta": 99.1,
  "_produtoFisico": true,
- "_musica": "Espresso - Sabrina Carpenter"
+ "_musica": "Espresso - Sabrina Carpenter",
+ "_produtoSobreposto": {
+  "intervalos": [
+   [
+    37.52,
+    41.95
+   ],
+   [
+    69.08,
+    70.2
+   ]
+  ],
+  "png": "public/projetos/v2212-ad07/nac-nacaoverde-sem-fundo.png",
+  "x": 150,
+  "y": 60,
+  "largura": 180,
+  "script": "biblioteca/temas/edicao-simples/receitas/le-1612-ad01-sobrepor.py"
+ }
 }
