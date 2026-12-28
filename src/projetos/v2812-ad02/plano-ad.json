@@ -1,0 +1,37 @@
+{
+ "_roteiro": "Vanessa: 28/12 AD 02 - Mounjarin Psyllium (seção [320] do v.md). MOSTRA o produto (mesa e mão): sem B-roll. Sem headline e sem legendas; piii em 'inchada' (ela fala 'inchado'); seta do CTA até o fim; sem música.",
+ "_copy": "Se você tá usando isso aqui toda semana e só tá indo ao banheiro uma vez ou outra, isso aqui tá saindo no ralo do chuveiro. Tá inchada aqui, aqui também. E você tá frustrada igual eu estava? Bom, escuta isso que eu vou te falar. Eu não sabia que o que faltava na minha rotina era fibra, e do tipo certo: o Psyllium. E em vez de ficar tentando encher o prato de coisa com fibra, ou tomar um monte de coisa diferente, a Etron lançou o Mounjarin Psyllium, que é só o Psyllium puro, em cápsula. O Psyllium é uma fibra que absorve água e forma um gel no estômago. Isso ajuda na saciedade e na regularidade do intestino. É sem glúten, sem lactose, sem corante artificial, e é cápsula, então não tem pó, não tem sabor ruim, não tem misturar nada. Tomou, pronto. Isso facilita demais eu manter minha rotina todo dia. Então, se você tá com dificuldade de ter fibra na rotina e tá percebendo essas coisas também, eu super recomendo o Mounjarin Psyllium. Vou deixar o link pra você ver com seus próprios olhos. Olha o preço e vê se tem desconto extra também.",
+ "_avisos": [
+  "Gancho falado diferente da copy ('tá pensando em usar isso daqui pra passar bem o carnaval' no lugar de 'usando toda semana ... ralo do chuveiro'); 'carnaval' com esse gancho não existe em nenhum rot/*.md. O corpo e a marca Etron/Mounjarin Psyllium são os da seção 320.",
+  "Gravação em tomada única, sem repetição: semRegravacao protege as frases paralelas ('não tem pó, não tem sabor ruim, não tem que misturar').",
+  "Tempos das palavras por alinhamento forçado MMS_FA (Whisper adiantado até 0,66 s); original em transcricao-orig.json."
+ ],
+ "_pendenciasUsuario": [],
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "semLegenda": true,
+ "headline": null,
+ "semRegravacao": true,
+ "cortar": [],
+ "manter": [],
+ "mudosBruto": [
+  [
+   7.43,
+   7.9
+  ]
+ ],
+ "sons": [
+  {
+   "de": 7.43,
+   "arquivo": "public/projetos/v2812-ad02/piii.wav",
+   "dur": 0.47,
+   "volume": 0.8
+  }
+ ],
+ "fotos": [],
+ "produto": [],
+ "split": [],
+ "seta": 60.92,
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter"
+}
