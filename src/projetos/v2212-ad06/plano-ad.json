@@ -6,7 +6,8 @@
   "Transcrição por alinhamento forçado MMS_FA no bruto novo; Whisper do original em transcricao-orig-pre-duplas.json. Legenda segue a fala.",
   "A ficha casou a seção AD 02 (monólogo), mas ela gravou as falas da paciente (o que eu faço / como identificar / já tomou / onde compro), que só existem na seção de 2 personagens.",
   "Paciente em câmera lenta 1,59x por 9,5 s (escuta depois de 'você já tomou?').",
-  "Rótulo do pote espelhado (câmera frontal), mantido como gravado."
+  "Rótulo do pote espelhado (câmera frontal), mantido como gravado.",
+  "manter curtos = /s/, /v/ e fins de palavra fracos medidos pela energia que o corte de pausa comia (acumulados, digestivo, faço, se, Always, vai)."
  ],
  "_pendenciasUsuario": [],
  "_produtoFisico": true,
@@ -16,7 +17,44 @@
  "estiloLegenda": "vermelho",
  "semRegravacao": true,
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   10.7,
+   10.92
+  ],
+  [
+   19.7,
+   20.1
+  ],
+  [
+   32.0,
+   32.32
+  ],
+  [
+   32.98,
+   33.2
+  ],
+  [
+   37.3,
+   37.52
+  ],
+  [
+   42.5,
+   42.75
+  ],
+  [
+   72.22,
+   72.4
+  ],
+  [
+   75.6,
+   75.8
+  ],
+  [
+   77.95,
+   78.12
+  ]
+ ],
  "fotos": [],
  "produto": [],
  "sons": [],

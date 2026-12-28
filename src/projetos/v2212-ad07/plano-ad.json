@@ -6,7 +6,8 @@
   "Transcrição escrita da fala gravada e alinhada por MMS_FA trecho a trecho (out/v2212-ad07-alinhar.py); o Whisper repetia 'Aperta aqui no link abaixo' nos silêncios.",
   "Tomada do CTA parada em 'constância' (131,9-139,5 s do original) fora; vale a refeita (150,4-169,9 s).",
   "Foto do produto sobreposta depois do montar-ads (PNG com transparência): out/v2212-ad07-final-base.mp4 -> out/v2212-ad07-final.mp4; remontar exige refazer a sobreposição.",
-  "_musica: o roteiro não pede música; é só o nome do arquivo; nenhuma música entra no vídeo (regra 13)."
+  "_musica: o roteiro não pede música; é só o nome do arquivo; nenhuma música entra no vídeo (regra 13).",
+  "manter: 0,38 = ataque do 'Existe' no começo; 37,2 / 41,8 / 73,88 = fim fraco de 'citar', 'Verde', 'disposição'."
  ],
  "_pendenciasUsuario": [],
  "legenda": "meio",
@@ -15,6 +16,10 @@
  "semRegravacao": true,
  "cortar": [],
  "manter": [
+  [
+   0.38,
+   0.6
+  ],
   [
    37.2,
    37.34
