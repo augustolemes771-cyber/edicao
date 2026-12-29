@@ -7,7 +7,8 @@
   "Música só no nome do arquivo (regra 13): roteiro/ref não pedem; a mesma dos ADs irmãos da Soufit.",
   "Whisper do bruto adiantado 0,2-1 s (gancho/corpo): transcrição encaixada por alinhamento forçado MMS_FA; original em transcricao-orig.json.",
   "piii: mudo medido pela energia (/p/ a partir de 6,11; fim 6,82). 'perig@sa' censurada na legenda.",
-  "REPETIÇÕES do ads-literal ('o problema', 'toma, toma, toma', 'link aqui embaixo') = frases da própria copy; nada cortado."
+  "REPETIÇÕES do ads-literal ('o problema', 'toma, toma, toma', 'link aqui embaixo') = frases da própria copy; nada cortado.",
+  "'ninguém explica direito' (84,8 s): o Whisper ouviu 'se fica'; espectrograma com /s/, oclusão do /p/ e estouro do /k/ iguais aos de 'explicar' (32,3 s). 'tranquila': Whisper 'tranquilo', wav2vec2 e copy 'tranquila'."
  ],
  "_pendenciasUsuario": [],
  "_produtoSobreposto": [
