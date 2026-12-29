@@ -1,0 +1,36 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "ganho_db": -1.4000000000000021,
+ "falas": [
+  {
+   "texto": "4 ingredientes que toda mulher que não consegue fazer o número 2 precisa conhecer antes de comprar mais um chá.",
+   "wav": "gancho.mp3",
+   "inicio": 1.0,
+   "fim": 6.53
+  },
+  {
+   "texto": "Cúrcuma.",
+   "wav": "item0.mp3",
+   "inicio": 10.45,
+   "fim": 11.042
+  },
+  {
+   "texto": "Magnésio.",
+   "wav": "item1.mp3",
+   "inicio": 23.12,
+   "fim": 23.863
+  },
+  {
+   "texto": "Inulina.",
+   "wav": "item2.mp3",
+   "inicio": 33.66,
+   "fim": 34.279
+  },
+  {
+   "texto": "Psyllium.",
+   "wav": "item3.mp3",
+   "inicio": 43.84,
+   "fim": 44.321
+  }
+ ]
+}
