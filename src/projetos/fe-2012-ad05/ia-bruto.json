@@ -1,0 +1,42 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "ganho_db": [
+  -8.750000000000004,
+  -10.150000000000002,
+  -10.250000000000004,
+  -10.050000000000004,
+  -9.450000000000003
+ ],
+ "falas": [
+  {
+   "texto": "4 tipos de magnésio que toda mulher que vive tensa e não consegue relaxar à noite precisa conhecer antes de comprar mais um chá.",
+   "wav": "gancho.mp3",
+   "inicio": 0.1,
+   "fim": 6.152
+  },
+  {
+   "texto": "Citrato de magnésio.",
+   "wav": "item0.mp3",
+   "inicio": 8.25,
+   "fim": 9.569
+  },
+  {
+   "texto": "Malato de magnésio.",
+   "wav": "item1.mp3",
+   "inicio": 16.6,
+   "fim": 17.839
+  },
+  {
+   "texto": "Treonato de magnésio.",
+   "wav": "item2.mp3",
+   "inicio": 25.5,
+   "fim": 26.77
+  },
+  {
+   "texto": "Glicinato de magnésio.",
+   "wav": "item3.mp3",
+   "inicio": 34.45,
+   "fim": 35.871
+  }
+ ]
+}
