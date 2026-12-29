@@ -4,7 +4,8 @@
  "_avisos": [
   "F5/duplas: as duas pessoas já estão no mesmo quadro no bruto; não há recorte a fazer (regra 04/12).",
   "Transcrição = texto do que elas FALAM, tempos por alinhamento forçado MMS_FA (out/li-1912-07-alinhar.py); original em transcricao-orig.json.",
-  "TOMADA ENGOLIDA 70-80 s do ads-literal = o Whisper pulou 'o Complexo B da Revita Beauty'; está gravado e entrou na transcrição, não é tomada repetida."
+  "TOMADA ENGOLIDA 70-80 s do ads-literal = o Whisper pulou 'o Complexo B da Revita Beauty'; está gravado e entrou na transcrição, não é tomada repetida.",
+  "manter: /s/ de começo e fim de palavra ('sem', 'três', 'fracos', 'sete', 'juntas', 'meses', 'Significa') e o fim de 'momento' que o corte de pausa comia (medido em out/li-1912-07-cortes.py)."
  ],
  "_pendenciasUsuario": [],
  "_produtoFisico": true,
@@ -18,7 +19,40 @@
  "sons": [],
  "semRegravacao": true,
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   6.88,
+   7.02
+  ],
+  [
+   9.95,
+   10.2
+  ],
+  [
+   14.38,
+   14.58
+  ],
+  [
+   18.36,
+   18.52
+  ],
+  [
+   77.94,
+   78.03
+  ],
+  [
+   101.7,
+   101.92
+  ],
+  [
+   106.78,
+   107.04
+  ],
+  [
+   111.64,
+   111.86
+  ]
+ ],
  "produto": [
   {
    "de": 70.0,
