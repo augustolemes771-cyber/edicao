@@ -28,6 +28,38 @@
   [
    43.19,
    44.66
+  ],
+  [
+   26.8,
+   27.0
+  ],
+  [
+   32.2,
+   32.45
+  ],
+  [
+   52.45,
+   52.65
+  ],
+  [
+   54.45,
+   54.65
+  ],
+  [
+   65.9,
+   66.08
+  ],
+  [
+   69.4,
+   69.65
+  ],
+  [
+   85.98,
+   86.15
+  ],
+  [
+   98.0,
+   98.2
   ]
  ],
  "fotos": [],
@@ -36,7 +68,17 @@
   "Gancho da IA (6,5 s) maior que a pausa gravada (6,0 s): a parte calada (0-5,9 s) foi esticada 1,1x no bruto.mov, no inverso do 1,1x do final, então no final a imagem toca em velocidade real, contínua, sem repetir. Tudo depois ficou 0.57 s mais tarde que em bruto-original.mov (original intacto).",
   "Transcrição encaixada por alinhamento forçado (original em transcricao-orig.json); palavras da IA com _ia.",
   "Lista 1-4 e pote sem fundo sobrepostos depois do render, sobre o final-base (out/la-2012-ad07-lista.py); a lista sai quando o pote entra, como na ref; remontar exige refazer a sobreposição.",
-  "_musica: o roteiro não pede música; é só o nome do arquivo (mesmo dos ADs iguais); nenhuma música entra no vídeo."
+  "_musica: o roteiro não pede música; é só o nome do arquivo (mesmo dos ADs iguais); nenhuma música entra no vídeo.",
+  "Os manter curtos (26,8 a 98,2 s) protegem /s/, /f/ e pontas de palavra fracas medidas na energia (out/la-2012-ad07-bordas.py)."
  ],
- "_pendenciasUsuario": []
+ "_pendenciasUsuario": [
+  {
+   "tipo": "copy-nao-gravada",
+   "pediu": "mais uma terceira, sai caro. Faz a conta.",
+   "temos": "ela gravou 'outra num outro. Faz a conta aí.' (sem 'sai caro')",
+   "fez": "mantido como gravado",
+   "pergunta": "Ela não falou 'sai caro'. [deixar assim] [pedir para regravar só essa frase]",
+   "bloqueia": false
+  }
+ ]
 }

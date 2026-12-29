@@ -6,7 +6,8 @@
   "Nenhuma tomada errada (transcrição + CTC do áudio inteiro); 'Vitamina ...' repetido é anáfora da copy.",
   "Transcrição = fala gravada, alinhada por MMS_FA; 'Que é a forma' (Whisper pôs 'fórmula'); 'E aí' do Whisper no fim não existe no áudio.",
   "_musica: o roteiro não pede música; é só o nome do arquivo, nenhuma música entra no vídeo (regra 13).",
-  "semGrafia: a legenda segue a fala."
+  "semGrafia: a legenda segue a fala.",
+  "manter: /s/ do fim de 'horas', 'B3', 'B6', 'juntas' e do começo de 'Sairia', 'Só', 'Se o link', 'significa', que o corte de pausa comia (medido acima de 4,5 kHz)."
  ],
  "_pendenciasUsuario": [],
  "_produtoFisico": true,
@@ -16,7 +17,40 @@
  "estiloLegenda": "vermelho",
  "semRegravacao": true,
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   3.3,
+   3.58
+  ],
+  [
+   10.2,
+   10.49
+  ],
+  [
+   22.85,
+   23.08
+  ],
+  [
+   29.68,
+   29.8
+  ],
+  [
+   74.6,
+   74.82
+  ],
+  [
+   84.26,
+   84.42
+  ],
+  [
+   103.31,
+   103.52
+  ],
+  [
+   106.03,
+   106.12
+  ]
+ ],
  "mudosBruto": [],
  "sons": [],
  "fotos": [],
