@@ -195,4 +195,5 @@ import {v2812Ad05} from './v2812-ad05/edit';
 import {v2812Ad06} from './v2812-ad06/edit';
 import {v2812Ad06b} from './v2812-ad06b/edit';
 import {v2812Ad07} from './v2812-ad07/edit';
+import {v2812Ad07b} from './v2812-ad07b/edit';
 import {mitoPiscina}
