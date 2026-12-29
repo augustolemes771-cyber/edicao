@@ -1,0 +1,91 @@
+{
+ "_roteiro": "Letícia: 08/12 AD 02 (ambiente 2, sala com quadro) - Magnésio Active 7 da Revita Beauty (não mostra o produto: B-roll em tela dividida modo topo na 1ª menção e do CTA ao fim); legenda formato da ref tiktok @compraslari 7658629602050411793 = estiloLegenda pop; 3 capturas do roteiro na proporção original, em cima, sem tela dividida, nos 3 'assim' em que ela aponta pra cima; seta do CTA até o fim; sem headline; sem música.",
+ "_copy": "Só fica nesse vídeo se Se você tá assim assim ou assim Você precisa saber da polêmica que a indústria prefere esconder.\u000b Tem uma fórmula de magnésio explodindo na gringa, mas aqui no Brasil quase ninguém fala sobre ela.\u000b Olha só essas 4 coisas que aconteceram comigo depois que eu comecei a usar. Primeiro, minha rotina começou a render diferente, tipo se o meu corpo tivesse subido de nível. Aquele cansaço que bate no meio da tarde e ninguém fala, foi ficando pra trás.\u000b Segundo, a sensação de fadiga no fim do dia foi diminuindo. Aquele corpo pesado que chega do nada, no trabalho, no trânsito, na hora de fazer o que precisa? Foi amenizando.\u000b Terceiro, minha disposição passou a aparecer de forma mais natural, meus músculos passaram a responder melhor ao esforço do dia a dia e até a cabeça foi ficando mais leve. Sabe aquele peso, aquele desânimo do nada? Foi diminuindo. E quarto, que é o último mas não menos importante: o Magnésio Active reúne 7 formas de magnésio numa fórmula só: dimalato, bisglicinato, citrato, taurato, treonato, quelato e óxido. É uma suplementação muito mais completa que um magnésio comum, com uma fórmula pensada pra ter alta absorção.\u000b E ainda tem o magnésio que contribui pro metabolismo energético, pro funcionamento do sistema nervoso e pra manutenção dos ossos e dentes.\u000b Ou seja, um apoio da cabeça aos pés. Olha só, se você fosse comprar cada forma de magnésio separada, dimalato, bisglicinato, citrato, taurato, treonato e quelato, ia sair bem mais caro. Eu não pago isso nunca. Eu sempre compro aqui na loja oficial. \u000bE atenção, só quem ficou até o final do vídeo vai aproveitar uma super campanha de desconto. É só apertar o link aqui abaixo, ó, que vai aparecer aqui embaixo.\u000b Se aparecer para você, hein, porque o estoque acaba super rápido.",
+ "_avisos": [
+  "Fotos: o roteiro pede 3 s por imagem; seguido o que o usuário corrigiu nas reedições de 11/12 (lo-0812-2/3, mesmo roteiro: 'início muito lento'): cada foto entra no 'assim'/gesto, fica ~0,8-1 s e emenda na próxima; as pausas mudas saem. Só a borda preta e a sobra de letra das capturas foram aparadas.",
+  "Transcrição alinhada pelo áudio (MMS_FA) com as palavras que o Whisper engoliu inseridas; original em transcricao-orig.json. Grafia 'magnésio ativo' -> 'Magnésio Active'.",
+  "Pasta diz Revita Complexo B, mas a fala e a copy são do Magnésio Active (regra 8): foto magnesio-active7.jpg."
+ ],
+ "_pendenciasUsuario": [],
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "estiloLegenda": "pop",
+ "semRegravacao": true,
+ "cortar": [
+  [
+   152.0,
+   157.8
+  ]
+ ],
+ "manter": [
+  [
+   3.1,
+   3.95
+  ],
+  [
+   4.6,
+   5.65
+  ],
+  [
+   7.35,
+   8.45
+  ]
+ ],
+ "fotos": [
+  {
+   "img": "public/projetos/le-0812-ad02n2/foto1.png",
+   "de": 3.1,
+   "ate": 4.3,
+   "modo": "canto",
+   "crop": "308:182:0:7",
+   "box": [
+    140,
+    80,
+    801,
+    473
+   ]
+  },
+  {
+   "img": "public/projetos/le-0812-ad02n2/foto2.png",
+   "de": 4.3,
+   "ate": 6.5,
+   "modo": "canto",
+   "crop": "302:177:0:0",
+   "box": [
+    148,
+    80,
+    785,
+    460
+   ]
+  },
+  {
+   "img": "public/projetos/le-0812-ad02n2/foto3.png",
+   "de": 6.5,
+   "ate": 9.5,
+   "modo": "canto",
+   "crop": "297:175:0:1",
+   "box": [
+    154,
+    80,
+    772,
+    455
+   ]
+  }
+ ],
+ "produto": [
+  {
+   "de": 86.1,
+   "ate": 92.2,
+   "img": "public/projetos/le-0812-ad02n2/magnesio-active7.jpg",
+   "modo": "topo"
+  },
+  {
+   "de": 146.75,
+   "ate": 9999,
+   "img": "public/projetos/le-0812-ad02n2/magnesio-active7.jpg",
+   "modo": "topo"
+  }
+ ],
+ "split": [],
+ "headline": null
+}
