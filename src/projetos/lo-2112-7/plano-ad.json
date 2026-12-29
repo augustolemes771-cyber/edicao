@@ -1,0 +1,47 @@
+{
+ "_roteiro": "Lorena: 21/12 AD 07 - NAC Nação Verde (seção [383] de rot/lo.md, ref ssstik.io_1797858127306): 2 personagens lado a lado, especialista de jaleco branco e paciente de blusa verde, gravadas em lugares diferentes no mesmo arquivo -> out/lo-2112-7-compor.py (escala 1.0, sem espelho, tempo real). Não mostra o produto: foto do pote SEM FUNDO por cima (como a captura do roteiro, sem tela dividida) na 1ª menção e do CTA até o fim (out/lo-2112-7-sobrepor.py). Legenda vermelho padrão; seta do CTA até o fim; sem headline; sem música",
+ "_copy": "Existe uma bactéria que quase 80% da população brasileira tem, e é a H. pylori. \u000bE ela causa esses sintomas: refluxo, gases acumulados, muco, aquele catarro chato que fica aqui enchendo o saco. \u000bQuando ela se multiplica rapidamente, ela atrapalha até mesmo na digestão, a boca fica com cheiro ruim, sensação de amargo, e leva também a gripes e dores de garganta. Nossa, eu tenho alguns desses sintomas. O que eu faço? Se você percebeu que tem alguns desses sintomas que eu acabei de citar, é esse daqui que você tá precisando: o NAC da Nação Verde. Ele faz o seu corpo produzir glutationa, que é o melhor antioxidante que o nosso corpo poderia produzir, mas que muitas vezes a gente não consegue produzir em grande escala. E como eu vou identificar se esse é o original? Você compra aqui no link abaixo, direto na loja. É suplemento natural, só N-acetilcisteína, sem açúcar, sem glúten e sem lactose. Você já tomou? Depois que eu passei a tomar esse daqui, o meu corpo desinflamou, melhorou muito a minha disposição, o meu sono, a minha imunidade foi lá em cima e até aquele inchaço chato de retenção de líquido diminuiu. E a minha respiração também, porque esse NAC é famoso por limpar o sistema respiratório. Aquele catarro, aquela sinusite, aquela respiração pesada? Tudo que termina com \"ite\" ele vai ajudar. E onde eu compro? Aperte no link aqui embaixo. São 2 cápsulas por dia, de preferência depois da principal refeição, e o ideal é usar com constância. Você vai se sentir bem melhor mesmo. Aproveita porque é oferta relâmpago e pode acabar à meia-noite.",
+ "_avisos": [
+  "orig.mov = gravação da criadora; bruto.mov = conversa montada: a paciente entra pela esquerda nas 4 pausas em que a especialista escuta e sai depois da pergunta (regra 03/12), porque ela só gravou 1-2 s de escuta por pergunta.",
+  "Tempos por alinhamento forçado MMS_FA no bruto novo; transcrição do Whisper em transcricao-orig-pre-duplas.json.",
+  "cortar 40,75-55,93: tomada errada ('ele faz o seu corpo... Mais que as... Ai, esquece aí, ô editor'); fica a última.",
+  "B-roll do produto não está no plano ('produto' vazio) porque é PNG transparente sobreposto depois do montar-ads: aqui 37,05-58,5 s e 111,5 s até o fim."
+ ],
+ "_pendenciasUsuario": [],
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "semRegravacao": true,
+ "cortar": [
+  [
+   40.75,
+   55.93
+  ]
+ ],
+ "manter": [
+  [
+   28.3,
+   33.3
+  ],
+  [
+   66.33,
+   69.85
+  ],
+  [
+   80.4,
+   82.1
+  ],
+  [
+   109.77,
+   111.85
+  ]
+ ],
+ "seta": 111.55,
+ "fotos": [],
+ "produto": [],
+ "sons": [],
+ "split": [],
+ "fundo": []
+}
