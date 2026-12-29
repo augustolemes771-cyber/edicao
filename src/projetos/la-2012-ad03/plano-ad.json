@@ -9,8 +9,8 @@
  "legenda": "meio",
  "cortar": [
   [
-   24.0,
-   32.7
+   22.6,
+   34.2
   ]
  ],
  "manter": [
@@ -23,8 +23,12 @@
    11.8
   ],
   [
-   32.76,
-   34.3
+   20.9,
+   22.56
+  ],
+  [
+   34.2,
+   34.35
   ],
   [
    44.78,
@@ -78,7 +82,7 @@
  "fotos": [],
  "produto": [],
  "_avisos": [
-  "cortar 24,00-32,70: 1ª tomada de 'Nota 3. Contribui para a manutenção dos cabelos e as unhas normais... sensação de firme' (errada); fica a 2ª, com a pausa gravada antes dela para a voz IA.",
+  "cortar 22,60-34,20: 1ª tomada de 'Nota 3. Contribui para a manutenção dos cabelos e as unhas normais... sensação de firme' (errada); fica a 2ª; a voz IA do nome usa a pausa calada gravada logo depois de 'essa nota'.",
   "Voz IA misturada nas pausas gravadas (bruto-orig.mov guardado; ia-bruto.json); só trechos contínuos, para a frente e sem repetir.",
   "Transcrição encaixada por alinhamento forçado (original em transcricao-orig.json); palavras da IA com _ia.",
   "Lista 1-4 sobreposta depois do render, sobre o final-base (out/la-2012-ad03-lista.py); sai quando ela mostra o produto, como na ref.",
