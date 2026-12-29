@@ -208,6 +208,7 @@ import {mitoModoaviao} from './mito-modoaviao/edit';
 import {vocePatas} from './voce-patas/edit';
 import {voceDente} from './voce-dente/edit';
 import {voceMeteoro} from './voce-meteoro/edit';
+import {edicaoSimples29120909} from './edicao-simples-2912-0909/edit';
 
 import {li22121b} from './li-2212-1b/edit';
 import {li22122} from './li-2212-2/edit';
@@ -470,4 +471,5 @@ export const projetos: Record<string, Edit> = {
 	'voce-patas': vocePatas,
 	'voce-dente': voceDente,
 	'voce-meteoro': voceMeteoro,
+	'edicao-simples-2912-0909': edicaoSimples29120909,
 };
