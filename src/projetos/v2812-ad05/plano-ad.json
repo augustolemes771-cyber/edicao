@@ -6,7 +6,8 @@
   "Fala da paciente 6 dB mais baixa que a da especialista (-15,6 x -9,3 LUFS): ganho de 6,2 dB com limitador só nos trechos da paciente.",
   "Nenhuma tomada errada (transcrição + CTC do áudio inteiro): a gravação já veio com cortes; 'Magnésio ...' repetido é anáfora da copy.",
   "Transcrição = fala gravada, alinhada por MMS_FA e conferida contra o Whisper do bruto novo.",
-  "_musica: o roteiro não pede música; é só o nome do arquivo, nenhuma música entra no vídeo (regra 13)."
+  "_musica: o roteiro não pede música; é só o nome do arquivo, nenhuma música entra no vídeo (regra 13).",
+  "manter 87,31-87,5 e 107,85-108,02: o corte de pausa comia o /s/ de 'Só' e de 'se o link' (medido pela energia acima de 4,5 kHz)."
  ],
  "_pendenciasUsuario": [],
  "_produtoFisico": true,
@@ -16,7 +17,16 @@
  "estiloLegenda": "vermelho",
  "semRegravacao": true,
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   87.31,
+   87.5
+  ],
+  [
+   107.85,
+   108.02
+  ]
+ ],
  "mudosBruto": [],
  "sons": [],
  "fotos": [],
