@@ -33,6 +33,46 @@
   [
    53.68,
    55.17
+  ],
+  [
+   35.3,
+   35.52
+  ],
+  [
+   46.7,
+   47.0
+  ],
+  [
+   59.55,
+   59.9
+  ],
+  [
+   63.6,
+   63.98
+  ],
+  [
+   65.66,
+   65.9
+  ],
+  [
+   70.35,
+   70.55
+  ],
+  [
+   72.75,
+   73.0
+  ],
+  [
+   77.3,
+   77.48
+  ],
+  [
+   82.1,
+   82.28
+  ],
+  [
+   86.5,
+   86.72
   ]
  ],
  "fotos": [],
@@ -42,6 +82,7 @@
   "Voz IA misturada nas pausas gravadas (bruto-orig.mov guardado; ia-bruto.json); só trechos contínuos, para a frente e sem repetir.",
   "Transcrição encaixada por alinhamento forçado (original em transcricao-orig.json); palavras da IA com _ia.",
   "Lista 1-4 sobreposta depois do render, sobre o final-base (out/la-2012-ad03-lista.py); sai quando ela mostra o produto, como na ref.",
+  "Os manter curtos (35,3 a 86,7 s) protegem /s/ e fins de palavra fracos medidos na energia.",
   "_musica: o roteiro não pede música; é só o nome do arquivo (mesmo dos ADs iguais); nenhuma música entra no vídeo."
  ],
  "_pendenciasUsuario": [
