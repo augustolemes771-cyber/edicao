@@ -1,16 +1,10 @@
-import type {Edit} from '../../motor/plano';
+import {mitoEdit} from '../../pecas/mito/edit-base';
 import transcricao from './transcricao.json';
 
-export const mitoUvas: Edit = {
-	pasta: 'projetos/mito-uvas',
-	video: 'video.mp4',
-	formato: 'vertical',
-	verificarCurva: false,
-	regraCamera: false,
-	legenda: {estilo: 'palavra', enfase: []},
-	camera: (b) => [{tipo: 'foco', em: 0}],
+export const mitoUvas = mitoEdit({
+	projeto: 'mito-uvas',
+	prefixo: 'muva',
 	transcricao,
-	// Notas faladas para a IA, no tempo original. Ex.: (o) => [[o.say('abre nota').inicio, o.say('fecha nota').fim]]
-	cortes: [],
-	cenas: (b) => [],
-};
+	enfase: ['uvas', 'deboche', 'ricos', 'moda', 'doze'],
+	cenas: [[0], ['Dizem', ['nove']], ['Sobrou', ['sorte']], ['Só que', ['!oitocentos']], ['Uma versão', ['deboche']], ['Eles', ['champanhe']], ['A safra', ['moda']], ['E aí', ['quinta']], ['Segue']],
+});
