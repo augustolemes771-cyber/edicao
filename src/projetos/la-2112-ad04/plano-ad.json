@@ -9,7 +9,28 @@
  "headline": null,
  "semGrafia": true,
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   52.85,
+   53.0
+  ],
+  [
+   64.7,
+   64.8
+  ],
+  [
+   122.78,
+   122.88
+  ],
+  [
+   125.77,
+   126.0
+  ],
+  [
+   134.22,
+   134.36
+  ]
+ ],
  "fotos": [],
  "produto": [],
  "split": [],
@@ -17,6 +38,7 @@
   "MARCA DIVERGE: pasta/título diz Revita e a ficha chuta Creatina Soufit; ela fala e mostra o Magnésio 5 em 1 da Soufit. Sem B-roll.",
   "Transcrição do Whisper adiantada 0,2-1,0 s (4,8 s em 'Bom, muita gente', espalhado dentro da pausa de 6,3-11,0 s): tempos encaixados por alinhamento forçado MMS_FA (out/la-2112-ad04-alinhar.py); original em transcricao-orig.json.",
   "REPETIÇÃO SUSPEITA 19,82-24,29 s = frases paralelas da copy ('o problema não é tomar' / 'mas o problema é o tipo'); nada cortado.",
-  "semGrafia: a legenda segue a fala."
+  "semGrafia: a legenda segue a fala.",
+  "manter: pontos em que o corte de pausa comia /s/ inicial ('Só', 'Se'), o ataque de 'Não' ou o fim de palavra ('pouco', 'casa'), medidos pela energia."
  ]
 }
