@@ -8,7 +8,12 @@
  "legenda": "meio",
  "headline": null,
  "semGrafia": true,
- "cortar": [],
+ "cortar": [
+  [
+   0.2,
+   0.9
+  ]
+ ],
  "manter": [
   [
    56.5,
@@ -24,6 +29,11 @@
  "split": [],
  "_avisos": [
   "PARTES: bruto.mov = parte 1 (0-92,20 s; original em bruto-parte1.mov) + parte 2 de 5,60 s ao fim (original em public/projetos/lo-2112-4b/bruto.mov). O fim da parte 1 (92,2-109,3 s: 'Mas agora vem a parte prática ... me chamou muita atenção') é a mesma fala regravada na parte 2: ficou a última tomada. Os 0-5,6 s da parte 2 são largada falsa ('Mas agora vem a...' parada e recomeçada).",
-  "MARCA DIVERGE: pasta/título diz Revita e a ficha sugere Creatina Soufit; ela fala e mostra o Magnésio 5 em 1 da Soufit. Sem B-roll."
+  "MARCA DIVERGE: pasta/título diz Revita e a ficha sugere Creatina Soufit; ela fala e mostra o Magnésio 5 em 1 da Soufit. Sem B-roll.",
+  "'Bom,' do começo não existe na gravação (whisper-janela 0,9-4 s ouve 'Eu tomei o famoso magnésio...'; energia: só um som de 0,17 s antes de 'tomei'): palavra inventada pelo Whisper, posta no silêncio 0,3-0,5 s e tirada por cortar.",
+  "Transcrição do Whisper adiantada 0,2-0,8 s (3,8 s em 'Bom, muita gente'): tempos encaixados por alinhamento forçado MMS_FA (out/lo-2112-4-alinhar.py) + ajustes pela energia (out/lo-2112-4-ajustes.py); original em transcricao-orig.json.",
+  "semGrafia: a legenda segue a fala.",
+  "manter: /f/ inicial de 'forma' (56,75 s) e fim de 'corpo' (85,5 s), medidos pela energia.",
+  "'magnésio de inchar completo' do Whisper (107,5-109,4 s) = 'magnésio já completo' (copy): conferido pela leitura fonética do alinhador (…magnes-in-xa-completo) e pontuação das alternativas; trocado só o texto da legenda."
  ]
 }

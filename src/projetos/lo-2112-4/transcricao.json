@@ -1,15 +1,15 @@
 [
  {
   "text": "Bom,",
-  "startMs": 1120,
-  "endMs": 1180,
+  "startMs": 300,
+  "endMs": 500,
   "timestampMs": null,
   "confidence": 0.112882
  },
  {
   "text": " eu",
-  "startMs": 1180,
-  "endMs": 1310,
+  "startMs": 1120,
+  "endMs": 1320,
   "timestampMs": null,
   "confidence": 0.898481
  },
@@ -2065,15 +2065,8 @@
   "confidence": 0.999763
  },
  {
-  "text": " de",
-  "startMs": 108470,
-  "endMs": 108510,
-  "timestampMs": null,
-  "confidence": 0.992536
- },
- {
-  "text": " inchar",
-  "startMs": 108510,
+  "text": " já",
+  "startMs": 108500,
   "endMs": 108831,
   "timestampMs": null,
   "confidence": 0.480078
