@@ -1,44 +1,44 @@
 {
  "voz": "pt-BR-FranciscaNeural",
- "atraso_s": -0.43333333333333335,
+ "atraso_s": -0.8666666666666667,
  "falas": [
   {
    "texto": "4 nutrientes que toda mulher com queda de cabelo precisa conhecer antes de comprar mais uma ampola.",
    "wav": "gancho.mp3",
-   "inicio": 0.03,
-   "fim": 4.902,
-   "ganho_db": -10.0,
+   "inicio": 0.02,
+   "fim": 4.593,
+   "ganho_db": -9.7,
    "pico": 0.23
   },
   {
    "texto": "Biotina.",
    "wav": "1.wav",
-   "inicio": 6.517,
-   "fim": 7.151,
+   "inicio": 6.083,
+   "fim": 6.718,
    "ganho_db": -10.5,
    "pico": 0.2
   },
   {
    "texto": "Zinco bisglicinato.",
    "wav": "2.wav",
-   "inicio": 15.917,
-   "fim": 17.217,
+   "inicio": 15.483,
+   "fim": 16.784,
    "ganho_db": -8.4,
    "pico": 0.22
   },
   {
    "texto": "Cisteína.",
    "wav": "3.wav",
-   "inicio": 32.917,
-   "fim": 33.59,
+   "inicio": 32.483,
+   "fim": 33.157,
    "ganho_db": -10.5,
    "pico": 0.17
   },
   {
    "texto": "Ferro bisglicinato.",
    "wav": "4.wav",
-   "inicio": 38.337,
-   "fim": 39.51,
+   "inicio": 37.903,
+   "fim": 39.077,
    "ganho_db": -7.7,
    "pico": 0.25
   }
