@@ -1,0 +1,57 @@
+{
+ "_roteiro": "Larissa: 20/12 AD 03 - Fit Hair (Always Fit) (MOSTRA o produto na mão de ~78 s ao fim: sem B-roll); sem legenda, sem headline, sem música; partes em AZUL (gancho e 4 nomes) na voz IA edge-tts Francisca misturada nas pausas gravadas; lista 1-4 à esquerda como na ref 1797688850702 (BIOTINA 4, ZINCO 3, CISTEÍNA 2, FERRO 1); seta do CTA até o fim",
+ "_copy": "4 nutrientes que toda mulher com queda de cabelo precisa conhecer antes de comprar mais uma ampola. Opa, vem comigo! Biotina, nota 4. Contribui pro metabolismo e pra manutenção de cabelo e pele. Mas sozinha ela não dá conta, por isso essa nota Zinco bisglicinato, nota 3. Contribui pra manutenção de cabelos e unhas normais e dá aquela sensação de fio mais firme. Cisteína, top 2. A proteína que forma o cabelo, que cuida por dentro, e não só por fora. Ferro bisglicinato, top 1. Contribui pro transporte de oxigênio até a raiz e contribui para redução de cabelos quebradiços e fracos Só que comprar tudo isso separado, ferro num pote, zinco em outro, uma cisteína em outro, uma biotina em outro, sai caro. Faz a conta. E você ainda vira um porta-comprimidos ambulante. Por isso eu peguei o Fit Hair aqui, da Always Fit. Ele junta mais de 15 nutrientes na mesma fórmula: essas 4 e mais cobre, selênio, B12 metilcobalamina (a forma ativa), vitamina C, vitamina E, o complexo B e colágeno hidrolisado, tudo na mesma cápsula. O produto segue as normas da Anvisa e os minerais vêm na forma bisglicinato, que é uma forma de alta absorção. Tá saindo bem mais em conta comprar por aqui do que em farmácia. Pra não correr o risco de pegar um produto que não é o original, eu recomendo pegar da loja oficial aqui. Você clica no link aqui abaixo e cai direto na página do produto, com a ficha completa. Clica e garante o seu antes que acabe.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "semLegenda": true,
+ "headline": null,
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "cortar": [
+  [
+   24.0,
+   32.7
+  ]
+ ],
+ "manter": [
+  [
+   0,
+   6.0
+  ],
+  [
+   10.93,
+   11.8
+  ],
+  [
+   32.76,
+   34.3
+  ],
+  [
+   44.78,
+   45.7
+  ],
+  [
+   53.68,
+   55.17
+  ]
+ ],
+ "fotos": [],
+ "produto": [],
+ "_avisos": [
+  "cortar 24,00-32,70: 1ª tomada de 'Nota 3. Contribui para a manutenção dos cabelos e as unhas normais... sensação de firme' (errada); fica a 2ª, com a pausa gravada antes dela para a voz IA.",
+  "Voz IA misturada nas pausas gravadas (bruto-orig.mov guardado; ia-bruto.json); só trechos contínuos, para a frente e sem repetir.",
+  "Transcrição encaixada por alinhamento forçado (original em transcricao-orig.json); palavras da IA com _ia.",
+  "Lista 1-4 sobreposta depois do render, sobre o final-base (out/la-2012-ad03-lista.py); sai quando ela mostra o produto, como na ref.",
+  "_musica: o roteiro não pede música; é só o nome do arquivo (mesmo dos ADs iguais); nenhuma música entra no vídeo."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "Voz IA igual à da ref nas partes em azul",
+   "temos": "sem ElevenLabs (sem créditos)",
+   "fez": "voz neural grátis edge-tts Francisca (feminina, como a da ref)",
+   "pergunta": "A voz Francisca serve ou prefere outra? [manter Francisca] [outra voz que você mandar]",
+   "bloqueia": false
+  }
+ ]
+}
