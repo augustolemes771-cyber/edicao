@@ -44,5 +44,21 @@
  "produto": [],
  "split": [],
  "sons": [],
- "_avisos": []
+ "_avisos": [
+  "Tomada errada: 'As vitaminas do Complexo B... sistema imune. Desculpa, de novo.' (28,26-46,36 s do bruto) cortada; fica a 2ª tomada inteira (46,41-58,73).",
+  "REPETIÇÕES SUSPEITAS do ads-literal (20,9-25,5; 93,7-102,3; 128,9-134,0) = frases paralelas da copy; nada cortado.",
+  "Whisper do bruto adiantado 0,1-3,7 s: tempos por alinhamento forçado MMS_FA (out/ma-2212-ad05-alinhar.py); original em transcricao-orig.json.",
+  "Grafia: 'pote de comprimidos' -> 'porta comprimidos' (o CTC ouve 'porto comprimido', sem 'de'; copy porta-comprimidos); 'ele acostuma a aproveitar' -> 'ele costuma aproveitar'. semGrafia: o resto segue a fala.",
+  "Produto SEM FUNDO sobreposto depois do montar-ads (final-base -> final). Remontar exige refazer a sobreposição.",
+  "manter: ataques de 'Gente', 'muita', 'O que', 'Sem', 'só', 'Sem' medidos pela energia."
+ ],
+ "_produtoSobreposto": {
+  "de": 127.66,
+  "ate": "fim",
+  "png": "public/projetos/ma-2212-ad05/revita-complexo-b-sem-fundo.png",
+  "x": 25,
+  "y": 240,
+  "largura": 400,
+  "script": "out/ma-2212-ad05-sobrepor.py (cópia de receitas/le-1612-ad01-sobrepor.py)"
+ }
 }
