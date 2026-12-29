@@ -17,6 +17,7 @@ export type Spec = {
 	carimbo?: {texto: string; verde?: boolean; em?: number | string; y?: number; x?: number; s?: number};
 	etiqueta?: {nome: string; sub?: string; y?: number};
 	cta?: boolean;
+	linha?: string; // texto sob o SIGA
 	tremor?: number | string;
 	raios?: string;
 	halo?: number; // altura do halo
@@ -57,7 +58,7 @@ export const serie = (prefixo: string, specs: Spec[]): Pecas => {
 							{s.numero && <Numero valor={s.numero.valor} t={t} em={0.1} y={s.numero.y ?? 280} tam={s.numero.tam ?? 320} rotulo={s.numero.rotulo} sub={s.numero.sub} />}
 							{s.etiqueta && <Etiqueta t={t} em={0.2} nome={s.etiqueta.nome} sub={s.etiqueta.sub} y={s.etiqueta.y ?? 300} />}
 							{s.carimbo && <Carimbo texto={s.carimbo.texto} cor={s.carimbo.verde ? COR.verde : COR.vermelho} t={t} em={q(s.carimbo.em, 0.2)} x={s.carimbo.x ?? 540} y={s.carimbo.y ?? 900} s={s.carimbo.s ?? 0.9} />}
-							{s.cta && <CtaFinal t={t} em={0.1} toque={1.5} y={300} />}
+							{s.cta && <CtaFinal t={t} em={0.1} toque={1.5} y={300} linha={s.linha} />}
 						</>
 					}
 				>
