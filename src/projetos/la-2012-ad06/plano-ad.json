@@ -9,8 +9,8 @@
  "legenda": "meio",
  "cortar": [
   [
-   62.03,
-   76.2
+   62.07,
+   76.24
   ]
  ],
  "manter": [
@@ -19,26 +19,51 @@
    9.67
   ],
   [
-   13.18,
-   13.83
+   13.22,
+   13.87
   ],
   [
-   25.18,
-   26.2
+   25.22,
+   26.23
   ],
   [
-   34.78,
-   36.53
+   34.82,
+   36.57
+  ],
+  [
+   29.17,
+   29.37
+  ],
+  [
+   49.37,
+   49.57
+  ],
+  [
+   55.65,
+   55.82
+  ],
+  [
+   81.14,
+   81.31
+  ],
+  [
+   89.19,
+   89.41
+  ],
+  [
+   91.06,
+   91.21
   ]
  ],
  "fotos": [],
  "produto": [],
  "_avisos": [
-  "cortar 62.03-76.2: 1ª tomada de 'Por isso, eu peguei a creatina 3 em 1 da Soufit. Ela junta 5 gramas... 300 miligramas...' (parou no meio e recomeçou); fica a última, completa.",
-  "Gancho da IA (9,5 s) maior que a pausa gravada (8,8 s): a parte calada foi esticada 1,1x no bruto.mov, no inverso do 1,1x do final, então no final ela toca em velocidade real. Tudo depois ficou 0.83 s mais tarde que em bruto-original.mov (original intacto).",
+  "cortar 62.07-76.24: 1ª tomada de 'Por isso, eu peguei a creatina 3 em 1 da Soufit. Ela junta 5 gramas... 300 miligramas...' (parou no meio e recomeçou); fica a última, completa.",
+  "Gancho da IA (9,5 s) maior que a pausa gravada (8,8 s): a parte calada foi esticada 1,1x no bruto.mov, no inverso do 1,1x do final, então no final ela toca em velocidade real. Tudo depois ficou 0.87 s mais tarde que em bruto-original.mov (original intacto).",
   "Transcrição encaixada por alinhamento forçado (original em transcricao-orig.json); palavras da IA com _ia.",
   "Lista 1-3 sobreposta depois do render, sobre o final-base (out/la-2012-ad06-lista.py); sai quando ela mostra o produto, como na ref.",
-  "_musica: o roteiro não pede música; é só o nome do arquivo (mesmo dos ADs iguais); nenhuma música entra no vídeo."
+  "_musica: o roteiro não pede música; é só o nome do arquivo (mesmo dos ADs iguais); nenhuma música entra no vídeo.",
+  "Os manter curtos protegem o /s/ de começo de palavra (sem, só, sai, cinco, sabor) medido na energia (out/la-2012-ad06-bordas.py)."
  ],
  "_pendenciasUsuario": []
 }
