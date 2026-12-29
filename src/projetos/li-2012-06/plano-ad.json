@@ -8,7 +8,72 @@
  "headline": null,
  "semRegravacao": true,
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   2.5,
+   2.64
+  ],
+  [
+   4.7,
+   4.82
+  ],
+  [
+   11.86,
+   11.96
+  ],
+  [
+   13.35,
+   13.5
+  ],
+  [
+   18.9,
+   19.06
+  ],
+  [
+   19.22,
+   19.32
+  ],
+  [
+   27.3,
+   27.42
+  ],
+  [
+   29.05,
+   29.24
+  ],
+  [
+   40.9,
+   41.02
+  ],
+  [
+   59.58,
+   59.74
+  ],
+  [
+   80.55,
+   80.76
+  ],
+  [
+   95.8,
+   95.91
+  ],
+  [
+   101.32,
+   101.42
+  ],
+  [
+   107.5,
+   107.72
+  ],
+  [
+   116.7,
+   116.9
+  ],
+  [
+   120.4,
+   120.57
+  ]
+ ],
  "fotos": [],
  "split": [],
  "fundo": [],
@@ -31,7 +96,8 @@
   "F5/duplas: as duas mulheres já estão no mesmo quadro no bruto; não há recorte a fazer (regra 04/12).",
   "Transcrição = texto falado com tempos por alinhamento forçado MMS_FA (out/li-2012-06-alinhar.py); original em transcricao-orig.json.",
   "semRegravacao: 'Vitamina B7/B3/B12/B6' é anáfora da copy; nenhuma tomada repetida.",
-  "_musica: o roteiro não pede música; é só o nome do arquivo, nenhuma música entra no vídeo (regra 13)."
+  "_musica: o roteiro não pede música; é só o nome do arquivo, nenhuma música entra no vídeo (regra 13).",
+  "manter: bordas em que o corte de pausa comia o /s/ final (fracos, três, B6, juntas, meses), o /s/ de 'significa' e fins ou começos de vogal (mal, inteiro, e absorver, cometi, estoque), medidas com out/li-2012-06-buracos.py."
  ],
  "_pendenciasUsuario": [],
  "rostoY": 814,
