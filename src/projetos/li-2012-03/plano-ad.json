@@ -1,0 +1,43 @@
+{
+ "_roteiro": "Lívia: 20/12 AD 04 - Mounjarin Psyllium, seção [365] (arquivo '20 12 03': ela trocou os números; a ordem gravada intestino/fome/pesada/beliscando é a do AD 04). NÃO mostra o pote, só a cápsula no copo: B-roll do pote em tela dividida. 2 personagens gravadas JUNTAS no mesmo quadro (como gravado, sem duplas-lado). Seta até o fim; sem headline; sem música.",
+ "_copy": "Meu intestino tá preso, tem dia que eu nem consigo ir ao banheiro. Mounjarin Psyllium. Eu como e daqui a pouco já tô com fome de novo. Mounjarin Psyllium. Eu me sinto pesada e estufada depois de comer. Mounjarin Psyllium. Eu tô sempre beliscando alguma coisa entre as refeições. Mounjarin Psyllium. O problema é que, pra conseguir os ativos que o psyllium possui eu ia ter que comer uma montanha de verdura, fruta e grão todo santo dia. E foi justamente por isso que eu pesquisei e descobri que existe um suplemento feito com Psyllium natural. Mas antes de comprar o seu Psyllium, você precisa verificar se a composição traz o Psyllium de verdade e se não vem cheio de coisa que você não precisa, tipo corante artificial, glúten ou lactose. Isso é importante porque quanto mais limpa a fórmula, mais simples e segura fica a sua rotina. E tudo isso aqui eu encontrei nesse suplemento aqui. O Mounjarin Psyllium. Olha só, ele é feito com Psyllium, um ingrediente de origem vegetal, em cápsulas, o que deixa tudo bem mais prático do que ficar misturando pó em copo. Só não cometa o erro que eu cometi. Eu comprei ele e paguei o preço cheio e ele acabou de entrar em promoção. Mas é uma oferta relâmpago e pode acabar a qualquer momento. Então se o link ainda estiver aparecendo em algum lugar aqui embaixo pra você, significa que ainda restam algumas unidades em estoque. Mas elas não duram muito, então clica enquanto há tempo.",
+ "_produtoFisico": true,
+ "_musica": "APT. - ROSÉ & Bruno Mars",
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "semRegravacao": true,
+ "cortar": [],
+ "manter": [],
+ "produto": [
+  {
+   "de": 67.9,
+   "ate": 82.75,
+   "img": "public/projetos/li-2012-03/mounjarin-psyllium.png",
+   "modo": "topo"
+  },
+  {
+   "de": 99.7,
+   "ate": 105.38,
+   "img": "public/projetos/li-2012-03/mounjarin-psyllium.png",
+   "modo": "topo"
+  }
+ ],
+ "fotos": [],
+ "split": [],
+ "sons": [],
+ "_avisos": [
+  "F5/duplas: as duas mulheres já estão no mesmo quadro no bruto (out/li-2012-03-gancho.jpg); não há recorte a fazer.",
+  "Transcrição = texto do que elas FALAM, tempos por alinhamento forçado MMS_FA (out/li-2012-03-alinhar.py); original em transcricao-orig.json.",
+  "Repetição suspeita 4,78-23,12 s = a resposta 'Mounjarin Psyllium' da copy, uma por pergunta; não é tomada."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "copy-nao-gravada",
+   "pediu": "'significa que ainda restam algumas unidades em estoque. Mas elas não duram muito, então clica enquanto há tempo.'",
+   "temos": "ela terminou com 'ó, aproveite e garante o seu.'",
+   "fez": "montado como gravado, com o fim que ela falou",
+   "pergunta": "Pode ficar com o final que ela falou? [sim] [pedir para a Lívia gravar o fim]",
+   "bloqueia": false
+  }
+ ]
+}
