@@ -1,0 +1,60 @@
+{
+ "_roteiro": "Larissa: 19/12 AD 07 - Complexo B Revita Beauty (NÃO mostra o produto, só cápsulas soltas: B-roll do produto em tela dividida, foto em cima, para onde ela aponta, na 1ª menção e no CTA até o fim, como o EDITOR pede). 2 personagens como a ref ssstik.io_1797634398229: as DUAS gravadas juntas no mesmo quadro (voz do lado entra pela esquerda; Larissa mostra o comprimido e joga na taça) -> sem duplas-lado, como gravado. Legenda padrão; seta do CTA até o fim; sem headline (a ficha não pede); sem música.",
+ "_copy": "Minha imunidade tá lá embaixo, qualquer ventinho eu já fico mal. Vitamina B6. Eu acordo cansada mesmo dormindo 8 horas. Vitamina B12. Meu cabelo e minha unha são tão fracos, quebrando por qualquer coisinha. Vitamina B7. Eu tô sem energia, sem ânimo pra nada. Vitamina B3. O problema é que, pra conseguir todas essas vitaminas, eu ia ter que comprar cada uma separada. Sai caríssimo, e eu ia virar um porta-comprimidos ambulante, tomando cápsula o dia inteiro. E foi justamente por isso que eu pesquisei e descobri que existe um suplemento com o Complexo B completo, tudo numa cápsula só. Mas antes de comprar o seu, você precisa verificar se a fórmula traz a B12 e a B9 na forma ativa, que é a forma que o corpo consegue reconhecer e absorver. Elas aparecem como metilcobalamina e metilfolato. E vê se não tem glúten. Isso é importante porque quanto mais simples a fórmula, mais fácil fica a sua rotina. E tudo isso eu encontrei nesse suplemento aqui. O Complexo B Revita Beauty. Olha só, ele traz todas as vitaminas da B1 a B12 juntas. É em cápsula, e você toma só 1 por dia depois da refeição principal, o que deixa tudo bem mais prático do que ficar com um monte de pote na bancada. Só não cometa o erro que eu cometi. Eu comprei e paguei o preço cheio, e ele acabou de entrar em promoção. Dá pra levar 1, 2 ou 3 potes, e quem leva mais de um já deixa a rotina garantida por meses. Mas é uma oferta relâmpago e pode acabar a qualquer momento. Então, se o link ainda estiver aparecendo aqui embaixo pra você, significa que ainda restam algumas unidades em estoque. Mas elas não duram muito. Então corre.",
+ "_avisos": [
+  "F5 (2 personagens sem duplas-lado): as duas personagens foram gravadas juntas no mesmo quadro, como na ref; não há dois lados para juntar.",
+  "Tomada errada cortada 62,8-70,7 s: 'Isso é importante, porque quanto mais simples a fórmula, mais DIFÍCIL fica a sua rotina. E tudo isso...' (errou 'fácil'); fica a última, com 'mais fácil'. O Whisper engoliu a repetição: palavras inseridas à mão no transcricao.json (_inserida).",
+  "bruto.mov refeito com o áudio alinhado ao começo do vídeo (start_time era 0,089 s); vídeo copiado sem recodificar; original em bruto-original.mov.",
+  "Transcrição com tempos por alinhamento forçado MMS_FA (o Whisper estava até 5 s adiantado no gancho); original em transcricao-orig.json.",
+  "manter 5,2-5,6 / 11,7-12,1 / 21,3-21,6 / 28,3-28,9 s: ela joga o comprimido na taça enquanto fala a vitamina (pedido do roteiro)."
+ ],
+ "_pendenciasUsuario": [],
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "split": [],
+ "fotos": [],
+ "fundo": [],
+ "sons": [],
+ "produto": [
+  {
+   "de": 75.3,
+   "ate": 79.82,
+   "img": "public/projetos/la-1912-ad07/revita-complexo-b.jpg",
+   "modo": "topo"
+  },
+  {
+   "de": 107.04,
+   "ate": 114.6,
+   "img": "public/projetos/la-1912-ad07/revita-complexo-b.jpg",
+   "modo": "topo"
+  }
+ ],
+ "semRegravacao": true,
+ "cortar": [
+  [
+   62.8,
+   70.72
+  ]
+ ],
+ "manter": [
+  [
+   5.2,
+   5.6
+  ],
+  [
+   11.7,
+   12.1
+  ],
+  [
+   21.3,
+   21.6
+  ],
+  [
+   28.3,
+   28.9
+  ]
+ ]
+}
