@@ -2,10 +2,12 @@
  "_roteiro": "Vanessa: 28/12 AD 07 - Complexo B Revita (seção 'AD 07 - Complexo B - Revita' de entrada/lote2912/rot/la.md linha 3451, igual em li.md 3578; as fichas casaram v.md [311] GHK-CU e [279], erradas) (MOSTRA o produto: pote Revita na mão da especialista de 'nesse suplemento aqui, ó' até o fim -> sem B-roll); 2 personagens em TELA CHEIA alternada, um de cada vez, como o roteiro manda e a ref ssstik.io_1797510555097 mostra: paciente = 28 12 AD 07 1 (v2812-ad07), especialista de jaleco + corpo = 28 12 AD 07 2 (v2812-ad07b), montados por out/v2812-ad07-alternar.py; legenda vermelho padrão; seta do CTA até o fim; sem headline; sem música",
  "_copy": "Eu durmo mal e acordo toda madrugada, umas 3 da manhã. Vitamina B12. Eu sinto uma coceira pelo corpo inteiro, como se tivesse formiga andando na pele. Vitamina B6. Eu ando mais irritada e não consigo me concentrar nem pra ler uma única linha de um livro. Vitamina B9. Minha pele tá flácida, opaca, cheia de linhas. Vitamina B3. O problema é que, pra conseguir todas essas vitaminas, você teria que comprar cada uma separada. Sai caríssimo, e você ia virar um porta-comprimidos ambulante, tomando cápsula o dia inteiro. E é justamente por isso que eu costumo explicar para as pessoas que existe suplemento com o Complexo B completo, tudo numa cápsula só. Mas antes de comprar o seu, você precisa verificar se a fórmula traz a B12 e a B9 na forma ativa, que é a forma que o corpo consegue reconhecer e absorver. Elas aparecem como metilcobalamina e metilfolato. Isso é importante porque quanto mais simples a fórmula, mais fácil fica a sua rotina. E tudo isso você encontra nesse suplemento aqui. O Complexo B Revita Beauty. Olha só, ele traz as 8 vitaminas do complexo B juntas, e ainda é sem glúten. É em cápsula, e você toma só 1 por dia depois da refeição principal, o que deixa tudo bem mais prático do que ficar com um monte de pote na bancada. E um pote só já dura 2 meses. Só não cometa o erro que eu vejo muita gente cometer. Comprar e pagar o preço cheio, porque ele acabou de entrar em promoção. Dá pra levar 1, 2 ou 3 potes, e quem leva mais de um já deixa a rotina garantida por meses. Mas é uma oferta relâmpago e pode acabar a qualquer momento. Então, se o link ainda estiver aparecendo aqui embaixo pra você, deu sorte, viu? Significa que ainda restam algumas unidades em estoque. Mas o estoque voa todo dia. Então clica e garante o seu.",
  "_avisos": [
+  "F6 'sem legenda': vem da ficha casada errada (GHK-CU, v.md [311]); a copy real (AD 07 Complexo B Revita) não pede sem legenda, então a legenda padrão entra.",
   "Bruto novo (120,37 s) = trechos dos 2 arquivos na ordem da conversa, mapa em ordem-conversa.json; gravação original em bruto-original.mov (dos dois projetos).",
   "Tomadas tiradas na montagem: paciente (07 1) 23,2-29 'Tão irritada que não consigo... Silêncio' refeita em 30,2; especialista (07 2) 44-49,6 'E é justamente por isso...' refeita em 50,2; 84,5-164,7 quatro tomadas de 'E tudo isso você encontra...' e ficou a última (164,8); 189,3-194 'Só não cometa...' refeita em 214,5; cenário vazio e saídas de quadro.",
   "Transcrição = fala gravada, alinhada por MMS_FA e conferida contra o Whisper do bruto novo (transcricao-orig.json).",
-  "_musica: o roteiro não pede música; é só o nome do arquivo, nenhuma música entra no vídeo (regra 13)."
+  "_musica: o roteiro não pede música; é só o nome do arquivo, nenhuma música entra no vídeo (regra 13).",
+  "manter: /s/ de fim e começo de palavra (seis, linhas, três, Sairia, Só, meses, se, Significa) que o corte de pausas comia."
  ],
  "_pendenciasUsuario": [],
  "_produtoFisico": true,
@@ -15,7 +17,40 @@
  "estiloLegenda": "vermelho",
  "semRegravacao": true,
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   12.0,
+   12.28
+  ],
+  [
+   22.9,
+   23.24
+  ],
+  [
+   24.6,
+   25.06
+  ],
+  [
+   31.11,
+   31.3
+  ],
+  [
+   88.1,
+   88.3
+  ],
+  [
+   102.9,
+   103.14
+  ],
+  [
+   108.32,
+   108.5
+  ],
+  [
+   112.38,
+   112.6
+  ]
+ ],
  "mudosBruto": [],
  "sons": [],
  "fotos": [],
