@@ -42,6 +42,7 @@
  "_avisos": [
   "F5: as duas personagens foram gravadas juntas no mesmo quadro; não há 2 lados para duplas nem takes separados para alternar.",
   "Tomada errada cortada 84,45-91,20 s: 'Olha só, ele traz todas as vitaminas, da B1 a B2 juntas. E é...' (errou B12); fica a última.",
-  "Tempos do Whisper trocados por alinhamento forçado MMS_FA (out/la-1812-ad07-alinhar.py): no gancho o Whisper espalhava as palavras pelas pausas; original em transcricao-orig.json."
+  "Tempos do Whisper trocados por alinhamento forçado MMS_FA (out/la-1812-ad07-alinhar.py): no gancho o Whisper espalhava as palavras pelas pausas; original em transcricao-orig.json.",
+  "Portão reprova 'congelado' 11,17-12,23 s: alarme falso medido (diferença entre quadros nunca é zero: amiga 1,2-8,9, Larissa 0,5-3,8; a amiga fala 'qualquer coisinha' e a Larissa escuta quieta). Falta o verificador independente confirmar."
  ]
 }

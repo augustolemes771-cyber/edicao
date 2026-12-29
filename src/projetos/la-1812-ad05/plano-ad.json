@@ -7,9 +7,19 @@
   "Cartela final do CapCut (tela preta, a partir de ~103,5 s) fica fora do corte.",
   "B-roll = PNG sem fundo sobreposto DEPOIS do render (out/la-1812-ad05-sobrepor.py); remontar exige refazer a sobreposição.",
   "REPETIÇÃO SUSPEITA 70,7-76,1 s = 'Complexo B' dito duas vezes na própria copy; uma tomada só.",
-  "manter: /s/ e /f/ de começo e fim de palavra que o corte de pausa comia (medido em out/la-1812-ad05-bordas.py) e a cápsula caindo na taça no 4º par (30,85-31,2 s)."
+  "manter: /s/ e /f/ de começo e fim de palavra que o corte de pausa comia (medido em out/la-1812-ad05-bordas.py) e a cápsula caindo na taça no 4º par (30,85-31,2 s).",
+  "'B6 e a B11 junto' (64,6-65,1 s do bruto): ela FALA B11 (Whisper em 4 passagens; /z/ de 'onze' medido em 64,97-65,03 s, separado do 'j' de 'junto'); a copy pede B1. Legenda segue a fala."
  ],
- "_pendenciasUsuario": [],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "copy-nao-gravada",
+   "pediu": "E se traz a B6 e a B1 junto",
+   "temos": "ela gravou 'a B6 e a B11 junto' (o gancho e a copy falam B1)",
+   "fez": "mantido como gravado; legenda B11, igual à fala",
+   "pergunta": "Ela trocou B1 por B11 numa frase. [deixar assim] [pedir para regravar só essa frase]",
+   "bloqueia": false
+  }
+ ],
  "_produtoFisico": true,
  "_musica": "Espresso - Sabrina Carpenter",
  "legenda": "meio",
@@ -24,6 +34,10 @@
  "semRegravacao": true,
  "cortar": [],
  "manter": [
+  [
+   0.74,
+   0.92
+  ],
   [
    3.68,
    3.8
