@@ -373,13 +373,21 @@
  {
   "text": " pessoa",
   "startMs": 21820,
-  "endMs": 22220,
+  "endMs": 22150,
   "timestampMs": null,
   "confidence": 0.999977
  },
  {
+  "text": " ela",
+  "startMs": 22150,
+  "endMs": 22300,
+  "timestampMs": null,
+  "confidence": 0.825884,
+  "_inserida": true
+ },
+ {
   "text": " até",
-  "startMs": 22240,
+  "startMs": 22310,
   "endMs": 22500,
   "timestampMs": null,
   "confidence": 0.825884
@@ -1281,14 +1289,7 @@
   "confidence": 0.999797
  },
  {
-  "text": " O",
-  "startMs": 71080,
-  "endMs": 71140,
-  "timestampMs": null,
-  "confidence": 0.323468
- },
- {
-  "text": " magnésio",
+  "text": " Magnésio",
   "startMs": 71140,
   "endMs": 71980,
   "timestampMs": null,
