@@ -1,0 +1,69 @@
+{
+ "_roteiro": "Fernanda: 20/12 AD 07 - Complexo B (Revita Beauty) (NÃO mostra o pote: B-roll do pote sem fundo no canto de cima à direita, como na ref e no EDITOR, sem tela dividida); sem legenda, sem headline, sem música; partes em AZUL (gancho e 4 nomes) na voz IA edge-tts Francisca misturada nas pausas gravadas; lista 1-4 à esquerda como na ref 1797688850702 (B6 4, B9 3, B7 2, B12 1); seta do CTA até o fim",
+ "_copy": "4 vitaminas do complexo B que toda mulher que acorda cansada, mesmo dormindo 8 horas, precisa conhecer antes de comprar mais um café. Opa, vem comigo! Vitamina B6, nota 4. Auxilia no metabolismo e no funcionamento do sistema imune. Mas sozinha ela não dá conta, por isso essa nota. . Vitamina B9, nota 3. Auxilia na formação das células vermelhas do sangue e na síntese de aminoácidos. Vitamina B7, top 2. Auxilia no metabolismo energético e na manutenção da pele e do cabelo. Vitamina B12, top 1. Contribui pro metabolismo de energia, pra formação das células e pra redução do cansaço e da fadiga. Só que as vitaminas do complexo B funcionam melhor juntas, e comprar tudo isso separado, uma vitamina num pote, outra em outro, mais uma terceira, sai caro. Faz a conta. E você ainda vira um porta-comprimidos ambulante. Por isso eu peguei o Complexo B Revita Beauty aqui. Ele junta as 8 vitaminas do complexo B numa cápsula só, com B9 e B12 na forma ativa. É 1 cápsula por dia, depois da refeição principal. Tá saindo bem mais em conta do que comprar tudo separado. Pra não correr o risco de pegar um produto que não é o original, eu recomendo pegar por aqui. Você clica no link aqui embaixo e cai direto na página do produto, com a ficha completa. Clica e garante o seu antes que acabe.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "semLegenda": true,
+ "headline": null,
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "cortar": [
+  [
+   31.97,
+   39.07
+  ],
+  [
+   74.47,
+   77.65
+  ]
+ ],
+ "manter": [
+  [
+   0,
+   5.5
+  ],
+  [
+   7.82,
+   9.33
+  ],
+  [
+   16.17,
+   17.58
+  ],
+  [
+   24.32,
+   25.85
+  ],
+  [
+   39.19,
+   40.66
+  ]
+ ],
+ "fotos": [],
+ "produto": [],
+ "_avisos": [
+  "Pausa gravada para o gancho (5,0 s) menor que a fala da IA: voz acelerada (edge-tts +44% e 1,04x, pausas internas encurtadas) e parte calada (0-5,03 s) esticada 1,1x no bruto.mov, no inverso do 1,1x do final: no final a imagem toca em velocidade real, contínua, sem repetir. Tudo depois ficou 0.47 s mais tarde que em bruto-original.mov (intacto).",
+  "Tomadas erradas cortadas: 1ª 'Top 1. Contribui para o metabolismo da energia, para a formulação' e 1ª 'Tá saindo bem mais em conta'; ficou a última.",
+  "Transcrição encaixada por alinhamento forçado (original em transcricao-orig.json); palavras da IA com _ia.",
+  "Lista 1-4 e pote sem fundo sobrepostos depois do render, sobre o final-base (out/fe-2012-ad07-lista.py); a lista sai quando o pote entra, como na ref; remontar exige refazer a sobreposição.",
+  "_musica: o roteiro não pede música; é só o nome do arquivo (mesmo dos ADs iguais); nenhuma música entra no vídeo."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "voz na IA, mesma voz da ref",
+   "temos": "a voz exata da ref não está disponível; ela deixou 5 s calada para um gancho longo",
+   "fez": "voz Francisca (a mesma dos ADs iguais já entregues), um pouco mais rápida no gancho para caber",
+   "pergunta": "A voz do gancho serve? [manter assim] [pedir à criadora um começo calado de 7 s]",
+   "bloqueia": false
+  },
+  {
+   "tipo": "desvio-ref",
+   "pediu": "jaleco branco ou blusa branca, sentada de frente para a câmera",
+   "temos": "ela gravou de regata azul-escura, andando ao ar livre",
+   "fez": "mantido como gravado",
+   "pergunta": "O cenário e a roupa fogem da ref. [deixar assim] [pedir para regravar]",
+   "bloqueia": false
+  }
+ ]
+}
