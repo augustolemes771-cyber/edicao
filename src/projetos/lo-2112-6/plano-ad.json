@@ -1,0 +1,34 @@
+{
+ "_roteiro": "Lorena: 21/12 AD 06 - NAC Always Fit, seção [382]; 2 personagens (especialista de blazer x paciente de regata) em TELA CHEIA, takes alternados na ordem da copy: ela gravou as duas centralizadas, em close e em cenários diferentes, sem escuta gravada, então o lado a lado da ref ssstik.io_1797858127306 não cabe; NÃO mostra o produto: B-roll do pote SEM FUNDO por cima dela, sem tela dividida, na 1ª menção e do CTA até o fim, sobreposto depois do montar-ads (out/lo-2112-6-sobrepor.py); legenda vermelho padrão (branca, borda preta, marcação vermelha, captura 114837); seta do CTA até o fim; sem headline; sem música; 1,1x",
+ "_copy": "Existe uma bactéria que quase 80% da população brasileira tem, e é a H. pylori. \u000bE ela causa esses sintomas: refluxo, gases acumulados, muco, aquele catarro chato que fica aqui enchendo o saco. \u000bQuando ela se multiplica rapidamente, ela atrapalha até mesmo na digestão, a boca fica com cheiro ruim, sensação de amargo, e leva também a gripes e dores de garganta. Nossa, eu tenho alguns desses sintomas. O que eu faço? Se você percebeu que tem alguns desses sintomas que eu acabei de citar, é esse daqui que você tá precisando: o NAC da Always Fit, esse aqui é o original. E como eu vou identificar se esse é o original? A Always Fit tem parceria oficial com o TikTok Shopping, a marca aparece direto aqui dentro do app. Você já tomou? Depois que eu passei a tomar esse daqui, melhorou muito a minha disposição, o meu sono, até mesmo a minha respiração, porque esse NAC é famoso por limpar o sistema respiratório.\u000bAquele catarro, aquela sinusite, aquela respiração pesada? Vai embora. E onde eu compro? Nesse link aqui embaixo que eu tô deixando pra você, o preço tá excelente.\u000b\u000bAproveita porque é oferta relâmpago que pode acabar à meia-noite.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "_avisos": [
+  "orig.mov = gravação da criadora a 30 fps; bruto.mov = conversa montada por out/lo-2112-6-reordenar.py (mapa em out/lo-2112-6-mapa.json); volume das falas igualado bloco a bloco.",
+  "Fora do roteiro e já tirados no reordenar (tempos no original): 34,0-34,68 'Nossa' (ainda de blazer) e 79,9-81,18 'Mãe, como deixa eu...' (conversa com outra pessoa).",
+  "Tempos das palavras: alinhamento forçado MMS_FA; Whisper original em transcricao-antes-reordenar.json."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "segundo-lado",
+   "pediu": "as duas pessoas lado a lado, encaixadas na filmagem, como na ref",
+   "temos": "as duas gravadas em close no centro, em cenários diferentes, sem ela calada ouvindo",
+   "fez": "conversa em tela cheia, alternando especialista e paciente",
+   "pergunta": "Lorena 21.12 6: a conversa ficou em tela cheia alternada porque a gravação não permite lado a lado. [deixar assim] [pedir regravação com cada uma de um lado]",
+   "bloqueia": false
+  }
+ ],
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "velocidade": 1.1,
+ "semRegravacao": true,
+ "cortar": [],
+ "manter": [],
+ "seta": 72.86,
+ "fotos": [],
+ "produto": [],
+ "split": [],
+ "sons": [],
+ "fundo": []
+}
