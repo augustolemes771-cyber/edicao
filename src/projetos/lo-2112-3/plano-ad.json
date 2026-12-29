@@ -9,7 +9,8 @@
   "piii: mudo medido pela energia (/p/ a partir de 6,11; fim 6,82). 'perig@sa' censurada na legenda.",
   "REPETIÇÕES do ads-literal ('o problema', 'toma, toma, toma', 'link aqui embaixo') = frases da própria copy; nada cortado.",
   "'ninguém explica direito' (84,8 s): o Whisper ouviu 'se fica'; espectrograma com /s/, oclusão do /p/ e estouro do /k/ iguais aos de 'explicar' (32,3 s). 'tranquila': Whisper 'tranquilo', wav2vec2 e copy 'tranquila'.",
-  "Pote com rótulo invertido: câmera frontal gravou espelhado; mantido como gravado."
+  "Pote com rótulo invertido: câmera frontal gravou espelhado; mantido como gravado.",
+  "transcricao-editada falsa no portão: 'perigosa' = legenda censurada 'perig@sa' (piii pedido); 'fica' = o 'se fica' errado do Whisper, corrigido para 'explica'. Nenhuma fala cortada."
  ],
  "_pendenciasUsuario": [],
  "legenda": "meio",
