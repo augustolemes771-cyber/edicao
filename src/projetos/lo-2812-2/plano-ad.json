@@ -1,0 +1,51 @@
+{
+ "_roteiro": "Lorena: 28/12 AD 02 - Mounjarin Psyllium Etron (NÃO mostra o produto: B-roll do pote SEM FUNDO por cima dela, sem tela dividida, na 1ª menção e do 'eu super recomendo' até o fim, sobreposto depois do montar-ads); sem headline; sem legenda; piii em 'inchada'; seta do CTA até o fim; sem música",
+ "_copy": "Se você pensa em usar isso aqui pra passar bem o Carnaval, mas só tá indo ao banheiro uma vez ou outra… \u000bTá inchada aqui, aqui também. Bom, escuta isso que eu vou te falar.\u000bEu não sabia que o que faltava na minha rotina era fibra, e do tipo certo: o Psyllium. E em vez de ficar tentando encher o prato de salada, ou tomar um monte de coisa diferente, a Etron lançou o Mounjarin Psyllium, que é só o Psyllium puro, em cápsula. O Psyllium é uma fibra que absorve água e forma um gel no estômago.\u000bIsso ajuda na saciedade e na regularidade do intestino. É sem glúten, sem lactose, sem corante artificial, e como é cápsula, não tem pó, não tem sabor ruim, não tem que misturar nada. Tomou, pronto. Isso facilita demais eu manter minha rotina todo dia. Então, se você tá com dificuldade de ter fibra na rotina e tá percebendo essas coisas também, eu super recomendo o Mounjarin Psyllium \u000bVou deixar o link pra você ver com seus próprios olhos. Olha o preço e vê se tem desconto extra também.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "semLegenda": true,
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "cortar": [
+  [
+   41.76,
+   43.83
+  ]
+ ],
+ "manter": [],
+ "mudosBruto": [
+  [
+   8.01,
+   8.66
+  ]
+ ],
+ "sons": [
+  {
+   "de": 8.01,
+   "arquivo": "public/projetos/lo-2812-2/piii.wav",
+   "dur": 0.65,
+   "volume": 0.185
+  }
+ ],
+ "fotos": [],
+ "produto": [],
+ "split": [],
+ "_avisos": [
+  "Transcrição encaixada por alinhamento forçado MMS_FA; original em transcricao-orig.json.",
+  "Tomada falsa engolida pelo Whisper: 1º 'sem corante' (41,76-42,5, seguido de 1,3 s de pausa), inserida (_inserida) e cortada; fica 'sem corante artificial' de 43,84. Provada por energia e leitura CTC.",
+  "B-roll do pote sem fundo sobreposto depois do montar-ads (out/lo-2812-2-sobrepor.py); remontar exige refazer a sobreposição.",
+  "'Aproveita!' no fim é acréscimo dela, mantido: fecha o CTA.",
+  "_musica é só o nome do arquivo; o roteiro não pede música e não há música no vídeo (regra 13)."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "criadora de jaleco e com a mesa cheia como na ref",
+   "temos": "cozinha, com jaqueta bege (sem jaleco) e sem mesa cheia no quadro; a caneta aparece no começo",
+   "fez": "editado como gravado",
+   "pergunta": "Lorena 28.12 2 foi gravado sem jaleco e sem a mesa cheia: [postar assim] [pedir regravação]",
+   "bloqueia": false
+  }
+ ]
+}
