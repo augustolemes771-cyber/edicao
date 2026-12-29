@@ -7,7 +7,8 @@
   "'O problema não é... mas o problema é', 'toma, toma, toma' e 'link aqui embaixo / link aqui' são da copy: ficam (semRegravacao).",
   "semGrafia: a legenda segue a fala dela (não tá legal, porta-comprimido no singular, restam algumas unidades).",
   "piii em 'perigosa' (6,12-7,17 s do bruto), 'perig@sa' censurada na legenda.",
-  "B-roll sem fundo sobreposto depois do montar-ads (out/ma-2212-ad03-sobrepor.py sobre out/ma-2212-ad03-final-base.mp4): PNG com alfa não passa pelo montar-ads. Remontar exige refazer a sobreposição."
+  "B-roll sem fundo sobreposto depois do montar-ads (out/ma-2212-ad03-sobrepor.py sobre out/ma-2212-ad03-final-base.mp4): PNG com alfa não passa pelo montar-ads. Remontar exige refazer a sobreposição.",
+  "'Tá?' no fim é alucinação do Whisper (sem voz depois de 180,90 s; o CTC do áudio termina em 'pede o seu'): fora da legenda pelo cortar 181,35-182,8."
  ],
  "_pendenciasUsuario": [],
  "legenda": "meio",
@@ -23,6 +24,10 @@
   [
    122.8,
    126.22
+  ],
+  [
+   181.35,
+   182.8
   ]
  ],
  "manter": [
