@@ -1,0 +1,55 @@
+{
+ "_roteiro": "Larissa: 19/12 AD 03 - Mounjarin Psyllium (NÃO mostra o produto, só cápsulas soltas: B-roll do produto em tela dividida na 1ª menção do corpo 'E tudo isso eu encontrei nesse suplemento aqui' e no CTA do link até o fim). 2 personagens como a ref ssstik.io_1797629428816: as DUAS gravadas juntas no mesmo quadro (quem pergunta entra pela esquerda, quem responde de jaleco com o copo de vidro) -> sem duplas-lado, como gravado. Seta do CTA até o fim; sem headline (a ficha não pede); sem música.",
+ "_copy": "Eu me sinto pesada e estufada depois de comer. Mounjarin Psyllium. Eu tô sempre beliscando alguma coisa entre as refeições. Mounjarin Psyllium. Meu intestino tá preso, tem dia que eu nem consigo ir ao banheiro. Mounjarin Psyllium. Eu como e daqui a pouco já tô com fome de novo. Mounjarin Psyllium. O problema é que, pra conseguir os ativos que o psyllium possui eu ia ter que comer uma montanha de verdura, fruta e grão todo santo dia. E foi justamente por isso que eu pesquisei e descobri que existe um suplemento feito com Psyllium natural. Mas antes de comprar o seu Psyllium, você precisa verificar se a composição traz o Psyllium de verdade, e se não vem cheio de coisa que você não precisa, tipo corante artificial, glúten ou lactose. Isso é importante porque quanto mais limpa a fórmula, mais simples e segura fica a sua rotina. E tudo isso aqui eu encontrei nesse suplemento aqui. O Mounjarin Psyllium. Olha só, ele é feito com Psyllium, um ingrediente de origem vegetal, em cápsulas, o que deixa tudo bem mais prático do que ficar misturando pó em copo. Só não cometa o erro que eu cometi. Eu comprei ele e paguei o preço cheio e ele acabou de entrar em promoção. Mas é uma oferta relâmpago e pode acabar a qualquer momento. Então se o link ainda estiver aparecendo em algum lugar aqui embaixo pra você, significa que ainda restam algumas unidades em estoque. Mas elas não duram muito, então clica enquanto há tempo.",
+ "_avisos": [
+  "A ficha casou a seção errada (AD 04, mesma copy com as queixas em outra ordem). A fala segue a ordem do AD 03 - Mounjarin Psyllium do rot/la.md (pesada, beliscando, intestino, fome): _copy é a do AD 03; as instruções do EDITOR são idênticas.",
+  "F5 (2 personagens sem duplas-lado): as duas personagens foram gravadas juntas no mesmo quadro, lado a lado, como a ref; não há dois lados para juntar.",
+  "semRegravacao: 'Mounjarin Psyllium' é a resposta repetida 4x de propósito na copy; o bruto tem uma tomada só de cada frase.",
+  "bruto.mov refeito com o áudio alinhado ao começo do vídeo (start_time era 0,097 s); vídeo copiado sem recodificar; original em bruto-orig.mov.",
+  "Transcrição com tempos por alinhamento forçado MMS_FA (o Whisper estava 0,3 a 5,8 s adiantado)."
+ ],
+ "_pendenciasUsuario": [],
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "split": [],
+ "fotos": [],
+ "fundo": [],
+ "sons": [],
+ "produto": [
+  {
+   "de": 72.42,
+   "ate": 82.64,
+   "img": "public/projetos/la-1912-ad03/mounjarin-psyllium.webp",
+   "modo": "topo"
+  },
+  {
+   "de": 98.18,
+   "ate": 999,
+   "img": "public/projetos/la-1912-ad03/mounjarin-psyllium.webp",
+   "modo": "topo"
+  }
+ ],
+ "semRegravacao": true,
+ "cortar": [],
+ "manter": [
+  [
+   4.9,
+   5.2
+  ],
+  [
+   14.5,
+   14.8
+  ],
+  [
+   24.4,
+   24.65
+  ],
+  [
+   34.0,
+   34.25
+  ]
+ ]
+}
