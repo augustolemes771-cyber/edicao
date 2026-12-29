@@ -1218,14 +1218,14 @@
   "confidence": 0.929712
  },
  {
-  "text": " magnésio",
+  "text": " Magnésio",
   "startMs": 84020,
   "endMs": 84840,
   "timestampMs": null,
   "confidence": 0.952948
  },
  {
-  "text": " active,",
+  "text": " Active,",
   "startMs": 84840,
   "endMs": 85840,
   "timestampMs": null,
@@ -2198,6 +2198,78 @@
   "confidence": 0.999535
  },
  {
+  "text": "Errei.",
+  "startMs": 154800,
+  "endMs": 155355,
+  "timestampMs": null,
+  "confidence": 0.9,
+  "_inserida": true
+ },
+ {
+  "text": "Se",
+  "startMs": 155355,
+  "endMs": 155911,
+  "timestampMs": null,
+  "confidence": 0.9,
+  "_inserida": true
+ },
+ {
+  "text": "aparecer",
+  "startMs": 155911,
+  "endMs": 156466,
+  "timestampMs": null,
+  "confidence": 0.9,
+  "_inserida": true
+ },
+ {
+  "text": "pra",
+  "startMs": 156466,
+  "endMs": 157022,
+  "timestampMs": null,
+  "confidence": 0.9,
+  "_inserida": true
+ },
+ {
+  "text": "você,",
+  "startMs": 157022,
+  "endMs": 157577,
+  "timestampMs": null,
+  "confidence": 0.9,
+  "_inserida": true
+ },
+ {
+  "text": "é",
+  "startMs": 157577,
+  "endMs": 158133,
+  "timestampMs": null,
+  "confidence": 0.9,
+  "_inserida": true
+ },
+ {
+  "text": "porque",
+  "startMs": 158133,
+  "endMs": 158688,
+  "timestampMs": null,
+  "confidence": 0.9,
+  "_inserida": true
+ },
+ {
+  "text": "ainda",
+  "startMs": 158688,
+  "endMs": 159244,
+  "timestampMs": null,
+  "confidence": 0.9,
+  "_inserida": true
+ },
+ {
+  "text": "tem",
+  "startMs": 159244,
+  "endMs": 159800,
+  "timestampMs": null,
+  "confidence": 0.9,
+  "_inserida": true
+ },
+ {
   "text": " estoque",
   "startMs": 157550,
   "endMs": 158870,
@@ -2231,26 +2303,5 @@
   "endMs": 162580,
   "timestampMs": null,
   "confidence": 0.999786
- },
- {
-  "text": " Legenda",
-  "startMs": 163920,
-  "endMs": 174100,
-  "timestampMs": null,
-  "confidence": 0.348047
- },
- {
-  "text": " Adriana",
-  "startMs": 174100,
-  "endMs": 183190,
-  "timestampMs": null,
-  "confidence": 0.510451
- },
- {
-  "text": " Zanotto",
-  "startMs": 183190,
-  "endMs": 193200,
-  "timestampMs": null,
-  "confidence": 0.996325
  }
 ]
