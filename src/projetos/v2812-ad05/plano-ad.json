@@ -9,7 +9,8 @@
   "_musica: o roteiro não pede música; é só o nome do arquivo, nenhuma música entra no vídeo (regra 13).",
   "manter 87,31-87,5 e 107,85-108,02: o corte de pausa comia o /s/ de 'Só' e de 'se o link' (medido pela energia acima de 4,5 kHz).",
   "'né' depois de 'tenso' (9,1 s) é fala dela, inserido na transcrição (Whisper + CTC) e protegido com manter.",
-  "semGrafia: ela fala 'porta-comprimido' no singular; a legenda segue a fala."
+  "semGrafia: ela fala 'porta-comprimido' no singular; a legenda segue a fala.",
+  "Nas 7 trocas de personagem a 1ª palavra começa na legenda junto com a troca de imagem (~0,1 s antes da voz), para a legenda de uma não ficar sobre a imagem da outra."
  ],
  "_pendenciasUsuario": [],
  "_produtoFisico": true,
