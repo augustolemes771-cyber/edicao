@@ -27,6 +27,10 @@
  ],
  "manter": [
   [
+   2.98,
+   3.2
+  ],
+  [
    16.2,
    16.38
   ],
@@ -54,5 +58,14 @@
    111.83,
    112.02
   ]
- ]
+ ],
+ "_produtoSobreposto": {
+  "de": 75.46,
+  "ate": 84.8,
+  "png": "public/projetos/li-1912-06/revita-complexo-b-pote.png",
+  "x": 60,
+  "y": 290,
+  "largura": 250,
+  "script": "biblioteca/temas/edicao-simples/receitas/le-1612-ad01-sobrepor.py"
+ }
 }
