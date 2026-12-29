@@ -171,4 +171,14 @@ import {monalisa1911} from './monalisa-1911/edit';
 import {mitoAcucar} from './mito-acucar/edit';
 import {la1912Ad03} from './la-1912-ad03/edit';
 import {la1912Ad06} from './la-1912-ad06/edit';
+import {la1912Ad07} from './la-1912-ad07/edit';
+import {la2012Ad03} from './la-2012-ad03/edit';
+import {la2012Ad04} from './la-2012-ad04/edit';
+import {la2012Ad05} from './la-2012-ad05/edit';
+import {la2012Ad06} from './la-2012-ad06/edit';
+import {la2012Ad07} from './la-2012-ad07/edit';
+import {la2112Ad01} from './la-2112-ad01/edit';
+import {la2112Ad02} from './la-2112-ad02/edit';
+import {la2112Ad03} from './la-2112-ad03/edit';
+import {la2112Ad04} from './la-2112-ad04/edit';
 import {mitoPiscina}
