@@ -28,6 +28,26 @@
   [
    40.52,
    42.16
+  ],
+  [
+   51.46,
+   51.65
+  ],
+  [
+   22.4,
+   22.52
+  ],
+  [
+   62.2,
+   62.36
+  ],
+  [
+   92.0,
+   92.14
+  ],
+  [
+   12.1,
+   12.26
   ]
  ],
  "fotos": [],
@@ -36,7 +56,9 @@
   "Voz IA misturada nas pausas gravadas (bruto-original.mov = original intacto; ia-bruto.json); imagem contínua, para a frente, sem repetir; gancho com rate +25% para caber nos 6,2 s calados.",
   "Transcrição encaixada por alinhamento forçado (original em transcricao-orig.json); palavras da IA com _ia.",
   "Lista 1-4 sobreposta depois do render, sobre o final-base (out/la-2012-ad05-lista.py); sai quando ela mostra o produto, como na ref.",
-  "_musica: o roteiro não pede música; é só o nome do arquivo (mesmo dos ADs iguais); nenhuma música entra no vídeo."
+  "_musica: o roteiro não pede música; é só o nome do arquivo (mesmo dos ADs iguais); nenhuma música entra no vídeo.",
+  "Os manter curtos (12,1 a 92,1 s) protegem /s/, /f/ e pontas de palavra fracas medidas na energia (out/la-2012-ad05-bordas.py).",
+  "AVISO 'palavras mantidas sem áudio: e 48,07': 'estresse e da tensão' com o 'e' emendado na vogal anterior; nada foi cortado ali."
  ],
  "_pendenciasUsuario": []
 }
