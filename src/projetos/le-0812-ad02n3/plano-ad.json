@@ -11,7 +11,12 @@
  "_musica": "Espresso - Sabrina Carpenter",
  "estiloLegenda": "pop",
  "semRegravacao": true,
- "cortar": [],
+ "cortar": [
+  [
+   152.1,
+   154.7
+  ]
+ ],
  "manter": [
   [
    3.4,
@@ -82,7 +87,5 @@
   }
  ],
  "split": [],
- "headline": null,
- "rostoY": 1010,
- "olhosY": 928
+ "headline": null
 }
