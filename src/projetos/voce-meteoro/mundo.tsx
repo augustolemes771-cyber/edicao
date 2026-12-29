@@ -21,7 +21,8 @@ const TRAJ: [number, V3][] = [
 ];
 
 const Voce: React.FC<{humor: Humor; q: number; s: number}> = ({humor, q, s}) => {
-	const fogo = suave(rampa(s, T.ar, T.brilha)) * (1 - suave(rampa(s, T.poeira, T.poeira + 0.8)));
+	// o primeiro segundo já mostra o que vai acontecer (você em chamas); depois volta ao antes
+	const fogo = Math.max(1 - suave(rampa(s, 1.1, 1.6)), suave(rampa(s, T.ar, T.brilha)) * (1 - suave(rampa(s, T.poeira, T.poeira + 0.8))));
 	return (
 		<group>
 			{fogo > 0.05 ? (
