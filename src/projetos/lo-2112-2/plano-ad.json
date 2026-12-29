@@ -13,6 +13,7 @@
   "'toma, toma, toma' é da copy; 'o problema' 2x são frases diferentes da copy.",
   "Pote com rótulo invertido: a câmera frontal gravou espelhado; mantido como gravado."
  ],
+ "semGrafia": true,
  "_pendenciasUsuario": [],
  "cortar": [
   [
@@ -24,7 +25,16 @@
    161.49
   ]
  ],
- "manter": [],
+ "manter": [
+  [
+   50.38,
+   50.5
+  ],
+  [
+   125.9,
+   126.08
+  ]
+ ],
  "split": [],
  "fotos": [],
  "produto": [],

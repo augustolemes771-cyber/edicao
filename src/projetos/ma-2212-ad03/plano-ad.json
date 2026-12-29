@@ -1,0 +1,48 @@
+{
+ "_roteiro": "Mariana: 22/12 AD 03 - Creatina 3 em 1 Soufit (não mostra o produto: B-roll do pote SEM FUNDO no canto de cima à esquerda, para onde ela aponta, na 1ª menção e do CTA até o fim); piii em 'perigosa'; legenda branca com borda preta e marcação vermelha (captura 2026-12-04 114837 = estilo padrão); seta do CTA até o fim; sem headline; sem música.",
+ "_copy": "Hoje é meu quarto dia tomando a Creatina 3 em 1, e tome cuidado pois ela é perigosa. Fica comigo que eu vou te explicar o que você precisa saber antes de começar a usar. Bom, muita mulher magrinha reta tenta ganhar corpo, vai pra academia, toma hipercalórico, segue treino da internet e depois não vê diferença nenhuma. Eu fui uma delas, a mais tabarreta das minhas amigas, falsa magra, com pochete e sem glúteo. Vou te explicar o porquê de uma forma bem direta. O problema não é querer treinar mais ou comer mais. A pessoa até vai na boa intenção, mas o problema é o que ela está colocando pra dentro pra sustentar esse treino. A creatina, a gente sabe, é a base de quem quer mais força e mais rendimento. Ela entra na rotina de quem treina com regularidade e quer o músculo mais cheio, com o glúteo, o ombro e o braço mais firmes. Por isso ela é tão procurada por quem treina. Só que o erro começa no tipo de produto. Essas versões comuns normalmente vêm só com creatina pura, que ainda tem aquele gosto arenoso que ninguém aguenta tomar todo dia. Você até toma, mas fica com a rotina incompleta, e quando você não consegue manter a constância, nada acontece. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. Cada ativo tem um papel diferente. A creatina monohidratada satura o estoque de energia rápida do músculo, deixando ele mais cheio e a última série mais possível. A L-teanina aumenta o foco no treino sem aquela aceleração do café. E o GABA apoia o relaxamento depois do esforço, pra você encarar o resto do dia mais tranquila. Muita gente toma só a creatina, toma, toma, toma e não monta uma rotina de verdade. Mas agora vem a parte prática. Em vez de sair comprando cada suplemento separado, que sai caríssimo, e ainda virar um porta-comprimidos ambulante com um monte de pote e cápsula, essa Creatina 3 em 1 da Soufit me chamou muito a atenção. Esse aqui já é uma combinação completa. Ele tem 3 ativos no mesmo pote, ou seja, você não precisa montar a fórmula sozinha. Dá pra tomar todo dia, até nos dias de descanso, e os primeiros sinais aparecem entre 7 e 10 dias. Outra coisa que eu gosto na Creatina 3 em 1 da Soufit é que é produto original, bem embalado e com pronta entrega. Eu vou tentar deixar o link aqui embaixo. Se ele estiver aparecendo pra você, é porque ainda tem estoque disponível. É só apertar no link abaixo e pegar o seu.",
+ "_avisos": [
+  "Transcrição encaixada por alinhamento forçado MMS_FA (Whisper adiantado 0,3-1,2 s no vídeo inteiro); original em transcricao-orig.json.",
+  "Tomadas erradas cortadas: 43,75-48,05 s ('A creatina, a gente sabe, é a base que... De novo.') e 122,8-126,22 s ('Em vez de você sair por aí, de novo.').",
+  "'O problema não é... mas o problema é', 'toma, toma, toma' e 'link aqui embaixo / link aqui' são da copy: ficam (semRegravacao).",
+  "semGrafia: a legenda segue a fala dela (não tá legal, porta-comprimido no singular, restam algumas unidades).",
+  "piii em 'perigosa' (6,12-7,17 s do bruto), 'perig@sa' censurada na legenda.",
+  "B-roll sem fundo sobreposto depois do montar-ads (out/ma-2212-ad03-sobrepor.py sobre out/ma-2212-ad03-final-base.mp4): PNG com alfa não passa pelo montar-ads. Remontar exige refazer a sobreposição."
+ ],
+ "_pendenciasUsuario": [],
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "semGrafia": true,
+ "semRegravacao": true,
+ "cortar": [
+  [
+   43.75,
+   48.05
+  ],
+  [
+   122.8,
+   126.22
+  ]
+ ],
+ "manter": [],
+ "mudosBruto": [
+  [
+   6.12,
+   7.17
+  ]
+ ],
+ "sons": [
+  {
+   "de": 6.12,
+   "arquivo": "public/projetos/ma-2212-ad03/piii.wav",
+   "dur": 1.05,
+   "volume": 1.0
+  }
+ ],
+ "fotos": [],
+ "produto": [],
+ "split": [],
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter"
+}
