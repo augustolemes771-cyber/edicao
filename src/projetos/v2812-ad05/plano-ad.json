@@ -7,7 +7,8 @@
   "Nenhuma tomada errada (transcrição + CTC do áudio inteiro): a gravação já veio com cortes; 'Magnésio ...' repetido é anáfora da copy.",
   "Transcrição = fala gravada, alinhada por MMS_FA e conferida contra o Whisper do bruto novo.",
   "_musica: o roteiro não pede música; é só o nome do arquivo, nenhuma música entra no vídeo (regra 13).",
-  "manter 87,31-87,5 e 107,85-108,02: o corte de pausa comia o /s/ de 'Só' e de 'se o link' (medido pela energia acima de 4,5 kHz)."
+  "manter 87,31-87,5 e 107,85-108,02: o corte de pausa comia o /s/ de 'Só' e de 'se o link' (medido pela energia acima de 4,5 kHz).",
+  "'né' depois de 'tenso' (9,1 s) é fala dela, inserido na transcrição (Whisper + CTC) e protegido com manter."
  ],
  "_pendenciasUsuario": [],
  "_produtoFisico": true,
@@ -18,6 +19,10 @@
  "semRegravacao": true,
  "cortar": [],
  "manter": [
+  [
+   8.95,
+   9.35
+  ],
   [
    87.31,
    87.5
