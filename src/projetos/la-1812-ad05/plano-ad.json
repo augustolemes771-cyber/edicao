@@ -6,7 +6,8 @@
   "Transcrição encaixada palavra a palavra por alinhamento forçado MMS_FA (out/la-1812-ad05-alinhar.py); o Whisper estava até 2 s adiantado nas pausas; original em transcricao-orig.json.",
   "Cartela final do CapCut (tela preta, a partir de ~103,5 s) fica fora do corte.",
   "B-roll = PNG sem fundo sobreposto DEPOIS do render (out/la-1812-ad05-sobrepor.py); remontar exige refazer a sobreposição.",
-  "REPETIÇÃO SUSPEITA 70,7-76,1 s = 'Complexo B' dito duas vezes na própria copy; uma tomada só."
+  "REPETIÇÃO SUSPEITA 70,7-76,1 s = 'Complexo B' dito duas vezes na própria copy; uma tomada só.",
+  "manter: /s/ e /f/ de começo e fim de palavra que o corte de pausa comia (medido em out/la-1812-ad05-bordas.py) e a cápsula caindo na taça no 4º par (30,85-31,2 s)."
  ],
  "_pendenciasUsuario": [],
  "_produtoFisico": true,
@@ -24,8 +25,44 @@
  "cortar": [],
  "manter": [
   [
+   3.68,
+   3.8
+  ],
+  [
+   8.84,
+   9.0
+  ],
+  [
+   14.3,
+   14.5
+  ],
+  [
+   26.7,
+   26.85
+  ],
+  [
    30.85,
    31.2
+  ],
+  [
+   39.33,
+   39.47
+  ],
+  [
+   73.97,
+   74.1
+  ],
+  [
+   80.03,
+   80.2
+  ],
+  [
+   93.2,
+   93.33
+  ],
+  [
+   97.12,
+   97.24
   ]
  ]
 }
