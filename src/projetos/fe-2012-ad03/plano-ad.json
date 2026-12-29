@@ -1,0 +1,73 @@
+{
+ "_roteiro": "Fernanda: 20/12 AD 03 - Fit Hair (Always Fit) (NÃO mostra o produto: B-roll do pote SEM FUNDO pequeno no canto de cima à direita, como na ref 1797688850702, sem tela dividida); sem legenda, sem headline, sem música; partes em AZUL (gancho e 4 nomes) na voz IA edge-tts Francisca misturada nas pausas gravadas; lista 1-4 à esquerda (BIOTINA 4, ZINCO 3, CISTEÍNA 2, FERRO 1); seta do CTA até o fim",
+ "_copy": "4 nutrientes que toda mulher com queda de cabelo precisa conhecer antes de comprar mais uma ampola. Opa, vem comigo! Biotina, nota 4. Contribui pro metabolismo e pra manutenção de cabelo e pele. Mas sozinha ela não dá conta, por isso essa nota Zinco bisglicinato, nota 3. Contribui pra manutenção de cabelos e unhas normais e dá aquela sensação de fio mais firme. Cisteína, top 2. A proteína que forma o cabelo, que cuida por dentro, e não só por fora. Ferro bisglicinato, top 1. Contribui pro transporte de oxigênio até a raiz e contribui para redução de cabelos quebradiços e fracos Só que comprar tudo isso separado, ferro num pote, zinco em outro, uma cisteína em outro, uma biotina em outro, sai caro. Faz a conta. E você ainda vira um porta-comprimidos ambulante. Por isso eu peguei o Fit Hair aqui, da Always Fit. \u000bEle junta mais de 15 nutrientes na mesma fórmula: essas 4 e mais cobre, selênio, B12 metilcobalamina (a forma ativa), vitamina C, vitamina E, o complexo B e colágeno hidrolisado, tudo na mesma cápsula. \u000bO produto segue as normas da Anvisa e os minerais vêm na forma bisglicinato, que é uma forma de alta absorção.\u000b Tá saindo bem mais em conta comprar por aqui do que em farmácia. \u000bPra não correr o risco de pegar um produto que não é o original, eu recomendo pegar da loja oficial aqui. Você clica no link aqui abaixo e cai direto na página do produto, com a ficha completa.\u000b Clica e garante o seu antes que acabe.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "semLegenda": true,
+ "headline": null,
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "cortar": [
+  [
+   25.567,
+   31.517
+  ],
+  [
+   46.897,
+   50.737
+  ],
+  [
+   95.367,
+   99.947
+  ]
+ ],
+ "manter": [
+  [
+   0,
+   4.95
+  ],
+  [
+   6.42,
+   7.27
+  ],
+  [
+   15.82,
+   17.34
+  ],
+  [
+   32.82,
+   33.71
+  ],
+  [
+   38.24,
+   39.63
+  ]
+ ],
+ "fotos": [],
+ "produto": [],
+ "_avisos": [
+  "bruto.mov = bruto-original.mov (intacto) sem os 0,87 s iniciais (ela tosse com a mão na boca) e com a parte calada do gancho esticada 1,1x, no inverso do 1,1x do final: no final a imagem do gancho toca em velocidade real, contínua, sem repetir. Tempo do bruto = tempo do original - 0,43 s depois do gancho.",
+  "Transcrição encaixada por alinhamento forçado MMS_FA (out/fe-2012-ad03-alinhar.py; original em transcricao-orig.json); palavras da IA com _ia; as tomadas engolidas pelo Whisper foram escritas e estão em cortar.",
+  "Lista 1-4 e pote sem fundo sobrepostos depois do render sobre o final-base (out/fe-2012-ad03-lista.py); a lista sai quando o pote entra, como na ref; remontar exige refazer a sobreposição.",
+  "Repetições do ads-literal que ficaram (em outro, contribui para, na mesma, forma de bisglicinato) são frases da copy.",
+  "_musica: o roteiro não pede música; é só o nome do arquivo (o mesmo dos ADs iguais); nenhuma música entra no vídeo."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "voz na IA, mesma voz da ref",
+   "temos": "sem ElevenLabs; a voz exata da ref não está disponível",
+   "fez": "voz neural Francisca (pt-BR feminina), a mesma dos ADs iguais já entregues",
+   "pergunta": "A voz IA serve? [manter Francisca] [outra voz que você mandar]",
+   "bloqueia": false
+  },
+  {
+   "tipo": "copy-nao-gravada",
+   "pediu": "comprar tudo isso separado, ferro num pote, zinco em outro",
+   "temos": "ela gravou 'separado num monte de pote, zinco em outro' (sem a palavra 'ferro')",
+   "fez": "mantido como gravado",
+   "pergunta": "Ela não falou 'ferro num pote'. [deixar assim] [pedir para regravar só essa frase]",
+   "bloqueia": false
+  }
+ ]
+}
