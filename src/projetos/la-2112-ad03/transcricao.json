@@ -2296,7 +2296,7 @@
   "confidence": 0.785288
  },
  {
-  "text": " ambulante,",
+  "text": " ambulantes,",
   "startMs": 123745,
   "endMs": 124385,
   "timestampMs": null,
@@ -2359,18 +2359,26 @@
   "confidence": 0.850733
  },
  {
-  "text": " creatina",
+  "text": " creatina,",
   "startMs": 127465,
-  "endMs": 127985,
+  "endMs": 127940,
   "timestampMs": null,
   "confidence": 0.999817
  },
  {
-  "text": " aqui,",
-  "startMs": 127985,
-  "endMs": 128225,
+  "text": " aqui",
+  "startMs": 127940,
+  "endMs": 128190,
   "timestampMs": null,
   "confidence": 0.999811
+ },
+ {
+  "text": " ó,",
+  "startMs": 128190,
+  "endMs": 128400,
+  "timestampMs": null,
+  "confidence": 0.999811,
+  "_inserida": true
  },
  {
   "text": " 3",

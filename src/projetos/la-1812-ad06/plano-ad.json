@@ -1,0 +1,54 @@
+{
+ "_roteiro": "Larissa: 18/12 AD 06 - Complexo B Revita Beauty (NÃO mostra o pote, só cápsulas soltas: B-roll do pote sem fundo, pequeno, por cima, SEM tela dividida, como o EDITOR pede). 2 personagens como a ref ssstik.io_1795281074632: as duas foram gravadas juntas no mesmo quadro, roupas e pessoas diferentes; mantido como gravado, sem duplas-lado; seta do CTA até o fim; sem headline (a ficha não pede); sem música.",
+ "_copy": "Eu acordo com as mãos dormentes e tenho que ficar sacudindo até voltar ao normal. Vitamina B12. Se de noite o seu pé começa a formigar e não te deixa em paz. Vitamina B1. Eu sinto uma queimação que vai e volta, e não sei mais o que passar. Vitamina B6. Eu tô sempre cansada, sem disposição, e o povo acha que é preguiça. Vitamina B9. O problema é que, pra conseguir todas essas vitaminas, eu ia ter que comprar cada uma separada. Sai caríssimo, e eu ia virar um porta-comprimidos ambulante, tomando cápsula o dia inteiro. E foi justamente por isso que eu pesquisei e descobri que existe um suplemento com o complexo B todo num pote só. Mas antes de comprar o seu, você precisa verificar se a B9 e a B12 vêm na forma metilada, que é a forma ativa, a que o corpo reconhece e absorve com mais facilidade. Porque muita gente compra qualquer um que vê por aí, usa, usa e não sente diferença nenhuma. E tudo isso eu encontrei nesse aqui: o Complexo B da Revita Beauty. Olha só, ele traz a B12 em metilcobalamina e a B9 em metilfolato que são as formas ativas. Só não cometa o erro que eu cometi. Eu comprei e paguei o preço cheio, e ele acabou de entrar em promoção. Dá pra levar 1, 2 ou 3 potes, e quem leva mais de um já deixa a rotina garantida por meses. Mas é uma oferta relâmpago e pode acabar a qualquer momento é por isso que o estoque vive esgotando. Então, se o link ainda estiver aparecendo aqui embaixo pra você, deu sorte, viu? Significa que ainda restam algumas unidades. Mas elas não duram muito. Então clica e garanta o seu.",
+ "_avisos": [
+  "2 personagens gravadas juntas no mesmo quadro: não se aplica duplas-lado.py.",
+  "Transcrição encaixada palavra a palavra por alinhamento forçado MMS_FA (out/la-1812-ad06-alinhar.py); o Whisper estava até 4 s adiantado nas pausas do gancho; original em transcricao-orig.json.",
+  "Tomada errada 81,9-84,2 s ('Olha só, ele traz a B12 como a metil...') inserida na transcrição (o Whisper a engoliu) e cortada; fica a segunda.",
+  "B-roll = PNG sem fundo sobreposto DEPOIS do render (out/la-1812-ad06-sobrepor.py); remontar exige refazer a sobreposição.",
+  "No 1º par ela fala 'Vitamina B1' (a copy diz B12): a legenda segue a fala.",
+  "manter: a cápsula caindo na taça nos pares 1, 2 e 4 e /s/ de começo/fim de palavra (out/la-1812-ad06-bordas.py)."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "copy-nao-gravada",
+   "pediu": "1º par: 'Vitamina B12' para mãos dormentes",
+   "temos": "ela falou 'Vitamina B1' no 1º e no 2º par; a B12 não aparece no gancho",
+   "fez": "montado como falado, com a legenda igual à fala",
+   "pergunta": "No gancho ela diz B1 duas vezes e nunca B12. [aceitar assim] [pedir regravação da 1ª resposta]",
+   "bloqueia": false
+  }
+ ],
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "headline": null,
+ "split": [],
+ "fotos": [],
+ "fundo": [],
+ "sons": [],
+ "produto": [],
+ "semGrafia": true,
+ "semRegravacao": true,
+ "cortar": [
+  [
+   81.85,
+   86.15
+  ]
+ ],
+ "manter": [
+  [
+   6.8,
+   7.4
+  ],
+  [
+   18.1,
+   18.47
+  ],
+  [
+   39.9,
+   40.3
+  ]
+ ]
+}

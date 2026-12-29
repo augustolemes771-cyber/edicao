@@ -33,6 +33,46 @@
   [
    43.74,
    44.44
+  ],
+  [
+   55.9,
+   56.15
+  ],
+  [
+   64.57,
+   64.75
+  ],
+  [
+   86.14,
+   86.3
+  ],
+  [
+   89.1,
+   89.3
+  ],
+  [
+   59.19,
+   59.35
+  ],
+  [
+   45.68,
+   45.8
+  ],
+  [
+   35.72,
+   35.82
+  ],
+  [
+   78.0,
+   78.14
+  ],
+  [
+   98.33,
+   98.55
+  ],
+  [
+   95.46,
+   95.58
   ]
  ],
  "fotos": [],
@@ -42,7 +82,8 @@
   "Voz IA misturada nas pausas gravadas (bruto-original.mov = original intacto; ia-bruto.json); imagem contínua, para a frente, sem repetir; 'número 2' da IA cai no gesto de 2 dedos que ela gravou.",
   "Transcrição encaixada por alinhamento forçado (original em transcricao-orig.json); palavras da IA com _ia.",
   "Lista 1-4 sobreposta depois do render, sobre o final-base (out/la-2012-ad04-lista.py); sai quando ela mostra o produto, como na ref.",
-  "_musica: o roteiro não pede música; é só o nome do arquivo (mesmo dos ADs iguais); nenhuma música entra no vídeo."
+  "_musica: o roteiro não pede música; é só o nome do arquivo (mesmo dos ADs iguais); nenhuma música entra no vídeo.",
+  "Os manter curtos (35,7 a 98,5 s) protegem /s/, /f/ e pontas de palavra fracas medidas na energia (out/la-2012-ad04-bordas.py)."
  ],
  "_pendenciasUsuario": []
 }
