@@ -1,0 +1,42 @@
+{
+ "_roteiro": "Larissa: 20/12 AD 07 - Complexo B (Revita Beauty) (NÃO mostra o pote: B-roll do pote sem fundo no canto de cima à direita, como na ref e no EDITOR, sem tela dividida); sem legenda, sem headline, sem música; partes em AZUL (gancho e 4 nomes) na voz IA edge-tts Francisca (a da ref 1797688850702) misturada nas pausas gravadas; lista 1-4 à esquerda como na ref (B6 4, B9 3, B7 2, B12 1); seta do CTA até o fim",
+ "_copy": "4 vitaminas do complexo B que toda mulher que acorda cansada, mesmo dormindo 8 horas, precisa conhecer antes de comprar mais um café. Opa, vem comigo! Vitamina B6, nota 4. Auxilia no metabolismo e no funcionamento do sistema imune. Mas sozinha ela não dá conta, por isso essa nota. . Vitamina B9, nota 3. Auxilia na formação das células vermelhas do sangue e na síntese de aminoácidos. Vitamina B7, top 2. Auxilia no metabolismo energético e na manutenção da pele e do cabelo. Vitamina B12, top 1. Contribui pro metabolismo de energia, pra formação das células e pra redução do cansaço e da fadiga. Só que as vitaminas do complexo B funcionam melhor juntas, e comprar tudo isso separado, uma vitamina num pote, outra em outro, mais uma terceira, sai caro. Faz a conta. E você ainda vira um porta-comprimidos ambulante. Por isso eu peguei o Complexo B Revita Beauty aqui. Ele junta as 8 vitaminas do complexo B numa cápsula só, com B9 e B12 na forma ativa. É 1 cápsula por dia, depois da refeição principal. Tá saindo bem mais em conta do que comprar tudo separado. Pra não correr o risco de pegar um produto que não é o original, eu recomendo pegar por aqui. Você clica no link aqui embaixo e cai direto na página do produto, com a ficha completa. Clica e garante o seu antes que acabe.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "semLegenda": true,
+ "headline": null,
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "cortar": [],
+ "manter": [
+  [
+   0,
+   6.58
+  ],
+  [
+   13.67,
+   15.18
+  ],
+  [
+   24.52,
+   25.93
+  ],
+  [
+   33.95,
+   35.48
+  ],
+  [
+   43.19,
+   44.66
+  ]
+ ],
+ "fotos": [],
+ "produto": [],
+ "_avisos": [
+  "Gancho da IA (6,5 s) maior que a pausa gravada (6,0 s): a parte calada (0-5,9 s) foi esticada 1,1x no bruto.mov, no inverso do 1,1x do final, então no final a imagem toca em velocidade real, contínua, sem repetir. Tudo depois ficou 0.57 s mais tarde que em bruto-original.mov (original intacto).",
+  "Transcrição encaixada por alinhamento forçado (original em transcricao-orig.json); palavras da IA com _ia.",
+  "Lista 1-4 e pote sem fundo sobrepostos depois do render, sobre o final-base (out/la-2012-ad07-lista.py); a lista sai quando o pote entra, como na ref; remontar exige refazer a sobreposição.",
+  "_musica: o roteiro não pede música; é só o nome do arquivo (mesmo dos ADs iguais); nenhuma música entra no vídeo."
+ ],
+ "_pendenciasUsuario": []
+}
