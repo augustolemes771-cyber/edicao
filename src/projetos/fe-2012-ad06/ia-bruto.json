@@ -1,0 +1,36 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "ganho_db": [
+  -8.975000000000005,
+  -9.875000000000004,
+  -9.875000000000004,
+  -11.375000000000004
+ ],
+ "atraso_s": 0.7666666666666667,
+ "falas": [
+  {
+   "texto": "Quem tem bunda grande, pula esse vídeo. Esse aqui é pra magrinha reta, falsa magra, que treina, treina e o bumbum não aparece, e precisa conhecer 3 ativos antes de comprar mais um hipercalórico.",
+   "wav": "gancho-curto.wav",
+   "inicio": 0.06,
+   "fim": 8.609
+  },
+  {
+   "texto": "Gaba.",
+   "wav": "item0.mp3",
+   "inicio": 10.317,
+   "fim": 10.748
+  },
+  {
+   "texto": "L-Teanina.",
+   "wav": "item1.mp3",
+   "inicio": 20.767,
+   "fim": 21.563
+  },
+  {
+   "texto": "Creatina monohidratada.",
+   "wav": "item2.mp3",
+   "inicio": 27.817,
+   "fim": 29.346
+  }
+ ]
+}
