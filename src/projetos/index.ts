@@ -202,6 +202,9 @@ import {mitoCafe} from './mito-cafe/edit';
 import {mitoPerignon} from './mito-perignon/edit';
 import {mitoTouro} from './mito-touro/edit';
 import {mitoPreta} from './mito-preta/edit';
+import {mitoUvas} from './mito-uvas/edit';
+import {mitoHabito} from './mito-habito/edit';
+import {mitoModoaviao} from './mito-modoaviao/edit';
 
 import {li22121b} from './li-2212-1b/edit';
 import {li22122} from './li-2212-2/edit';
@@ -458,4 +461,7 @@ export const projetos: Record<string, Edit> = {
 	'mito-perignon': mitoPerignon,
 	'mito-touro': mitoTouro,
 	'mito-preta': mitoPreta,
+	'mito-uvas': mitoUvas,
+	'mito-habito': mitoHabito,
+	'mito-modoaviao': mitoModoaviao,
 };
