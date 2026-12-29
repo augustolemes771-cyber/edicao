@@ -69,6 +69,10 @@
  "_produtoSobreposto": {
   "de": 76.85,
   "ate": 86.0,
+  "intervalos": [
+   "76.85:86.0",
+   "104.538:fim"
+  ],
   "png": "public/projetos/li-1912-05/revita-complexo-b-pote.png",
   "x": 60,
   "y": 300,
