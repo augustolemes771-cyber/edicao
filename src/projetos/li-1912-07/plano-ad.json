@@ -5,9 +5,27 @@
   "F5/duplas: as duas pessoas já estão no mesmo quadro no bruto; não há recorte a fazer (regra 04/12).",
   "Transcrição = texto do que elas FALAM, tempos por alinhamento forçado MMS_FA (out/li-1912-07-alinhar.py); original em transcricao-orig.json.",
   "TOMADA ENGOLIDA 70-80 s do ads-literal = o Whisper pulou 'o Complexo B da Revita Beauty'; está gravado e entrou na transcrição, não é tomada repetida.",
-  "manter: /s/ de começo e fim de palavra ('sem', 'três', 'fracos', 'sete', 'juntas', 'meses', 'Significa') e o fim de 'momento' que o corte de pausa comia (medido em out/li-1912-07-cortes.py)."
+  "manter: /s/ de começo e fim de palavra ('sem', 'três', 'fracos', 'seis', 'juntas', 'meses', 'Significa') e o fim de 'momento' que o corte de pausa comia (medido em out/li-1912-07-cortes.py).",
+  "B6/B7: ela fala 'Vitamina B6' na resposta do cabelo/unha (/s/ final longo em 18,35-18,49 s) e 'Vitamina B7' na da imunidade ('tchi' + vogal em 27,7-27,94 s); a copy pede o contrário. Legenda segue a fala. Whisper em 2 passagens e alinhador concordam."
  ],
- "_pendenciasUsuario": [],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "copy-nao-gravada",
+   "pediu": "Eu acordo cansada mesmo dormindo 8 horas (1ª fala do gancho)",
+   "temos": "a gravação já começa em 'Mesmo dormindo oito horas': o 'Eu acordo cansada' ficou fora do arquivo original",
+   "fez": "montado como gravado, abrindo em 'Mesmo dormindo oito horas. Vitamina B12.'",
+   "pergunta": "O vídeo começa sem 'Eu acordo cansada'. [postar assim] [tirar o 1º par e abrir em 'Eu tô sem energia'] [pedir o começo de novo à criadora]",
+   "bloqueia": false
+  },
+  {
+   "tipo": "desvio-ref",
+   "pediu": "cabelo/unha -> Vitamina B7; imunidade -> Vitamina B6",
+   "temos": "ela trocou as duas: no cabelo fala 'Vitamina B6' e na imunidade fala 'Vitamina B7'",
+   "fez": "montado como gravado, legenda segue a fala",
+   "pergunta": "Ela trocou a B6 com a B7 nas respostas. [postar assim] [trocar as duas respostas de lugar na edição] [pedir regravação]",
+   "bloqueia": false
+  }
+ ],
  "_produtoFisico": true,
  "_musica": "Espresso - Sabrina Carpenter",
  "legenda": "meio",
