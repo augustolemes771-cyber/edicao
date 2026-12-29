@@ -9,7 +9,8 @@
   "Tempos da transcrição por alinhamento forçado MMS_FA (Whisper adiantado 0,2-3,0 s); original em transcricao-orig.json.",
   "REPETIÇÃO SUSPEITA 17,40-24,14 s = frases paralelas da copy ('o problema não é tomar' / 'mas o problema é o tipo'); nada cortado.",
   "semGrafia: a legenda segue a fala dela.",
-  "Produto sem fundo (pedido do EDITOR) entra por sobreposição depois do montar-ads (final-base -> final)."
+  "Produto sem fundo (pedido do EDITOR) entra por sobreposição depois do montar-ads (final-base -> final).",
+  "manter: pontos em que o corte de pausa comia fala ('do TikTok', 'dias', 'é uma', 'farsa', 'e', 'uma', 'direta', 'completo', 'casa') ou o ataque de 'sem', 'você', 'diferente', 'de', medidos pela energia do bruto."
  ],
  "legenda": "meio",
  "estiloLegenda": "vermelho",
@@ -18,7 +19,84 @@
  "semGrafia": true,
  "semRegravacao": true,
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   0.68,
+   0.85
+  ],
+  [
+   2.85,
+   3.3
+  ],
+  [
+   4.45,
+   5.08
+  ],
+  [
+   6.46,
+   6.95
+  ],
+  [
+   7.7,
+   8.05
+  ],
+  [
+   8.38,
+   8.5
+  ],
+  [
+   10.3,
+   10.55
+  ],
+  [
+   12.05,
+   12.2
+  ],
+  [
+   13.68,
+   14.4
+  ],
+  [
+   14.9,
+   15.14
+  ],
+  [
+   84.58,
+   84.72
+  ],
+  [
+   89.48,
+   89.7
+  ],
+  [
+   98.97,
+   99.12
+  ],
+  [
+   110.33,
+   110.45
+  ],
+  [
+   113.36,
+   113.6
+  ],
+  [
+   118.75,
+   118.82
+  ],
+  [
+   127.42,
+   127.55
+  ],
+  [
+   132.35,
+   132.52
+  ],
+  [
+   145.52,
+   145.65
+  ]
+ ],
  "mudosBruto": [],
  "sons": [],
  "fotos": [],
