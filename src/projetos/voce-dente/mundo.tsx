@@ -170,7 +170,7 @@ const mundo: Mundo = {
 	trajeto: TRAJ,
 	humor: [[0, 'assustada'], [T.volte, 'feliz'], [T.moer, 'tonta'], [T.seis, 'feliz'], [T.cai, 'assustada'], [T.lama, 'enjoada'], [T.mar, 'assustada'], [T.praia, 'aliviada'], [T.menina, 'assustada'], [T.listras, 'aliviada'], [T.cient, 'feliz'], [T.virada, 'assustada'], [T.voce, 'feliz']],
 	camera: [
-		[0, [0, 0.6, 12], [-0.6, -0.3, 0], 48, 'g'],
+		[0, [-0.6, 0.4, 14], [-1.5, -0.5, 0], 48, 'g'],
 		[T.volte, [1, 1.4, 14], [-0.8, -0.4, 0], 50, 'g'],
 		[T.volte + 2.4, [-2, 2, 22], [-2.5, 0.6, 0], 52, 'g'],
 		[T.boca + 2.5, [1, 1.6, 27], [-3.5, 1.2, 0], 52, 'g'],
@@ -187,7 +187,7 @@ const mundo: Mundo = {
 		[T.casa + 2.4, [0, 2.5, 18], [0.4, 0, -1], 52, 'g'],
 		[T.cient + 2, [2.5, 1.5, 13], [0.3, -0.2, 0], 50, 'g'],
 		[T.virada + 2.5, [-1.5, 0.8, 9], [0, 0, 0], 46, 'g'],
-		[T.fim, [0, 0.6, 12], [-0.6, -0.3, 0], 48, 'g'],
+		[T.fim, [-0.6, 0.6, 14], [-1.5, -0.2, 0], 48, 'g'],
 	],
 	pilulas: [
 		{texto: 'VOCÊ', de: 0.4, ate: T.volte, ponto: 'voce', cor: DENTE},

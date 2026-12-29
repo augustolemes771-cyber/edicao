@@ -80,16 +80,23 @@ const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => {
 			{Array.from({length: 18}).map((_, i) => (
 				<Caixa key={i} p={[-15 + i * 1.9, 0.02, -2.5]} t={[0.9, 0.03, 0.22]} c="#f4e9b0" />
 			))}
+			{/* fumaça debaixo das patas logo no começo */}
+			{s < T.ar
+				? Array.from({length: 14}).map((_, i) => {
+						const u = (rnd(i, 15) + q * 0.05) % 1;
+						return <Esf key={i} raio={0.12 + u * 0.22} c="#ffffff" op={0.6 * (1 - u)} brilho={0.6} p={[s * (2.5 / T.ar) + (rnd(i, 16) - 0.5) * 2.2, 0.1 + u * 0.9, 1.6 + rnd(i, 17)]} />;
+					})
+				: null}
 			{/* ondas de calor subindo */}
 			{Array.from({length: 36}).map((_, i) => {
 				const y = ((rnd(i, 6) * 2.6 + q * 0.035) % 2.6);
-				return <Esf key={i} raio={0.07} c="#ffd08a" op={ferve * (1 - y / 2.6) * 0.9} brilho={0.7} p={[-10 + rnd(i, 7) * 24 + Math.sin(q * 0.12 + i) * 0.15, y, -1.5 - rnd(i, 8) * 3]} />;
+				return <Esf key={i} raio={0.07} c="#ffd08a" op={Math.max(ferve, s < T.ar ? 1 : 0) * (1 - y / 2.6) * 0.9} brilho={0.7} p={[-10 + rnd(i, 7) * 24 + Math.sin(q * 0.12 + i) * 0.15, y, -1.5 - rnd(i, 8) * 3]} />;
 			})}
 			{/* calçada gramada com sombra */}
 			<Caixa p={[24, -0.3, -3]} t={[14, 0.62, 12]} c="#6cc04a" />
 			<Caixa p={[24, -4.5, -3.2]} t={[14, 7.8, 11.6]} c="#8a5a34" />
-			<Arvore p={[22, 0, -2.4]} e={2.3} />
-			<Arvore p={[26.5, 0, -3.5]} e={1.8} />
+			<Arvore p={[21, 0, -6]} e={2.3} />
+			<Arvore p={[27, 0, -6]} e={1.8} />
 			{/* rua */}
 			{[-12, -6, 2, 9, 16].map((cx, i) => (
 				<Casa key={cx} p={[cx, 0, -8]} larg={4.6} alt={3 + (i % 2)} parede={['#f2e3c6', '#bfe0ee', '#f7c7a8', '#d8e8bd', '#f2e3c6'][i]} />
@@ -106,7 +113,7 @@ const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => {
 			{s < T.voce ? <Tubo pts={[[Number((dono - 1.55).toFixed(2)), 2, -1.2], [Number((dono - 2.3).toFixed(2)), 1.1, 0], [Number((dono - 3.2).toFixed(2)), 1.15, 1.2]]} raio={0.06} c={VERM} /> : null}
 			{/* termômetros: ar e asfalto */}
 			{s > T.ar && s < T.virada ? <Termometro p={[0.8, 0, -2.6]} nivel={0.42} cor="#3fb0ff" /> : null}
-			{s > T.asfalto && s < T.virada ? <Termometro p={[9, 0, -2.6]} nivel={0.42 + ferve * 0.55} cor={VERM} /> : null}
+			{s > T.asfalto && s < T.virada ? <Termometro p={[3.2, 0, -2.6]} nivel={0.42 + ferve * 0.55} cor={VERM} /> : null}
 			{/* a mão do teste: costas da mão no chão */}
 			{s > T.teste && s < T.voce - 0.4 ? (
 				<group position={[15.2, 0.35 + (1 - mao) * 3.5, 2.2]}>
@@ -130,7 +137,7 @@ const mundo: Mundo = {
 	humor: [[0, 'assustada'], [T.ar, 'feliz'], [T.asfalto, 'assustada'], [T.pula, 'enjoada'], [T.coleira, 'tonta'], [T.virada, 'assustada'], [T.se + 1, 'aliviada'], [T.voce, 'feliz']],
 	estica: [[0, 0], [0.35, 0.35], [0.7, -0.15], [1.05, 0.3], [1.4, 0], [T.pula, 0], [T.pula + 0.3, 0.45], [T.pula + 0.6, -0.2], [T.pula + 0.9, 0.4], [T.pula + 1.2, 0], [T.fim, 0]],
 	camera: [
-		[0, [2.5, 0.2, 8], [0, -0.1, 0], 46, 'g'],
+		[0, [2.2, -0.1, 8], [0, -0.55, 0], 46, 'g'],
 		[T.ar, [-2, 1.5, 11], [0.5, 0.5, 0], 48, 'g'],
 		[T.asfalto + 1, [1.5, 1.2, 15], [1.6, -0.6, 0], 52, 'g'],
 		[T.pele + 1, [-1.5, 0.3, 10], [0.2, -0.8, 0], 48, 'g'],
@@ -139,12 +146,12 @@ const mundo: Mundo = {
 		[T.teste + 1.2, [0.5, 3.5, 13], [2.3, -0.2, 0], 50, 'g'],
 		[T.se + 0.8, [2, 2.5, 13], [2.2, -0.2, 0], 50, 'g'],
 		[T.voce + 0.3, [-2, 2, 12], [0.8, 0.5, 0], 50, 'g'],
-		[T.fim, [2.5, 0.2, 9], [0, -0.1, 0], 46, 'g'],
+		[T.fim, [2.2, -0.1, 8.6], [0, -0.4, 0], 46, 'g'],
 	],
 	pilulas: [
 		{texto: 'VOCÊ', de: 0.4, ate: T.ar, ponto: 'voce', cor: PELO},
 		{texto: 'AR: 25 °C', de: T.ar + 0.8, ate: T.asfalto, ponto: [0.8, 5, -2.6], cor: '#3fb0ff'},
-		{texto: 'ASFALTO: ATÉ 52 °C', de: T.asfalto + 1.2, ate: T.pele, ponto: [9, 5, -2.6], cor: VERM},
+		{texto: 'ASFALTO: ATÉ 52 °C', de: T.asfalto + 1.2, ate: T.pele, ponto: [3.2, 5, -2.6], cor: VERM},
 		{texto: 'QUEIMA EM 1 MINUTO', de: T.pele + 0.8, ate: T.pula, ponto: 'voce', cor: VERM},
 		{texto: 'LAMBER A PATA = ALERTA', de: T.pula + 0.5, ate: T.virada, ponto: 'voce', cor: AMAR},
 		{texto: 'TÊNIS PROTEGE', de: T.virada + 1, ate: T.teste, ponto: 'voce', cor: '#3f7fe0'},
