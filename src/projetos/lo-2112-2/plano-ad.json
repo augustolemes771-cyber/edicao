@@ -11,6 +11,7 @@
   "Tomadas falsas: 'É só dilu...' (137,97-138,62 s, engolida pelo Whisper) e 'e com pr... com pron...' (158,42-161,0 s) paradas e refeitas; fica a última.",
   "Palavras bipadas censuradas com @ na legenda (perig@so, diet@s).",
   "'toma, toma, toma' é da copy; 'o problema' 2x são frases diferentes da copy.",
+  "Portão: 'transcricao-editada' = só as 2 palavras bipadas (@), falsa conhecida; 'legenda-sincronia' 72,9-77,5 s = Whisper do final adiantado: /s/ de 'isso' medido em 92,14-92,24 s do bruto, onde a legenda está.",
   "Pote com rótulo invertido: a câmera frontal gravou espelhado; mantido como gravado."
  ],
  "semGrafia": true,
@@ -33,6 +34,10 @@
   [
    125.9,
    126.08
+  ],
+  [
+   167.5,
+   167.8
   ]
  ],
  "split": [],
@@ -53,13 +58,13 @@
    "de": 6.12,
    "arquivo": "public/projetos/lo-2112-2/piii.wav",
    "dur": 0.77,
-   "volume": 0.6
+   "volume": 0.21
   },
   {
    "de": 86.32,
    "arquivo": "public/projetos/lo-2112-2/piii.wav",
    "dur": 0.52,
-   "volume": 0.43
+   "volume": 0.11
   }
  ]
 }
