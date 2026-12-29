@@ -181,4 +181,18 @@ import {la2112Ad01} from './la-2112-ad01/edit';
 import {la2112Ad02} from './la-2112-ad02/edit';
 import {la2112Ad03} from './la-2112-ad03/edit';
 import {la2112Ad04} from './la-2112-ad04/edit';
+import {li191205} from './li-1912-05/edit';
+import {li191206} from './li-1912-06/edit';
+import {li191207} from './li-1912-07/edit';
+import {li201203} from './li-2012-03/edit';
+import {li201205} from './li-2012-05/edit';
+import {li201206} from './li-2012-06/edit';
+import {li201207} from './li-2012-07/edit';
+import {li20121} from './li-2012-1/edit';
+import {li20122} from './li-2012-2/edit';
+import {v2812Ad04} from './v2812-ad04/edit';
+import {v2812Ad05} from './v2812-ad05/edit';
+import {v2812Ad06} from './v2812-ad06/edit';
+import {v2812Ad06b} from './v2812-ad06b/edit';
+import {v2812Ad07} from './v2812-ad07/edit';
 import {mitoPiscina}
