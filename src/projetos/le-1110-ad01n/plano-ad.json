@@ -1,0 +1,51 @@
+{
+ "_roteiro": "Letícia: 11/10 AD 01 (ambiente 1, varanda) - Rejuvex Ultra, Life (seção [7] do rot/le.md; ref ssstik.io_@comprasdamariii_1790968659178). Não mostra o produto: B-roll do pote SEM FUNDO no canto de cima à esquerda, no tamanho e lugar da ref, sem tela dividida, sobreposto depois do montar-ads (out/le-1110-ad01n-sobrepor.py). Headline 'Tá com cara de velha?' em 1 linha, caixa branca e texto preto como o print e a ref (PNG), do início até 'investir'. Legenda vermelho padrão; seta do CTA até o fim; sem música.",
+ "_copy": "Tá com cara de velha porque quer, tá? Quem antes falava que skincare era caro demais, não dava para investir. E hoje em dia, se você tomar Rejuvex por 10 dias, essas são as 7 coisas que vão acontecer com seu rosto. Primeiro, a sua pele ela melhora, aquela firmeza volta. Segundo, esquece aquele popô caído e aquele braço murcho de vó. O Rejuvex tem colágeno hidrolisado, então te dá um suporte estrutural de novo. Terceiro, aquela pele ressecada, sem viço, esquece também. Porque o ácido hialurônico ele segura água na pele. Quarto, esquece aquele pescoço de peru, porque a sua pele do pescoço fica firme e o seu corpo todo regulado. Tudo que sua pele perdia com o tempo ela volta a reter. Quinto, esquece tudo que é pé de galinha e bigode chinês. Sabe aquelas ruguinhas assim ao redor dos olhos? Aquela linha de expressão do lado da boca? Então esquece. O retinol ele renova sua pele por baixo. Sexto, ele vai ajudar o seu cabelo. Gente, olha o tamanho do meu cabelo, olha isso! Suas unhas, elas voltam a crescer também, voltam a crescer mais forte porque a biotina trabalha em dobro. E último, mas não menos importante, o Rejuvex, ele tem resveratrol, que aumenta a proteção contra os radicais livres, que é um dos maiores responsáveis pelo envelhecimento das nossas células. Sim, eu sei, parece bom demais para ser verdade, né? Mas é isso que realmente o nosso queridinho Rejuvex tem a oferecer. Então, quer dizer que pele firme, hidratada, sem pé de galinha só dá para ter com um procedimento caro, preenchimento? Não, você vai conseguir isso com Rejuvex, assim como eu. Gente, dá uma olhada na minha pele! Ele é um segredinho de estética que ninguém te conta. Você já parou para pensar? Já ouviu falar nele? Se você é aquela pessoa que reparou que o seu pescoço tá ficando enrugado, seu bigode chinês marcando, o Rejuvex vai te ajudar e muito. Ou então vive por aí procurando cobrir a flacidez do braço, amiga, mete o Rejuvex para dentro, tá bom? Tá, e onde eu posso encontrar? Você pode ir em qualquer loja física ou até mesmo na internet procurar, só que, ó, vai gastar um rim assim como eu gastei. Então eu te recomendo aqui no TikTok Shopping da marca oficial Life Suplementos. Eu tô falando deles porque é onde eu compro todos os meus suplementos. E detalhe, tá com puta preço bom! Fora que é bem avaliado pelo pessoal que usou e usa, inclusive eu. Então é o seguinte, presta atenção, dá uma olhada nesse link aqui, ó. Tá com um preço especial só pra quem assistiu até aqui. É só clicar e conferir. Se ainda tiver aparecendo o botão laranja, é porque eles têm alguns em estoque. Então corre e cuide da sua pele.",
+ "_avisos": [
+  "'produto' e 'headline' vazios porque são PNG transparentes sobrepostos depois do montar-ads (_sobrepor / _headlinePng).",
+  "B-roll em 4 pontos: 1ª menção ('se você tomar Rejuvex'), os 2 pontos em que a ref mostra o pote ('ele tem resveratrol', 'você vai conseguir isso com o Rejuvex') e do CTA até o fim.",
+  "Transcrição alinhada pelo áudio (MMS_FA); original em transcricao-orig.json. Grafia: 'Por que que é' -> 'porque quer', 'vício' -> 'viço' e afins."
+ ],
+ "_pendenciasUsuario": [],
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "estiloLegenda": "vermelho",
+ "semRegravacao": true,
+ "cortar": [],
+ "manter": [],
+ "seta": 201.328,
+ "fotos": [],
+ "produto": [],
+ "split": [],
+ "headline": null,
+ "_headlinePng": {
+  "img": "public/projetos/le-1110-ad01n/headline.png",
+  "texto": "Tá com cara de velha?",
+  "de": 0,
+  "ate": 10.26
+ },
+ "_sobrepor": {
+  "img": "public/projetos/le-1110-ad01n/rejuvex-ultra-sem-fundo.png",
+  "x": 98,
+  "y": 150,
+  "largura": 234,
+  "intervalos": [
+   [
+    11.76,
+    17.441
+   ],
+   [
+    97.924,
+    104.224
+   ],
+   [
+    130.445,
+    134.365
+   ],
+   [
+    201.328,
+    "fim"
+   ]
+  ]
+ }
+}

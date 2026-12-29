@@ -1,0 +1,77 @@
+{
+ "_roteiro": "Lorena: 28/12 AD 03 - Mounjar Natural (NÃO mostra o produto: B-roll do frasco SEM FUNDO por cima dela, sem tela dividida, na 1ª menção e do 'eu super recomendo' até o fim, sobreposto depois do montar-ads); sem headline; sem legenda; piii em 'inchada' e 'pochetezinha', e nas mesmas palavras do fim; seta do CTA até o fim; sem música",
+ "_copy": "Se você pensa em usar isso aqui pra passar bem o Carnaval, mas só tá indo ao banheiro uma vez ou outra… Tá inchada aqui, aqui também. Aquela pochetezinha que não sai do lugar, por mais que você se cuide. Bom, escuta isso que eu vou te falar. Eu não sabia que o que faltava na minha rotina não era só fibra qualquer, era um suporte completo pro meu intestino e pro meu metabolismo junto. E em vez de ficar tentando encher o prato de salada, ou tomar um monte de coisa diferente, lançaram o MONJAR Natural, que reúne numa cápsula só o Psyllium, a Berberina, a Garcinia e o Feno-grego. O Psyllium é a fibra que absorve água e forma aquele gel no estômago, isso ajuda na saciedade e na regularidade do intestino. A Berberina e o Feno-grego ajudam a equilibrar o metabolismo, e a Garcinia dá aquela força a mais contra a vontade de beliscar. É sem glúten, sem lactose, sem corante artificial, e como é cápsula, não tem pó, não tem sabor ruim, não tem que misturar nada. Tomou, pronto. Isso facilita demais eu manter minha rotina todo dia. E não é só o intestino que agradece, viu. Sinto que a roupa não marca mais do mesmo jeito, me sinto muito mais leve, e isso vai direto na autoestima também. Porque não precisa ser só mais um ano do mesmo jeito. Então, se você tá com dificuldade de ter fibra na rotina e tá percebendo essa inchada, essa pochete que não sai, eu super recomendo o MONJAR Natural. Vou deixar o link pra você ver com seus próprios olhos. Olha o preço e vê se tem desconto extra também.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "semLegenda": true,
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "cortar": [],
+ "manter": [],
+ "mudosBruto": [
+  [
+   9.13,
+   9.8
+  ],
+  [
+   12.17,
+   12.86
+  ],
+  [
+   88.5,
+   89.22
+  ],
+  [
+   89.43,
+   89.87
+  ]
+ ],
+ "sons": [
+  {
+   "de": 9.13,
+   "arquivo": "public/projetos/lo-2812-3/piii.wav",
+   "dur": 0.67,
+   "volume": 0.185
+  },
+  {
+   "de": 12.17,
+   "arquivo": "public/projetos/lo-2812-3/piii.wav",
+   "dur": 0.69,
+   "volume": 0.185
+  },
+  {
+   "de": 88.5,
+   "arquivo": "public/projetos/lo-2812-3/piii.wav",
+   "dur": 0.72,
+   "volume": 0.185
+  },
+  {
+   "de": 89.43,
+   "arquivo": "public/projetos/lo-2812-3/piii.wav",
+   "dur": 0.44,
+   "volume": 0.185
+  }
+ ],
+ "fotos": [],
+ "produto": [],
+ "split": [],
+ "_avisos": [
+  "Transcrição encaixada por alinhamento forçado MMS_FA; original em transcricao-orig.json.",
+  "piii também em 'inchada' e 'pochete' da frase final ('essa inchada, essa pochete que não sai'): são as mesmas palavras que o roteiro manda censurar; mesma decisão já tomada pela sessão principal no v2812-ad03 (mesmo AD).",
+  "B-roll do frasco sem fundo sobreposto depois do montar-ads (out/lo-2812-3-sobrepor.py); remontar exige refazer a sobreposição.",
+  "ads-literal 36,6-41,1 e 75,7-83,5: lista de ativos seguida da explicação e 'do mesmo jeito' das duas frases da copy; não são regravação.",
+  "'Aproveita!' no fim é acréscimo dela, mantido: fecha o CTA.",
+  "_musica é só o nome do arquivo; o roteiro não pede música e não há música no vídeo (regra 13)."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "criadora na cozinha, de jaleco e com a mesa cheia como na ref",
+   "temos": "gravado dentro do carro, com blazer branco (não é jaleco) e sem mesa; a seringa aparece no começo",
+   "fez": "editado como gravado",
+   "pergunta": "Lorena 28.12 3 foi gravado no carro, sem jaleco e sem a mesa cheia: [postar assim] [pedir regravação]",
+   "bloqueia": false
+  }
+ ]
+}
