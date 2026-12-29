@@ -7,7 +7,32 @@
  "headline": null,
  "semRegravacao": true,
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   3.15,
+   3.35
+  ],
+  [
+   5.77,
+   6.05
+  ],
+  [
+   17.84,
+   18.0
+  ],
+  [
+   92.45,
+   92.7
+  ],
+  [
+   100.01,
+   100.2
+  ],
+  [
+   118.59,
+   118.85
+  ]
+ ],
  "produto": [],
  "fotos": [],
  "split": [],
@@ -16,7 +41,8 @@
   "Nenhuma tomada errada: 'Super Fibras da Soufit' repetido é anáfora da copy (semRegravacao).",
   "'aqui embaixo, em algum lugar aqui embaixo' (115,5-117,7 s) é fala emendada sem pausa: ficou como gravada, sem corte no meio da palavra.",
   "2 personagens: as duas mulheres estão no mesmo quadro gravado; não há lado separado para compor.",
-  "_musica: o roteiro não pede música; é só o nome do arquivo, nenhuma música entra no vídeo (regra 13)."
+  "_musica: o roteiro não pede música; é só o nome do arquivo, nenhuma música entra no vídeo (regra 13).",
+  "manter: protege o /s/ de 'Super', 'cem', 'Só' e 'significa', que o corte de pausa comia (medido acima de 4,5 kHz)."
  ],
  "_pendenciasUsuario": []
 }
