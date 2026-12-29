@@ -9,6 +9,10 @@
  "cortar": [],
  "manter": [
   [
+   1.66,
+   1.9
+  ],
+  [
    3.15,
    3.35
   ],
@@ -39,10 +43,11 @@
  "sons": [],
  "_avisos": [
   "Nenhuma tomada errada: 'Super Fibras da Soufit' repetido é anáfora da copy (semRegravacao).",
-  "'aqui embaixo, em algum lugar aqui embaixo' (115,5-117,7 s) é fala emendada sem pausa: ficou como gravada, sem corte no meio da palavra.",
+  "'aqui embaixo, ou em algum lugar aqui embaixo' (115,5-117,7 s) é fala emendada sem pausa: ficou como gravada, sem corte no meio da palavra.",
   "2 personagens: as duas mulheres estão no mesmo quadro gravado; não há lado separado para compor.",
   "_musica: o roteiro não pede música; é só o nome do arquivo, nenhuma música entra no vídeo (regra 13).",
-  "manter: protege o /s/ de 'Super', 'cem', 'Só' e 'significa', que o corte de pausa comia (medido acima de 4,5 kHz)."
+  "manter: protege o /s/ de 'Super', 'cem', 'Só' e 'significa', que o corte de pausa comia (medido acima de 4,5 kHz).",
+  "Ela fala 'Tipo psyllium, magnésio' sem os artigos 'o' (literal, whisper do final e alinhamento com confiança 0): os dois 'o' inventados pelo Whisper do bruto saíram da legenda."
  ],
  "_pendenciasUsuario": []
 }
