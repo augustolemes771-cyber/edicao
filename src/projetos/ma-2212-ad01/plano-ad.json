@@ -7,7 +7,8 @@
   "Tempos da transcrição por alinhamento forçado MMS_FA (Whisper adiantado 0,2-0,8 s, e até 2,9 s em 'Bom, muita gente'); original em transcricao-orig.json.",
   "As 4 REPETIÇÕES SUSPEITAS são frases da copy ditas uma vez: 'o problema não é tomar... mas o problema é o tipo', 'aquele corpo tenso... com aquele cansaço', 'uma forma só. E muitas vezes, uma forma', 'toma, toma, toma'; nada cortado.",
   "semGrafia: a legenda segue a fala dela.",
-  "Produto sem fundo (pedido do EDITOR) entra por sobreposição depois do montar-ads (final-base -> final)."
+  "Produto sem fundo (pedido do EDITOR) entra por sobreposição depois do montar-ads (final-base -> final).",
+  "manter curtos: fins de palavra fracos (direta, desliga, corpo, precisa, direito, tipo, sozinho, entrega) e ataques (Fica, que, E, caríssimo, bem) que o corte de pausas comeria, medidos por out/ma-2212-ad01-buracos.py."
  ],
  "_pendenciasUsuario": [],
  "legenda": "meio",
@@ -17,7 +18,68 @@
  "semGrafia": true,
  "semRegravacao": true,
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   7.0,
+   7.12
+  ],
+  [
+   20.6,
+   20.76
+  ],
+  [
+   21.72,
+   21.95
+  ],
+  [
+   50.9,
+   51.06
+  ],
+  [
+   60.5,
+   60.66
+  ],
+  [
+   67.3,
+   67.52
+  ],
+  [
+   70.62,
+   70.75
+  ],
+  [
+   72.17,
+   72.3
+  ],
+  [
+   73.3,
+   73.48
+  ],
+  [
+   77.2,
+   77.36
+  ],
+  [
+   78.8,
+   78.98
+  ],
+  [
+   99.68,
+   99.85
+  ],
+  [
+   126.4,
+   126.64
+  ],
+  [
+   132.01,
+   132.15
+  ],
+  [
+   134.25,
+   134.42
+  ]
+ ],
  "mudosBruto": [],
  "sons": [],
  "fotos": [],
