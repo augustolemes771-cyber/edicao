@@ -1,0 +1,36 @@
+{
+ "_roteiro": "Lorena: 28/12 AD 01 - Super Fibras Soufit (NÃO mostra o produto: B-roll do pote SEM FUNDO, pequeno, sem tela dividida, sobreposto depois do montar-ads em 'a Soufit lançou o Super Fibras ... cúrcuma' e de 'eu super recomendo o Super Fibras' até o fim); sem headline; sem legenda; piii em 'inchada'; seta do CTA até o fim; sem música",
+ "_copy": "Se você pensa em usar isso aqui pra passar bem o Carnaval, mas só tá indo ao banheiro uma vez ou outra... Tá inchada aqui, aqui também . \u000bBom, escuta isso que eu vou te falar.\u000bEu não sabia que o que faltava na minha rotina era fibra, e do tipo certo: o Psyllium. E em vez de ficar tentando encher o prato de salada, ou tomar um monte de coisa diferente, a Soufit lançou o Super Fibras, que junta Psyllium, inulina tudo num pote só, e ainda vem com magnésio, L-glutamina e cúrcuma.\u000b O Psyllium é uma fibra que absorve água e forma um gel no estômago. Isso ajuda na regularidade do intestino. E cada dose já tem 5,7g de fibras.\u000b É sem glúten, sem lactose, tem sabor gostoso e dissolve fácil: um dosador em 200ml de água, mexeu, tomou, pronto. Isso facilita demais eu manter minha rotina todo dia. \u000bEntão, se você tá com dificuldade de ter fibra na rotina e tá percebendo essas coisas também, eu super recomendo o Super Fibras Soufit. Vou deixar o link pra você ver com seus próprios olhos. Olha o preço e vê se tem desconto extra também.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "semLegenda": true,
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "cortar": [],
+ "manter": [],
+ "mudosBruto": [
+  [
+   9.37,
+   10.0
+  ]
+ ],
+ "sons": [
+  {
+   "de": 9.37,
+   "arquivo": "public/projetos/lo-2812-1/piii.wav",
+   "dur": 0.63,
+   "volume": 0.45
+  }
+ ],
+ "fotos": [],
+ "produto": [],
+ "split": [],
+ "_avisos": [
+  "Transcrição encaixada por alinhamento forçado MMS_FA (Whisper adiantava ~1 s); original em transcricao-orig.json.",
+  "Pote sobreposto depois do montar-ads (out/lo-2812-1-sobrepor.py): remontar exige refazer a sobreposição.",
+  "'Aproveita!' no fim é acréscimo dela (fora da copy), mantido: fecha o CTA.",
+  "_musica é só o nome do arquivo; o roteiro não pede música e não há música no vídeo (regra 13)."
+ ],
+ "_pendenciasUsuario": []
+}
