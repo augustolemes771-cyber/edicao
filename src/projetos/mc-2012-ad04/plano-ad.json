@@ -1,0 +1,55 @@
+{
+ "_roteiro": "Maria Clara: 20/12 AD 04 - Super Fibras Soufit (NÃO mostra o produto: B-roll do pote SEM FUNDO, pequeno, do lado esquerdo, para onde ela aponta, na 1ª menção e do CTA ao fim); sem legenda, sem headline, sem música; partes em AZUL (gancho e 4 nomes) na voz IA edge-tts Francisca (a dos ADs iguais, como a da ref 1797688850702); lista 1-4 à esquerda como na ref (Cúrcuma 4, Magnésio 3, Inulina 2, Psyllium 1); seta do CTA até o fim",
+ "_copy": "4 ingredientes que toda mulher que não consegue fazer o número 2 precisa conhecer antes de comprar mais um chá. Opa, vem comigo! Cúrcuma, nota 4. Ingrediente muito usado em rotinas de bem-estar e alimentação equilibrada. Mas sozinha ela não dá conta, por isso essa nota. Magnésio, nota 3. Mineral que contribui pro metabolismo de energia e pro funcionamento normal do corpo no dia a dia. Inulina, top 2. Fibra prebiótica de origem vegetal, que cuida da sua alimentação por dentro, e não só por fora. Psyllium, top 1. Fibra da casca da semente, uma das mais usadas em dietas ricas em fibras. Contribui pra aumentar a ingestão diária de forma prática. Só que comprar tudo isso separado, um psyllium num pote, uma inulina em outro, um magnésio em outro, uma cúrcuma em outro, sai caro. Faz a conta. E você ainda vira um porta-comprimidos ambulante. Por isso eu peguei o Super Fibras aqui, da Soufit. Ele junta 4 tipos de fibra e ainda vem com magnésio, L-glutamina e cúrcuma, tudo no mesmo dosador. São 5,7g de fibras, 100mg de magnésio e 1000mg de L-glutamina por dose. É sem lactose, sem glúten e tem sabor agradável. Você dilui 1 dosador em 200ml de água e pronto. Tá saindo bem mais em conta comprar por aqui do que em farmácia. Pra não correr o risco de pegar um produto que não é o original, eu recomendo pegar da loja oficial aqui.\u000b Você clica no link aqui abaixo e cai direto na página do produto, com a ficha completa. Clica e garante o seu antes que acabe.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "semLegenda": true,
+ "headline": null,
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "semRegravacao": true,
+ "cortar": [],
+ "manter": [
+  [
+   0,
+   4.82
+  ],
+  [
+   6.13,
+   6.87
+  ],
+  [
+   16.11,
+   16.97
+  ],
+  [
+   24.78,
+   25.6
+  ],
+  [
+   33.85,
+   34.52
+  ]
+ ],
+ "fotos": [],
+ "produto": [],
+ "seta": 106.4,
+ "_avisos": [
+  "GANCHO: ela não gravou clipe calado (fala \"Opa\" aos 0,33 s). Os 4,5 s de imagem para a voz IA são 2 trechos calados dela do próprio vídeo (original 112,77-113,50 e 85,03-85,50 s), só para a frente, sem repetir e sem vai e volta, em câmera lenta interpolada (cerca de 3,4x no final), retirados do lugar original. A pausa antes de \"Nota 4\" (0,4 s) também foi alongada (0,2 s viraram 0,53 s) para caber \"Cúrcuma\". Original intacto em bruto-original.mov.",
+  "Selo BIGVU coberto por retângulo preto no bruto.mov (equivale a x=925 y=1785 155x135 em 1080x1920), vídeo inteiro.",
+  "Transcrição encaixada por alinhamento forçado MMS_FA + energia (original em transcricao-orig.json); palavras da IA com _ia.",
+  "semRegravacao: as repetições acusadas são frases paralelas da copy (\"em outro\", \"de fibras\", \"miligramas de\", \"É só você clicar aqui\"); nenhuma tomada errada gravada.",
+  "Lista 1-4 e pote sem fundo sobrepostos depois do render, sobre o final-base (out/mc-2012-ad04-lista.py); a lista sai quando o pote entra, como na ref; remontar exige refazer a sobreposição.",
+  "_musica: o roteiro não pede música; é só o nome do arquivo (o mesmo dos ADs iguais); nenhuma música entra no vídeo."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "pausa-som",
+   "pediu": "gancho na voz IA com a criadora calada, olhando para a câmera, como na ref",
+   "temos": "a Maria Clara não gravou o trecho calado: ela já começa falando \"Opa\" aos 0,3 s",
+   "fez": "2 trechos calados dela do próprio vídeo, em câmera lenta suave (cerca de 3,4x), sem repetir e sem vai e volta, por 4,1 s",
+   "pergunta": "Serve assim ou prefere pedir para a Maria Clara gravar 5 s calada? [manter] [pedir regravação]",
+   "bloqueia": false
+  }
+ ]
+}
