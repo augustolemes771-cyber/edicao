@@ -1,0 +1,50 @@
+{
+ "_roteiro": "Lorena: 29/12 AD 05 - Mounjarin Psyllium (não mostra o produto, só comprimidos soltos: B-roll do produto em TELA DIVIDIDA em 'encontrei nesse suplemento aqui' e no CTA do link até o fim); 2 personagens lado a lado como a ref ssstik.io_1795281074632: 1 arquivo com os 2 lados -> duplas-lado (entrada/lote3012lo/lo-2912-5-duplas.json, escala 1.0, sem espelho, mascaraR); comprimido no copo em cada resposta; corpo = parte 2 (lo-2912-5b); seta do CTA até o fim; sem headline; sem música",
+ "_copy": "Eu faço um esforço enorme pra ir ao banheiro e mesmo assim sai pouco. Mounjarin Psyllium. Meu intestino é uma loteria: um dia tá preso, no outro tá solto. Mounjarin Psyllium. Eu como um pouquinho de doce e daqui a pouco bate sono. Mounjarin Psyllium. Eu não consigo chegar no horário da próxima refeição sem atacar a geladeira. Mounjarin Psyllium. O problema é que, pra conseguir os ativos que o psyllium possui eu ia ter que comer uma montanha de verdura, fruta e grão todo santo dia. E foi justamente por isso que eu pesquisei e descobri que existe um suplemento feito com Psyllium natural. Mas antes de comprar o seu Psyllium, você precisa verificar se a composição traz o Psyllium de verdade. E tudo isso aqui eu encontrei nesse suplemento aqui. O Mounjarin Psyllium. Olha só, ele é feito com Psyllium, um ingrediente de origem vegetal, em cápsulas, o que deixa tudo bem mais prático do que ficar misturando pó em copo. Só não cometa o erro que eu cometi. Eu comprei ele e paguei o preço cheio e ele acabou de entrar em promoção. Mas é uma oferta relâmpago e pode acabar a qualquer momento. Então se o link ainda estiver aparecendo em algum lugar aqui embaixo pra você, significa que ainda restam algumas unidades em estoque. Mas elas não duram muito.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "semRegravacao": true,
+ "cortar": [],
+ "manter": [
+  [
+   0,
+   26.65
+  ],
+  [
+   27.3,
+   27.65
+  ]
+ ],
+ "split": [],
+ "fotos": [],
+ "fundo": [],
+ "sons": [],
+ "produto": [
+  {
+   "de": 54.44,
+   "ate": 59.3,
+   "img": "public/projetos/lo-2912-5/mounjarin-psyllium.webp",
+   "modo": "topo"
+  },
+  {
+   "de": 83.6,
+   "ate": 999,
+   "img": "public/projetos/lo-2912-5/mounjarin-psyllium.webp",
+   "modo": "topo"
+  }
+ ],
+ "seta": 83.64,
+ "_avisos": [
+  "bruto.mov = gancho em duplas (parte 1, 0-27,65 s) + corpo inteiro da parte 2; originais: bruto-original.mov/orig-a.mov e lo-2912-5b/bruto.mov.",
+  "A parte 1 gravou o começo do corpo e travou em 'existe um suple... Tá travando' (106,7-124 s do original): tomada interrompida, não usada; a parte 2 recomeça em 'O problema é que'.",
+  "Ela gravou 'Mounjarin Psyllium' 5 vezes para 4 perguntas; a 5a (92,6-94,4 s do original) sobrou. Ordem das respostas trocada (2a, 4a, 1a, 3a) para a espera de quem responde caber sem câmera lenta acima de 1,85x.",
+  "semRegravacao: 'Mounjarin Psyllium' é a resposta repetida 4x de propósito na copy.",
+  "Gancho +7 dB: a parte 1 foi gravada mais longe e mais baixa que a parte 2.",
+  "Transcrição encaixada por alinhamento forçado MMS_FA; tempos do Whisper em transcricao-orig.json.",
+  "_musica é só o nome do arquivo; não há música no vídeo (regra 13)."
+ ],
+ "_pendenciasUsuario": []
+}
