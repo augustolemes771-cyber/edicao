@@ -46,7 +46,8 @@
   "Tomadas tiradas na montagem (tempos no original): 0-5,3 s recado 'Vou começar do final, gente'; 47,5-49,3 s 'O problema é que pra conseguir' recomeçada em 51,82; 185,3-190,3 s 'Eu não consigo me concentrar... Vai fazer de novo' recomeçada em 196,96; o resto é cenário vazio.",
   "'Vitamina ...' repetido é anáfora da copy; 'Complexo B' nas duas frases seguidas (68-74 s) também é da copy.",
   "Transcrição = fala gravada, tempos por alinhamento forçado MMS_FA; Whisper em transcricao-orig.json.",
-  "_musica é só o nome do arquivo; o roteiro não pede música e não há música no vídeo (regra 13)."
+  "_musica é só o nome do arquivo; o roteiro não pede música e não há música no vídeo (regra 13).",
+  "Correção do verificador: a paciente começava a falar antes de entrar no quadro (blocos 0-1,47 s e 5,40-7,53 s do bruto novo). Só a imagem foi trocada (out/lo-2812-7-alternar2.py): começa 0,63 s / 0,93 s à frente no mesmo take, já em quadro, em câmera lenta interpolada (1,76x / 1,78x) até coincidir de novo com o som; áudio idêntico (MD5)."
  ],
  "_pendenciasUsuario": [],
  "rostoY": 943,
