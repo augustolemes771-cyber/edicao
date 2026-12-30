@@ -11,11 +11,7 @@
  "manter": [
   [
    0,
-   26.65
-  ],
-  [
-   27.28,
-   27.6
+   26.6
   ]
  ],
  "split": [],
@@ -24,25 +20,25 @@
  "sons": [],
  "produto": [
   {
-   "de": 54.44,
-   "ate": 59.3,
+   "de": 53.41,
+   "ate": 58.27,
    "img": "public/projetos/lo-2912-5/mounjarin-psyllium.webp",
    "modo": "topo"
   },
   {
-   "de": 83.6,
+   "de": 82.57,
    "ate": 999,
    "img": "public/projetos/lo-2912-5/mounjarin-psyllium.webp",
    "modo": "topo"
   }
  ],
- "seta": 83.64,
+ "seta": 82.61,
  "rostoY": 1008,
  "olhosY": 951,
  "_avisos": [
-  "bruto.mov = gancho em duplas (parte 1, 0-27,65 s) + corpo inteiro da parte 2; originais: bruto-original.mov/orig-a.mov e lo-2912-5b/bruto.mov.",
+  "bruto.mov = gancho em duplas (parte 1, 0-26,62 s) + corpo inteiro da parte 2; originais: bruto-original.mov/orig-a.mov e lo-2912-5b/bruto.mov.",
   "A parte 1 gravou o começo do corpo e travou em 'existe um suple... Tá travando' (106,7-124 s do original): tomada interrompida, não usada; a parte 2 recomeça em 'O problema é que'.",
-  "Ela gravou 'Mounjarin Psyllium' 5 vezes para 4 perguntas; a 5a (92,6-94,4 s do original) sobrou. Ordem das respostas trocada (2a, 4a, 1a, 3a) para a espera de quem responde caber sem câmera lenta acima de 1,85x.",
+  "Ela gravou 5 respostas para 4 perguntas; a 3a (77,3-79,9 s) não serve: o celular parou a imagem de 77,48 a 79,88 s. Usadas na ordem 4a, 1a, 5a, 2a para a espera de quem responde caber (câmera lenta interpolada até 1,86x).",
   "semRegravacao: 'Mounjarin Psyllium' é a resposta repetida 4x de propósito na copy.",
   "Gancho +7 dB: a parte 1 foi gravada mais longe e mais baixa que a parte 2.",
   "Transcrição encaixada por alinhamento forçado MMS_FA; tempos do Whisper em transcricao-orig.json.",
