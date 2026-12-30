@@ -1,0 +1,53 @@
+{
+ "_roteiro": "Maria Clara: 20/12 AD 05 - Magnésio 5 em 1 (Soufit) (NÃO mostra o produto: B-roll do pote SEM FUNDO no canto de cima à DIREITA, como na ref e do lado da mão dela, sem tela dividida); sem legenda, sem headline, sem música; partes em AZUL (gancho e 4 nomes) na voz IA edge-tts Francisca (a da ref 1797688850702); lista 1-4 à esquerda como na ref (CITRATO 4, MALATO 3, TREONATO 2, GLICINATO 1, todos DE MAGNÉSIO); seta do CTA até o fim",
+ "_copy": "4 tipos de magnésio que toda mulher que vive tensa e não consegue relaxar à noite precisa conhecer antes de comprar mais um chá. Opa, vem comigo! Citrato de magnésio, nota 4. Forma muito usada em rotinas de bem-estar. Mas sozinha ela não dá conta, por isso essa nota. Malato de Magnésio, nota 3. Contribui pro relaxamento muscular e pro metabolismo de energia, ajudando o corpo a se recuperar do dia a dia. Treonato de Magnésio, top 2. Apoia o equilíbrio do sistema nervoso e a função neuromuscular, pra você desacelerar por dentro, e não só por fora. Glicinato de Magnésio, top 1. Uma das formas mais usadas em rotinas noturnas. Contribui pra redução do estresse e da tensão e pra melhoria da qualidade do sono. Só que comprar tudo isso separado, um magnésio num pote, outro magnésio em outro, mais um terceiro, sai caro. Faz a conta. E você ainda vira um porta-comprimidos ambulante. Por isso eu peguei o Magnésio 5 em 1 aqui, da Soufit. Ele junta 5 tipos de magnésio numa combinação que atua no equilíbrio do sistema nervoso e na recuperação muscular. Tá saindo bem mais em conta comprar por aqui do que em farmácia. Pra não correr o risco de pegar um produto que não é o original, eu recomendo pegar da loja oficial aqui. Você clica no link aqui abaixo e cai direto na página do produto, com a ficha completa. Clica e garante o seu antes que acabe.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "semLegenda": true,
+ "headline": null,
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "cortar": [],
+ "manter": [
+  [
+   0.0,
+   5.64
+  ],
+  [
+   6.65,
+   7.96
+  ],
+  [
+   14.81,
+   16.06
+  ],
+  [
+   24.5,
+   25.78
+  ],
+  [
+   35.59,
+   36.99
+  ]
+ ],
+ "fotos": [],
+ "produto": [],
+ "seta": 93.28,
+ "_avisos": [
+  "Ela não gravou clipe calado: fala 'Opa' em 0,4 s e as pausas antes de cada nota têm 0,6-1,0 s. bruto.mov = bruto-original.mov com 2 trechos calados DELA em câmera lenta interpolada, só para a frente, sem repetir, sem quadro parado e sem vai e volta: gancho = 96,97-97,80 s (5,1x) + 0-0,40 s (3,5x); antes de Citrato/Malato/Treonato/Glicinato a própria pausa dela levemente mais lenta (2,8x/1,5x/2x/2,9x em 0,3-0,5 s). Original intacto em bruto-original.mov; receita out/mc-2012-ad05-ia.py.",
+  "Transcrição encaixada por alinhamento forçado (original em transcricao-orig.json); palavras da IA com _ia.",
+  "Selo BIGVU coberto com retângulo preto no vídeo inteiro, já no bruto.mov (616,1190 104x90 em 720x1280 = 925,1785 155x135 no final).",
+  "Lista 1-4 e pote sem fundo sobrepostos depois do render, sobre o final-base (out/mc-2012-ad05-lista.py); a lista sai quando o pote entra, como na ref; remontar exige refazer a sobreposição.",
+  "_musica: o roteiro não pede música; é só o nome do arquivo (mesmo dos ADs iguais); nenhuma música entra no vídeo."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "pausa-som",
+   "pediu": "gancho e os 4 nomes na voz IA com a criadora calada",
+   "temos": "a Maria Clara não gravou clipe calado: fala 'Opa' em 0,4 s e deixou 0,6 a 1,0 s antes de cada nota",
+   "fez": "gancho sobre os 2 únicos trechos calados do vídeo em câmera lenta suave (sem repetir, sem vai e volta, sem quadro parado) e voz da IA mais rápida",
+   "pergunta": "Serve assim ou prefere pedir para a Maria Clara gravar 6 s calada olhando para a câmera e 1,5 s calada antes de cada nota? [manter] [pedir regravação]",
+   "bloqueia": false
+  }
+ ]
+}
