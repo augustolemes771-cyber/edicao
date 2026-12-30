@@ -1,0 +1,34 @@
+{
+ "_roteiro": "Lorena: 29/12 AD 01 - Magnésio Active 7 da Revita Beauty (NÃO mostra o produto: B-roll do pote SEM FUNDO por cima dela, sem tela dividida, na 1ª menção e do CTA até o fim, sobreposto depois do montar-ads); caixinha de pergunta 'Responder ao comentário' igual à captura do roteiro, no gancho, também sobreposta; legenda vermelho padrão (branca, borda preta, marcação vermelha = captura do roteiro); seta do CTA até o fim; sem música",
+ "_copy": "Compro magnésio na farmácia, pago 15 reais, bem baratinho, será que é a mesma coisa? Bom, muita gente toma magnésio e fala que depois não vê efeito nenhum, e eu vou te explicar o porquê de uma forma bem direta. O que eu vejo é que o problema não é tomar. A pessoa até vai na boa intenção, mas o problema é o tipo de magnésio que ela escolhe. O magnésio, a gente sabe, é essencial pro nosso corpo. Ele auxilia no funcionamento dos músculos, do sistema nervoso, na produção de energia e na saúde dos ossos e dos dentes. Por isso ele é tão procurado por quem vive naquele cansaço, aquela fadiga, aquele corpo pesado, que chega no fim do dia sem pique pra nada. Só que o erro começa na forma do magnésio. Muitas dessas versões mais baratas trazem só o óxido de magnésio. E essa é uma forma que o nosso corpo costuma absorver pouco. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. Magnésio não é tudo igual. Existe o dimalato, o bisglicinato, o citrato, o taurato, o treonato, e cada um é uma forma diferente de levar magnésio pro nosso corpo. E é por isso que não dá pra escolher só pelo preço, sem olhar o que tem dentro do pote. Mas agora vem a parte prática. Em vez de sair comprando tudo separado, que sai caríssimo, e virar um porta-comprimidos ambulante tomando várias cápsulas o dia todo, esse produto aqui, o Magnésio da Revita Beauty, me chamou muito a atenção. Esse aqui é um magnésio já completo. Ele tem o dimalato, o bisglicinato, o citrato, o taurato, o treonato, o quelato e o óxido.\u000b São 7 formas de magnésio numa fórmula só. Ou seja, você não precisa montar a fórmula sozinha. Já vem tudo junto, num pote só. Já deixei o link aqui abaixo. Se ele estiver aparecendo pra você, deu sorte, viu? É só apertar, garantir o seu e começar a cuidar de você.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "cortar": [],
+ "manter": [],
+ "mudosBruto": [],
+ "sons": [],
+ "fotos": [],
+ "produto": [],
+ "split": [],
+ "_avisos": [
+  "Transcrição encaixada por alinhamento forçado MMS_FA (Whisper adiantava ~1 s no vídeo inteiro); original em transcricao-orig.json.",
+  "Tomada única. ads-literal 16,43-20,72 ('o problema não é tomar ... mas o problema') são duas frases da copy, não regravação.",
+  "A ficha marca 'Revita Complexo B', mas ela fala 'o magnésio da Revita Beauty' (7 formas): produto = Magnésio Active 7 (regra 8), foto .painel/mcf/ref/magnesio-active7.jpg recortada sem fundo.",
+  "Caixinha e B-roll sem fundo entram depois do montar-ads (out/lo-2912-1-sobrepor.py); remontar exige refazer a sobreposição.",
+  "'tá bom? Aproveita!' no fim é acréscimo dela, mantido: fecha o CTA.",
+  "_musica é só o nome do arquivo; o roteiro não pede música e não há música no vídeo (regra 13)."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "rótulo com as 7 formas que a copy fala (dimalato, bisglicinato, citrato, taurato, treonato, quelato e óxido)",
+   "temos": "o rótulo da foto do Magnésio Active 7 traz Hidróxido no lugar de Treonato",
+   "fez": "editado com a fala da copy e a foto que temos",
+   "pergunta": "Lorena 29.12 1: a copy fala treonato e o rótulo do Magnésio Active 7 mostra hidróxido: [postar assim] [corrigir a copy e regravar]",
+   "bloqueia": false
+  }
+ ]
+}
