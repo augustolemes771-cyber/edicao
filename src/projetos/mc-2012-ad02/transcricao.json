@@ -212,13 +212,13 @@
  {
   "text": " com",
   "startMs": 10086,
-  "endMs": 10166,
+  "endMs": 10150,
   "timestampMs": null,
   "confidence": 0.999889
  },
  {
   "text": " o",
-  "startMs": 10166,
+  "startMs": 10150,
   "endMs": 10186,
   "timestampMs": null,
   "confidence": 0.999649
@@ -693,6 +693,14 @@
   "confidence": 0.999987
  },
  {
+  "text": " hum,",
+  "startMs": 36470,
+  "endMs": 36770,
+  "timestampMs": null,
+  "confidence": 0.975586,
+  "_inserida": true
+ },
+ {
   "text": " Principalmente",
   "startMs": 37523,
   "endMs": 38344,
@@ -1162,7 +1170,7 @@
   "confidence": 0.999798
  },
  {
-  "text": " seu",
+  "text": " seu,",
   "startMs": 63379,
   "endMs": 63619,
   "timestampMs": null,
@@ -1206,7 +1214,7 @@
  {
   "text": " a",
   "startMs": 65560,
-  "endMs": 65640,
+  "endMs": 65620,
   "timestampMs": null,
   "confidence": 0.999966
  },
