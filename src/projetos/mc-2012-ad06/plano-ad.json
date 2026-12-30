@@ -1,0 +1,59 @@
+{
+ "_roteiro": "Maria Clara: 20/12 AD 06 - Creatina 3 em 1 (Soufit) (NÃO mostra o pote: B-roll do pote sem fundo no canto de cima à direita, como na ref e no EDITOR, sem tela dividida); sem legenda, sem headline, sem música; partes em AZUL (gancho e 3 nomes) na voz IA edge-tts Francisca (a dos ADs iguais); lista 1-3 à esquerda como na ref 1797688850702 (GABA 3, TEANINA 2, CREATINA 1); seta do CTA até o fim; selo BIGVU coberto",
+ "_copy": "Quem tem bunda grande, pula esse vídeo. Esse aqui é pra magrinha reta, falsa magra, que treina, treina e o bumbum não aparece, e precisa conhecer 3 ativos antes de comprar mais um hipercalórico. Opa, vem comigo! Gaba, nota 3. Apoia o relaxamento neural depois do esforço, te preparando pro resto do dia. Mas sozinho ele não dá conta, por isso essa nota. L-Teanina, top 2. Aumenta o foco no treino, sem aquela aceleração do café. Você treina concentrada e relaxada. Creatina Monohidratada, top 1. Ela satura os estoques de energia rápida do músculo, deixando glúteo e braço mais cheios e a última série mais possível. É a dose-padrão validada pela ciência. Só que comprar tudo isso separado, uma creatina num pote, a teanina em outro, o GABA em um terceiro, sai caro. Faz a conta. E você ainda vira um porta-suplementos ambulante. Por isso eu peguei a Creatina 3 em 1 aqui, da Soufit. Ela junta 5g de creatina monohidratada, 200mg de L-teanina e 300mg de GABA numa dose só, no sabor Pink Lemonade. Sem cafeína e sem aquele gosto arenoso da creatina pura. É só colocar o scoop em 200ml de água e tomar. Tá saindo bem mais em conta comprar por aqui do que em loja de suplemento. Pra não correr o risco de pegar um produto que não é o original, eu recomendo pegar da loja oficial aqui. Você clica no link aqui abaixo e cai direto na página do produto, com a ficha completa. Clica e garante a sua antes que acabe.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "semLegenda": true,
+ "headline": null,
+ "estiloLegenda": "vermelho",
+ "legenda": "meio",
+ "semRegravacao": true,
+ "cortar": [],
+ "manter": [
+  [
+   0,
+   8.52
+  ],
+  [
+   9.59,
+   10.16
+  ],
+  [
+   20.7,
+   21.64
+  ],
+  [
+   29.84,
+   31.37
+  ]
+ ],
+ "fotos": [],
+ "produto": [],
+ "seta": 99.61,
+ "_avisos": [
+  "Ela NÃO deixou trecho calado para o gancho (fala 'Opa' em 0,9 s) nem pausa suficiente antes das notas. bruto.mov = bruto-original.mov (intacto) + 11 trechos calados DELA, deste mesmo vídeo, só para a frente, sem vai e volta, cada quadro usado uma vez no gancho, em câmera lenta interpolada (~2x no final), com corte seco; pausas antes das notas alongadas 1,3x/1,6x/2,1x (out/mc-2012-ad06-ia.py).",
+  "semRegravacao: a repetição apontada pelo ads-literal ('miligramas de L-teanina e 300 miligramas de') é da copy; nenhuma tomada cortada.",
+  "Transcrição encaixada por alinhamento forçado (original em transcricao-orig.json); palavras da IA com _ia.",
+  "Lista 1-3 e pote sem fundo sobrepostos depois do render, sobre o final-base (out/mc-2012-ad06-lista.py); a lista sai quando o pote entra, como na ref; remontar exige refazer a sobreposição.",
+  "Selo BIGVU coberto com retângulo preto já no bruto.mov (regra 17/12). Ronco de vento abaixo de 90 Hz filtrado só no áudio dela.",
+  "_musica: o roteiro não pede música; é só o nome do arquivo (mesmo dos ADs iguais); nenhuma música entra no vídeo."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "pausa-som",
+   "pediu": "gancho na voz da IA com a criadora calada (como na ref)",
+   "temos": "ela começou falando 'Opa' em 0,9 s, sem os segundos calados do gancho",
+   "fez": "gancho coberto com 11 trechos calados curtos dela, do próprio vídeo, em câmera lenta",
+   "pergunta": "O começo serve assim? [manter] [pedir à Maria Clara 8 s calada olhando para a câmera, no mesmo lugar e roupa]",
+   "bloqueia": false
+  },
+  {
+   "tipo": "desvio-ref",
+   "pediu": "voz na IA, mesma voz da ref",
+   "temos": "a voz exata da ref não está disponível",
+   "fez": "voz Francisca (a mesma dos ADs iguais já entregues), acelerada no gancho",
+   "pergunta": "A voz do gancho serve? [manter] [trocar]",
+   "bloqueia": false
+  }
+ ]
+}
