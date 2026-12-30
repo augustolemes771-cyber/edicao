@@ -343,11 +343,18 @@
   "confidence": 0.9864
  },
  {
-  "text": " aqui,",
+  "text": " é",
   "startMs": 18222,
-  "endMs": 18443,
+  "endMs": 18310,
   "timestampMs": null,
   "confidence": 0.910663
+ },
+ {
+  "text": " que",
+  "startMs": 18310,
+  "timestampMs": null,
+  "confidence": 0.8,
+  "endMs": 18440
  },
  {
   "text": " o",
@@ -2078,7 +2085,7 @@
   "confidence": 0.999981
  },
  {
-  "text": " gente,",
+  "text": " gente",
   "startMs": 109355,
   "endMs": 109655,
   "timestampMs": null,
