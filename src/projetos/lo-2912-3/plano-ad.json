@@ -38,7 +38,9 @@
   "'Aproveita!' no fim é acréscimo dela, mantido.",
   "Caixinha sobreposta por out/lo-2912-3-sobrepor.py; remontar exige refazer a sobreposição.",
   "_musica é só o nome do arquivo; não há música no vídeo (regra 13).",
-  "'vejo aqui, o problema' do Whisper corrigido para 'vejo é que o problema' (copy; leitura CTC 'a q u e' e Whisper do final)."
+  "'vejo aqui, o problema' do Whisper corrigido para 'vejo é que o problema' (copy; leitura CTC 'a q u e' e Whisper do final).",
+  "semGrafia: a grafia automática trocava a fala 'muita atenção' por 'muito a atenção' (copy); a legenda segue a fala. 'porta-comprimidos' foi unido no transcricao.json."
  ],
- "_pendenciasUsuario": []
+ "_pendenciasUsuario": [],
+ "semGrafia": true
 }
