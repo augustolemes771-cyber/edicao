@@ -12,58 +12,58 @@
  "manter": [
   [
    0,
-   5.47
+   5.21
   ],
   [
-   6.74,
-   7.91
+   6.38,
+   7.44
   ],
   [
-   16.67,
-   17.89
+   15.94,
+   16.99
   ],
   [
-   24.55,
-   25.87
+   23.33,
+   24.51
   ],
   [
-   32.38,
-   33.65
+   30.71,
+   31.88
   ],
   [
-   18.72,
-   18.97
+   17.77,
+   18.02
   ],
   [
-   26.52,
-   26.82
+   25.25,
+   25.5
   ],
   [
-   57.52,
-   57.77
+   57.03,
+   57.28
   ],
   [
-   58.92,
-   59.17
+   58.58,
+   58.83
   ]
  ],
  "fotos": [],
  "produto": [],
  "_avisos": [
-  "Ela NÃO deixou trecho calado para o gancho (fala 'Opa' em 0,54 s) nem pausa suficiente antes das notas. bruto.mov = bruto-original.mov (intacto) + trechos calados DELA do próprio vídeo, só para a frente, cada quadro usado uma vez e retirado do lugar de origem, ligados por fusão com movimento de 6 quadros (out/mc-2012-ad07-quadros.py). Sem vai e volta, sem quadro parado, sem câmera lenta: o gancho foi esticado 1,1x no inverso do 1,1x do final, então toca em velocidade real.",
+  "Ela NÃO deixou trecho calado para o gancho (fala 'Opa' em 0,54 s) nem pausa suficiente antes das notas. bruto.mov = bruto-original.mov (intacto) + trechos calados DELA do próprio vídeo, só para a frente, cada quadro usado uma vez e retirado do lugar de origem, em corte seco (out/mc-2012-ad07-quadros.py). Sem vai e volta, sem quadro repetido, sem quadro parado, sem câmera lenta, sem interpolação: o gancho foi esticado 1,1x no inverso do 1,1x do final, então toca em velocidade real.",
   "semRegravacao: as repetições apontadas pelo ads-literal são frases da copy ('uma vitamina em um pote, outra vitamina em outro'; 'complexo B'; 'uma cápsula'), não tomadas erradas; nenhuma tomada cortada.",
   "Transcrição encaixada por alinhamento forçado (original em transcricao-orig.json); palavras da IA com _ia.",
   "Lista 1-4 e pote sem fundo sobrepostos depois do render, sobre o final-base (out/mc-2012-ad07-lista.py); remontar exige refazer a sobreposição.",
+  "PORTÃO frase-repetida 'ele auxilia no metabolismo': alarme falso confirmado pelo verificador; são duas frases da copy (B6 e B7) em que ela acrescentou 'Ele'.",
   "Selo BIGVU coberto com retângulo preto já no bruto.mov.",
-  "_musica: o roteiro não pede música; é só o nome do arquivo (mesmo dos ADs iguais); nenhuma música entra no vídeo.",
-  "PORTÃO frase-repetida 'ele auxilia no metabolismo' (~8 s e ~23 s): alarme falso. São duas frases da copy (B6 'Auxilia no metabolismo e no funcionamento do sistema imune'; B7 'Auxilia no metabolismo energético e na manutenção...') em que ela acrescentou 'Ele'."
+  "_musica: o roteiro não pede música; é só o nome do arquivo (mesmo dos ADs iguais); nenhuma música entra no vídeo."
  ],
  "_pendenciasUsuario": [
   {
    "tipo": "pausa-som",
    "pediu": "gancho na voz da IA com a criadora calada (como na ref)",
    "temos": "ela começou falando 'Opa' em 0,54 s, sem os segundos calados para o gancho",
-   "fez": "gancho coberto com 10 trechos calados curtos dela, do próprio vídeo, ligados por fusão com movimento",
+   "fez": "gancho coberto com trechos calados curtos dela, do próprio vídeo, em corte seco (vários cortes em 4,7 s)",
    "pergunta": "O começo serve assim? [manter] [pedir à Maria Clara 7 s calada olhando para a câmera, no mesmo lugar e roupa]",
    "bloqueia": false
   },
