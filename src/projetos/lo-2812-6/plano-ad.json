@@ -1,0 +1,28 @@
+{
+ "_roteiro": "Lorena: 28/12 AD 05 - Magnésio 5 em 1 Soufit (MOSTRA o produto: pote Soufit na mão de 'nesse suplemento aqui, ó' até o fim -> sem B-roll); 2 personagens em TELA CHEIA alternada, um de cada vez, como o roteiro manda e a ref ssstik.io_1797510555097 mostra: paciente de roupa normal x especialista de blusa branca, remontados na ordem da copy por out/lo-2812-6-alternar.py; legenda vermelho padrão; seta do CTA até o fim; sem headline; sem música",
+ "_copy": "Eu deito e a minha cabeça não desliga. Quando durmo, acordo mais cansada ainda. Magnésio glicinato. Meu corpo tá sempre tenso, com o ombro e o pescoço duros que nem pedra. Magnésio malato. Eu vivo no limite, qualquer coisinha já me estressa. Magnésio treonato. Dá cãibra do nada, e meu olho vive tremendo. Magnésio taurato. O problema é que, pra conseguir todas essas formas de magnésio, você teria que comprar cada uma separada. Sai caríssimo, e você ia virar um porta-comprimidos ambulante, tomando cápsula o dia inteiro. E é justamente por isso que eu costumo explicar para as pessoas que existe suplemento com vários tipos de magnésio, tudo numa fórmula só. Mas antes de comprar o seu, você precisa verificar se a fórmula traz mais de uma forma de magnésio, de boa absorção, e não só o óxido, que o corpo aproveita pouco. \u000bElas aparecem como glicinato, malato, treonato e por aí vai. E veja se a dose vem em poucas cápsulas por dia. Isso é importante porque quanto mais simples a fórmula, mais fácil fica a sua rotina. E tudo isso você encontra nesse suplemento aqui. O Magnésio 5 em 1 da Soufit. Olha só, ele traz cinco tipos de magnésio juntos. É em cápsula, e você toma só 2 por dia, com água, o que deixa tudo bem mais prático do que ficar com um monte de pote na bancada. Só não cometa o erro que eu vejo muita gente cometer. \u000bComprar e pagar o preço cheio, porque ele acabou de entrar em promoção.\u000b Dá pra levar 1, 2 ou 3 potes, e quem leva mais de um já deixa a rotina garantida por meses. Mas é uma oferta relâmpago e pode acabar a qualquer momento. Então, se o link ainda estiver aparecendo aqui embaixo pra você, significa que ainda restam algumas unidades em estoque.\u000bMas elas não duram muito. Então corre.",
+ "_avisos": [
+  "Bruto novo (126,8 s) = trechos da gravação original na ordem da conversa, mapa em ordem-conversa.json; original intacto em bruto-original.mov. Ela gravou as 4 queixas seguidas e depois os 4 magnésios.",
+  "Conversão refeita no tempo real dos quadros: o bruto.mov do preparo deixava a imagem até 1,48 s adiantada da voz (o celular pulou quadros). Buraco de 0,5 s de imagem em 17,77-18,27 s do original preenchido por interpolação.",
+  "Falas gravadas longe do celular (paciente e os 4 magnésios) com +3,5 e +2 dB.",
+  "Transcrição = fala gravada, alinhada por MMS_FA; Whisper do bruto novo em transcricao-orig.json. 'forma de magnésio' (Whisper pôs 'fórmula').",
+  "'Magnésio ...' repetido é anáfora da copy; 'aproveita' no fim é acréscimo dela, mantido (fecha o CTA).",
+  "_musica: o roteiro não pede música; é só o nome do arquivo, nenhuma música entra no vídeo (regra 13)."
+ ],
+ "_pendenciasUsuario": [],
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "_formato": "tela-cheia-alternada",
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "semRegravacao": true,
+ "semGrafia": true,
+ "cortar": [],
+ "manter": [],
+ "mudosBruto": [],
+ "sons": [],
+ "fotos": [],
+ "produto": [],
+ "split": []
+}
