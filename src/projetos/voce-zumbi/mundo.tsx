@@ -119,7 +119,7 @@ const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => (
 			: null}
 		{/* o filme: gente fica de fora */}
 		{s > T.filme - 1 ? (
-			<group position={[-3.6, 0, -1]}>
+			<group position={[-1, 0, -1]}>
 				<Pessoa p={[0, -0.2, 0]} e={2.1} roupa="#3f7fe0" bracoD={s > T.real ? 2.4 : 0.2} />
 				{s > T.real ? <Toro p={[0, 3, 1.2]} raio={2.6} tubo={0.09} c="#3dd66a" brilho={0.9} /> : null}
 			</group>

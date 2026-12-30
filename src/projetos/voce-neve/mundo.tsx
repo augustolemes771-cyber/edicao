@@ -68,7 +68,9 @@ const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => {
 				const u = (rnd(i, 6) + s * (0.05 + rnd(i, 7) * 0.08)) % 1;
 				return <Esf key={i} raio={0.09} c="#ffffff" brilho={0.8} p={[-18 + rnd(i, 8) * 38 + Math.sin(s + i) * 0.4, 24 - u * 24, -5 + rnd(i, 9) * 7]} />;
 			})}
-			{enterro > 0.02 ? <Esf p={[0, 1.2 + enterro, -0.6]} raio={3 * enterro} escala={[1.4, 0.7, 0.3]} c="#f4fbff" /> : null}
+			{enterro > 0.02
+				? Array.from({length: 26}).map((_, i) => <Pedra key={i} raio={(0.45 + rnd(i, 11) * 0.7) * enterro} c="#f4fbff" brilho={0.3} p={[-4 + rnd(i, 12) * 8, 1.9 + rnd(i, 13) * 2.4 + (1 - enterro) * 5, -1.2 + rnd(i, 14) * 0.6]} />)
+				: null}
 			{/* o ar passando entre os grãos */}
 			{s > T.graos && s < T.bolha ? <Fluxo pts={[[-3, -3, 0], [1.4, -8, 0], [-1.4, -13, 0], [1.6, -19, 0]]} n={30} q={q} vel={0.006} raio={0.13} c={AMAR} espalha={1.6} /> : null}
 			{/* a linha onde as passagens fecham */}
@@ -107,7 +109,7 @@ const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => {
 			) : null}
 			{/* o ar: máximo em 800 mil anos x hoje */}
 			{s > T.virada ? (
-				<group position={[5, 0, -1]}>
+				<group position={[2.8, 0, -1]}>
 					<Caixa p={[0, (4.5 * suave(rampa(s, T.nunca, T.nunca + 1))) / 2, 0]} t={[1.5, 0.05 + 4.5 * suave(rampa(s, T.nunca, T.nunca + 1)), 1.2]} c="#58a8ff" brilho={0.4} />
 					<Caixa p={[2.3, (6.4 * suave(rampa(s, T.hoje, T.hoje + 1.4))) / 2, 0]} t={[1.5, 0.05 + 6.4 * suave(rampa(s, T.hoje, T.hoje + 1.4)), 1.2]} c="#ff5a4a" brilho={0.5} />
 					<Caixa p={[1.2, 4.5, 0.7]} t={[4.6, 0.09, 0.09]} c="#ffffff" brilho={1} />
@@ -148,8 +150,8 @@ const mundo: Mundo = {
 		[T.broca, [2, -15, 50], [0, -16, 0], 56],
 		[T.puxam + 1, [1, 1, 18], [0, 0.8, 0], 52, 'g'],
 		[T.amostra + 1, [-1, 1, 14], [0.4, 0.6, 0], 50, 'g'],
-		[T.nunca + 0.5, [3, 3, 23], [3.2, 0.6, 0], 52, 'g'],
-		[T.velho + 1.5, [0, 3, 27], [0, 0.4, 0], 54, 'g'],
+		[T.nunca + 0.5, [2, 3, 25], [2.2, 0.8, 0], 52, 'g'],
+		[T.velho + 1.5, [0, 3, 31], [0, 0.6, 0], 54, 'g'],
 		[T.fim, [1, 2, 13], [0, -0.4, 0], 52, 'g'],
 	],
 	pilulas: [
@@ -160,8 +162,8 @@ const mundo: Mundo = {
 		{texto: 'AR PRESO NA BOLHA', de: T.bolha + 1.2, ate: T.seculos, ponto: 'voce', cor: AMAR},
 		{texto: 'VOCÊ, AQUI EMBAIXO', de: T.la + 1.6, ate: T.broca, ponto: 'voce', cor: GELO},
 		{texto: 'CILINDRO DE GELO', de: T.puxam + 1.4, ate: T.virada, ponto: 'voce', cor: '#8b96a8'},
-		{texto: 'MÁX. 300', de: T.nunca + 0.9, ate: T.velho, ponto: [5, 5.4, 0], cor: '#58a8ff'},
-		{texto: 'HOJE +420', de: T.hoje + 1, ate: T.velho, ponto: [7.3, 7.6, 0], cor: '#ff5a4a'},
+		{texto: 'MÁX. 300', de: T.nunca + 0.9, ate: T.velho, ponto: [2.8, 5.4, 0], cor: '#58a8ff'},
+		{texto: 'HOJE +420', de: T.hoje + 1, ate: T.velho, ponto: [5.1, 7.6, 0], cor: '#ff5a4a'},
 		{texto: '1,2 MILHÃO DE ANOS', de: T.velho + 1.4, ate: T.qual, ponto: [-5.5, 6.4, 0], cor: '#2f669d'},
 	],
 	titulos: [

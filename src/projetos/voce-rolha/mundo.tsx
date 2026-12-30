@@ -17,7 +17,7 @@ const L = 9; // altura do gargalo
 
 const TRAJ: [number, V3][] = [
 	[0, [0.6, 9.8, 0]], [0.9, [7.8, 12.6, 0]], [1.7, [0, L, 0]], [T.arame + 0.3, [0, L, 0]], [T.voa, [0.4, L + 0.7, 0]], [T.voa + 1.2, [6, 12.4, 0]],
-	[T.rapido + 1.2, [8.4, 13.2, 0]], [T.medicos + 0.6, [8.4, 13.2, 0]], [T.virada, [3, 11, 0]], [T.gelada + 0.4, [0, L, 0]], [T.incl, [0, L, 0]],
+	[T.rapido + 1.2, [7.4, 13, 0]], [T.medicos + 0.6, [7.4, 13, 0]], [T.virada, [3, 11, 0]], [T.gelada + 0.4, [0, L, 0]], [T.incl, [0, L, 0]],
 	[T.incl + 1, [-6.36, 6.36, 0]], [T.quem, [-6.36, 6.36, 0]], [T.fim, [0.6, 9.8, 0]],
 ];
 const inclina = (s: number) => suave(rampa(s, T.incl, T.incl + 1)) * (1 - suave(rampa(s, T.quem, T.fim - 0.4))) * (Math.PI / 4);
@@ -33,9 +33,12 @@ const Voce: React.FC<{humor: Humor; q: number; s: number}> = ({humor, q, s}) => 
 
 const Olho: React.FC<{p: V3; fecha: number; e?: number}> = ({p, fecha, e = 1}) => (
 	<group position={p} scale={e}>
+		<Esf p={[2.2, -0.6, -2.6]} raio={5} c="#e8b48c" />
+		<Esf p={[2.8, 2.4, -3.2]} raio={4.8} c="#4a2f1d" />
+		<Toro p={[1.2, -3.6, 2]} raio={1} tubo={0.2} arco={Math.PI * 0.7} r={[0, 0, Math.PI * 0.15]} c="#8a3a2a" />
 		<Esf raio={2.6} c="#f7f3ee" brilho={0.15} />
-		<Esf p={[-2.2, 0, 1.1]} raio={1.15} escala={[0.45, 1, 1]} r={[0, -0.9, 0]} c="#3f8fe0" />
-		<Esf p={[-2.45, 0, 1.3]} raio={0.55} escala={[0.45, 1, 1]} r={[0, -0.9, 0]} c="#10131c" />
+		<Esf p={[-1.5, 0, 2.05]} raio={1.15} escala={[0.45, 1, 1]} r={[0, -0.95, 0]} c="#3f8fe0" />
+		<Esf p={[-1.75, 0, 2.4]} raio={0.55} escala={[0.45, 1, 1]} r={[0, -0.95, 0]} c="#10131c" />
 		<Esf p={[0, 2.5 - fecha * 1.5, 0.2]} raio={2.75} escala={[1.02, 0.28 + fecha * 0.55, 1.02]} c="#e8b48c" />
 		<Toro p={[0, 3.6, 0.6]} raio={2.1} tubo={0.22} arco={Math.PI * 0.55} r={[0, 0, Math.PI * 0.22]} c="#4a2f1d" />
 	</group>
