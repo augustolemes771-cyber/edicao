@@ -159,7 +159,7 @@ const mundo: Mundo = {
 		{texto: 'A MORDIDA DA MORTE', de: T.crava + 0.5, ate: T.haste, ponto: 'voce', cor: '#e5484d'},
 		{texto: 'A TRILHA', de: T.solta + 1.6, ate: T.virada, ponto: [1, 0.8, 0.5], cor: '#8a6a45'},
 		{texto: '10 MESES DEPOIS', de: T.dez, ate: T.sera, ponto: [11.5, 7.4, -1], cor: FUNGO},
-		{texto: 'AINDA SOLTA ESPORO? ?', de: T.sera + 0.2, ate: T.filme, ponto: [11.5, 7.4, -1], cor: '#8d857c'},
+		{texto: 'AINDA SOLTA ESPORO?', de: T.sera + 0.2, ate: T.filme, ponto: [11.5, 7.4, -1], cor: '#8d857c'},
 		{texto: 'ESPECIALISTA EM FORMIGA', de: T.real + 0.2, ate: T.qual, ponto: 'voce', cor: FUNGO},
 	],
 	titulos: [
