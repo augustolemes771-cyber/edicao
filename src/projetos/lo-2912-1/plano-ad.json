@@ -39,7 +39,8 @@
   "A ficha marca 'Revita Complexo B', mas ela fala 'o magnésio da Revita Beauty' (7 formas): produto = Magnésio Active 7 (regra 8), foto .painel/mcf/ref/magnesio-active7.jpg recortada sem fundo.",
   "Caixinha e B-roll sem fundo entram depois do montar-ads (out/lo-2912-1-sobrepor.py); remontar exige refazer a sobreposição.",
   "'tá bom? Aproveita!' no fim é acréscimo dela, mantido: fecha o CTA.",
-  "_musica é só o nome do arquivo; o roteiro não pede música e não há música no vídeo (regra 13)."
+  "_musica é só o nome do arquivo; o roteiro não pede música e não há música no vídeo (regra 13).",
+  "Reprova 'congelado' 42,13-42,83 s: a imagem parou na gravação da criadora (bruto-original.mov sem quadros novos entre 52,31 e 53,31 s, e entre 52,04 e 52,31 s), durante a fala 'de magnésio, e'; o som continua. Mantido como gravado."
  ],
  "_pendenciasUsuario": [
   {
@@ -48,6 +49,14 @@
    "temos": "o rótulo da foto do Magnésio Active 7 traz Hidróxido no lugar de Treonato",
    "fez": "editado com a fala da copy e a foto que temos",
    "pergunta": "Lorena 29.12 1: a copy fala treonato e o rótulo do Magnésio Active 7 mostra hidróxido: [postar assim] [corrigir a copy e regravar]",
+   "bloqueia": false
+  },
+  {
+   "tipo": "desvio-ref",
+   "pediu": "imagem contínua",
+   "temos": "o celular travou a imagem por ~1 s na gravação (em 'óxido de magnésio, e'); o som está inteiro",
+   "fez": "mantido como gravado, sem cobrir com foto que o roteiro não pede",
+   "pergunta": "Lorena 29.12 1: a imagem trava ~1 s aos 42 s por defeito da gravação: [postar assim] [pedir regravação da frase]",
    "bloqueia": false
   }
  ]
