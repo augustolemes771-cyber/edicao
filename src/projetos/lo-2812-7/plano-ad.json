@@ -1,0 +1,52 @@
+{
+ "_roteiro": "Lorena: 28/12 AD 06 - Complexo B Always Fit (NÃO mostra o produto: B-roll do pote em tela dividida, como o roteiro pede, na 1ª menção e do 'Então, se o link' até o fim); 2 personagens em TELA CHEIA alternada, um de cada vez, como o roteiro manda e a ref ssstik.io_1797510555097 mostra (paciente de regata azul x especialista de blazer branco), montados na ordem da copy por out/lo-2812-7-alternar.py; legenda vermelho padrão; seta do CTA até o fim; sem headline; sem música",
+ "_copy": "Eu como banana todo dia e mesmo assim tenho câimbra. Vitamina B6. Eu tô tão esquecida que nem lembro o que almocei ontem. Vitamina B9. Eu não consigo me concentrar nem pra ler uma única linha de um livro. Vitamina B12. Eu sinto aquele formigamento nos pés e nas mãos. Vitamina B1. O problema é que, pra conseguir todas essas vitaminas, você teria que comprar cada uma separada. Sai caríssimo, e você ia virar um porta-comprimidos ambulante, tomando cápsula o dia inteiro. E é justamente por isso que eu costumo explicar para as pessoas que existe suplemento com o Complexo B completo, tudo numa cápsula só. Mas antes de comprar o seu, você precisa verificar se a fórmula traz a B12 e a B9 na forma ativa, que é a forma que o corpo consegue reconhecer e absorver.\u000b Elas aparecem como metilcobalamina e metilfolato. Isso é importante porque quanto mais simples a fórmula, mais fácil fica a sua rotina. E tudo isso você encontra nesse suplemento aqui. O Complexo B da Always Fit. Olha só, ele traz as 8 vitaminas do complexo B juntas. É em cápsula, e você toma só 1 por dia depois da refeição principal, o que deixa tudo bem mais prático do que ficar com um monte de pote na bancada. E um pote só já dura 2 meses. Só não cometa o erro que eu vejo muita gente cometer. Comprar e pagar o preço cheio, porque ele acabou de entrar em promoção. \u000bDá pra levar 1, 2 ou 3 potes, e quem leva mais de um já deixa a rotina garantida por meses. Mas é uma oferta relâmpago e pode acabar a qualquer momento. Então, se o link ainda estiver aparecendo aqui embaixo pra você, deu sorte, viu? Significa que ainda restam algumas unidades em estoque. \u000bMas o estoque voa todo dia. Então clica e garante o seu.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "_formato": "tela-cheia-alternada",
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "semRegravacao": true,
+ "cortar": [],
+ "manter": [
+  [
+   4.95,
+   5.28
+  ],
+  [
+   16.7,
+   16.95
+  ],
+  [
+   20.15,
+   20.4
+  ]
+ ],
+ "mudosBruto": [],
+ "sons": [],
+ "fotos": [],
+ "split": [],
+ "produto": [
+  {
+   "de": 65.84,
+   "ate": 74.9,
+   "img": ".painel/mcf/ref/complexo-b-alwaysfit.jpg",
+   "modo": "topo"
+  },
+  {
+   "de": 108.2,
+   "ate": 999,
+   "img": ".painel/mcf/ref/complexo-b-alwaysfit.jpg",
+   "modo": "topo"
+  }
+ ],
+ "_avisos": [
+  "Ela gravou primeiro as vitaminas e o corpo e no fim as 4 queixas da paciente: bruto novo (123,97 s) remontado na ordem da conversa, mapa em ordem-conversa.json; gravação original em public/projetos/lo-2812-7/bruto-original.mov.",
+  "Tomadas tiradas na montagem (tempos no original): 0-5,3 s recado 'Vou começar do final, gente'; 47,5-49,3 s 'O problema é que pra conseguir' recomeçada em 51,82; 185,3-190,3 s 'Eu não consigo me concentrar... Vai fazer de novo' recomeçada em 196,96; o resto é cenário vazio.",
+  "'Vitamina ...' repetido é anáfora da copy; 'Complexo B' nas duas frases seguidas (68-74 s) também é da copy.",
+  "Transcrição = fala gravada, tempos por alinhamento forçado MMS_FA; Whisper em transcricao-orig.json.",
+  "_musica é só o nome do arquivo; o roteiro não pede música e não há música no vídeo (regra 13)."
+ ],
+ "_pendenciasUsuario": []
+}
