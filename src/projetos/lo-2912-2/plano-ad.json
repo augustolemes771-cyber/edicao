@@ -1,5 +1,5 @@
 {
- "_roteiro": "Lorena: 29/12 AD 02 - Magnésio 5 em 1 - Soufit (seção [390]); mostra o pote de ~97 s até o fim do bruto: sem B-roll; caixinha branca 'Responder ao comentário' com a pergunta (captura 154959 + ref ssstik 1798481611848, some a ~9 s como na ref); legenda branca, borda preta, marcação vermelha; seta do CTA até o fim; sem música",
+ "_roteiro": "Lorena: 29/12 AD 02 - Magnésio 5 em 1 - Soufit (seção [390]); MOSTRA o pote na mão de ~97 s do bruto ao fim: sem B-roll; caixinha 'Responder ao comentário' com a pergunta no gancho, como na captura e na ref, sobreposta depois do montar-ads; legenda branca, borda preta, marcação vermelha; seta do CTA até o fim; sem música",
  "_copy": "Compro magnésio na farmácia, pago 15 reais, bem baratinho, será que é a mesma coisa? Bom, muita gente toma magnésio e fala que depois não sente diferença nenhuma, e eu vou te explicar o porquê de uma forma bem direta. O que eu vejo é que o problema não é tomar. A pessoa até vai na boa intenção, mas o problema é o tipo de magnésio que ela escolhe. O magnésio, a gente sabe, é essencial pro nosso corpo. Ele contribui pro funcionamento dos músculos, do sistema nervoso, e apoia o relaxamento e o equilíbrio do corpo. Por isso ele é tão procurado por quem vive naquele estresse, aquela tensão no corpo, o ombro duro, a cabeça que não desliga, e que na hora de dormir fica rolando na cama sem conseguir relaxar. Só que o erro começa na forma do magnésio. Muitas dessas versões mais baratas trazem só o óxido de magnésio. E essa é uma forma que o nosso corpo costuma absorver pouco. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. Magnésio não é tudo igual. Existe o dimalato, o bisglicinato, o citrato, o taurato, o treonato, e cada um é uma forma diferente de levar magnésio pro nosso corpo. E é por isso que não dá pra escolher só pelo preço, sem olhar o que tem dentro do pote. Mas agora vem a parte prática. Em vez de sair comprando tudo separado, que sai caríssimo, e virar um porta-comprimidos ambulante tomando várias cápsulas o dia todo, esse produto aqui, o Magnésio 5 em 1 da Soufit, me chamou muito a atenção. Esse aqui é um magnésio já combinado. São 5 formas de magnésio numa fórmula só, pensada pra apoiar o relaxamento muscular, ajudar na redução do estresse e da tensão, contribuir pra qualidade do sono e apoiar a função neuromuscular. Ou seja, você não precisa montar a fórmula sozinha. Já vem tudo junto, num pote só. Já deixei o link aqui abaixo.\u000bSe ele estiver aparecendo pra você, deu sorte, viu?\u000bÉ só apertar, garantir o seu e começar a cuidar de você.",
  "_produtoFisico": true,
  "_musica": "Espresso - Sabrina Carpenter",
@@ -14,22 +14,15 @@
  ],
  "manter": [],
  "sons": [],
- "fotos": [
-  {
-   "img": "public/projetos/lo-2912-2/caixinha.png",
-   "de": 0,
-   "ate": 13.7,
-   "modo": "canto",
-   "box": [
-    40,
-    60,
-    500,
-    380
-   ]
-  }
- ],
+ "fotos": [],
  "produto": [],
  "split": [],
- "_avisos": [],
+ "_avisos": [
+  "Caixinha sobreposta depois do montar-ads (out/lo-2912-2-sobrepor.py, final-base -> final); remontar exige refazer a sobreposição.",
+  "Tomada errada cortada em 94,80-96,58 s: ela diz 'esse produto aqui, ó', vira para pegar o pote e repete 'esse produto aqui, ó'; fica a última.",
+  "Transcrição por alinhamento forçado MMS_FA (Whisper adiantava até 2 s); original em transcricao-orig.json. Correções de grafia pelo áudio: 'cara e sim' = 'caríssimo', 'chama' = 'chamou', 'potinho' = 'pote', '5A1' = '5 em 1'.",
+  "'o problema não é tomar... mas olha, o problema é o tipo' é frase da copy, não regravação.",
+  "_musica é só o nome do arquivo; não há música no vídeo (regra 13)."
+ ],
  "_pendenciasUsuario": []
 }
