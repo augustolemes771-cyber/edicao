@@ -2,39 +2,39 @@
  "voz": "pt-BR-FranciscaNeural",
  "runs": [
   [
-   129,
+   126,
    8,
-   44
+   50
   ],
   [
-   193,
+   190,
    65,
-   209
+   215
   ],
   [
-   402,
+   405,
    287,
-   32
+   39
   ],
   [
-   468,
-   344,
-   440
+   462,
+   335,
+   449
   ],
   [
-   940,
-   811,
-   245
+   931,
+   801,
+   662
   ],
   [
-   1185,
-   1064,
-   309
+   1593,
+   1471,
+   22
   ],
   [
-   1494,
-   1380,
-   1868
+   1615,
+   1499,
+   1749
   ]
  ],
  "falas": [
@@ -42,16 +42,16 @@
    "texto": "4 nutrientes que toda mulher com queda de cabelo precisa conhecer antes de comprar mais uma ampola.",
    "wav": "gancho.mp3",
    "inicio": 0.03,
-   "fim": 4.432,
-   "ganho_db": 0.1,
-   "pico": 0.73,
-   "atempo": 1.141
+   "fim": 4.332,
+   "ganho_db": 0.2,
+   "pico": 0.74,
+   "atempo": 1.167
   },
   {
    "texto": "Biotina.",
    "wav": "1.wav",
-   "inicio": 5.77,
-   "fim": 6.327,
+   "inicio": 5.67,
+   "fim": 6.227,
    "ganho_db": -0.7,
    "pico": 0.61,
    "atempo": 1.15
@@ -59,8 +59,8 @@
   {
    "texto": "Zinco bisglicinato.",
    "wav": "2.wav",
-   "inicio": 14.47,
-   "fim": 15.523,
+   "inicio": 14.57,
+   "fim": 15.623,
    "ganho_db": 0.5,
    "pico": 0.61,
    "atempo": 1.24
@@ -68,8 +68,8 @@
   {
    "texto": "Cisteína.",
    "wav": "3.wav",
-   "inicio": 23.92,
-   "fim": 24.533,
+   "inicio": 24.02,
+   "fim": 24.633,
    "ganho_db": -1.1,
    "pico": 0.5,
    "atempo": 1.1
@@ -77,18 +77,18 @@
   {
    "texto": "Ferro bisglicinato.",
    "wav": "4.wav",
-   "inicio": 30.29,
-   "fim": 31.279,
+   "inicio": 30.39,
+   "fim": 31.379,
    "ganho_db": -0.6,
    "pico": 0.56,
    "atempo": 1.25
   }
  ],
  "proxima_fala": [
-  4.52,
-  6.433,
-  15.64,
-  24.67,
-  31.337
+  4.42,
+  6.333,
+  15.74,
+  24.77,
+  31.37
  ]
 }

@@ -11,62 +11,63 @@
  "manter": [
   [
    0,
-   4.48
+   4.38
   ],
   [
-   5.67,
-   6.45
+   5.57,
+   6.35
   ],
   [
-   14.37,
-   15.64
+   14.47,
+   15.74
   ],
   [
-   23.82,
-   24.65
+   23.92,
+   24.75
   ],
   [
-   30.19,
-   31.4
+   30.29,
+   31.5
   ],
   [
-   7.2,
-   7.33
+   7.1,
+   7.23
   ],
   [
-   16.5,
-   16.74
+   16.6,
+   16.84
   ],
   [
-   21.04,
-   21.13
+   21.14,
+   21.23
   ],
   [
-   25.5,
-   25.72
+   25.6,
+   25.82
   ],
   [
-   28.8,
-   28.95
+   28.9,
+   29.05
   ],
   [
-   35.6,
-   35.78
+   35.633,
+   35.813
   ],
   [
-   39.97,
-   40.2
+   40.27,
+   40.5
   ],
   [
-   93.1,
-   93.25
+   93.167,
+   93.317
   ]
  ],
  "fotos": [],
  "produto": [],
  "_avisos": [
-  "Ela NÃO gravou a pausa calada do gancho (só 0,3 s antes do 'Opa'). O gancho da IA (4,4 s) roda sobre 5 trechos calados DELA deste vídeo (26,13-26,53, 35,20-35,47, 9,13-9,57, 45,77-46,00 e 0-0,27 s de bruto-original.mov), só para a frente, sem repetir (saíram do lugar de origem), sem quadro parado e sem vai e volta, ~2x mais lentos com quadros interpolados e ligados por fusão curta com movimento (out/mc-2012-ad03-ia.py). Original intacto em bruto-original.mov.",
-  "Pausas antes de 'Nota 4', 'Nota 3' e 'Top 1' alongadas 1,35-1,6x com quadros interpolados para caber o nome da IA; 'Cisteína' cabe na pausa gravada.",
+  "Ela NÃO gravou a pausa calada do gancho (só 0,3 s antes do 'Opa'). O gancho da IA roda sobre 5 poses paradas DELA deste vídeo (quadros 784-790, 1463-1470, 1493-1498, 280-286 e 0-7 de bruto-original.mov), só para a frente, sem repetir trecho, sem vai e volta, ~3,5x mais lentas (interpolação só entre quadros vizinhos da mesma pose) e com CORTES SECOS entre elas, sem fusão (correção do verificador, 30/12; out/mc-2012-ad03-ia.py). Original intacto em bruto-original.mov.",
+  "Pausas antes de 'Nota 4', 'Nota 3' e 'Top 1': só a parte sem mão em movimento foi alongada ~2x; 'Cisteína' cabe na pausa gravada.",
+  "Seta 140 px mais baixa que o padrão (out/mc-2012-ad03-montar.py = cópia do montar-ads só com essa troca) para não cobrir FIT HAIR no pote que ela segura.",
   "Selo BIGVU coberto com retângulo preto no bruto.mov (equivale a x=924 y=1785 156x135 em 1080x1920), vídeo inteiro.",
   "Transcrição encaixada por alinhamento forçado MMS_FA (out/mc-2012-ad03-alinhar.py; original em transcricao-orig.json); palavras da IA com _ia.",
   "Lista 1-4 sobreposta depois do render sobre o final-base (out/mc-2012-ad03-lista.py); sai quando ela mostra o produto, como na ref; remontar exige refazer a sobreposição.",
@@ -86,7 +87,7 @@
    "tipo": "pausa-som",
    "pediu": "gancho falado pela IA com a criadora calada, como na ref",
    "temos": "ela começa o 'Opa, vem comigo' com 0,3 s de gravação, sem os ~5 s calada",
-   "fez": "gancho montado com trechos curtos dela calada, só para a frente, ~2x mais lentos e ligados por fusão",
+   "fez": "gancho montado com 5 poses paradas dela calada, bem lentas, com cortes secos",
    "pergunta": "O gancho ficou bom assim? [deixar assim] [pedir à Maria Clara 5 s calada olhando para a câmera]",
    "bloqueia": false
   }

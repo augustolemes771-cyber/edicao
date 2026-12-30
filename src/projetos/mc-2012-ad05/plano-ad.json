@@ -82,7 +82,7 @@
  "produto": [],
  "seta": 93.28,
  "_avisos": [
-  "Ela não gravou clipe calado: fala 'Opa' em 0,4 s e as pausas antes de cada nota têm 0,6-1,0 s. bruto.mov = bruto-original.mov com 2 trechos calados DELA em câmera lenta interpolada, só para a frente, sem repetir, sem quadro parado e sem vai e volta: gancho = 96,97-97,80 s (5,1x) + 0-0,40 s (3,5x); antes de Citrato/Malato/Treonato/Glicinato a própria pausa dela levemente mais lenta (2,8x/1,5x/2x/2,9x em 0,3-0,5 s). Original intacto em bruto-original.mov; receita out/mc-2012-ad05-ia.py.",
+  "Ela não gravou clipe calado: fala 'Opa' em 0,4 s e as pausas antes de cada nota têm 0,6-1,0 s. bruto.mov = bruto-original.mov com 3 trechos calados DELA no gancho, só para a frente, sem vai e volta: 97,30-97,80 s (sem mão no quadro, 5,9x), 58,23-58,40 s e 66,60-66,93 s (mãos paradas, 6,6x e 4,6x), em câmera lenta interpolada; os dois últimos também aparecem no lugar original, um minuto depois. Antes de Citrato/Malato/Treonato/Glicinato a pausa dela foi esticada 2,3x/1,4x/1,5x/1,8x repetindo quadros reais, sem interpolar (correção do verificador 30/12: mãos deformadas na 1ª versão). Original intacto em bruto-original.mov; receita out/mc-2012-ad05-ia.py.",
   "Transcrição encaixada por alinhamento forçado (original em transcricao-orig.json); palavras da IA com _ia.",
   "Selo BIGVU coberto com retângulo preto no vídeo inteiro, já no bruto.mov (616,1190 104x90 em 720x1280 = 925,1785 155x135 no final).",
   "Lista 1-4 e pote sem fundo sobrepostos depois do render, sobre o final-base (out/mc-2012-ad05-lista.py); a lista sai quando o pote entra, como na ref; remontar exige refazer a sobreposição.",
@@ -93,7 +93,7 @@
    "tipo": "pausa-som",
    "pediu": "gancho e os 4 nomes na voz IA com a criadora calada",
    "temos": "a Maria Clara não gravou clipe calado: fala 'Opa' em 0,4 s e deixou 0,6 a 1,0 s antes de cada nota",
-   "fez": "gancho sobre os 2 únicos trechos calados do vídeo em câmera lenta suave (sem repetir, sem vai e volta, sem quadro parado) e voz da IA mais rápida",
+   "fez": "gancho sobre 3 trechos curtos dela calada, em câmera lenta (sem vai e volta) e voz da IA mais rápida",
    "pergunta": "Serve assim ou prefere pedir para a Maria Clara gravar 6 s calada olhando para a câmera e 1,5 s calada antes de cada nota? [manter] [pedir regravação]",
    "bloqueia": false
   }
