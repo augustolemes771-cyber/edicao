@@ -1,16 +1,10 @@
-import type {Edit} from '../../motor/plano';
+import {mitoEdit} from '../../pecas/mito/edit-base';
 import transcricao from './transcricao.json';
 
-export const mitoBug: Edit = {
-	pasta: 'projetos/mito-bug',
-	video: 'video.mp4',
-	formato: 'vertical',
-	verificarCurva: false,
-	regraCamera: false,
-	legenda: {estilo: 'palavra', enfase: []},
-	camera: (b) => [{tipo: 'foco', em: 0}],
+export const mitoBug = mitoEdit({
+	projeto: 'mito-bug',
+	prefixo: 'mbug',
 	transcricao,
-	// Notas faladas para a IA, no tempo original. Ex.: (o) => [[o.say('abre nota').inicio, o.say('fecha nota').fim]]
-	cortes: [],
-	cenas: (b) => [],
-};
+	enfase: ['falhou', 'mentira', 'falso', 'real', 'zero', 'bilhões', 'escaparam', 'errado', 'prevenção', 'perigo'],
+	cenas: [[0], ['E muita', ['!mentira']], ['A história', ['simples']], ['Disseram', ['dinheiro']], ['Deu meia', ['continuou']], ['Conclusão', ['!falso']], ['Só que', ['real']], ['Para economizar', ['dois']], ['Depois do', ['zero']], ['E a máquina', ['novecentos']], ['Estimativas', ['trezentos']], ['Mesmo', ['escaparam']], ['No Japão', ['parou', 'sem']], ['Nos Estados', ['travou']], ['E na', ['pior']], ['Um sistema', ['errado']], ['Cento', ['!errado']], ['Então', ['exagero']], ['Teve', ['demais']], ['Mas mentira', ['!não']], ['Quando', ['parece']], ['Você lembra', ['nascido']], ['Segue']],
+});
