@@ -101,6 +101,13 @@
  ],
  "_produtoFisico": true,
  "_musica": "Espresso - Sabrina Carpenter",
- "_avisos": [],
+ "_avisos": [
+  "Transcrição encaixada por alinhamento forçado MMS_FA (out/mc-2012-ad02-alinhar.py + aplicar.py), porque o Whisper adiantava até ~1 s; original em transcricao-orig.json.",
+  "Tomada única: 'o intestino travado, exatamente. Quando o intestino' e 'miligramas de' são texto da copy, nada cortado. cortar 36,4-37,3: só um som de respiração antes de 'Principalmente' (marcado 'hum,' _inserida para o corte valer).",
+  "Portão transcricao-editada ['fibra','barriga'] = falsa: 'b@rriga' censurada por causa do piii; 'Super Fibra Soufit' escrito 'Super Fibras Soufit' (nome no pote). legenda-sincronia 79,2-81,0 s: a energia do bruto (bem 95,21; jeito 96,42) bate com a legenda, o Whisper do final é que adianta.",
+  "Não mostra o produto: pote sem fundo no canto de cima à direita (lado do dedo), sobreposto por out/mc-2012-ad02-sobrepor.py junto com o retângulo preto no selo BIGVU (x=925 y=1785 155x135). Remontar exige refazer: bash out/mc-2012-ad02-render.sh.",
+  "Fotos da ref 1792771746691 no canto direito (lado do dedo); foto 1 a 474 px de largura (ref ~571) para ficar acima do dedo. Headline no peito como na ref do AD, no formato (caixa branca, caixa alta) da ref 1789378895428.",
+  "semGrafia: a legenda segue a fala ('muita atenção', 'muita pouca fibra'). _musica é só o nome do arquivo; sem música no vídeo (regra 13)."
+ ],
  "_pendenciasUsuario": []
 }
