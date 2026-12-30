@@ -1,10 +1,10 @@
 {
- "gancho": 26.62,
+ "gancho": 26.65,
  "resto": 2.25,
  "restoTrechos": [
   [
    2.25,
-   72.0
+   70.47
   ]
  ],
  "pares": [
@@ -38,57 +38,56 @@
    ],
    "r": [
     10.7,
-    12.9
+    12.93
    ],
    "falaR": [
-    10.8,
-    12.37
+    10.83,
+    12.4
    ],
-   "lento": 1.78
+   "lento": 1.81
   },
   {
    "q": [
-    12.9,
-    16.65
+    12.93,
+    16.68
    ],
    "falaQ": [
-    13.0,
-    16.55
+    13.03,
+    16.58
    ],
    "r": [
-    16.65,
-    19.02
+    16.68,
+    19.05
    ],
    "falaR": [
-    16.75,
-    18.55
+    16.78,
+    18.58
    ],
-   "lento": 1.86
+   "lento": 1.0
   },
   {
    "q": [
-    19.02,
-    24.87
+    19.05,
+    24.9
    ],
    "falaQ": [
-    19.72,
-    24.75
+    19.75,
+    24.78
    ],
    "r": [
-    24.87,
-    26.62
+    24.9,
+    26.65
    ],
    "falaR": [
-    24.97,
-    26.35
+    25.0,
+    26.38
    ],
    "lento": 1.08
   }
  ],
  "suave": true,
  "avisos": [
-  "par 2: só 0.12 s entre o fim da pergunta e o começo da resposta (< 0,15 s): parece atropelado",
-  "AVISAR O USUÁRIO: par 3, quem responde em câmera lenta 1.86x (passa de 1,85x): a criadora não gravou a espera (2.05 s gravados para 3.75 s de fala da outra)"
+  "par 3: emenda não contígua no fundo (idleR) (75.75 s -> 91.65 s do original): salto de pose provável em 15.83 s do gancho; conferir na folha"
  ],
  "congelado": [],
  "permitido": {}
