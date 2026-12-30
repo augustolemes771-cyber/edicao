@@ -1,16 +1,10 @@
-import type {Edit} from '../../motor/plano';
+import {mitoEdit} from '../../pecas/mito/edit-base';
 import transcricao from './transcricao.json';
 
-export const mitoVaca: Edit = {
-	pasta: 'projetos/mito-vaca',
-	video: 'video.mp4',
-	formato: 'vertical',
-	verificarCurva: false,
-	regraCamera: false,
-	legenda: {estilo: 'palavra', enfase: []},
-	camera: (b) => [{tipo: 'foco', em: 0}],
+export const mitoVaca = mitoEdit({
+	projeto: 'mito-vaca',
+	prefixo: 'mvac',
 	transcricao,
-	// Notas faladas para a IA, no tempo original. Ex.: (o) => [[o.say('abre nota').inicio, o.say('fecha nota').fim]]
-	cortes: [],
-	cenas: (b) => [],
-};
+	enfase: ['vassoura', 'burra', 'cerdas', 'cabo', 'dois', 'chimpanzés', 'uma', 'bicho'],
+	cenas: [[0], ['E você', ['!burra']], ['O nome', ['Áustria']], ['Cientistas', ['observaram']], ['Na pele', ['cerdas']], ['Nas partes', ['cabo']], ['Uma ferramenta', ['dois']], ['Fora', ['chimpanzés']], ['É uma vaca', ['todas']], ['Qual', ['aberta']], ['Segue']],
+});
