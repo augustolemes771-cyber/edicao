@@ -133,7 +133,7 @@ const mundo: Mundo = {
 	humor: [[0, 'assustada'], [1.6, 'feliz'], [T.sac, 'tonta'], [T.gas, 'enjoada'], [T.arame, 'assustada'], [T.virada, 'aliviada'], [T.gira, 'tonta'], [T.quem, 'feliz']],
 	estica: [[0, 0.3], [1.7, 0], [T.voa, 0], [T.voa + 0.5, 0.2], [T.rapido + 0.5, 0]],
 	camera: [
-		[0, [-1, 0.5, 17], [1.8, 1, 0], 54, 'g'],
+		[0, [1, 0.5, 21], [4.2, 1, 0], 56, 'g'],
 		[T.rolha + 0.6, [1, 1, 13], [0, -0.5, 0], 50, 'g'],
 		[T.gas + 1, [-2, 4, 27], [-1.5, 6, 0], 52],
 		[T.arame, [0, 10, 14], [0.4, 9.2, 0], 48],
@@ -143,7 +143,7 @@ const mundo: Mundo = {
 		[T.gelada + 1, [-1, 7, 25], [0, 6.2, 0], 50],
 		[T.gira + 0.5, [-3, 6, 28], [-2, 4.6, 0], 52],
 		[T.quem, [-1, 6, 30], [0.5, 5, 0], 54],
-		[T.fim, [-1, 0.5, 17], [1.8, 1, 0], 54, 'g'],
+		[T.fim, [1, 0.5, 21], [4.2, 1, 0], 56, 'g'],
 	],
 	pilulas: [
 		{texto: 'VOCÊ', de: T.rolha + 0.6, ate: T.gas, ponto: 'voce', cor: CORTICA},
