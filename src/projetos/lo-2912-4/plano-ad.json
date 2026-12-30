@@ -1,0 +1,37 @@
+{
+ "_roteiro": "Lorena: 29/12 AD 04 - Mounjarin Psyllium (MOSTRA o produto na mão de ~136 s ao fim: sem B-roll); caixinha de pergunta estilo comentário do TikTok no gancho, sobreposta depois do montar-ads; legenda branca com borda preta e marcação vermelha; seta do CTA até o fim; sem música",
+ "_copy": "Compro psyllium e pago 15 reais, bem baratinho, será que é a mesma coisa? Bom, muita gente toma e fala que depois a fome continua batendo do mesmo jeito, e eu vou te explicar o porquê de uma forma bem direta. O que eu vejo é que o problema não é tomar. A pessoa até vai na boa intenção, toma o pozinho, bebe chá, tenta segurar a vontade, e mesmo assim o beliscar de noite continua indo pra geladeira. O problema é achar que só tomar isso, de qualquer jeito, dá conta. O psyllium, a gente sabe, é importante pro nosso corpo. É uma fibra solúvel que auxilia o funcionamento do intestino e contribui pra sensação de saciedade. Por isso ele é tão procurado por quem vive naquela frustração: a fome fora de hora, a barriga que não regula, a geladeira aberta às onze da noite, faz tudo certinho e fica sem saber o que mais tentar. Só que o erro começa na forma. Muitas dessas versões mais baratas vêm em pó, que empelota, tem textura ruim, dá trabalho de misturar, e a pessoa desiste no terceiro dia. E fibra que ninguém toma todo dia não faz nada por ninguém. Então presta atenção, porque é aqui que quase todo mundo erra e ninguém explica direito. Não é só ter psyllium em casa. Fibra solúvel em contato com água forma um gel, e é isso que dá aquela sensação de estômago ocupado e ajuda o intestino a trabalhar. O que conta é a constância, junto com água e uma alimentação equilibrada. E é por isso que não dá pra escolher só pelo preço, sem olhar a forma, o que tem dentro do pote e se você vai conseguir tomar todo dia. Mas agora vem a parte prática. Em vez de ficar misturando pó no copo e virar refém de colher e liquidificador, esse produto aqui, o Mounjarin Psyllium, me chamou muito a atenção. Esse aqui é psyllium, ingrediente de origem vegetal, já em cápsula, livre de glúten, lactose e corantes artificiais, produzido sob controle de qualidade e regularizado conforme as normas da ANVISA. \u000b Já deixei o link aqui abaixo.\u000bSe ele estiver aparecendo pra você, deu sorte, viu?\u000bÉ só apertar, garantir o seu e começar a cuidar de você.",
+ "_produtoFisico": true,
+ "_musica": "Espresso - Sabrina Carpenter",
+ "headline": null,
+ "legenda": "meio",
+ "estiloLegenda": "vermelho",
+ "cortar": [
+  [
+   74.6,
+   87.95
+  ]
+ ],
+ "manter": [],
+ "fotos": [],
+ "produto": [],
+ "split": [],
+ "sons": [],
+ "_avisos": [
+  "Transcrição encaixada por alinhamento forçado MMS_FA; original em transcricao-orig.json.",
+  "Tomada errada cortada: 'E fibra... que ninguém toma todo dia não, tá? Então, ixi gente, o que que é...' (74,84-86,9 s); fica 'E fibra que ninguém toma todo dia, olha, não faz nada por ninguém' (88,16 s).",
+  "Caixinha de pergunta sobreposta depois do montar-ads (out/lo-2912-4-caixinha.py); remontar exige refazer a sobreposição.",
+  "Texto da caixinha: o roteiro escreveu 'biotina' (sobra do AD 03, de biotina); a copy e a fala deste AD são de psyllium, então a caixinha diz psyllium.",
+  "_musica é só o nome do arquivo; não há música no vídeo (regra 13)."
+ ],
+ "_pendenciasUsuario": [
+  {
+   "tipo": "desvio-ref",
+   "pediu": "caixinha: 'Compro biotina na farmácia, pago 15 reais, bem baratinho, será que é a mesma coisa?'",
+   "temos": "a copy e a fala são de psyllium; a linha com biotina é igual à do AD 03",
+   "fez": "caixinha com 'psyllium' no lugar de 'biotina'",
+   "pergunta": "Caixinha do Lorena 29.12 4: [psyllium, como ela fala] [biotina, como está escrito]",
+   "bloqueia": false
+  }
+ ]
+}
