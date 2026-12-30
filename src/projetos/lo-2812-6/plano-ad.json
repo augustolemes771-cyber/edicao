@@ -4,6 +4,7 @@
  "_avisos": [
   "Bruto novo (126,8 s) = trechos da gravação original na ordem da conversa, mapa em ordem-conversa.json; original intacto em bruto-original.mov. Ela gravou as 4 queixas seguidas e depois os 4 magnésios.",
   "Conversão refeita no tempo real dos quadros: o bruto.mov do preparo deixava a imagem até 1,48 s adiantada da voz (o celular pulou quadros). Buraco de 0,5 s de imagem em 17,77-18,27 s do original preenchido por interpolação.",
+  "Imagem 0,1 s mais tarde que no original: a gravação dela já vinha com a voz ~0,09 s depois da boca (medido em 70 fechamentos de p/b/m contra 2 outros vídeos da Lorena).",
   "Falas gravadas longe do celular (paciente e os 4 magnésios) com +3,5 e +2 dB.",
   "Transcrição = fala gravada, alinhada por MMS_FA; Whisper do bruto novo em transcricao-orig.json. 'forma de magnésio' (Whisper pôs 'fórmula').",
   "'Magnésio ...' repetido é anáfora da copy; 'aproveita' no fim é acréscimo dela, mantido (fecha o CTA).",
