@@ -33,7 +33,7 @@
  "_avisos": [
   "Caixinha sobreposta depois do montar-ads (out/lo-2912-2-sobrepor.py, final-base -> final); remontar exige refazer a sobreposição.",
   "Tomada errada cortada em 94,80-96,58 s: ela diz 'esse produto aqui, ó', vira para pegar o pote e repete 'esse produto aqui, ó'; fica a última.",
-  "Transcrição por alinhamento forçado MMS_FA (Whisper adiantava até 2 s); original em transcricao-orig.json. Correções de grafia pelo áudio: 'cara e sim' = 'caríssimo', 'chama' = 'chamou', 'potinho' = 'pote', '5A1' = '5 em 1'.",
+  "Transcrição por alinhamento forçado MMS_FA (Whisper adiantava até 2 s); original em transcricao-orig.json. Correções pelo áudio: 'cara e sim' = 'caríssimo', 'chama' = 'chamou', '5A1' = '5 em 1', 'e uma fórmula' = 'em uma fórmula'; o 2o 'você' de 'para você, você deu sorte' foi inventado pelo Whisper (ela fala um só) e saiu da legenda.",
   "'o problema não é tomar... mas olha, o problema é o tipo' é frase da copy, não regravação.",
   "_musica é só o nome do arquivo; não há música no vídeo (regra 13)."
  ],
