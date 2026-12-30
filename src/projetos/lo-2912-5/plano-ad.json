@@ -11,10 +11,6 @@
  "manter": [
   [
    0,
-   26.65
-  ],
-  [
-   27.3,
    27.65
   ]
  ],
@@ -37,6 +33,8 @@
   }
  ],
  "seta": 83.64,
+ "rostoY": 1008,
+ "olhosY": 951,
  "_avisos": [
   "bruto.mov = gancho em duplas (parte 1, 0-27,65 s) + corpo inteiro da parte 2; originais: bruto-original.mov/orig-a.mov e lo-2912-5b/bruto.mov.",
   "A parte 1 gravou o começo do corpo e travou em 'existe um suple... Tá travando' (106,7-124 s do original): tomada interrompida, não usada; a parte 2 recomeça em 'O problema é que'.",
@@ -46,7 +44,5 @@
   "Transcrição encaixada por alinhamento forçado MMS_FA; tempos do Whisper em transcricao-orig.json.",
   "_musica é só o nome do arquivo; não há música no vídeo (regra 13)."
  ],
- "_pendenciasUsuario": [],
- "rostoY": 1008,
- "olhosY": 951
+ "_pendenciasUsuario": []
 }
