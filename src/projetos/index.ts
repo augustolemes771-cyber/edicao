@@ -212,6 +212,9 @@ import {edicaoSimples29120909} from './edicao-simples-2912-0909/edit';
 import {mitoBug} from './mito-bug/edit';
 import {mitoVaca} from './mito-vaca/edit';
 import {mitoSapo} from './mito-sapo/edit';
+import {voceZumbi} from './voce-zumbi/edit';
+import {voceRolha} from './voce-rolha/edit';
+import {voceNeve} from './voce-neve/edit';
 
 import {li22121b} from './li-2212-1b/edit';
 import {li22122} from './li-2212-2/edit';
@@ -478,4 +481,7 @@ export const projetos: Record<string, Edit> = {
 	'mito-bug': mitoBug,
 	'mito-vaca': mitoVaca,
 	'mito-sapo': mitoSapo,
+	'voce-zumbi': voceZumbi,
+	'voce-rolha': voceRolha,
+	'voce-neve': voceNeve,
 };
