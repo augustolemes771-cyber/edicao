@@ -1,16 +1,21 @@
-import type {Edit} from '../../motor/plano';
+import {criarEdit, tempos} from '../../pecas/voce/motor';
 import transcricao from './transcricao.json';
 
-export const voceZumbi: Edit = {
-	pasta: 'projetos/voce-zumbi',
-	video: 'video.mp4',
-	formato: 'vertical',
-	verificarCurva: false,
-	regraCamera: false,
-	legenda: {estilo: 'palavra', enfase: []},
-	camera: (b) => [{tipo: 'foco', em: 0}],
+// Jornada "Você é..." (@lobaoooauauau). Sons: um discreto por evento.
+const t = tempos(transcricao);
+export const voceZumbi = criarEdit({
+	projeto: 'voce-zumbi',
+	peca: 'voceZumbi',
 	transcricao,
-	// Notas faladas para a IA, no tempo original. Ex.: (o) => [[o.say('abre nota').inicio, o.say('fecha nota').fim]]
-	cortes: [],
-	cenas: (b) => [],
-};
+	enfase: ['pernas.', 'fungo', 'dentro.', 'subir.', 'É', 'ele.', 'morder.', 'solta.', 'cabeça.', 'virada:', 'Dez', 'meses', 'ninguém', 'formigas.', 'levaria?'],
+	sons: [
+		[0.1, 'pro_whoosh', 0.55],
+		[t('um esporo'), 'pro_pop', 0.5],
+		[t('Até que'), 'pro_swipe', 0.45],
+		[t('morder'), 'pro_quebra', 0.45],
+		[t('uma haste'), 'pro_pulso', 0.5],
+		[t('A virada'), 'pro_quebra', 0.45],
+		[t('Dez meses'), 'pro_frase', 0.45],
+		[t('Segue'), 'pro_logo', 0.5],
+	],
+});
