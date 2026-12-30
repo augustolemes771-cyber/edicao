@@ -25,6 +25,66 @@
   [
    29.84,
    31.37
+  ],
+  [
+   14.85,
+   14.97
+  ],
+  [
+   17.25,
+   17.4
+  ],
+  [
+   19.03,
+   19.12
+  ],
+  [
+   22.5,
+   22.7
+  ],
+  [
+   24.82,
+   25.0
+  ],
+  [
+   26.97,
+   27.1
+  ],
+  [
+   36.28,
+   36.42
+  ],
+  [
+   39.83,
+   39.96
+  ],
+  [
+   41.26,
+   41.42
+  ],
+  [
+   42.27,
+   42.36
+  ],
+  [
+   45.89,
+   46.05
+  ],
+  [
+   48.52,
+   48.65
+  ],
+  [
+   51.26,
+   51.4
+  ],
+  [
+   57.96,
+   58.07
+  ],
+  [
+   75.7,
+   75.8
   ]
  ],
  "fotos": [],
@@ -36,7 +96,8 @@
   "Transcrição encaixada por alinhamento forçado (original em transcricao-orig.json); palavras da IA com _ia.",
   "Lista 1-3 e pote sem fundo sobrepostos depois do render, sobre o final-base (out/mc-2012-ad06-lista.py); a lista sai quando o pote entra, como na ref; remontar exige refazer a sobreposição.",
   "Selo BIGVU coberto com retângulo preto já no bruto.mov (regra 17/12). Ronco de vento abaixo de 90 Hz filtrado só no áudio dela.",
-  "_musica: o roteiro não pede música; é só o nome do arquivo (mesmo dos ADs iguais); nenhuma música entra no vídeo."
+  "_musica: o roteiro não pede música; é só o nome do arquivo (mesmo dos ADs iguais); nenhuma música entra no vídeo.",
+  "Os manter curtos protegem começo e fim de palavra fracos medidos na energia (out/mc-2012-ad06-bordas.py)."
  ],
  "_pendenciasUsuario": [
   {
