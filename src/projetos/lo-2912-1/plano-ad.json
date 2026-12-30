@@ -30,7 +30,15 @@
  "sons": [],
  "fotos": [],
  "produto": [],
- "split": [],
+ "split": [
+  {
+   "de": 51.8,
+   "ate": 53.43,
+   "video": "public/projetos/lo-2912-1/capsulas-cobertura.mp4",
+   "inicio": 0,
+   "modo": "cheia"
+  }
+ ],
  "_avisos": [
   "Transcrição encaixada por alinhamento forçado MMS_FA (Whisper adiantava ~1 s no vídeo inteiro); original em transcricao-orig.json.",
   "semGrafia: a legenda segue a fala ('muita atenção', que a correção trocava por 'muito a atenção').",
@@ -40,7 +48,7 @@
   "Caixinha e B-roll sem fundo entram depois do montar-ads (out/lo-2912-1-sobrepor.py); remontar exige refazer a sobreposição.",
   "'tá bom? Aproveita!' no fim é acréscimo dela, mantido: fecha o CTA.",
   "_musica é só o nome do arquivo; o roteiro não pede música e não há música no vídeo (regra 13).",
-  "Reprova 'congelado' 42,13-42,83 s: a imagem parou na gravação da criadora (bruto-original.mov sem quadros novos entre 52,31 e 53,31 s, e entre 52,04 e 52,31 s), durante a fala 'de magnésio, e'; o som continua. Mantido como gravado."
+  "Imagem da gravação travou (bruto-original.mov sem quadros novos entre 52,04 e 53,31 s). Coberta por decisão da sessão principal com foto de cápsulas sem marca em tela cheia em 'óxido de magnésio, e' (split modo cheia), com som e legenda mantidos; não é tela dividida nem o produto."
  ],
  "_pendenciasUsuario": [
   {
@@ -55,8 +63,8 @@
    "tipo": "desvio-ref",
    "pediu": "imagem contínua",
    "temos": "o celular travou a imagem por ~1 s na gravação (em 'óxido de magnésio, e'); o som está inteiro",
-   "fez": "mantido como gravado, sem cobrir com foto que o roteiro não pede",
-   "pergunta": "Lorena 29.12 1: a imagem trava ~1 s aos 42 s por defeito da gravação: [postar assim] [pedir regravação da frase]",
+   "fez": "trecho coberto com ~1,2 s de foto de cápsulas sem marca em tela cheia, que o roteiro não pede",
+   "pergunta": "Lorena 29.12 1: a gravação travou ~1 s aos 42 s e cobrimos com foto de cápsulas: [postar assim] [pedir regravação da frase]",
    "bloqueia": false
   }
  ]
