@@ -6,8 +6,26 @@
  "headline": null,
  "legenda": "meio",
  "estiloLegenda": "vermelho",
+ "semGrafia": true,
  "cortar": [],
- "manter": [],
+ "manter": [
+  [
+   54.95,
+   55.1
+  ],
+  [
+   57.97,
+   58.2
+  ],
+  [
+   67.5,
+   67.64
+  ],
+  [
+   68.1,
+   68.27
+  ]
+ ],
  "mudosBruto": [],
  "sons": [],
  "fotos": [],
@@ -15,6 +33,8 @@
  "split": [],
  "_avisos": [
   "Transcrição encaixada por alinhamento forçado MMS_FA (Whisper adiantava ~1 s no vídeo inteiro); original em transcricao-orig.json.",
+  "semGrafia: a legenda segue a fala ('muita atenção', que a correção trocava por 'muito a atenção').",
+  "manter: fim de 'corpo', 'citrato', 'taurato' e começo de 'Então', que o corte de pausas comia (medido por energia).",
   "Tomada única. ads-literal 16,43-20,72 ('o problema não é tomar ... mas o problema') são duas frases da copy, não regravação.",
   "A ficha marca 'Revita Complexo B', mas ela fala 'o magnésio da Revita Beauty' (7 formas): produto = Magnésio Active 7 (regra 8), foto .painel/mcf/ref/magnesio-active7.jpg recortada sem fundo.",
   "Caixinha e B-roll sem fundo entram depois do montar-ads (out/lo-2912-1-sobrepor.py); remontar exige refazer a sobreposição.",
