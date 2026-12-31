@@ -33,7 +33,7 @@ const Estomago: React.FC<{x?: number; y?: number; s?: number; t: number; childre
 );
 
 export const pecas = serie('mchi', [
-	{ceu: 'aurora', fase: '', titulo: [['SEU CHICLETE', -1, undefined, 150], ['JÁ SAIU', -1, COR.vermelho, 200]], art: ({t}) => { const [x, y] = ponto(t / 2.4 + 0.12); return (<Camada><Tubo t={t} /><Goma x={x} y={y} s={0.75} t={t} /></Camada>); }},
+	{ceu: 'aurora', fase: '', titulo: [['SEU CHICLETE', -1, undefined, 150], ['JÁ SAIU', -1, COR.vermelho, 200]], art: ({t}) => { const [x, y] = ponto(t / 2.4 + 0.12); return (<Camada><g transform="translate(54 130) scale(0.9)"><Tubo t={t} /><Goma x={x} y={y} s={0.75} t={t} /></g></Camada>); }},
 	{ceu: 'frio', fase: '', tremor: 'm0', titulo: [['E DIZEM QUE', 0.05, undefined, 150]], carimbo: {texto: '7 ANOS?', em: 'm0', y: 640, s: 0.9}, art: ({t}) => (<Camada><Estomago t={t} y={980} s={0.9}><Goma x={30} y={110} s={0.9} t={t} /></Estomago></Camada>)},
 	{ceu: 'roxo', fase: '', titulo: [['A BORRACHA', 0.05, undefined, 150], ['NÃO É DIGERIDA', 'm0', COR.tinta, 125]], art: ({t, mola}) => (<Camada><Goma x={540} y={930} s={2.1} t={t} />{[0, 1, 2, 3, 4, 5].map((i) => <circle key={i} cx={540 + Math.cos(t * 1.8 + i) * 330} cy={930 + Math.sin(t * 1.8 + i) * 260} r={26 * mola(0.3 + i * 0.1)} fill="#9fe27a" />)}</Camada>)},
 	{ceu: 'entardecer', fase: '', titulo: [['MAS NÃO QUER', 0.05, undefined, 140], ['DIZER PRESO', 'm0', COR.vermelho, 165]], art: ({t, mola, m}) => (<Camada><Goma x={540} y={930 + Math.sin(t * 3) * 30} s={1.6} t={t} />{[-1, 1].map((l) => <g key={l} transform={`translate(${540 + l * (150 + 190 * mola(m(0)))} 960) rotate(${l * 24 * mola(m(0))})`}><rect x={-70} y={-22} width={140} height={44} rx={22} fill="none" stroke="#c9c6dc" strokeWidth={22} /></g>)}</Camada>)},

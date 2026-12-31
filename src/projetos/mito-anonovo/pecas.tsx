@@ -23,7 +23,7 @@ const Londres: React.FC<{t: number}> = ({t}) => (
 );
 
 export const pecas = serie('mano', [
-	{ceu: 'noite', fase: '', titulo: [['ANO NOVO', -1, undefined, 190], ['EM MARÇO!', -1, COR.vermelho, 170]], art: ({t, mola}) => (<Camada><Fogos t={t} n={7} /><Cal x={540} y={920 + Math.sin(t * 3) * 16} s={1 + 0.1 * mola(0)} mes="MARÇO" dia="25" rot={Math.sin(t * 2.4) * 4} /></Camada>)},
+	{ceu: 'noite', fase: '', titulo: [['ANO NOVO', -1, undefined, 190], ['EM MARÇO!', -1, COR.vermelho, 170]], art: ({t, mola}) => (<Camada><Fogos t={t} n={7} /><Cal x={540} y={1010 + Math.sin(t * 3) * 16} s={0.92 + 0.08 * mola(0)} mes="MARÇO" dia="25" rot={Math.sin(t * 2.4) * 4} /></Camada>)},
 	{ceu: 'frio', fase: '', tremor: 'm0', titulo: [['SEMPRE FOI', 0.05, undefined, 150], ['EM JANEIRO?', 'm0', COR.tinta, 160]], art: ({t, m}) => (<Camada><Cal x={400} y={900} s={0.8} mes="JANEIRO" dia="1" rot={-6 + Math.sin(t * 3) * 3} cor="#3f5aa0" /><Boneco x={830} y={1360} s={0.75} t={t} roupa="sueter" cor={COR.azul} expressao={t > m(0) ? 'desconfiado' : 'sorriso'} /></Camada>)},
 	{ceu: 'entardecer', fase: '', titulo: [['NA INGLATERRA', 0.05, undefined, 140], ['COMEÇAVA EM MARÇO', 'm0', COR.vermelho, 105]], art: ({t, mola, m}) => (<Camada><Londres t={t} /><Cal x={330} y={920} s={0.62 * mola(m(0))} mes="MARÇO" dia="25" rot={-5} /></Camada>)},
 	{ceu: 'roxo', fase: '', titulo: [['DIA 24:', 0.05, undefined, 180], ['ANO VELHO', 'm0', COR.tinta, 165]], art: ({t, mola, m}) => (<Camada><Cal x={540} y={920 + Math.sin(t * 2.6) * 14} mes="MARÇO" dia="24" rot={-3} cor="#6b5a8a" /><Placa x={540} y={1180} texto="ANO VELHO" p={mola(m(0))} /></Camada>)},
