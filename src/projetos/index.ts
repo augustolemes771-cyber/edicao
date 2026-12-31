@@ -219,6 +219,9 @@ import {edicaoSimples30121658} from './edicao-simples-3012-1658/edit';
 import {mitoAnonovo} from './mito-anonovo/edit';
 import {mitoLemingue} from './mito-lemingue/edit';
 import {mitoChiclete} from './mito-chiclete/edit';
+import {voceBalao} from './voce-balao/edit';
+import {voceEnguia} from './voce-enguia/edit';
+import {voceTerra} from './voce-terra/edit';
 
 import {li22121b} from './li-2212-1b/edit';
 import {li22122} from './li-2212-2/edit';
@@ -492,4 +495,7 @@ export const projetos: Record<string, Edit> = {
 	'mito-anonovo': mitoAnonovo,
 	'mito-lemingue': mitoLemingue,
 	'mito-chiclete': mitoChiclete,
+	'voce-balao': voceBalao,
+	'voce-enguia': voceEnguia,
+	'voce-terra': voceTerra,
 };
