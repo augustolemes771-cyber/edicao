@@ -105,6 +105,15 @@ const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => (
 				))
 			: null}
 		{s > T.ovo - 0.2 && s < T.navio ? <Toro p={[DEST - 2, -11.5, 0]} raio={1} tubo={0.1} c="#ffffff" brilho={0.7} /> : null}
+		{/* abertura: holofotes varrendo o escuro atrás de você */}
+		{s < 2.4
+			? [-1, 1].map((l) => (
+					<group key={l} position={[DEST - 2 + l * 4, 1.4, -0.5]} rotation={[0, 0, Math.sin(s * 3.2 + l * 2) * 0.5]}>
+						<Cil p={[0, -6.5, 0]} raio={3} topo={0.2} alt={13} c="#fff3b0" op={0.2} brilho={0.9} aberto />
+						<Esf raio={0.45} c="#fff3b0" brilho={1.2} />
+					</group>
+				))
+			: null}
 		{/* navio com rede */}
 		{s > T.navio - 0.5 && s < T.depois + 0.6 ? (
 			<group position={[DEST - 6 + suave(rampa(s, T.navio, T.depois)) * 6, 2.6, -2]}>
