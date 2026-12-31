@@ -7,7 +7,7 @@ import transcricao from './transcricao.json';
 
 const t = tempos(transcricao);
 const T = {
-	agora: t('Agora'), voce: t('Você é a'), todo: t('Todo começo'), em: t('Em 2027'), sao: t('São cento'), uns: t('Uns cinco'), corre: t('E você corre'),
+	agora: t('Agora'), voce: t('Você é a'), todo: t('Todo começo'), em: t('Em2027'), sao: t('São cento'), uns: t('Uns cinco'), corre: t('E você corre'),
 	neve: t('Mas lá'), como: t('Como'), nao: t('Não é'), incl: t('É a sua'), metade: t('Uma metade'), outra: t('A outra'), fim_: t('Você achava'), fim: t.total,
 };
 const TRAJ: [number, V3][] = [
