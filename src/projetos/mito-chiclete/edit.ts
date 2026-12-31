@@ -1,16 +1,10 @@
-import type {Edit} from '../../motor/plano';
+import {mitoEdit} from '../../pecas/mito/edit-base';
 import transcricao from './transcricao.json';
 
-export const mitoChiclete: Edit = {
-	pasta: 'projetos/mito-chiclete',
-	video: 'video.mp4',
-	formato: 'vertical',
-	verificarCurva: false,
-	regraCamera: false,
-	legenda: {estilo: 'palavra', enfase: []},
-	camera: (b) => [{tipo: 'foco', em: 0}],
+export const mitoChiclete = mitoEdit({
+	projeto: 'mito-chiclete',
+	prefixo: 'mchi',
 	transcricao,
-	// Notas faladas para a IA, no tempo original. Ex.: (o) => [[o.say('abre nota').inicio, o.say('fecha nota').fim]]
-	cortes: [],
-	cenas: (b) => [],
-};
+	enfase: ['embora', 'sete', 'borracha', 'preso', 'dias', 'antigo', 'risco', 'criança', 'entupir'],
+	cenas: [[0], ['Mas te', ['!sete']], ['É verdade', ['digere']], ['Só que', ['ficar']], ['O intestino', ['poucos']], ['Médicos', ['acham']], ['O risco', ['engole']], ['Quantos', ['engoliu']], ['Segue']],
+});

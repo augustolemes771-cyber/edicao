@@ -1,16 +1,10 @@
-import type {Edit} from '../../motor/plano';
+import {mitoEdit} from '../../pecas/mito/edit-base';
 import transcricao from './transcricao.json';
 
-export const mitoLemingue: Edit = {
-	pasta: 'projetos/mito-lemingue',
-	video: 'video.mp4',
-	formato: 'vertical',
-	verificarCurva: false,
-	regraCamera: false,
-	legenda: {estilo: 'palavra', enfase: []},
-	camera: (b) => [{tipo: 'foco', em: 0}],
+export const mitoLemingue = mitoEdit({
+	projeto: 'mito-lemingue',
+	prefixo: 'mlem',
 	transcricao,
-	// Notas faladas para a IA, no tempo original. Ex.: (o) => [[o.say('abre nota').inicio, o.say('fecha nota').fim]]
-	cortes: [],
-	cenas: (b) => [],
-};
+	enfase: ['jogou', 'lemingues', 'Disney', 'Oscar', 'armada', 'comprados', 'rio', 'jogou', 'nadar', 'armada'],
+	cenas: [[0], ['Você já', ['matam']], ['Um vai', ['outros']], ['A história', ['apelido']], ['Muita gente', ['Disney']], ['Era vendido', ['documentário']], ['E o filme', ['Oscar']], ['Só que', ['!armada']], ['Segundo', ['comprados']], ['A filmagem', ['longe']], ['O tal', ['rio']], ['E a própria', ['jogou']], ['Então de', ['ideia']], ['A população', ['sobe']], ['Quando tem', ['muitos']], ['No caminho', ['atravessar']], ['Eles sabem', ['alguns']], ['Isso é', ['plano']], ['O mito', ['imagem']], ['A gente', ['vê']], ['Que cena', ['jurava']], ['Segue']],
+});

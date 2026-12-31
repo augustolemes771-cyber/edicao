@@ -1,16 +1,10 @@
-import type {Edit} from '../../motor/plano';
+import {mitoEdit} from '../../pecas/mito/edit-base';
 import transcricao from './transcricao.json';
 
-export const mitoAnonovo: Edit = {
-	pasta: 'projetos/mito-anonovo',
-	video: 'video.mp4',
-	formato: 'vertical',
-	verificarCurva: false,
-	regraCamera: false,
-	legenda: {estilo: 'palavra', enfase: []},
-	camera: (b) => [{tipo: 'foco', em: 0}],
+export const mitoAnonovo = mitoEdit({
+	projeto: 'mito-anonovo',
+	prefixo: 'mano',
 	transcricao,
-	// Notas faladas para a IA, no tempo original. Ex.: (o) => [[o.say('abre nota').inicio, o.say('fecha nota').fim]]
-	cortes: [],
-	cenas: (b) => [],
-};
+	enfase: ['março', 'janeiro', 'Inglaterra', 'velho', 'mudava', 'lei', 'Júlio', 'César', 'jeito'],
+	cenas: [[0], ['E você', ['janeiro']], ['Na Inglaterra', ['começava']], ['Então', ['velho']], ['No dia', ['mudava']], ['Só em', ['janeiro']], ['A data', ['Júlio']], ['Mas muita', ['contava']], ['Em que', ['começaria']], ['Segue']],
+});
