@@ -1,16 +1,19 @@
-import type {Edit} from '../../motor/plano';
+import {criarEdit, tempos} from '../../pecas/voce/motor';
 import transcricao from './transcricao.json';
 
-export const voceBalao: Edit = {
-	pasta: 'projetos/voce-balao',
-	video: 'video.mp4',
-	formato: 'vertical',
-	verificarCurva: false,
-	regraCamera: false,
-	legenda: {estilo: 'palavra', enfase: []},
-	camera: (b) => [{tipo: 'foco', em: 0}],
+// Jornada "Você é..." (@lobaoooauauau). Sons: um discreto por evento.
+const t = tempos(transcricao);
+export const voceBalao = criarEdit({
+	projeto: 'voce-balao',
+	peca: 'voceBalao',
 	transcricao,
-	// Notas faladas para a IA, no tempo original. Ex.: (o) => [[o.say('abre nota').inicio, o.say('fecha nota').fim]]
-	cortes: [],
-	cenas: (b) => [],
-};
+	enfase: ['estouro', 'balão,', 'incha.', 'borracha', 'mar.', 'água-viva.', 'comida.', 'cuspir.', 'amarrado?'],
+	sons: [
+		[0.3, 'pro_quebra', 0.45],
+		[t('Você é um'), 'pro_pop', 0.55],
+		[t('Você sobe'), 'pro_swipe', 0.45],
+		[t('Só que'), 'pro_quebra', 0.45],
+		[t('Robôs'), 'pro_pulso', 0.45],
+		[t('Na sua'), 'pro_logo', 0.5],
+	],
+});
