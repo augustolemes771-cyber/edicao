@@ -12,8 +12,8 @@ const T = {
 };
 const VERM = '#ff3f56';
 const TRAJ: [number, V3][] = [
-	[0, [0, 32, 0]], [1.3, [0, 32, 0]], [T.voce, [0, 4.5, 0]], [T.sobe, [0, 5, 0]], [T.alto + 1, [1, 14, 0]], [T.gas + 1, [0, 22, 0]], [T.pop, [0, 31, 0]], [T.soq + 0.6, [2, 30, 0]],
-	[T.caem + 0.4, [8, 20, 0]], [T.robos, [22, -0.2, 0]], [T.robos + 2, [22, -8, 0]], [T.boia + 0.3, [22, -3.5, 0]], [T.comida, [22.6, -3.5, 0]], [T.fim_, [22.6, -3.5, 0]], [T.fim, [0, 4.5, 0]],
+	[0, [0, 32, 0]], [1.3, [0, 32, 0]], [T.voce, [0, 4.5, 2.5]], [T.sobe, [0, 5, 2.5]], [T.alto + 1, [1, 14, 0]], [T.gas + 1, [0, 22, 0]], [T.pop, [0, 31, 0]], [T.soq + 0.6, [2, 30, 0]],
+	[T.caem + 0.4, [8, 20, 0]], [T.robos, [22, -0.2, 0]], [T.robos + 2, [22, -8, 0]], [T.boia + 0.3, [22, -3.5, 0]], [T.comida, [22.6, -3.5, 0]], [T.fim_, [22.6, -3.5, 0]], [T.fim, [0, 4.5, 2.5]],
 ];
 const inteiro = (s: number) => s < T.pop || s > T.fim - 0.35;
 
@@ -50,7 +50,7 @@ const Tartaruga: React.FC<{p: V3; q: number; boca: number}> = ({p, q, boca}) => 
 );
 
 const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => {
-	const boom = s < 1.3 ? rampa(s, 0.25, 1.3) : rampa(s, T.pop, T.pop + 1);
+	const boom = s < 1.3 ? rampa(s, -0.2, 1.3) : rampa(s, T.pop, T.pop + 1);
 	const centro: V3 = s < 1.3 ? [0, 32, 0] : [0, 31, 0];
 	const fundo = s > T.caem;
 	const chega = suave(rampa(s, T.tart, T.comida + 0.4));
