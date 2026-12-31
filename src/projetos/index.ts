@@ -216,6 +216,9 @@ import {voceZumbi} from './voce-zumbi/edit';
 import {voceRolha} from './voce-rolha/edit';
 import {voceNeve} from './voce-neve/edit';
 import {edicaoSimples30121658} from './edicao-simples-3012-1658/edit';
+import {mitoAnonovo} from './mito-anonovo/edit';
+import {mitoLemingue} from './mito-lemingue/edit';
+import {mitoChiclete} from './mito-chiclete/edit';
 
 import {li22121b} from './li-2212-1b/edit';
 import {li22122} from './li-2212-2/edit';
@@ -486,4 +489,7 @@ export const projetos: Record<string, Edit> = {
 	'voce-rolha': voceRolha,
 	'voce-neve': voceNeve,
 	'edicao-simples-3012-1658': edicaoSimples30121658,
+	'mito-anonovo': mitoAnonovo,
+	'mito-lemingue': mitoLemingue,
+	'mito-chiclete': mitoChiclete,
 };
