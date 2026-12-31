@@ -11,7 +11,7 @@ const T = {
 	neve: t('Mas lá'), como: t('Como'), nao: t('Não é'), incl: t('É a sua'), metade: t('Uma metade'), outra: t('A outra'), fim_: t('Você achava'), fim: t.total,
 };
 const TRAJ: [number, V3][] = [
-	[0, [34, 7, 0]], [T.agora, [26, 4, 0]], [T.voce + 0.5, [22, 2, 0]], [T.todo + 2, [15, 0, 0]], [T.sao, [14, 0, 0]], [T.corre, [14, 0, 0]], [T.corre + 1, [15.5, 3.5, 0]], [T.neve, [14.5, 0, 0]], [T.fim_, [14.5, 0, 0]], [T.fim, [34, 7, 0]],
+	[0, [22, 3, 0]], [T.agora, [20, 2, 0]], [T.voce + 0.5, [22, 2, 0]], [T.todo + 2, [15, 0, 0]], [T.sao, [14, 0, 0]], [T.corre, [14, 0, 0]], [T.corre + 1, [15.5, 3.5, 0]], [T.neve, [14.5, 0, 0]], [T.fim_, [14.5, 0, 0]], [T.fim, [22, 3, 0]],
 ];
 const inclina = (s: number) => -0.41 * suave(rampa(s, T.incl - 0.2, T.incl + 0.8));
 
@@ -69,7 +69,7 @@ const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => (
 			: null}
 		{/* neve no norte, sol forte no sul */}
 		{s > T.neve && s < T.incl
-			? Array.from({length: 60}).map((_, i) => <Esf key={i} raio={0.09} c="#ffffff" brilho={1} p={[14.5 - 2.6 + rnd(i, 8) * 5.2 + Math.sin(q * 0.08 + i) * 0.2, 1.1 + ((rnd(i, 9) * 3.4 - q * 0.03 + 340) % 3.4), 0.5 + rnd(i, 10) * 1.6]} />)
+			? Array.from({length: 60}).map((_, i) => <Esf key={i} raio={0.09} c="#ffffff" brilho={1} p={[14.5 - 2.6 + rnd(i, 8) * 5.2 + Math.sin(q * 0.08 + i) * 0.2, 1.1 + ((rnd(i, 9) * 2.1 - q * 0.03 + 210) % 2.1), 0.5 + rnd(i, 10) * 1.6]} />)
 			: null}
 		{s > T.metade - 0.2 && s < T.fim_
 			? [-2.6, -1.6, -0.6].map((y, i) => (
@@ -92,17 +92,18 @@ const mundo: Mundo = {
 	escala: [[0, 1], [T.neve, 1], [T.neve + 0.8, 1.1]],
 	humor: [[0, 'assustada'], [T.voce, 'feliz'], [T.corre, 'tonta'], [T.neve, 'enjoada'], [T.nao, 'assustada'], [T.incl + 0.8, 'aliviada'], [T.fim_, 'feliz']],
 	camera: [
-		[0, [14, 3, 24], [-6, -1.5, 0], 60, 'g'],
+		[0, [40, 5, 14], [8, 1, -4], 56],
+		[T.agora, [34, 4, 13], [8, 0.5, -3], 56],
 		[T.voce + 0.6, [3, 1, 17], [-2, 0, 0], 54, 'g'],
-		[T.todo + 2.4, [-2, 2, 32], [-7, 0, 0], 54, 'g'],
-		[T.sao + 1, [-6, 1, 28], [-7, 0, 0], 52, 'g'],
-		[T.uns + 1, [-19, 3, 62], [-19, 0, 0], 56, 'g'],
+		[T.todo + 2.4, [-9, 2, 46], [-10, 0, 0], 52, 'g'],
+		[T.sao + 1, [-10, 1, 42], [-10, 0, 0], 52, 'g'],
+		[T.uns + 1, [-18.5, 3, 76], [-18.5, 0, 0], 56, 'g'],
 		[T.corre + 1, [-3, 1, 25], [-2, 0, 0], 54, 'g'],
 		[T.neve + 0.8, [0, 1, 14], [-0.3, 0.2, 0], 50, 'g'],
 		[T.incl + 0.4, [-1.5, 0.5, 18], [-1.4, -0.2, 0], 52, 'g'],
 		[T.outra + 1, [-4, 0, 21], [-3, 0, 0], 52, 'g'],
 		[T.fim_ + 0.3, [-2, 2, 24], [-3, 0, 0], 54, 'g'],
-		[T.fim, [14, 3, 24], [-6, -1.5, 0], 60, 'g'],
+		[T.fim, [40, 5, 14], [8, 1, -4], 56],
 	],
 	pilulas: [
 		{texto: 'VOCÊ', de: T.voce + 0.2, ate: T.todo + 0.8, ponto: 'voce', cor: '#2f8fe0'},
