@@ -13,7 +13,7 @@ const T = {
 const NINHO = 40;
 const Y = -8;
 const TRAJ: [number, V3][] = [
-	[0, [0, Y, 0]], [T.voce + 0.8, [0, Y, 0]], [T.cobra, [9, Y, 0]], [T.anfibio, [9, Y, 0]], [T.anfibio + 1.2, [15, Y, 0]], [T.familia, [15, Y, 0]], [T.familia + 1.6, [26, Y, 0]], [T.ela, [26, Y, 0]], [T.fome - 0.2, [28, Y, 0]], [T.fome + 1.4, [NINHO, Y - 0.6, 0]], [T.comida, [NINHO, Y - 0.6, 0]], [T.comida + 0.8, [NINHO + 0.7, Y - 0.3, 0]], [T.sete, [NINHO + 0.7, Y - 0.3, 0]], [T.dias, [NINHO, Y - 0.6, 0]], [T.cresce, [NINHO, Y - 0.6, 0]], [T.cresce + 2, [52, Y, 0]], [T.quintal, [56, Y, 0]], [T.quintal + 1, [58, -3.6, 0]], [T.fim - 1.4, [58, -3.6, 0]], [T.fim, [0, Y, 0]],
+	[0, [0, Y, 0]], [T.voce + 0.8, [0, Y, 0]], [T.cobra, [9, Y, 0]], [T.anfibio, [9, Y, 0]], [T.anfibio + 1.2, [15, Y, 0]], [T.familia, [15, Y, 0]], [T.familia + 1.6, [26, Y, 0]], [T.ela, [26, Y, 0]], [T.fome - 0.2, [28, Y, 0]], [T.fome + 1.4, [NINHO, Y - 0.6, 0]], [T.comida, [NINHO, Y - 0.6, 0]], [T.comida + 0.8, [NINHO + 0.7, Y - 0.3, 0]], [T.sete, [NINHO + 0.7, Y - 0.3, 0]], [T.dias, [NINHO, Y - 0.6, 0]], [T.cresce, [NINHO, Y - 0.6, 0]], [T.cresce + 2, [52, Y, 0]], [T.quintal, [56, Y, 0]], [T.quintal + 1, [58, -3.6, 0]], [T.fim, [58, -3.6, 0]],
 ];
 
 const corpo = (i: number, q: number): V3 => [Math.sin(i * 0.75 + q * 0.12) * 0.55 * Math.min(1, i / 2), 0.35 - i * 0.22, -0.12 * i * 0.25];
@@ -157,7 +157,7 @@ const mundo: Mundo = {
 	cenario: Cenario,
 	ceu: () => ['#7cc6f5', '#dff3ff'],
 	trajeto: TRAJ,
-	escala: [[0, 1], [T.cresce, 1], [T.cresce + 1.6, 1.45], [T.fim - 1.4, 1.45], [T.fim, 1]],
+	escala: [[0, 1], [T.cresce, 1], [T.cresce + 1.6, 1.45], [T.fim, 1.45]],
 	humor: [[0, 'assustada'], [T.voce, 'feliz'], [T.cobra, 'enjoada'], [T.anfibio, 'feliz'], [T.fome, 'assustada'], [T.comida, 'feliz'], [T.dias, 'aliviada'], [T.cresce, 'feliz']],
 	camera: [
 		[0, [2.5, -6.2, 13], [0, Y + 1, 0], 56],
@@ -174,8 +174,7 @@ const mundo: Mundo = {
 		perto(T.cresce + 2.2),
 		[T.quintal, [-2, 0.5, 16], [0, 0.4, 0], 52, 'g'],
 		[T.quintal + 1.8, [-2, 3, 22], [1.5, 2, 0], 54, 'g'],
-		[T.fim - 1.4, [3, 3.4, 22], [1.5, 2, 0], 54, 'g'],
-		[T.fim, [2.5, -6.2, 13], [0, Y + 1, 0], 56],
+		[T.fim, [3, 3.4, 20], [1.5, 1.6, 0], 52, 'g'],
 	],
 	pilulas: [
 		{texto: 'VOCÊ', de: T.voce + 0.2, ate: T.cobra, ponto: 'voce', cor: '#7c8fd0'},
