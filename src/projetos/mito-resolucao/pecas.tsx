@@ -4,7 +4,7 @@ import {Boneco, COR, Camada, Folha, Mesa, Placa, Sala, Tique, Txt, rnd, serie} f
 
 const CORES = [COR.azul, COR.verde2, COR.ouro2, COR.vermelho, '#7a4bb0'];
 // 10 pessoinhas em duas filas; as `n` primeiras ficam acesas.
-const Dez: React.FC<{t: number; n: number; y?: number}> = ({t, n, y = 860}) => (
+const Dez: React.FC<{t: number; n: number; y?: number}> = ({t, n, y = 940}) => (
 	<g>{Array.from({length: 10}, (_, i) => {
 		const x = 170 + (i % 5) * 185;
 		const yy = y + Math.floor(i / 5) * 300 + Math.sin(t * 5 + i) * 10;
@@ -36,9 +36,9 @@ const Barra: React.FC<{x: number; h: number; p: number; cor: string; rot: string
 );
 
 export const pecas = serie('mreso', [
-	{ceu: 'aurora', fase: '', titulo: [['MAIS DA METADE', -1, undefined, 135], ['AINDA CUMPRE', -1, COR.verde2, 140]], raios: COR.ouro, art: ({t}) => (<Camada><Dez t={t + 3} n={Math.min(6, Math.floor(t * 5) + 2)} y={900} /></Camada>)},
+	{ceu: 'aurora', fase: '', titulo: [['MAIS DA METADE', -1, undefined, 135], ['AINDA CUMPRE', -1, COR.verde2, 140]], raios: COR.ouro, art: ({t}) => (<Camada><Dez t={t + 3} n={Math.min(6, Math.floor(t * 5) + 2)} y={950} /></Camada>)},
 	{ceu: 'frio', fase: '', titulo: [['ESTUDO NOVO', 0.05, undefined, 160], ['UM ANO DEPOIS', 'm0', COR.tinta, 125]], art: ({t, mola}) => (<Camada><Folha x={540} y={920} w={520} h={560} linhas={8} rot={-4 + Math.sin(t * 2) * 2} /><Tique x={740} y={1120} s={1.7} p={mola(0.5)} /></Camada>)},
-	{ceu: 'roxo', fase: '', titulo: [['VOCÊ OUVIU', 0.05, undefined, 160], ['O CONTRÁRIO', 'm0', COR.vermelho, 165]], art: ({t}) => (<Camada><Boneco x={540} y={1340} s={1.1} t={t} roupa="casaco" cor={COR.azul} expressao="desconfiado" />{[0, 1, 2].map((i) => <Txt key={i} x={230 + i * 310} y={720 + Math.sin(t * 4 + i * 2) * 40} tam={150} cor={COR.ouro}>?</Txt>)}</Camada>)},
+	{ceu: 'roxo', fase: '', titulo: [['VOCÊ OUVIU', 0.05, undefined, 160], ['O CONTRÁRIO', 'm0', COR.vermelho, 165]], art: ({t}) => (<Camada><Boneco x={540} y={1350} s={0.9} t={t} roupa="casaco" cor={COR.azul} expressao="desconfiado" />{[0, 1, 2].map((i) => <Txt key={i} x={230 + i * 310} y={720 + Math.sin(t * 4 + i * 2) * 40} tam={150} cor={COR.ouro}>?</Txt>)}</Camada>)},
 	{ceu: 'entardecer', fase: '', titulo: [['"QUASE NINGUÉM', 0.05, undefined, 130], ['CUMPRE"', 'm0', COR.vermelho, 190]], art: ({t}) => (<Camada><Dez t={t} n={Math.max(1, 6 - Math.floor(t * 6))} /></Camada>)},
 	{ceu: 'vermelho', fase: '', tremor: 'm0', titulo: [['"SÓ', 0.05, undefined, 150]], carimbo: {texto: '8%?', em: 'm0', y: 920, s: 1.4}, art: ({t}) => (<Camada><Calendario mes="JAN" t={t} s={1.1} /></Camada>)},
 	{ceu: 'teatro', fase: '', titulo: [['REPETIDO TODO', 0.05, undefined, 140], ['JANEIRO', 'm0', COR.tinta, 180]], art: ({t, mola}) => (<Camada>{[[250, 760, -8], [790, 820, 7], [330, 1100, 5], [760, 1130, -6], [540, 930, 0]].map(([x, y, r], i) => <g key={i} transform={`translate(${x} ${y + Math.sin(t * 3 + i) * 14}) rotate(${r}) scale(${mola(i * 0.25)})`}><rect x={-180} y={-100} width={360} height={200} rx={24} fill={COR.creme} /><Txt x={0} y={36} tam={120} cor={COR.vermelho}>8%</Txt></g>)}</Camada>)},
