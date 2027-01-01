@@ -39,13 +39,13 @@ const Vao: React.FC<{x: number; y: number; w: number; h: number; r?: number}> = 
 
 const Piramide: React.FC = () => (
 	<group>
-		{Array.from({length: 24}).map((_, i) => {
+		{Array.from({length: 22}).map((_, i) => {
 			const y = -6.4 + i * 1.1;
 			const meia = 24 - i * 0.92;
-			const topo = i > 18;
+			const topo = i > 20;
 			const n = Math.max(1, Math.round((meia * 2) / 3.2));
 			return Array.from({length: n}).map((__, k) => {
-				if (topo && rnd(i * 31 + k, 3) > 0.62) return null;
+				if (topo && k === 0) return null;
 				const w = (meia * 2) / n;
 				return <Caixa key={`${i}-${k}`} p={[-meia + w * (k + 0.5), y + (topo ? rnd(k, i) * 0.3 : 0), -4.2]} t={[w - 0.08, 1.04, 5.9 + rnd(i, k) * 0.15]} c={['#d9b677', '#cfa862', '#c49c58'][(i + k * 2) % 3]} />;
 			});
@@ -57,7 +57,7 @@ const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => {
 	const abre = (k: number) => suave(rampa(s, T.abre + k * 0.22, T.abre + k * 0.22 + 0.9));
 	return (
 		<group>
-			<Caixa p={[0, -10.5, -4]} t={[120, 7, 10]} c="#b98f52" />
+			<Caixa p={[0, -27, -4]} t={[240, 40, 10]} c="#b98f52" />
 			{Array.from({length: 70}).map((_, i) => <Pedra key={i} raio={0.25 + rnd(i, 1) * 0.6} c="#caa468" p={[-45 + rnd(i, 2) * 90, -6.9 - rnd(i, 3) * 0.3, Math.abs(rnd(i, 2) - 0.5) > 0.3 ? -1 : -9]} />)}
 			<Piramide />
 			{/* entrada norte, corredor, antessala, quarto */}
