@@ -1,16 +1,10 @@
-import type {Edit} from '../../motor/plano';
+import {mitoEdit} from '../../pecas/mito/edit-base';
 import transcricao from './transcricao.json';
 
-export const mitoReis: Edit = {
-	pasta: 'projetos/mito-reis',
-	video: 'video.mp4',
-	formato: 'vertical',
-	verificarCurva: false,
-	regraCamera: false,
-	legenda: {estilo: 'palavra', enfase: []},
-	camera: (b) => [{tipo: 'foco', em: 0}],
+export const mitoReis = mitoEdit({
+	projeto: 'mito-reis',
+	prefixo: 'mrei',
 	transcricao,
-	// Notas faladas para a IA, no tempo original. Ex.: (o) => [[o.say('abre nota').inicio, o.say('fecha nota').fim]]
-	cortes: [],
-	cenas: (b) => [],
-};
+	enfase: ['três', 'reis', 'magos', 'quantos', 'nome', 'presentes', 'doze', 'coroa', 'séculos', 'presépio'],
+	cenas: [[0], ['O texto', ['magos']], ['Não diz', ['!reis']], ['Não diz#2', ['quantos']], ['E não', ['nome']], ['O três', ['presentes']], ['Ouro', ['incenso', 'mirra']], ['Três presentes', ['imaginaram']], ['Em algumas', ['doze']], ['A coroa', ['depois']], ['Gaspar', ['Melchior', 'Baltazar']], ['Esses', ['séculos']], ['Você', ['Conta']], ['Segue']],
+});

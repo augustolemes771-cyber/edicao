@@ -1,0 +1,40 @@
+// "Eram três reis magos?" · mito x verdade (@augusto7kkkkk). Personagens desenhados.
+import React from 'react';
+import {Boneco, COR, Camada, Estrelas, Folha, Placa, Presente, Txt, rnd, serie} from '../../pecas/mito';
+
+const Coroa: React.FC<{x: number; y: number; s?: number; rot?: number}> = ({x, y, s = 1, rot = 0}) => (
+	<g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`}>
+		<path d="M-90 40 L-100 -60 L-48 -8 L0 -82 L48 -8 L100 -60 L90 40Z" fill={COR.ouro} stroke={COR.tinta} strokeWidth={10} strokeLinejoin="round" />
+		{[-100, 0, 100].map((a, i) => <circle key={a} cx={a} cy={i === 1 ? -88 : -66} r={15} fill={i === 1 ? COR.vermelho : COR.azul} stroke={COR.tinta} strokeWidth={6} />)}
+	</g>
+);
+const Estrela: React.FC<{x: number; y: number; t: number; s?: number}> = ({x, y, t, s = 1}) => (
+	<g transform={`translate(${x} ${y}) scale(${s * (1 + Math.sin(t * 5) * 0.08)})`}>
+		<path d="M0 -110 L18 -18 L110 0 L18 18 L0 150 L-18 18 L-110 0 L-18 -18Z" fill={COR.creme} />
+		<circle r={46} fill="#fff" opacity={0.5} />
+	</g>
+);
+const TRIO = [{x: 220, cor: '#a33b5c', cor2: '#d98b2b'}, {x: 540, cor: '#2f6f8f', cor2: '#7a4428'}, {x: 860, cor: '#3f7d4a', cor2: '#3f3a66'}];
+const Trio: React.FC<{t: number; y?: number; s?: number; expressao?: 'sorriso' | 'surpreso' | 'neutro'}> = ({t, y = 1330, s = 0.62, expressao = 'sorriso'}) => (
+	<g>{TRIO.map((p, i) => <Boneco key={i} x={p.x} y={y + Math.sin(t * 3 + i * 2) * 8} s={s} t={t + i} roupa="tunica" cor={p.cor} cor2={p.cor2} cabelo={i === 1 ? 'curto' : 'ondas'} barba={i === 2 ? undefined : 'cheia'} expressao={expressao} />)}</g>
+);
+const Mini: React.FC<{x: number; y: number; cor: string}> = ({x, y, cor}) => (
+	<g transform={`translate(${x} ${y})`}><path d="M-46 90 L-30 -10 H30 L46 90Z" fill={cor} stroke={COR.tinta} strokeWidth={8} /><circle cy={-40} r={34} fill="#c98a5f" stroke={COR.tinta} strokeWidth={8} /></g>
+);
+
+export const pecas = serie('mrei', [
+	{ceu: 'noite', fase: '', titulo: [['NÃO ERAM', -1, undefined, 160], ['TRÊS REIS', -1, COR.vermelho, 180]], art: ({t}) => { const k = Math.max(0, t - 0.15); return (<Camada><Estrelas t={t} /><Trio t={t} expressao="surpreso" />{TRIO.map((p, i) => <Coroa key={i} x={p.x + (i - 1) * k * 130} y={935 - k * 420 + k * k * 260} s={0.85} rot={(i - 1 || 0.6) * k * 140} />)}</Camada>); }},
+	{ceu: 'papel', fase: '', claro: true, titulo: [['MATEUS FALA', 0.05, COR.tinta, 140], ['EM "MAGOS"', 'm0', COR.vermelho, 160]], art: ({t, mola, m}) => (<Camada><Folha x={540} y={980 + Math.sin(t * 2) * 12} w={640} h={560} rot={-3} linhas={8} /><Placa x={540} y={900} s={1.5} texto="MAGOS" cor={COR.ouro} p={mola(m(0))} /><Txt x={540} y={1170} tam={64}>VINDOS DO ORIENTE</Txt></Camada>)},
+	{ceu: 'vermelho', fase: '', titulo: [['NÃO DIZ', 0.05, undefined, 170], ['QUE ERAM REIS', 'm0', COR.tinta, 135]], art: ({t, mola, m}) => (<Camada><Coroa x={540} y={950 + Math.sin(t * 3) * 20} s={2.6} rot={Math.sin(t * 2) * 5} /><g transform={`translate(540 940) scale(${mola(m(0))})`} stroke={COR.creme} strokeWidth={44} strokeLinecap="round"><path d="M-230 -200 L230 200 M230 -200 L-230 200" /></g></Camada>)},
+	{ceu: 'roxo', fase: '', titulo: [['NEM QUANTOS', 0.05, undefined, 150], ['ERAM', 'm0', COR.vermelho, 180]], art: ({t, mola, m}) => (<Camada>{Array.from({length: 7}, (_, i) => <g key={i} transform={`translate(${130 + i * 137} ${1040 + Math.sin(t * 4 + i) * 20}) scale(${mola(0.1 + i * 0.12)})`}><Mini x={0} y={0} cor={TRIO[i % 3].cor} /></g>)}<g transform={`translate(540 830) scale(${mola(m(0))})`}><Txt x={0} y={60} tam={280} cor={COR.ouro}>?</Txt></g></Camada>)},
+	{ceu: 'entardecer', fase: '', titulo: [['E NENHUM', 0.05, undefined, 160], ['TEM NOME', 'm0', COR.tinta, 170]], art: ({t, mola}) => (<Camada><Trio t={t} expressao="neutro" />{TRIO.map((p, i) => <Placa key={i} x={p.x} y={830 + Math.sin(t * 3 + i) * 18} texto="???" p={mola(0.15 + i * 0.15)} />)}</Camada>)},
+	{ceu: 'aurora', fase: '', titulo: [['DE ONDE SAIU', 0.05, undefined, 135], ['O TRÊS?', 0.2, COR.vermelho, 190]], art: ({t, mola, m}) => (<Camada><Estrelas t={t} /><Estrela x={540} y={760} t={t} s={0.8} />{[250, 540, 830].map((x, i) => <g key={x} transform={`translate(${x} ${1060 + Math.sin(t * 3 + i) * 16}) scale(${mola(m(0) - 0.3 + i * 0.12)})`}><Presente x={0} y={0} s={1.15} cor={[COR.vermelho, COR.azul, COR.verde][i]} /></g>)}</Camada>)},
+	{ceu: 'noite', fase: '', titulo: [['TRÊS', 0.05, undefined, 190], ['PRESENTES', 0.15, COR.tinta, 170]], art: ({t, mola, m}) => (<Camada><Estrelas t={t} />{[['OURO', COR.ouro, 0.05], ['INCENSO', COR.azul, m(0)], ['MIRRA', COR.verde, m(1)]].map(([n, c, em], i) => <g key={i} transform={`translate(${230 + i * 310} 900) scale(${mola(Number(em))}) rotate(${Math.sin(t * 3 + i) * 5})`}><Presente x={0} y={0} s={1.1} cor={String(c)} /><Placa x={0} y={230} s={0.85} texto={String(n)} /></g>)}</Camada>)},
+	{ceu: 'verde', fase: '', titulo: [['3 PRESENTES', 0.05, undefined, 150], ['= 3 PESSOAS?', 'm0', COR.tinta, 140]], art: ({t, mola, m}) => (<Camada>{TRIO.map((p, i) => <g key={i}><g transform={`translate(${p.x} ${730 + Math.sin(t * 4 + i) * 16})`}><Presente x={0} y={0} s={0.75} cor={[COR.vermelho, COR.azul, COR.ouro][i]} /></g><g transform={`translate(${p.x} 900) scale(${mola(m(0) + i * 0.1)})`}><path d="M-24 -50 H24 V10 H56 L0 76 L-56 10 H-24Z" fill={COR.creme} stroke={COR.tinta} strokeWidth={9} /></g></g>)}<Trio t={t} s={0.55} /></Camada>)},
+	{ceu: 'frio', fase: '', titulo: [['JÁ FORAM', 0.05, undefined, 160], ['DOZE', 'm0', COR.vermelho, 220]], art: ({t, mola, m}) => (<Camada>{Array.from({length: 12}, (_, i) => <g key={i} transform={`translate(${210 + (i % 4) * 220} ${780 + Math.floor(i / 4) * 190 + Math.sin(t * 4 + i) * 10}) scale(${mola(i < 3 ? 0.05 : m(0) + (i - 3) * 0.05)})`}><Mini x={0} y={0} cor={TRIO[i % 3].cor} /></g>)}</Camada>)},
+	{ceu: 'aurora', fase: '', titulo: [['A COROA', 0.05, undefined, 170], ['VEIO DEPOIS', 'm0', COR.tinta, 155]], art: ({t, mola}) => { const k = Math.min(1, mola(0.35)); return (<Camada><Boneco x={540} y={1340} s={0.88} t={t} roupa="tunica" cor="#a33b5c" cor2="#d98b2b" barba="cheia" cabelo="ondas" expressao="surpreso" olharY={-1} /><Coroa x={540} y={640 + k * 190 + Math.sin(t * 3) * 6} s={1.25} rot={Math.sin(t * 4) * 6} /></Camada>); }},
+	{ceu: 'noite', fase: '', titulo: [['OS NOMES', 0.05, undefined, 170], ['TAMBÉM', 0.2, COR.vermelho, 170]], art: ({t, mola, m}) => (<Camada><Estrelas t={t} /><Trio t={t} />{[['GASPAR', 0.05], ['MELCHIOR', m(0)], ['BALTAZAR', m(1)]].map(([n, em], i) => <g key={i}><Coroa x={TRIO[i].x} y={935} s={0.7} /><Placa x={i === 0 ? 240 : i === 2 ? 800 : 520} y={i === 1 ? 700 : 780} s={0.8} texto={String(n)} p={mola(Number(em))} /></g>)}</Camada>)},
+	{ceu: 'papel', fase: '', claro: true, titulo: [['ESCRITOS', 0.05, COR.tinta, 160], ['SÉCULOS DEPOIS', 'm0', COR.vermelho, 130]], art: ({t, mola}) => (<Camada><Folha x={540} y={960 + Math.sin(t * 2) * 14} w={600} h={520} rot={4} linhas={9} /><g transform={`rotate(${-6 + Math.sin(t * 2) * 2} 540 930)`}>{['GASPAR', 'MELCHIOR', 'BALTAZAR'].map((n, i) => <g key={n} opacity={mola(0.2 + i * 0.2)}><Txt x={540} y={840 + i * 120} tam={90} cor="#7a4428">{n}</Txt></g>)}</g></Camada>)},
+	{ceu: 'noite', fase: '', titulo: [['E NO SEU', 0.05, undefined, 160], ['PRESÉPIO?', 0.2, COR.ouro2, 170]], art: ({t}) => (<Camada><Estrelas t={t} /><Estrela x={540} y={740} t={t} /><path d="M250 1190 V960 L540 830 L830 960 V1190Z" fill="#6b3f22" stroke={COR.tinta} strokeWidth={12} /><path d="M215 975 L540 815 L865 975" fill="none" stroke={COR.ouro2} strokeWidth={34} strokeLinecap="round" />{Array.from({length: 40}, (_, i) => <path key={i} d={`M${270 + rnd(i) * 540} ${1185 - rnd(i + 3) * 40} l${rnd(i + 7) * 60 - 30} -24`} stroke={COR.ouro} strokeWidth={7} />)}<Mini x={430} y={1060} cor="#3f5aa0" /><Mini x={650} y={1060} cor="#a33b5c" /><ellipse cx={540} cy={1140} rx={70} ry={34} fill={COR.creme} stroke={COR.tinta} strokeWidth={8} /></Camada>)},
+	{ceu: 'aurora', fase: '', cta: true, linha: 'TEM OUTRA HISTÓRIA', raios: COR.ouro, art: ({t}) => (<Camada><Trio t={t} y={1360} s={0.5} /></Camada>)},
+]);
