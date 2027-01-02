@@ -231,6 +231,9 @@ import {vocePiramide} from './voce-piramide/edit';
 import {mitoReis} from './mito-reis/edit';
 import {mitoVentilador} from './mito-ventilador/edit';
 import {mitoMegapixel} from './mito-megapixel/edit';
+import {voceChocolate} from './voce-chocolate/edit';
+import {voceVoyager} from './voce-voyager/edit';
+import {voceRaio} from './voce-raio/edit';
 
 import {li22121b} from './li-2212-1b/edit';
 import {li22122} from './li-2212-2/edit';
@@ -516,4 +519,7 @@ export const projetos: Record<string, Edit> = {
 	'mito-reis': mitoReis,
 	'mito-ventilador': mitoVentilador,
 	'mito-megapixel': mitoMegapixel,
+	'voce-chocolate': voceChocolate,
+	'voce-voyager': voceVoyager,
+	'voce-raio': voceRaio,
 };
