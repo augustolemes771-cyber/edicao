@@ -1,16 +1,20 @@
-import type {Edit} from '../../motor/plano';
+import {criarEdit, tempos} from '../../pecas/voce/motor';
 import transcricao from './transcricao.json';
 
-export const voceChocolate: Edit = {
-	pasta: 'projetos/voce-chocolate',
-	video: 'video.mp4',
-	formato: 'vertical',
-	verificarCurva: false,
-	regraCamera: false,
-	legenda: {estilo: 'palavra', enfase: []},
-	camera: (b) => [{tipo: 'foco', em: 0}],
+// Jornada "Você é..." (@lobaoooauauau). Sons: um discreto por evento.
+const t = tempos(transcricao);
+export const voceChocolate = criarEdit({
+	projeto: 'voce-chocolate',
+	peca: 'voceChocolate',
 	transcricao,
-	// Notas faladas para a IA, no tempo original. Ex.: (o) => [[o.say('abre nota').inicio, o.say('fecha nota').fim]]
-	cortes: [],
-	cenas: (b) => [],
-};
+	enfase: ['derreter.', 'chocolate,', 'pior.', 'presa.', 'onze', 'derreter.', 'nada.', 'setenta', 'poça.', 'criança.', 'cachorro.'],
+	sons: [
+		[0.1, 'pro_whoosh', 0.6],
+		[t('Você é um'), 'pro_pop', 0.55],
+		[t('A luz'), 'pro_swipe', 0.4],
+		[t('Em dez'), 'pro_pulso', 0.5],
+		[t('Janela'), 'pro_pop', 0.4],
+		[t('E você vira'), 'pro_quebra', 0.4],
+		[t('Agora troque'), 'pro_logo', 0.5],
+	],
+});
