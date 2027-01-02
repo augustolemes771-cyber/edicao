@@ -67,7 +67,7 @@ const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => {
 			{/* sinal vazio: só a portadora */}
 			{s > T.vazio && s < T.prim ? <Fluxo pts={[voy, casa]} n={150} q={q} vel={0.0025} raio={0.07} c="#8a8f9e" brilho={0.5} /> : null}
 			{/* comando da Terra */}
-			{s > T.comando - 0.2 && s < T.prim ? (
+			{s > T.comando - 0.2 && s < T.resposta + 0.4 ? (
 				<group>
 					<Esf p={[3 + (FIM_X - 6) * suave(rampa(s, T.comando, T.resposta)), 0.4, 0.4]} raio={1.5 + Math.sin(q * 0.4) * 0.25} c="#ffd23f" brilho={1.3} />
 					{[1, 2, 3, 4].map((i) => <Esf key={i} p={[3 + (FIM_X - 6) * suave(rampa(s - i * 0.09, T.comando, T.resposta)), 0.4, 0.4]} raio={0.55 - i * 0.1} c="#ffd23f" op={0.5} brilho={1} />)}
@@ -111,7 +111,7 @@ const mundo: Mundo = {
 	humor: [[0, 'assustada'], [T.voce, 'feliz'], [T.errado, 'assustada'], [T.dia14, 'tonta'], [T.terra, 'enjoada'], [T.eng, 'tonta'], [T.prim + 0.6, 'aliviada'], [T.voltou, 'feliz']],
 	camera: [
 		// no 1º segundo a câmera recua depressa e o sinal corta
-		[0, [-3, 0.5, 13], [-1.5, 0.4, 0], 52, 'g'],
+		[0, [-1.5, 0.5, 14], [-0.4, 0.4, 0], 52, 'g'],
 		[1.6, [-9, 2, 24], [-6, 0.6, 0], 54, 'g'],
 		[T.voce + 0.5, [-1, 0.6, 15], [0, 0.4, 0], 52, 'g'],
 		[T.saiu, [0.5, 1, 22], [-1.5, 0.5, 0], 54, 'g'],
@@ -132,7 +132,7 @@ const mundo: Mundo = {
 		[T.disco + 0.8, [1.5, -1.5, 21], [0.4, -2.2, 0], 52, 'g'],
 		[T.pt + 0.8, [-1, -2.5, 19], [0.4, -2.6, 0], 52, 'g'],
 		[T.paz + 0.6, [2, -1, 22], [0.4, -2, 0], 52, 'g'],
-		[T.fim, [-3, 0.5, 13], [-1.5, 0.4, 0], 52, 'g'],
+		[T.fim, [-1.5, 0.5, 14], [-0.4, 0.4, 0], 52, 'g'],
 	],
 	pilulas: [
 		{texto: 'VOCÊ', de: T.voce + 0.3, ate: T.saiu, ponto: 'voce', cor: '#ffd23f'},
