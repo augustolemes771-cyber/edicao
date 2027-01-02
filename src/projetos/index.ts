@@ -228,6 +228,9 @@ import {mitoLua} from './mito-lua/edit';
 import {voceCecilia} from './voce-cecilia/edit';
 import {voceAlcool} from './voce-alcool/edit';
 import {vocePiramide} from './voce-piramide/edit';
+import {mitoReis} from './mito-reis/edit';
+import {mitoVentilador} from './mito-ventilador/edit';
+import {mitoMegapixel} from './mito-megapixel/edit';
 
 import {li22121b} from './li-2212-1b/edit';
 import {li22122} from './li-2212-2/edit';
@@ -510,4 +513,7 @@ export const projetos: Record<string, Edit> = {
 	'voce-cecilia': voceCecilia,
 	'voce-alcool': voceAlcool,
 	'voce-piramide': vocePiramide,
+	'mito-reis': mitoReis,
+	'mito-ventilador': mitoVentilador,
+	'mito-megapixel': mitoMegapixel,
 };
