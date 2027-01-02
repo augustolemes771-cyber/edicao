@@ -69,7 +69,7 @@ const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => {
 			{/* comando da Terra */}
 			{s > T.comando - 0.2 && s < T.prim ? (
 				<group>
-					<Esf p={[3 + (FIM_X - 6) * suave(rampa(s, T.comando, T.resposta)), 0.4, 0.4]} raio={0.8 + Math.sin(q * 0.4) * 0.15} c="#ffd23f" brilho={1.3} />
+					<Esf p={[3 + (FIM_X - 6) * suave(rampa(s, T.comando, T.resposta)), 0.4, 0.4]} raio={1.5 + Math.sin(q * 0.4) * 0.25} c="#ffd23f" brilho={1.3} />
 					{[1, 2, 3, 4].map((i) => <Esf key={i} p={[3 + (FIM_X - 6) * suave(rampa(s - i * 0.09, T.comando, T.resposta)), 0.4, 0.4]} raio={0.55 - i * 0.1} c="#ffd23f" op={0.5} brilho={1} />)}
 				</group>
 			) : null}
@@ -120,11 +120,11 @@ const mundo: Mundo = {
 		[T.naoparou + 1, [4, 1, 16], [0, 0.6, 0], 52, 'g'],
 		[T.hoje + 2, [-6, 3, 28], [-3, 0, 0], 54, 'g'],
 		[T.nov + 1.8, [-1, 0.6, 14], [0, 0.4, 0], 50, 'g'],
-		[T.sinal + 2.4, [-40, 5, 100], [-40, 0, 0], 56, 'g'],
+		[T.sinal + 2.4, [-9, 3, 46], [-8, 0, 0], 56, 'g'],
 		[T.errado + 1, [-2, 1, 17], [-1, 0.4, 0], 52, 'g'],
 		[T.vazio + 0.5, [-9, 2, 25], [-6, 0.4, 0], 54, 'g'],
-		[T.terra + 0.8, [-FIM_X + 5, 2, 22], [-FIM_X + 4, 0.4, 0], 54, 'g'],
-		[T.comando + 1.4, [-48, 4, 66], [-48, 0, 0], 56, 'g'],
+		[T.terra + 0.8, [-FIM_X + 2, 2, 24], [-FIM_X + 1, 0.4, 0], 54, 'g'],
+		[T.comando + 1.4, [-22, 3, 52], [-20, 0, 0], 56, 'g'],
 		[T.resposta + 1.2, [-3, 1, 18], [-2, 0.2, 0], 52, 'g'],
 		[T.eng + 1.6, [1.5, -0.6, 11], [0, -0.4, 0], 50, 'g'],
 		[T.prim + 1.2, [-6, 1, 20], [-4, 0.2, 0], 54, 'g'],

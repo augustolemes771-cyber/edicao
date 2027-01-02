@@ -7,7 +7,7 @@ import transcricao from './transcricao.json';
 const t = tempos(transcricao);
 const T = {
 	voce: t('Você é um'), dentro: t('Dentro da'), desce: t('Aí você'), saltos: t('em saltos'), zig: t('fazendo'), baixo: t('Lá embaixo'),
-	arvore: t('uma árvore'), solta: t('solta uma'), encontro: t('Vocês se'), clarao: t('E o clarão'), dispara: t('dispara'), ar: t('O ar'),
+	arvore: t('uma árvore'), solta: t('solta uma'), encontro: t('Vocês se'), clarao: t('E o clarão'), dispara: t('dispara'), ar: t('O ar', 2),
 	sol: t('cinco vezes'), expande: t('Ele se'), trovao: t('É o trovão'), quem: t('Quem ouve'), fim: t.total,
 };
 // o canal do raio, de cima para baixo
@@ -53,7 +53,7 @@ const Cenario: React.FC<{s: number; q: number}> = ({s, q}) => {
 			<Bloco x={0} larg={90} topo={0} />
 			{/* nuvem de tempestade */}
 			{Array.from({length: 46}).map((_, i) => (
-				<Pedra key={i} p={[-17 + rnd(i, 1) * 34 + Math.sin(q * 0.02 + i) * 0.4, 31 + rnd(i, 2) * 6 - Math.abs(rnd(i, 1) - 0.5) * 4, -5 + rnd(i, 3) * 3]} raio={2 + rnd(i, 4) * 2.2} c={i % 3 ? '#3b4260' : '#4b5374'} />
+				<Pedra key={i} p={[-17 + rnd(i, 1) * 34 + Math.sin(q * 0.02 + i) * 0.4, 31 + rnd(i, 2) * 6 - Math.abs(rnd(i, 1) - 0.5) * 4, -10 + rnd(i, 3) * 3]} raio={2 + rnd(i, 4) * 2.2} c={i % 3 ? '#3b4260' : '#4b5374'} />
 			))}
 			{/* cargas se acumulando na nuvem */}
 			{s > T.dentro - 0.2 && s < T.desce + 1
